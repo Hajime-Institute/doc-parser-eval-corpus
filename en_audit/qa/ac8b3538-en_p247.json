@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "245",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the publication this page belongs to?",
+    "answer": "OECD EMPLOYMENT OUTLOOK 2024",
+    "evidence_hint": "Header/footer text at the top left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact title of Figure 5.6?",
+    "answer": "Figure 5.6. Emissions from household consumption are very unequal across and within countries",
+    "evidence_hint": "Title text directly above the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for Figure 5.6?",
+    "answer": "Tonne of CO2 per household",
+    "evidence_hint": "Text along the vertical axis of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis label for Figure 5.6?",
+    "answer": "Emissions decile",
+    "evidence_hint": "Text along the horizontal axis of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What principle do the estimates in Figure 5.6 follow?",
+    "answer": "The \"consumer responsibility\" principle.",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the StatLink URL provided for the chart data?",
+    "answer": "https://stat.link/snwjx0",
+    "evidence_hint": "StatLink text below the chart source."
+  },
+  {
+    "level": "L1",
+    "question": "What year is the household budget survey for Türkiye?",
+    "answer": "2019",
+    "evidence_hint": "Source section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What year is the household budget survey for Mexico?",
+    "answer": "2016",
+    "evidence_hint": "Source section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What year is the household budget survey for EU countries?",
+    "answer": "2015",
+    "evidence_hint": "Source section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What are the average emissions for households in Mexico and Türkiye?",
+    "answer": "Around 1 tonne of CO2 per household and year.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What are the average emissions for households in Poland?",
+    "answer": "6 tonnes.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What are the average emissions for households in France and Germany?",
+    "answer": "8 to 9 tonnes.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the key driver of emissions disparities between poor and rich households within countries?",
+    "answer": "Total consumption.",
+    "evidence_hint": "First sentence of the bottom text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How much more did high-income households spend compared to the poorest 10% on average in the five countries?",
+    "answer": "4.5 times as much.",
+    "evidence_hint": "Bottom text paragraph referencing Figure 5.7."
+  },
+  {
+    "level": "L1",
+    "question": "Which countries had the lowest spending inequality?",
+    "answer": "France and Poland.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Which country had the highest spending inequality?",
+    "answer": "Mexico.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the spending inequality factor for Mexico?",
+    "answer": "A factor of 9.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the spending inequality factor for France and Poland?",
+    "answer": "A factor of 3.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Which Annex summarises the modelling approach used to trace emissions?",
+    "answer": "Annex 5.A.",
+    "evidence_hint": "End of the first text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries listed in the chart legend have household budget surveys from years other than 2015?",
+    "answer": "Mexico (2016) and Türkiye (2019).",
+    "evidence_hint": "Combines the chart legend with the Source note."
+  },
+  {
+    "level": "L2",
+    "question": "What are the five countries represented by the lines in Figure 5.6?",
+    "answer": "France, Germany, Mexico, Poland, and Türkiye.",
+    "evidence_hint": "Chart legend above the graph."
+  },
+  {
+    "level": "L2",
+    "question": "The top 10% emitting households in which two countries produced the same emissions as the bottom 3rd decile in Germany?",
+    "answer": "Mexico and Türkiye.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Median emissions of German households are nearly as high as which decile of the Polish emissions range?",
+    "answer": "The 8th decile.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What database is used alongside IEA emissions factors and household budget surveys to calculate the estimates?",
+    "answer": "World Input-Output Database (WIOD).",
+    "evidence_hint": "Source note below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Does the \"consumer responsibility\" principle account for imported goods?",
+    "answer": "Yes, it accounts for all household consumption, including both domestically produced and imported goods.",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ranking variable in Figure 5.6 equivalised to account for?",
+    "answer": "Household size.",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Are the emissions in Figure 5.6 based on income distribution or emissions distribution?",
+    "answer": "National emissions distribution (not income distribution).",
+    "evidence_hint": "Note section below the chart and the chart subtitle."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum value shown on the y-axis of Figure 5.6?",
+    "answer": "25.",
+    "evidence_hint": "Top value on the vertical axis of the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the increment between tick marks on the y-axis of Figure 5.6?",
+    "answer": "5.",
+    "evidence_hint": "Vertical axis values (0, 5, 10, 15, 20, 25)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest decile shown on the x-axis of Figure 5.6?",
+    "answer": "10.",
+    "evidence_hint": "Rightmost value on the horizontal axis."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what four factors reflect the large differences in carbon footprints across countries?",
+    "answer": "Levels of development, population density, consumption patterns, and production technology.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure is referenced to compare per-capita emissions physically released in each country?",
+    "answer": "Figure 5.3.",
+    "evidence_hint": "End of the second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows that high-income households spent 4.5 times as much as the poorest 10%?",
+    "answer": "Figure 5.7, top-left panel.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of measurement for emissions mentioned in the subtitle of Figure 5.6?",
+    "answer": "tCO2 per household.",
+    "evidence_hint": "Subtitle directly below the main title of Figure 5.6."
+  },
+  {
+    "level": "L2",
+    "question": "Do the estimates in Figure 5.6 attribute emissions to the country where the good is produced or consumed?",
+    "answer": "They attribute emissions to the country where the final good is consumed.",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical difference between the spending inequality factor of Mexico and that of France/Poland?",
+    "answer": "6 (Mexico is a factor of 9, France/Poland is a factor of 3).",
+    "evidence_hint": "Combines values from the bottom text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have an average emission of around 1 tonne of CO2 per household and year?",
+    "answer": "Mexico and Türkiye.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have an average emission of 8 to 9 tonnes?",
+    "answer": "France and Germany.",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in average emissions between Poland and Mexico/Türkiye?",
+    "answer": "5 tonnes (Poland is 6 tonnes, Mexico/Türkiye is 1 tonne).",
+    "evidence_hint": "Combines values from the second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Are embodied emissions observed directly?",
+    "answer": "No, embodied emissions are not observed directly.",
+    "evidence_hint": "First paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What makes the net effect of consumption patterns and carbon content impossible to anticipate without careful modelling?",
+    "answer": "They vary in complex ways between countries and households.",
+    "evidence_hint": "First paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What does the chapter trace to individual households using the modelling approach?",
+    "answer": "Emissions from both direct and indirect consumption.",
+    "evidence_hint": "First paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the WIOD?",
+    "answer": "World Input-Output Database.",
+    "evidence_hint": "Source note below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What type of emissions factors are used in the OECD calculations?",
+    "answer": "IEA emissions factors for different fuels.",
+    "evidence_hint": "Source note below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the copyright year of the OECD Employment Outlook document?",
+    "answer": "2024.",
+    "evidence_hint": "Header/footer text at the top left."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest decile shown on the x-axis of Figure 5.6?",
+    "answer": "1.",
+    "evidence_hint": "Leftmost value on the horizontal axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ranking variable used in Figure 5.6?",
+    "answer": "Emissions linked to household consumption.",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the top 10% spending compared to bottom 10% in France and Poland?",
+    "answer": "They differ by a factor of 3.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the top 10% spending compared to bottom 10% in Mexico?",
+    "answer": "They differ by a factor of 9.",
+    "evidence_hint": "Bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 5.6, which country has the highest emissions at the 10th decile?",
+    "answer": "France.",
+    "evidence_hint": "Visual analysis of the chart; the top line at decile 10 corresponds to France."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 5.6, which two countries have the lowest emissions at the 10th decile?",
+    "answer": "Mexico and Türkiye.",
+    "evidence_hint": "Visual analysis of the chart; the bottom two lines at decile 10 correspond to Mexico and Türkiye."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, approximately what is the emissions value for France at the 10th decile?",
+    "answer": "Approximately 21 tonnes of CO2 per household.",
+    "evidence_hint": "Visual analysis of the chart; the top line ends slightly above the 20 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, approximately what is the emissions value for Germany at the 10th decile?",
+    "answer": "Approximately 18 tonnes of CO2 per household.",
+    "evidence_hint": "Visual analysis of the chart; the second highest line ends below the 20 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, approximately what is the emissions value for Poland at the 10th decile?",
+    "answer": "Approximately 17 tonnes of CO2 per household.",
+    "evidence_hint": "Visual analysis of the chart; the third highest line ends below Germany's line, around 17 on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, approximately what is the emissions value for Mexico and Türkiye at the 10th decile?",
+    "answer": "Approximately 3 to 4 tonnes of CO2 per household.",
+    "evidence_hint": "Visual analysis of the chart; the bottom two lines end below the 5 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How does the slope of the emissions curve for France compare to Mexico between deciles 5 and 10?",
+    "answer": "France's curve is much steeper, indicating a faster increase in emissions among higher deciles compared to Mexico's relatively flat curve.",
+    "evidence_hint": "Visual comparison of the slopes of the lines for France and Mexico in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "At the 1st decile in Figure 5.6, are the emissions for all five countries above or below 5 tonnes of CO2?",
+    "answer": "Below 5 tonnes.",
+    "evidence_hint": "Visual analysis of the chart; all lines start below the 5 mark on the y-axis at decile 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's emissions curve crosses Germany's curve between the 6th and 7th decile?",
+    "answer": "France's curve.",
+    "evidence_hint": "Visual analysis of the chart; the dark green line (France) crosses the light green line (Germany)."
+  },
+  {
+    "level": "L3",
+    "question": "Between deciles 1 and 5, which country appears to have the highest emissions in Figure 5.6?",
+    "answer": "Germany.",
+    "evidence_hint": "Visual analysis of the chart; Germany's line is the highest among all countries in the first half of the deciles."
+  },
+  {
+    "level": "L3",
+    "question": "At decile 8, which country has higher emissions: France or Poland?",
+    "answer": "France.",
+    "evidence_hint": "Visual analysis of the chart; at decile 8, France's line is above Poland's line."
+  },
+  {
+    "level": "L3",
+    "question": "At the 9th decile in Figure 5.6, what is the approximate difference in emissions between France and Poland?",
+    "answer": "France is at approximately 15 tonnes and Poland is at approximately 12 tonnes, making a difference of about 3 tonnes.",
+    "evidence_hint": "Visual calculation from the chart at decile 9."
+  },
+  {
+    "level": "L3",
+    "question": "Does the gap between the highest emitting country and the lowest emitting country widen or narrow as the decile increases?",
+    "answer": "It widens significantly.",
+    "evidence_hint": "Visual analysis of the chart; the vertical distance between the top and bottom lines increases from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if a German household is at the median (50th percentile), its emissions are equivalent to a Polish household at which percentile?",
+    "answer": "The 80th percentile (8th decile).",
+    "evidence_hint": "Infers percentile from the text stating \"Median emissions of German households were nearly as high as for households at the 8th decile of the Polish emissions range.\""
+  },
+  {
+    "level": "L3",
+    "question": "If the top 10% in Mexico/Türkiye equals the bottom 3rd decile in Germany, what does this imply about the overall emissions scale of Germany vs Mexico/Türkiye?",
+    "answer": "Germany's overall emissions per household are vastly higher, such that its lower emitters match the highest emitters of Mexico/Türkiye.",
+    "evidence_hint": "Logical deduction from the comparison in the second text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the spending inequality factor in Mexico to that in France.",
+    "answer": "3 (Mexico's factor is 9, France's is 3; 9 divided by 3 is 3).",
+    "evidence_hint": "Calculation based on the spending inequality factors in the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If high-income households spent 4.5 times as much as the poorest 10% on average, is Mexico's spending inequality above or below the 5-country average?",
+    "answer": "Above the average, as its factor is 9 compared to the average of 4.5.",
+    "evidence_hint": "Comparison of Mexico's factor (9) to the stated average (4.5) in the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If France's spending inequality factor is 3, is it above or below the 5-country average of 4.5?",
+    "answer": "Below the average.",
+    "evidence_hint": "Comparison of France's factor (3) to the stated average (4.5) in the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the relationship between total spending and emissions?",
+    "answer": "Profiles of total spending and emissions are very similar, and emissions rise strongly with income, pointing to spending as a key driver.",
+    "evidence_hint": "Synthesis of the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Why does the \"consumer responsibility\" principle result in different per-capita emissions than those physically released in a country?",
+    "answer": "Because it attributes emissions to the country where the final good is consumed, including imported goods, rather than where it is produced or released.",
+    "evidence_hint": "Explanation based on the Note section below the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, do emissions increase linearly across all deciles for France?",
+    "answer": "No, the curve becomes steeper at higher deciles, especially from decile 8 to 10, indicating non-linear growth at the top.",
+    "evidence_hint": "Visual analysis of the curvature of France's line in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which countries show the most linear and flat emissions curves across all deciles?",
+    "answer": "Mexico and Türkiye.",
+    "evidence_hint": "Visual analysis of the chart; their lines are the flattest and straightest."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the average emissions of France/Germany compared to Mexico/Türkiye?",
+    "answer": "8 to 9 times greater.",
+    "evidence_hint": "Calculation based on average emissions (8-9 tonnes vs 1 tonne) in the second text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the average emissions of Poland compared to Mexico/Türkiye?",
+    "answer": "6 times greater.",
+    "evidence_hint": "Calculation based on average emissions (6 tonnes vs 1 tonne) in the second text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of average emissions between France/Germany and Poland?",
+    "answer": "Approximately 1.33 to 1.5 times greater (8 to 9 tonnes divided by 6 tonnes).",
+    "evidence_hint": "Calculation based on average emissions in the second text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, at which decile does France's emissions curve first reach or exceed 10 tonnes of CO2?",
+    "answer": "At the 7th decile.",
+    "evidence_hint": "Visual analysis of the chart; France's line crosses the 10 mark at decile 7."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, at which decile does Germany's emissions curve first reach or exceed 10 tonnes of CO2?",
+    "answer": "At the 8th decile.",
+    "evidence_hint": "Visual analysis of the chart; Germany's line crosses the 10 mark at decile 8."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, do Mexico or Türkiye ever exceed 5 tonnes of CO2 per household?",
+    "answer": "No, their curves remain below the 5-tonne mark even at the 10th decile.",
+    "evidence_hint": "Visual analysis of the chart for Mexico and Türkiye."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature in Figure 5.6 indicates that emissions are \"very unequal within countries\"?",
+    "answer": "The upward slope of all curves, particularly the sharp spikes at the 9th and 10th deciles for the European countries.",
+    "evidence_hint": "Interpretation of the chart's slopes in relation to its title."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature in Figure 5.6 indicates that emissions are \"very unequal across countries\"?",
+    "answer": "The large vertical gaps between the curves of different countries, such as the gap between France and Türkiye.",
+    "evidence_hint": "Interpretation of the chart's vertical spacing in relation to its title."
+  },
+  {
+    "level": "L3",
+    "question": "If a household is in the 10th decile in Poland, roughly how many more tonnes of CO2 does it emit compared to a household in the 10th decile in Mexico?",
+    "answer": "Roughly 13 to 14 tonnes more (Poland is ~17, Mexico is ~3-4).",
+    "evidence_hint": "Visual calculation from the chart at decile 10."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if spending inequality is lowest in France and Poland, what can be inferred about their emissions inequality compared to Mexico?",
+    "answer": "Since emissions associated with consumption rise strongly with income and spending profiles match emissions profiles, France and Poland likely have lower emissions inequality than Mexico.",
+    "evidence_hint": "Logical inference combining the spending inequality data and the stated relationship between spending and emissions."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show income distribution or emissions distribution on the x-axis?",
+    "answer": "Emissions distribution, as explicitly stated in the note and axis label.",
+    "evidence_hint": "Verification of the x-axis metric from the chart note and label."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the ranking variable in Figure 5.6 and standard household emissions?",
+    "answer": "The ranking variable is equivalised to account for household size.",
+    "evidence_hint": "Explanation based on the Note section below the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Why is quantifying indirect emissions embodied in non-fuel consumption crucial?",
+    "answer": "It is crucial for assessing distributional effects.",
+    "evidence_hint": "First sentence of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between direct and indirect consumption emissions as discussed in the text?",
+    "answer": "Direct emissions are physically released, while indirect emissions are embodied in non-fuel consumption and require modelling to trace.",
+    "evidence_hint": "Synthesis of the first paragraph and the note section."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the source note, which country's household budget survey data is the oldest?",
+    "answer": "The EU countries, with data from 2015.",
+    "evidence_hint": "Comparison of the years listed in the Source note (2015, 2016, 2019)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the source note, which country's household budget survey data is the most recent?",
+    "answer": "Türkiye, with data from 2019.",
+    "evidence_hint": "Comparison of the years listed in the Source note (2015, 2016, 2019)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years apart are the household budget surveys for Mexico and Türkiye?",
+    "answer": "3 years (2016 and 2019).",
+    "evidence_hint": "Calculation based on the years in the Source note."
+  },
+  {
+    "level": "L3",
+    "question": "How many years apart are the household budget surveys for the EU countries and Mexico?",
+    "answer": "1 year (2015 and 2016).",
+    "evidence_hint": "Calculation based on the years in the Source note."
+  },
+  {
+    "level": "L3",
+    "question": "If the average emissions for Poland is 6 tonnes, and the median German household equals the 8th decile of Poland, what does this imply about the median German emissions?",
+    "answer": "It implies the median German emissions are significantly higher than the Polish average of 6 tonnes, as they match the upper 80th percentile of Polish emitters.",
+    "evidence_hint": "Logical deduction combining the average emissions and the percentile comparison in the text."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the relationship between the income gradient of consumption-based emissions and total spending?",
+    "answer": "Profiles of total spending and emissions are very similar, pointing to total spending levels as a driver of carbon footprints.",
+    "evidence_hint": "Synthesis of the final sentences in the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which two countries have nearly identical emissions profiles across all deciles?",
+    "answer": "Mexico and Türkiye.",
+    "evidence_hint": "Visual analysis of the chart; their lines are almost overlapping at the bottom."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which country has the highest emissions at the 1st decile?",
+    "answer": "Germany.",
+    "evidence_hint": "Visual analysis of the chart at decile 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which country has the highest emissions at the 10th decile?",
+    "answer": "France.",
+    "evidence_hint": "Visual analysis of the chart at decile 10."
+  },
+  {
+    "level": "L3",
+    "question": "What does the crossing of the France and Germany curves between the 6th and 7th deciles indicate?",
+    "answer": "It indicates that while lower-emitting German households emit more than their French counterparts, the highest-emitting French households emit more than the highest-emitting German households.",
+    "evidence_hint": "Interpretation of the intersecting lines in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the spending inequality factor for the top and bottom 10% in Poland?",
+    "answer": "A factor of 3.",
+    "evidence_hint": "Extraction from the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the spending inequality factor for the top and bottom 10% in France?",
+    "answer": "A factor of 3.",
+    "evidence_hint": "Extraction from the bottom text paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If the top 10% in the five countries spent 4.5 times as much as the poorest 10%, what is the percentage increase in spending?",
+    "answer": "A factor of 4.5 times as much represents a 350% increase in spending compared to the poorest 10%.",
+    "evidence_hint": "Mathematical conversion of \"4.5 times as much\" to a percentage increase."
+  },
+  {
+    "level": "L3",
+    "question": "Does Figure 5.6 provide data on the top 1% of emitters?",
+    "answer": "No, the x-axis is divided into deciles, meaning the highest granularity provided at the top end is the 10th decile (the top 10%).",
+    "evidence_hint": "Analysis of the x-axis scale (deciles 1-10) in the chart."
+  }
+]

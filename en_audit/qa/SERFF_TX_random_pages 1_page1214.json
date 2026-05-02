@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the SERFF Tracking #?",
+    "answer": "RENA-132504873",
+    "evidence_hint": "Header field 'SERFF Tracking #'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the State Tracking #?",
+    "answer": "RENA-132504873",
+    "evidence_hint": "Header field 'State Tracking #'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Company Tracking #?",
+    "answer": "2021 REN/REN NON-EHB INVD RATES - DENTAL",
+    "evidence_hint": "Header field 'Company Tracking #'"
+  },
+  {
+    "level": "L1",
+    "question": "What state is listed for this filing?",
+    "answer": "Texas",
+    "evidence_hint": "Header field 'State'"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the Filing Company?",
+    "answer": "Renaissance Life & Health Insurance Company of America",
+    "evidence_hint": "Header field 'Filing Company'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the TOI/Sub-TOI?",
+    "answer": "H10I Individual Health - Dental/H10I.000 Health - Dental",
+    "evidence_hint": "Header field 'TOI/Sub-TOI'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Product Name?",
+    "answer": "2021 Ren/Ren Non-EHB Invd Rates - Dental",
+    "evidence_hint": "Header field 'Product Name'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Project Name/Number?",
+    "answer": "2021 Ren/Ren Non-EHB Invd Rates - Dental/2021 Ren/Ren Non-EHB Invd Rates - Dental",
+    "evidence_hint": "Header field 'Project Name/Number'"
+  },
+  {
+    "level": "L1",
+    "question": "Is a fee required according to the State Fees section?",
+    "answer": "Yes",
+    "evidence_hint": "'Fee Required?' field under State Fees"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Fee Amount listed under State Fees?",
+    "answer": "$50.00",
+    "evidence_hint": "'Fee Amount' field under State Fees"
+  },
+  {
+    "level": "L1",
+    "question": "Is the fee retaliatory?",
+    "answer": "No",
+    "evidence_hint": "'Retaliatory?' field under State Fees"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Fee Explanation?",
+    "answer": "Rate Filing = $50.00",
+    "evidence_hint": "'Fee Explanation' field under State Fees"
+  },
+  {
+    "level": "L1",
+    "question": "Is the fee assessed 'Per Company'?",
+    "answer": "No",
+    "evidence_hint": "'Per Company' field under State Fees"
+  },
+  {
+    "level": "L1",
+    "question": "What is the EFT Total?",
+    "answer": "$50.00",
+    "evidence_hint": "'EFT Total' field below the table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Transaction # listed in the fee table?",
+    "answer": "183330408",
+    "evidence_hint": "Table column 'Transaction #'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Date Processed in the fee table?",
+    "answer": "08/27/2020 10:24 AM",
+    "evidence_hint": "Table column 'Date Processed'"
+  },
+  {
+    "level": "L1",
+    "question": "Does the filing contain PII?",
+    "answer": "No",
+    "evidence_hint": "State Specific section, question 1"
+  },
+  {
+    "level": "L1",
+    "question": "If submitting a life insurance policy, will the policy be illustrated?",
+    "answer": "N/A",
+    "evidence_hint": "State Specific section, question 2"
+  },
+  {
+    "level": "L1",
+    "question": "On what date was the PDF Pipeline generated?",
+    "answer": "02/23/2026",
+    "evidence_hint": "Footer text 'Generated 02/23/2026'"
+  },
+  {
+    "level": "L1",
+    "question": "At what time was the PDF Pipeline generated?",
+    "answer": "07:00 PM",
+    "evidence_hint": "Footer text '07:00 PM'"
+  },
+  {
+    "level": "L2",
+    "question": "Which company paid the $50.00 fee on 08/27/2020?",
+    "answer": "Renaissance Life & Health Insurance Company of America",
+    "evidence_hint": "Match Amount '$50.00' and Date Processed '08/27/2020' to Company column in table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the transaction number for the fee processed for Renaissance Life & Health Insurance Company of America?",
+    "answer": "183330408",
+    "evidence_hint": "Match Company name in table to Transaction # column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the product name associated with SERFF Tracking # RENA-132504873?",
+    "answer": "2021 Ren/Ren Non-EHB Invd Rates - Dental",
+    "evidence_hint": "Match SERFF Tracking # in header to Product Name in header"
+  },
+  {
+    "level": "L2",
+    "question": "Does the filing for Texas require a fee?",
+    "answer": "Yes",
+    "evidence_hint": "Match State 'Texas' to 'Fee Required?' under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "What is the fee explanation for the filing in Texas?",
+    "answer": "Rate Filing = $50.00",
+    "evidence_hint": "Match State 'Texas' to 'Fee Explanation' under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "What is the TOI/Sub-TOI for the product named '2021 Ren/Ren Non-EHB Invd Rates - Dental'?",
+    "answer": "H10I Individual Health - Dental/H10I.000 Health - Dental",
+    "evidence_hint": "Match Product Name to TOI/Sub-TOI in header"
+  },
+  {
+    "level": "L2",
+    "question": "Is the fee retaliatory for the filing submitted by Renaissance Life & Health Insurance Company of America?",
+    "answer": "No",
+    "evidence_hint": "Match Filing Company to 'Retaliatory?' under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Company Tracking # for the State Tracking # RENA-132504873?",
+    "answer": "2021 REN/REN NON-EHB INVD RATES - DENTAL",
+    "evidence_hint": "Match State Tracking # to Company Tracking # in header"
+  },
+  {
+    "level": "L2",
+    "question": "What date and time was the fee processed for transaction # 183330408?",
+    "answer": "08/27/2020 10:24 AM",
+    "evidence_hint": "Match Transaction # in table to Date Processed column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the EFT Total for the transaction processed on 08/27/2020?",
+    "answer": "$50.00",
+    "evidence_hint": "Match Date Processed in table to EFT Total below table"
+  },
+  {
+    "level": "L2",
+    "question": "Does the filing submitted by Renaissance Life & Health Insurance Company of America contain PII?",
+    "answer": "No",
+    "evidence_hint": "Match Filing Company to State Specific question 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Project Name/Number for the filing in Texas?",
+    "answer": "2021 Ren/Ren Non-EHB Invd Rates - Dental/2021 Ren/Ren Non-EHB Invd Rates - Dental",
+    "evidence_hint": "Match State 'Texas' to Project Name/Number in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the State Tracking # for the filing generated on 02/23/2026?",
+    "answer": "RENA-132504873",
+    "evidence_hint": "Match generation date in footer to State Tracking # in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the fee amount for the 'Rate Filing' explanation?",
+    "answer": "$50.00",
+    "evidence_hint": "Match 'Fee Explanation' to 'Fee Amount' under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "Is the fee required per company for the filing in Texas?",
+    "answer": "No",
+    "evidence_hint": "Match State 'Texas' to 'Per Company' under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "What is the transaction number associated with the EFT Total of $50.00?",
+    "answer": "183330408",
+    "evidence_hint": "Match EFT Total to Transaction # in the table above it"
+  },
+  {
+    "level": "L2",
+    "question": "What is the answer to the life insurance policy illustration question for the filing in Texas?",
+    "answer": "N/A",
+    "evidence_hint": "Match State 'Texas' to State Specific question 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the TOI/Sub-TOI for the filing with Company Tracking # 2021 REN/REN NON-EHB INVD RATES - DENTAL?",
+    "answer": "H10I Individual Health - Dental/H10I.000 Health - Dental",
+    "evidence_hint": "Match Company Tracking # to TOI/Sub-TOI in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the filing company for the SERFF Tracking # RENA-132504873?",
+    "answer": "Renaissance Life & Health Insurance Company of America",
+    "evidence_hint": "Match SERFF Tracking # to Filing Company in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the product name for the project named '2021 Ren/Ren Non-EHB Invd Rates - Dental/2021 Ren/Ren Non-EHB Invd Rates - Dental'?",
+    "answer": "2021 Ren/Ren Non-EHB Invd Rates - Dental",
+    "evidence_hint": "Match Project Name/Number to Product Name in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the fee amount listed under State Fees for the filing that does not contain PII?",
+    "answer": "$50.00",
+    "evidence_hint": "Match State Specific question 1 answer 'No' to Fee Amount under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date processed for the company Renaissance Life & Health Insurance Company of America?",
+    "answer": "08/27/2020 10:24 AM",
+    "evidence_hint": "Match Company in table to Date Processed column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the transaction number for the filing company Renaissance Life & Health Insurance Company of America?",
+    "answer": "183330408",
+    "evidence_hint": "Match Filing Company in header to Transaction # in table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the EFT Total for the filing company Renaissance Life & Health Insurance Company of America?",
+    "answer": "$50.00",
+    "evidence_hint": "Match Filing Company to EFT Total below table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the fee explanation for the fee amount of $50.00?",
+    "answer": "Rate Filing = $50.00",
+    "evidence_hint": "Match Fee Amount to Fee Explanation under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "Is the fee retaliatory for the fee amount of $50.00?",
+    "answer": "No",
+    "evidence_hint": "Match Fee Amount to Retaliatory under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "Is the fee required for the product named '2021 Ren/Ren Non-EHB Invd Rates - Dental'?",
+    "answer": "Yes",
+    "evidence_hint": "Match Product Name to Fee Required under State Fees"
+  },
+  {
+    "level": "L2",
+    "question": "What is the State Tracking # for the SERFF Tracking # RENA-132504873?",
+    "answer": "RENA-132504873",
+    "evidence_hint": "Match SERFF Tracking # to State Tracking # in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Company Tracking # for the SERFF Tracking # RENA-132504873?",
+    "answer": "2021 REN/REN NON-EHB INVD RATES - DENTAL",
+    "evidence_hint": "Match SERFF Tracking # to Company Tracking # in header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PDF Pipeline generation date for the SERFF Tracking # RENA-132504873?",
+    "answer": "02/23/2026",
+    "evidence_hint": "Match SERFF Tracking # in header to generation date in footer"
+  },
+  {
+    "level": "L3",
+    "question": "Are the SERFF Tracking # and State Tracking # identical?",
+    "answer": "Yes, both are RENA-132504873.",
+    "evidence_hint": "Compare SERFF Tracking # and State Tracking # values"
+  },
+  {
+    "level": "L3",
+    "question": "Does the Fee Amount under State Fees match the Amount in the Company table?",
+    "answer": "Yes, both are $50.00.",
+    "evidence_hint": "Compare 'Fee Amount' and table 'Amount'"
+  },
+  {
+    "level": "L3",
+    "question": "Does the EFT Total match the Fee Amount under State Fees?",
+    "answer": "Yes, both are $50.00.",
+    "evidence_hint": "Compare 'EFT Total' and 'Fee Amount'"
+  },
+  {
+    "level": "L3",
+    "question": "How many companies are listed in the fee processing table?",
+    "answer": "One.",
+    "evidence_hint": "Count rows in the Company column of the table"
+  },
+  {
+    "level": "L3",
+    "question": "How many transactions are listed in the fee table?",
+    "answer": "One.",
+    "evidence_hint": "Count rows in the Transaction # column of the table"
+  },
+  {
+    "level": "L3",
+    "question": "Is the filing company name exactly the same in the header and the fee table?",
+    "answer": "Yes, both list 'Renaissance Life & Health Insurance Company of America'.",
+    "evidence_hint": "Compare 'Filing Company' in header to 'Company' in table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all fees listed in the Amount column of the table?",
+    "answer": "$50.00",
+    "evidence_hint": "Sum the values in the Amount column"
+  },
+  {
+    "level": "L3",
+    "question": "Does the Project Name/Number contain the Product Name within it?",
+    "answer": "Yes, the Project Name/Number consists of the Product Name repeated twice.",
+    "evidence_hint": "Compare 'Product Name' string to 'Project Name/Number' string"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the string '2021 Ren/Ren Non-EHB Invd Rates - Dental' appear in the Project Name/Number?",
+    "answer": "Twice.",
+    "evidence_hint": "Count occurrences of the string in 'Project Name/Number'"
+  },
+  {
+    "level": "L3",
+    "question": "Is the product categorized as Health or Life insurance based on the TOI/Sub-TOI?",
+    "answer": "Health insurance.",
+    "evidence_hint": "Analyze 'TOI/Sub-TOI' which states 'Individual Health - Dental'"
+  },
+  {
+    "level": "L3",
+    "question": "Why is the answer to the life insurance policy illustration question 'N/A'?",
+    "answer": "Because the filing is for a Health/Dental policy, not a life insurance policy.",
+    "evidence_hint": "Correlate TOI/Sub-TOI 'Health - Dental' with State Specific question 2"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document indicate any retaliatory fees are being charged?",
+    "answer": "No, the 'Retaliatory?' field is marked 'No'.",
+    "evidence_hint": "Check 'Retaliatory?' field under State Fees"
+  },
+  {
+    "level": "L3",
+    "question": "Is the fee assessed on a per-company basis according to the State Fees section?",
+    "answer": "No, 'Per Company' is marked 'No'.",
+    "evidence_hint": "Check 'Per Company' field under State Fees"
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical difference between the Fee Amount and the EFT Total?",
+    "answer": "$0.00",
+    "evidence_hint": "Subtract EFT Total ($50.00) from Fee Amount ($50.00)"
+  },
+  {
+    "level": "L3",
+    "question": "How many years difference is there between the Date Processed and the PDF Pipeline generation date?",
+    "answer": "6 years.",
+    "evidence_hint": "Subtract year 2020 (Date Processed) from year 2026 (Generated date)"
+  },
+  {
+    "level": "L3",
+    "question": "Does the filing contain any Personally Identifiable Information (PII) according to the State Specific section?",
+    "answer": "No.",
+    "evidence_hint": "Read answer to State Specific question 1"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Company Tracking # identical in formatting to the Product Name?",
+    "answer": "No, the Company Tracking # is in all caps, while the Product Name is in title case.",
+    "evidence_hint": "Compare capitalization of Company Tracking # and Product Name"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 'Yes' to 'No' answers explicitly listed in the State Fees section?",
+    "answer": "1:2 (One Yes, Two Nos).",
+    "evidence_hint": "Count 'Yes' (Fee Required) and 'No' (Retaliatory, Per Company) in State Fees"
+  },
+  {
+    "level": "L3",
+    "question": "How many numbered questions are listed under the 'State Specific' section?",
+    "answer": "Two.",
+    "evidence_hint": "Count the numbered items under State Specific"
+  },
+  {
+    "level": "L3",
+    "question": "Does the fee explanation account for the entire fee amount?",
+    "answer": "Yes, the explanation 'Rate Filing = $50.00' matches the full $50.00 Fee Amount.",
+    "evidence_hint": "Compare value in Fee Explanation to Fee Amount"
+  },
+  {
+    "level": "L3",
+    "question": "Is the transaction number purely numeric or alphanumeric?",
+    "answer": "Purely numeric (183330408).",
+    "evidence_hint": "Analyze characters in Transaction #"
+  },
+  {
+    "level": "L3",
+    "question": "What time of day was the transaction processed, morning or afternoon?",
+    "answer": "Morning (10:24 AM).",
+    "evidence_hint": "Analyze AM/PM in Date Processed"
+  },
+  {
+    "level": "L3",
+    "question": "What time of day was the PDF generated, morning or afternoon/evening?",
+    "answer": "Afternoon/evening (07:00 PM).",
+    "evidence_hint": "Analyze AM/PM in footer generation time"
+  },
+  {
+    "level": "L3",
+    "question": "How many items are listed under the 'State Specific' heading?",
+    "answer": "Two items.",
+    "evidence_hint": "Count numbered list under State Specific"
+  },
+  {
+    "level": "L3",
+    "question": "Does the TOI/Sub-TOI indicate this is a group or individual health plan?",
+    "answer": "Individual health plan.",
+    "evidence_hint": "Read 'Individual Health' in TOI/Sub-TOI"
+  },
+  {
+    "level": "L3",
+    "question": "Is the state listed in the header the same state implied by the 'State Specific' section?",
+    "answer": "Yes, Texas.",
+    "evidence_hint": "Correlate 'State: Texas' with 'State Specific' heading"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the fee processing table?",
+    "answer": "Four columns.",
+    "evidence_hint": "Count headers: Company, Amount, Date Processed, Transaction #"
+  },
+  {
+    "level": "L3",
+    "question": "What is the column header for the column containing '183330408'?",
+    "answer": "Transaction #",
+    "evidence_hint": "Look up column header for the given value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the column header for the column containing '08/27/2020 10:24 AM'?",
+    "answer": "Date Processed",
+    "evidence_hint": "Look up column header for the given value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the column header for the column containing '$50.00' in the table?",
+    "answer": "Amount",
+    "evidence_hint": "Look up column header for the given value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the column header for the column containing 'Renaissance Life & Health Insurance Company of America' in the table?",
+    "answer": "Company",
+    "evidence_hint": "Look up column header for the given value"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document contain a physical signature?",
+    "answer": "No.",
+    "evidence_hint": "Scan document for signature blocks or cursive text"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any other companies listed in the fee table besides Renaissance Life & Health Insurance Company of America?",
+    "answer": "No.",
+    "evidence_hint": "Check table rows for other company names"
+  },
+  {
+    "level": "L3",
+    "question": "Is the fee required for this filing greater than $100?",
+    "answer": "No, it is $50.00.",
+    "evidence_hint": "Compare Fee Amount to $100"
+  },
+  {
+    "level": "L3",
+    "question": "Is the EFT Total less than $100?",
+    "answer": "Yes, it is $50.00.",
+    "evidence_hint": "Compare EFT Total to $100"
+  },
+  {
+    "level": "L3",
+    "question": "Does the Project Name/Number consist of the Product Name repeated twice separated by a slash?",
+    "answer": "Yes.",
+    "evidence_hint": "Analyze structure of Project Name/Number relative to Product Name"
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark separates the TOI and Sub-TOI in the header?",
+    "answer": "A forward slash (/).",
+    "evidence_hint": "Observe the separator in 'H10I Individual Health - Dental/H10I.000 Health - Dental'"
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark separates the two parts of the Project Name/Number?",
+    "answer": "A forward slash (/).",
+    "evidence_hint": "Observe the separator in the Project Name/Number string"
+  },
+  {
+    "level": "L3",
+    "question": "How many tracking numbers are explicitly labeled as 'Tracking #' in the header?",
+    "answer": "Three (SERFF, State, and Company).",
+    "evidence_hint": "Count occurrences of 'Tracking #' in the header labels"
+  },
+  {
+    "level": "L3",
+    "question": "Does the filing company name include an ampersand?",
+    "answer": "Yes ('&').",
+    "evidence_hint": "Check 'Renaissance Life & Health...' for ampersand"
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'Dental' present in the TOI/Sub-TOI, Product Name, and Project Name/Number?",
+    "answer": "Yes, it appears in all three.",
+    "evidence_hint": "Cross-reference the word 'Dental' across the three header fields"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of 'No' answers provided in the State Specific section?",
+    "answer": "One.",
+    "evidence_hint": "Count 'No' answers in State Specific (Q1 is No, Q2 is N/A)"
+  },
+  {
+    "level": "L3",
+    "question": "Does the PDF Pipeline footer include the SERFF Tracking #?",
+    "answer": "Yes.",
+    "evidence_hint": "Check footer text for 'SERFF Tracking Number RENA-132504873'"
+  },
+  {
+    "level": "L3",
+    "question": "Is the SERFF Tracking # in the footer identical to the SERFF Tracking # in the header?",
+    "answer": "Yes, both are RENA-132504873.",
+    "evidence_hint": "Compare footer tracking number to header tracking number"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the exact dollar amount '$50.00' appear on the page?",
+    "answer": "Four times.",
+    "evidence_hint": "Count occurrences: Fee Amount, Fee Explanation, Table Amount, EFT Total"
+  },
+  {
+    "level": "L3",
+    "question": "Does the State Specific section apply to life insurance policies based on question 2?",
+    "answer": "Yes, question 2 specifically asks about submitting a life insurance policy.",
+    "evidence_hint": "Read the premise of State Specific question 2"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Date Processed in the table before or after the PDF Pipeline generation date?",
+    "answer": "Before (2020 vs 2026).",
+    "evidence_hint": "Compare Date Processed (08/27/2020) to Generated date (02/23/2026)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the 'Fee Amount' and 'EFT Total'?",
+    "answer": "They represent the same charge; one is the required fee and the other is the total electronic funds transfer.",
+    "evidence_hint": "Analyze the context of Fee Amount and EFT Total"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document indicate that multiple companies are sharing this fee?",
+    "answer": "No, 'Per Company' is No, and only one company is listed.",
+    "evidence_hint": "Combine 'Per Company' status and table row count"
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'Texas' located in the header or the footer of the document?",
+    "answer": "The header.",
+    "evidence_hint": "Locate 'Texas' on the page"
+  }
+]

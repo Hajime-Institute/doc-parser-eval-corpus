@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the population of Vietnam according to the document?",
+    "answer": "101,598,527",
+    "evidence_hint": "Header text below the country name"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average monthly income in PPP for Vietnam?",
+    "answer": "€761",
+    "evidence_hint": "Header text next to the flag icon"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average income per capita in euros (PPP) mentioned in the text?",
+    "answer": "9,100 euros",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average wealth in euros (PPP) mentioned in the text?",
+    "answer": "38,700 euros",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of total income do the top 10% of earners receive according to the text?",
+    "answer": "43%",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of total wealth does the top 1% hold according to the text?",
+    "answer": "25%",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average income (PPP €) for the Full pop. in Table 1?",
+    "answer": "9,126",
+    "evidence_hint": "Table 1, Full pop. row, Avg. Income column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average wealth (PPP €) for the Bottom 50% in Table 1?",
+    "answer": "1,778",
+    "evidence_hint": "Table 1, Bottom 50% row, Avg. Wealth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of total wealth for the Middle 40% in Table 1?",
+    "answer": "36.3%",
+    "evidence_hint": "Table 1, Middle 40% row, Share of total wealth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average income (PPP €) for the Top 1% in Table 1?",
+    "answer": "141,660",
+    "evidence_hint": "Table 1, Top 1% row, Avg. Income column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Top 10% to Bot. 50% Income gap in 2014?",
+    "answer": "26.7",
+    "evidence_hint": "Table 1, Income gap row, 2014 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Female labor share in 2024?",
+    "answer": "38.8%",
+    "evidence_hint": "Table 1, Female labor share row, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the transparency index for the country?",
+    "answer": "5/20",
+    "evidence_hint": "Interpretation text below Table 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 1?",
+    "answer": "Top 10% and bottom 50% income shares in Vietnam, 1980-2024",
+    "evidence_hint": "Figure 1 title text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source and series URL provided in the document?",
+    "answer": "wir2026.wid.world/methodology",
+    "evidence_hint": "Sources and series text below Table 1 and Figure 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "198",
+    "evidence_hint": "Bottom left corner of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of total income for the Bottom 50% in Table 1?",
+    "answer": "15.8%",
+    "evidence_hint": "Table 1, Bottom 50% row, Share of total income column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the average wealth (PPP €) for the Top 10% in Table 1?",
+    "answer": "228,062",
+    "evidence_hint": "Table 1, Top 10% row, Avg. Wealth column"
+  },
+  {
+    "level": "L1",
+    "question": "What does the red line in Figure 1 represent?",
+    "answer": "Top 10%",
+    "evidence_hint": "Figure 1 chart legend/labels"
+  },
+  {
+    "level": "L1",
+    "question": "What does the green line in Figure 1 represent?",
+    "answer": "Bottom 50%",
+    "evidence_hint": "Figure 1 chart legend/labels"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text and Table 1, what is the difference between the Top 10% income share in the text vs the table?",
+    "answer": "The text states 43%, while Table 1 shows 43.2%.",
+    "evidence_hint": "Text under 'Inequality in Vietnam' and Table 1 Top 10% row"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the share of total income and share of total wealth for the Top 10% from Table 1.",
+    "answer": "The income share is 43.2%, while the wealth share is 59.0%.",
+    "evidence_hint": "Table 1, Top 10% row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the Female labor share between 2014 and 2024?",
+    "answer": "It decreased from 39.6% to 38.8%.",
+    "evidence_hint": "Table 1, Female labor share row"
+  },
+  {
+    "level": "L2",
+    "question": "Which group has a higher average wealth in Table 1: the Middle 40% or the Full pop.?",
+    "answer": "The Full pop. has a higher average wealth at 38,655 PPP € compared to the Middle 40% at 35,079 PPP €.",
+    "evidence_hint": "Table 1, Full pop. and Middle 40% rows"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, how did the income gap between the top 10% and bottom 50% change from 2014 to 2024?",
+    "answer": "It increased slightly from 26.7 to 27.2.",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what are the average income and average wealth for the Top 1%?",
+    "answer": "The average income is 141,660 PPP € and the average wealth is 954,768 PPP €.",
+    "evidence_hint": "Table 1, Top 1% row"
+  },
+  {
+    "level": "L2",
+    "question": "Based on the interpretation of Figure 1, how is income measured?",
+    "answer": "Income is measured after the operation of pensions and unemployment insurance systems and before income tax.",
+    "evidence_hint": "Interpretation text below Figure 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of total income for the Middle 40% and how does it compare to their share of total wealth?",
+    "answer": "Their income share is 41.1%, which is higher than their wealth share of 36.3%.",
+    "evidence_hint": "Table 1, Middle 40% row"
+  },
+  {
+    "level": "L2",
+    "question": "Does the text state that wealth or income is more concentrated?",
+    "answer": "Wealth is more concentrated.",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the average income (PPP €) for the Bottom 50% and the Top 10% in Table 1?",
+    "answer": "1,448 for the Bottom 50% and 39,382 for the Top 10%.",
+    "evidence_hint": "Table 1, Bottom 50% and Top 10% rows"
+  },
+  {
+    "level": "L2",
+    "question": "According to Figure 1's interpretation, what is the Top 10% income share in 2024?",
+    "answer": "43%.",
+    "evidence_hint": "Interpretation text below Figure 1"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two years compared for the Top 10% to Bot. 50% Income gap in Table 1?",
+    "answer": "2014 and 2024.",
+    "evidence_hint": "Table 1, Year row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the average wealth (PPP €) of the Full pop. compared to the Top 10% in Table 1?",
+    "answer": "The Full pop. average wealth is 38,655, while the Top 10% is 228,062.",
+    "evidence_hint": "Table 1, Full pop. and Top 10% rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which population group in Table 1 has a share of total wealth of exactly 4.6%?",
+    "answer": "The Bottom 50%.",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, which group has an average income of 141,660 PPP € and what is their share of total wealth?",
+    "answer": "The Top 1%, and their share of total wealth is 24.7%.",
+    "evidence_hint": "Table 1, Top 1% row"
+  },
+  {
+    "level": "L2",
+    "question": "Based on the header and text, what are the two different average income figures provided?",
+    "answer": "€761 avg. monthly income (PPP) and 9,100 euros (PPP) average income per capita.",
+    "evidence_hint": "Header text and text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L2",
+    "question": "Which group in Table 1 has an average income closest to the Full pop. average income?",
+    "answer": "The Middle 40%, at 9,368 PPP € compared to the Full pop. at 9,126 PPP €.",
+    "evidence_hint": "Table 1, Avg. Income column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, how does the share of total income for the Bottom 50% compare to their share of total wealth?",
+    "answer": "Their income share is 15.8%, while their wealth share is much lower at 4.6%.",
+    "evidence_hint": "Table 1, Bottom 50% row"
+  },
+  {
+    "level": "L2",
+    "question": "Which group holds 59.0% of total wealth and what is their average income?",
+    "answer": "The Top 10%, with an average income of 39,382 PPP €.",
+    "evidence_hint": "Table 1, Top 10% row"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the sum of the share of total income for the Bottom 50%, Middle 40%, and Top 10%?",
+    "answer": "100.1% (15.8% + 41.1% + 43.2%).",
+    "evidence_hint": "Table 1, Share of total income column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the sum of the share of total wealth for the Bottom 50%, Middle 40%, and Top 10%?",
+    "answer": "99.9% (4.6% + 36.3% + 59.0%).",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L2",
+    "question": "How does the average wealth of the Middle 40% compare to the Full pop. average wealth in Table 1?",
+    "answer": "The Middle 40% average wealth is 35,079 PPP €, which is lower than the Full pop. average of 38,655 PPP €.",
+    "evidence_hint": "Table 1, Middle 40% and Full pop. rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which group has the lowest average income and lowest average wealth in Table 1?",
+    "answer": "The Bottom 50%.",
+    "evidence_hint": "Table 1, Avg. Income and Avg. Wealth columns"
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 1, did the Female labor share increase or decrease between 2014 and 2024?",
+    "answer": "It decreased from 39.6% to 38.8%.",
+    "evidence_hint": "Table 1, Female labor share row"
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 1, did the Top 10% to Bot. 50% Income gap increase or decrease between 2014 and 2024?",
+    "answer": "It increased from 26.7 to 27.2.",
+    "evidence_hint": "Table 1, Income gap row"
+  },
+  {
+    "level": "L2",
+    "question": "Which group in Table 1 has a share of total income of 41.1% and what is their average wealth?",
+    "answer": "The Middle 40%, with an average wealth of 35,079 PPP €.",
+    "evidence_hint": "Table 1, Middle 40% row"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what is the average income per capita and how does it compare to the average wealth?",
+    "answer": "Average income per capita is 9,100 euros (PPP), and average wealth stands at 38,700 euros (PPP).",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, which line represents the higher income share throughout the period shown?",
+    "answer": "The red line representing the Top 10%.",
+    "evidence_hint": "Figure 1 chart lines and labels"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, does the Bottom 50% income share ever exceed 30%?",
+    "answer": "No, it remains below 20% throughout the period.",
+    "evidence_hint": "Figure 1 green line position relative to y-axis"
+  },
+  {
+    "level": "L2",
+    "question": "Based on the text, what is the relationship between the Top 10% income share and the Bottom 50% income share?",
+    "answer": "The Top 10% receive 43% of total income, while the Bottom 50% account for 16%, showing a significant disparity.",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the average income of the Top 10% to the Bottom 50% using data from Table 1.",
+    "answer": "Approximately 27.2 (39,382 / 1,448).",
+    "evidence_hint": "Table 1, Avg. Income column"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the average wealth of the Top 10% to the Bottom 50% using data from Table 1.",
+    "answer": "Approximately 128.3 (228,062 / 1,778).",
+    "evidence_hint": "Table 1, Avg. Wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the average income of the Top 1% compared to the Full pop. average income in Table 1?",
+    "answer": "Approximately 15.5 times larger (141,660 / 9,126).",
+    "evidence_hint": "Table 1, Avg. Income column"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the average wealth of the Top 1% compared to the Full pop. average wealth in Table 1?",
+    "answer": "Approximately 24.7 times larger (954,768 / 38,655).",
+    "evidence_hint": "Table 1, Avg. Wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of wealth held by the bottom 90% of the population, based on Table 1?",
+    "answer": "41.0% (100% - 59.0% held by the Top 10%).",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of income received by the bottom 90% of the population, based on Table 1?",
+    "answer": "56.8% (100% - 43.2% received by the Top 10%).",
+    "evidence_hint": "Table 1, Share of total income column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the share of total income between the Top 10% and the Middle 40%?",
+    "answer": "2.1 percentage points (43.2% - 41.1%).",
+    "evidence_hint": "Table 1, Share of total income column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the share of total wealth between the Top 10% and the Middle 40%?",
+    "answer": "22.7 percentage points (59.0% - 36.3%).",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 1, if the Full pop. average income is 9,126 PPP €, what is the approximate total income of the population?",
+    "answer": "Approximately 927 billion PPP € (9,126 * 101,598,527).",
+    "evidence_hint": "Header population and Table 1 Full pop. Avg. Income"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 1, if the Full pop. average wealth is 38,655 PPP €, what is the approximate total wealth of the population?",
+    "answer": "Approximately 3.93 trillion PPP € (38,655 * 101,598,527).",
+    "evidence_hint": "Header population and Table 1 Full pop. Avg. Wealth"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the population groups (Bottom 50%, Middle 40%, Top 10%) from highest to lowest share of total income in Table 1.",
+    "answer": "Top 10% (43.2%), Middle 40% (41.1%), Bottom 50% (15.8%).",
+    "evidence_hint": "Table 1, Share of total income column"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the population groups (Bottom 50%, Middle 40%, Top 10%) from highest to lowest share of total wealth in Table 1.",
+    "answer": "Top 10% (59.0%), Middle 40% (36.3%), Bottom 50% (4.6%).",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the Top 10% to Bot. 50% Income gap from 2014 to 2024?",
+    "answer": "Approximately 1.87% ((27.2 - 26.7) / 26.7).",
+    "evidence_hint": "Table 1, Income gap row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage decrease in the Female labor share from 2014 to 2024?",
+    "answer": "Approximately 2.02% ((39.6 - 38.8) / 39.6).",
+    "evidence_hint": "Table 1, Female labor share row"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, the Top 1% is a subset of the Top 10%. What share of the Top 10%'s total income does the Top 1% hold?",
+    "answer": "Approximately 35.9% (15.5% / 43.2%).",
+    "evidence_hint": "Table 1, Share of total income column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, the Top 1% is a subset of the Top 10%. What share of the Top 10%'s total wealth does the Top 1% hold?",
+    "answer": "Approximately 41.9% (24.7% / 59.0%).",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the average income of the Top 1% and the Top 10% in Table 1?",
+    "answer": "102,278 PPP € (141,660 - 39,382).",
+    "evidence_hint": "Table 1, Avg. Income column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the average wealth of the Top 1% and the Top 10% in Table 1?",
+    "answer": "726,706 PPP € (954,768 - 228,062).",
+    "evidence_hint": "Table 1, Avg. Wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "How does the average income of the Middle 40% compare to the Full pop. average income in Table 1?",
+    "answer": "It is slightly higher: 9,368 PPP € compared to 9,126 PPP €.",
+    "evidence_hint": "Table 1, Avg. Income column"
+  },
+  {
+    "level": "L3",
+    "question": "How does the average wealth of the Middle 40% compare to the Full pop. average wealth in Table 1?",
+    "answer": "It is slightly lower: 35,079 PPP € compared to 38,655 PPP €.",
+    "evidence_hint": "Table 1, Avg. Wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of the Top 10% wealth share to the Top 1% wealth share?",
+    "answer": "2.36 (59% / 25%).",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of the Top 10% income share to the Bottom 50% income share?",
+    "answer": "2.6875 (43% / 16%).",
+    "evidence_hint": "Text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1, approximately what was the highest income share reached by the Top 10% between 1980 and 2024?",
+    "answer": "Around 50%.",
+    "evidence_hint": "Figure 1 red line peak"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1, approximately what was the lowest income share reached by the Top 10% between 1980 and 2024?",
+    "answer": "Around 40%.",
+    "evidence_hint": "Figure 1 red line trough"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1, does the gap between the Top 10% and Bottom 50% income shares ever close completely?",
+    "answer": "No, there is always a significant gap of at least 20 percentage points.",
+    "evidence_hint": "Figure 1 distance between red and green lines"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average annual change in the Top 10% to Bot. 50% Income gap between 2014 and 2024.",
+    "answer": "0.05 per year ((27.2 - 26.7) / 10).",
+    "evidence_hint": "Table 1, Income gap row"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average annual change in the Female labor share between 2014 and 2024.",
+    "answer": "-0.08 percentage points per year ((38.8% - 39.6%) / 10).",
+    "evidence_hint": "Table 1, Female labor share row"
+  },
+  {
+    "level": "L3",
+    "question": "If the average monthly income is €761, what is the annualized average income based on this figure?",
+    "answer": "€9,132 (€761 * 12).",
+    "evidence_hint": "Header text"
+  },
+  {
+    "level": "L3",
+    "question": "How does the annualized average monthly income (€9,132) compare to the average income per capita mentioned in the text (9,100 euros)?",
+    "answer": "They are very close, with a difference of 32 euros.",
+    "evidence_hint": "Header text and text under 'Inequality in Vietnam'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of average wealth to average income for the Full pop. in Table 1?",
+    "answer": "Approximately 4.24 (38,655 / 9,126).",
+    "evidence_hint": "Table 1, Full pop. row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of average wealth to average income for the Bottom 50% in Table 1?",
+    "answer": "Approximately 1.23 (1,778 / 1,448).",
+    "evidence_hint": "Table 1, Bottom 50% row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of average wealth to average income for the Middle 40% in Table 1?",
+    "answer": "Approximately 3.74 (35,079 / 9,368).",
+    "evidence_hint": "Table 1, Middle 40% row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of average wealth to average income for the Top 10% in Table 1?",
+    "answer": "Approximately 5.79 (228,062 / 39,382).",
+    "evidence_hint": "Table 1, Top 10% row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of average wealth to average income for the Top 1% in Table 1?",
+    "answer": "Approximately 6.74 (954,768 / 141,660).",
+    "evidence_hint": "Table 1, Top 1% row"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the wealth-to-income ratios calculated, which group has the highest wealth relative to their income?",
+    "answer": "The Top 1%, with a ratio of approximately 6.74.",
+    "evidence_hint": "Table 1, Avg. Wealth and Avg. Income columns"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the wealth-to-income ratios calculated, which group has the lowest wealth relative to their income?",
+    "answer": "The Bottom 50%, with a ratio of approximately 1.23.",
+    "evidence_hint": "Table 1, Avg. Wealth and Avg. Income columns"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, the share of total income for the Bottom 50% is 15.8%. If income were distributed perfectly equally, what would their share be?",
+    "answer": "50%.",
+    "evidence_hint": "Table 1, Bottom 50% row"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, the share of total wealth for the Top 10% is 59.0%. If wealth were distributed perfectly equally, what would their share be?",
+    "answer": "10%.",
+    "evidence_hint": "Table 1, Top 10% row"
+  },
+  {
+    "level": "L3",
+    "question": "How much less is the Bottom 50%'s share of total income compared to a perfectly equal distribution?",
+    "answer": "34.2 percentage points (50% - 15.8%).",
+    "evidence_hint": "Table 1, Bottom 50% row"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Top 10%'s share of total wealth compared to a perfectly equal distribution?",
+    "answer": "49.0 percentage points (59.0% - 10%).",
+    "evidence_hint": "Table 1, Top 10% row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Top 10% share of total wealth and their share of total income in Table 1?",
+    "answer": "15.8 percentage points (59.0% - 43.2%).",
+    "evidence_hint": "Table 1, Top 10% row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Bottom 50% share of total income and their share of total wealth in Table 1?",
+    "answer": "11.2 percentage points (15.8% - 4.6%).",
+    "evidence_hint": "Table 1, Bottom 50% row"
+  },
+  {
+    "level": "L3",
+    "question": "If the Top 1% holds 24.7% of total wealth, what percentage of total wealth is held by the next 9% (the rest of the Top 10%)?",
+    "answer": "34.3% (59.0% - 24.7%).",
+    "evidence_hint": "Table 1, Share of total wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "If the Top 1% receives 15.5% of total income, what percentage of total income is received by the next 9% (the rest of the Top 10%)?",
+    "answer": "27.7% (43.2% - 15.5%).",
+    "evidence_hint": "Table 1, Share of total income column"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the average income of the Top 1% to the Middle 40%. How many times larger is it?",
+    "answer": "Approximately 15.1 times larger (141,660 / 9,368).",
+    "evidence_hint": "Table 1, Avg. Income column"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the average wealth of the Top 1% to the Middle 40%. How many times larger is it?",
+    "answer": "Approximately 27.2 times larger (954,768 / 35,079).",
+    "evidence_hint": "Table 1, Avg. Wealth column"
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 1, did the Top 10% income share experience more volatility before or after the year 2000?",
+    "answer": "It appears more volatile before 2000, with larger peaks and troughs.",
+    "evidence_hint": "Figure 1 red line fluctuations"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1, the x-axis labels are in increments of how many years?",
+    "answer": "20 years (1900, 1920, 1940, 1960, 1980, 2000, 2020).",
+    "evidence_hint": "Figure 1 x-axis labels"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, the income gap between the top 10% and bottom 50% is 27.2 in 2024. Does this match the ratio of their average incomes in Table 1?",
+    "answer": "Yes, 39,382 divided by 1,448 is approximately 27.19, which rounds to 27.2.",
+    "evidence_hint": "Text and Table 1 Avg. Income column"
+  },
+  {
+    "level": "L3",
+    "question": "If the population is 101,598,527, how many people are in the Top 1%?",
+    "answer": "Approximately 1,015,985 people (101,598,527 * 0.01).",
+    "evidence_hint": "Header population"
+  }
+]

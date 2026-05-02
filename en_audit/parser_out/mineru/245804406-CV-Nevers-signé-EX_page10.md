@@ -1,0 +1,11 @@
+# 1.1. La géographie des quartiers prioritaires
+
+Suite au décret du 28 décembre 2023, modifiant la liste des quartiers prioritaires de la politique de la ville, ’agglomération de Nevers compte désormais 3 quartiers prioritaires, tous situés sur la commune de Nevers :
+
+• Grande Pâture – Les Montôts (QN05801M) • Le Banlay (QN05802M) • Bords de Loire – Courlis – La Baratte (QN05803M)
+
+![](images/1b9d9849e6360a2cb881e511016068f02c6ec0aa85c7927ced557595cc0f1830.jpg)
+
+<table><tr><td rowspan=1 colspan=1>Quartiers prioritaires</td><td rowspan=1 colspan=1>Nombred&#x27;habitants(FILOSOFI2019)</td><td rowspan=1 colspan=1>Revenu médian(FILOSOFI 2019)</td><td rowspan=1 colspan=1>Taux depauvreté(FILOSOFI2019)</td><td rowspan=1 colspan=1>Tauxd&#x27;emploi(recensement 2019)</td><td rowspan=1 colspan=1>Famillesmonoparentales(recensement2019)</td><td rowspan=1 colspan=1>Part des 16-25 ansnon scolarisés etsans emploi(recensement2018)</td></tr><tr><td rowspan=1 colspan=1>Grande Pâture - LesMontôts</td><td rowspan=1 colspan=1>1600</td><td rowspan=1 colspan=1>7 723 €</td><td rowspan=1 colspan=1>51,4 %</td><td rowspan=1 colspan=1>32,6 %</td><td rowspan=1 colspan=1>26,7 %</td><td rowspan=1 colspan=1>27,2 %</td></tr><tr><td rowspan=1 colspan=1>Le Banlay</td><td rowspan=1 colspan=1>1700</td><td rowspan=1 colspan=1>7 193 €</td><td rowspan=1 colspan=1>51,7 %</td><td rowspan=1 colspan=1>31,8 %</td><td rowspan=1 colspan=1>40,8 %</td><td rowspan=1 colspan=1>38,5 %</td></tr><tr><td rowspan=2 colspan=1>Bords de Loire -Courlis - La Baratte</td><td rowspan=2 colspan=1>2400</td><td rowspan=1 colspan=1>6 734 €(Bords de Loire)</td><td rowspan=1 colspan=1>50,7 %</td><td rowspan=1 colspan=1>27,2 %</td><td rowspan=1 colspan=1>41,5 %</td><td rowspan=1 colspan=1>51,5 %</td></tr><tr><td rowspan=1 colspan=1>8 275 € (Baratte-Courlis)</td><td rowspan=1 colspan=1>45,9 %</td><td rowspan=1 colspan=1>33,5 %</td><td rowspan=1 colspan=1>26,6 %</td><td rowspan=1 colspan=1>30,6 %</td></tr></table>
+
+La population des quartiers prioritaires résultant de la nouvelle géographie est de 5 700 habitants (données FILOSOFI 2019 arrondies à la centaine supérieure).

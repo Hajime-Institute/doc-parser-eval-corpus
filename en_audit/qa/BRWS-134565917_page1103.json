@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Bristol West Insurance Company.",
+    "evidence_hint": "Found in the header under 'Rate Indication Summary'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the state and product name listed?",
+    "answer": "Missouri - Select 2.0.",
+    "evidence_hint": "Found in the header below the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Date Valued as of'?",
+    "answer": "3/31/2025.",
+    "evidence_hint": "Found in the header below the state and product name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Trended Earned Premium at Current Rate Level for Bodily Injury?",
+    "answer": "7,989,906.",
+    "evidence_hint": "Found in the Bodily Injury row, under the Trended Earned Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Indicated Rate Change for Property Damage?",
+    "answer": "4.2%.",
+    "evidence_hint": "Found in the Property Damage row, under the Indicated Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Credibility for Medical Payments?",
+    "answer": "17.7%.",
+    "evidence_hint": "Found in the Medical Payments row, under the Credibility column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Credibility Complement for Uninsured Motorist (Bodily Injury)?",
+    "answer": "6.0%.",
+    "evidence_hint": "Found in the Uninsured Motorist (Bodily Injury) row, under the Credibility Complement column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Credibility Weighted Indicated Rate Change for Collision?",
+    "answer": "1.9%.",
+    "evidence_hint": "Found in the Collision row, under the Credibility Weighted Indicated Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Rate Change for Comprehensive?",
+    "answer": "2.4%.",
+    "evidence_hint": "Found in the Comprehensive row, under the Selected Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Trended Earned Premium at Current Rate Level?",
+    "answer": "26,255,895.",
+    "evidence_hint": "Found in the Total row, under the Trended Earned Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Indicated Rate Change?",
+    "answer": "-2.6%.",
+    "evidence_hint": "Found in the Total row, under the Indicated Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Credibility Weighted Indicated Rate Change?",
+    "answer": "0.0%.",
+    "evidence_hint": "Found in the Total row, under the Credibility Weighted Indicated Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Selected Rate Change?",
+    "answer": "-1.9%.",
+    "evidence_hint": "Found in the Total row, under the Selected Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Indicated Rate Change for Bodily Injury?",
+    "answer": "-16.6%.",
+    "evidence_hint": "Found in the Bodily Injury row, under the Indicated Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Rate Change for Bodily Injury?",
+    "answer": "-14.5%.",
+    "evidence_hint": "Found in the Bodily Injury row, under the Selected Rate Change column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Trended Earned Premium at Current Rate Level for Collision?",
+    "answer": "4,351,159.",
+    "evidence_hint": "Found in the Collision row, under the Trended Earned Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Credibility for Property Damage?",
+    "answer": "100.0%.",
+    "evidence_hint": "Found in the Property Damage row, under the Credibility column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Credibility Complement for Comprehensive?",
+    "answer": "1.4%.",
+    "evidence_hint": "Found in the Comprehensive row, under the Credibility Complement column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Trended Earned Premium at Current Rate Level for Medical Payments?",
+    "answer": "203,743.",
+    "evidence_hint": "Found in the Medical Payments row, under the Trended Earned Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the word at the bottom left of the page?",
+    "answer": "Proprietary.",
+    "evidence_hint": "Found at the very bottom left corner of the document."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Trended Earned Premium of 7,989,906, what is the Credibility?",
+    "answer": "54.3%.",
+    "evidence_hint": "Locate 7,989,906 (Bodily Injury) and find its Credibility."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected Rate Change for the coverage that has 100.0% Credibility?",
+    "answer": "4.2%.",
+    "evidence_hint": "Locate 100.0% Credibility (Property Damage) and find its Selected Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Credibility Complement of 3.3%?",
+    "answer": "Medical Payments.",
+    "evidence_hint": "Scan the Credibility Complement column for 3.3% and identify the coverage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Indicated Rate Change for the coverage with a Selected Rate Change of 5.1%?",
+    "answer": "5.1%.",
+    "evidence_hint": "Locate 5.1% in the Selected Rate Change column (Uninsured Motorist) and find its Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with 4,351,159 in Trended Earned Premium, what is the Credibility Weighted Indicated Rate Change?",
+    "answer": "1.9%.",
+    "evidence_hint": "Locate 4,351,159 (Collision) and find its Credibility Weighted Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Credibility for the coverage that has an Indicated Rate Change of 3.0%?",
+    "answer": "39.4%.",
+    "evidence_hint": "Locate 3.0% in the Indicated Rate Change column (Comprehensive) and find its Credibility."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Trended Earned Premium of 2,544,138 and what is its Credibility Complement?",
+    "answer": "Comprehensive, 1.4%.",
+    "evidence_hint": "Locate 2,544,138 in the Trended Earned Premium column and find the coverage name and its Credibility Complement."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected Rate Change for the coverage with an Indicated Rate Change of -2.7%?",
+    "answer": "-0.1%.",
+    "evidence_hint": "Locate -2.7% in the Indicated Rate Change column (Medical Payments) and find its Selected Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Credibility Weighted Indicated Rate Change of 5.7%, what is the Trended Earned Premium?",
+    "answer": "3,885,169.",
+    "evidence_hint": "Locate 5.7% in the Credibility Weighted Indicated Rate Change column (Uninsured Motorist) and find its Trended Earned Premium."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Indicated Rate Change for the coverage that has a Credibility of 54.3%?",
+    "answer": "-16.6%.",
+    "evidence_hint": "Locate 54.3% in the Credibility column (Bodily Injury) and find its Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Selected Rate Change of -14.5%?",
+    "answer": "Bodily Injury.",
+    "evidence_hint": "Scan the Selected Rate Change column for -14.5% and identify the coverage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Credibility Complement for the coverage with a Trended Earned Premium of 7,281,780?",
+    "answer": "2.0%.",
+    "evidence_hint": "Locate 7,281,780 (Property Damage) and find its Credibility Complement."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Credibility of 28.9%, what is the Selected Rate Change?",
+    "answer": "5.1%.",
+    "evidence_hint": "Locate 28.9% in the Credibility column (Uninsured Motorist) and find its Selected Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Trended Earned Premium for the coverage that has a Credibility Weighted Indicated Rate Change of 1.9%?",
+    "answer": "4,351,159.",
+    "evidence_hint": "Locate 1.9% in the Credibility Weighted Indicated Rate Change column (Collision) and find its Trended Earned Premium."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Credibility Complement of 1.4%?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Scan the Credibility Complement column for 1.4% and identify the coverage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Indicated Rate Change for the coverage with a Credibility Weighted Indicated Rate Change of -8.2%?",
+    "answer": "-16.6%.",
+    "evidence_hint": "Locate -8.2% in the Credibility Weighted Indicated Rate Change column (Bodily Injury) and find its Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Selected Rate Change of 4.2%, what is the Credibility?",
+    "answer": "100.0%.",
+    "evidence_hint": "Locate 4.2% in the Selected Rate Change column (Property Damage) and find its Credibility."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Credibility Weighted Indicated Rate Change for the coverage with an Indicated Rate Change of 5.1%?",
+    "answer": "5.7%.",
+    "evidence_hint": "Locate 5.1% in the Indicated Rate Change column (Uninsured Motorist) and find its Credibility Weighted Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Trended Earned Premium of 203,743?",
+    "answer": "Medical Payments.",
+    "evidence_hint": "Scan the Trended Earned Premium column for 203,743 and identify the coverage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Credibility for the coverage with a Credibility Complement of 6.0%?",
+    "answer": "28.9%.",
+    "evidence_hint": "Locate 6.0% in the Credibility Complement column (Uninsured Motorist) and find its Credibility."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Selected Rate Change of 2.4%, what is the Indicated Rate Change?",
+    "answer": "3.0%.",
+    "evidence_hint": "Locate 2.4% in the Selected Rate Change column (Comprehensive) and find its Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Trended Earned Premium for the coverage that has a Credibility of 63.8%?",
+    "answer": "4,351,159.",
+    "evidence_hint": "Locate 63.8% in the Credibility column (Collision) and find its Trended Earned Premium."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has an Indicated Rate Change of 1.5%?",
+    "answer": "Collision.",
+    "evidence_hint": "Scan the Indicated Rate Change column for 1.5% and identify the coverage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Credibility Complement for the coverage with a Credibility Weighted Indicated Rate Change of 2.3%?",
+    "answer": "3.3%.",
+    "evidence_hint": "Locate 2.3% in the Credibility Weighted Indicated Rate Change column (Medical Payments) and find its Credibility Complement."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Trended Earned Premium of 3,885,169, what is the Credibility?",
+    "answer": "28.9%.",
+    "evidence_hint": "Locate 3,885,169 (Uninsured Motorist) and find its Credibility."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected Rate Change for the coverage with a Credibility Complement of 2.6%?",
+    "answer": "1.5%.",
+    "evidence_hint": "Locate 2.6% in the Credibility Complement column (Collision) and find its Selected Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Credibility Weighted Indicated Rate Change of 4.2%?",
+    "answer": "Property Damage.",
+    "evidence_hint": "Scan the Credibility Weighted Indicated Rate Change column for 4.2% and identify the coverage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Indicated Rate Change for the coverage with a Trended Earned Premium of 2,544,138?",
+    "answer": "3.0%.",
+    "evidence_hint": "Locate 2,544,138 (Comprehensive) and find its Indicated Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Credibility of 39.4%, what is the Selected Rate Change?",
+    "answer": "2.4%.",
+    "evidence_hint": "Locate 39.4% in the Credibility column (Comprehensive) and find its Selected Rate Change."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Credibility Complement for the coverage with an Indicated Rate Change of -16.6%?",
+    "answer": "1.8%.",
+    "evidence_hint": "Locate -16.6% in the Indicated Rate Change column (Bodily Injury) and find its Credibility Complement."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Trended Earned Premium at Current Rate Level?",
+    "answer": "Bodily Injury.",
+    "evidence_hint": "Compare all values in the Trended Earned Premium column; 7,989,906 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Trended Earned Premium at Current Rate Level?",
+    "answer": "Medical Payments.",
+    "evidence_hint": "Compare all values in the Trended Earned Premium column; 203,743 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual coverages have a negative Indicated Rate Change?",
+    "answer": "Two.",
+    "evidence_hint": "Count the negative values in the Indicated Rate Change column: Bodily Injury (-16.6%) and Medical Payments (-2.7%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Indicated Rate Change?",
+    "answer": "Uninsured Motorist (Bodily Injury).",
+    "evidence_hint": "Compare all values in the Indicated Rate Change column; 5.1% is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Indicated Rate Change?",
+    "answer": "Bodily Injury.",
+    "evidence_hint": "Compare all values in the Indicated Rate Change column; -16.6% is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Trended Earned Premium between Bodily Injury and Property Damage?",
+    "answer": "708,126.",
+    "evidence_hint": "Subtract Property Damage (7,281,780) from Bodily Injury (7,989,906)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Credibility?",
+    "answer": "Property Damage.",
+    "evidence_hint": "Compare all values in the Credibility column; 100.0% is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Credibility?",
+    "answer": "Medical Payments.",
+    "evidence_hint": "Compare all values in the Credibility column; 17.7% is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages have a Credibility above 50%?",
+    "answer": "Three.",
+    "evidence_hint": "Count the coverages with Credibility > 50%: Bodily Injury (54.3%), Property Damage (100.0%), and Collision (63.8%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Credibility Complement?",
+    "answer": "Uninsured Motorist (Bodily Injury).",
+    "evidence_hint": "Compare all values in the Credibility Complement column; 6.0% is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Credibility Complement?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Compare all values in the Credibility Complement column; 1.4% is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Credibility Complement?",
+    "answer": "4.6%.",
+    "evidence_hint": "Subtract the lowest (1.4%) from the highest (6.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Credibility Weighted Indicated Rate Change?",
+    "answer": "Uninsured Motorist (Bodily Injury).",
+    "evidence_hint": "Compare all values in the Credibility Weighted Indicated Rate Change column; 5.7% is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Credibility Weighted Indicated Rate Change?",
+    "answer": "Bodily Injury.",
+    "evidence_hint": "Compare all values in the Credibility Weighted Indicated Rate Change column; -8.2% is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual coverages have a negative Credibility Weighted Indicated Rate Change?",
+    "answer": "One.",
+    "evidence_hint": "Count the negative values in the Credibility Weighted Indicated Rate Change column: Bodily Injury (-8.2%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Selected Rate Change?",
+    "answer": "Uninsured Motorist (Bodily Injury).",
+    "evidence_hint": "Compare all values in the Selected Rate Change column; 5.1% is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Selected Rate Change?",
+    "answer": "Bodily Injury.",
+    "evidence_hint": "Compare all values in the Selected Rate Change column; -14.5% is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual coverages have a negative Selected Rate Change?",
+    "answer": "Two.",
+    "evidence_hint": "Count the negative values in the Selected Rate Change column: Bodily Injury (-14.5%) and Medical Payments (-0.1%)."
+  },
+  {
+    "level": "L3",
+    "question": "For which coverages is the Indicated Rate Change exactly equal to the Selected Rate Change?",
+    "answer": "Property Damage, Uninsured Motorist (Bodily Injury), and Collision.",
+    "evidence_hint": "Compare the Indicated Rate Change and Selected Rate Change columns for each row to find exact matches."
+  },
+  {
+    "level": "L3",
+    "question": "For which coverage is the Credibility Weighted Indicated Rate Change exactly equal to the Selected Rate Change?",
+    "answer": "Property Damage.",
+    "evidence_hint": "Compare the Credibility Weighted Indicated Rate Change and Selected Rate Change columns; Property Damage has 4.2% for both."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Trended Earned Premium for Collision and Comprehensive?",
+    "answer": "6,895,297.",
+    "evidence_hint": "Add 4,351,159 (Collision) and 2,544,138 (Comprehensive)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Total Indicated Rate Change higher or lower than the Total Selected Rate Change?",
+    "answer": "Lower.",
+    "evidence_hint": "Compare Total Indicated Rate Change (-2.6%) to Total Selected Rate Change (-1.9%). -2.6% is lower."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a higher Credibility: Bodily Injury or Collision?",
+    "answer": "Collision.",
+    "evidence_hint": "Compare Bodily Injury (54.3%) and Collision (63.8%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a lower Credibility Complement: Property Damage or Comprehensive?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Compare Property Damage (2.0%) and Comprehensive (1.4%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of individual coverages listed in the table?",
+    "answer": "Six.",
+    "evidence_hint": "Count the rows under the Coverage column, excluding the Total row."
+  },
+  {
+    "level": "L3",
+    "question": "Does Medical Payments have a higher or lower Trended Earned Premium than Uninsured Motorist (Bodily Injury)?",
+    "answer": "Lower.",
+    "evidence_hint": "Compare Medical Payments (203,743) to Uninsured Motorist (3,885,169)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Selected Rate Change between Uninsured Motorist (Bodily Injury) and Collision?",
+    "answer": "3.6%.",
+    "evidence_hint": "Subtract Collision (1.5%) from Uninsured Motorist (5.1%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the second highest Trended Earned Premium?",
+    "answer": "Property Damage.",
+    "evidence_hint": "Rank the Trended Earned Premium values; 7,281,780 is the second highest after Bodily Injury."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the second lowest Trended Earned Premium?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Rank the Trended Earned Premium values; 2,544,138 is the second lowest after Medical Payments."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual coverages have an Indicated Rate Change greater than 2.0%?",
+    "answer": "Three.",
+    "evidence_hint": "Count coverages with Indicated Rate Change > 2.0%: Property Damage (4.2%), Uninsured Motorist (5.1%), and Comprehensive (3.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Credibility Complement for Bodily Injury and Property Damage?",
+    "answer": "3.8%.",
+    "evidence_hint": "Add Bodily Injury (1.8%) and Property Damage (2.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a positive Credibility Weighted Indicated Rate Change while its Indicated Rate Change is negative?",
+    "answer": "Medical Payments.",
+    "evidence_hint": "Check for a negative Indicated Rate Change (-2.7%) and a positive Credibility Weighted Indicated Rate Change (2.3%)."
+  },
+  {
+    "level": "L3",
+    "question": "For Medical Payments, is the Selected Rate Change higher or lower than the Indicated Rate Change?",
+    "answer": "Higher.",
+    "evidence_hint": "Compare Selected Rate Change (-0.1%) to Indicated Rate Change (-2.7%). -0.1% is higher."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the Indicated Rate Change and Selected Rate Change for Bodily Injury?",
+    "answer": "2.1%.",
+    "evidence_hint": "Calculate the absolute difference between -16.6% and -14.5%."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the largest absolute difference between Indicated Rate Change and Selected Rate Change?",
+    "answer": "Medical Payments.",
+    "evidence_hint": "Calculate the absolute differences for all rows; Medical Payments has the largest at 2.6% (|-2.7 - (-0.1)|)."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any coverages where the Credibility is exactly 100.0%? If so, which one?",
+    "answer": "Yes, Property Damage.",
+    "evidence_hint": "Scan the Credibility column for 100.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Trended Earned Premium for Bodily Injury and Uninsured Motorist (Bodily Injury)?",
+    "answer": "11,875,075.",
+    "evidence_hint": "Add 7,989,906 (Bodily Injury) and 3,885,169 (Uninsured Motorist)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a higher Selected Rate Change: Collision or Comprehensive?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Compare Collision (1.5%) and Comprehensive (2.4%)."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual coverages have a Selected Rate Change greater than 4.0%?",
+    "answer": "Two.",
+    "evidence_hint": "Count coverages with Selected Rate Change > 4.0%: Property Damage (4.2%) and Uninsured Motorist (5.1%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Credibility between Property Damage and Collision?",
+    "answer": "36.2%.",
+    "evidence_hint": "Subtract Collision (63.8%) from Property Damage (100.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the third highest Trended Earned Premium?",
+    "answer": "Collision.",
+    "evidence_hint": "Rank the Trended Earned Premium values; 4,351,159 is the third highest."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Credibility for Comprehensive higher or lower than the Credibility for Uninsured Motorist (Bodily Injury)?",
+    "answer": "Higher.",
+    "evidence_hint": "Compare Comprehensive (39.4%) to Uninsured Motorist (28.9%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Indicated Rate Change for Collision and Comprehensive?",
+    "answer": "4.5%.",
+    "evidence_hint": "Add Collision (1.5%) and Comprehensive (3.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "For which coverage is the Credibility Complement exactly 6.0%?",
+    "answer": "Uninsured Motorist (Bodily Injury).",
+    "evidence_hint": "Scan the Credibility Complement column for 6.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Credibility Weighted Indicated Rate Change between Uninsured Motorist (Bodily Injury) and Property Damage?",
+    "answer": "1.5%.",
+    "evidence_hint": "Subtract Property Damage (4.2%) from Uninsured Motorist (5.7%)."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual coverages have a Trended Earned Premium greater than 4,000,000?",
+    "answer": "Three.",
+    "evidence_hint": "Count coverages with Trended Earned Premium > 4,000,000: Bodily Injury, Property Damage, and Collision."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Selected Rate Change that is exactly 0.6% lower than its Indicated Rate Change?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Calculate the difference for Comprehensive: 3.0% (Indicated) - 2.4% (Selected) = 0.6%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the Total Indicated Rate Change and the Total Selected Rate Change?",
+    "answer": "0.7%.",
+    "evidence_hint": "Calculate the absolute difference between -2.6% and -1.9%."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the smallest positive Selected Rate Change?",
+    "answer": "Collision.",
+    "evidence_hint": "Compare all positive Selected Rate Changes; 1.5% is the smallest."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Total row show a value for Credibility?",
+    "answer": "No, it is blank.",
+    "evidence_hint": "Observe the Credibility column in the Total row."
+  }
+]

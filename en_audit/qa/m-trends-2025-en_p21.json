@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What report is this page from?",
+    "answer": "Mandiant M-Trends 2025 Report.",
+    "evidence_hint": "Header text at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown on the document?",
+    "answer": "21.",
+    "evidence_hint": "Header text at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the page?",
+    "answer": "Most Frequently Seen Malware Families.",
+    "evidence_hint": "Large bold heading at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "For how many consecutive years has BEACON been the most frequently observed malware family?",
+    "answer": "For the fifth consecutive year.",
+    "evidence_hint": "First sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of all intrusions globally was BEACON identified in?",
+    "answer": "5.4%.",
+    "evidence_hint": "First paragraph, stating BEACON was identified in 5.4% of all intrusions."
+  },
+  {
+    "level": "L1",
+    "question": "In what year was BEACON observed in 28% of Mandiant investigations?",
+    "answer": "2021.",
+    "evidence_hint": "First paragraph, stating BEACON usage decreased dramatically since 2021, when it was observed in 28%."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for GOOTLOADER in the 2024 chart?",
+    "answer": "2.5%.",
+    "evidence_hint": "Bar chart titled 'Most Frequently Seen Malware Families, 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for WIREFIRE in the 2024 chart?",
+    "answer": "2.5%.",
+    "evidence_hint": "Bar chart titled 'Most Frequently Seen Malware Families, 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for SYSTEMBC in the 2024 chart?",
+    "answer": "1.8%.",
+    "evidence_hint": "Bar chart titled 'Most Frequently Seen Malware Families, 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What alternative name is provided in parentheses for REDBIKE?",
+    "answer": "Akira.",
+    "evidence_hint": "X-axis label under REDBIKE in the 2024 malware families chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for RANSOMHUB in the 2024 chart?",
+    "answer": "1.8%.",
+    "evidence_hint": "Bar chart titled 'Most Frequently Seen Malware Families, 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for LOCKBIT in the 2024 chart?",
+    "answer": "1.6%.",
+    "evidence_hint": "Bar chart titled 'Most Frequently Seen Malware Families, 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for BASTA in the 2024 chart?",
+    "answer": "1.6%.",
+    "evidence_hint": "Bar chart titled 'Most Frequently Seen Malware Families, 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "In what month and year did Europol provide an update on Operation MORPHEUS?",
+    "answer": "July of 2024.",
+    "evidence_hint": "First sentence of the second text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What tool is Operation MORPHEUS targeting the illicit use of?",
+    "answer": "Unlicensed versions of the Cobalt Strike red teaming tool.",
+    "evidence_hint": "Second text paragraph describing Operation MORPHEUS."
+  },
+  {
+    "level": "L1",
+    "question": "In what year did the Operation MORPHEUS initiative begin?",
+    "answer": "2021.",
+    "evidence_hint": "Second text paragraph stating 'The initiative, which began in 2021...'."
+  },
+  {
+    "level": "L1",
+    "question": "How many IP addresses were flagged during Operation MORPHEUS?",
+    "answer": "690 IP addresses.",
+    "evidence_hint": "Second text paragraph detailing the initiative's actions."
+  },
+  {
+    "level": "L1",
+    "question": "How many IP addresses were taken down by online service providers?",
+    "answer": "593.",
+    "evidence_hint": "Second text paragraph detailing the takedowns."
+  },
+  {
+    "level": "L1",
+    "question": "Who are the maintainers of the Cobalt Strike framework?",
+    "answer": "Fortra.",
+    "evidence_hint": "Second text paragraph mentioning 'Fortra, the maintainers of the Cobalt Strike framework...'."
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage did unauthorized copies of Cobalt Strike decrease over the past two years?",
+    "answer": "80%.",
+    "evidence_hint": "Second text paragraph quoting Fortra's announcement."
+  },
+  {
+    "level": "L2",
+    "question": "Which two malware families were observed at exactly 2.5% in 2024?",
+    "answer": "GOOTLOADER and WIREFIRE.",
+    "evidence_hint": "Looking at the 'Most Frequently Seen Malware Families, 2024' chart and finding the bars labeled 2.5%."
+  },
+  {
+    "level": "L2",
+    "question": "Which three malware families were observed at exactly 1.8% in 2024?",
+    "answer": "SYSTEMBC, REDBIKE (Akira), and RANSOMHUB.",
+    "evidence_hint": "Looking at the 'Most Frequently Seen Malware Families, 2024' chart and finding the bars labeled 1.8%."
+  },
+  {
+    "level": "L2",
+    "question": "Which two malware families were observed at exactly 1.6% in 2024?",
+    "answer": "LOCKBIT and BASTA.",
+    "evidence_hint": "Looking at the 'Most Frequently Seen Malware Families, 2024' chart and finding the bars labeled 1.6%."
+  },
+  {
+    "level": "L2",
+    "question": "What was the BEACON usage percentage in 2020 according to the bar chart?",
+    "answer": "24%.",
+    "evidence_hint": "Locating the year 2020 on the x-axis of the 'BEACON Usage, 2020-2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What was the BEACON usage percentage in 2022 according to the bar chart?",
+    "answer": "15%.",
+    "evidence_hint": "Locating the year 2022 on the x-axis of the 'BEACON Usage, 2020-2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What was the BEACON usage percentage in 2023 according to the bar chart?",
+    "answer": "10%.",
+    "evidence_hint": "Locating the year 2023 on the x-axis of the 'BEACON Usage, 2020-2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What was the BEACON usage percentage in 2024 according to the bar chart?",
+    "answer": "5%.",
+    "evidence_hint": "Locating the year 2024 on the x-axis of the 'BEACON Usage, 2020-2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "How does the 2024 BEACON percentage in the text compare to the 2024 BEACON percentage in the 'BEACON Usage, 2020-2024' chart?",
+    "answer": "The text states 5.4%, while the chart shows 5%.",
+    "evidence_hint": "Comparing the first paragraph's text ('5.4%') with the 2024 bar in the BEACON Usage chart ('5%')."
+  },
+  {
+    "level": "L2",
+    "question": "Which organization provided an update on the operation that flagged 690 IP addresses?",
+    "answer": "Europol.",
+    "evidence_hint": "Connecting 'Europol' providing the update on Operation MORPHEUS with the detail that the initiative flagged 690 IP addresses."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the operation that Fortra participated in, resulting in an 80% decrease in unauthorized copies?",
+    "answer": "Operation MORPHEUS.",
+    "evidence_hint": "Connecting Fortra's announcement of the 80% decrease to their participation in Operation MORPHEUS."
+  },
+  {
+    "level": "L2",
+    "question": "The decline of which malware family since 2021 is linked to the success of Operation MORPHEUS?",
+    "answer": "BEACON.",
+    "evidence_hint": "Reading the final sentence of the text which links BEACON's decline since 2021 to the success of this effort."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest value shown on the y-axis of the 'Most Frequently Seen Malware Families, 2024' chart?",
+    "answer": "6.",
+    "evidence_hint": "Looking at the top number on the y-axis of the first chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest value shown on the y-axis of the 'BEACON Usage, 2020-2024' chart?",
+    "answer": "30.",
+    "evidence_hint": "Looking at the top number on the y-axis of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which malware family has the highest percentage in the 2024 chart, and what is that percentage?",
+    "answer": "BEACON, at 5.4%.",
+    "evidence_hint": "Identifying the tallest bar in the 'Most Frequently Seen Malware Families, 2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest percentage shown for any malware family in the 2024 chart, and which families share it?",
+    "answer": "1.6%, shared by LOCKBIT and BASTA.",
+    "evidence_hint": "Identifying the shortest bars in the 'Most Frequently Seen Malware Families, 2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "How many total malware families are listed in the 'Most Frequently Seen Malware Families, 2024' chart?",
+    "answer": "8.",
+    "evidence_hint": "Counting the individual bars/labels on the x-axis of the first chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which malware family is listed immediately after SYSTEMBC in the 2024 chart?",
+    "answer": "REDBIKE (Akira).",
+    "evidence_hint": "Looking at the x-axis order in the 'Most Frequently Seen Malware Families, 2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which malware family is listed immediately before RANSOMHUB in the 2024 chart?",
+    "answer": "REDBIKE (Akira).",
+    "evidence_hint": "Looking at the x-axis order in the 'Most Frequently Seen Malware Families, 2024' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Europol?",
+    "answer": "12.",
+    "evidence_hint": "Locating the superscript number next to 'Europol' in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Fortra?",
+    "answer": "13.",
+    "evidence_hint": "Locating the superscript number next to 'Fortra' in the text."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what specific type of tool is Cobalt Strike?",
+    "answer": "A red teaming tool.",
+    "evidence_hint": "Finding the description 'Cobalt Strike red teaming tool' in the second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Who conducted Operation MORPHEUS alongside law enforcement?",
+    "answer": "Private sector partners.",
+    "evidence_hint": "Reading the sentence: 'This operation, conducted with law enforcement and private sector partners...'."
+  },
+  {
+    "level": "L2",
+    "question": "What specific action did online service providers take regarding the 690 flagged IP addresses?",
+    "answer": "They took down 593 of them.",
+    "evidence_hint": "Connecting the 690 flagged IPs to the action taken by online service providers."
+  },
+  {
+    "level": "L2",
+    "question": "What framework does Fortra maintain?",
+    "answer": "The Cobalt Strike framework.",
+    "evidence_hint": "Reading the appositive phrase 'Fortra, the maintainers of the Cobalt Strike framework...'."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions a decrease in BEACON since 2021; what was its usage percentage in that specific year according to the text and chart?",
+    "answer": "28%.",
+    "evidence_hint": "Cross-referencing the 2021 mention in the text with the 2021 bar in the BEACON Usage chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart displays data over a five-year period?",
+    "answer": "BEACON Usage, 2020-2024.",
+    "evidence_hint": "Looking at the title and x-axis of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart displays data for multiple different malware families?",
+    "answer": "Most Frequently Seen Malware Families, 2024.",
+    "evidence_hint": "Looking at the title and x-axis of the first chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the y-axis intervals between the two charts?",
+    "answer": "The first chart uses intervals of 2, while the second chart uses intervals of 10.",
+    "evidence_hint": "Comparing the y-axis labels (0, 2, 4, 6 vs. 0, 10, 20, 30) of both charts."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the operation mentioned in the text that began in the same year BEACON usage peaked?",
+    "answer": "Operation MORPHEUS.",
+    "evidence_hint": "Cross-referencing the peak BEACON year (2021) with the start year of Operation MORPHEUS (2021)."
+  },
+  {
+    "level": "L2",
+    "question": "Which malware family in the 2024 chart includes an alternative name in parentheses?",
+    "answer": "REDBIKE.",
+    "evidence_hint": "Looking at the x-axis labels of the first chart to find '(Akira)' under REDBIKE."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined percentage of GOOTLOADER and WIREFIRE in 2024?",
+    "answer": "5.0%.",
+    "evidence_hint": "Adding the percentages of GOOTLOADER (2.5%) and WIREFIRE (2.5%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined percentage of the three malware families observed at 1.8% in 2024?",
+    "answer": "5.4%.",
+    "evidence_hint": "Adding the percentages of SYSTEMBC, REDBIKE, and RANSOMHUB (1.8% * 3)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the combined percentage of SYSTEMBC, REDBIKE (Akira), and RANSOMHUB compare to BEACON's percentage in 2024?",
+    "answer": "They are exactly equal, both being 5.4%.",
+    "evidence_hint": "Calculating 1.8% + 1.8% + 1.8% = 5.4%, and comparing it to BEACON's 5.4%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined percentage of LOCKBIT and BASTA in 2024?",
+    "answer": "3.2%.",
+    "evidence_hint": "Adding the percentages of LOCKBIT (1.6%) and BASTA (1.6%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percentage between BEACON and GOOTLOADER in the 2024 chart?",
+    "answer": "2.9 percentage points.",
+    "evidence_hint": "Subtracting GOOTLOADER's 2.5% from BEACON's 5.4%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percentage between the highest and lowest malware families shown in the 2024 chart?",
+    "answer": "3.8 percentage points.",
+    "evidence_hint": "Subtracting the lowest percentage (1.6%) from the highest percentage (5.4%)."
+  },
+  {
+    "level": "L3",
+    "question": "How many flagged IP addresses were NOT taken down by online service providers during Operation MORPHEUS?",
+    "answer": "97.",
+    "evidence_hint": "Subtracting the 593 taken down from the 690 flagged IP addresses."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the flagged IP addresses were successfully taken down?",
+    "answer": "Approximately 85.9%.",
+    "evidence_hint": "Calculating 593 divided by 690."
+  },
+  {
+    "level": "L3",
+    "question": "By how many percentage points did BEACON usage decrease from its peak in 2021 to 2022?",
+    "answer": "13 percentage points.",
+    "evidence_hint": "Subtracting 2022's 15% from 2021's 28%."
+  },
+  {
+    "level": "L3",
+    "question": "By how many percentage points did BEACON usage decrease from 2022 to 2023?",
+    "answer": "5 percentage points.",
+    "evidence_hint": "Subtracting 2023's 10% from 2022's 15%."
+  },
+  {
+    "level": "L3",
+    "question": "By how many percentage points did BEACON usage decrease from 2023 to 2024 according to the bar chart?",
+    "answer": "5 percentage points.",
+    "evidence_hint": "Subtracting 2024's 5% from 2023's 10%."
+  },
+  {
+    "level": "L3",
+    "question": "What was the total percentage point drop in BEACON usage from 2021 to 2024 according to the bar chart?",
+    "answer": "23 percentage points.",
+    "evidence_hint": "Subtracting 2024's 5% from 2021's 28%."
+  },
+  {
+    "level": "L3",
+    "question": "Did BEACON usage increase or decrease between 2020 and 2021, and by how much?",
+    "answer": "It increased by 4 percentage points.",
+    "evidence_hint": "Comparing 2020's 24% to 2021's 28%."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did BEACON usage experience the largest year-over-year percentage point drop?",
+    "answer": "2022, with a 13 percentage point drop from 2021.",
+    "evidence_hint": "Comparing the year-over-year drops: 2021-2022 (13 points), 2022-2023 (5 points), 2023-2024 (5 points)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average percentage of BEACON usage over the five years shown in the chart (2020-2024)?",
+    "answer": "16.4%.",
+    "evidence_hint": "Calculating the average of 24, 28, 15, 10, and 5."
+  },
+  {
+    "level": "L3",
+    "question": "If the 80% decrease in unauthorized Cobalt Strike copies occurred over the 'past two years' from July 2024, what year marks the start of that two-year period?",
+    "answer": "2022.",
+    "evidence_hint": "Subtracting 2 years from July 2024."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three malware families in 2024 by percentage, from highest to lowest.",
+    "answer": "BEACON at 5.4%, followed by GOOTLOADER and WIREFIRE tied at 2.5%.",
+    "evidence_hint": "Sorting the percentages in the 'Most Frequently Seen Malware Families, 2024' chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is BEACON's 2024 percentage (5.4%) than SYSTEMBC's percentage (1.8%)?",
+    "answer": "Exactly 3 times larger.",
+    "evidence_hint": "Dividing 5.4 by 1.8."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is BEACON's 2021 peak usage (28%) than its 2024 usage shown in the chart (5%)?",
+    "answer": "5.6 times larger.",
+    "evidence_hint": "Dividing 28 by 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percentages of all eight malware families listed in the 2024 chart?",
+    "answer": "19.0%.",
+    "evidence_hint": "Adding 5.4 + 2.5 + 2.5 + 1.8 + 1.8 + 1.8 + 1.6 + 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "If BEACON was identified in 5.4% of all intrusions, what percentage of intrusions did NOT involve BEACON?",
+    "answer": "94.6%.",
+    "evidence_hint": "Subtracting 5.4% from 100%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of flagged IP addresses to taken-down IP addresses in Operation MORPHEUS?",
+    "answer": "690 to 593.",
+    "evidence_hint": "Extracting the two numbers from the text and formatting as a ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater: the percentage point drop in BEACON usage from 2021 to 2022, or the combined drop from 2022 to 2024?",
+    "answer": "The drop from 2021 to 2022 is 13 points, which is greater than the combined drop of 10 points from 2022 to 2024.",
+    "evidence_hint": "Comparing (28 - 15) with (15 - 5)."
+  },
+  {
+    "level": "L3",
+    "question": "How many malware families in the 2024 chart have a percentage strictly less than 2.0%?",
+    "answer": "Five: SYSTEMBC, REDBIKE, RANSOMHUB, LOCKBIT, and BASTA.",
+    "evidence_hint": "Counting the bars in the first chart with values below 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many malware families in the 2024 chart have a percentage strictly greater than 2.0%?",
+    "answer": "Three: BEACON, GOOTLOADER, and WIREFIRE.",
+    "evidence_hint": "Counting the bars in the first chart with values above 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median percentage among the eight malware families listed in the 2024 chart?",
+    "answer": "1.8%.",
+    "evidence_hint": "Finding the middle value of the sorted list: 5.4, 2.5, 2.5, 1.8, 1.8, 1.8, 1.6, 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mode of the percentages listed in the 2024 chart?",
+    "answer": "1.8%, which appears three times.",
+    "evidence_hint": "Identifying the most frequently occurring percentage in the first chart."
+  },
+  {
+    "level": "L3",
+    "question": "If the 2024 BEACON usage chart value (5%) is used, what is the ratio of its 2020 usage to its 2024 usage?",
+    "answer": "24 to 5, or 4.8:1.",
+    "evidence_hint": "Dividing the 2020 value (24) by the 2024 value (5)."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the 80% decrease in unauthorized Cobalt Strike copies correlates directly with BEACON usage, does the BEACON usage chart reflect an 80% drop over the past two years (2022 to 2024)?",
+    "answer": "No, BEACON dropped from 15% to 5%, which is a 66.7% relative decrease, not 80%.",
+    "evidence_hint": "Calculating the relative decrease from 15 to 5: (15-5)/15 = 66.7%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relative percentage decrease in BEACON usage from its peak in 2021 (28%) to 2024 (5%)?",
+    "answer": "Approximately 82.1% relative decrease.",
+    "evidence_hint": "Calculating (28 - 5) / 28."
+  },
+  {
+    "level": "L3",
+    "question": "Which two consecutive years show the only increase in BEACON usage?",
+    "answer": "2020 and 2021.",
+    "evidence_hint": "Observing the trend in the 'BEACON Usage, 2020-2024' chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many years of continuous decline in BEACON usage are shown in the chart?",
+    "answer": "Three years: 2022, 2023, and 2024.",
+    "evidence_hint": "Counting the downward steps in the 'BEACON Usage, 2020-2024' chart after the 2021 peak."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined percentage of all ransomware-associated names (RANSOMHUB, LOCKBIT, BASTA) in the 2024 chart?",
+    "answer": "5.0%.",
+    "evidence_hint": "Adding 1.8% + 1.6% + 1.6%."
+  },
+  {
+    "level": "L3",
+    "question": "Is the combined percentage of GOOTLOADER and WIREFIRE greater than, equal to, or less than the 2024 BEACON chart percentage?",
+    "answer": "Equal to, both are 5.0%.",
+    "evidence_hint": "Comparing (2.5 + 2.5) to the 5% shown in the BEACON Usage chart for 2024."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the 2021 BEACON usage than the 2020 BEACON usage in relative terms?",
+    "answer": "It is approximately 16.7% higher.",
+    "evidence_hint": "Calculating (28 - 24) / 24."
+  },
+  {
+    "level": "L3",
+    "question": "If Operation MORPHEUS began in 2021, how many years had it been active by the time of the July 2024 update?",
+    "answer": "Approximately 3 years.",
+    "evidence_hint": "Subtracting 2021 from 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total 19.0% represented by the top 8 malware families does BEACON account for?",
+    "answer": "Approximately 28.4%.",
+    "evidence_hint": "Dividing 5.4 by 19.0."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total 19.0% represented by the top 8 malware families do the bottom two (LOCKBIT and BASTA) account for combined?",
+    "answer": "Approximately 16.8%.",
+    "evidence_hint": "Dividing (1.6 + 1.6) by 19.0."
+  },
+  {
+    "level": "L3",
+    "question": "If the y-axis of the 2024 chart goes up to 6, how much 'empty space' (in percentage points) is above the BEACON bar?",
+    "answer": "0.6 percentage points.",
+    "evidence_hint": "Subtracting 5.4 from 6."
+  },
+  {
+    "level": "L3",
+    "question": "If the y-axis of the 2020-2024 chart goes up to 30, how much 'empty space' (in percentage points) is above the 2021 BEACON bar?",
+    "answer": "2 percentage points.",
+    "evidence_hint": "Subtracting 28 from 30."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of IP addresses flagged and the number of unauthorized copies of Cobalt Strike mentioned?",
+    "answer": "The text mentions 690 flagged IP addresses, but does not specify the exact number of unauthorized copies, only that they decreased by 80%.",
+    "evidence_hint": "Analyzing the text to realize the absolute number of unauthorized copies is missing, while the IP count is explicitly 690."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is BEACON a licensed or unlicensed version of Cobalt Strike?",
+    "answer": "The text implies BEACON is associated with the illicit use of unlicensed versions of Cobalt Strike.",
+    "evidence_hint": "Connecting the decline in BEACON to the success of Operation MORPHEUS, which targeted unlicensed versions of Cobalt Strike."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text explicitly state that Fortra initiated Operation MORPHEUS?",
+    "answer": "No, it states Europol provided an update and Fortra participated in it.",
+    "evidence_hint": "Reading the text carefully to distinguish between Europol's update, law enforcement's conduct, and Fortra's participation."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average percentage point drop per year in BEACON usage from 2021 to 2024?",
+    "answer": "Approximately 7.67 percentage points per year.",
+    "evidence_hint": "Dividing the total drop of 23 points by the 3-year span (2021 to 2024)."
+  },
+  {
+    "level": "L3",
+    "question": "How many malware families in the 2024 chart have a percentage exactly half of GOOTLOADER's percentage?",
+    "answer": "None. Half of 2.5% is 1.25%, which is not listed.",
+    "evidence_hint": "Calculating 2.5 / 2 = 1.25 and checking the chart values."
+  },
+  {
+    "level": "L3",
+    "question": "Which malware family's percentage is exactly one-third of BEACON's 5.4%?",
+    "answer": "SYSTEMBC, REDBIKE, and RANSOMHUB, which are all 1.8%.",
+    "evidence_hint": "Calculating 5.4 / 3 = 1.8 and finding the matching bars."
+  },
+  {
+    "level": "L3",
+    "question": "If the total number of intrusions globally was 100,000, how many would involve BEACON based on the 5.4% figure?",
+    "answer": "5,400 intrusions.",
+    "evidence_hint": "Multiplying 100,000 by 0.054."
+  },
+  {
+    "level": "L3",
+    "question": "If the total number of intrusions globally was 10,000, how many would involve LOCKBIT based on the 1.6% figure?",
+    "answer": "160 intrusions.",
+    "evidence_hint": "Multiplying 10,000 by 0.016."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of BEACON's 2024 percentage (5.4%) to BASTA's 2024 percentage (1.6%)?",
+    "answer": "3.375 to 1.",
+    "evidence_hint": "Dividing 5.4 by 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "How does the sum of the percentages of the 4th, 5th, and 6th ranked malware families compare to the 1st ranked?",
+    "answer": "The sum of SYSTEMBC, REDBIKE, and RANSOMHUB is 5.4%, which is exactly equal to BEACON's 5.4%.",
+    "evidence_hint": "Adding 1.8 + 1.8 + 1.8 and comparing to 5.4."
+  }
+]

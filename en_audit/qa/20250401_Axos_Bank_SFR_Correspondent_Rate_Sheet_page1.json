@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Sales Inquiries phone number listed on the ratesheet?",
+    "answer": "1-888-585-4869",
+    "evidence_hint": "Header section under 'Sales Inquiries'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Lock Desk email address?",
+    "answer": "lockdesk@axosbank.com",
+    "evidence_hint": "Header section under 'Lock Desk'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the ratesheet?",
+    "answer": "Tuesday, April 01, 2025",
+    "evidence_hint": "Header section, center text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the cost of the Lender Fee?",
+    "answer": "$1,695.00",
+    "evidence_hint": "Portfolio Correspondent Fees table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the fee for a Trust/Entity Review?",
+    "answer": "$350.00",
+    "evidence_hint": "Portfolio Correspondent Fees table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the fee for a TX Doc Review?",
+    "answer": "$150.00",
+    "evidence_hint": "Portfolio Correspondent Fees table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the fee for Privacy Mortgage?",
+    "answer": "$350.00",
+    "evidence_hint": "Portfolio Correspondent Fees table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the fee for Corr. Doc Service (optional)?",
+    "answer": "$450.00",
+    "evidence_hint": "Portfolio Correspondent Fees table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Max Correspondent Pricing?",
+    "answer": "102.000",
+    "evidence_hint": "Max Pricing table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Margin specified under ARM Features?",
+    "answer": "3.25",
+    "evidence_hint": "ARM Features table"
+  },
+  {
+    "level": "L1",
+    "question": "What are the Caps specified under ARM Features?",
+    "answer": "5/1/5",
+    "evidence_hint": "ARM Features table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for a Refinance?",
+    "answer": "0.125",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for a 2nd Home?",
+    "answer": "0.250",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for FICO 740+?",
+    "answer": "-0.125",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for FICO 700-739?",
+    "answer": "0.000",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the price adjustment for a 7 Day Lock Extension?",
+    "answer": "0.125",
+    "evidence_hint": "Price Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the price adjustment for NY Loans (Correspondent Only)?",
+    "answer": "0.250",
+    "evidence_hint": "Price Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for Co-Op (New York Only)?",
+    "answer": "0.250",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for Cash Out >$500,000?",
+    "answer": "0.500",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate adjustment for Cross-Collateralization?",
+    "answer": "0.500",
+    "evidence_hint": "Rate Adjustments table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 30 Day price for a 5/6 SOFR ARM with a Base Rate of 7.500?",
+    "answer": "101.875",
+    "evidence_hint": "5/6 SOFR ARM table, row 7.500, column 30 Day"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 60 Day price for a 7/6 SOFR ARM with a Base Rate of 6.875?",
+    "answer": "99.875",
+    "evidence_hint": "7/6 SOFR ARM table, row 6.875, column 60 Day"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 21 Day price for a 10/6 SOFR ARM with a Base Rate of 8.250?",
+    "answer": "102.500",
+    "evidence_hint": "10/6 SOFR ARM table, row 8.250, column 21 Day"
+  },
+  {
+    "level": "L2",
+    "question": "In the LTV Eligibility Matrix, what is the LTV/CLTV for a Primary Residence - Purchase of a 1 Unit property with a loan amount ≤$1MM?",
+    "answer": "70 / 75",
+    "evidence_hint": "LTV Eligibility Matrix, Primary Residence - Purchase section, 1 Unit row, ≤$1MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for a 2nd Home - Purchase of a Condo/Co-Op with a loan amount >$2MM - ≤$3MM?",
+    "answer": "55 / 60",
+    "evidence_hint": "LTV Eligibility Matrix, 2nd Home - Purchase section, Condo/Co-Op row, >$2MM - ≤$3MM column"
+  },
+  {
+    "level": "L2",
+    "question": "For an Investment - Refinance (Cash Out) on a 2-4 Unit property, what is the LTV/CLTV for a loan amount >$5MM - ≤$10MM?",
+    "answer": "50 / 55",
+    "evidence_hint": "LTV Eligibility Matrix, Investment - Refinance (Cash Out) section, 2-4 Unit row, >$5MM - ≤$10MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for a Primary Residence - Cash Out on a 1 Unit property with a loan amount >$10MM - ≤$20MM?",
+    "answer": "50 / 50",
+    "evidence_hint": "LTV Eligibility Matrix, Primary Residence - Cash Out section, 1 Unit row, >$10MM - ≤$20MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for Loan Amounts $2,500,000 - $3,499,999 and $3,500,000 - $5,000,000?",
+    "answer": "0.000 and 0.125 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for Loan Amount $2,500,000 - $3,499,999 and $3,500,000 - $5,000,000"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for Cash Out ≤ $500,000 and Cash Out >$500,000?",
+    "answer": "0.250 and 0.500 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for Cash Out ≤ $500,000 and Cash Out >$500,000"
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum LTV for Bank Statement Income and Bank Statement - Interest Only?",
+    "answer": "65% and 60% respectively.",
+    "evidence_hint": "Information table, rows for Bank Statement Income LTV Max and Bank Statement - Interest Only Max LTV"
+  },
+  {
+    "level": "L2",
+    "question": "Which states are eligible for a 5% LTV reduction on loans ≤$1MM if LTVs are >55%?",
+    "answer": "NY, NJ, CT",
+    "evidence_hint": "Information table, bottom section regarding Loans ≤$1MM"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 45 Day price for a 5/6 SOFR ARM at a 6.500 Base Rate?",
+    "answer": "99.750",
+    "evidence_hint": "5/6 SOFR ARM table, row 6.500, column 45 Day"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 21 Day price for a 7/6 SOFR ARM at an 8.000 Base Rate?",
+    "answer": "102.500",
+    "evidence_hint": "7/6 SOFR ARM table, row 8.000, column 21 Day"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 30 Day price for a 10/6 SOFR ARM at a 7.000 Base Rate?",
+    "answer": "99.875",
+    "evidence_hint": "10/6 SOFR ARM table, row 7.000, column 30 Day"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for a Primary Residence - Rate & Term on a 2-4 Unit property with a loan amount >$3MM - ≤$5MM?",
+    "answer": "60 / 65",
+    "evidence_hint": "LTV Eligibility Matrix, Primary Residence - Rate & Term section, 2-4 Unit row, >$3MM - ≤$5MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for a 2nd Home - Refinance (Rate/Term) on a 1 Unit property with a loan amount >$1MM - ≤$2MM?",
+    "answer": "65 / 70",
+    "evidence_hint": "LTV Eligibility Matrix, 2nd Home - Refinance (Rate/Term) section, 1 Unit row, >$1MM - ≤$2MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for an Investment - Purchase on a Condo/Co-Op with a loan amount ≤$1MM?",
+    "answer": "50 / 55",
+    "evidence_hint": "LTV Eligibility Matrix, Investment - Purchase section, Condo/Co-Op row, ≤$1MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for an Investment - Refinance (Rate/Term) on a 1 Unit property with a loan amount >$10MM - ≤$20MM?",
+    "answer": "50 / 55",
+    "evidence_hint": "LTV Eligibility Matrix, Investment - Refinance (Rate/Term) section, 1 Unit row, >$10MM - ≤$20MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for a Primary Residence - Cash Out on a Condo/Co-Op with a loan amount >$2MM - ≤$3MM?",
+    "answer": "55 / 60",
+    "evidence_hint": "LTV Eligibility Matrix, Primary Residence - Cash Out section, Condo/Co-Op row, >$2MM - ≤$3MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the LTV/CLTV for a 2nd Home - Refinance (Cash Out) on a 2-4 Unit property with a loan amount >$3MM - ≤$5MM?",
+    "answer": "55 / 55",
+    "evidence_hint": "LTV Eligibility Matrix, 2nd Home - Refinance (Cash Out) section, 2-4 Unit row, >$3MM - ≤$5MM column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for FICO 680-699 and FICO 679-660 (Exception)?",
+    "answer": "0.125 and 0.500 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for FICO 680-699 and FICO 679-660 (Exception)"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for FICO 659-640 (Exception) and FICO <640 (Exception)?",
+    "answer": "0.875 and 1.250 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for FICO 659-640 (Exception) and FICO <640 (Exception)"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for a 2-4 Unit Property and an Investment (18 mo. Pre-Payment Penalty)?",
+    "answer": "0.250 and 0.250 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for 2-4 Unit Property and Investment (18 mo. Pre-Payment Penalty)"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for Loan To Value (LTV) ≤ 50% and Cross-Collateralization?",
+    "answer": "-0.250 and 0.500 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for Loan To Value (LTV) ≤ 50% and Cross-Collateralization"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate adjustment for Interest Only (Max 60% LTV/CLTV) 5/1 and 7/1 only?",
+    "answer": "0.125",
+    "evidence_hint": "Rate Adjustments table, row for Interest Only (Max 60% LTV/CLTV) 5/1 and 7/1 only"
+  },
+  {
+    "level": "L2",
+    "question": "What are the price adjustments for a 15 Day and a 30 Day Lock Extension?",
+    "answer": "0.250 and 0.500 respectively.",
+    "evidence_hint": "Price Adjustments table, rows for 15 Day Lock Extension and 30 Day Lock Extension"
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum number of extensions allowed and what is the condition?",
+    "answer": "Max of 2 extensions - Not to exceed original lock term.",
+    "evidence_hint": "Price Adjustments table, top row"
+  },
+  {
+    "level": "L2",
+    "question": "Are Foreign Nationals and 12 Months Bank Statements eligible?",
+    "answer": "Foreign Nationals are Not Eligible, but 12 Months Personal or Business Bank Statements are ELIGIBLE.",
+    "evidence_hint": "Information table, rows for Foreign National and 12 Months Personal or Business Bank Statements"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Minimum Loan Amount and Minimum Rate?",
+    "answer": "$500,000 and 6.5% respectively.",
+    "evidence_hint": "Information table, rows for Minimum Loan Amount and Minimum Rate"
+  },
+  {
+    "level": "L2",
+    "question": "What are the rate adjustments for Condo (Condotel Max 50% LTV) and Co-Op (New York Only)?",
+    "answer": "0.125 and 0.250 respectively.",
+    "evidence_hint": "Rate Adjustments table, rows for Condo (Condotel Max 50% LTV) and Co-Op (New York Only)"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Lender Fee than the Trust/Entity Review fee?",
+    "answer": "$1,345.00",
+    "evidence_hint": "Lender Fee ($1,695.00) - Trust/Entity Review ($350.00) = $1,345.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of the TX Doc Review fee and the Privacy Mortgage fee combined?",
+    "answer": "$500.00",
+    "evidence_hint": "TX Doc Review ($150.00) + Privacy Mortgage ($350.00) = $500.00"
+  },
+  {
+    "level": "L3",
+    "question": "If a borrower has a FICO score of 650, what is the applicable rate adjustment?",
+    "answer": "0.875",
+    "evidence_hint": "FICO 650 falls into the FICO 659-640 (Exception) tier, which has a 0.875 adjustment."
+  },
+  {
+    "level": "L3",
+    "question": "If a borrower has a FICO score of 750, what is the applicable rate adjustment?",
+    "answer": "-0.125",
+    "evidence_hint": "FICO 750 falls into the FICO 740+ tier, which has a -0.125 adjustment."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 60 Day price of a 5/6 SOFR ARM at an 8.000 Base Rate to a 10/6 SOFR ARM at an 8.250 Base Rate. Which is higher?",
+    "answer": "The 5/6 SOFR ARM is higher.",
+    "evidence_hint": "5/6 SOFR ARM 60 Day at 8.000 is 102.625. 10/6 SOFR ARM 60 Day at 8.250 is 102.125. 102.625 > 102.125."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the 30 Day price between a 7/6 SOFR ARM at a 7.500 Base Rate and a 5/6 SOFR ARM at a 7.500 Base Rate?",
+    "answer": "0.500",
+    "evidence_hint": "5/6 SOFR ARM 30 Day at 7.500 is 101.875. 7/6 SOFR ARM 30 Day at 7.500 is 101.375. 101.875 - 101.375 = 0.500."
+  },
+  {
+    "level": "L3",
+    "question": "For a Primary Residence - Purchase of a 1 Unit property, how does the LTV/CLTV change from a ≤$1MM loan to a >$10MM - ≤$20MM loan?",
+    "answer": "It decreases from 70 / 75 to 55 / 55.",
+    "evidence_hint": "LTV Eligibility Matrix: Primary Residence - Purchase, 1 Unit. ≤$1MM is 70 / 75, >$10MM - ≤$20MM is 55 / 55."
+  },
+  {
+    "level": "L3",
+    "question": "Which property type has the lowest LTV/CLTV for an Investment - Purchase with a loan amount >$10MM - ≤$20MM?",
+    "answer": "Condo/Co-Op",
+    "evidence_hint": "Investment - Purchase >$10MM - ≤$20MM: 1 Unit is 50 / 55, 2-4 Unit is 50 / 55, Condo/Co-Op is 40 / 45. Condo/Co-Op is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total rate adjustment for a Refinance of a 2nd Home with a FICO score of 710.",
+    "answer": "0.375",
+    "evidence_hint": "Refinance (0.125) + 2nd Home (0.250) + FICO 700-739 (0.000) = 0.375."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total rate adjustment for a Cash Out >$500,000 on a Condo (Condotel Max 50% LTV).",
+    "answer": "0.625",
+    "evidence_hint": "Cash Out >$500,000 (0.500) + Condo (Condotel Max 50% LTV) (0.125) = 0.625."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in rate adjustment between a Loan Amount of $10,000,001 - $20,000,000 and $5,000,001 - $10,000,000?",
+    "answer": "0.125",
+    "evidence_hint": "Loan Amount $10,000,001 - $20,000,000 (0.375) - Loan Amount $5,000,001 - $10,000,000 (0.250) = 0.125."
+  },
+  {
+    "level": "L3",
+    "question": "Which lock extension duration costs exactly twice as much as the 7 Day Lock Extension?",
+    "answer": "The 15 Day Lock Extension.",
+    "evidence_hint": "7 Day Lock Extension is 0.125. 15 Day Lock Extension is 0.250, which is exactly twice 0.125."
+  },
+  {
+    "level": "L3",
+    "question": "For a 10/6 SOFR ARM at a 6.875 Base Rate, how much does the price drop from 21 Day to 60 Day?",
+    "answer": "0.375",
+    "evidence_hint": "10/6 SOFR ARM at 6.875: 21 Day is 99.875, 60 Day is 99.500. 99.875 - 99.500 = 0.375."
+  },
+  {
+    "level": "L3",
+    "question": "Which ARM product offers the highest 21 Day price for an 8.000 Base Rate?",
+    "answer": "The 5/6 SOFR ARM.",
+    "evidence_hint": "21 Day at 8.000: 5/6 is 103.000, 7/6 is 102.500, 10/6 is 102.000. 5/6 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In the LTV Eligibility Matrix, what is the highest LTV/CLTV ratio available for any Primary Residence - Cash Out scenario?",
+    "answer": "65 / 70",
+    "evidence_hint": "Looking at Primary Residence - Cash Out, the highest values are 65 / 70 for 1 Unit and 2-4 Unit properties in the ≤$1MM and >$1MM - ≤$2MM tiers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest LTV/CLTV ratio listed in the entire LTV Eligibility Matrix?",
+    "answer": "40 / 40",
+    "evidence_hint": "Primary Residence - Cash Out, Condo/Co-Op, >$10MM - ≤$20MM is 40 / 40, which is the lowest ratio in the matrix."
+  },
+  {
+    "level": "L3",
+    "question": "For a 2nd Home - Refinance (Cash Out), does a 1 Unit property or a 2-4 Unit property have a higher LTV/CLTV for a loan amount >$5MM - ≤$10MM?",
+    "answer": "Neither, they are the same.",
+    "evidence_hint": "2nd Home - Refinance (Cash Out) >$5MM - ≤$10MM: 1 Unit is 50 / 50, 2-4 Unit is 50 / 50."
+  },
+  {
+    "level": "L3",
+    "question": "How many Portfolio Correspondent Fees are listed as exactly $350.00?",
+    "answer": "Two",
+    "evidence_hint": "Trust/Entity Review ($350.00) and Privacy Mortgage ($350.00)."
+  },
+  {
+    "level": "L3",
+    "question": "If a borrower gets a 5/6 SOFR ARM at a 7.250 Base Rate for 45 Days, and adds a 15 Day Lock Extension, what is the final adjusted price?",
+    "answer": "101.500",
+    "evidence_hint": "Base price is 101.250. 15 Day Lock Extension is 0.250. 101.250 + 0.250 = 101.500."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total price adjustment for a NY Loan with a 30 Day Lock Extension?",
+    "answer": "0.750",
+    "evidence_hint": "NY Loans (Correspondent Only) is 0.250. 30 Day Lock Extension is 0.500. 0.250 + 0.500 = 0.750."
+  },
+  {
+    "level": "L3",
+    "question": "For an Investment - Refinance (Rate/Term) on a Condo/Co-Op, how much does the LTV/CLTV decrease when moving from the >$3MM - ≤$5MM tier to the >$5MM - ≤$10MM tier?",
+    "answer": "It decreases by 10 / 10.",
+    "evidence_hint": "Decreases from 55 / 60 to 45 / 50. 55-45=10, 60-50=10."
+  },
+  {
+    "level": "L3",
+    "question": "Which has a higher rate adjustment: FICO <640 (Exception) or the combination of FICO 659-640 (Exception) and a 2nd Home?",
+    "answer": "FICO <640 (Exception) is higher.",
+    "evidence_hint": "FICO <640 is 1.250. FICO 659-640 (0.875) + 2nd Home (0.250) = 1.125. 1.250 > 1.125."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in rate adjustment between a Loan To Value (LTV) ≤ 50% and FICO 740+?",
+    "answer": "-0.125",
+    "evidence_hint": "LTV ≤ 50% is -0.250. FICO 740+ is -0.125. -0.250 - (-0.125) = -0.125."
+  },
+  {
+    "level": "L3",
+    "question": "If a borrower has a $4,000,000 loan, what is the applicable rate adjustment for the loan amount?",
+    "answer": "0.125",
+    "evidence_hint": "$4,000,000 falls into the Loan Amount $3,500,000 - $5,000,000 tier, which is 0.125."
+  },
+  {
+    "level": "L3",
+    "question": "If a borrower has a $15,000,000 loan, what is the applicable rate adjustment for the loan amount?",
+    "answer": "0.375",
+    "evidence_hint": "$15,000,000 falls into the Loan Amount $10,000,001 - $20,000,000 tier, which is 0.375."
+  },
+  {
+    "level": "L3",
+    "question": "For a Primary Residence - Purchase, what is the LTV/CLTV difference between a 1 Unit and a Condo/Co-Op for a loan >$5MM - ≤$10MM?",
+    "answer": "10 / 5",
+    "evidence_hint": "1 Unit is 60 / 60. Condo/Co-Op is 50 / 55. Difference is 10 for LTV and 5 for CLTV."
+  },
+  {
+    "level": "L3",
+    "question": "Is the LTV/CLTV for an Investment - Purchase of a 1 Unit property ≤$1MM higher or lower than a Primary Residence - Cash Out of a 1 Unit property ≤$1MM?",
+    "answer": "It is lower for CLTV.",
+    "evidence_hint": "Investment - Purchase is 65 / 65. Primary Residence - Cash Out is 65 / 70. 65 is lower than 70."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total rate adjustment for an Investment property (18 mo. Pre-Payment Penalty) that is a 2-4 Unit Property.",
+    "answer": "0.500",
+    "evidence_hint": "Investment (18 mo. Pre-Payment Penalty) is 0.250. 2-4 Unit Property is 0.250. 0.250 + 0.250 = 0.500."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total fee for a loan requiring a Trust/Entity Review, TX Doc Review, and Corr. Doc Service?",
+    "answer": "$950.00",
+    "evidence_hint": "Trust/Entity Review ($350.00) + TX Doc Review ($150.00) + Corr. Doc Service ($450.00) = $950.00."
+  },
+  {
+    "level": "L3",
+    "question": "For a 7/6 SOFR ARM, what Base Rate gives exactly a 100.000 price for a 21 Day lock?",
+    "answer": "6.750",
+    "evidence_hint": "In the 7/6 SOFR ARM table, the 21 Day column has 100.000 at the 6.750 Base Rate row."
+  },
+  {
+    "level": "L3",
+    "question": "For a 10/6 SOFR ARM, what Base Rate gives exactly a 100.000 price for a 45 Day lock?",
+    "answer": "7.125",
+    "evidence_hint": "In the 10/6 SOFR ARM table, the 45 Day column has 100.000 at the 7.125 Base Rate row."
+  },
+  {
+    "level": "L3",
+    "question": "Which ARM types have the lowest Base Rate listed on the sheet?",
+    "answer": "The 5/6 SOFR ARM and 7/6 SOFR ARM.",
+    "evidence_hint": "5/6 and 7/6 tables go down to a 6.500 Base Rate, while the 10/6 table only goes down to 6.750."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum LTV for Bank Statement Income and Bank Statement - Interest Only?",
+    "answer": "5%",
+    "evidence_hint": "Bank Statement Income LTV Max is 65%. Bank Statement - Interest Only Max LTV is 60%. 65% - 60% = 5%."
+  },
+  {
+    "level": "L3",
+    "question": "If a loan is $800,000 in NY with an LTV of 60%, what LTV reduction applies?",
+    "answer": "A 5% LTV reduction applies.",
+    "evidence_hint": "Information section states: 'Loans ≤$1MM: 5% LTV reduction in the following states: NY, NJ, CT - Applicable to LTVs >55%'. $800k is ≤$1MM, NY is listed, and 60% > 55%."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the rate adjustment for Cash Out >$500,000 and Cash Out ≤ $500,000. How much more is the adjustment for the larger cash out?",
+    "answer": "0.250",
+    "evidence_hint": "Cash Out >$500,000 is 0.500. Cash Out ≤ $500,000 is 0.250. 0.500 - 0.250 = 0.250."
+  },
+  {
+    "level": "L3",
+    "question": "For a 2nd Home - Purchase, does the LTV/CLTV for a 1 Unit property change between the ≤$1MM and >$1MM - ≤$2MM tiers?",
+    "answer": "No, it remains 65 / 70 for both.",
+    "evidence_hint": "LTV Eligibility Matrix: 2nd Home - Purchase, 1 Unit is 65 / 70 for ≤$1MM and 65 / 70 for >$1MM - ≤$2MM."
+  },
+  {
+    "level": "L3",
+    "question": "In the 5/6 SOFR ARM table, how much does the price decrease for a 7.750 Base Rate from 21 Day to 60 Day?",
+    "answer": "0.375",
+    "evidence_hint": "21 Day is 102.500. 60 Day is 102.125. 102.500 - 102.125 = 0.375."
+  },
+  {
+    "level": "L3",
+    "question": "In the 10/6 SOFR ARM table, how much does the price decrease for an 8.125 Base Rate from 30 Day to 45 Day?",
+    "answer": "0.125",
+    "evidence_hint": "30 Day is 102.125. 45 Day is 102.000. 102.125 - 102.000 = 0.125."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate adjustment for a Co-Op (New York Only) with a Loan Amount of $3,000,000?",
+    "answer": "0.250",
+    "evidence_hint": "Co-Op (New York Only) is 0.250. Loan Amount $2,500,000 - $3,499,999 is 0.000. 0.250 + 0.000 = 0.250."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate adjustment for a Refinance with Cross-Collateralization?",
+    "answer": "0.625",
+    "evidence_hint": "Refinance is 0.125. Cross-Collateralization is 0.500. 0.125 + 0.500 = 0.625."
+  },
+  {
+    "level": "L3",
+    "question": "For an Investment - Refinance (Cash Out) on a 1 Unit property, how much does the LTV/CLTV drop from the ≤$1MM tier to the >$10MM - ≤$20MM tier?",
+    "answer": "It drops from 60 / 60 to 45 / 50.",
+    "evidence_hint": "LTV Eligibility Matrix: Investment - Refinance (Cash Out), 1 Unit. ≤$1MM is 60 / 60, >$10MM - ≤$20MM is 45 / 50."
+  },
+  {
+    "level": "L3",
+    "question": "Which property type consistently has the lowest LTV/CLTV across all >$10MM - ≤$20MM categories?",
+    "answer": "Condo/Co-Op",
+    "evidence_hint": "In every section's >$10MM - ≤$20MM column, Condo/Co-Op has the lowest values (e.g., 45 / 50, 40 / 45, 40 / 40) compared to 1 Unit and 2-4 Unit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in LTV/CLTV for a Primary Residence - Rate & Term on a 1 Unit property between >$3MM - ≤$5MM and >$5MM - ≤$10MM?",
+    "answer": "5 / 5",
+    "evidence_hint": ">$3MM - ≤$5MM is 65 / 65. >$5MM - ≤$10MM is 60 / 60. Difference is 5 for LTV and 5 for CLTV."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 21 Day and 60 Day prices for a 7/6 SOFR ARM at a 7.125 Base Rate?",
+    "answer": "100.5625",
+    "evidence_hint": "21 Day is 100.750. 60 Day is 100.375. (100.750 + 100.375) / 2 = 100.5625."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total price adjustment for a NY Loan with a 7 Day Lock Extension.",
+    "answer": "0.375",
+    "evidence_hint": "NY Loans (Correspondent Only) is 0.250. 7 Day Lock Extension is 0.125. 0.250 + 0.125 = 0.375."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of the Lender Fee and the Privacy Mortgage fee?",
+    "answer": "$2,045.00",
+    "evidence_hint": "Lender Fee ($1,695.00) + Privacy Mortgage ($350.00) = $2,045.00."
+  },
+  {
+    "level": "L3",
+    "question": "For a 2nd Home - Refinance (Rate/Term), what is the difference in LTV/CLTV between a 1 Unit and a Condo/Co-Op for a loan ≤$1MM?",
+    "answer": "10 / 10",
+    "evidence_hint": "1 Unit is 65 / 70. Condo/Co-Op is 55 / 60. Difference is 10 for LTV and 10 for CLTV."
+  },
+  {
+    "level": "L3",
+    "question": "For an Investment - Purchase, how much higher is the LTV/CLTV for a 1 Unit property compared to a Condo/Co-Op for a loan >$5MM - ≤$10MM?",
+    "answer": "10 / 10",
+    "evidence_hint": "1 Unit is 55 / 60. Condo/Co-Op is 45 / 50. Difference is 10 for LTV and 10 for CLTV."
+  },
+  {
+    "level": "L3",
+    "question": "What is the rate adjustment for a loan with a FICO score of 690?",
+    "answer": "0.125",
+    "evidence_hint": "FICO 690 falls into the FICO 680-699 tier, which has a 0.125 adjustment."
+  },
+  {
+    "level": "L3",
+    "question": "What is the rate adjustment for a loan with a FICO score of 670?",
+    "answer": "0.500",
+    "evidence_hint": "FICO 670 falls into the FICO 679-660 (Exception) tier, which has a 0.500 adjustment."
+  }
+]

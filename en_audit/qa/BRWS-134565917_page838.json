@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Household Type for Code 1?",
+    "answer": "Youthful Married PNI",
+    "evidence_hint": "Table 1, Row 1, Household Type column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Household Type for Code 8?",
+    "answer": "Other Household",
+    "evidence_hint": "Table 1, Row 8, Household Type column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Household Type Description for Code 7?",
+    "answer": "If household is not Group 1, 2, 3, 4, 5 or 6 and marital status of all rated drivers in household = Single",
+    "evidence_hint": "Table 1, Row 7, Household Type Description column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for Household Type Code 2?",
+    "answer": "1.0592",
+    "evidence_hint": "Table 2, Row 2, ALL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for Household Type Code 3?",
+    "answer": "1.0150",
+    "evidence_hint": "Table 2, Row 3, BI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL factor for Household Type Code 4?",
+    "answer": "0.9891",
+    "evidence_hint": "Table 2, Row 4, COL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for Household Type Code 5?",
+    "answer": "1.0983",
+    "evidence_hint": "Table 2, Row 5, MP column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the OTC factor for Household Type Code 6?",
+    "answer": "1.0132",
+    "evidence_hint": "Table 2, Row 6, OTC column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD factor for Household Type Code 7?",
+    "answer": "0.9810",
+    "evidence_hint": "Table 2, Row 7, PD column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIM factor for Household Type Code 8?",
+    "answer": "0.9349",
+    "evidence_hint": "Table 2, Row 8, UIM column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the UMBI factor for Household Type Code 1?",
+    "answer": "1.0056",
+    "evidence_hint": "Table 2, Row 1, UMBI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the first table?",
+    "answer": "Household Type Code Descriptions",
+    "evidence_hint": "Top of the page, above the first table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the second table?",
+    "answer": "Household Structure Factor",
+    "evidence_hint": "Middle of the page, above the second table"
+  },
+  {
+    "level": "L1",
+    "question": "What word appears at the very top center of the page?",
+    "answer": "Proposed",
+    "evidence_hint": "Top center of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Household Type Description for Code 8?",
+    "answer": "If household is not Group 1, 2, 3, 4, 5, 6 or 7",
+    "evidence_hint": "Table 1, Row 8, Household Type Description column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for Household Type Code 5?",
+    "answer": "0.9514",
+    "evidence_hint": "Table 2, Row 5, ALL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for Household Type Code 7?",
+    "answer": "0.9692",
+    "evidence_hint": "Table 2, Row 7, BI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL factor for Household Type Code 1?",
+    "answer": "1.2023",
+    "evidence_hint": "Table 2, Row 1, COL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for Household Type Code 3?",
+    "answer": "0.9999",
+    "evidence_hint": "Table 2, Row 3, MP column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the OTC factor for Household Type Code 4?",
+    "answer": "0.9491",
+    "evidence_hint": "Table 2, Row 4, OTC column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the Youthful Married PNI household type?",
+    "answer": "1.0500",
+    "evidence_hint": "Lookup Code 1 in Table 1, then find BI in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL factor for the Child in Household household type?",
+    "answer": "1.0173",
+    "evidence_hint": "Lookup Code 3 in Table 1, then find COL in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the Senior PNI Household household type?",
+    "answer": "1.0539",
+    "evidence_hint": "Lookup Code 5 in Table 1, then find PD in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for the Married Household household type?",
+    "answer": "1.0281",
+    "evidence_hint": "Lookup Code 6 in Table 1, then find UIM in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for the Single Household household type?",
+    "answer": "0.9669",
+    "evidence_hint": "Lookup Code 7 in Table 1, then find UMBI in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type Code corresponds to the description 'If household is not Group 1, 2, 3 or 4 and either PNI or Spouse 1 age > 64'?",
+    "answer": "Code 5",
+    "evidence_hint": "Table 1, Row 5, Household Type Description column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for the household type described as 'If household is not Group 1, 2, 3, 4, 5, 6 or 7'?",
+    "answer": "0.9729",
+    "evidence_hint": "Lookup description in Table 1 (Code 8), then find ALL in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for the household type where 'PNI < 21 and Marital Status = Married/Domestic Partner Widow(er)'?",
+    "answer": "1.0056",
+    "evidence_hint": "Lookup description in Table 1 (Code 1), then find MP in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the OTC factor for the household type where 'PNI < 21 and PNI Marital Status = Single'?",
+    "answer": "1.0592",
+    "evidence_hint": "Lookup description in Table 1 (Code 2), then find OTC in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the household type that mentions 'any rated driver is a Child 2 of the PNI, has an age < 25 and is single'?",
+    "answer": "1.0423",
+    "evidence_hint": "Lookup description in Table 1 (Code 3), then find PD in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for the household type that mentions 'any rated driver who is not the PNI or Spouse 1 age > 64'?",
+    "answer": "0.9819",
+    "evidence_hint": "Lookup description in Table 1 (Code 4), then find UIM in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for the household type that mentions 'marital status of all rated drivers in household = Married/Widow(er)/Domestic Partner'?",
+    "answer": "1.0281",
+    "evidence_hint": "Lookup description in Table 1 (Code 6), then find UMBI in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the household type that mentions 'marital status of all rated drivers in household = Single'?",
+    "answer": "0.9692",
+    "evidence_hint": "Lookup description in Table 1 (Code 7), then find BI in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type has an ALL factor of 1.0455?",
+    "answer": "Child in Household",
+    "evidence_hint": "Lookup ALL factor 1.0455 in Table 2 (Code 3), then find Household Type in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type has a BI factor of 0.9003?",
+    "answer": "Senior in Household",
+    "evidence_hint": "Lookup BI factor 0.9003 in Table 2 (Code 4), then find Household Type in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type has a COL factor of 1.0180?",
+    "answer": "Senior PNI Household",
+    "evidence_hint": "Lookup COL factor 1.0180 in Table 2 (Code 5), then find Household Type in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type has an MP factor of 1.0281?",
+    "answer": "Married Household",
+    "evidence_hint": "Lookup MP factor 1.0281 in Table 2 (Code 6), then find Household Type in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type has an OTC factor of 0.9993?",
+    "answer": "Single Household",
+    "evidence_hint": "Lookup OTC factor 0.9993 in Table 2 (Code 7), then find Household Type in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Type has a PD factor of 0.9259?",
+    "answer": "Other Household",
+    "evidence_hint": "Lookup PD factor 0.9259 in Table 2 (Code 8), then find Household Type in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which Household Types have a UIM factor of 1.0056?",
+    "answer": "Youthful Married PNI and Youthful Single PNI",
+    "evidence_hint": "Lookup UIM factor 1.0056 in Table 2 (Codes 1 and 2), then find Household Types in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with an ALL factor of 0.9491?",
+    "answer": "If household is not Group 1, 2 or 3 and if any rated driver who is not the PNI or Spouse 1 age > 64",
+    "evidence_hint": "Lookup ALL factor 0.9491 in Table 2 (Code 4), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with a BI factor of 1.0806?",
+    "answer": "If household is not Group 1, 2, 3 or 4 and either PNI or Spouse 1 age > 64",
+    "evidence_hint": "Lookup BI factor 1.0806 in Table 2 (Code 5), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with a COL factor of 1.0087?",
+    "answer": "If household is not Group 1, 2, 3, 4 or 5 and marital status of all rated drivers in household = Married/Widow(er)/Domestic Partner",
+    "evidence_hint": "Lookup COL factor 1.0087 in Table 2 (Code 6), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with an MP factor of 0.9669?",
+    "answer": "If household is not Group 1, 2, 3, 4, 5 or 6 and marital status of all rated drivers in household = Single",
+    "evidence_hint": "Lookup MP factor 0.9669 in Table 2 (Code 7), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with an OTC factor of 0.9729?",
+    "answer": "If household is not Group 1, 2, 3, 4, 5, 6 or 7",
+    "evidence_hint": "Lookup OTC factor 0.9729 in Table 2 (Code 8), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with a PD factor of 1.0423?",
+    "answer": "If household is not Group 1 or 2 and if any rated driver is a Child 2 of the PNI, has an age < 25 and is single.",
+    "evidence_hint": "Lookup PD factor 1.0423 in Table 2 (Code 3), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with a UIM factor of 0.9999?",
+    "answer": "If household is not Group 1 or 2 and if any rated driver is a Child 2 of the PNI, has an age < 25 and is single.",
+    "evidence_hint": "Lookup UIM factor 0.9999 in Table 2 (Code 3), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Household Type Description for the code with a UMBI factor of 0.9819?",
+    "answer": "If household is not Group 1, 2 or 3 and if any rated driver who is not the PNI or Spouse 1 age > 64",
+    "evidence_hint": "Lookup UMBI factor 0.9819 in Table 2 (Code 4), then find Description in Table 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for the household type that ignores the relationship of any other driver in the household and has PNI < 21 and Marital Status = Married/Domestic Partner Widow(er)?",
+    "answer": "1.0592",
+    "evidence_hint": "Lookup description in Table 1 (Code 1), then find ALL in Table 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the household type that ignores the relationship of any other driver in the household and has PNI < 21 and PNI Marital Status = Single?",
+    "answer": "1.0500",
+    "evidence_hint": "Lookup description in Table 1 (Code 2), then find BI in Table 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have an ALL factor greater than 1.0?",
+    "answer": "Four",
+    "evidence_hint": "Table 2, ALL column: Codes 1 (1.0592), 2 (1.0592), 3 (1.0455), and 6 (1.0132) are > 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Codes have the highest ALL factor?",
+    "answer": "Codes 1 and 2",
+    "evidence_hint": "Table 2, ALL column: Codes 1 and 2 both have 1.0592, which is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the lowest BI factor?",
+    "answer": "Code 4",
+    "evidence_hint": "Table 2, BI column: Code 4 has 0.9003, which is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest COL factors?",
+    "answer": "0.2489",
+    "evidence_hint": "Table 2, COL column: Highest is 1.2023 (Codes 1 & 2), lowest is 0.9534 (Code 8). 1.2023 - 0.9534 = 0.2489"
+  },
+  {
+    "level": "L3",
+    "question": "Are the ALL factors for Youthful Married PNI and Youthful Single PNI the same?",
+    "answer": "Yes, both are 1.0592.",
+    "evidence_hint": "Table 2, ALL column for Codes 1 and 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is higher for Code 5: BI or COL?",
+    "answer": "BI is higher.",
+    "evidence_hint": "Table 2, Row 5: BI is 1.0806, COL is 1.0180"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the MP and OTC factors for Code 7?",
+    "answer": "1.9662",
+    "evidence_hint": "Table 2, Row 7: MP is 0.9669, OTC is 0.9993. 0.9669 + 0.9993 = 1.9662"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the PD factors for Codes 3, 4, and 5 from highest to lowest.",
+    "answer": "Code 5 (1.0539), Code 3 (1.0423), Code 4 (0.9322)",
+    "evidence_hint": "Table 2, PD column for Codes 3, 4, and 5"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have a UIM factor exactly equal to their UMBI factor?",
+    "answer": "All 8 codes",
+    "evidence_hint": "Table 2: UIM and UMBI columns are identical for all rows 1 through 8"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the highest MP factor?",
+    "answer": "Code 5",
+    "evidence_hint": "Table 2, MP column: Code 5 has 1.0983, which is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the lowest OTC factor?",
+    "answer": "Code 4",
+    "evidence_hint": "Table 2, OTC column: Code 4 has 0.9491, which is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the ALL factors for Codes 1 and 2?",
+    "answer": "1.0592",
+    "evidence_hint": "Table 2, ALL column: Both are 1.0592, so the average is 1.0592"
+  },
+  {
+    "level": "L3",
+    "question": "Is the PD factor for Married Household greater than or less than 1.0?",
+    "answer": "Less than 1.0",
+    "evidence_hint": "Table 2, PD column for Code 6 is 0.9925"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has a BI factor closest to 1.0?",
+    "answer": "Code 8",
+    "evidence_hint": "Table 2, BI column: Code 8 is 1.0028 (difference of 0.0028), which is closer than Code 6 (1.0046)"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have a COL factor less than 1.0?",
+    "answer": "Three",
+    "evidence_hint": "Table 2, COL column: Codes 4 (0.9891), 7 (0.9809), and 8 (0.9534) are < 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the ALL factor and the BI factor for Code 3?",
+    "answer": "0.0305",
+    "evidence_hint": "Table 2, Row 3: ALL is 1.0455, BI is 1.0150. 1.0455 - 1.0150 = 0.0305"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the largest absolute difference between its COL and MP factors?",
+    "answer": "Codes 1 and 2",
+    "evidence_hint": "Table 2: Codes 1 and 2 have COL 1.2023 and MP 1.0056 (difference 0.1967), which is the largest"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Household Type Codes where the ALL factor is exactly equal to the OTC factor?",
+    "answer": "Yes, all 8 codes have identical ALL and OTC factors.",
+    "evidence_hint": "Table 2: ALL and OTC columns match exactly for every row"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the lowest UMBI factor?",
+    "answer": "Code 8",
+    "evidence_hint": "Table 2, UMBI column: Code 8 has 0.9349, which is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI factors for the two Senior household types (Codes 4 and 5)?",
+    "answer": "1.9809",
+    "evidence_hint": "Table 2, BI column: Code 4 is 0.9003, Code 5 is 1.0806. 0.9003 + 1.0806 = 1.9809"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have a PD factor greater than 1.0?",
+    "answer": "Four",
+    "evidence_hint": "Table 2, PD column: Codes 1 (1.1041), 2 (1.1041), 3 (1.0423), and 5 (1.0539) are > 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Codes have the highest PD factor?",
+    "answer": "Codes 1 and 2",
+    "evidence_hint": "Table 2, PD column: Codes 1 and 2 both have 1.1041, which is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the UIM factor for Code 6 and Code 7?",
+    "answer": "0.0612",
+    "evidence_hint": "Table 2, UIM column: Code 6 is 1.0281, Code 7 is 0.9669. 1.0281 - 0.9669 = 0.0612"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the ALL factors for Codes 6, 7, and 8 from lowest to highest.",
+    "answer": "Code 8 (0.9729), Code 7 (0.9993), Code 6 (1.0132)",
+    "evidence_hint": "Table 2, ALL column for Codes 6, 7, and 8"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has a higher MP factor: Child in Household or Senior in Household?",
+    "answer": "Child in Household",
+    "evidence_hint": "Table 2, MP column: Child in Household (Code 3) is 0.9999, Senior in Household (Code 4) is 0.9819"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the ALL factor and BI factor for Code 8?",
+    "answer": "1.9757",
+    "evidence_hint": "Table 2, Row 8: ALL is 0.9729, BI is 1.0028. 0.9729 + 1.0028 = 1.9757"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have an MP factor less than 1.0?",
+    "answer": "Four",
+    "evidence_hint": "Table 2, MP column: Codes 3 (0.9999), 4 (0.9819), 7 (0.9669), and 8 (0.9349) are < 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the lowest COL factor?",
+    "answer": "Code 8",
+    "evidence_hint": "Table 2, COL column: Code 8 has 0.9534, which is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest UIM factors?",
+    "answer": "0.1634",
+    "evidence_hint": "Table 2, UIM column: Highest is 1.0983 (Code 5), lowest is 0.9349 (Code 8). 1.0983 - 0.9349 = 0.1634"
+  },
+  {
+    "level": "L3",
+    "question": "Are the BI factors for Codes 1 and 2 the same?",
+    "answer": "Yes, both are 1.0500.",
+    "evidence_hint": "Table 2, BI column for Codes 1 and 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is lower for Code 6: PD or UIM?",
+    "answer": "PD is lower.",
+    "evidence_hint": "Table 2, Row 6: PD is 0.9925, UIM is 1.0281"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the COL and PD factors for Code 4?",
+    "answer": "1.9213",
+    "evidence_hint": "Table 2, Row 4: COL is 0.9891, PD is 0.9322. 0.9891 + 0.9322 = 1.9213"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the BI factors for Codes 1, 3, and 6 from highest to lowest.",
+    "answer": "Code 1 (1.0500), Code 3 (1.0150), Code 6 (1.0046)",
+    "evidence_hint": "Table 2, BI column for Codes 1, 3, and 6"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have a UMBI factor greater than 1.0?",
+    "answer": "Four",
+    "evidence_hint": "Table 2, UMBI column: Codes 1 (1.0056), 2 (1.0056), 5 (1.0983), and 6 (1.0281) are > 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the highest BI factor?",
+    "answer": "Code 5",
+    "evidence_hint": "Table 2, BI column: Code 5 has 1.0806, which is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the lowest PD factor?",
+    "answer": "Code 8",
+    "evidence_hint": "Table 2, PD column: Code 8 has 0.9259, which is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the ALL factor for Code 5 and Code 4?",
+    "answer": "0.0023",
+    "evidence_hint": "Table 2, ALL column: Code 5 is 0.9514, Code 4 is 0.9491. 0.9514 - 0.9491 = 0.0023"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Household Type Codes where the MP factor is exactly equal to the UIM factor?",
+    "answer": "Yes, all 8 codes have identical MP and UIM factors.",
+    "evidence_hint": "Table 2: MP and UIM columns match exactly for every row"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the largest absolute difference between its BI and PD factors?",
+    "answer": "Code 8",
+    "evidence_hint": "Table 2: Code 8 has BI 1.0028 and PD 0.9259 (difference 0.0769), which is the largest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the UMBI factors for the two Youthful household types (Codes 1 and 2)?",
+    "answer": "2.0112",
+    "evidence_hint": "Table 2, UMBI column: Code 1 is 1.0056, Code 2 is 1.0056. 1.0056 + 1.0056 = 2.0112"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have a BI factor less than 1.0?",
+    "answer": "Two",
+    "evidence_hint": "Table 2, BI column: Codes 4 (0.9003) and 7 (0.9692) are < 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has a higher COL factor: Married Household or Single Household?",
+    "answer": "Married Household",
+    "evidence_hint": "Table 2, COL column: Married Household (Code 6) is 1.0087, Single Household (Code 7) is 0.9809"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the OTC factor for Code 1 and Code 8?",
+    "answer": "0.0863",
+    "evidence_hint": "Table 2, OTC column: Code 1 is 1.0592, Code 8 is 0.9729. 1.0592 - 0.9729 = 0.0863"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the MP factors for Codes 2, 4, and 6 from lowest to highest.",
+    "answer": "Code 4 (0.9819), Code 2 (1.0056), Code 6 (1.0281)",
+    "evidence_hint": "Table 2, MP column for Codes 2, 4, and 6"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has the lowest ALL factor?",
+    "answer": "Code 4",
+    "evidence_hint": "Table 2, ALL column: Code 4 has 0.9491, which is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PD and UIM factors for Code 5?",
+    "answer": "2.1522",
+    "evidence_hint": "Table 2, Row 5: PD is 1.0539, UIM is 1.0983. 1.0539 + 1.0983 = 2.1522"
+  },
+  {
+    "level": "L3",
+    "question": "How many Household Type Codes have an OTC factor greater than 1.0?",
+    "answer": "Four",
+    "evidence_hint": "Table 2, OTC column: Codes 1 (1.0592), 2 (1.0592), 3 (1.0455), and 6 (1.0132) are > 1.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Household Type Code has a higher BI factor: Senior in Household or Senior PNI Household?",
+    "answer": "Senior PNI Household",
+    "evidence_hint": "Table 2, BI column: Senior PNI Household (Code 5) is 1.0806, Senior in Household (Code 4) is 0.9003"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the UMBI factor for Code 3 and Code 4?",
+    "answer": "0.0180",
+    "evidence_hint": "Table 2, UMBI column: Code 3 is 0.9999, Code 4 is 0.9819. 0.9999 - 0.9819 = 0.0180"
+  },
+  {
+    "level": "L3",
+    "question": "Are the COL factors for Codes 1 and 2 the same?",
+    "answer": "Yes, both are 1.2023.",
+    "evidence_hint": "Table 2, COL column for Codes 1 and 2"
+  }
+]

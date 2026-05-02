@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the report mentioned at the top of the page?",
+    "answer": "Digital News Report 2022",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of people in Portugal consume none of the listed news sources weekly?",
+    "answer": "2%",
+    "evidence_hint": "First paragraph of the text block on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of people in Nigeria consume none of the listed news sources weekly?",
+    "answer": "<1%",
+    "evidence_hint": "First paragraph of the text block on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of people in Kenya consume none of the listed news sources weekly?",
+    "answer": "<1%",
+    "evidence_hint": "First paragraph of the text block on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of people in South Africa consume none of the listed news sources weekly?",
+    "answer": "1%",
+    "evidence_hint": "First paragraph of the text block on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people using TV as a news source in Germany in 2013?",
+    "answer": "82%",
+    "evidence_hint": "Germany line chart, starting point of the TV line."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people using TV as a news source in Germany in 2022?",
+    "answer": "65%",
+    "evidence_hint": "Germany line chart, ending point of the TV line."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people using Print as a news source in Germany in 2013?",
+    "answer": "63%",
+    "evidence_hint": "Germany line chart, starting point of the Print line."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people using Print as a news source in Germany in 2022?",
+    "answer": "26%",
+    "evidence_hint": "Germany line chart, ending point of the Print line."
+  },
+  {
+    "level": "L1",
+    "question": "Why is there no data for 2014 in the Germany news source chart?",
+    "answer": "Due to a scripting error in the survey.",
+    "evidence_hint": "Note below the Q3 text under the Germany chart."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the US sample said they were very or extremely interested in news in 2015?",
+    "answer": "67%",
+    "evidence_hint": "Text block under 'Falling interest in the news', first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the US sample said they were very or extremely interested in news today (2022)?",
+    "answer": "47%",
+    "evidence_hint": "Text block under 'Falling interest in the news', first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people very or extremely interested in news in Argentina in 2017?",
+    "answer": "77%",
+    "evidence_hint": "Chart for Argentina under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people very or extremely interested in news in Brazil in 2015?",
+    "answer": "82%",
+    "evidence_hint": "Chart for Brazil under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people very or extremely interested in news in Spain in 2015?",
+    "answer": "85%",
+    "evidence_hint": "Chart for Spain under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people very or extremely interested in news in the UK in 2022?",
+    "answer": "43%",
+    "evidence_hint": "Chart for UK under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people very or extremely interested in news in Germany in 2015?",
+    "answer": "74%",
+    "evidence_hint": "Chart for Germany under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the proportion of people very or extremely interested in news in Finland in 2022?",
+    "answer": "67%",
+    "evidence_hint": "Chart for Finland under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for the 2015-22 samples in the 'interest in news' chart?",
+    "answer": "n≈2000",
+    "evidence_hint": "Note Q1c at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Which US president's term is associated with a significant decline in news interest according to the text?",
+    "answer": "Joe Biden",
+    "evidence_hint": "Text block under 'Falling interest in the news', first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "In the Germany chart, which news source started at 18% in 2013 and ended at 39% in 2022?",
+    "answer": "Social media",
+    "evidence_hint": "Germany line chart, matching the start and end values to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In the Germany chart, which news source started at 60% in 2013 and ended at 68% in 2022?",
+    "answer": "Online (incl. social media)",
+    "evidence_hint": "Germany line chart, matching the start and end values to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In the Germany chart, which news source started at 51% in 2013 and ended at 32% in 2022?",
+    "answer": "Radio news",
+    "evidence_hint": "Germany line chart, matching the start and end values to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In the Germany chart, which news source started at 1% in 2013 and ended at 5% in 2022?",
+    "answer": "None of these",
+    "evidence_hint": "Germany line chart, matching the start and end values to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries are listed as having a 2% proportion of consuming none of the listed news sources weekly?",
+    "answer": "Portugal and Finland",
+    "evidence_hint": "First paragraph of the text block on the left."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries are listed as having a <1% proportion of consuming none of the listed news sources weekly?",
+    "answer": "Nigeria and Kenya",
+    "evidence_hint": "First paragraph of the text block on the left."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which four countries have seen falls in news interest going on for some time?",
+    "answer": "Argentina, Brazil, Spain, and the United Kingdom",
+    "evidence_hint": "Text block under 'Falling interest in the news', first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which group of nations is mentioned as bucking the trend of falling news interest due to less political or economic turmoil?",
+    "answer": "Richer Central/Western European nations",
+    "evidence_hint": "Text block under 'Falling interest in the news', second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two structural changes mentioned that may relate to the generalised decline in news interest?",
+    "answer": "The shift to online and the nature of the news cycle itself.",
+    "evidence_hint": "Text block under 'Falling interest in the news', third paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'largest falls' chart, what are the start and end years for Argentina's data?",
+    "answer": "2017 and 2022",
+    "evidence_hint": "X-axis labels under the Argentina chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'more stable levels' chart, what are the start and end years for Sweden's data?",
+    "answer": "2016 and 2022",
+    "evidence_hint": "X-axis labels under the Sweden chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'more stable levels' chart, what are the start and end years for Switzerland's data?",
+    "answer": "2016 and 2022",
+    "evidence_hint": "X-axis labels under the Switzerland chart."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for Brazil between 2015 and 2022?",
+    "answer": "From 82% to 57%",
+    "evidence_hint": "Chart for Brazil under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for Spain between 2015 and 2022?",
+    "answer": "From 85% to 55%",
+    "evidence_hint": "Chart for Spain under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for the UK between 2015 and 2022?",
+    "answer": "From 70% to 43%",
+    "evidence_hint": "Chart for UK under 'Selected countries with largest falls'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for Germany between 2015 and 2022?",
+    "answer": "From 74% to 57%",
+    "evidence_hint": "Chart for Germany under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for Sweden between 2016 and 2022?",
+    "answer": "From 56% to 51%",
+    "evidence_hint": "Chart for Sweden under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for Switzerland between 2016 and 2022?",
+    "answer": "From 59% to 50%",
+    "evidence_hint": "Chart for Switzerland under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage drop in news interest for the Netherlands between 2015 and 2022?",
+    "answer": "From 57% to 55%",
+    "evidence_hint": "Chart for Netherlands under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage change in news interest for Finland between 2015 and 2022?",
+    "answer": "It increased from 64% to 67%",
+    "evidence_hint": "Chart for Finland under 'Selected countries with more stable levels'."
+  },
+  {
+    "level": "L2",
+    "question": "Which news source in Germany had the highest usage proportion in 2013?",
+    "answer": "TV",
+    "evidence_hint": "Germany line chart, identifying the highest starting point (82%)."
+  },
+  {
+    "level": "L2",
+    "question": "Which news source in Germany had the highest usage proportion in 2022?",
+    "answer": "Online (incl. social media)",
+    "evidence_hint": "Germany line chart, identifying the highest ending point (68%)."
+  },
+  {
+    "level": "L2",
+    "question": "Which news source in Germany had the lowest usage proportion in 2013?",
+    "answer": "None of these",
+    "evidence_hint": "Germany line chart, identifying the lowest starting point (1%)."
+  },
+  {
+    "level": "L2",
+    "question": "Which news source in Germany had the lowest usage proportion in 2022?",
+    "answer": "None of these",
+    "evidence_hint": "Germany line chart, identifying the lowest ending point (5%)."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions a minority of people who are active online but disconnected from news. What demographic characteristics are associated with them?",
+    "answer": "Younger or less well educated.",
+    "evidence_hint": "Text block under 'Falling interest in the news', third paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What event is mentioned as continuing while the trend of falling news interest accelerated?",
+    "answer": "The COVID-19 pandemic.",
+    "evidence_hint": "Text block under 'Falling interest in the news', first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What would the figure for 'no news' in Germany have been without a methodology change?",
+    "answer": "4%",
+    "evidence_hint": "Note below the Q3 text under the Germany chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which country in the 'largest falls' category had the highest initial interest level shown?",
+    "answer": "Spain, at 85% in 2015.",
+    "evidence_hint": "Comparing the starting percentages in the 'largest falls' charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which country in the 'largest falls' category had the lowest final interest level shown?",
+    "answer": "UK, at 43% in 2022.",
+    "evidence_hint": "Comparing the ending percentages in the 'largest falls' charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which country in the 'more stable levels' category had the highest initial interest level shown?",
+    "answer": "Germany, at 74% in 2015.",
+    "evidence_hint": "Comparing the starting percentages in the 'more stable levels' charts."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the proportion of TV news usage in Germany decrease from 2013 to 2022?",
+    "answer": "17 percentage points.",
+    "evidence_hint": "Germany line chart: 82% - 65% = 17%."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the proportion of Print news usage in Germany decrease from 2013 to 2022?",
+    "answer": "37 percentage points.",
+    "evidence_hint": "Germany line chart: 63% - 26% = 37%."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the proportion of Online news usage in Germany increase from 2013 to 2022?",
+    "answer": "8 percentage points.",
+    "evidence_hint": "Germany line chart: 68% - 60% = 8%."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the proportion of Social media news usage in Germany increase from 2013 to 2022?",
+    "answer": "21 percentage points.",
+    "evidence_hint": "Germany line chart: 39% - 18% = 21%."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the proportion of Radio news usage in Germany decrease from 2013 to 2022?",
+    "answer": "19 percentage points.",
+    "evidence_hint": "Germany line chart: 51% - 32% = 19%."
+  },
+  {
+    "level": "L3",
+    "question": "Which news source in Germany experienced the largest percentage point drop between 2013 and 2022?",
+    "answer": "Print, with a 37 percentage point drop.",
+    "evidence_hint": "Comparing the calculated drops: TV (17), Print (37), Radio (19)."
+  },
+  {
+    "level": "L3",
+    "question": "Which news source in Germany experienced the largest percentage point increase between 2013 and 2022?",
+    "answer": "Social media, with a 21 percentage point increase.",
+    "evidence_hint": "Comparing the calculated increases: Online (8), Social media (21), None of these (4)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2013, what was the difference in usage proportion between TV and Print in Germany?",
+    "answer": "19 percentage points.",
+    "evidence_hint": "Germany line chart 2013 values: TV (82%) - Print (63%) = 19%."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, what was the difference in usage proportion between Online and TV in Germany?",
+    "answer": "3 percentage points.",
+    "evidence_hint": "Germany line chart 2022 values: Online (68%) - TV (65%) = 3%."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, what was the difference in usage proportion between Social media and Print in Germany?",
+    "answer": "13 percentage points.",
+    "evidence_hint": "Germany line chart 2022 values: Social media (39%) - Print (26%) = 13%."
+  },
+  {
+    "level": "L3",
+    "question": "Did Social media usage surpass Print usage in Germany by 2022?",
+    "answer": "Yes, Social media was 39% and Print was 26%.",
+    "evidence_hint": "Comparing the 2022 values for Social media and Print in the Germany chart."
+  },
+  {
+    "level": "L3",
+    "question": "Did Online news usage surpass TV usage in Germany by 2022?",
+    "answer": "Yes, Online was 68% and TV was 65%.",
+    "evidence_hint": "Comparing the 2022 values for Online and TV in the Germany chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the listed news sources in Germany saw an increase in usage from 2013 to 2022?",
+    "answer": "Three: Online, Social media, and None of these.",
+    "evidence_hint": "Analyzing the start and end points of all lines in the Germany chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the listed news sources in Germany saw a decrease in usage from 2013 to 2022?",
+    "answer": "Three: TV, Print, and Radio news.",
+    "evidence_hint": "Analyzing the start and end points of all lines in the Germany chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for Argentina from 2017 to 2022?",
+    "answer": "29 percentage points.",
+    "evidence_hint": "Argentina chart: 77% - 48% = 29%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for Brazil from 2015 to 2022?",
+    "answer": "25 percentage points.",
+    "evidence_hint": "Brazil chart: 82% - 57% = 25%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for Spain from 2015 to 2022?",
+    "answer": "30 percentage points.",
+    "evidence_hint": "Spain chart: 85% - 55% = 30%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for the UK from 2015 to 2022?",
+    "answer": "27 percentage points.",
+    "evidence_hint": "UK chart: 70% - 43% = 27%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for the USA from 2015 to 2022?",
+    "answer": "20 percentage points.",
+    "evidence_hint": "USA chart: 67% - 47% = 20%."
+  },
+  {
+    "level": "L3",
+    "question": "Among the 'largest falls' countries, which one had the greatest absolute percentage point drop in news interest?",
+    "answer": "Spain, with a 30 percentage point drop.",
+    "evidence_hint": "Comparing the calculated drops: Argentina (29), Brazil (25), Spain (30), UK (27), USA (20)."
+  },
+  {
+    "level": "L3",
+    "question": "Among the 'largest falls' countries, which one had the smallest absolute percentage point drop in news interest?",
+    "answer": "USA, with a 20 percentage point drop.",
+    "evidence_hint": "Comparing the calculated drops: Argentina (29), Brazil (25), Spain (30), UK (27), USA (20)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for Germany from 2015 to 2022?",
+    "answer": "17 percentage points.",
+    "evidence_hint": "Germany chart: 74% - 57% = 17%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for Sweden from 2016 to 2022?",
+    "answer": "5 percentage points.",
+    "evidence_hint": "Sweden chart: 56% - 51% = 5%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for Switzerland from 2016 to 2022?",
+    "answer": "9 percentage points.",
+    "evidence_hint": "Switzerland chart: 59% - 50% = 9%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point decline in news interest for the Netherlands from 2015 to 2022?",
+    "answer": "2 percentage points.",
+    "evidence_hint": "Netherlands chart: 57% - 55% = 2%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point change in news interest for Finland from 2015 to 2022?",
+    "answer": "An increase of 3 percentage points.",
+    "evidence_hint": "Finland chart: 67% - 64% = +3%."
+  },
+  {
+    "level": "L3",
+    "question": "Among the 'more stable levels' countries, which one had the largest absolute percentage point drop?",
+    "answer": "Germany, with a 17 percentage point drop.",
+    "evidence_hint": "Comparing the calculated drops: Germany (17), Sweden (5), Switzerland (9), Netherlands (2)."
+  },
+  {
+    "level": "L3",
+    "question": "Among the 'more stable levels' countries, which one had the smallest absolute percentage point drop?",
+    "answer": "Netherlands, with a 2 percentage point drop.",
+    "evidence_hint": "Comparing the calculated drops: Germany (17), Sweden (5), Switzerland (9), Netherlands (2)."
+  },
+  {
+    "level": "L3",
+    "question": "Which country is the only one shown in the charts to have an increase in the proportion of people very or extremely interested in news?",
+    "answer": "Finland.",
+    "evidence_hint": "Observing the start and end points of all 10 country charts; only Finland goes up (64% to 67%)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2022 news interest levels of the UK and the USA. Which is higher and by how much?",
+    "answer": "USA is higher by 4 percentage points.",
+    "evidence_hint": "USA 2022 is 47%, UK 2022 is 43%. 47% - 43% = 4%."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2022 news interest levels of Germany and Brazil. Which is higher?",
+    "answer": "They are equal at 57%.",
+    "evidence_hint": "Germany 2022 is 57%, Brazil 2022 is 57%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2022 news interest percentages for the five countries in the 'largest falls' group?",
+    "answer": "50%",
+    "evidence_hint": "Sum of 48, 57, 55, 43, 47 is 250. 250 / 5 = 50%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2022 news interest percentages for the five countries in the 'more stable levels' group?",
+    "answer": "56%",
+    "evidence_hint": "Sum of 57, 51, 50, 55, 67 is 280. 280 / 5 = 56%."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the average 2022 news interest in the 'more stable' group compared to the 'largest falls' group?",
+    "answer": "6 percentage points higher.",
+    "evidence_hint": "56% (more stable average) - 50% (largest falls average) = 6%."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'largest falls' group, how many countries ended up with a news interest level below 50% in 2022?",
+    "answer": "Three: Argentina, UK, USA.",
+    "evidence_hint": "Checking 2022 values: Argentina (48%), UK (43%), USA (47%)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'more stable levels' group, how many countries ended up with a news interest level below 50% in 2022?",
+    "answer": "None.",
+    "evidence_hint": "Checking 2022 values: Germany (57%), Sweden (51%), Switzerland (50%), Netherlands (55%), Finland (67%). All are 50% or above."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had a higher news interest in its starting year: Brazil (2015) or Argentina (2017)?",
+    "answer": "Brazil, at 82% compared to Argentina's 77%.",
+    "evidence_hint": "Comparing the starting values of Brazil and Argentina charts."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had a higher news interest in 2022: Spain or the Netherlands?",
+    "answer": "They were equal at 55%.",
+    "evidence_hint": "Comparing the 2022 values of Spain and Netherlands charts."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, how does the timeline of the US news interest decline differ from Argentina, Brazil, Spain, and the UK?",
+    "answer": "While the other countries have seen falls going on for some time, the US interest remained high during the Trump years and declined significantly since Joe Biden became president.",
+    "evidence_hint": "Text block under 'Falling interest in the news', first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Is the decline in news interest in Germany (17 points) larger or smaller than the decline in the USA (20 points)?",
+    "answer": "Smaller.",
+    "evidence_hint": "Comparing the calculated drop for Germany (17) to the USA (20)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the percentage of people consuming no listed news sources in Portugal to that in South Africa?",
+    "answer": "2 to 1.",
+    "evidence_hint": "Portugal is 2%, South Africa is 1%. Ratio is 2:1."
+  },
+  {
+    "level": "L3",
+    "question": "If the 'no news' figure in Germany had been 4% without a methodology change, how much lower is the actual 2013 figure shown in the chart?",
+    "answer": "3 percentage points lower.",
+    "evidence_hint": "The chart shows 1% for 2013. 4% - 1% = 3%."
+  },
+  {
+    "level": "L3",
+    "question": "In the Germany chart, which two news sources have lines that cross the Print line between 2013 and 2022?",
+    "answer": "Social media and Radio news.",
+    "evidence_hint": "Print drops from 63 to 26. Social media rises from 18 to 39. Radio drops from 51 to 32. Both cross the Print line."
+  },
+  {
+    "level": "L3",
+    "question": "In the Germany chart, which line crosses the TV line between 2013 and 2022?",
+    "answer": "Online (incl. social media).",
+    "evidence_hint": "TV drops from 82 to 65. Online rises from 60 to 68, crossing TV."
+  },
+  {
+    "level": "L3",
+    "question": "In the Germany chart, which two news sources have lines that cross the Radio news line between 2013 and 2022?",
+    "answer": "Social media and Print.",
+    "evidence_hint": "Radio drops from 51 to 32. Social media rises from 18 to 39. Print drops from 63 to 26. Both cross the Radio line."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the news sources in Germany in 2022 from highest to lowest proportion.",
+    "answer": "Online, TV, Social media, Radio news, Print, None of these.",
+    "evidence_hint": "Sorting 2022 values: Online (68), TV (65), Social media (39), Radio (32), Print (26), None (5)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the news sources in Germany in 2013 from highest to lowest proportion.",
+    "answer": "TV, Print, Online, Radio news, Social media, None of these.",
+    "evidence_hint": "Sorting 2013 values: TV (82), Print (63), Online (60), Radio (51), Social media (18), None (1)."
+  },
+  {
+    "level": "L3",
+    "question": "Which countries in the 'more stable levels' group have the shortest time span of data shown?",
+    "answer": "Sweden and Switzerland, which both show data from 2016 to 2022.",
+    "evidence_hint": "Comparing x-axis ranges: Germany, Netherlands, Finland are 2015-2022 (7 years). Sweden and Switzerland are 2016-2022 (6 years)."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the 'largest falls' group has the shortest time span of data shown?",
+    "answer": "Argentina, which shows data from 2017 to 2022.",
+    "evidence_hint": "Comparing x-axis ranges: Brazil, Spain, UK, USA are 2015-2022 (7 years). Argentina is 2017-2022 (5 years)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between the 'more stable levels' countries and their political/economic situation?",
+    "answer": "They are richer Central/Western European nations with less political or economic turmoil over the past few years.",
+    "evidence_hint": "Connecting the 'more stable levels' chart title to the text mentioning countries that 'buck these trends' being richer Central/Western European nations with less turmoil."
+  }
+]

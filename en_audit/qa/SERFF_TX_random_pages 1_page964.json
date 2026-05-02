@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the page?",
+    "answer": "SHENANDOAH LIFE INSURANCE COMPANY",
+    "evidence_hint": "Title section at the top of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What type of policy are these rates for?",
+    "answer": "Medicare Supplement Policy",
+    "evidence_hint": "Subtitle under the company name."
+  },
+  {
+    "level": "L1",
+    "question": "Which standardized plan is shown in the document?",
+    "answer": "Standardized Plan C",
+    "evidence_hint": "Subtitle under 'Medicare Supplement Policy'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date printed at the bottom right of the page?",
+    "answer": "11/16/2020",
+    "evidence_hint": "Bottom right corner of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What state abbreviation is printed at the bottom left of the page?",
+    "answer": "TX",
+    "evidence_hint": "Bottom left corner of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the amount of the one-time policy fee?",
+    "answer": "$25",
+    "evidence_hint": "Footnote stating 'The rates above do not include a one time $25 policy fee.'"
+  },
+  {
+    "level": "L1",
+    "question": "Is there a modal loading fee?",
+    "answer": "No, the document states 'There is no modal loading.'",
+    "evidence_hint": "Footnote below the rates table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the area factor for the 'Rest of State'?",
+    "answer": "1.00",
+    "evidence_hint": "Area Factors section at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the area factor for zip codes 776-779?",
+    "answer": "1.10",
+    "evidence_hint": "Area Factors section, corresponding to '776-779, 783-785'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the area factor for zip codes 750-753?",
+    "answer": "1.20",
+    "evidence_hint": "Area Factors section, corresponding to '750-753, 760-761, 770-775'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Non-Tobacco Female at attained age 65?",
+    "answer": "3,197",
+    "evidence_hint": "Row 65, Non-Tobacco Female column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Tobacco Male at attained age 99?",
+    "answer": "6,801",
+    "evidence_hint": "Row 99, Tobacco Male column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Non-Tobacco Male at attained age 80?",
+    "answer": "5,232",
+    "evidence_hint": "Row 80, Non-Tobacco Male column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Tobacco Female at attained age 70?",
+    "answer": "4,007",
+    "evidence_hint": "Row 70, Tobacco Female column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Non-Tobacco Female at attained age 0-64?",
+    "answer": "N/A",
+    "evidence_hint": "Row 0-64, Non-Tobacco Female column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Tobacco Male at attained age 68?",
+    "answer": "4,265",
+    "evidence_hint": "Row 68, Tobacco Male column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Non-Tobacco Male at attained age 90?",
+    "answer": "5,796",
+    "evidence_hint": "Row 90, Non-Tobacco Male column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Tobacco Female at attained age 85?",
+    "answer": "5,350",
+    "evidence_hint": "Row 85, Tobacco Female column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Non-Tobacco Female at attained age 75?",
+    "answer": "4,158",
+    "evidence_hint": "Row 75, Non-Tobacco Female column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Tobacco Male at attained age 72?",
+    "answer": "4,918",
+    "evidence_hint": "Row 72, Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 66-year-old Non-Tobacco Male?",
+    "answer": "3,674",
+    "evidence_hint": "Cross-reference row 66 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "How much does an 82-year-old Tobacco Female pay annually?",
+    "answer": "5,179",
+    "evidence_hint": "Cross-reference row 82 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the rate for a 77-year-old Non-Tobacco Female.",
+    "answer": "4,335",
+    "evidence_hint": "Cross-reference row 77 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the annual cost for a 95-year-old Tobacco Male.",
+    "answer": "6,654",
+    "evidence_hint": "Cross-reference row 95 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What amount is listed for a 71-year-old Non-Tobacco Male?",
+    "answer": "4,294",
+    "evidence_hint": "Cross-reference row 71 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for an 88-year-old Tobacco Female?",
+    "answer": "5,502",
+    "evidence_hint": "Cross-reference row 88 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "How much is the gross annual premium for a 93-year-old Non-Tobacco Female?",
+    "answer": "5,151",
+    "evidence_hint": "Cross-reference row 93 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the cost for a 69-year-old Tobacco Male?",
+    "answer": "4,441",
+    "evidence_hint": "Cross-reference row 69 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the premium for an 84-year-old Non-Tobacco Male.",
+    "answer": "5,482",
+    "evidence_hint": "Cross-reference row 84 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What rate applies to a 74-year-old Tobacco Female?",
+    "answer": "4,519",
+    "evidence_hint": "Cross-reference row 74 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 97-year-old Non-Tobacco Female?",
+    "answer": "5,268",
+    "evidence_hint": "Cross-reference row 97 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "How much does a 79-year-old Tobacco Male pay?",
+    "answer": "5,737",
+    "evidence_hint": "Cross-reference row 79 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for an 81-year-old Non-Tobacco Male?",
+    "answer": "5,296",
+    "evidence_hint": "Cross-reference row 81 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the rate for a 91-year-old Tobacco Female.",
+    "answer": "5,643",
+    "evidence_hint": "Cross-reference row 91 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 76-year-old Non-Tobacco Female?",
+    "answer": "4,247",
+    "evidence_hint": "Cross-reference row 76 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the annual cost for an 86-year-old Tobacco Male.",
+    "answer": "6,215",
+    "evidence_hint": "Cross-reference row 86 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What amount is listed for a 98-year-old Non-Tobacco Male?",
+    "answer": "6,091",
+    "evidence_hint": "Cross-reference row 98 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 73-year-old Tobacco Female?",
+    "answer": "4,400",
+    "evidence_hint": "Cross-reference row 73 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "How much is the gross annual premium for an 89-year-old Non-Tobacco Female?",
+    "answer": "4,999",
+    "evidence_hint": "Cross-reference row 89 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the cost for a 67-year-old Tobacco Male?",
+    "answer": "4,085",
+    "evidence_hint": "Cross-reference row 67 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the premium for a 94-year-old Non-Tobacco Male.",
+    "answer": "5,959",
+    "evidence_hint": "Cross-reference row 94 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What rate applies to an 83-year-old Tobacco Female?",
+    "answer": "5,237",
+    "evidence_hint": "Cross-reference row 83 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 78-year-old Non-Tobacco Female?",
+    "answer": "4,418",
+    "evidence_hint": "Cross-reference row 78 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "How much does a 92-year-old Tobacco Male pay?",
+    "answer": "6,537",
+    "evidence_hint": "Cross-reference row 92 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for an 87-year-old Non-Tobacco Male?",
+    "answer": "5,645",
+    "evidence_hint": "Cross-reference row 87 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the rate for a 96-year-old Tobacco Female.",
+    "answer": "5,818",
+    "evidence_hint": "Cross-reference row 96 with Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 65-year-old Non-Tobacco Female?",
+    "answer": "3,197",
+    "evidence_hint": "Cross-reference row 65 with Non-Tobacco Female column."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the annual cost for an 80-year-old Tobacco Male.",
+    "answer": "5,813",
+    "evidence_hint": "Cross-reference row 80 with Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What amount is listed for a 75-year-old Non-Tobacco Male?",
+    "answer": "4,783",
+    "evidence_hint": "Cross-reference row 75 with Non-Tobacco Male column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a 99-year-old Tobacco Female?",
+    "answer": "5,918",
+    "evidence_hint": "Cross-reference row 99 with Tobacco Female column."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a 65-year-old Tobacco Male pay compared to a 65-year-old Non-Tobacco Male?",
+    "answer": "411",
+    "evidence_hint": "Calculate 4,085 (Tobacco Male) - 3,674 (Non-Tobacco Male) at age 65."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between a 70-year-old Non-Tobacco Female and a 70-year-old Tobacco Female?",
+    "answer": "399",
+    "evidence_hint": "Calculate 4,007 (Tobacco Female) - 3,608 (Non-Tobacco Female) at age 70."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the premium for an 80-year-old Tobacco Male than an 80-year-old Non-Tobacco Male?",
+    "answer": "581",
+    "evidence_hint": "Calculate 5,813 (Tobacco Male) - 5,232 (Non-Tobacco Male) at age 80."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between a 90-year-old Non-Tobacco Female and a 90-year-old Tobacco Female?",
+    "answer": "560",
+    "evidence_hint": "Calculate 5,597 (Tobacco Female) - 5,037 (Non-Tobacco Female) at age 90."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a 99-year-old Tobacco Male pay compared to a 99-year-old Non-Tobacco Male?",
+    "answer": "675",
+    "evidence_hint": "Calculate 6,801 (Tobacco Male) - 6,126 (Non-Tobacco Male) at age 99."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between a 75-year-old Non-Tobacco Male and a 75-year-old Non-Tobacco Female?",
+    "answer": "625",
+    "evidence_hint": "Calculate 4,783 (Non-Tobacco Male) - 4,158 (Non-Tobacco Female) at age 75."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the premium for an 85-year-old Tobacco Male than an 85-year-old Tobacco Female?",
+    "answer": "804",
+    "evidence_hint": "Calculate 6,154 (Tobacco Male) - 5,350 (Tobacco Female) at age 85."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between a 95-year-old Non-Tobacco Male and a 95-year-old Non-Tobacco Female?",
+    "answer": "784",
+    "evidence_hint": "Calculate 5,991 (Non-Tobacco Male) - 5,207 (Non-Tobacco Female) at age 95."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a 68-year-old Tobacco Male pay compared to a 68-year-old Tobacco Female?",
+    "answer": "557",
+    "evidence_hint": "Calculate 4,265 (Tobacco Male) - 3,708 (Tobacco Female) at age 68."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between a 72-year-old Non-Tobacco Male and a 72-year-old Non-Tobacco Female?",
+    "answer": "577",
+    "evidence_hint": "Calculate 4,427 (Non-Tobacco Male) - 3,850 (Non-Tobacco Female) at age 72."
+  },
+  {
+    "level": "L3",
+    "question": "If a 65-year-old Non-Tobacco Female pays the one-time policy fee, what is her total initial cost?",
+    "answer": "3,222",
+    "evidence_hint": "Calculate 3,197 (premium) + 25 (policy fee)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total initial cost for a 70-year-old Tobacco Male including the policy fee?",
+    "answer": "4,630",
+    "evidence_hint": "Calculate 4,605 (premium) + 25 (policy fee)."
+  },
+  {
+    "level": "L3",
+    "question": "If an 80-year-old Non-Tobacco Male pays the policy fee, what is his total initial cost?",
+    "answer": "5,257",
+    "evidence_hint": "Calculate 5,232 (premium) + 25 (policy fee)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total initial cost for a 90-year-old Tobacco Female including the policy fee?",
+    "answer": "5,622",
+    "evidence_hint": "Calculate 5,597 (premium) + 25 (policy fee)."
+  },
+  {
+    "level": "L3",
+    "question": "If a 99-year-old Tobacco Male pays the policy fee, what is his total initial cost?",
+    "answer": "6,826",
+    "evidence_hint": "Calculate 6,801 (premium) + 25 (policy fee)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a 65-year-old Non-Tobacco Female in zip code 750?",
+    "answer": "3,836.40",
+    "evidence_hint": "Calculate 3,197 (premium) * 1.20 (Area Factor for 750)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a 70-year-old Tobacco Male in zip code 776?",
+    "answer": "5,065.50",
+    "evidence_hint": "Calculate 4,605 (premium) * 1.10 (Area Factor for 776)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for an 80-year-old Non-Tobacco Male in the 'Rest of State'?",
+    "answer": "5,232",
+    "evidence_hint": "Calculate 5,232 (premium) * 1.00 (Area Factor for Rest of State)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a 90-year-old Tobacco Female in zip code 782?",
+    "answer": "6,716.40",
+    "evidence_hint": "Calculate 5,597 (premium) * 1.20 (Area Factor for 782)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a 99-year-old Tobacco Male in zip code 785?",
+    "answer": "7,481.10",
+    "evidence_hint": "Calculate 6,801 (premium) * 1.10 (Area Factor for 785)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Non-Tobacco Female from age 65 to age 66?",
+    "answer": "0",
+    "evidence_hint": "Calculate 3,197 (age 66) - 3,197 (age 65)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Tobacco Male from age 67 to age 68?",
+    "answer": "180",
+    "evidence_hint": "Calculate 4,265 (age 68) - 4,085 (age 67)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Non-Tobacco Male from age 79 to age 80?",
+    "answer": "69",
+    "evidence_hint": "Calculate 5,232 (age 80) - 5,163 (age 79)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Tobacco Female from age 89 to age 90?",
+    "answer": "44",
+    "evidence_hint": "Calculate 5,597 (age 90) - 5,553 (age 89)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Non-Tobacco Female from age 98 to age 99?",
+    "answer": "29",
+    "evidence_hint": "Calculate 5,325 (age 99) - 5,296 (age 98)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average premium for a 65-year-old across all four categories (Non-Tobacco Female/Male, Tobacco Female/Male)?",
+    "answer": "3,626.75",
+    "evidence_hint": "Calculate (3,197 + 3,674 + 3,551 + 4,085) / 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average premium for a 99-year-old across all four categories?",
+    "answer": "6,042.50",
+    "evidence_hint": "Calculate (5,325 + 6,126 + 5,918 + 6,801) / 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which category has the highest premium at age 85?",
+    "answer": "Tobacco Male",
+    "evidence_hint": "Compare 4,815, 5,542, 5,350, and 6,154 at age 85. 6,154 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which category has the lowest premium at age 75?",
+    "answer": "Non-Tobacco Female",
+    "evidence_hint": "Compare 4,158, 4,783, 4,621, and 5,313 at age 75. 4,158 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "At what age does the Non-Tobacco Female premium first exceed 4,000?",
+    "answer": "Age 74",
+    "evidence_hint": "Scan Non-Tobacco Female column: age 73 is 3,959, age 74 is 4,061."
+  },
+  {
+    "level": "L3",
+    "question": "At what age does the Tobacco Male premium first exceed 5,000?",
+    "answer": "Age 73",
+    "evidence_hint": "Scan Tobacco Male column: age 72 is 4,918, age 73 is 5,058."
+  },
+  {
+    "level": "L3",
+    "question": "At what age does the Non-Tobacco Male premium first exceed 6,000?",
+    "answer": "Age 96",
+    "evidence_hint": "Scan Non-Tobacco Male column: age 95 is 5,991, age 96 is 6,023."
+  },
+  {
+    "level": "L3",
+    "question": "At what age does the Tobacco Female premium first exceed 4,500?",
+    "answer": "Age 74",
+    "evidence_hint": "Scan Tobacco Female column: age 73 is 4,400, age 74 is 4,519."
+  },
+  {
+    "level": "L3",
+    "question": "Is the premium for a 70-year-old Tobacco Female higher or lower than a 75-year-old Non-Tobacco Female?",
+    "answer": "Lower",
+    "evidence_hint": "Compare 4,007 (70 TF) to 4,158 (75 NTF)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the premium for an 80-year-old Non-Tobacco Male higher or lower than an 85-year-old Tobacco Female?",
+    "answer": "Lower",
+    "evidence_hint": "Compare 5,232 (80 NTM) to 5,350 (85 TF)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for a married couple, both 65, one Non-Tobacco Male and one Non-Tobacco Female?",
+    "answer": "6,871",
+    "evidence_hint": "Calculate 3,674 (NTM) + 3,197 (NTF) at age 65."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for a married couple, both 75, one Tobacco Male and one Tobacco Female?",
+    "answer": "9,934",
+    "evidence_hint": "Calculate 5,313 (TM) + 4,621 (TF) at age 75."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for a married couple, both 85, one Non-Tobacco Male and one Tobacco Female?",
+    "answer": "10,892",
+    "evidence_hint": "Calculate 5,542 (NTM) + 5,350 (TF) at age 85."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for a married couple, both 95, one Tobacco Male and one Non-Tobacco Female?",
+    "answer": "11,861",
+    "evidence_hint": "Calculate 6,654 (TM) + 5,207 (NTF) at age 95."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a 65-year-old Tobacco Male in zip code 750 pay compared to the 'Rest of State'?",
+    "answer": "817",
+    "evidence_hint": "Calculate (4,085 * 1.20) - (4,085 * 1.00) = 4,902 - 4,085."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a 70-year-old Non-Tobacco Female in zip code 776 pay compared to the 'Rest of State'?",
+    "answer": "360.80",
+    "evidence_hint": "Calculate (3,608 * 1.10) - (3,608 * 1.00) = 3,968.80 - 3,608."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in premium for a Non-Tobacco Male from age 65 to age 99?",
+    "answer": "Approximately 66.74%",
+    "evidence_hint": "Calculate (6,126 - 3,674) / 3,674."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in premium for a Tobacco Female from age 65 to age 99?",
+    "answer": "Approximately 66.66%",
+    "evidence_hint": "Calculate (5,918 - 3,551) / 3,551."
+  },
+  {
+    "level": "L3",
+    "question": "Does the premium for a Non-Tobacco Female increase by the same amount every year from age 65 to 67?",
+    "answer": "Yes, it increases by 0 each year, remaining at 3,197.",
+    "evidence_hint": "Observe rows 65, 66, and 67 for Non-Tobacco Female."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Area Factor between zip code 750 and zip code 776?",
+    "answer": "0.10",
+    "evidence_hint": "Calculate 1.20 (for 750) - 1.10 (for 776)."
+  },
+  {
+    "level": "L3",
+    "question": "If a 65-year-old Non-Tobacco Male lives in zip code 750 and pays the policy fee, what is his total initial cost?",
+    "answer": "4,433.80",
+    "evidence_hint": "Calculate (3,674 * 1.20) + 25."
+  },
+  {
+    "level": "L3",
+    "question": "If a 70-year-old Tobacco Female lives in zip code 776 and pays the policy fee, what is her total initial cost?",
+    "answer": "4,432.70",
+    "evidence_hint": "Calculate (4,007 * 1.10) + 25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the premium for a 99-year-old Tobacco Male to a 65-year-old Tobacco Male?",
+    "answer": "Approximately 1.66",
+    "evidence_hint": "Calculate 6,801 / 4,085."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the premium for a 99-year-old Non-Tobacco Female to a 65-year-old Non-Tobacco Female?",
+    "answer": "Approximately 1.67",
+    "evidence_hint": "Calculate 5,325 / 3,197."
+  },
+  {
+    "level": "L3",
+    "question": "How many age rows have the exact same premium for a Non-Tobacco Female?",
+    "answer": "Three rows",
+    "evidence_hint": "Ages 65, 66, and 67 all have the premium 3,197."
+  }
+]

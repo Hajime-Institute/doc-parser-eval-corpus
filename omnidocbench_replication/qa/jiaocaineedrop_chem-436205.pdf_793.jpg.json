@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What does $\\Delta_o$ represent in metal ions?",
+    "answer": "It represents the difference between d-orbitals in metal ions.",
+    "evidence_hint": "First sentence of Figure 7 caption."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation for Ligand field stabilization energy (LFSE)?",
+    "answer": "LFSE = -0.4x + 0.6y",
+    "evidence_hint": "Second paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What does 'x' represent in the LFSE equation?",
+    "answer": "The number of electrons in lower energy orbitals.",
+    "evidence_hint": "Second paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What does 'y' represent in the LFSE equation?",
+    "answer": "The number of electrons in higher energy orbitals.",
+    "evidence_hint": "Second paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LFSE of Iron (III)?",
+    "answer": "Iron (III) has a LFSE of zero.",
+    "evidence_hint": "Second paragraph, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What type of electron is Iron (III) classified as in the text?",
+    "answer": "It is a $d^5$ electron.",
+    "evidence_hint": "First paragraph, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "In what row of the periodic table is iron (III) located?",
+    "answer": "The fourth row.",
+    "evidence_hint": "First paragraph, fourth sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What happens to $\\Delta_o$ going up the periodic table?",
+    "answer": "$\\Delta_o$ decreases going up the periodic table.",
+    "evidence_hint": "First paragraph, fourth sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What exception is noted among the donor atoms in the binding site of lactoferrin?",
+    "answer": "Histidine is the exception.",
+    "evidence_hint": "First paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What type of donors are typically involved in weak field interactions?",
+    "answer": "Sigma and pi donors.",
+    "evidence_hint": "First paragraph, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "Which electrons are impacted by the size of $\\Delta_o$ according to Figure 7?",
+    "answer": "It only impacts $d_4-d_7$ electrons.",
+    "evidence_hint": "Figure 7 caption, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What geometry do $d^5$ metal ions usually form when bound to six ligands?",
+    "answer": "An octahedral complex.",
+    "evidence_hint": "Second paragraph, fourth sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What ion causes a slight change in geometry in lactoferrin?",
+    "answer": "The carbonate ion.",
+    "evidence_hint": "Second paragraph, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the resulting geometry configuration in lactoferrin due to the carbonate ion?",
+    "answer": "A distorted octahedral configuration.",
+    "evidence_hint": "Second paragraph, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What are the labels of the lower energy orbitals in the diagrams?",
+    "answer": "xy, xz, and yz.",
+    "evidence_hint": "Labels under the bottom three lines in both diagrams."
+  },
+  {
+    "level": "L1",
+    "question": "What are the labels of the higher energy orbitals in the diagrams?",
+    "answer": "$x^2-y^2$ and $z^2$.",
+    "evidence_hint": "Labels under the top two lines in both diagrams."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the left diagram?",
+    "answer": "Small $\\Delta_o$ (Weak Field)",
+    "evidence_hint": "Text directly below the left diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the right diagram?",
+    "answer": "Large $\\Delta_o$ (Strong Field)",
+    "evidence_hint": "Text directly below the right diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the URL provided at the bottom of the page?",
+    "answer": "https://chem.libretexts.org/@go/page/436352",
+    "evidence_hint": "Footer, bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the section number at the bottom center of the page?",
+    "answer": "10.3.6",
+    "evidence_hint": "Footer, bottom center."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Small $\\Delta_o$ (Weak Field)\" diagram, how many total electrons are shown as arrows?",
+    "answer": "There are 5 total electrons.",
+    "evidence_hint": "Count of arrows in the left diagram."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Large $\\Delta_o$ (Strong Field)\" diagram, how many electrons are in the lower energy orbitals?",
+    "answer": "There are 5 electrons in the lower energy orbitals.",
+    "evidence_hint": "Count of arrows in the xy, xz, and yz orbitals of the right diagram."
+  },
+  {
+    "level": "L2",
+    "question": "How many electrons are in the higher energy orbitals in the \"Small $\\Delta_o$ (Weak Field)\" diagram?",
+    "answer": "There are 2 electrons.",
+    "evidence_hint": "Count of arrows in the $x^2-y^2$ and $z^2$ orbitals of the left diagram."
+  },
+  {
+    "level": "L2",
+    "question": "Which diagram shows paired electrons in the lower energy orbitals?",
+    "answer": "The \"Large $\\Delta_o$ (Strong Field)\" diagram.",
+    "evidence_hint": "Observation of up/down arrow pairs in the right diagram."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the text and the diagrams, which diagram represents Iron (III) in lactoferrin?",
+    "answer": "The \"Small $\\Delta_o$ (Weak Field)\" diagram.",
+    "evidence_hint": "Text states Iron (III) in lactoferrin has a \"weak field\", matching the left diagram's title."
+  },
+  {
+    "level": "L2",
+    "question": "Why does Iron (III) in lactoferrin match the \"Small $\\Delta_o$\" diagram?",
+    "answer": "Because it has a weak field, meaning its d-electrons will occupy the higher energy orbitals and won't pair up.",
+    "evidence_hint": "First paragraph, last sentence combined with the visual of the left diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three factors listed that contribute to $\\Delta_o$?",
+    "answer": "The formal charge of the ion, the location of the ion on the periodic table, and the types of ligands in the system.",
+    "evidence_hint": "First paragraph, first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "How does the size of $\\Delta_o$ affect electron pairing according to the Figure 7 caption?",
+    "answer": "If $\\Delta_o$ is small, electrons move to higher orbitals; if large, the jump is too high so they pair up.",
+    "evidence_hint": "Figure 7 caption, second sentence."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Large $\\Delta_o$\" diagram, which specific orbital contains only one electron?",
+    "answer": "The yz orbital.",
+    "evidence_hint": "Observation of the right diagram's lower orbitals."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Small $\\Delta_o$\" diagram, which specific orbitals contain exactly one electron?",
+    "answer": "The xy, xz, yz, $x^2-y^2$, and $z^2$ orbitals.",
+    "evidence_hint": "Observation of all orbitals in the left diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between sigma/pi donors and the distance between d-orbitals?",
+    "answer": "They are typically involved in weak field interactions, which means a smaller distance between d-orbitals ($\\Delta_o$).",
+    "evidence_hint": "First paragraph, third sentence."
+  },
+  {
+    "level": "L2",
+    "question": "How does the LFSE of zero affect Iron (III)'s ability to form bonds?",
+    "answer": "It means no other ligand position provides a lower LFSE, so iron forms stable bonds in any geometry configuration.",
+    "evidence_hint": "Second paragraph, third sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of paired electrons between the Strong Field and Weak Field diagrams?",
+    "answer": "The Strong Field has 2 pairs, while the Weak Field has 0 pairs.",
+    "evidence_hint": "Comparison of up/down arrow pairs between both diagrams."
+  },
+  {
+    "level": "L2",
+    "question": "Which orbitals are completely empty in the \"Large $\\Delta_o$ (Strong Field)\" diagram?",
+    "answer": "The $x^2-y^2$ and $z^2$ orbitals.",
+    "evidence_hint": "Observation of the top orbitals in the right diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say about the donor atoms in lactoferrin's binding site, excluding histidine?",
+    "answer": "They are all sigma and pi donors.",
+    "evidence_hint": "First paragraph, second sentence."
+  },
+  {
+    "level": "L2",
+    "question": "How does the position of iron (III) on the periodic table relate to its $\\Delta_o$?",
+    "answer": "It is in the fourth row, and since $\\Delta_o$ decreases going up the table, this contributes to its weak field.",
+    "evidence_hint": "First paragraph, fourth and fifth sentences."
+  },
+  {
+    "level": "L2",
+    "question": "What figure is referenced when discussing the usual geometry of $d^5$ metal ions bound to six ligands?",
+    "answer": "Figure 8.",
+    "evidence_hint": "Second paragraph, fourth sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of electrons in the $x^2-y^2$ orbital between the two diagrams?",
+    "answer": "The Small $\\Delta_o$ diagram has 1, while the Large $\\Delta_o$ diagram has 0.",
+    "evidence_hint": "Comparison of the $x^2-y^2$ orbital in both diagrams."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of electrons in the xy orbital between the two diagrams?",
+    "answer": "The Small $\\Delta_o$ diagram has 1, while the Large $\\Delta_o$ diagram has 2.",
+    "evidence_hint": "Comparison of the xy orbital in both diagrams."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of electrons in the xz orbital between the two diagrams?",
+    "answer": "The Small $\\Delta_o$ diagram has 1, while the Large $\\Delta_o$ diagram has 2.",
+    "evidence_hint": "Comparison of the xz orbital in both diagrams."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of electrons in the yz orbital between the two diagrams?",
+    "answer": "There is no difference; both have 1 electron.",
+    "evidence_hint": "Comparison of the yz orbital in both diagrams."
+  },
+  {
+    "level": "L2",
+    "question": "According to the LFSE equation, what variables are multiplied by -0.4 and 0.6 respectively?",
+    "answer": "The variable 'x' is multiplied by -0.4, and 'y' is multiplied by 0.6.",
+    "evidence_hint": "Second paragraph, second sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What does LFSE stand for and what can it suggest?",
+    "answer": "Ligand field stabilization energy; it can suggest the preferred geometry of an ion.",
+    "evidence_hint": "Second paragraph, first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What causes the distorted octahedral configuration in lactoferrin compared to the usual octahedral complex?",
+    "answer": "The carbonate ion causes a slight change in the geometry.",
+    "evidence_hint": "Second paragraph, last sentence."
+  },
+  {
+    "level": "L2",
+    "question": "In the context of the diagrams, what does the vertical arrow labeled $\\Delta_o$ indicate?",
+    "answer": "It indicates the energy difference between the lower d-orbitals and higher d-orbitals.",
+    "evidence_hint": "Visual interpretation of the arrow spanning the gap between orbital levels, combined with the Figure 7 caption."
+  },
+  {
+    "level": "L2",
+    "question": "Which diagram illustrates the scenario where \"the jump into the next orbital would be too high\"?",
+    "answer": "The \"Large $\\Delta_o$ (Strong Field)\" diagram.",
+    "evidence_hint": "Figure 7 caption matched with the right diagram showing empty higher orbitals."
+  },
+  {
+    "level": "L2",
+    "question": "Which diagram illustrates the scenario where \"it requires less energy for the electrons to move up... than it does to pair up\"?",
+    "answer": "The \"Small $\\Delta_o$ (Weak Field)\" diagram.",
+    "evidence_hint": "Figure 7 caption matched with the left diagram showing unpaired electrons in higher orbitals."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any paired electrons in the $x^2-y^2$ or $z^2$ orbitals in either diagram?",
+    "answer": "No, they either have one electron or are empty.",
+    "evidence_hint": "Observation of the top orbitals in both diagrams."
+  },
+  {
+    "level": "L2",
+    "question": "How many total orbitals are depicted in each diagram?",
+    "answer": "There are 5 orbitals depicted in each diagram.",
+    "evidence_hint": "Counting the horizontal lines (xy, xz, yz, $x^2-y^2$, $z^2$) in either diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total number of electrons depicted in the \"Large $\\Delta_o$ (Strong Field)\" diagram?",
+    "answer": "There are 5 electrons.",
+    "evidence_hint": "Counting the arrows in the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the LFSE for the \"Small $\\Delta_o$ (Weak Field)\" diagram using the provided equation.",
+    "answer": "The LFSE is 0. (x=3, y=2; LFSE = -0.4(3) + 0.6(2) = -1.2 + 1.2 = 0).",
+    "evidence_hint": "Applying the LFSE equation to the electron counts in the left diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the LFSE for the \"Large $\\Delta_o$ (Strong Field)\" diagram using the provided equation.",
+    "answer": "The LFSE is -2.0. (x=5, y=0; LFSE = -0.4(5) + 0.6(0) = -2.0).",
+    "evidence_hint": "Applying the LFSE equation to the electron counts in the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the LFSE calculations, which diagram corresponds to the LFSE of Iron (III) as stated in the text?",
+    "answer": "The \"Small $\\Delta_o$ (Weak Field)\" diagram, which has an LFSE of 0.",
+    "evidence_hint": "Matching the calculated LFSE of 0 from the left diagram to the text stating Iron (III) has an LFSE of zero."
+  },
+  {
+    "level": "L3",
+    "question": "If a metal ion had 6 electrons in a strong field, how many would be in the lower energy orbitals based on the diagram's pattern?",
+    "answer": "6 electrons, as they would pair up in the xy, xz, and yz orbitals before jumping to the higher ones.",
+    "evidence_hint": "Extrapolating the filling pattern from the \"Large $\\Delta_o$\" diagram."
+  },
+  {
+    "level": "L3",
+    "question": "If a metal ion had 4 electrons in a weak field, how many would be in the higher energy orbitals?",
+    "answer": "1 electron, as the first 3 fill the lower orbitals singly, and the 4th moves to the higher orbital.",
+    "evidence_hint": "Extrapolating the filling pattern from the \"Small $\\Delta_o$\" diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the electron configuration of the xy orbital in both diagrams.",
+    "answer": "In the weak field it has 1 unpaired electron; in the strong field it has 2 paired electrons.",
+    "evidence_hint": "Direct comparison of the xy orbital between the left and right diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Why does Iron (III) have an LFSE of zero?",
+    "answer": "Because it is a $d^5$ electron in a weak field, meaning x=3 and y=2, which calculates to -0.4(3) + 0.6(2) = 0.",
+    "evidence_hint": "Combining the text's description of Iron (III) with the LFSE equation and the weak field diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What would happen to the LFSE if Iron (III) were in a strong field instead of a weak field?",
+    "answer": "The LFSE would be -2.0 instead of 0, because all 5 electrons would be in the lower orbitals.",
+    "evidence_hint": "Calculating LFSE using the \"Large $\\Delta_o$\" diagram values (x=5, y=0)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the presence of sigma and pi donors in lactoferrin affect the electron configuration of Iron (III)?",
+    "answer": "They create a weak field, causing the 5 d-electrons to remain unpaired and occupy both lower and higher energy orbitals.",
+    "evidence_hint": "Synthesizing the first paragraph's explanation of donors, weak fields, and electron pairing."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the $\\Delta_o$ arrow and the orbital lines in the diagrams?",
+    "answer": "The arrow spans the vertical gap between the lower group of three orbitals and the upper group of two orbitals, representing the energy difference.",
+    "evidence_hint": "Visual analysis of the diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "If $\\Delta_o$ increases, what is the expected change in the y variable of the LFSE equation for a $d^5$ ion?",
+    "answer": "The y variable would decrease from 2 to 0, as electrons would pair in the lower orbitals instead of jumping the larger gap.",
+    "evidence_hint": "Comparing the y values between the Small $\\Delta_o$ and Large $\\Delta_o$ diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "If $\\Delta_o$ decreases, what is the expected change in the x variable of the LFSE equation for a $d^5$ ion in a strong field?",
+    "answer": "The x variable would decrease from 5 to 3, as electrons would unpair and move to higher orbitals.",
+    "evidence_hint": "Comparing the x values between the Large $\\Delta_o$ and Small $\\Delta_o$ diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the distance between d-orbitals larger in lactoferrin or in a typical strong field complex?",
+    "answer": "It is larger in a strong field complex, because lactoferrin has a weak field which means a smaller distance between d-orbitals.",
+    "evidence_hint": "Deducing from the text that weak field = smaller distance, and lactoferrin has a weak field."
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the number of unpaired electrons in the \"Large $\\Delta_o$\" diagram.",
+    "answer": "There is 1 unpaired electron in the yz orbital.",
+    "evidence_hint": "Counting single arrows in the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the number of unpaired electrons in the \"Small $\\Delta_o$\" diagram.",
+    "answer": "There are 5 unpaired electrons.",
+    "evidence_hint": "Counting single arrows in the left diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of electrons in lower orbitals to higher orbitals in the weak field diagram?",
+    "answer": "The ratio is 3 to 2.",
+    "evidence_hint": "Comparing the count of arrows in the bottom vs top orbitals of the left diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of electrons in lower orbitals to higher orbitals in the strong field diagram?",
+    "answer": "The ratio is 5 to 0.",
+    "evidence_hint": "Comparing the count of arrows in the bottom vs top orbitals of the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "How does the formal charge of the ion relate to the diagrams shown?",
+    "answer": "Formal charge is one of the factors that contribute to $\\Delta_o$, which determines whether the ion follows the weak field or strong field diagram.",
+    "evidence_hint": "Connecting the first sentence of paragraph 1 to the diagram titles."
+  },
+  {
+    "level": "L3",
+    "question": "If an ion has an LFSE of -0.8 and is in a weak field with 2 electrons in the higher orbitals, how many electrons are in the lower orbitals?",
+    "answer": "There are 5 electrons in the lower orbitals. (-0.4x + 0.6(2) = -0.8 -> -0.4x + 1.2 = -0.8 -> -0.4x = -2.0 -> x = 5).",
+    "evidence_hint": "Algebraic calculation using the provided LFSE equation."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, why wouldn't the $\\Delta_o$ size impact $d^3$ electrons?",
+    "answer": "Because the text explicitly notes that the $\\Delta_o$ size \"only impacts $d_4-d_7$ electrons\".",
+    "evidence_hint": "Applying the constraint from the Figure 7 caption to a specific case."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net difference in LFSE between the strong field and weak field configurations for a $d^5$ ion?",
+    "answer": "The difference is 2.0 (|-2.0 - 0| = 2.0).",
+    "evidence_hint": "Calculating LFSE for both diagrams and finding the absolute difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific orbitals are considered \"lower energy orbitals\" based on their position relative to the $\\Delta_o$ arrow?",
+    "answer": "The xy, xz, and yz orbitals.",
+    "evidence_hint": "Visual interpretation of the orbitals at the bottom of the $\\Delta_o$ arrow."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific orbitals are considered \"higher energy orbitals\" based on their position relative to the $\\Delta_o$ arrow?",
+    "answer": "The $x^2-y^2$ and $z^2$ orbitals.",
+    "evidence_hint": "Visual interpretation of the orbitals at the top of the $\\Delta_o$ arrow."
+  },
+  {
+    "level": "L3",
+    "question": "In the LFSE equation, which term represents the destabilization energy from electrons in higher orbitals?",
+    "answer": "The + 0.6y term.",
+    "evidence_hint": "Deducing from the equation where 'y' is the number of electrons in higher energy orbitals."
+  },
+  {
+    "level": "L3",
+    "question": "In the LFSE equation, which term represents the stabilization energy from electrons in lower orbitals?",
+    "answer": "The - 0.4x term.",
+    "evidence_hint": "Deducing from the equation where 'x' is the number of electrons in lower energy orbitals."
+  },
+  {
+    "level": "L3",
+    "question": "If a $d^6$ ion is in a strong field, what would be the value of x and y?",
+    "answer": "x=6 and y=0, because all 6 electrons would pair up in the three lower orbitals.",
+    "evidence_hint": "Applying strong field filling rules to 6 electrons."
+  },
+  {
+    "level": "L3",
+    "question": "If a $d^6$ ion is in a weak field, what would be the value of x and y?",
+    "answer": "x=4 and y=2, because 5 electrons would singly fill all orbitals, and the 6th would pair in a lower orbital.",
+    "evidence_hint": "Applying weak field filling rules to 6 electrons."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the LFSE for a $d^6$ ion in a strong field.",
+    "answer": "The LFSE is -2.4. (LFSE = -0.4(6) + 0.6(0) = -2.4).",
+    "evidence_hint": "Calculating LFSE using x=6, y=0."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the LFSE for a $d^6$ ion in a weak field.",
+    "answer": "The LFSE is -0.4. (LFSE = -0.4(4) + 0.6(2) = -1.6 + 1.2 = -0.4).",
+    "evidence_hint": "Calculating LFSE using x=4, y=2."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the logical connection between the periodic table row and the electron configuration of Iron (III) in lactoferrin?",
+    "answer": "Iron is in the 4th row where $\\Delta_o$ is smaller compared to lower rows, contributing to a weak field and an unpaired electron configuration.",
+    "evidence_hint": "Synthesizing the first paragraph's statements about periodic table location, $\\Delta_o$ decrease, and weak field effects."
+  },
+  {
+    "level": "L3",
+    "question": "How does the carbonate ion's effect on lactoferrin contrast with the typical behavior of $d^5$ metal ions?",
+    "answer": "Typically $d^5$ ions form a regular octahedral complex with six ligands, but the carbonate ion causes a distorted octahedral configuration.",
+    "evidence_hint": "Contrasting the typical behavior described in paragraph 2 with the specific exception caused by the carbonate ion."
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence in Figure 7 shows that the \"Large $\\Delta_o$\" requires more energy to reach the higher orbitals?",
+    "answer": "The vertical arrow labeled $\\Delta_o$ is visibly longer in the \"Large $\\Delta_o$\" diagram than in the \"Small $\\Delta_o$\" diagram.",
+    "evidence_hint": "Comparing the lengths of the $\\Delta_o$ arrows in both diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "If an electron moves from the xy orbital to the $x^2-y^2$ orbital, how does this affect the 'x' and 'y' variables in the LFSE equation?",
+    "answer": "'x' decreases by 1, and 'y' increases by 1.",
+    "evidence_hint": "Applying the definitions of x (lower orbitals) and y (higher orbitals) to an electron transition."
+  },
+  {
+    "level": "L3",
+    "question": "Why is histidine mentioned as an exception in the text?",
+    "answer": "It is the only donor atom in the binding site of lactoferrin that is not strictly a sigma and pi donor involved in the weak field interactions described.",
+    "evidence_hint": "Analyzing the parenthetical exception in the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of electron pairs shown across both diagrams in Figure 7?",
+    "answer": "There are 2 pairs, both located in the Large $\\Delta_o$ diagram.",
+    "evidence_hint": "Aggregating the count of up/down arrow pairs across both diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the LFSE equation applies universally as described, what is the LFSE of an empty d-orbital system (x=0, y=0)?",
+    "answer": "The LFSE is 0. (LFSE = -0.4(0) + 0.6(0) = 0).",
+    "evidence_hint": "Applying the LFSE equation to a zero-electron scenario."
+  },
+  {
+    "level": "L3",
+    "question": "Which configuration (strong or weak field) maximizes the number of unpaired electrons for a $d^5$ ion?",
+    "answer": "The weak field configuration, which has 5 unpaired electrons compared to 1 in the strong field.",
+    "evidence_hint": "Comparing the number of unpaired arrows between the two diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagrams, what is the maximum capacity of the lower energy orbitals?",
+    "answer": "6 electrons, since there are 3 orbitals and each can hold a pair, as seen partially in the strong field diagram.",
+    "evidence_hint": "Deducing orbital capacity from the presence of paired arrows in the xy and xz orbitals."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagrams, what is the maximum capacity of the higher energy orbitals?",
+    "answer": "4 electrons, since there are 2 orbitals.",
+    "evidence_hint": "Deducing orbital capacity based on the 2 available orbital lines ($x^2-y^2$, $z^2$)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text justify that Iron (III) forms stable bonds in any geometry configuration?",
+    "answer": "By stating its LFSE is zero, meaning no other ligand position would provide a lower LFSE.",
+    "evidence_hint": "Second paragraph, third sentence."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the term \"weak field\" and the variable $\\Delta_o$?",
+    "answer": "A weak field corresponds to a \"Small $\\Delta_o$\", meaning a smaller energy gap between d-orbitals.",
+    "evidence_hint": "Connecting the diagram title \"Small $\\Delta_o$ (Weak Field)\" with the text's explanation of energy gaps."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the term \"strong field\" and the variable $\\Delta_o$?",
+    "answer": "A strong field corresponds to a \"Large $\\Delta_o$\", meaning a larger energy gap between d-orbitals.",
+    "evidence_hint": "Connecting the diagram title \"Large $\\Delta_o$ (Strong Field)\" with the text's explanation of energy gaps."
+  },
+  {
+    "level": "L3",
+    "question": "In the strong field diagram, why is the yz orbital the only lower orbital without a paired electron?",
+    "answer": "Because there are only 5 electrons total; the first 4 pair up in xy and xz, leaving 1 for yz.",
+    "evidence_hint": "Deducing the filling order based on the total electron count and the visual representation."
+  },
+  {
+    "level": "L3",
+    "question": "If a 7th electron were added to the \"Small $\\Delta_o$\" diagram, where would it go based on the filling pattern?",
+    "answer": "It would pair up in one of the lower energy orbitals, e.g., xy, making x=4 and y=2.",
+    "evidence_hint": "Applying Hund's rule/filling patterns to a weak field after all 5 orbitals are singly occupied."
+  },
+  {
+    "level": "L3",
+    "question": "If a 6th electron were added to the \"Large $\\Delta_o$\" diagram, where would it go?",
+    "answer": "It would pair up in the yz orbital, making x=6 and y=0.",
+    "evidence_hint": "Applying filling patterns to a strong field where lower orbitals fill completely before jumping."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the calculated LFSE between a $d^4$ weak field and a $d^4$ strong field?",
+    "answer": "The difference is 1.0. (Weak: x=3, y=1 -> LFSE = -0.6. Strong: x=4, y=0 -> LFSE = -1.6. |-0.6 - (-1.6)| = 1.0).",
+    "evidence_hint": "Calculating and comparing LFSE for two hypothetical $d^4$ configurations."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text imply that Iron (III) in lactoferrin has electrons in the $x^2-y^2$ orbital?",
+    "answer": "Yes, because it has a weak field, meaning its 5 d-electrons won't pair up and will occupy the higher energy orbitals, which include $x^2-y^2$.",
+    "evidence_hint": "Combining the text's assertion of Iron (III)'s weak field with the visual of the weak field diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What geometric shape is associated with the complex formed by Iron (III) in lactoferrin?",
+    "answer": "A distorted octahedral configuration.",
+    "evidence_hint": "Second paragraph, last sentence."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text's description of Iron (III)'s LFSE align with the visual data in the \"Small $\\Delta_o$\" diagram?",
+    "answer": "The diagram shows 3 electrons in lower orbitals and 2 in higher, which plugs into the LFSE equation as -0.4(3) + 0.6(2) = 0, matching the text's statement that Iron (III) has an LFSE of zero.",
+    "evidence_hint": "Cross-referencing the visual data, the LFSE equation, and the text's stated LFSE value."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the provided equation, what combination of x and y would result in a positive LFSE?",
+    "answer": "Any combination where 0.6y > 0.4x, for example x=1, y=1 resulting in an LFSE of 0.2.",
+    "evidence_hint": "Mathematical reasoning based on the LFSE = -0.4x + 0.6y equation."
+  }
+]

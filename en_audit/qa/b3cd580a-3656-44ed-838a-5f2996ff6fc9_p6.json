@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Industry outlook 2025",
+    "evidence_hint": "Top left corner text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of the document?",
+    "answer": "Challenges, opportunities and trends to watch in six sectors",
+    "evidence_hint": "Text directly below the main title"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the chart?",
+    "answer": "Real GDP growth will slow in 2025 in most major markets",
+    "evidence_hint": "Bold text above the chart legend"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the chart?",
+    "answer": "% growth year on year",
+    "evidence_hint": "Text below the chart title"
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 2024 in the chart legend?",
+    "answer": "Blue",
+    "evidence_hint": "Legend showing a blue square next to '2024'"
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 2025 in the chart legend?",
+    "answer": "Orange",
+    "evidence_hint": "Legend showing an orange square next to '2025'"
+  },
+  {
+    "level": "L1",
+    "question": "What is India's projected GDP growth for 2024?",
+    "answer": "6.9",
+    "evidence_hint": "Blue bar value for India"
+  },
+  {
+    "level": "L1",
+    "question": "What is China's projected GDP growth for 2025?",
+    "answer": "4.8",
+    "evidence_hint": "Orange bar value for China"
+  },
+  {
+    "level": "L1",
+    "question": "What is the US projected GDP growth for 2024?",
+    "answer": "2.7",
+    "evidence_hint": "Blue bar value for US"
+  },
+  {
+    "level": "L1",
+    "question": "What is Russia's projected GDP growth for 2025?",
+    "answer": "1.2",
+    "evidence_hint": "Orange bar value for Russia"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the chart forecasts?",
+    "answer": "EIU forecasts.",
+    "evidence_hint": "Source text below the chart legend"
+  },
+  {
+    "level": "L1",
+    "question": "Who holds the copyright for the document?",
+    "answer": "The Economist Intelligence Unit Limited 2024",
+    "evidence_hint": "Copyright text at the bottom right of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading of the text section?",
+    "answer": "Geopolitical shocks and climate change will remain the biggest risks",
+    "evidence_hint": "Large bold text on the right side of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What does the baseline forecast assume will NOT happen in Asia or the Middle East?",
+    "answer": "Another large-scale war will not break out.",
+    "evidence_hint": "First paragraph of the text section"
+  },
+  {
+    "level": "L1",
+    "question": "Which two regions are raising barriers against Chinese exports?",
+    "answer": "The EU and the US",
+    "evidence_hint": "First paragraph of the text section"
+  },
+  {
+    "level": "L1",
+    "question": "Name one sector where barriers against Chinese exports are being raised.",
+    "answer": "Automotive, technology, or healthcare.",
+    "evidence_hint": "First paragraph of the text section"
+  },
+  {
+    "level": "L1",
+    "question": "When is COP30 scheduled to take place?",
+    "answer": "November 2025",
+    "evidence_hint": "Second paragraph of the text section"
+  },
+  {
+    "level": "L1",
+    "question": "What does NDCs stand for?",
+    "answer": "National climate pledges",
+    "evidence_hint": "Second paragraph of the text section"
+  },
+  {
+    "level": "L1",
+    "question": "What does ESG stand for?",
+    "answer": "Environmental, social and governance",
+    "evidence_hint": "Second paragraph of the text section"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "6",
+    "evidence_hint": "Bottom left corner of the page"
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a 2024 growth rate of 3.6 and a 2025 growth rate of 1.2?",
+    "answer": "Russia",
+    "evidence_hint": "Cross-referencing the blue and orange bar values to find the country label"
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a 2024 growth rate of 0.1 and a 2025 growth rate of 0.9?",
+    "answer": "Germany",
+    "evidence_hint": "Cross-referencing the blue and orange bar values to find the country label"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2024 and 2025 growth rates for the World?",
+    "answer": "2.6 and 2.6",
+    "evidence_hint": "Looking up both the blue and orange bar values for the 'World' label"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what event in November 2025 will involve updating NDCs?",
+    "answer": "COP30",
+    "evidence_hint": "Connecting the date 'November 2025' and 'NDCs' to the event name in the text"
+  },
+  {
+    "level": "L2",
+    "question": "The EU and US are raising barriers against exports from which country?",
+    "answer": "China",
+    "evidence_hint": "Connecting 'EU and the US' raising barriers to 'Chinese exports' in the text"
+  },
+  {
+    "level": "L2",
+    "question": "What two factors are identified in the heading as the biggest risks?",
+    "answer": "Geopolitical shocks and climate change",
+    "evidence_hint": "Extracting the two subjects from the main text heading"
+  },
+  {
+    "level": "L2",
+    "question": "What could upend the forecast of falling commodity prices and inflation?",
+    "answer": "The reshaping of supply chains over 2025 due to geopolitical risks and trade barriers.",
+    "evidence_hint": "Connecting the cause (reshaping supply chains) to the effect (upending the forecast) in the first paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "Which country's leadership is mentioned as crucial for the update of national climate pledges at COP30?",
+    "answer": "US leadership",
+    "evidence_hint": "Connecting 'COP30' and 'national climate pledges' to 'US leadership' in the second paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 growth rate for the country whose 2025 growth rate is 1.4?",
+    "answer": "1.1",
+    "evidence_hint": "Finding 1.4 in the orange bars (UK), then looking up its blue bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the country whose 2024 growth rate is 3?",
+    "answer": "2",
+    "evidence_hint": "Finding 3 in the blue bars (Brazil), then looking up its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "Which market shows a 2024 growth rate of 0.2?",
+    "answer": "Japan",
+    "evidence_hint": "Scanning the blue bars for 0.2 and finding the corresponding label"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the market that has a 2024 growth rate of 4.7?",
+    "answer": "4.8",
+    "evidence_hint": "Finding 4.7 in the blue bars (China), then looking up its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 growth rate for the market that has a 2025 growth rate of 6.6?",
+    "answer": "6.9",
+    "evidence_hint": "Finding 6.6 in the orange bars (India), then looking up its blue bar value"
+  },
+  {
+    "level": "L2",
+    "question": "Which two regions are mentioned in the text as places where a large-scale war is not expected to break out?",
+    "answer": "Asia or the Middle East",
+    "evidence_hint": "Connecting the 'baseline forecast' assumption to the specific regions in the text"
+  },
+  {
+    "level": "L2",
+    "question": "What ongoing conflict is mentioned alongside the threat of geopolitical conflict?",
+    "answer": "The continuing war in Ukraine",
+    "evidence_hint": "Finding the specific conflict mentioned in the context of geopolitical threats in the first paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What three areas are specifically mentioned where the EU and US are raising barriers against Chinese exports?",
+    "answer": "Automotive, technology, and healthcare",
+    "evidence_hint": "Locating the list of sectors following the mention of EU/US barriers in the text"
+  },
+  {
+    "level": "L2",
+    "question": "What is the projected 2024 GDP growth for the country whose leadership is crucial for COP30?",
+    "answer": "2.7",
+    "evidence_hint": "Identifying the US from the text, then looking up its 2024 blue bar value in the chart"
+  },
+  {
+    "level": "L2",
+    "question": "What is the projected 2025 GDP growth for the country whose exports are facing barriers from the EU and US?",
+    "answer": "4.8",
+    "evidence_hint": "Identifying China from the text, then looking up its 2025 orange bar value in the chart"
+  },
+  {
+    "level": "L2",
+    "question": "What is the projected 2024 GDP growth for the country that is expected to retaliate in 2025 according to the text?",
+    "answer": "4.7",
+    "evidence_hint": "Identifying China from 'Chinese retaliation' in the text, then looking up its 2024 blue bar value"
+  },
+  {
+    "level": "L2",
+    "question": "Which market has the exact same growth rate in both 2024 and 2025?",
+    "answer": "World",
+    "evidence_hint": "Scanning the chart for a label where the blue and orange bars have identical values (2.6)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the market listed directly below Brazil in the chart?",
+    "answer": "1.4",
+    "evidence_hint": "Finding Brazil, moving one label down to UK, and reading its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 growth rate for the market listed directly above Japan in the chart?",
+    "answer": "3.6",
+    "evidence_hint": "Finding Japan, moving one label up to Russia, and reading its blue bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the market listed at the very top of the chart?",
+    "answer": "6.6",
+    "evidence_hint": "Identifying India at the top, and reading its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 growth rate for the market listed at the very bottom of the chart?",
+    "answer": "2.6",
+    "evidence_hint": "Identifying World at the bottom, and reading its blue bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the market listed directly below the US in the chart?",
+    "answer": "1.2",
+    "evidence_hint": "Finding US, moving one label down to Russia, and reading its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 growth rate for the market listed directly above Germany in the chart?",
+    "answer": "0.2",
+    "evidence_hint": "Finding Germany, moving one label up to Japan, and reading its blue bar value"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what will lead to economic reconfiguration and policy divergence?",
+    "answer": "The continued threat of geopolitical conflict, in addition to the continuing war in Ukraine.",
+    "evidence_hint": "Connecting the effects to their stated causes in the first paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the market listed directly above the UK in the chart?",
+    "answer": "2",
+    "evidence_hint": "Finding UK, moving one label up to Brazil, and reading its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 growth rate for the market listed directly below China in the chart?",
+    "answer": "2",
+    "evidence_hint": "Finding China, moving one label down to Brazil, and reading its orange bar value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 growth rate for the market listed directly above the US in the chart?",
+    "answer": "1.1",
+    "evidence_hint": "Finding US, moving one label up to UK, and reading its blue bar value"
+  },
+  {
+    "level": "L3",
+    "question": "Which country is projected to have the highest GDP growth in 2024?",
+    "answer": "India",
+    "evidence_hint": "Comparing all blue bar values to find the maximum (6.9)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country is projected to have the lowest GDP growth in 2024?",
+    "answer": "Germany",
+    "evidence_hint": "Comparing all blue bar values to find the minimum (0.1)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country is projected to have the highest GDP growth in 2025?",
+    "answer": "India",
+    "evidence_hint": "Comparing all orange bar values to find the maximum (6.6)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country is projected to have the lowest GDP growth in 2025?",
+    "answer": "Germany",
+    "evidence_hint": "Comparing all orange bar values to find the minimum (0.9)"
+  },
+  {
+    "level": "L3",
+    "question": "How many markets (excluding 'World') are projected to have lower GDP growth in 2025 than in 2024?",
+    "answer": "4",
+    "evidence_hint": "Counting countries where the orange bar is less than the blue bar (India, Brazil, US, Russia)"
+  },
+  {
+    "level": "L3",
+    "question": "How many markets (excluding 'World') are projected to have higher GDP growth in 2025 than in 2024?",
+    "answer": "4",
+    "evidence_hint": "Counting countries where the orange bar is greater than the blue bar (China, UK, Japan, Germany)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country is projected to experience the largest decrease in GDP growth from 2024 to 2025?",
+    "answer": "Russia",
+    "evidence_hint": "Calculating the difference between 2024 and 2025 for all countries and finding the largest negative drop (3.6 to 1.2 is a 2.4 drop)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country is projected to experience the largest increase in GDP growth from 2024 to 2025?",
+    "answer": "Japan",
+    "evidence_hint": "Calculating the difference between 2024 and 2025 for all countries and finding the largest positive gain (0.2 to 1.1 is a 0.9 increase)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between India's 2024 and 2025 projected growth rates?",
+    "answer": "0.3",
+    "evidence_hint": "Subtracting 6.6 from 6.9"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between China's 2024 and 2025 projected growth rates?",
+    "answer": "0.1",
+    "evidence_hint": "Subtracting 4.7 from 4.8"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between Brazil's 2024 and 2025 projected growth rates?",
+    "answer": "1.0",
+    "evidence_hint": "Subtracting 2 from 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the UK's 2024 and 2025 projected growth rates?",
+    "answer": "0.3",
+    "evidence_hint": "Subtracting 1.1 from 1.4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the US's 2024 and 2025 projected growth rates?",
+    "answer": "1.0",
+    "evidence_hint": "Subtracting 1.7 from 2.7"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between Russia's 2024 and 2025 projected growth rates?",
+    "answer": "2.4",
+    "evidence_hint": "Subtracting 1.2 from 3.6"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between Japan's 2024 and 2025 projected growth rates?",
+    "answer": "0.9",
+    "evidence_hint": "Subtracting 0.2 from 1.1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between Germany's 2024 and 2025 projected growth rates?",
+    "answer": "0.8",
+    "evidence_hint": "Subtracting 0.1 from 0.9"
+  },
+  {
+    "level": "L3",
+    "question": "Which market's growth rate is projected to remain unchanged between 2024 and 2025?",
+    "answer": "World",
+    "evidence_hint": "Finding the label where the 2024 and 2025 values are equal (2.6 and 2.6)"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three countries by projected GDP growth in 2024.",
+    "answer": "India, China, Russia",
+    "evidence_hint": "Sorting the blue bar values in descending order: 6.9, 4.7, 3.6"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom three countries by projected GDP growth in 2024.",
+    "answer": "Germany, Japan, UK",
+    "evidence_hint": "Sorting the blue bar values in ascending order: 0.1, 0.2, 1.1"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three countries by projected GDP growth in 2025.",
+    "answer": "India, China, Brazil",
+    "evidence_hint": "Sorting the orange bar values in descending order: 6.6, 4.8, 2"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom three countries by projected GDP growth in 2025.",
+    "answer": "Germany, Japan, Russia",
+    "evidence_hint": "Sorting the orange bar values in ascending order: 0.9, 1.1, 1.2"
+  },
+  {
+    "level": "L3",
+    "question": "Is the US projected to grow faster or slower than the World average in 2024?",
+    "answer": "Faster",
+    "evidence_hint": "Comparing US 2024 (2.7) to World 2024 (2.6)"
+  },
+  {
+    "level": "L3",
+    "question": "Is the US projected to grow faster or slower than the World average in 2025?",
+    "answer": "Slower",
+    "evidence_hint": "Comparing US 2025 (1.7) to World 2025 (2.6)"
+  },
+  {
+    "level": "L3",
+    "question": "How many countries have a projected 2024 growth rate strictly greater than 3.0?",
+    "answer": "3",
+    "evidence_hint": "Counting blue bars > 3.0: India (6.9), China (4.7), Russia (3.6)"
+  },
+  {
+    "level": "L3",
+    "question": "How many countries have a projected 2025 growth rate strictly less than 2.0?",
+    "answer": "5",
+    "evidence_hint": "Counting orange bars < 2.0: UK (1.4), US (1.7), Russia (1.2), Japan (1.1), Germany (0.9)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the projected 2024 growth rates for the US and China?",
+    "answer": "7.4",
+    "evidence_hint": "Adding US (2.7) and China (4.7)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the projected 2025 growth rates for the UK and Germany?",
+    "answer": "2.3",
+    "evidence_hint": "Adding UK (1.4) and Germany (0.9)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Russia's 2024 GDP growth to its 2025 GDP growth?",
+    "answer": "3 to 1",
+    "evidence_hint": "Dividing Russia's 2024 value (3.6) by its 2025 value (1.2)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country's 2025 growth rate is exactly one-third of its 2024 growth rate?",
+    "answer": "Russia",
+    "evidence_hint": "Finding the country where the orange bar is 1/3 of the blue bar (1.2 is 1/3 of 3.6)"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is India's 2024 growth rate compared to China's 2024 growth rate?",
+    "answer": "2.2",
+    "evidence_hint": "Subtracting China's 2024 value (4.7) from India's 2024 value (6.9)"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is India's 2025 growth rate compared to China's 2025 growth rate?",
+    "answer": "1.8",
+    "evidence_hint": "Subtracting China's 2025 value (4.8) from India's 2025 value (6.6)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a 2024 growth rate that is exactly 0.1 higher than the World's 2024 growth rate?",
+    "answer": "US",
+    "evidence_hint": "Adding 0.1 to World 2024 (2.6) to get 2.7, which matches the US"
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a 2025 growth rate that is exactly 0.6 lower than the World's 2025 growth rate?",
+    "answer": "Brazil",
+    "evidence_hint": "Subtracting 0.6 from World 2025 (2.6) to get 2.0, which matches Brazil"
+  },
+  {
+    "level": "L3",
+    "question": "Are more countries projected to see their GDP growth accelerate or decelerate in 2025 compared to 2024?",
+    "answer": "Neither, it is an equal split of 4 accelerating and 4 decelerating.",
+    "evidence_hint": "Counting 4 increases (China, UK, Japan, Germany) and 4 decreases (India, Brazil, US, Russia)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2024 growth rates for Japan and Germany?",
+    "answer": "0.15",
+    "evidence_hint": "Adding Japan (0.2) and Germany (0.1) and dividing by 2"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2025 growth rates for Japan and Germany?",
+    "answer": "1.0",
+    "evidence_hint": "Adding Japan (1.1) and Germany (0.9) and dividing by 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which country's 2025 growth rate is equal to the sum of the 2024 growth rates of the UK, Japan, and Germany?",
+    "answer": "UK",
+    "evidence_hint": "Adding UK (1.1), Japan (0.2), and Germany (0.1) to get 1.4, which matches the UK's 2025 rate"
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, how many countries have a growth rate lower than 1.0?",
+    "answer": "2",
+    "evidence_hint": "Counting blue bars < 1.0: Japan (0.2) and Germany (0.1)"
+  },
+  {
+    "level": "L3",
+    "question": "In 2025, how many countries have a growth rate lower than 1.0?",
+    "answer": "1",
+    "evidence_hint": "Counting orange bars < 1.0: Germany (0.9)"
+  },
+  {
+    "level": "L3",
+    "question": "Name the two countries whose projected GDP growth drops by exactly 1.0 percentage point from 2024 to 2025.",
+    "answer": "Brazil and the US",
+    "evidence_hint": "Finding countries where blue bar minus orange bar equals 1.0 (Brazil: 3-2, US: 2.7-1.7)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country's growth rate increases by exactly 0.8 from 2024 to 2025?",
+    "answer": "Germany",
+    "evidence_hint": "Finding the country where orange bar minus blue bar equals 0.8 (0.9 - 0.1)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country's growth rate increases by exactly 0.3 from 2024 to 2025?",
+    "answer": "UK",
+    "evidence_hint": "Finding the country where orange bar minus blue bar equals 0.3 (1.4 - 1.1)"
+  },
+  {
+    "level": "L3",
+    "question": "Which country's growth rate decreases by exactly 0.3 from 2024 to 2025?",
+    "answer": "India",
+    "evidence_hint": "Finding the country where blue bar minus orange bar equals 0.3 (6.9 - 6.6)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total projected GDP growth for Brazil, Russia, India, and China combined in 2024?",
+    "answer": "18.2",
+    "evidence_hint": "Adding the 2024 values for Brazil (3), Russia (3.6), India (6.9), and China (4.7)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total projected GDP growth for Brazil, Russia, India, and China combined in 2025?",
+    "answer": "14.6",
+    "evidence_hint": "Adding the 2025 values for Brazil (2), Russia (1.2), India (6.6), and China (4.8)"
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the sum of the 2024 growth rates for the top two growing countries compared to the bottom two growing countries?",
+    "answer": "11.3",
+    "evidence_hint": "Top 2 (India 6.9 + China 4.7 = 11.6) minus Bottom 2 (Germany 0.1 + Japan 0.2 = 0.3)"
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the sum of the 2025 growth rates for the top two growing countries compared to the bottom two growing countries?",
+    "answer": "9.4",
+    "evidence_hint": "Top 2 (India 6.6 + China 4.8 = 11.4) minus Bottom 2 (Germany 0.9 + Japan 1.1 = 2.0)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all 2024 growth rates for the individual countries listed (excluding World)?",
+    "answer": "22.3",
+    "evidence_hint": "Adding all blue bars except World: 6.9+4.7+3+1.1+2.7+3.6+0.2+0.1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all 2025 growth rates for the individual countries listed (excluding World)?",
+    "answer": "19.7",
+    "evidence_hint": "Adding all orange bars except World: 6.6+4.8+2+1.4+1.7+1.2+1.1+0.9"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the total 2024 and total 2025 growth rates for all individual countries listed?",
+    "answer": "2.6",
+    "evidence_hint": "Subtracting the 2025 sum (19.7) from the 2024 sum (22.3)"
+  }
+]

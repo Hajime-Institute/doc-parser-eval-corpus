@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "PHYSICIANS MUTUAL INSURANCE COMPANY",
+    "evidence_hint": "Found at the top of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the street address of the company?",
+    "answer": "2600 DODGE STREET",
+    "evidence_hint": "Found below the company name."
+  },
+  {
+    "level": "L1",
+    "question": "In what city and state is the company located?",
+    "answer": "OMAHA, NEBRASKA",
+    "evidence_hint": "Found in the address block at the top."
+  },
+  {
+    "level": "L1",
+    "question": "What is the zip code of the company?",
+    "answer": "68131",
+    "evidence_hint": "Found at the end of the address line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document regarding the discount?",
+    "answer": "EARLY ENROLLMENT DISCOUNT",
+    "evidence_hint": "Found in the title block."
+  },
+  {
+    "level": "L1",
+    "question": "What type of business is this discount for?",
+    "answer": "AGENT SOLICITED BUSINESS",
+    "evidence_hint": "Found below the discount title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 65?",
+    "answer": "42.0%",
+    "evidence_hint": "First row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 66?",
+    "answer": "39.2%",
+    "evidence_hint": "Second row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 67?",
+    "answer": "36.4%",
+    "evidence_hint": "Third row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 68?",
+    "answer": "33.6%",
+    "evidence_hint": "Fourth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 69?",
+    "answer": "30.8%",
+    "evidence_hint": "Fifth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 70?",
+    "answer": "28.0%",
+    "evidence_hint": "Sixth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 71?",
+    "answer": "25.2%",
+    "evidence_hint": "Seventh row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 72?",
+    "answer": "22.4%",
+    "evidence_hint": "Eighth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 73?",
+    "answer": "19.6%",
+    "evidence_hint": "Ninth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 74?",
+    "answer": "16.8%",
+    "evidence_hint": "Tenth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 75?",
+    "answer": "14.0%",
+    "evidence_hint": "Eleventh row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Discount Year One for Issue Age 80+?",
+    "answer": "0.0%",
+    "evidence_hint": "Last row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage are discounts reduced in subsequent years?",
+    "answer": "2.8%",
+    "evidence_hint": "Found in the footnote below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document code at the bottom of the page?",
+    "answer": "EARLYENROLLMENT-SPECIAL-04222016",
+    "evidence_hint": "Found at the bottom right of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Discount Year One for a person with Issue Age 76?",
+    "answer": "11.2%",
+    "evidence_hint": "Look up Issue Age 76 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Discount Year One for a person with Issue Age 77?",
+    "answer": "8.4%",
+    "evidence_hint": "Look up Issue Age 77 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Discount Year One for a person with Issue Age 78?",
+    "answer": "5.6%",
+    "evidence_hint": "Look up Issue Age 78 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Discount Year One for a person with Issue Age 79?",
+    "answer": "2.8%",
+    "evidence_hint": "Look up Issue Age 79 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "At what age does the discount reach 0% according to the footnote?",
+    "answer": "Age 80",
+    "evidence_hint": "Read the footnote text regarding the 0% threshold."
+  },
+  {
+    "level": "L2",
+    "question": "What is the example given for a 66 year old who was issued at age 65?",
+    "answer": "The discount will be 39.2%.",
+    "evidence_hint": "Found in the parentheses in the footnote."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Discount Year One for the Issue Age immediately following 65?",
+    "answer": "39.2%",
+    "evidence_hint": "Find age 65, look at the next row (66), and read the discount."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Discount Year One for the Issue Age immediately preceding 72?",
+    "answer": "25.2%",
+    "evidence_hint": "Find age 72, look at the previous row (71), and read the discount."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 28.0%?",
+    "answer": "70",
+    "evidence_hint": "Look up 28.0% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 14.0%?",
+    "answer": "75",
+    "evidence_hint": "Look up 14.0% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 11.2%?",
+    "answer": "76",
+    "evidence_hint": "Look up 11.2% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 8.4%?",
+    "answer": "77",
+    "evidence_hint": "Look up 8.4% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 5.6%?",
+    "answer": "78",
+    "evidence_hint": "Look up 5.6% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 2.8%?",
+    "answer": "79",
+    "evidence_hint": "Look up 2.8% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 39.2%?",
+    "answer": "66",
+    "evidence_hint": "Look up 39.2% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 36.4%?",
+    "answer": "67",
+    "evidence_hint": "Look up 36.4% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 33.6%?",
+    "answer": "68",
+    "evidence_hint": "Look up 33.6% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 30.8%?",
+    "answer": "69",
+    "evidence_hint": "Look up 30.8% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 25.2%?",
+    "answer": "71",
+    "evidence_hint": "Look up 25.2% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 22.4%?",
+    "answer": "72",
+    "evidence_hint": "Look up 22.4% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 19.6%?",
+    "answer": "73",
+    "evidence_hint": "Look up 19.6% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "Which Issue Age corresponds to a Discount Year One of 16.8%?",
+    "answer": "74",
+    "evidence_hint": "Look up 16.8% in the discount column and find the corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest Discount Year One listed in the table, and for what Issue Age?",
+    "answer": "42.0% for Issue Age 65.",
+    "evidence_hint": "Scan the discount column for the maximum value and its corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest Discount Year One listed in the table, and for what Issue Age?",
+    "answer": "0.0% for Issue Age 80+.",
+    "evidence_hint": "Scan the discount column for the minimum value and its corresponding age."
+  },
+  {
+    "level": "L2",
+    "question": "How many Issue Ages are explicitly listed in the table before the '80+' category?",
+    "answer": "15 Issue Ages.",
+    "evidence_hint": "Count the rows from age 65 to 79."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header for the ages listed in the table?",
+    "answer": "Issue Age",
+    "evidence_hint": "Read the left column header."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header for the percentages listed in the table?",
+    "answer": "Discount Year One",
+    "evidence_hint": "Read the right column header."
+  },
+  {
+    "level": "L2",
+    "question": "What type of supplement is this early enrollment discount for?",
+    "answer": "MEDICARE SUPPLEMENT",
+    "evidence_hint": "Read the title block above the discount title."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full address of Physicians Mutual Insurance Company?",
+    "answer": "2600 DODGE STREET, OMAHA, NEBRASKA 68131",
+    "evidence_hint": "Combine the street address and city/state/zip lines."
+  },
+  {
+    "level": "L2",
+    "question": "According to the footnote, what happens to the discount in subsequent years?",
+    "answer": "It will be reduced by 2.8% for each year until it reaches 0% at age 80.",
+    "evidence_hint": "Read the first sentence of the footnote."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 65, what will their discount be at age 67?",
+    "answer": "36.4%",
+    "evidence_hint": "Initial discount is 42.0%. It reduces by 2.8% each year. 42.0% - (2.8% * 2) = 36.4%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 70, what will their discount be at age 71?",
+    "answer": "25.2%",
+    "evidence_hint": "Initial discount is 28.0%. It reduces by 2.8% in the subsequent year. 28.0% - 2.8% = 25.2%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 75, what will their discount be at age 77?",
+    "answer": "8.4%",
+    "evidence_hint": "Initial discount is 14.0%. It reduces by 2.8% each year. 14.0% - (2.8% * 2) = 8.4%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 68, what will their discount be at age 70?",
+    "answer": "28.0%",
+    "evidence_hint": "Initial discount is 33.6%. It reduces by 2.8% each year. 33.6% - (2.8% * 2) = 28.0%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 72, what will their discount be at age 75?",
+    "answer": "14.0%",
+    "evidence_hint": "Initial discount is 22.4%. It reduces by 2.8% each year. 22.4% - (2.8% * 3) = 14.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Discount Year One percentages for Issue Ages 78, 79, and 80+?",
+    "answer": "8.4%",
+    "evidence_hint": "5.6% (age 78) + 2.8% (age 79) + 0.0% (age 80+) = 8.4%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Discount Year One for Issue Ages 77, 78, and 79?",
+    "answer": "5.6%",
+    "evidence_hint": "(8.4% + 5.6% + 2.8%) / 3 = 16.8% / 3 = 5.6%."
+  },
+  {
+    "level": "L3",
+    "question": "How many years does it take for a policy issued at age 75 to reach a 0% discount?",
+    "answer": "5 years.",
+    "evidence_hint": "Initial discount is 14.0%. It reduces by 2.8% each year. 14.0 / 2.8 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many years does it take for a policy issued at age 70 to reach a 0% discount?",
+    "answer": "10 years.",
+    "evidence_hint": "Initial discount is 28.0%. It reduces by 2.8% each year. 28.0 / 2.8 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "How many years does it take for a policy issued at age 65 to reach a 0% discount?",
+    "answer": "15 years.",
+    "evidence_hint": "Initial discount is 42.0%. It reduces by 2.8% each year. 42.0 / 2.8 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 69, what will their discount be at age 79?",
+    "answer": "2.8%",
+    "evidence_hint": "Initial discount is 30.8%. It reduces by 2.8% each year for 10 years. 30.8% - (2.8% * 10) = 2.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Discount Year One for Issue Age 70 to Issue Age 75?",
+    "answer": "2 to 1.",
+    "evidence_hint": "Age 70 is 28.0% and Age 75 is 14.0%. 28.0 / 14.0 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Discount Year One for Issue Age 65 to Issue Age 75?",
+    "answer": "3 to 1.",
+    "evidence_hint": "Age 65 is 42.0% and Age 75 is 14.0%. 42.0 / 14.0 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Discount Year One for Issue Age 65 exactly triple the Discount Year One for Issue Age 75?",
+    "answer": "Yes.",
+    "evidence_hint": "Age 65 is 42.0%, which is exactly 3 times 14.0% (Age 75)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Discount Year One for Issue Age 68 exactly double the Discount Year One for Issue Age 74?",
+    "answer": "Yes.",
+    "evidence_hint": "Age 68 is 33.6%, which is exactly 2 times 16.8% (Age 74)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Discount Year One for Issue Age 65 and Issue Age 70?",
+    "answer": "14.0%",
+    "evidence_hint": "42.0% - 28.0% = 14.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Discount Year One for Issue Age 70 and Issue Age 75?",
+    "answer": "14.0%",
+    "evidence_hint": "28.0% - 14.0% = 14.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Discount Year One for Issue Age 75 and Issue Age 80+?",
+    "answer": "14.0%",
+    "evidence_hint": "14.0% - 0.0% = 14.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, does the Discount Year One decrease linearly as the Issue Age increases?",
+    "answer": "Yes, it decreases by exactly 2.8% for each year of Issue Age.",
+    "evidence_hint": "The difference between each consecutive age from 65 to 79 is exactly 2.8%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 78, what will their discount be at age 79?",
+    "answer": "2.8%",
+    "evidence_hint": "Initial discount is 5.6%. It reduces by 2.8% in the subsequent year. 5.6% - 2.8% = 2.8%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 78, what will their discount be at age 80?",
+    "answer": "0.0%",
+    "evidence_hint": "Initial discount is 5.6%. It reduces by 2.8% each year. 5.6% - (2.8% * 2) = 0.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 65 and 79?",
+    "answer": "44.8%",
+    "evidence_hint": "42.0% + 2.8% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 66 and 78?",
+    "answer": "44.8%",
+    "evidence_hint": "39.2% + 5.6% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 67 and 77?",
+    "answer": "44.8%",
+    "evidence_hint": "36.4% + 8.4% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 68 and 76?",
+    "answer": "44.8%",
+    "evidence_hint": "33.6% + 11.2% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 69 and 75?",
+    "answer": "44.8%",
+    "evidence_hint": "30.8% + 14.0% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 70 and 74?",
+    "answer": "44.8%",
+    "evidence_hint": "28.0% + 16.8% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Discount Year One for Issue Ages 71 and 73?",
+    "answer": "44.8%",
+    "evidence_hint": "25.2% + 19.6% = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the Discount Year One for Issue Age 72 multiplied by 2?",
+    "answer": "44.8%",
+    "evidence_hint": "22.4% * 2 = 44.8%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 67, what will their discount be at age 72?",
+    "answer": "22.4%",
+    "evidence_hint": "Initial discount is 36.4%. It reduces by 2.8% each year for 5 years. 36.4% - (2.8% * 5) = 22.4%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 66, what will their discount be at age 76?",
+    "answer": "11.2%",
+    "evidence_hint": "Initial discount is 39.2%. It reduces by 2.8% each year for 10 years. 39.2% - (2.8% * 10) = 11.2%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 71, what will their discount be at age 78?",
+    "answer": "5.6%",
+    "evidence_hint": "Initial discount is 25.2%. It reduces by 2.8% each year for 7 years. 25.2% - (2.8% * 7) = 5.6%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 73, what will their discount be at age 79?",
+    "answer": "2.8%",
+    "evidence_hint": "Initial discount is 19.6%. It reduces by 2.8% each year for 6 years. 19.6% - (2.8% * 6) = 2.8%."
+  },
+  {
+    "level": "L3",
+    "question": "How many Issue Ages have a Discount Year One strictly greater than 30.0%?",
+    "answer": "5 Issue Ages.",
+    "evidence_hint": "Ages 65 (42.0%), 66 (39.2%), 67 (36.4%), 68 (33.6%), and 69 (30.8%) are greater than 30.0%."
+  },
+  {
+    "level": "L3",
+    "question": "How many Issue Ages have a Discount Year One strictly less than 10.0%?",
+    "answer": "4 Issue Ages.",
+    "evidence_hint": "Ages 77 (8.4%), 78 (5.6%), 79 (2.8%), and 80+ (0.0%) are less than 10.0%."
+  },
+  {
+    "level": "L3",
+    "question": "How many Issue Ages have a Discount Year One between 20.0% and 30.0% inclusive?",
+    "answer": "3 Issue Ages.",
+    "evidence_hint": "Ages 70 (28.0%), 71 (25.2%), and 72 (22.4%) fall in this range."
+  },
+  {
+    "level": "L3",
+    "question": "How many Issue Ages have a Discount Year One between 10.0% and 20.0% inclusive?",
+    "answer": "4 Issue Ages.",
+    "evidence_hint": "Ages 73 (19.6%), 74 (16.8%), 75 (14.0%), and 76 (11.2%) fall in this range."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median Discount Year One for the 15 specific Issue Ages from 65 through 79?",
+    "answer": "22.4%",
+    "evidence_hint": "The 8th value in the sorted list of 15 values is 22.4% (Issue Age 72)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mean Discount Year One for Issue Ages 75, 76, 77, 78, and 79?",
+    "answer": "8.4%",
+    "evidence_hint": "(14.0% + 11.2% + 8.4% + 5.6% + 2.8%) / 5 = 42.0% / 5 = 8.4%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 77, what will their discount be at age 78?",
+    "answer": "5.6%",
+    "evidence_hint": "Initial discount is 8.4%. It reduces by 2.8% in the subsequent year. 8.4% - 2.8% = 5.6%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 76, what will their discount be at age 79?",
+    "answer": "2.8%",
+    "evidence_hint": "Initial discount is 11.2%. It reduces by 2.8% each year for 3 years. 11.2% - (2.8% * 3) = 2.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage drop in Discount Year One from Issue Age 65 to Issue Age 70 relative to the Issue Age 65 discount?",
+    "answer": "33.3%",
+    "evidence_hint": "The drop is 14.0% (42.0% - 28.0%). 14.0% / 42.0% = 1/3 or 33.3%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage drop in Discount Year One from Issue Age 70 to Issue Age 75 relative to the Issue Age 70 discount?",
+    "answer": "50.0%",
+    "evidence_hint": "The drop is 14.0% (28.0% - 14.0%). 14.0% / 28.0% = 1/2 or 50.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Will the discount for a policy issued at age 65 ever be exactly 14.0% in a subsequent year?",
+    "answer": "Yes, at age 75.",
+    "evidence_hint": "42.0% - (2.8% * 10 years) = 14.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Will the discount for a policy issued at age 68 ever be exactly 16.8% in a subsequent year?",
+    "answer": "Yes, at age 74.",
+    "evidence_hint": "33.6% - (2.8% * 6 years) = 16.8%."
+  },
+  {
+    "level": "L3",
+    "question": "Will the discount for a policy issued at age 70 ever be exactly 11.2% in a subsequent year?",
+    "answer": "Yes, at age 76.",
+    "evidence_hint": "28.0% - (2.8% * 6 years) = 11.2%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the Discount Year One for Issue Age 79 and the number 10?",
+    "answer": "28.0%",
+    "evidence_hint": "2.8% * 10 = 28.0%."
+  },
+  {
+    "level": "L3",
+    "question": "If the discount reduction per year was doubled to 5.6%, how many years would it take for a policy issued at age 75 to reach 0%?",
+    "answer": "2.5 years.",
+    "evidence_hint": "Initial discount is 14.0%. 14.0 / 5.6 = 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 65, what is the sum of their discounts for the first three years (ages 65, 66, 67)?",
+    "answer": "117.6%",
+    "evidence_hint": "42.0% (age 65) + 39.2% (age 66) + 36.4% (age 67) = 117.6%."
+  },
+  {
+    "level": "L3",
+    "question": "If a person is issued a policy at age 77, what is the sum of their discounts for the first three years (ages 77, 78, 79)?",
+    "answer": "16.8%",
+    "evidence_hint": "8.4% (age 77) + 5.6% (age 78) + 2.8% (age 79) = 16.8%."
+  }
+]

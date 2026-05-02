@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the slide?",
+    "answer": "Returns to shareholders",
+    "evidence_hint": "Top of the page, large blue text."
+  },
+  {
+    "level": "L1",
+    "question": "What subtitle appears directly below the main title?",
+    "answer": "Through dividends and share repurchases",
+    "evidence_hint": "Text directly under the main title."
+  },
+  {
+    "level": "L1",
+    "question": "What does the note say about the units of the amounts?",
+    "answer": "Amounts in billions, except as noted.",
+    "evidence_hint": "Small text below the subtitle."
+  },
+  {
+    "level": "L1",
+    "question": "What disclaimer is provided regarding dollar changes?",
+    "answer": "Dollar changes may not recalculate due to rounding.",
+    "evidence_hint": "Small text below the subtitle."
+  },
+  {
+    "level": "L1",
+    "question": "Which page number is visible at the bottom center?",
+    "answer": "9",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first name printed on the employee's name tag?",
+    "answer": "ROBERT",
+    "evidence_hint": "Name tag on the employee's blue vest."
+  },
+  {
+    "level": "L1",
+    "question": "What subscription service is advertised on the employee's badge?",
+    "answer": "Walmart+",
+    "evidence_hint": "Bottom of the employee's name tag."
+  },
+  {
+    "level": "L1",
+    "question": "What price is displayed on the tag in the produce background?",
+    "answer": "$2.98",
+    "evidence_hint": "Price tag visible behind the employee's shoulder."
+  },
+  {
+    "level": "L1",
+    "question": "What is the remaining share repurchase authorization mentioned in the text?",
+    "answer": "$16.5 billion",
+    "evidence_hint": "Second bullet point on the right."
+  },
+  {
+    "level": "L1",
+    "question": "According to the bullet points, how many shares were repurchased during the quarter?",
+    "answer": "9.5 million shares",
+    "evidence_hint": "First bullet point on the right."
+  },
+  {
+    "level": "L1",
+    "question": "What average price per share is listed for the repurchases?",
+    "answer": "$156.61 per share",
+    "evidence_hint": "First bullet point on the right."
+  },
+  {
+    "level": "L1",
+    "question": "What was the total dollar amount of share repurchases during the quarter in millions?",
+    "answer": "$1,497 million",
+    "evidence_hint": "First bullet point on the right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the dividend value shown for Q4 FY23?",
+    "answer": "$1.5",
+    "evidence_hint": "Blue bar for Q4 FY23 in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "How much was spent on share repurchases in Q1 FY24?",
+    "answer": "$0.7",
+    "evidence_hint": "Yellow bar for Q1 FY24 in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total returns to shareholders figure for Q2 FY24?",
+    "answer": "$2.0",
+    "evidence_hint": "Table row 'Returns to shareholders' under Q2 FY24."
+  },
+  {
+    "level": "L1",
+    "question": "Which color is used to represent Dividends in the stacked bar chart?",
+    "answer": "Blue",
+    "evidence_hint": "Legend below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "Which color indicates Share repurchases in the chart's legend?",
+    "answer": "Yellow",
+    "evidence_hint": "Legend below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share repurchase value for Q3 FY24?",
+    "answer": "$0.1",
+    "evidence_hint": "Yellow bar for Q3 FY24 in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What dividend amount is recorded for Q4 FY24?",
+    "answer": "$1.5",
+    "evidence_hint": "Blue bar for Q4 FY24 in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total returns to shareholders in Q4 FY23?",
+    "answer": "$2.7",
+    "evidence_hint": "Table row 'Returns to shareholders' under Q4 FY23."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two categories that make up the 'Returns to shareholders' chart?",
+    "answer": "Dividends and Share repurchases",
+    "evidence_hint": "Legend below the chart and subtitle."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4 FY23, what were the values for dividends and share repurchases respectively?",
+    "answer": "$1.5 and $1.2",
+    "evidence_hint": "Blue and yellow bars for Q4 FY23."
+  },
+  {
+    "level": "L2",
+    "question": "In Q1 FY24, what were the values for dividends and share repurchases respectively?",
+    "answer": "$1.5 and $0.7",
+    "evidence_hint": "Blue and yellow bars for Q1 FY24."
+  },
+  {
+    "level": "L2",
+    "question": "In Q2 FY24, what were the values for dividends and share repurchases respectively?",
+    "answer": "$1.5 and $0.5",
+    "evidence_hint": "Blue and yellow bars for Q2 FY24."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3 FY24, what were the values for dividends and share repurchases respectively?",
+    "answer": "$1.5 and $0.1",
+    "evidence_hint": "Blue and yellow bars for Q3 FY24."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4 FY24, what were the values for dividends and share repurchases respectively?",
+    "answer": "$1.5 and $1.5",
+    "evidence_hint": "Blue and yellow bars for Q4 FY24."
+  },
+  {
+    "level": "L2",
+    "question": "For the quarter recording $1.2 in share repurchases, what was the overall return to shareholders?",
+    "answer": "$2.7",
+    "evidence_hint": "Match $1.2 yellow bar to Q4 FY23, then read table total."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the total returns to shareholders during the period when share repurchases hit $0.7.",
+    "answer": "$2.2",
+    "evidence_hint": "Match $0.7 yellow bar to Q1 FY24, then read table total."
+  },
+  {
+    "level": "L2",
+    "question": "When share repurchases were at $0.5, what was the corresponding total returns figure?",
+    "answer": "$2.0",
+    "evidence_hint": "Match $0.5 yellow bar to Q2 FY24, then read table total."
+  },
+  {
+    "level": "L2",
+    "question": "Find the total returns to shareholders for the quarter that had only $0.1 in share repurchases.",
+    "answer": "$1.6",
+    "evidence_hint": "Match $0.1 yellow bar to Q3 FY24, then read table total."
+  },
+  {
+    "level": "L2",
+    "question": "In the quarter matching $1.5 in share repurchases, what was the total returns to shareholders?",
+    "answer": "$3.0",
+    "evidence_hint": "Match $1.5 yellow bar to Q4 FY24, then read table total."
+  },
+  {
+    "level": "L2",
+    "question": "Name the quarter that combined $1.5 in dividends with $1.2 in share repurchases.",
+    "answer": "Q4 FY23",
+    "evidence_hint": "Find the column with $1.5 blue and $1.2 yellow bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific quarter shows $1.5 for dividends and $0.7 for share repurchases?",
+    "answer": "Q1 FY24",
+    "evidence_hint": "Find the column with $1.5 blue and $0.7 yellow bars."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the time period featuring $1.5 in dividends alongside $0.5 in share repurchases.",
+    "answer": "Q2 FY24",
+    "evidence_hint": "Find the column with $1.5 blue and $0.5 yellow bars."
+  },
+  {
+    "level": "L2",
+    "question": "What quarter is characterized by $1.5 in dividends and $0.1 in share repurchases?",
+    "answer": "Q3 FY24",
+    "evidence_hint": "Find the column with $1.5 blue and $0.1 yellow bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter displays equal amounts of $1.5 for both dividends and share repurchases?",
+    "answer": "Q4 FY24",
+    "evidence_hint": "Find the column with $1.5 blue and $1.5 yellow bars."
+  },
+  {
+    "level": "L2",
+    "question": "How much was spent on share repurchases in the quarter that totaled $2.7 in returns?",
+    "answer": "$1.2",
+    "evidence_hint": "Find $2.7 in table, look up to yellow bar."
+  },
+  {
+    "level": "L2",
+    "question": "Determine the share repurchase value for the quarter reporting $2.2 in total returns.",
+    "answer": "$0.7",
+    "evidence_hint": "Find $2.2 in table, look up to yellow bar."
+  },
+  {
+    "level": "L2",
+    "question": "What was the share repurchase figure when total returns to shareholders equaled $2.0?",
+    "answer": "$0.5",
+    "evidence_hint": "Find $2.0 in table, look up to yellow bar."
+  },
+  {
+    "level": "L2",
+    "question": "Find the share repurchase amount corresponding to the lowest total returns of $1.6.",
+    "answer": "$0.1",
+    "evidence_hint": "Find $1.6 in table, look up to yellow bar."
+  },
+  {
+    "level": "L2",
+    "question": "In the quarter with the highest total returns of $3.0, what was the share repurchase amount?",
+    "answer": "$1.5",
+    "evidence_hint": "Find $3.0 in table, look up to yellow bar."
+  },
+  {
+    "level": "L2",
+    "question": "List the five financial quarters displayed on the x-axis of the chart.",
+    "answer": "Q4 FY23, Q1 FY24, Q2 FY24, Q3 FY24, Q4 FY24",
+    "evidence_hint": "X-axis labels below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the text, how many shares correspond to the $1,497 million repurchase total?",
+    "answer": "9.5 million shares",
+    "evidence_hint": "First bullet point connects $1,497 million to 9.5 million shares."
+  },
+  {
+    "level": "L2",
+    "question": "What total cost is associated with the repurchase of 9.5 million shares?",
+    "answer": "$1,497 million",
+    "evidence_hint": "First bullet point connects 9.5 million shares to $1,497 million."
+  },
+  {
+    "level": "L2",
+    "question": "At what average price were the 9.5 million shares bought back?",
+    "answer": "$156.61 per share",
+    "evidence_hint": "First bullet point connects 9.5 million shares to $156.61 average price."
+  },
+  {
+    "level": "L2",
+    "question": "What is the remaining authorization after spending $1,497 million on repurchases?",
+    "answer": "$16.5 billion",
+    "evidence_hint": "First and second bullet points."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the name of the employee wearing the vest with the yellow spark logo.",
+    "answer": "ROBERT",
+    "evidence_hint": "Image shows employee with yellow spark logo and name tag 'ROBERT'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the dividend value during the quarter that had the lowest share repurchases?",
+    "answer": "$1.5",
+    "evidence_hint": "Lowest share repurchase is $0.1 in Q3 FY24; dividend is $1.5."
+  },
+  {
+    "level": "L2",
+    "question": "Find the dividend amount for the quarter that achieved the highest total returns to shareholders.",
+    "answer": "$1.5",
+    "evidence_hint": "Highest total returns is $3.0 in Q4 FY24; dividend is $1.5."
+  },
+  {
+    "level": "L2",
+    "question": "What were the share repurchases in the quarter with the lowest total returns to shareholders?",
+    "answer": "$0.1",
+    "evidence_hint": "Lowest total returns is $1.6 in Q3 FY24; share repurchases is $0.1."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total sum of dividends across all five quarters shown.",
+    "answer": "$7.5 billion",
+    "evidence_hint": "Sum of $1.5 * 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the aggregate value of share repurchases over the five quarters?",
+    "answer": "$4.0 billion",
+    "evidence_hint": "Sum of 1.2 + 0.7 + 0.5 + 0.1 + 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "Compute the combined total returns to shareholders for all five quarters.",
+    "answer": "$11.5 billion",
+    "evidence_hint": "Sum of 2.7 + 2.2 + 2.0 + 1.6 + 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in total returns to shareholders between Q4 FY24 and Q4 FY23?",
+    "answer": "$0.3 billion",
+    "evidence_hint": "3.0 - 2.7 = 0.3."
+  },
+  {
+    "level": "L3",
+    "question": "Find the difference in share repurchase amounts between Q4 FY24 and Q4 FY23.",
+    "answer": "$0.3 billion",
+    "evidence_hint": "1.5 - 1.2 = 0.3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the drop in share repurchases from Q4 FY23 to Q1 FY24.",
+    "answer": "$0.5 billion",
+    "evidence_hint": "1.2 - 0.7 = 0.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the quarter-over-quarter decrease in share repurchases from Q1 FY24 to Q2 FY24?",
+    "answer": "$0.2 billion",
+    "evidence_hint": "0.7 - 0.5 = 0.2."
+  },
+  {
+    "level": "L3",
+    "question": "Determine the reduction in share repurchases between Q2 FY24 and Q3 FY24.",
+    "answer": "$0.4 billion",
+    "evidence_hint": "0.5 - 0.1 = 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "How much did share repurchases grow from Q3 FY24 to Q4 FY24?",
+    "answer": "$1.4 billion",
+    "evidence_hint": "1.5 - 0.1 = 1.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter recorded the highest amount of share repurchases?",
+    "answer": "Q4 FY24",
+    "evidence_hint": "Compare yellow bars: 1.5 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter experienced the lowest level of share repurchases?",
+    "answer": "Q3 FY24",
+    "evidence_hint": "Compare yellow bars: 0.1 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the quarter with the maximum total returns to shareholders.",
+    "answer": "Q4 FY24",
+    "evidence_hint": "Compare table values: 3.0 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the minimum total returns to shareholders?",
+    "answer": "Q3 FY24",
+    "evidence_hint": "Compare table values: 1.6 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Are the dividend amounts constant across all quarters, and if so, what is the value?",
+    "answer": "Yes, they are constant at $1.5 billion.",
+    "evidence_hint": "All blue bars are $1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of dividends to share repurchases in Q4 FY24?",
+    "answer": "1:1",
+    "evidence_hint": "1.5 to 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of dividends to share repurchases in Q3 FY24.",
+    "answer": "15:1",
+    "evidence_hint": "1.5 to 0.1."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter were the amounts for dividends and share repurchases exactly equal?",
+    "answer": "Q4 FY24",
+    "evidence_hint": "Both are $1.5."
+  },
+  {
+    "level": "L3",
+    "question": "List the quarters where dividends were strictly greater than share repurchases.",
+    "answer": "Q4 FY23, Q1 FY24, Q2 FY24, Q3 FY24",
+    "evidence_hint": "Compare blue vs yellow bars in each column."
+  },
+  {
+    "level": "L3",
+    "question": "What proportion of Q4 FY24's total returns to shareholders is attributed to dividends?",
+    "answer": "50%",
+    "evidence_hint": "1.5 / 3.0 = 50%."
+  },
+  {
+    "level": "L3",
+    "question": "What share of the $3.0 billion total returns in Q4 FY24 comes from share repurchases?",
+    "answer": "50%",
+    "evidence_hint": "1.5 / 3.0 = 50%."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage of total returns derived from dividends in Q3 FY24.",
+    "answer": "93.75%",
+    "evidence_hint": "1.5 / 1.6 = 0.9375."
+  },
+  {
+    "level": "L3",
+    "question": "In Q2 FY24, what percentage of the $2.0 billion total returns was paid as dividends?",
+    "answer": "75%",
+    "evidence_hint": "1.5 / 2.0 = 75%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the dividend percentage of the total returns in Q1 FY24?",
+    "answer": "68.18%",
+    "evidence_hint": "1.5 / 2.2 = 68.18%."
+  },
+  {
+    "level": "L3",
+    "question": "Determine the percentage of Q4 FY23's total returns that consisted of dividends.",
+    "answer": "55.55%",
+    "evidence_hint": "1.5 / 2.7 = 55.55%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average total returns to shareholders per quarter over the five periods?",
+    "answer": "$2.3 billion",
+    "evidence_hint": "11.5 / 5 = 2.3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average share repurchase amount per quarter across the chart.",
+    "answer": "$0.8 billion",
+    "evidence_hint": "4.0 / 5 = 0.8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average dividend amount per quarter over the five periods?",
+    "answer": "$1.5 billion",
+    "evidence_hint": "7.5 / 5 = 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger are the share repurchases in Q4 FY24 compared to Q3 FY24?",
+    "answer": "15 times",
+    "evidence_hint": "1.5 / 0.1 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger are the share repurchases in Q4 FY24 compared to Q2 FY24?",
+    "answer": "3 times",
+    "evidence_hint": "1.5 / 0.5 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of dividends paid throughout FY24 (Q1 through Q4)?",
+    "answer": "$6.0 billion",
+    "evidence_hint": "1.5 * 4 = 6.0."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total share repurchases for FY24 (Q1 through Q4).",
+    "answer": "$2.8 billion",
+    "evidence_hint": "0.7 + 0.5 + 0.1 + 1.5 = 2.8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of total returns to shareholders for FY24 (Q1 through Q4)?",
+    "answer": "$8.8 billion",
+    "evidence_hint": "2.2 + 2.0 + 1.6 + 3.0 = 8.8."
+  },
+  {
+    "level": "L3",
+    "question": "Verify if the sum of the stacked bars for Q4 FY23 matches the table's total returns.",
+    "answer": "Yes, $1.5 + $1.2 equals $2.7.",
+    "evidence_hint": "1.5 + 1.2 = 2.7."
+  },
+  {
+    "level": "L3",
+    "question": "Does the addition of dividends and share repurchases in Q1 FY24 equal the stated total?",
+    "answer": "Yes, $1.5 + $0.7 equals $2.2.",
+    "evidence_hint": "1.5 + 0.7 = 2.2."
+  },
+  {
+    "level": "L3",
+    "question": "Check if the components for Q2 FY24 add up exactly to the total returns shown.",
+    "answer": "Yes, $1.5 + $0.5 equals $2.0.",
+    "evidence_hint": "1.5 + 0.5 = 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "Is the total returns figure for Q3 FY24 an exact sum of its dividend and share repurchase parts?",
+    "answer": "Yes, $1.5 + $0.1 equals $1.6.",
+    "evidence_hint": "1.5 + 0.1 = 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Q4 FY24 total returns perfectly reflect the sum of its two chart components?",
+    "answer": "Yes, $1.5 + $1.5 equals $3.0.",
+    "evidence_hint": "1.5 + 1.5 = 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest total returns to shareholders among the quarters?",
+    "answer": "$1.4 billion",
+    "evidence_hint": "3.0 - 1.6 = 1.4."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest and lowest share repurchases among the quarters.",
+    "answer": "$1.4 billion",
+    "evidence_hint": "1.5 - 0.1 = 1.4."
+  },
+  {
+    "level": "L3",
+    "question": "If the remaining share repurchase authorization of $16.5 billion were used at the Q4 FY24 rate of $1.5 billion per quarter, how many quarters would it last?",
+    "answer": "11 quarters",
+    "evidence_hint": "16.5 / 1.5 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "Convert the Q4 FY24 share repurchase value from the chart into millions.",
+    "answer": "$1,500 million",
+    "evidence_hint": "$1.5 billion = 1,500 million."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text's stated share repurchase total of $1,497 million compare to the chart's value for Q4 FY24?",
+    "answer": "The chart shows $1.5 billion, which is $1,497 million rounded to one decimal place.",
+    "evidence_hint": "Compare 1,497 million to 1.5 billion."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact mathematical product of 9.5 million shares and $156.61 per share?",
+    "answer": "$1,487.795 million",
+    "evidence_hint": "9.5 * 156.61 = 1487.795."
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the remaining share repurchase authorization than the total returns to shareholders in Q4 FY24?",
+    "answer": "$13.5 billion",
+    "evidence_hint": "16.5 - 3.0 = 13.5."
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the remaining share repurchase authorization than the total share repurchases across all five quarters?",
+    "answer": "$12.5 billion",
+    "evidence_hint": "16.5 - 4.0 = 12.5."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the five quarters from highest to lowest based on total returns to shareholders.",
+    "answer": "Q4 FY24, Q4 FY23, Q1 FY24, Q2 FY24, Q3 FY24",
+    "evidence_hint": "Sort 3.0, 2.7, 2.2, 2.0, 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the five quarters from highest to lowest based on share repurchases.",
+    "answer": "Q4 FY24, Q4 FY23, Q1 FY24, Q2 FY24, Q3 FY24",
+    "evidence_hint": "Sort 1.5, 1.2, 0.7, 0.5, 0.1."
+  },
+  {
+    "level": "L3",
+    "question": "Is the ranking of quarters by total returns identical to the ranking by share repurchases, and why?",
+    "answer": "Yes, because the dividend amount is constant across all quarters.",
+    "evidence_hint": "Compare the two rankings; note dividends are always $1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total returns to shareholders for FY24 minus the total returns for Q4 FY23?",
+    "answer": "$6.1 billion",
+    "evidence_hint": "8.8 - 2.7 = 6.1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the remaining share repurchase authorization to the total returns to shareholders in Q4 FY24?",
+    "answer": "5.5",
+    "evidence_hint": "16.5 / 3.0 = 5.5."
+  }
+]

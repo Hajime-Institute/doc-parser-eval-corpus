@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What was the Revenue in 2018?",
+    "answer": "$ 79,591",
+    "evidence_hint": "Revenue row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Revenue in 2017?",
+    "answer": "$ 79,139",
+    "evidence_hint": "Revenue row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net Income in 2018?",
+    "answer": "$ 8,728*",
+    "evidence_hint": "Net Income row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net Income in 2017?",
+    "answer": "$ 5,753*",
+    "evidence_hint": "Net Income row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Income from continuing operations in 2018?",
+    "answer": "$ 8,723*",
+    "evidence_hint": "Income from continuing operations row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating (non-GAAP) earnings in 2018?",
+    "answer": "$ 12,657",
+    "evidence_hint": "Operating (non-GAAP) earnings row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Basic earnings per share in 2018?",
+    "answer": "$ 9.56*",
+    "evidence_hint": "Basic row under Earnings per share, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Assuming dilution earnings per share in 2017?",
+    "answer": "$ 6.14*",
+    "evidence_hint": "Assuming dilution row under Earnings per share, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net cash provided by operating activities in 2018?",
+    "answer": "$ 15,247",
+    "evidence_hint": "Net cash provided by operating activities row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Capital expenditures, net in 2017?",
+    "answer": "$ 3,312",
+    "evidence_hint": "Capital expenditures, net row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the Share repurchases in 2018?",
+    "answer": "$ 4,443",
+    "evidence_hint": "Share repurchases row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the Cash dividends paid on common stock in 2017?",
+    "answer": "$ 5,506",
+    "evidence_hint": "Cash dividends paid on common stock row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total assets at December 31, 2018?",
+    "answer": "$123,382",
+    "evidence_hint": "Total assets row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Working capital at December 31, 2017?",
+    "answer": "$ 12,373",
+    "evidence_hint": "Working capital row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total debt at December 31, 2018?",
+    "answer": "$ 45,812",
+    "evidence_hint": "Total debt row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total equity at December 31, 2017?",
+    "answer": "$ 17,725",
+    "evidence_hint": "Total equity row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "How many Common shares outstanding were there at December 31, 2018?",
+    "answer": "892",
+    "evidence_hint": "Common shares outstanding (in millions) row, 2018 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Stock price per common share at December 31, 2017?",
+    "answer": "$ 153.42",
+    "evidence_hint": "Stock price per common share row, 2017 column"
+  },
+  {
+    "level": "L1",
+    "question": "What company is this financial highlights document for?",
+    "answer": "International Business Machines Corporation and Subsidiary Companies",
+    "evidence_hint": "Header text below Financial Highlights"
+  },
+  {
+    "level": "L1",
+    "question": "What are the units for the financial amounts, unless otherwise specified?",
+    "answer": "$ in millions except per share amounts",
+    "evidence_hint": "Text above the table"
+  },
+  {
+    "level": "L2",
+    "question": "Which footnote explains the single asterisk (*) next to Net Income?",
+    "answer": "Includes charges of $2.0 billion in 2018 and $5.5 billion in 2017 associated with U.S. tax reform.",
+    "evidence_hint": "Match * in table to * in footnotes"
+  },
+  {
+    "level": "L2",
+    "question": "What page should be referenced for a reconciliation of net income to operating earnings?",
+    "answer": "Page 41.",
+    "evidence_hint": "Match ** in table to ** in footnotes"
+  },
+  {
+    "level": "L2",
+    "question": "What does the triple asterisk (***) next to the 2017 Operating (non-GAAP) earnings indicate?",
+    "answer": "Recast to reflect adoption of the FASB guidance on presentation of net periodic pension and nonpension postretirement benefit costs.",
+    "evidence_hint": "Match *** in table to *** in footnotes"
+  },
+  {
+    "level": "L2",
+    "question": "What does the four-asterisk (****) footnote next to the 2017 Cash balance explain?",
+    "answer": "Recast to reflect adoption of the FASB guidance on restricted cash.",
+    "evidence_hint": "Match **** in table to **** in footnotes"
+  },
+  {
+    "level": "L2",
+    "question": "What was the difference in the footnote explanation for U.S. tax reform charges between 2018 and 2017?",
+    "answer": "$2.0 billion in 2018 and $5.5 billion in 2017.",
+    "evidence_hint": "Read footnote *"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Diluted operating (non-GAAP) earnings per share in the year where Revenue was $ 79,591?",
+    "answer": "$ 13.81",
+    "evidence_hint": "Find year with Revenue $ 79,591 (2018), then look up Diluted operating (non-GAAP) for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Total debt for the year that reported 922 million common shares outstanding.",
+    "answer": "$ 46,824",
+    "evidence_hint": "Find year with 922 shares (2017), then look up Total debt for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Stock price per common share corresponding to the year with $ 16,929 in Total equity.",
+    "answer": "$ 113.67",
+    "evidence_hint": "Find year with Total equity $ 16,929 (2018), then look up Stock price for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "When Capital expenditures, net were $ 3,716, what was the Net cash provided by operating activities?",
+    "answer": "$ 15,247",
+    "evidence_hint": "Find year with Capital expenditures $ 3,716 (2018), then look up Net cash provided by operating activities for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "In the period where the per share dividend was $ 6.21, what were the total Cash dividends paid on common stock?",
+    "answer": "$ 5,666",
+    "evidence_hint": "Find year with per share dividend $ 6.21 (2018), then look up Cash dividends paid on common stock for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Working capital recorded for the year ending with Total assets of $125,356?",
+    "answer": "$ 12,373",
+    "evidence_hint": "Find year with Total assets $125,356 (2017), then look up Working capital for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "Determine the Income from continuing operations for the year showing Basic earnings per share of $ 6.17*.",
+    "answer": "$ 5,758*",
+    "evidence_hint": "Find year with Basic EPS $ 6.17* (2017), then look up Income from continuing operations for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "If Net Income was $ 8,728*, what was the Assuming dilution earnings per share for that same year?",
+    "answer": "$ 9.51*",
+    "evidence_hint": "Find year with Net Income $ 8,728* (2018), then look up Assuming dilution EPS for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Total equity at the end of the year that had $ 12,222 in Cash, cash equivalents, restricted cash and marketable securities?",
+    "answer": "$ 16,929",
+    "evidence_hint": "Find year with Cash $ 12,222 (2018), then look up Total equity for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Operating (non-GAAP) earnings for the year with Diluted operating (non-GAAP) earnings per share of $ 13.66***.",
+    "answer": "$ 12,807***",
+    "evidence_hint": "Find year with Diluted operating EPS $ 13.66*** (2017), then look up Operating earnings for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "How much was spent on Share repurchases in the year with 892 million Common shares outstanding?",
+    "answer": "$ 4,443",
+    "evidence_hint": "Find year with 892 shares (2018), then look up Share repurchases for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Stock price per common share at the end of the year that generated $ 16,724 in Net cash provided by operating activities?",
+    "answer": "$ 153.42",
+    "evidence_hint": "Find year with Net cash $ 16,724 (2017), then look up Stock price for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Total debt for the year ending with a Working capital of $ 10,918.",
+    "answer": "$ 45,812",
+    "evidence_hint": "Find year with Working capital $ 10,918 (2018), then look up Total debt for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "When Total assets were $123,382, what was the reported Capital expenditures, net?",
+    "answer": "$ 3,716",
+    "evidence_hint": "Find year with Total assets $123,382 (2018), then look up Capital expenditures for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "In the year where Cash dividends paid on common stock were $ 5,506, what was the total Revenue?",
+    "answer": "$ 79,139",
+    "evidence_hint": "Find year with Cash dividends $ 5,506 (2017), then look up Revenue for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Net Income for the year that ended with a Stock price per common share of $ 113.67?",
+    "answer": "$ 8,728*",
+    "evidence_hint": "Find year with Stock price $ 113.67 (2018), then look up Net Income for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "Determine the Income from continuing operations for the year ending with Total equity of $ 17,725.",
+    "answer": "$ 5,758*",
+    "evidence_hint": "Find year with Total equity $ 17,725 (2017), then look up Income from continuing operations for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "If Share repurchases were $ 4,443, what was the Basic earnings per share for that year?",
+    "answer": "$ 9.56*",
+    "evidence_hint": "Find year with Share repurchases $ 4,443 (2018), then look up Basic EPS for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Assuming dilution earnings per share in the year ending with Total debt of $ 46,824?",
+    "answer": "$ 6.14*",
+    "evidence_hint": "Find year with Total debt $ 46,824 (2017), then look up Assuming dilution EPS for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Diluted operating (non-GAAP) earnings per share for the year ending with Working capital of $ 10,918.",
+    "answer": "$ 13.81",
+    "evidence_hint": "Find year with Working capital $ 10,918 (2018), then look up Diluted operating EPS for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "How much Net cash was provided by operating activities in the year with 922 million Common shares outstanding?",
+    "answer": "$ 16,724",
+    "evidence_hint": "Find year with 922 shares (2017), then look up Net cash for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "What was the balance of Cash, cash equivalents, restricted cash and marketable securities at the end of the year with $ 79,591 in Revenue?",
+    "answer": "$ 12,222",
+    "evidence_hint": "Find year with Revenue $ 79,591 (2018), then look up Cash balance for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Total assets at the end of the year that reported Operating (non-GAAP) earnings of $ 12,807***.",
+    "answer": "$125,356",
+    "evidence_hint": "Find year with Operating earnings $ 12,807*** (2017), then look up Total assets for 2017"
+  },
+  {
+    "level": "L2",
+    "question": "When Capital expenditures, net were $ 3,716, what was the Total equity at year-end?",
+    "answer": "$ 16,929",
+    "evidence_hint": "Find year with Capital expenditures $ 3,716 (2018), then look up Total equity for 2018"
+  },
+  {
+    "level": "L2",
+    "question": "In the year where Basic earnings per share was $ 9.56*, what was the Stock price per common share at year-end?",
+    "answer": "$ 113.67",
+    "evidence_hint": "Find year with Basic EPS $ 9.56* (2018), then look up Stock price for 2018"
+  },
+  {
+    "level": "L3",
+    "question": "Did the company's Revenue experience an increase or decrease from 2017 to 2018?",
+    "answer": "Increase.",
+    "evidence_hint": "Compare Revenue 2017 ($ 79,139) to 2018 ($ 79,591)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute change in Revenue between 2017 and 2018.",
+    "answer": "$ 452 million.",
+    "evidence_hint": "79,591 - 79,139 = 452"
+  },
+  {
+    "level": "L3",
+    "question": "Was there an upward or downward trend in Net Income from 2017 to 2018?",
+    "answer": "Upward trend (Increase).",
+    "evidence_hint": "Compare Net Income 2017 ($ 5,753) to 2018 ($ 8,728)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the dollar amount difference in Net Income between 2018 and 2017?",
+    "answer": "$ 2,975 million.",
+    "evidence_hint": "8,728 - 5,753 = 2,975"
+  },
+  {
+    "level": "L3",
+    "question": "Did Income from continuing operations grow or shrink from 2017 to 2018?",
+    "answer": "Grow.",
+    "evidence_hint": "Compare Income from continuing operations 2017 ($ 5,758) to 2018 ($ 8,723)"
+  },
+  {
+    "level": "L3",
+    "question": "By how many millions did Income from continuing operations change from 2017 to 2018?",
+    "answer": "$ 2,965 million.",
+    "evidence_hint": "8,723 - 5,758 = 2,965"
+  },
+  {
+    "level": "L3",
+    "question": "Did Operating (non-GAAP) earnings increase or decrease year-over-year from 2017 to 2018?",
+    "answer": "Decrease.",
+    "evidence_hint": "Compare Operating earnings 2017 ($ 12,807) to 2018 ($ 12,657)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the variance in Operating (non-GAAP) earnings between 2017 and 2018?",
+    "answer": "$ 150 million decrease.",
+    "evidence_hint": "12,807 - 12,657 = 150"
+  },
+  {
+    "level": "L3",
+    "question": "Did Assuming dilution earnings per share go up or down from 2017 to 2018?",
+    "answer": "Go up.",
+    "evidence_hint": "Compare Assuming dilution EPS 2017 ($ 6.14) to 2018 ($ 9.51)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in Assuming dilution earnings per share from 2017 to 2018.",
+    "answer": "$ 3.37.",
+    "evidence_hint": "9.51 - 6.14 = 3.37"
+  },
+  {
+    "level": "L3",
+    "question": "Was the Basic earnings per share higher in 2018 or 2017?",
+    "answer": "2018.",
+    "evidence_hint": "Compare Basic EPS 2017 ($ 6.17) to 2018 ($ 9.56)"
+  },
+  {
+    "level": "L3",
+    "question": "By what amount did Basic earnings per share increase from 2017 to 2018?",
+    "answer": "$ 3.39.",
+    "evidence_hint": "9.56 - 6.17 = 3.39"
+  },
+  {
+    "level": "L3",
+    "question": "Did Diluted operating (non-GAAP) earnings per share increase or decrease from 2017 to 2018?",
+    "answer": "Increase.",
+    "evidence_hint": "Compare Diluted operating EPS 2017 ($ 13.66) to 2018 ($ 13.81)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference in Diluted operating (non-GAAP) earnings per share between 2018 and 2017?",
+    "answer": "$ 0.15.",
+    "evidence_hint": "13.81 - 13.66 = 0.15"
+  },
+  {
+    "level": "L3",
+    "question": "Did Net cash provided by operating activities grow or decline from 2017 to 2018?",
+    "answer": "Decline.",
+    "evidence_hint": "Compare Net cash 2017 ($ 16,724) to 2018 ($ 15,247)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the drop in Net cash provided by operating activities from 2017 to 2018.",
+    "answer": "$ 1,477 million.",
+    "evidence_hint": "16,724 - 15,247 = 1,477"
+  },
+  {
+    "level": "L3",
+    "question": "Were Capital expenditures, net higher in 2018 or 2017?",
+    "answer": "2018.",
+    "evidence_hint": "Compare Capital expenditures 2017 ($ 3,312) to 2018 ($ 3,716)"
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Capital expenditures, net increase from 2017 to 2018?",
+    "answer": "$ 404 million.",
+    "evidence_hint": "3,716 - 3,312 = 404"
+  },
+  {
+    "level": "L3",
+    "question": "Did the company spend more or less on Share repurchases in 2018 compared to 2017?",
+    "answer": "More.",
+    "evidence_hint": "Compare Share repurchases 2017 ($ 4,340) to 2018 ($ 4,443)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference in Share repurchases spending between 2018 and 2017?",
+    "answer": "$ 103 million.",
+    "evidence_hint": "4,443 - 4,340 = 103"
+  },
+  {
+    "level": "L3",
+    "question": "Did Cash dividends paid on common stock increase or decrease from 2017 to 2018?",
+    "answer": "Increase.",
+    "evidence_hint": "Compare Cash dividends 2017 ($ 5,506) to 2018 ($ 5,666)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in Cash dividends paid on common stock from 2017 to 2018.",
+    "answer": "$ 160 million.",
+    "evidence_hint": "5,666 - 5,506 = 160"
+  },
+  {
+    "level": "L3",
+    "question": "Was the Per share of common stock cash dividend higher in 2018 or 2017?",
+    "answer": "2018.",
+    "evidence_hint": "Compare Per share dividend 2017 ($ 5.90) to 2018 ($ 6.21)"
+  },
+  {
+    "level": "L3",
+    "question": "By what amount did the Per share of common stock cash dividend increase from 2017 to 2018?",
+    "answer": "$ 0.31.",
+    "evidence_hint": "6.21 - 5.90 = 0.31"
+  },
+  {
+    "level": "L3",
+    "question": "Did the balance of Cash, cash equivalents, restricted cash and marketable securities increase or decrease from 2017 to 2018?",
+    "answer": "Decrease.",
+    "evidence_hint": "Compare Cash balance 2017 ($ 12,842) to 2018 ($ 12,222)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the reduction in Cash, cash equivalents, restricted cash and marketable securities from 2017 to 2018?",
+    "answer": "$ 620 million.",
+    "evidence_hint": "12,842 - 12,222 = 620"
+  },
+  {
+    "level": "L3",
+    "question": "Did Total assets grow or shrink from December 31, 2017 to December 31, 2018?",
+    "answer": "Shrink.",
+    "evidence_hint": "Compare Total assets 2017 ($125,356) to 2018 ($123,382)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the decrease in Total assets from 2017 to 2018.",
+    "answer": "$ 1,974 million.",
+    "evidence_hint": "125,356 - 123,382 = 1,974"
+  },
+  {
+    "level": "L3",
+    "question": "Was Working capital higher at the end of 2018 or 2017?",
+    "answer": "2017.",
+    "evidence_hint": "Compare Working capital 2017 ($ 12,373) to 2018 ($ 10,918)"
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Working capital decline from 2017 to 2018?",
+    "answer": "$ 1,455 million.",
+    "evidence_hint": "12,373 - 10,918 = 1,455"
+  },
+  {
+    "level": "L3",
+    "question": "Did Total debt increase or decrease from December 31, 2017 to December 31, 2018?",
+    "answer": "Decrease.",
+    "evidence_hint": "Compare Total debt 2017 ($ 46,824) to 2018 ($ 45,812)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the reduction in Total debt from 2017 to 2018?",
+    "answer": "$ 1,012 million.",
+    "evidence_hint": "46,824 - 45,812 = 1,012"
+  },
+  {
+    "level": "L3",
+    "question": "Did Total equity grow or decline from December 31, 2017 to December 31, 2018?",
+    "answer": "Decline.",
+    "evidence_hint": "Compare Total equity 2017 ($ 17,725) to 2018 ($ 16,929)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the decrease in Total equity from 2017 to 2018.",
+    "answer": "$ 796 million.",
+    "evidence_hint": "17,725 - 16,929 = 796"
+  },
+  {
+    "level": "L3",
+    "question": "Were there more Common shares outstanding at the end of 2018 or 2017?",
+    "answer": "2017.",
+    "evidence_hint": "Compare Common shares 2017 (922) to 2018 (892)"
+  },
+  {
+    "level": "L3",
+    "question": "By how many millions did Common shares outstanding decrease from 2017 to 2018?",
+    "answer": "30 million.",
+    "evidence_hint": "922 - 892 = 30"
+  },
+  {
+    "level": "L3",
+    "question": "Did the Stock price per common share go up or down from December 31, 2017 to December 31, 2018?",
+    "answer": "Go down.",
+    "evidence_hint": "Compare Stock price 2017 ($ 153.42) to 2018 ($ 113.67)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the drop in Stock price per common share from 2017 to 2018?",
+    "answer": "$ 39.75.",
+    "evidence_hint": "153.42 - 113.67 = 39.75"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of Total debt to Total equity at December 31, 2018, rounded to two decimal places.",
+    "answer": "2.71.",
+    "evidence_hint": "45,812 / 16,929 = 2.706..."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of Total debt to Total equity at December 31, 2017, rounded to two decimal places.",
+    "answer": "2.64.",
+    "evidence_hint": "46,824 / 17,725 = 2.641..."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the ratios, did the proportion of Total debt to Total equity increase or decrease from 2017 to 2018?",
+    "answer": "Increase.",
+    "evidence_hint": "Ratio went from 2.64 in 2017 to 2.71 in 2018"
+  },
+  {
+    "level": "L3",
+    "question": "What was the combined total of Share repurchases and Cash dividends paid on common stock in 2018?",
+    "answer": "$ 10,109 million.",
+    "evidence_hint": "4,443 + 5,666 = 10,109"
+  },
+  {
+    "level": "L3",
+    "question": "What was the combined total of Share repurchases and Cash dividends paid on common stock in 2017?",
+    "answer": "$ 9,846 million.",
+    "evidence_hint": "4,340 + 5,506 = 9,846"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of Total assets was made up of Total debt at December 31, 2018? (Round to one decimal place)",
+    "answer": "37.1%.",
+    "evidence_hint": "45,812 / 123,382 * 100 = 37.129..."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of Total assets was made up of Total debt at December 31, 2017? (Round to one decimal place)",
+    "answer": "37.4%.",
+    "evidence_hint": "46,824 / 125,356 * 100 = 37.352..."
+  },
+  {
+    "level": "L3",
+    "question": "Between 2017 and 2018, which year generated a higher amount of Net cash provided by operating activities?",
+    "answer": "2017.",
+    "evidence_hint": "16,724 (2017) > 15,247 (2018)"
+  },
+  {
+    "level": "L3",
+    "question": "Between 2017 and 2018, which year had higher Capital expenditures, net?",
+    "answer": "2018.",
+    "evidence_hint": "3,716 (2018) > 3,312 (2017)"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Net Income and Income from continuing operations in 2018?",
+    "answer": "$ 5 million.",
+    "evidence_hint": "8,728 - 8,723 = 5"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Net Income and Income from continuing operations in 2017?",
+    "answer": "-$ 5 million.",
+    "evidence_hint": "5,753 - 5,758 = -5"
+  },
+  {
+    "level": "L3",
+    "question": "According to the footnote, how much larger were the U.S. tax reform charges in 2017 compared to 2018?",
+    "answer": "$ 3.5 billion.",
+    "evidence_hint": "5.5 billion - 2.0 billion = 3.5 billion"
+  }
+]

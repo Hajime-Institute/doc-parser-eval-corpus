@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What state is listed at the top right of the page?",
+    "answer": "TEXAS",
+    "evidence_hint": "Top right corner of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the manual specified at the top?",
+    "answer": "COMMERCIAL LINES MANUAL",
+    "evidence_hint": "First line of the main header."
+  },
+  {
+    "level": "L1",
+    "question": "Which division is specified in the header?",
+    "answer": "DIVISION SIX – GENERAL LIABILITY",
+    "evidence_hint": "Second line of the main header."
+  },
+  {
+    "level": "L1",
+    "question": "What type of pages are these according to the header?",
+    "answer": "STATE EXCEPTION PAGES",
+    "evidence_hint": "Third line of the main header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the program listed in the header?",
+    "answer": "ENERGI PROGRAM",
+    "evidence_hint": "Fourth line of the main header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading above the Expected Loss Ratio section?",
+    "answer": "RATING PLANS",
+    "evidence_hint": "Centered heading above the box."
+  },
+  {
+    "level": "L1",
+    "question": "What does the acronym ELR stand for?",
+    "answer": "Expected Loss Ratio",
+    "evidence_hint": "Text reads: 'The Expected Loss Ratio (ELR) below...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the ELR value given in the table?",
+    "answer": "0.712",
+    "evidence_hint": "Data cell under ELR* column."
+  },
+  {
+    "level": "L1",
+    "question": "What coverage is listed in the table?",
+    "answer": "General Liability",
+    "evidence_hint": "Data cell under Coverage column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document code located in the bottom left?",
+    "answer": "GAIC-GL-TX",
+    "evidence_hint": "Bottom left footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date or code provided in the footer?",
+    "answer": "(Edition 08-15)",
+    "evidence_hint": "Bottom left footer below the document code."
+  },
+  {
+    "level": "L1",
+    "question": "What insurance company is named at the bottom center of the page?",
+    "answer": "HDI-GERLING AMERICA INSURANCE COMPANY",
+    "evidence_hint": "Bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is this document?",
+    "answer": "Page 2 of 6",
+    "evidence_hint": "Bottom right footer."
+  },
+  {
+    "level": "L1",
+    "question": "Name the first ISO plan listed in the bullet points.",
+    "answer": "Experience and Schedule Rating Plan",
+    "evidence_hint": "First bullet point under the ELR text."
+  },
+  {
+    "level": "L1",
+    "question": "Name the second ISO plan listed in the bullet points.",
+    "answer": "Retrospective Rating Plan",
+    "evidence_hint": "Second bullet point under the ELR text."
+  },
+  {
+    "level": "L1",
+    "question": "Name the third ISO plan listed in the bullet points.",
+    "answer": "Composite Rating Plan",
+    "evidence_hint": "Third bullet point under the ELR text."
+  },
+  {
+    "level": "L1",
+    "question": "What does the footnote say the ELR includes?",
+    "answer": "ALAE",
+    "evidence_hint": "Footnote text: '* ELR - Includes ALAE...'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the footnote say the ELR excludes?",
+    "answer": "ULAE",
+    "evidence_hint": "Footnote text: '...and excludes ULAE'"
+  },
+  {
+    "level": "L1",
+    "question": "What symbol is used to link the ELR column to its footnote?",
+    "answer": "An asterisk (*)",
+    "evidence_hint": "Table header 'ELR*' and footnote '* ELR'."
+  },
+  {
+    "level": "L1",
+    "question": "What organization's plans are referenced for the ELR applicability?",
+    "answer": "ISO",
+    "evidence_hint": "Text reads: '...applicable to the following ISO plans:'"
+  },
+  {
+    "level": "L2",
+    "question": "For which state and program is the 0.712 ELR applicable?",
+    "answer": "TEXAS and the ENERGI PROGRAM.",
+    "evidence_hint": "Combines the top right state header, the program header, and the table value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ELR for General Liability under the Composite Rating Plan?",
+    "answer": "0.712",
+    "evidence_hint": "Combines the bullet point for Composite Rating Plan with the General Liability ELR table."
+  },
+  {
+    "level": "L2",
+    "question": "According to the footnote for the General Liability ELR, what expense type is excluded?",
+    "answer": "ULAE",
+    "evidence_hint": "Combines the General Liability row with the ELR* footnote."
+  },
+  {
+    "level": "L2",
+    "question": "Which insurance company provides the state exception pages for Division Six?",
+    "answer": "HDI-GERLING AMERICA INSURANCE COMPANY",
+    "evidence_hint": "Combines the header 'DIVISION SIX' with the bottom center company name."
+  },
+  {
+    "level": "L2",
+    "question": "What specific coverage has an ELR that includes ALAE?",
+    "answer": "General Liability",
+    "evidence_hint": "Combines the Coverage column with the ELR* footnote."
+  },
+  {
+    "level": "L2",
+    "question": "Under what manual and division does the Retrospective Rating Plan fall on this page?",
+    "answer": "COMMERCIAL LINES MANUAL, DIVISION SIX – GENERAL LIABILITY",
+    "evidence_hint": "Combines the top headers with the bulleted list."
+  },
+  {
+    "level": "L2",
+    "question": "What is the edition of the GAIC-GL-TX document?",
+    "answer": "(Edition 08-15)",
+    "evidence_hint": "Combines the document code and edition in the bottom left."
+  },
+  {
+    "level": "L2",
+    "question": "On what page can you find the Expected Loss Ratio for the Energi Program?",
+    "answer": "Page 2 of 6",
+    "evidence_hint": "Combines the ENERGI PROGRAM header with the bottom right page number."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 0.712 ELR apply to the Experience and Schedule Rating Plan?",
+    "answer": "Yes, it is one of the listed ISO plans to which the ELR is applicable.",
+    "evidence_hint": "Combines the introductory text, the first bullet point, and the table value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between ALAE and the 0.712 value?",
+    "answer": "The 0.712 value is the ELR, which includes ALAE.",
+    "evidence_hint": "Combines the table value 0.712 with the ELR* footnote."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between ULAE and the 0.712 value?",
+    "answer": "The 0.712 value is the ELR, which excludes ULAE.",
+    "evidence_hint": "Combines the table value 0.712 with the ELR* footnote."
+  },
+  {
+    "level": "L2",
+    "question": "Which company's name appears on page 2 of 6 of the GAIC-GL-TX document?",
+    "answer": "HDI-GERLING AMERICA INSURANCE COMPANY",
+    "evidence_hint": "Combines the bottom left code, bottom right page number, and bottom center company name."
+  },
+  {
+    "level": "L2",
+    "question": "What section follows 'RATING PLANS' in the document hierarchy?",
+    "answer": "EXPECTED LOSS RATIO",
+    "evidence_hint": "Looks at the structural order of the headings."
+  },
+  {
+    "level": "L2",
+    "question": "Are the ISO plans listed applicable to General Liability?",
+    "answer": "Yes, as indicated by the Coverage table below the plans.",
+    "evidence_hint": "Combines the ISO plans list with the Coverage column in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ELR for the Experience and Schedule Rating Plan for General Liability?",
+    "answer": "0.712",
+    "evidence_hint": "Combines the first bullet point, the Coverage column, and the ELR column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ELR for the Retrospective Rating Plan for General Liability?",
+    "answer": "0.712",
+    "evidence_hint": "Combines the second bullet point, the Coverage column, and the ELR column."
+  },
+  {
+    "level": "L2",
+    "question": "What does the asterisk next to 'ELR' in the table header refer to?",
+    "answer": "The footnote stating '* ELR - Includes ALAE and excludes ULAE'.",
+    "evidence_hint": "Cross-references the table header with the footnote below it."
+  },
+  {
+    "level": "L2",
+    "question": "Which program's state exception pages are detailed in edition 08-15?",
+    "answer": "ENERGI PROGRAM",
+    "evidence_hint": "Combines the program header with the edition date in the footer."
+  },
+  {
+    "level": "L2",
+    "question": "Is the ELR of 0.712 applicable to non-ISO plans based on this text?",
+    "answer": "No, it explicitly states it is applicable to the 'following ISO plans'.",
+    "evidence_hint": "Combines the introductory text constraint with the table value."
+  },
+  {
+    "level": "L2",
+    "question": "What manual contains the Energi Program state exception pages for Texas?",
+    "answer": "COMMERCIAL LINES MANUAL",
+    "evidence_hint": "Combines the top manual header with the state and program headers."
+  },
+  {
+    "level": "L2",
+    "question": "What division of the Commercial Lines Manual is HDI-Gerling America Insurance Company detailing here?",
+    "answer": "DIVISION SIX – GENERAL LIABILITY",
+    "evidence_hint": "Combines the division header with the company footer."
+  },
+  {
+    "level": "L2",
+    "question": "How many columns does the table under the ISO plans have, and what are their headers?",
+    "answer": "Two columns; 'Coverage' and 'ELR*'.",
+    "evidence_hint": "Analyzes the structure of the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text of the footnote corresponding to the ELR* column?",
+    "answer": "* ELR - Includes ALAE and excludes ULAE",
+    "evidence_hint": "Cross-references the asterisk in the table to the exact footnote text."
+  },
+  {
+    "level": "L2",
+    "question": "Which document edition contains the ELR for the Composite Rating Plan?",
+    "answer": "(Edition 08-15)",
+    "evidence_hint": "Combines the third bullet point with the footer edition."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage type for the ELR that excludes ULAE?",
+    "answer": "General Liability",
+    "evidence_hint": "Combines the footnote exclusion with the Coverage column."
+  },
+  {
+    "level": "L2",
+    "question": "Does the ELR for General Liability include both ALAE and ULAE?",
+    "answer": "No, it includes ALAE but excludes ULAE.",
+    "evidence_hint": "Combines the Coverage row with the specific inclusions/exclusions in the footnote."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full title of the manual division presented on this page?",
+    "answer": "COMMERCIAL LINES MANUAL DIVISION SIX – GENERAL LIABILITY",
+    "evidence_hint": "Combines the first two lines of the main header."
+  },
+  {
+    "level": "L2",
+    "question": "Which state's exception pages include the 0.712 ELR for General Liability?",
+    "answer": "TEXAS",
+    "evidence_hint": "Combines the top right state with the table data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the document identifier for the Texas General Liability exception pages?",
+    "answer": "GAIC-GL-TX",
+    "evidence_hint": "Combines the state and division headers with the bottom left document code."
+  },
+  {
+    "level": "L2",
+    "question": "Under which main heading is the Expected Loss Ratio detailed?",
+    "answer": "RATING PLANS",
+    "evidence_hint": "Looks at the heading hierarchy above the Expected Loss Ratio box."
+  },
+  {
+    "level": "L3",
+    "question": "How many ISO plans are explicitly listed in the bulleted list?",
+    "answer": "Three",
+    "evidence_hint": "Counts the bullet points under the introductory text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages in the document this page belongs to?",
+    "answer": "6",
+    "evidence_hint": "Extracts the total from 'Page 2 of 6'."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy uses the Composite Rating Plan for General Liability, what numerical value represents the Expected Loss Ratio?",
+    "answer": "0.712",
+    "evidence_hint": "Requires mapping the plan to the coverage and extracting the numerical value."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnote, if a loss ratio calculation requires ULAE, can the provided ELR be used as is?",
+    "answer": "No, because the provided ELR explicitly excludes ULAE.",
+    "evidence_hint": "Logical deduction based on the exclusion in the footnote."
+  },
+  {
+    "level": "L3",
+    "question": "Alphabetically, which of the three listed ISO plans comes first?",
+    "answer": "Composite Rating Plan",
+    "evidence_hint": "Compares the first letters of Experience, Retrospective, and Composite."
+  },
+  {
+    "level": "L3",
+    "question": "Alphabetically, which of the three listed ISO plans comes last?",
+    "answer": "Retrospective Rating Plan",
+    "evidence_hint": "Compares the first letters of Experience, Retrospective, and Composite."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Rating' appear in the bulleted list of ISO plans?",
+    "answer": "Three times",
+    "evidence_hint": "Counts the occurrences of 'Rating' in the three bullet points."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical value of the ELR provided?",
+    "answer": "0.712",
+    "evidence_hint": "Extracts the numerical value from the table."
+  },
+  {
+    "level": "L3",
+    "question": "Is the ELR provided greater than or less than 0.75?",
+    "answer": "Less than",
+    "evidence_hint": "Mathematical comparison of 0.712 and 0.75."
+  },
+  {
+    "level": "L3",
+    "question": "Is the ELR provided greater than or less than 0.70?",
+    "answer": "Greater than",
+    "evidence_hint": "Mathematical comparison of 0.712 and 0.70."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data (excluding headers) are in the ELR table?",
+    "answer": "One",
+    "evidence_hint": "Counts the data rows in the table (only General Liability)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of included to excluded expenses mentioned in the ELR footnote?",
+    "answer": "One included (ALAE) to one excluded (ULAE).",
+    "evidence_hint": "Counts the items listed as included vs excluded in the footnote."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide an ELR for Commercial Auto?",
+    "answer": "No, only for General Liability.",
+    "evidence_hint": "Evaluates the table contents for missing coverages."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the name of the insurance company at the bottom of the page?",
+    "answer": "Five (HDI-GERLING, AMERICA, INSURANCE, COMPANY).",
+    "evidence_hint": "Counts the words in the bottom center footer."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark is used to separate the division number from its title?",
+    "answer": "An en dash or dash (–).",
+    "evidence_hint": "Observes the formatting in 'DIVISION SIX – GENERAL LIABILITY'."
+  },
+  {
+    "level": "L3",
+    "question": "How many bullet points are present on the page?",
+    "answer": "Three",
+    "evidence_hint": "Counts the visual bullet markers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the total number of pages and the current page number?",
+    "answer": "4",
+    "evidence_hint": "Calculates 6 minus 2 based on 'Page 2 of 6'."
+  },
+  {
+    "level": "L3",
+    "question": "Are the ISO plans listed in alphabetical order?",
+    "answer": "No. Experience, Retrospective, Composite is not alphabetical.",
+    "evidence_hint": "Evaluates the sorting order of the bulleted list."
+  },
+  {
+    "level": "L3",
+    "question": "Which listed ISO plan contains the word 'Schedule'?",
+    "answer": "Experience and Schedule Rating Plan",
+    "evidence_hint": "Searches the bullet points for a specific word."
+  },
+  {
+    "level": "L3",
+    "question": "How many acronyms are defined or used in the Expected Loss Ratio section and its footnote?",
+    "answer": "Four (ELR, ISO, ALAE, ULAE).",
+    "evidence_hint": "Identifies and counts all acronyms in the specified section."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text state that the ELR applies to all ISO plans?",
+    "answer": "No, it says it is applicable to the 'following' ISO plans.",
+    "evidence_hint": "Analyzes the specific wording of the introductory sentence."
+  },
+  {
+    "level": "L3",
+    "question": "If a user is looking for the ELR for a Property coverage plan, can they find it on this page?",
+    "answer": "No, only General Liability is listed.",
+    "evidence_hint": "Evaluates the table for the presence of Property coverage."
+  },
+  {
+    "level": "L3",
+    "question": "What is the character length of the ELR value including the decimal point?",
+    "answer": "5 characters (0.712).",
+    "evidence_hint": "Counts the characters in the string '0.712'."
+  },
+  {
+    "level": "L3",
+    "question": "How many letters are in the state name at the top right?",
+    "answer": "Five (TEXAS).",
+    "evidence_hint": "Counts the letters in the top right header."
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'Liability' used more than once on this page?",
+    "answer": "Yes, it appears in 'DIVISION SIX – GENERAL LIABILITY' and in the table under Coverage.",
+    "evidence_hint": "Searches the document for multiple occurrences of the word."
+  },
+  {
+    "level": "L3",
+    "question": "What two numbers make up the edition code separated by a hyphen?",
+    "answer": "08 and 15",
+    "evidence_hint": "Extracts the numerical components of '(Edition 08-15)'."
+  },
+  {
+    "level": "L3",
+    "question": "How many words make up the title 'COMMERCIAL LINES MANUAL'?",
+    "answer": "Three",
+    "evidence_hint": "Counts the words in the top header line."
+  },
+  {
+    "level": "L3",
+    "question": "Which word in the footnote indicates an omission from the ELR?",
+    "answer": "excludes",
+    "evidence_hint": "Analyzes the semantics of the footnote text."
+  },
+  {
+    "level": "L3",
+    "question": "Which word in the footnote indicates an addition or incorporation into the ELR?",
+    "answer": "Includes",
+    "evidence_hint": "Analyzes the semantics of the footnote text."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the table?",
+    "answer": "Two",
+    "evidence_hint": "Counts the vertical divisions in the table structure."
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the Composite Rating Plan in the bulleted list?",
+    "answer": "Third or Last",
+    "evidence_hint": "Determines the ordinal position of the item in the list."
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the Experience and Schedule Rating Plan in the bulleted list?",
+    "answer": "First",
+    "evidence_hint": "Determines the ordinal position of the item in the list."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document explicitly state the ELR for the Retrospective Rating Plan is different from the Composite Rating Plan?",
+    "answer": "No, the same ELR of 0.712 applies to both.",
+    "evidence_hint": "Logical deduction based on the single ELR value applying to the whole list."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the exact acronym 'ELR' appear on the page?",
+    "answer": "Three times (Expected Loss Ratio (ELR), ELR*, * ELR).",
+    "evidence_hint": "Counts exact string matches for 'ELR'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only numerical value presented in the table's data cells?",
+    "answer": "0.712",
+    "evidence_hint": "Scans the table data cells for numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any other coverages listed besides General Liability in the table?",
+    "answer": "No",
+    "evidence_hint": "Evaluates the completeness of the Coverage column."
+  },
+  {
+    "level": "L3",
+    "question": "How many hyphens or dashes are used in the document code 'GAIC-GL-TX'?",
+    "answer": "Two",
+    "evidence_hint": "Counts the punctuation marks in the document code."
+  },
+  {
+    "level": "L3",
+    "question": "What is the first word of the main text paragraph under EXPECTED LOSS RATIO?",
+    "answer": "The",
+    "evidence_hint": "Identifies the starting word of the sentence."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the phrase 'Experience and Schedule Rating Plan'?",
+    "answer": "Five",
+    "evidence_hint": "Counts the words in the first bullet point."
+  },
+  {
+    "level": "L3",
+    "question": "Is the ELR value expressed as a percentage or a decimal in the table?",
+    "answer": "A decimal",
+    "evidence_hint": "Analyzes the format of '0.712'."
+  },
+  {
+    "level": "L3",
+    "question": "If you multiply the ELR by 1000, what is the result?",
+    "answer": "712",
+    "evidence_hint": "Performs a mathematical operation on 0.712."
+  },
+  {
+    "level": "L3",
+    "question": "Which company name is longer: the one in the program name or the one at the bottom of the page?",
+    "answer": "The one at the bottom (HDI-GERLING AMERICA INSURANCE COMPANY is longer than ENERGI PROGRAM).",
+    "evidence_hint": "Compares the character/word length of the two entities."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document contain a signature line?",
+    "answer": "No",
+    "evidence_hint": "Scans the visual layout for signature elements."
+  },
+  {
+    "level": "L3",
+    "question": "How many vowels are in the acronym 'ULAE'?",
+    "answer": "Three (U, A, E).",
+    "evidence_hint": "Analyzes the letters in the acronym."
+  },
+  {
+    "level": "L3",
+    "question": "How many consonants are in the acronym 'ALAE'?",
+    "answer": "One (L).",
+    "evidence_hint": "Analyzes the letters in the acronym."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the digits in the ELR value (0, 7, 1, 2)?",
+    "answer": "10",
+    "evidence_hint": "Calculates 0 + 7 + 1 + 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which is listed first in the footnote: the inclusion or the exclusion?",
+    "answer": "The inclusion ('Includes ALAE').",
+    "evidence_hint": "Analyzes the structural order of the footnote text."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Plan' appear in the bulleted list?",
+    "answer": "Three times",
+    "evidence_hint": "Counts occurrences of the word 'Plan' in the bullets."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table header use any punctuation marks?",
+    "answer": "Yes, an asterisk in 'ELR*'.",
+    "evidence_hint": "Examines the characters in the table headers."
+  },
+  {
+    "level": "L3",
+    "question": "Is the text 'STATE EXCEPTION PAGES' plural or singular?",
+    "answer": "Plural",
+    "evidence_hint": "Analyzes the grammar of the header text."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the ALL value for AAF Violation Aging when all counts are 0?",
+    "answer": "0.0000",
+    "evidence_hint": "AAF Violation Aging table, row with counts 0, 0, 0, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "In the DUI Violation Aging table, what is the PD value for 0, 0, 1 counts?",
+    "answer": "0.0000",
+    "evidence_hint": "DUI Violation Aging table, row with counts 0, 0, 1, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI value for MAJ Violation Aging when 0-12 month count is 1, 13-24 is 0, and 25-35 is 0?",
+    "answer": "0.2194",
+    "evidence_hint": "MAJ Violation Aging table, row with counts 1, 0, 0, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL value for MIN Violation Aging when counts are 0, 1, 1?",
+    "answer": "-0.0841",
+    "evidence_hint": "MIN Violation Aging table, row with counts 0, 1, 1, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL value for SPD Violation Aging when counts are 2, 0, 0?",
+    "answer": "0.0911",
+    "evidence_hint": "SPD Violation Aging table, row with counts 2, 0, 0, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the first table?",
+    "answer": "AAF Violation Aging",
+    "evidence_hint": "Topmost table title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP value for AAF Violation Aging when counts are 1, 1, 0?",
+    "answer": "0.0000",
+    "evidence_hint": "AAF Violation Aging table, row with counts 1, 1, 0, MP column."
+  },
+  {
+    "level": "L1",
+    "question": "In the DUI Violation Aging table, what is the UMBI value for counts 0, 2, 0?",
+    "answer": "0.0000",
+    "evidence_hint": "DUI Violation Aging table, row with counts 0, 2, 0, UMBI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD value for MAJ Violation Aging when counts are 0, 0, 2?",
+    "answer": "0.2475",
+    "evidence_hint": "MAJ Violation Aging table, row with counts 0, 0, 2, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI value for MIN Violation Aging when counts are 1, 0, 1?",
+    "answer": "0.2245",
+    "evidence_hint": "MIN Violation Aging table, row with counts 1, 0, 1, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL value for SPD Violation Aging when counts are 0, 1, 0?",
+    "answer": "-0.0333",
+    "evidence_hint": "SPD Violation Aging table, row with counts 0, 1, 0, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL value for AAF Violation Aging when counts are 0, 0, 2?",
+    "answer": "0.0524",
+    "evidence_hint": "AAF Violation Aging table, row with counts 0, 0, 2, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI value for DUI Violation Aging when counts are 1, 1, 0?",
+    "answer": "0.3121",
+    "evidence_hint": "DUI Violation Aging table, row with counts 1, 1, 0, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL value for MAJ Violation Aging when counts are 0, 1, 1?",
+    "answer": "0.0542",
+    "evidence_hint": "MAJ Violation Aging table, row with counts 0, 1, 1, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD value for MIN Violation Aging when counts are 0, 2, 0?",
+    "answer": "0.2978",
+    "evidence_hint": "MIN Violation Aging table, row with counts 0, 2, 0, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL value for SPD Violation Aging when counts are 1, 0, 1?",
+    "answer": "0.0522",
+    "evidence_hint": "SPD Violation Aging table, row with counts 1, 0, 1, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI value for AAF Violation Aging when counts are 0, 1, 0?",
+    "answer": "-0.0129",
+    "evidence_hint": "AAF Violation Aging table, row with counts 0, 1, 0, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL value for DUI Violation Aging when counts are 2, 0, 0?",
+    "answer": "0.3396",
+    "evidence_hint": "DUI Violation Aging table, row with counts 2, 0, 0, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD value for MAJ Violation Aging when counts are 1, 1, 0?",
+    "answer": "0.4101",
+    "evidence_hint": "MAJ Violation Aging table, row with counts 1, 1, 0, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the word at the top center of the page?",
+    "answer": "Proposed",
+    "evidence_hint": "Top center text on the page."
+  },
+  {
+    "level": "L2",
+    "question": "For AAF Violation Aging, what is the BI value when the 13-24 Month count is 2 and others are 0?",
+    "answer": "0.3041",
+    "evidence_hint": "AAF Violation Aging table, row 0, 2, 0, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "In the DUI table, what is the PD value when the 0-12 Month count is 0, 13-24 Month is 0, and 25-35 Month is 2?",
+    "answer": "-0.0300",
+    "evidence_hint": "DUI Violation Aging table, row 0, 0, 2, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "For MAJ Violation Aging, what is the ALL value when the 0-12 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.5640",
+    "evidence_hint": "MAJ Violation Aging table, row 1, 0, 1, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "In the MIN table, what is the COL value when the 13-24 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "-0.0841",
+    "evidence_hint": "MIN Violation Aging table, row 0, 1, 1, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "For SPD Violation Aging, what is the BI value when the 0-12 Month count is 1 and the 13-24 Month count is 1?",
+    "answer": "0.1293",
+    "evidence_hint": "SPD Violation Aging table, row 1, 1, 0, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD value for AAF Violation Aging when the 0-12 Month count is 2?",
+    "answer": "0.8133",
+    "evidence_hint": "AAF Violation Aging table, row 2, 0, 0, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "In the DUI table, what is the ALL value when the 13-24 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.0750",
+    "evidence_hint": "DUI Violation Aging table, row 0, 1, 1, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "For MAJ Violation Aging, what is the COL value when the 0-12 Month count is 0, 13-24 Month is 2, and 25-35 Month is 0?",
+    "answer": "0.0558",
+    "evidence_hint": "MAJ Violation Aging table, row 0, 2, 0, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "In the MIN table, what is the BI value when the 0-12 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.2245",
+    "evidence_hint": "MIN Violation Aging table, row 1, 0, 1, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "For SPD Violation Aging, what is the PD value when the 13-24 Month count is 2 and others are 0?",
+    "answer": "-0.2701",
+    "evidence_hint": "SPD Violation Aging table, row 0, 2, 0, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL value for AAF Violation Aging when the 0-12 Month count is 1 and the 13-24 Month count is 1?",
+    "answer": "0.1608",
+    "evidence_hint": "AAF Violation Aging table, row 1, 1, 0, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "In the DUI table, what is the BI value when the 0-12 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.3010",
+    "evidence_hint": "DUI Violation Aging table, row 1, 0, 1, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "For MAJ Violation Aging, what is the PD value when the 13-24 Month count is 1 and others are 0?",
+    "answer": "0.1744",
+    "evidence_hint": "MAJ Violation Aging table, row 0, 1, 0, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "In the MIN table, what is the ALL value when the 0-12 Month count is 2?",
+    "answer": "0.6342",
+    "evidence_hint": "MIN Violation Aging table, row 2, 0, 0, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "For SPD Violation Aging, what is the COL value when the 0-12 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.0386",
+    "evidence_hint": "SPD Violation Aging table, row 1, 0, 1, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI value for AAF Violation Aging when the 25-35 Month count is 2 and others are 0?",
+    "answer": "-0.1473",
+    "evidence_hint": "AAF Violation Aging table, row 0, 0, 2, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "In the DUI table, what is the COL value when the 0-12 Month count is 2?",
+    "answer": "0.3396",
+    "evidence_hint": "DUI Violation Aging table, row 2, 0, 0, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "For MAJ Violation Aging, what is the ALL value when the 13-24 Month count is 2 and others are 0?",
+    "answer": "0.5858",
+    "evidence_hint": "MAJ Violation Aging table, row 0, 2, 0, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "In the MIN table, what is the PD value when the 0-12 Month count is 1 and the 13-24 Month count is 1?",
+    "answer": "0.3443",
+    "evidence_hint": "MIN Violation Aging table, row 1, 1, 0, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "For SPD Violation Aging, what is the BI value when the 25-35 Month count is 2 and others are 0?",
+    "answer": "-0.0875",
+    "evidence_hint": "SPD Violation Aging table, row 0, 0, 2, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL value for AAF Violation Aging when the 0-12 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.1421",
+    "evidence_hint": "AAF Violation Aging table, row 1, 0, 1, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "In the DUI table, what is the PD value when the 13-24 Month count is 1 and others are 0?",
+    "answer": "0.0000",
+    "evidence_hint": "DUI Violation Aging table, row 0, 1, 0, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "For MAJ Violation Aging, what is the BI value when the 0-12 Month count is 2?",
+    "answer": "0.5140",
+    "evidence_hint": "MAJ Violation Aging table, row 2, 0, 0, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "In the MIN table, what is the COL value when the 25-35 Month count is 2 and others are 0?",
+    "answer": "-0.1383",
+    "evidence_hint": "MIN Violation Aging table, row 0, 0, 2, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "For SPD Violation Aging, what is the ALL value when the 13-24 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "0.0292",
+    "evidence_hint": "SPD Violation Aging table, row 0, 1, 1, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD value for AAF Violation Aging when the 13-24 Month count is 1 and the 25-35 Month count is 1?",
+    "answer": "-0.1488",
+    "evidence_hint": "AAF Violation Aging table, row 0, 1, 1, PD column."
+  },
+  {
+    "level": "L2",
+    "question": "In the DUI table, what is the ALL value when the 0-12 Month count is 1 and the 13-24 Month count is 1?",
+    "answer": "0.1255",
+    "evidence_hint": "DUI Violation Aging table, row 1, 1, 0, ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "For MAJ Violation Aging, what is the COL value when the 25-35 Month count is 1 and others are 0?",
+    "answer": "0.0264",
+    "evidence_hint": "MAJ Violation Aging table, row 0, 0, 1, COL column."
+  },
+  {
+    "level": "L2",
+    "question": "In the MIN table, what is the BI value when the 13-24 Month count is 2 and others are 0?",
+    "answer": "0.2091",
+    "evidence_hint": "MIN Violation Aging table, row 0, 2, 0, BI column."
+  },
+  {
+    "level": "L2",
+    "question": "For SPD Violation Aging, what is the PD value when the 0-12 Month count is 2?",
+    "answer": "0.3221",
+    "evidence_hint": "SPD Violation Aging table, row 2, 0, 0, PD column."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the highest ALL value when the 0-12 Month count is 2?",
+    "answer": "MIN Violation Aging",
+    "evidence_hint": "Compare ALL values for 2, 0, 0 across tables: AAF 0.5151, DUI 0.1524, MAJ 0.6326, MIN 0.6342, SPD 0.0911."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the lowest PD value when the 13-24 Month count is 2?",
+    "answer": "SPD Violation Aging",
+    "evidence_hint": "Compare PD values for 0, 2, 0 across tables: AAF -0.0915, DUI -0.0001, MAJ 0.3073, MIN 0.2978, SPD -0.2701."
+  },
+  {
+    "level": "L3",
+    "question": "For the 0, 0, 1 count row, what is the highest BI value across all violation types?",
+    "answer": "0.0065",
+    "evidence_hint": "Compare BI values for 0, 0, 1: AAF -0.1344, DUI 0.0000, MAJ 0.0065, MIN 0.0065, SPD -0.0875."
+  },
+  {
+    "level": "L3",
+    "question": "For the 1, 0, 0 count row, what is the sum of the ALL values for AAF and DUI?",
+    "answer": "0.1822",
+    "evidence_hint": "AAF ALL is 0.1072, DUI ALL is 0.0750. Sum is 0.1822."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, how much larger is the ALL value for count 2, 0, 0 compared to count 1, 0, 0?",
+    "answer": "0.4079",
+    "evidence_hint": "0.5151 (2,0,0) - 0.1072 (1,0,0) = 0.4079."
+  },
+  {
+    "level": "L3",
+    "question": "Across all tables, what is the constant value for the MP, OTC, UIM, and UMBI columns?",
+    "answer": "0.0000",
+    "evidence_hint": "Observe that all cells in MP, OTC, UIM, and UMBI columns are 0.0000."
+  },
+  {
+    "level": "L3",
+    "question": "In the DUI Violation Aging table, how many rows have a negative PD value?",
+    "answer": "4",
+    "evidence_hint": "Rows 0,0,2 (-0.0300); 0,1,1 (-0.0012); 0,2,0 (-0.0001); 1,0,1 (-0.0009) have negative PD values."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the highest COL value for the 2, 0, 0 count row?",
+    "answer": "AAF Violation Aging",
+    "evidence_hint": "Compare COL for 2,0,0: AAF 0.9462, DUI 0.3396, MAJ 0.4030, MIN 0.2020, SPD 0.3783."
+  },
+  {
+    "level": "L3",
+    "question": "In the MAJ Violation Aging table, what is the difference between the highest and lowest ALL values?",
+    "answer": "0.6326",
+    "evidence_hint": "Highest is 0.6326 (2,0,0), lowest is 0.0000 (0,0,0). Difference is 0.6326."
+  },
+  {
+    "level": "L3",
+    "question": "For the MIN Violation Aging table, what is the sum of the ALL values for the first three rows (0,0,0; 0,0,1; 0,0,2)?",
+    "answer": "0.2003",
+    "evidence_hint": "0.0000 + 0.1020 + 0.0983 = 0.2003."
+  },
+  {
+    "level": "L3",
+    "question": "In the SPD Violation Aging table, how many rows have a negative BI value?",
+    "answer": "4",
+    "evidence_hint": "Rows 0,0,1; 0,0,2; 0,1,1; 0,2,0 all have negative BI values."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the lowest ALL value for the 1, 1, 0 count row?",
+    "answer": "SPD Violation Aging",
+    "evidence_hint": "Compare ALL for 1,1,0: AAF 0.1608, DUI 0.1255, MAJ 0.6008, MIN 0.2264, SPD 0.0890."
+  },
+  {
+    "level": "L3",
+    "question": "For the 0, 1, 0 count row, which violation type has the highest PD value?",
+    "answer": "MAJ Violation Aging",
+    "evidence_hint": "Compare PD for 0,1,0: AAF -0.0527, DUI 0.0000, MAJ 0.1744, MIN 0.1009, SPD -0.0351."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, is the BI value for 0, 2, 0 greater than the BI value for 1, 0, 0?",
+    "answer": "No",
+    "evidence_hint": "0.3041 (0,2,0) is not greater than 0.3481 (1,0,0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the COL values for the 0, 0, 1 count row across all five violation types?",
+    "answer": "-0.2638",
+    "evidence_hint": "-0.0863 + 0.0000 + 0.0264 - 0.1079 - 0.0960 = -0.2638."
+  },
+  {
+    "level": "L3",
+    "question": "In the DUI Violation Aging table, what is the total of the ALL values for rows where the 0-12 Month count is 1?",
+    "answer": "0.3005",
+    "evidence_hint": "Sum ALL for 1,0,0 (0.0750), 1,0,1 (0.1000), 1,1,0 (0.1255) = 0.3005."
+  },
+  {
+    "level": "L3",
+    "question": "Is the ALL value for 2, 0, 0 more than double the ALL value for 1, 0, 0 in the MAJ table?",
+    "answer": "No",
+    "evidence_hint": "0.6326 is less than 2 * 0.3252 (0.6504)."
+  },
+  {
+    "level": "L3",
+    "question": "In the MIN Violation Aging table, which column has the lowest value in the 0, 0, 2 count row?",
+    "answer": "COL",
+    "evidence_hint": "Compare values in 0,0,2 row: ALL 0.0983, BI -0.0112, COL -0.1383, PD -0.0280. COL is lowest."
+  },
+  {
+    "level": "L3",
+    "question": "For the SPD Violation Aging table, what is the sum of the PD values for the rows where the 25-35 Month count is 1?",
+    "answer": "-0.5438",
+    "evidence_hint": "Sum PD for 0,0,1 (-0.1920), 0,1,1 (-0.2349), 1,0,1 (-0.1169) = -0.5438."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the highest BI value for the 1, 0, 1 count row?",
+    "answer": "DUI Violation Aging",
+    "evidence_hint": "Compare BI for 1,0,1: AAF 0.2121, DUI 0.3010, MAJ 0.2242, MIN 0.2245, SPD 0.0711."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, how many rows have a negative COL value?",
+    "answer": "3",
+    "evidence_hint": "Rows 0,0,1 (-0.0863); 0,0,2 (-0.0811); 0,1,1 (-0.0596) have negative COL values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the ALL value for the 2, 0, 0 count row between MIN Violation Aging and MAJ Violation Aging?",
+    "answer": "0.0016",
+    "evidence_hint": "MIN is 0.6342, MAJ is 0.6326. Difference is 0.0016."
+  },
+  {
+    "level": "L3",
+    "question": "In the DUI Violation Aging table, what is the sum of the BI values for all rows where the 0-12 Month count is 0?",
+    "answer": "0.3010",
+    "evidence_hint": "Only row 0,2,0 has a non-zero BI value (0.3010) among rows starting with 0."
+  },
+  {
+    "level": "L3",
+    "question": "For the MAJ Violation Aging table, which row has the highest PD value?",
+    "answer": "2, 0, 0",
+    "evidence_hint": "Row 2,0,0 has PD 0.5452, which is the highest in the column."
+  },
+  {
+    "level": "L3",
+    "question": "In the MIN Violation Aging table, what is the sum of the COL values for the rows where the 13-24 Month count is 1?",
+    "answer": "0.1496",
+    "evidence_hint": "Sum COL for 0,1,0 (0.0264), 0,1,1 (-0.0841), 1,1,0 (0.2073) = 0.1496."
+  },
+  {
+    "level": "L3",
+    "question": "For the SPD Violation Aging table, how many rows have an ALL value of 0.0000?",
+    "answer": "3",
+    "evidence_hint": "Rows 0,0,0; 0,0,1; 0,0,2 have ALL = 0.0000."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the lowest PD value for the 0, 1, 1 count row?",
+    "answer": "SPD Violation Aging",
+    "evidence_hint": "Compare PD for 0,1,1: AAF -0.1488, DUI -0.0012, MAJ 0.2660, MIN 0.1629, SPD -0.2349."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, what is the total of the PD values for the rows where the 0-12 Month count is 1?",
+    "answer": "0.5038",
+    "evidence_hint": "Sum PD for 1,0,0 (0.2251), 1,0,1 (0.1290), 1,1,0 (0.1497) = 0.5038."
+  },
+  {
+    "level": "L3",
+    "question": "For the DUI Violation Aging table, is the ALL value for 0, 2, 0 greater than the ALL value for 1, 0, 0?",
+    "answer": "Yes",
+    "evidence_hint": "0.1008 (0,2,0) > 0.0750 (1,0,0)."
+  },
+  {
+    "level": "L3",
+    "question": "In the MAJ Violation Aging table, what is the sum of the BI values for the rows where the 25-35 Month count is 2?",
+    "answer": "-0.0112",
+    "evidence_hint": "Only row 0,0,2 has count 2 for 25-35 Month, BI is -0.0112."
+  },
+  {
+    "level": "L3",
+    "question": "For the MIN Violation Aging table, which row has the lowest BI value?",
+    "answer": "0, 0, 2",
+    "evidence_hint": "Row 0,0,2 has BI -0.0112, the only negative BI value in the table."
+  },
+  {
+    "level": "L3",
+    "question": "In the SPD Violation Aging table, what is the difference between the highest and lowest COL values?",
+    "answer": "0.5116",
+    "evidence_hint": "Highest is 0.3783 (2,0,0), lowest is -0.1333 (0,1,1). 0.3783 - (-0.1333) = 0.5116."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the highest ALL value for the 0, 1, 1 count row?",
+    "answer": "MAJ Violation Aging",
+    "evidence_hint": "Compare ALL for 0,1,1: AAF 0.0559, DUI 0.0750, MAJ 0.4776, MIN 0.2036, SPD 0.0292."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, what is the sum of the ALL values for the rows where the 13-24 Month count is 0?",
+    "answer": "0.8266",
+    "evidence_hint": "Sum ALL for 0,0,0 (0), 0,0,1 (0.0206), 0,0,2 (0.0524), 1,0,0 (0.1072), 1,0,1 (0.1313), 2,0,0 (0.5151) = 0.8266."
+  },
+  {
+    "level": "L3",
+    "question": "For the DUI Violation Aging table, how many rows have a BI value of 0.0000?",
+    "answer": "5",
+    "evidence_hint": "Rows 0,0,0; 0,0,1; 0,0,2; 0,1,0; 0,1,1 have BI = 0.0000."
+  },
+  {
+    "level": "L3",
+    "question": "In the MAJ Violation Aging table, what is the total of the COL values for the rows where the 0-12 Month count is 1?",
+    "answer": "0.3739",
+    "evidence_hint": "Sum COL for 1,0,0 (0.1054), 1,0,1 (0.1325), 1,1,0 (0.1360) = 0.3739."
+  },
+  {
+    "level": "L3",
+    "question": "For the MIN Violation Aging table, is the PD value for 1, 1, 0 greater than the PD value for 0, 2, 0?",
+    "answer": "Yes",
+    "evidence_hint": "0.3443 (1,1,0) > 0.2978 (0,2,0)."
+  },
+  {
+    "level": "L3",
+    "question": "In the SPD Violation Aging table, what is the sum of the BI values for the rows where the 13-24 Month count is 2?",
+    "answer": "-0.1062",
+    "evidence_hint": "Only row 0,2,0 has count 2 for 13-24 Month, BI is -0.1062."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the lowest COL value for the 0, 0, 2 count row?",
+    "answer": "MIN Violation Aging",
+    "evidence_hint": "Compare COL for 0,0,2: AAF -0.0811, DUI 0.0000, MAJ 0.0529, MIN -0.1383, SPD -0.1293."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, what is the difference between the PD value for 2, 0, 0 and 1, 0, 0?",
+    "answer": "0.5882",
+    "evidence_hint": "0.8133 (2,0,0) - 0.2251 (1,0,0) = 0.5882."
+  },
+  {
+    "level": "L3",
+    "question": "For the DUI Violation Aging table, what is the sum of the ALL values for the rows where the 25-35 Month count is 0?",
+    "answer": "0.5037",
+    "evidence_hint": "Sum ALL for 0,0,0 (0), 0,1,0 (0.0500), 0,2,0 (0.1008), 1,0,0 (0.0750), 1,1,0 (0.1255), 2,0,0 (0.1524) = 0.5037."
+  },
+  {
+    "level": "L3",
+    "question": "In the MAJ Violation Aging table, how many rows have a PD value greater than 0.3000?",
+    "answer": "3",
+    "evidence_hint": "Rows 0,2,0 (0.3073); 1,1,0 (0.4101); 2,0,0 (0.5452) have PD > 0.3000."
+  },
+  {
+    "level": "L3",
+    "question": "For the MIN Violation Aging table, what is the total of the ALL values for the rows where the 0-12 Month count is 0?",
+    "answer": "0.7233",
+    "evidence_hint": "Sum ALL for 0,0,0 (0), 0,0,1 (0.1020), 0,0,2 (0.0983), 0,1,0 (0.1020), 0,1,1 (0.2036), 0,2,0 (0.2174) = 0.7233."
+  },
+  {
+    "level": "L3",
+    "question": "In the SPD Violation Aging table, is the COL value for 1, 0, 1 greater than the COL value for 0, 1, 0?",
+    "answer": "Yes",
+    "evidence_hint": "0.0386 (1,0,1) > -0.0333 (0,1,0)."
+  },
+  {
+    "level": "L3",
+    "question": "Which violation type has the highest PD value for the 1, 0, 0 count row?",
+    "answer": "AAF Violation Aging",
+    "evidence_hint": "Compare PD for 1,0,0: AAF 0.2251, DUI 0.0000, MAJ 0.2098, MIN 0.2098, SPD 0.0821."
+  },
+  {
+    "level": "L3",
+    "question": "In the AAF Violation Aging table, what is the sum of the BI values for the rows where the 25-35 Month count is 1?",
+    "answer": "-0.0712",
+    "evidence_hint": "Sum BI for 0,0,1 (-0.1344), 0,1,1 (-0.1489), 1,0,1 (0.2121) = -0.0712."
+  },
+  {
+    "level": "L3",
+    "question": "For the DUI Violation Aging table, what is the difference between the COL value for 2, 0, 0 and 1, 1, 0?",
+    "answer": "0.3396",
+    "evidence_hint": "0.3396 (2,0,0) - 0.0000 (1,1,0) = 0.3396."
+  },
+  {
+    "level": "L3",
+    "question": "In the MAJ Violation Aging table, what is the total of the ALL values for the rows where the 13-24 Month count is 1?",
+    "answer": "1.3109",
+    "evidence_hint": "Sum ALL for 0,1,0 (0.2325), 0,1,1 (0.4776), 1,1,0 (0.6008) = 1.3109."
+  },
+  {
+    "level": "L3",
+    "question": "For the MIN Violation Aging table, how many rows have a negative COL value?",
+    "answer": "3",
+    "evidence_hint": "Rows 0,0,1 (-0.1079); 0,0,2 (-0.1383); 0,1,1 (-0.0841) have negative COL values."
+  },
+  {
+    "level": "L3",
+    "question": "In the SPD Violation Aging table, what is the sum of the PD values for the rows where the 0-12 Month count is 1?",
+    "answer": "-0.0527",
+    "evidence_hint": "Sum PD for 1,0,0 (0.0821), 1,0,1 (-0.1169), 1,1,0 (-0.0179) = -0.0527."
+  }
+]

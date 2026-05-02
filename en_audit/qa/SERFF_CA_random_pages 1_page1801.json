@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the report?",
+    "answer": "PLLS Loss Development Report.",
+    "evidence_hint": "Top left header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the report?",
+    "answer": "Dec-2011.",
+    "evidence_hint": "Top center header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Exhibit number?",
+    "answer": "Exhibit II.",
+    "evidence_hint": "Top center header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the insurance type mentioned in the top left?",
+    "answer": "FIS Mortgage Protection Insurance.",
+    "evidence_hint": "Top left header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/2002 at 12 months?",
+    "answer": "5,066.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2002, Column: 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/2008 at 24 months?",
+    "answer": "30,037.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2008, Column: 24."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/2011 at 12 months?",
+    "answer": "38,700.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2011, Column: 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/1999 at 84 months?",
+    "answer": "435.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/1999, Column: 84."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/2005 at 60 months?",
+    "answer": "17,569.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2005, Column: 60."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred development factor for the accident period ending 12/2002 at 12/24?",
+    "answer": "1.164.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 12/2002, Column: 12/24."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred development factor for the accident period ending 12/2007 at 24/36?",
+    "answer": "1.029.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 12/2007, Column: 24/36."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Mod. Avg. for the development period 12/24?",
+    "answer": "1.172.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Mod. Avg., Column: 12/24."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Average factor for the development period 36/48?",
+    "answer": "0.994.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Average, Column: 36/48."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Loss Wtd factor for the development period 48/60?",
+    "answer": "0.998.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Loss Wtd, Column: 48/60."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 3 Yr. Wtd. Avg. for the development period 60/72?",
+    "answer": "1.001.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 3 Yr. Wtd. Avg., Column: 60/72."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected factor for the development period 12/24?",
+    "answer": "1.136.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected, Column: 12/24."
+  },
+  {
+    "level": "L1",
+    "question": "What is the To Ult factor for the development period 24/36?",
+    "answer": "1.002.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: To Ult, Column: 24/36."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/2000 at @ 12/11?",
+    "answer": "1,194.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2000, Column: @ 12/11."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred development factor for the accident period ending 12/2009 at 12/24?",
+    "answer": "1.087.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 12/2009, Column: 12/24."
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for the accident period ending 12/2004 at 96 months?",
+    "answer": "14,426.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2004, Column: 96."
+  },
+  {
+    "level": "L2",
+    "question": "Which accident period has an incurred loss of 13,488 at 12 months?",
+    "answer": "12/2005.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12, Value: 13,488."
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred development factor at 12/24 for the accident period that had 26,147 incurred losses at 12 months?",
+    "answer": "1.149.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12, Value: 26,147 -> Row: 12/2008. Table: Incurred Development Factors, Row: 12/2008, Column: 12/24."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident period ending 12/2003, what are the incurred losses at 36 months and the development factor at 36/48?",
+    "answer": "7,812 and 0.981.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2003, Column: 36. Table: Incurred Development Factors, Row: 12/2003, Column: 36/48."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected factor for the development period where the Average is 0.997 and Loss Wtd is 1.000?",
+    "answer": "1.004.",
+    "evidence_hint": "Table: Incurred Development Factors, Rows: Average and Loss Wtd. Column matching both is 24/36. Row: Selected, Column: 24/36."
+  },
+  {
+    "level": "L2",
+    "question": "Which accident period has an incurred loss of 435 at 84, 96, and 108 months?",
+    "answer": "12/1999.",
+    "evidence_hint": "Table: Incurred Losses (000's), Columns: 84, 96, 108. Value: 435."
+  },
+  {
+    "level": "L2",
+    "question": "What is the To Ult factor corresponding to the development period where the Selected factor is 0.999?",
+    "answer": "0.997.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected, Value: 0.999 -> Column: 36/48. Row: To Ult, Column: 36/48."
+  },
+  {
+    "level": "L2",
+    "question": "In the Incurred Losses table, what is the value at @ 12/11 for the accident period ending 12/2001?",
+    "answer": "1,415.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2001, Column: @ 12/11."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 3 Yr. Wtd. Avg. for the development period 84/96?",
+    "answer": "1.000.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 3 Yr. Wtd. Avg., Column: 84/96."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident period ending 12/2006, what is the incurred loss at 72 months and the corresponding 60/72 development factor?",
+    "answer": "13,314 and 1.001.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2006, Column: 72. Table: Incurred Development Factors, Row: 12/2006, Column: 60/72."
+  },
+  {
+    "level": "L2",
+    "question": "Which development period has a Mod. Avg. of 0.993?",
+    "answer": "36/48.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Mod. Avg., Value: 0.993."
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred loss at 48 months for the accident period that has a 48/60 development factor of 1.011?",
+    "answer": "17,375.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 48/60, Value: 1.011 -> Row: 12/2005. Table: Incurred Losses (000's), Row: 12/2005, Column: 48."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the accident period ending that shows an incurred loss of 20,328 at 24 months.",
+    "answer": "12/2009.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 24, Value: 20,328."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Wtd factor for the development period 12/24?",
+    "answer": "1.168.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Loss Wtd, Column: 12/24."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident period ending 12/2010, what is the incurred loss at 12 months and the development factor at 12/24?",
+    "answer": "21,769 and 1.164.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2010, Column: 12. Table: Incurred Development Factors, Row: 12/2010, Column: 12/24."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average factor for the development period where the Selected factor is 1.001?",
+    "answer": "0.998.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected, Value: 1.001 -> Column: 60/72. Row: Average, Column: 60/72."
+  },
+  {
+    "level": "L2",
+    "question": "Which accident period has an incurred loss of 14,403 at 60 months?",
+    "answer": "12/2004.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 60, Value: 14,403."
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred development factor at 84/96 for the accident period ending 12/2002?",
+    "answer": "1.000.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 12/2002, Column: 84/96."
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred loss at 108 months for the accident period ending 12/2000?",
+    "answer": "1,194.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2000, Column: 108."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident period ending 12/2005, what is the incurred loss at 24 months?",
+    "answer": "17,226.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2005, Column: 24."
+  },
+  {
+    "level": "L2",
+    "question": "What is the To Ult factor for the development period 48/60?",
+    "answer": "0.999.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: To Ult, Column: 48/60."
+  },
+  {
+    "level": "L2",
+    "question": "Which accident period ending has an incurred loss of 15,000 at 36 months?",
+    "answer": "12/2007.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 36, Value: 15,000."
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred development factor at 24/36 for the accident period ending 12/2008?",
+    "answer": "0.998.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 12/2008, Column: 24/36."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected factor for the development period 96/108?",
+    "answer": "1.000.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected, Column: 96/108."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident period ending 12/2004, what is the incurred loss at 84 months?",
+    "answer": "14,426.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2004, Column: 84."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mod. Avg. for the development period 72/84?",
+    "answer": "0.996.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Mod. Avg., Column: 72/84."
+  },
+  {
+    "level": "L2",
+    "question": "Which accident period ending has an incurred loss of 29,974 at 36 months?",
+    "answer": "12/2008.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 36, Value: 29,974."
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred development factor at 36/48 for the accident period ending 12/2006?",
+    "answer": "0.986.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 12/2006, Column: 36/48."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Wtd factor for the development period 60/72?",
+    "answer": "1.000.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Loss Wtd, Column: 60/72."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident period ending 12/2003, what is the incurred loss at 48 months?",
+    "answer": "7,665.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2003, Column: 48."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average factor for the development period 108/Now?",
+    "answer": "1.000.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Average, Column: 108/Now."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods have data reported at 12 months?",
+    "answer": "10 periods.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12. Count rows with values (12/2002 to 12/2011)."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the highest incurred loss at 12 months?",
+    "answer": "12/2011.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12. Highest value is 38,700."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the lowest incurred loss at 12 months?",
+    "answer": "12/2002.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12. Lowest value is 5,066."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of incurred losses at 12 months for accident periods 12/2009, 12/2010, and 12/2011?",
+    "answer": "79,176.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12. 18,707 + 21,769 + 38,700 = 79,176."
+  },
+  {
+    "level": "L3",
+    "question": "In the Incurred Losses table, how much did the loss increase from 12 months to 24 months for the accident period ending 12/2008?",
+    "answer": "3,890.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2008. 30,037 (at 24) - 26,147 (at 12) = 3,890."
+  },
+  {
+    "level": "L3",
+    "question": "For the accident period ending 12/2005, what is the difference between the incurred loss at 12 months and 24 months?",
+    "answer": "3,738.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2005. 17,226 (at 24) - 13,488 (at 12) = 3,738."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods show a decrease in incurred losses from 24 to 36 months?",
+    "answer": "5 periods.",
+    "evidence_hint": "Table: Incurred Losses (000's). Compare columns 24 and 36. Decreases occur for 12/2002, 12/2003, 12/2006, 12/2008, and 12/2009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest incurred development factor in the 12/24 column?",
+    "answer": "1.277.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 12/24. Highest value is 1.277 (for 12/2005)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest incurred development factor in the 12/24 column?",
+    "answer": "1.087.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 12/24. Lowest value is 1.087 (for 12/2009)."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods have an incurred development factor greater than 1.000 at 24/36?",
+    "answer": "3 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 24/36. Values > 1.000 are 1.003 (12/2004), 1.013 (12/2005), and 1.029 (12/2007)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Selected factors for development periods 12/24, 24/36, and 36/48?",
+    "answer": "3.139.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected. 1.136 + 1.004 + 0.999 = 3.139."
+  },
+  {
+    "level": "L3",
+    "question": "Which development period has the highest Selected factor?",
+    "answer": "12/24.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected. Highest value is 1.136."
+  },
+  {
+    "level": "L3",
+    "question": "Which development period has the lowest Selected factor?",
+    "answer": "48/60.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected. Lowest value is 0.998."
+  },
+  {
+    "level": "L3",
+    "question": "How many development periods have a Selected factor of exactly 1.000?",
+    "answer": "4 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Selected. Values of 1.000 are at 72/84, 84/96, 96/108, and 108/Now."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Mod. Avg. and the Average for the 12/24 development period?",
+    "answer": "0.002.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 12/24. Average (1.174) - Mod. Avg. (1.172) = 0.002."
+  },
+  {
+    "level": "L3",
+    "question": "For the 24/36 development period, is the Loss Wtd factor higher or lower than the 3 Yr. Wtd. Avg.?",
+    "answer": "Lower.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 24/36. Loss Wtd is 1.000, 3 Yr. Wtd. Avg. is 1.004."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the highest incurred loss at 60 months?",
+    "answer": "12/2005.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 60. Highest value is 17,569."
+  },
+  {
+    "level": "L3",
+    "question": "Does the incurred development factor for 12/2010 at 12/24 match the ratio of incurred losses at 24 months to 12 months rounded to three decimal places?",
+    "answer": "Yes.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2010. 25,335 / 21,769 = 1.1638, which rounds to 1.164. Table: Incurred Development Factors shows 1.164."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in incurred losses at @ 12/11 between accident periods 12/2002 and 12/2001.",
+    "answer": "4,131.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: @ 12/11. 5,546 (12/2002) - 1,415 (12/2001) = 4,131."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods have data reported at 108 months?",
+    "answer": "5 periods.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 108. Rows with data: 12/1999 to 12/2003."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the To Ult factors for all development periods shown?",
+    "answer": "9.136.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: To Ult. 1.138 + 1.002 + 0.997 + 0.999 + 1.000 + 1.000 + 1.000 + 1.000 + 1.000 = 9.136."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the largest absolute difference in incurred losses between 12 and 24 months?",
+    "answer": "12/2008.",
+    "evidence_hint": "Table: Incurred Losses (000's). 12/2008 difference is 30,037 - 26,147 = 3,890, which is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods show an incurred development factor of exactly 1.000 at 84/96?",
+    "answer": "6 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 84/96. Rows 12/1999 to 12/2004 all have 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest incurred losses at 24 months?",
+    "answer": "24,140.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 24. Highest (30,037) - Lowest (5,897) = 24,140."
+  },
+  {
+    "level": "L3",
+    "question": "For the accident period ending 12/2004, what is the total increase in incurred losses from 12 months to 96 months?",
+    "answer": "2,299.",
+    "evidence_hint": "Table: Incurred Losses (000's), Row: 12/2004. 14,426 (at 96) - 12,127 (at 12) = 2,299."
+  },
+  {
+    "level": "L3",
+    "question": "Which development period has the highest To Ult factor?",
+    "answer": "12/24.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: To Ult. Highest value is 1.138."
+  },
+  {
+    "level": "L3",
+    "question": "How many development periods have a To Ult factor less than 1.000?",
+    "answer": "2 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: To Ult. Values < 1.000 are 0.997 (36/48) and 0.999 (48/60)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the incurred losses at 84 months for accident periods 12/1999, 12/2000, and 12/2001?",
+    "answer": "3,044.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 84. 435 + 1,194 + 1,415 = 3,044."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the lowest incurred development factor at 36/48?",
+    "answer": "12/2002.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 36/48. Lowest value is 0.979."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Selected factor and the To Ult factor for the 12/24 development period?",
+    "answer": "0.002.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 12/24. To Ult (1.138) - Selected (1.136) = 0.002."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods have an incurred loss greater than 20,000 at 12 months?",
+    "answer": "3 periods.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 12. Values > 20,000 are 26,147 (12/2008), 21,769 (12/2010), and 38,700 (12/2011)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Average factors for development periods 12/24 and 24/36?",
+    "answer": "2.171.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Average. 1.174 + 0.997 = 2.171."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the highest incurred development factor at 48/60?",
+    "answer": "12/2005.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 48/60. Highest value is 1.011."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in incurred losses at 60 months between accident periods 12/2005 and 12/2004?",
+    "answer": "3,166.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 60. 17,569 (12/2005) - 14,403 (12/2004) = 3,166."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods have an incurred development factor less than 1.000 at 12/24?",
+    "answer": "0 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 12/24. Lowest value is 1.087, none are < 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Loss Wtd factors for development periods 36/48 and 48/60?",
+    "answer": "1.995.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Loss Wtd. 0.997 + 0.998 = 1.995."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the lowest incurred loss at 36 months?",
+    "answer": "12/2002.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 36. Lowest value is 5,733."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest incurred development factors at 24/36?",
+    "answer": "0.059.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 24/36. Highest (1.029) - Lowest (0.970) = 0.059."
+  },
+  {
+    "level": "L3",
+    "question": "How many development periods have a Mod. Avg. factor greater than 1.000?",
+    "answer": "1 period.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Mod. Avg. Only 12/24 has a value > 1.000 (1.172)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the incurred losses at 72 months for accident periods 12/2002 and 12/2003?",
+    "answer": "13,221.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 72. 5,551 + 7,670 = 13,221."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident periods have an incurred development factor of 1.001 at 60/72?",
+    "answer": "12/2004 and 12/2006.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 60/72. Values of 1.001 are in rows 12/2004 and 12/2006."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in incurred losses at 48 months between accident periods 12/2008 and 12/2007?",
+    "answer": "14,603.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 48. 29,847 (12/2008) - 15,244 (12/2007) = 14,603."
+  },
+  {
+    "level": "L3",
+    "question": "How many accident periods have an incurred development factor of exactly 0.999 at 48/60?",
+    "answer": "2 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 48/60. Values of 0.999 are in rows 12/2004 and 12/2006."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 3 Yr. Wtd. Avg. factors for development periods 12/24, 24/36, and 36/48?",
+    "answer": "3.139.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: 3 Yr. Wtd. Avg. 1.136 + 1.004 + 0.999 = 3.139."
+  },
+  {
+    "level": "L3",
+    "question": "Which accident period has the lowest incurred loss at 48 months?",
+    "answer": "12/2002.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 48. Lowest value is 5,614."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest incurred development factors at 36/48?",
+    "answer": "0.037.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 36/48. Highest (1.016) - Lowest (0.979) = 0.037."
+  },
+  {
+    "level": "L3",
+    "question": "How many development periods have an Average factor less than 1.000?",
+    "answer": "5 periods.",
+    "evidence_hint": "Table: Incurred Development Factors, Row: Average. Values < 1.000 are at 24/36, 36/48, 48/60, 60/72, and 72/84."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the incurred losses at 96 months for accident periods 12/2004 and 12/2005?",
+    "answer": "31,986.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 96. 14,426 + 17,560 = 31,986."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest incurred development factor at 72/84?",
+    "answer": "1.000.",
+    "evidence_hint": "Table: Incurred Development Factors, Column: 72/84. Highest value is 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in incurred losses at 36 months between accident periods 12/2008 and 12/2009?",
+    "answer": "9,716.",
+    "evidence_hint": "Table: Incurred Losses (000's), Column: 36. 29,974 (12/2008) - 20,258 (12/2009) = 9,716."
+  }
+]

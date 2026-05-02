@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "The title is \"Industry outlook 2025\".",
+    "evidence_hint": "Top left header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of the document?",
+    "answer": "The subtitle is \"Challenges, opportunities and trends to watch in six sectors\".",
+    "evidence_hint": "Below the main title"
+  },
+  {
+    "level": "L1",
+    "question": "By when will oil demand in China peak?",
+    "answer": "It will peak \"by the end of the decade\".",
+    "evidence_hint": "First paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "Which country will become the main driver of global demand growth after China's oil demand peaks?",
+    "answer": "\"India\" will become the main driver.",
+    "evidence_hint": "First paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of new-car sales in India are EVs forecast to make up by 2028?",
+    "answer": "They are forecast to make up \"only 7%\".",
+    "evidence_hint": "First paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "In what year did OPEC+ agree to lower production quotas that were later extended?",
+    "answer": "They were agreed in \"mid-2023\".",
+    "evidence_hint": "Second paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "Until when are the lower 2024 production quotas extended?",
+    "answer": "They are extended to \"end-2025\".",
+    "evidence_hint": "Second paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "Which country led the core group of members in agreeing to additional voluntary cuts?",
+    "answer": "\"Saudi Arabia\" led the core group.",
+    "evidence_hint": "Second paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "Until when were the additional voluntary cuts recently extended?",
+    "answer": "They were extended to \"end-November\".",
+    "evidence_hint": "Second paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "Between which months will the voluntary cuts be phased out incrementally?",
+    "answer": "Between \"December 2024 and November 2025\".",
+    "evidence_hint": "Second paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "In which three countries is oil production estimated to continue surging?",
+    "answer": "In \"the US, Brazil and Guyana\".",
+    "evidence_hint": "Second paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the chart?",
+    "answer": "The title is \"Global coal and oil demand are set to peak within the next ten years, but gas consumption will remain strong\".",
+    "evidence_hint": "Above the bar chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the change in demand in the chart?",
+    "answer": "The unit is \"mtoe\".",
+    "evidence_hint": "Y-axis label"
+  },
+  {
+    "level": "L1",
+    "question": "What are the three energy sources listed in the chart's legend?",
+    "answer": "The sources are \"Oil\", \"Gas\", and \"Coal\".",
+    "evidence_hint": "Chart legend"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the chart data?",
+    "answer": "The source is \"EIU.\"",
+    "evidence_hint": "Bottom left of the chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading of the section discussing natural gas?",
+    "answer": "The heading is \"Gas prices will continue to decline\".",
+    "evidence_hint": "Heading below the chart"
+  },
+  {
+    "level": "L1",
+    "question": "In what year will natural gas prices in Europe continue to trend downwards?",
+    "answer": "They will trend downwards in \"2025\".",
+    "evidence_hint": "Bottom text section"
+  },
+  {
+    "level": "L1",
+    "question": "What is the main reason for the expected decline in gas demand in Europe in 2025?",
+    "answer": "It is mainly owing to \"surging power generation from renewables\".",
+    "evidence_hint": "Bottom text section"
+  },
+  {
+    "level": "L1",
+    "question": "What year is mentioned in the copyright notice at the bottom right?",
+    "answer": "The year is \"2024\".",
+    "evidence_hint": "Bottom right footer"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom left?",
+    "answer": "The page number is \"33\".",
+    "evidence_hint": "Bottom left footer"
+  },
+  {
+    "level": "L2",
+    "question": "What factors will lift oil demand in India?",
+    "answer": "A growing population, higher purchasing power, rapid economic development, and a low penetration of EVs will lift demand.",
+    "evidence_hint": "First paragraph combining multiple factors"
+  },
+  {
+    "level": "L2",
+    "question": "What will rapid economic development in India result in greater penetration of?",
+    "answer": "It will result in greater penetration of passenger cars, freight transport, and air travel.",
+    "evidence_hint": "First paragraph list"
+  },
+  {
+    "level": "L2",
+    "question": "How do the actions of OPEC+ and the core group led by Saudi Arabia overlap in 2025?",
+    "answer": "Both involve production cuts extending into 2025, with OPEC+ quotas extended to end-2025 and voluntary cuts phased out incrementally until November 2025.",
+    "evidence_hint": "Second paragraph combining OPEC+ and voluntary cuts"
+  },
+  {
+    "level": "L2",
+    "question": "Which three countries are responsible for the surging production that will put downward pressure on oil prices?",
+    "answer": "The US, Brazil, and Guyana.",
+    "evidence_hint": "Second paragraph combining countries and effect"
+  },
+  {
+    "level": "L2",
+    "question": "How does the chart visually represent Oil, Gas, and Coal?",
+    "answer": "Oil is dark blue, Gas is orange, and Coal is light blue.",
+    "evidence_hint": "Chart legend matched with bar colors"
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of the y-axis on the chart?",
+    "answer": "The y-axis ranges from -100 to 200 mtoe.",
+    "evidence_hint": "Chart y-axis top and bottom labels"
+  },
+  {
+    "level": "L2",
+    "question": "What is the time period covered by the x-axis of the chart?",
+    "answer": "The x-axis covers the years 2023 to 2033.",
+    "evidence_hint": "Chart x-axis first and last labels"
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which energy source is represented by the bottom-most positive bar in 2023?",
+    "answer": "Oil is represented by the bottom-most dark blue bar.",
+    "evidence_hint": "Chart 2023 bar stack and legend"
+  },
+  {
+    "level": "L2",
+    "question": "Which energy source shows a negative change in demand starting in 2030?",
+    "answer": "Coal, represented by the light blue bar, drops below zero in 2030.",
+    "evidence_hint": "Chart 2030 bar and legend"
+  },
+  {
+    "level": "L2",
+    "question": "In which year does Oil first show a negative change in demand on the chart?",
+    "answer": "Oil first shows a negative change in 2033.",
+    "evidence_hint": "Chart 2033 bar and legend"
+  },
+  {
+    "level": "L2",
+    "question": "Which energy source maintains a positive change in demand throughout the entire 2023-2033 period?",
+    "answer": "Gas maintains a positive change throughout the period.",
+    "evidence_hint": "Chart all years and legend"
+  },
+  {
+    "level": "L2",
+    "question": "What happens to gas demand in Europe in 2024 before declining in 2025?",
+    "answer": "Gas demand in Europe recovers in 2024.",
+    "evidence_hint": "Bottom text section combining 2024 and 2025 trends"
+  },
+  {
+    "level": "L2",
+    "question": "What entity holds the copyright and what year is specified?",
+    "answer": "The Economist Intelligence Unit Limited holds the copyright for 2024.",
+    "evidence_hint": "Bottom right footer combining entity and year"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two main bolded statements that act as headings for the chart and the bottom text?",
+    "answer": "\"Global coal and oil demand are set to peak within the next ten years, but gas consumption will remain strong\" and \"Gas prices will continue to decline\".",
+    "evidence_hint": "Bolded headings in the middle and bottom of the page"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between EV adoption and oil demand in China?",
+    "answer": "Increasing adoption of EVs will cause oil demand in China to peak by the end of the decade.",
+    "evidence_hint": "First paragraph linking EVs and peak demand"
+  },
+  {
+    "level": "L2",
+    "question": "What is the specific forecast for EV penetration in India by 2028?",
+    "answer": "EVs are forecast to make up only 7% of new-car sales by 2028.",
+    "evidence_hint": "First paragraph combining forecast and year"
+  },
+  {
+    "level": "L2",
+    "question": "When did OPEC+ announce the extension of the mid-2023 quotas, and until when?",
+    "answer": "In June, they announced the quotas would be extended to end-2025.",
+    "evidence_hint": "Second paragraph combining announcement time and extension date"
+  },
+  {
+    "level": "L2",
+    "question": "What is the timeline for the incremental phase-out of the additional voluntary cuts?",
+    "answer": "They will be phased out between December 2024 and November 2025.",
+    "evidence_hint": "Second paragraph combining start and end months"
+  },
+  {
+    "level": "L2",
+    "question": "What is the overall trend for gas consumption according to the chart title?",
+    "answer": "Gas consumption will remain strong.",
+    "evidence_hint": "Chart title second clause"
+  },
+  {
+    "level": "L2",
+    "question": "What is the overall trend for coal and oil demand according to the chart title?",
+    "answer": "They are set to peak within the next ten years.",
+    "evidence_hint": "Chart title first clause"
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, how many years show all three energy sources having a positive change in demand?",
+    "answer": "Three years: 2023, 2024, and 2025.",
+    "evidence_hint": "Chart bars for 2023-2025"
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which year has the highest total positive change in demand?",
+    "answer": "The year 2023 has the highest total positive change.",
+    "evidence_hint": "Chart comparing total height of positive bars"
+  },
+  {
+    "level": "L2",
+    "question": "Which energy source has the largest positive change in demand in 2023?",
+    "answer": "Coal has the largest positive change in 2023.",
+    "evidence_hint": "Chart 2023 bar segments"
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate change in demand for Gas in 2023?",
+    "answer": "It is approximately 40 mtoe.",
+    "evidence_hint": "Chart 2023 orange bar segment height"
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate change in demand for Oil in 2023?",
+    "answer": "It is approximately 60 mtoe.",
+    "evidence_hint": "Chart 2023 dark blue bar segment height"
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, what happens to the Coal bar between 2025 and 2026?",
+    "answer": "It goes from a visible positive value in 2025 to approximately zero in 2026.",
+    "evidence_hint": "Chart comparing 2025 and 2026 light blue bars"
+  },
+  {
+    "level": "L2",
+    "question": "How many years in the chart show Coal with a negative change in demand?",
+    "answer": "Four years: 2030, 2031, 2032, and 2033.",
+    "evidence_hint": "Chart counting years where light blue is below zero"
+  },
+  {
+    "level": "L2",
+    "question": "How many years in the chart show Oil with a negative change in demand?",
+    "answer": "Only one year: 2033.",
+    "evidence_hint": "Chart counting years where dark blue is below zero"
+  },
+  {
+    "level": "L2",
+    "question": "What is the expected trend for natural gas prices in Europe in 2025?",
+    "answer": "They will continue to trend downwards amid weaker demand.",
+    "evidence_hint": "Bottom text section combining trend and cause"
+  },
+  {
+    "level": "L2",
+    "question": "What is the main cause of weaker gas demand in Europe in 2025?",
+    "answer": "Surging power generation from renewables.",
+    "evidence_hint": "Bottom text section linking demand drop to renewables"
+  },
+  {
+    "level": "L3",
+    "question": "How does the expected EV penetration in India compare to its impact on oil demand?",
+    "answer": "Because EV penetration is forecast to be low at 7% by 2028, it will contribute to lifting oil demand rather than reducing it.",
+    "evidence_hint": "Reasoning about cause and effect stated in the first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the expected oil demand trends in China and India.",
+    "answer": "China's oil demand will peak by the end of the decade due to EV adoption, while India's will grow and become the main driver of global demand.",
+    "evidence_hint": "Comparison of the two countries in the first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What conflicting forces will affect global oil prices in 2025?",
+    "answer": "OPEC+ production cuts aim to support prices, but surging production in the US, Brazil, and Guyana will put downward pressure on them.",
+    "evidence_hint": "Synthesis of the two opposing supply-side factors in the second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the duration of the incremental phase-out of voluntary cuts led by Saudi Arabia.",
+    "answer": "The phase-out occurs between December 2024 and November 2025, a period of 12 months.",
+    "evidence_hint": "Calculation based on the months provided in the second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, compare the change in demand for Coal in 2023 versus 2033.",
+    "answer": "In 2023, Coal had a large positive change in demand, while in 2033 it has a significant negative change in demand.",
+    "evidence_hint": "Comparison across the chart timeline for the light blue bar"
+  },
+  {
+    "level": "L3",
+    "question": "Which energy source transitions from the largest positive growth to the largest negative growth over the chart's timeline?",
+    "answer": "Coal transitions from the largest positive segment in 2023 to the largest negative segment in 2033.",
+    "evidence_hint": "Ranking and comparison of bar segments over time"
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, how does the change in demand for Gas behave from 2023 to 2033 compared to Oil and Coal?",
+    "answer": "Gas remains relatively stable and consistently positive, whereas Oil and Coal both eventually turn negative.",
+    "evidence_hint": "Comparison of trends among the three energy sources"
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the total change in demand for all three fuels combined in 2023.",
+    "answer": "The total change is approximately 160 mtoe.",
+    "evidence_hint": "Aggregation of the three positive bar segments in 2023"
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the total change in demand for all three fuels combined in 2033.",
+    "answer": "The total change is approximately -40 mtoe, as the negative Oil and Coal values outweigh the positive Gas value.",
+    "evidence_hint": "Aggregation of positive and negative bar segments in 2033"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of years Coal shows negative demand change versus Oil?",
+    "answer": "Coal shows negative change for 4 years, while Oil shows it for 1 year, a difference of 3 years.",
+    "evidence_hint": "Calculation based on counting negative years for each fuel"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three energy sources by their change in demand in 2023, from highest to lowest.",
+    "answer": "Coal, Oil, Gas.",
+    "evidence_hint": "Ranking based on the height of the bar segments in 2023"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three energy sources by their change in demand in 2033, from highest to lowest.",
+    "answer": "Gas, Oil, Coal.",
+    "evidence_hint": "Ranking based on the values of the bar segments in 2033 (Gas is positive, Oil is ~-40, Coal is ~-40 but stacked below)"
+  },
+  {
+    "level": "L3",
+    "question": "How does the chart support the claim that \"gas consumption will remain strong\"?",
+    "answer": "The Gas bar remains positive and relatively constant in size every year from 2023 to 2033.",
+    "evidence_hint": "Structural relation between the chart title and the visual data for Gas"
+  },
+  {
+    "level": "L3",
+    "question": "How does the chart support the claim that \"coal and oil demand are set to peak\"?",
+    "answer": "The positive change in demand for Coal drops to zero by 2026 and turns negative in 2030, while Oil's positive change shrinks and turns negative in 2033.",
+    "evidence_hint": "Structural relation between the chart title and the visual data for Coal and Oil"
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the text on European gas and the chart?",
+    "answer": "The text discusses regional European gas demand declining in 2025, while the chart shows global gas demand change remaining positive overall.",
+    "evidence_hint": "Comparison of regional text data versus global chart data"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the change in demand for Oil in 2025 and 2026 based on the chart.",
+    "answer": "The positive change in demand for Oil is higher in 2025 than in 2026.",
+    "evidence_hint": "Comparison of the dark blue bar segments between two adjacent years"
+  },
+  {
+    "level": "L3",
+    "question": "In which year does the total change in demand across all three fuels drop most significantly from the previous year?",
+    "answer": "Between 2023 and 2024, dropping from approximately 160 mtoe to 110 mtoe.",
+    "evidence_hint": "Aggregation and comparison of total bar heights year-over-year"
+  },
+  {
+    "level": "L3",
+    "question": "What is the net effect of the OPEC+ quota extensions and the surging production in the Americas on 2025 global oil production?",
+    "answer": "Despite the cuts, global oil production is expected to rise moderately.",
+    "evidence_hint": "Synthesis of the opposing supply-side factors in the text"
+  },
+  {
+    "level": "L3",
+    "question": "How does the text explain the downward trend of natural gas prices in Europe in 2025?",
+    "answer": "It is driven by weaker demand, which is mainly due to surging power generation from renewables.",
+    "evidence_hint": "Causal reasoning linking renewables, demand, and prices in the bottom text"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the combined negative change in demand for Oil and Coal in 2033.",
+    "answer": "Oil is approximately -40 mtoe and Coal is approximately -40 mtoe, making the combined negative change around -80 mtoe.",
+    "evidence_hint": "Aggregation of the two negative bar segments in 2033"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the magnitude of the negative change in demand for Oil and Coal in 2033.",
+    "answer": "Both Oil and Coal show a negative change in demand of approximately -40 mtoe, meaning their magnitudes are roughly equal.",
+    "evidence_hint": "Comparison of the sizes of the two negative bar segments in 2033"
+  },
+  {
+    "level": "L3",
+    "question": "In 2033, how does the positive change in Gas demand compare to the negative change in Oil demand?",
+    "answer": "They are approximately equal in magnitude, around 40 mtoe, effectively canceling each other out in the total.",
+    "evidence_hint": "Comparison of the positive orange bar and negative dark blue bar in 2033"
+  },
+  {
+    "level": "L3",
+    "question": "What is the trend of the total positive change in demand from 2025 to 2029?",
+    "answer": "The total positive change steadily decreases each year.",
+    "evidence_hint": "Aggregation and trend analysis of the bars above zero from 2025 to 2029"
+  },
+  {
+    "level": "L3",
+    "question": "During which continuous period does Coal show approximately zero change in demand?",
+    "answer": "From 2026 to 2029.",
+    "evidence_hint": "Trend analysis identifying the gap where the light blue bar is missing"
+  },
+  {
+    "level": "L3",
+    "question": "How does the visual representation of Gas change from 2023 to 2033?",
+    "answer": "The orange bar representing Gas remains roughly the same height throughout the entire 11-year period.",
+    "evidence_hint": "Trend analysis of the orange bar segment"
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between India's population and its oil demand?",
+    "answer": "India's growing population is one of the key factors that will make it the main driver of global oil demand growth.",
+    "evidence_hint": "Causal reasoning from the first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Why will China's oil demand peak by the end of the decade despite its size?",
+    "answer": "Because the country is increasingly adopting electric vehicles, which offsets demand growth.",
+    "evidence_hint": "Causal reasoning from the first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "How does the forecast for EV penetration in India compare to China's EV adoption trend?",
+    "answer": "India's EV penetration is forecast to be low at 7% by 2028, whereas China is increasingly adopting EVs rapidly enough to peak its oil demand.",
+    "evidence_hint": "Comparison of the EV trends in the two countries"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of events for European gas demand between 2024 and 2025?",
+    "answer": "Demand recovers in 2024, but then declines again in 2025.",
+    "evidence_hint": "Temporal reasoning based on the bottom text section"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of years between the mid-2023 OPEC+ agreement and its extended end date.",
+    "answer": "It is approximately 2.5 years, from mid-2023 to end-2025.",
+    "evidence_hint": "Calculation based on dates in the second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Which energy source is responsible for the majority of the total demand change reduction between 2023 and 2024?",
+    "answer": "Coal, as its positive change shrinks significantly from 2023 to 2024.",
+    "evidence_hint": "Aggregation and comparison of bar segments between 2023 and 2024"
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, which year marks the first time any energy source experiences a negative change in demand?",
+    "answer": "The year 2030, when Coal turns negative.",
+    "evidence_hint": "Trend analysis identifying the first bar below the zero line"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the height of the Oil bar in 2025 to its height in 2029.",
+    "answer": "The Oil bar in 2025 is approximately twice as high as it is in 2029.",
+    "evidence_hint": "Comparison and ratio calculation of the dark blue bar segments"
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined approximate change in demand for Oil and Gas in 2028?",
+    "answer": "The combined change is approximately 100 mtoe.",
+    "evidence_hint": "Aggregation of the dark blue and orange bar segments in 2028"
+  },
+  {
+    "level": "L3",
+    "question": "How does the chart's y-axis scale accommodate the data for 2033?",
+    "answer": "It includes negative values down to -100 to show the significant negative change in demand for Oil and Coal.",
+    "evidence_hint": "Structural reasoning linking the axis scale to the data extremes"
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary difference in the supply-side actions of OPEC+ versus the US, Brazil, and Guyana?",
+    "answer": "OPEC+ is extending production cuts to limit supply, while the US, Brazil, and Guyana are surging production.",
+    "evidence_hint": "Comparison of the opposing actions described in the second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what are the three specific sectors in India that will see greater penetration due to economic development?",
+    "answer": "Passenger cars, freight transport, and air travel.",
+    "evidence_hint": "Aggregation of items from a list in the first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "How does the expected rise in global oil production in 2025 align with the OPEC+ announcements?",
+    "answer": "Despite OPEC+ extending production cuts, global production will still rise moderately due to surging production in other countries.",
+    "evidence_hint": "Synthesis of the overall production trend versus specific group actions"
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of the change in demand for Oil to Gas in 2023?",
+    "answer": "The ratio is approximately 1.5 to 1, as Oil is around 60 mtoe and Gas is around 40 mtoe.",
+    "evidence_hint": "Calculation based on the heights of the dark blue and orange segments in 2023"
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, how does the position of the Gas bar change when Coal becomes negative in 2030?",
+    "answer": "The Gas bar remains above the zero line, stacked on top of the Oil bar, while the Coal bar extends downwards from the zero line.",
+    "evidence_hint": "Structural relation in the stacked bar chart layout"
+  },
+  {
+    "level": "L3",
+    "question": "In 2033, how are the bars positioned relative to the zero line?",
+    "answer": "Gas is above the zero line, while Oil and Coal are stacked below the zero line.",
+    "evidence_hint": "Structural relation of the bar segments in the final year"
+  },
+  {
+    "level": "L3",
+    "question": "Which energy source exhibits the most volatile change in demand over the 11-year period shown?",
+    "answer": "Coal is the most volatile, going from the largest positive change to a large negative change.",
+    "evidence_hint": "Comparison of variance among the three energy sources"
+  },
+  {
+    "level": "L3",
+    "question": "Which energy source exhibits the most stable change in demand over the 11-year period?",
+    "answer": "Gas is the most stable, maintaining a relatively constant positive value.",
+    "evidence_hint": "Comparison of variance among the three energy sources"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of years shown in the chart's x-axis?",
+    "answer": "There are 11 years shown, from 2023 to 2033.",
+    "evidence_hint": "Calculation based on counting the years on the x-axis"
+  },
+  {
+    "level": "L3",
+    "question": "How many years in the chart show a net negative total change in demand across all three fuels?",
+    "answer": "Only one year, 2033, shows a net negative total change.",
+    "evidence_hint": "Aggregation and counting of years where the negative bars outweigh the positive bars"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum positive y-axis label and the minimum negative y-axis label?",
+    "answer": "The difference is 300 mtoe, from 200 to -100.",
+    "evidence_hint": "Calculation based on the top and bottom labels of the y-axis"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which year does the change in demand for Oil drop by the largest amount compared to the previous year?",
+    "answer": "Between 2032 and 2033, dropping from a positive value to a significant negative value.",
+    "evidence_hint": "Trend analysis and comparison of year-over-year changes for the dark blue bar"
+  },
+  {
+    "level": "L3",
+    "question": "How does the text characterize the voluntary cuts led by Saudi Arabia compared to the overall OPEC+ quotas?",
+    "answer": "They are characterized as \"additional\" voluntary cuts agreed by a \"core group\" of members, distinct from the broader lower 2024 production quotas.",
+    "evidence_hint": "Comparison and synthesis of the two types of cuts mentioned in the second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What is the implied impact of renewables on the European gas market in 2025?",
+    "answer": "Surging power generation from renewables will cause gas demand to decline, leading to downward trending prices.",
+    "evidence_hint": "Causal reasoning linking renewables to demand and price drops in the bottom text"
+  },
+  {
+    "level": "L3",
+    "question": "Synthesize the global vs. European gas outlook presented on the page.",
+    "answer": "Globally, gas consumption will remain strong with positive demand change through 2033, but in Europe specifically, gas demand and prices will decline in 2025 due to renewables.",
+    "evidence_hint": "Synthesis and comparison of the global chart data with the regional European text data"
+  }
+]

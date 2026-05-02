@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the page?",
+    "answer": "The title is \"MC turnover trend by Service Lines (2021-23)\".",
+    "evidence_hint": "Top heading of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What was the growth rate for Sales & Marketing in 2023?",
+    "answer": "The growth rate for Sales & Marketing in 2023 was +20.7%.",
+    "evidence_hint": "First paragraph of the text and the first row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "Which two service lines were the fastest growing in 2023 according to the text?",
+    "answer": "Sales & Marketing (+20.7%) and Technology (+15.6%) were the two fastest growing service lines.",
+    "evidence_hint": "First sentence of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What was the major decline percentage for People & Change in 2023?",
+    "answer": "People & Change experienced a major decline of -11.5%.",
+    "evidence_hint": "Third paragraph of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the European GDP do the 9 countries in the European panel represent?",
+    "answer": "They represent 69% of the European GDP.",
+    "evidence_hint": "First footnote under the table."
+  },
+  {
+    "level": "L1",
+    "question": "Which two countries are missing detailed data in the European panel?",
+    "answer": "Spain and Slovenia are missing detailed data.",
+    "evidence_hint": "First footnote under the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data provided at the bottom of the table?",
+    "answer": "The source is \"Our elaborations on MC turnover split by service lines – feaco survey 2021-2023.\"",
+    "evidence_hint": "Source line below the table."
+  },
+  {
+    "level": "L1",
+    "question": "Why is the \"Other\" service line not reported in the table?",
+    "answer": "It is not reported because it is not a homogenous category, and its trend would not convey clear information on actual market dynamics.",
+    "evidence_hint": "Second footnote under the table."
+  },
+  {
+    "level": "L1",
+    "question": "What was the European panel trend for Technology in 2022?",
+    "answer": "The trend for Technology in 2022 was 10.6%.",
+    "evidence_hint": "Table row for Technology, column 'European panel trend in 2022*'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the European panel trend for Finance & Risk in 2021?",
+    "answer": "The trend for Finance & Risk in 2021 was -1.2%.",
+    "evidence_hint": "Table row for Finance & Risk, column 'European panel trend in 2021*'."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents the year 2023 in the bar chart legend?",
+    "answer": "The year 2023 is represented by a light blue square.",
+    "evidence_hint": "Legend at the bottom of the bar chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents the year 2022 in the bar chart legend?",
+    "answer": "The year 2022 is represented by a dark teal square.",
+    "evidence_hint": "Legend at the bottom of the bar chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents the year 2021 in the bar chart legend?",
+    "answer": "The year 2021 is represented by a grey square.",
+    "evidence_hint": "Legend at the bottom of the bar chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "The page number is 8.",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Which service line experienced a record growth in 2020 according to the text?",
+    "answer": "Finance & Risk experienced a record growth in 2020.",
+    "evidence_hint": "Fifth paragraph of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What was the European panel trend for Strategy in 2021?",
+    "answer": "The trend for Strategy in 2021 was 10.9%.",
+    "evidence_hint": "Table row for Strategy, column 'European panel trend in 2021*'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the European panel trend for Operations in 2023?",
+    "answer": "The trend for Operations in 2023 was 11.0%.",
+    "evidence_hint": "Table row for Operations, column 'European panel trend in 2023*'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the European panel trend for People & Change in 2021?",
+    "answer": "The trend for People & Change in 2021 was 10.8%.",
+    "evidence_hint": "Table row for People & Change, column 'European panel trend in 2021*'."
+  },
+  {
+    "level": "L1",
+    "question": "Which country's data has not been included in the European panel, as explicitly stated in the footnote?",
+    "answer": "Data from Ukraine have not been included.",
+    "evidence_hint": "First footnote under the table."
+  },
+  {
+    "level": "L1",
+    "question": "What kind of technologies are clients leveraging to redefine post-pandemic strategies?",
+    "answer": "Clients are leveraging digital technologies.",
+    "evidence_hint": "Fourth paragraph of the text."
+  },
+  {
+    "level": "L2",
+    "question": "In the table, what is the 2022 trend for the service line that grew 20.7% in 2023?",
+    "answer": "The 2022 trend for that service line (Sales & Marketing) was 6.1%.",
+    "evidence_hint": "Locate 20.7% in 2023 (Sales & Marketing), then read its 2022 value."
+  },
+  {
+    "level": "L2",
+    "question": "According to the chart, what is the 2021 value for the service line listed just below Technology?",
+    "answer": "The 2021 value for Finance & Risk, which is below Technology, is -1.2%.",
+    "evidence_hint": "Locate Technology on the Y-axis, look at the category below it (Finance & Risk), and find its grey bar value."
+  },
+  {
+    "level": "L2",
+    "question": "Which service line had a 13.5% trend in 2023 and a 22.0% trend in 2022?",
+    "answer": "Strategy had a 13.5% trend in 2023 and a 22.0% trend in 2022.",
+    "evidence_hint": "Scan the table for the row matching these two values."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2023 trend for the service line that had the highest growth in 2022?",
+    "answer": "The 2023 trend for People & Change, which had the highest growth in 2022 (30.3%), is -11.5%.",
+    "evidence_hint": "Identify the highest 2022 value (30.3% for People & Change), then find its 2023 value."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions a service line that had a decline in 2021; what was its trend in 2022?",
+    "answer": "Finance & Risk had a decline in 2021, and its trend in 2022 was 13.1%.",
+    "evidence_hint": "Match the text 'Finance & Risk... decline in 2021' to the table's 2022 column for Finance & Risk."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2021 trend for the service line that the text says had a 'relevant slow down in 2022'?",
+    "answer": "The 2021 trend for Sales & Marketing was 30.6%.",
+    "evidence_hint": "Match 'relevant slow down in 2022' to Sales & Marketing in the text, then look up its 2021 value in the table."
+  },
+  {
+    "level": "L2",
+    "question": "Look at the bar chart: which service line has a negative value bar pointing to the left for 2023?",
+    "answer": "People & Change has a negative light blue bar (-11.5%) pointing to the left for 2023.",
+    "evidence_hint": "Find the light blue bar extending to the left of the 0.0% axis."
+  },
+  {
+    "level": "L2",
+    "question": "Look at the bar chart: which service line has a negative value bar pointing to the left for 2021?",
+    "answer": "Finance & Risk has a negative grey bar (-1.2%) pointing to the left for 2021.",
+    "evidence_hint": "Find the grey bar extending to the left of the 0.0% axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2022 trend for the service line at the very bottom of the table?",
+    "answer": "The 2022 trend for People & Change, the bottom row, is 30.3%.",
+    "evidence_hint": "Locate the last row in the table and read the 2022 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2023 trend for the service line at the very top of the table?",
+    "answer": "The 2023 trend for Sales & Marketing, the top row, is 20.7%.",
+    "evidence_hint": "Locate the first row in the table and read the 2023 column."
+  },
+  {
+    "level": "L2",
+    "question": "Which service line shows a 10.6% trend in 2022 and a 11.1% trend in 2021?",
+    "answer": "Technology shows these trends.",
+    "evidence_hint": "Scan the table for the row matching 10.6% in 2022 and 11.1% in 2021."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2021 trend for the service line that grew 11.0% in 2023?",
+    "answer": "The 2021 trend for Operations, which grew 11.0% in 2023, was 11.2%.",
+    "evidence_hint": "Find 11.0% in the 2023 column (Operations), then read its 2021 value."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the footnotes, how many countries are included in the European panel that represents 69% of the European GDP?",
+    "answer": "The European panel includes 9 countries.",
+    "evidence_hint": "Combine the footnote text: 'includes only 9 European countries' and 'These 9 countries represent 69% of the European GDP'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2023 trend for the service line that the text notes is 'experiencing a major decline'?",
+    "answer": "The 2023 trend for People & Change is -11.5%.",
+    "evidence_hint": "Match 'experiencing a major decline' to People & Change in the text, then find its 2023 value in the table/chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2022 trend for the service line that had a -1.2% trend in 2021?",
+    "answer": "The 2022 trend for Finance & Risk was 13.1%.",
+    "evidence_hint": "Find -1.2% in the 2021 column (Finance & Risk), then read its 2022 value."
+  },
+  {
+    "level": "L2",
+    "question": "Which service line had a 9.3% trend in 2022?",
+    "answer": "Operations had a 9.3% trend in 2022.",
+    "evidence_hint": "Scan the 2022 column for 9.3%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2021 trend for the service line that had a 15.6% trend in 2023?",
+    "answer": "The 2021 trend for Technology was 11.1%.",
+    "evidence_hint": "Find 15.6% in the 2023 column (Technology), then read its 2021 value."
+  },
+  {
+    "level": "L2",
+    "question": "In the bar chart, what is the value of the dark teal bar for Strategy?",
+    "answer": "The value of the dark teal bar for Strategy is 22.0%.",
+    "evidence_hint": "Locate Strategy on the chart, find the dark teal bar (2022), and read the label."
+  },
+  {
+    "level": "L2",
+    "question": "In the bar chart, what is the value of the grey bar for Sales & Marketing?",
+    "answer": "The value of the grey bar for Sales & Marketing is 30.6%.",
+    "evidence_hint": "Locate Sales & Marketing on the chart, find the grey bar (2021), and read the label."
+  },
+  {
+    "level": "L2",
+    "question": "In the bar chart, what is the value of the light blue bar for Operations?",
+    "answer": "The value of the light blue bar for Operations is 11.0%.",
+    "evidence_hint": "Locate Operations on the chart, find the light blue bar (2023), and read the label."
+  },
+  {
+    "level": "L2",
+    "question": "Which service line is listed third in the table and what is its 2023 trend?",
+    "answer": "Finance & Risk is listed third, and its 2023 trend is 15.1%.",
+    "evidence_hint": "Count down to the third row in the table and read the 2023 column."
+  },
+  {
+    "level": "L2",
+    "question": "Which service line is listed fourth in the table and what is its 2021 trend?",
+    "answer": "Strategy is listed fourth, and its 2021 trend is 10.9%.",
+    "evidence_hint": "Count down to the fourth row in the table and read the 2021 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2022 trend for the service line that the text says had a 'top growth in 2021'?",
+    "answer": "The 2022 trend for Sales & Marketing was 6.1%.",
+    "evidence_hint": "Match 'top growth in 2021' to Sales & Marketing in the text, then look up its 2022 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2021 trend for the service line that the text says had a 'top growth in 2022'?",
+    "answer": "The 2021 trend for People & Change was 10.8%.",
+    "evidence_hint": "Match 'top growth in 2022' to People & Change in the text, then look up its 2021 value."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which three service lines are experiencing a 'more stable growth path'?",
+    "answer": "Technology, Strategy, and Operations are experiencing a more stable growth path.",
+    "evidence_hint": "Read the fourth paragraph of the text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2023 trend for the service line that had a 10.9% trend in 2021?",
+    "answer": "The 2023 trend for Strategy was 13.5%.",
+    "evidence_hint": "Find 10.9% in the 2021 column (Strategy), then read its 2023 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2022 trend for the service line that had a 11.2% trend in 2021?",
+    "answer": "The 2022 trend for Operations was 9.3%.",
+    "evidence_hint": "Find 11.2% in the 2021 column (Operations), then read its 2022 value."
+  },
+  {
+    "level": "L2",
+    "question": "In the bar chart, what is the value of the dark teal bar for Finance & Risk?",
+    "answer": "The value of the dark teal bar for Finance & Risk is 13.1%.",
+    "evidence_hint": "Locate Finance & Risk on the chart, find the dark teal bar (2022), and read the label."
+  },
+  {
+    "level": "L2",
+    "question": "In the bar chart, what is the value of the grey bar for People & Change?",
+    "answer": "The value of the grey bar for People & Change is 10.8%.",
+    "evidence_hint": "Locate People & Change on the chart, find the grey bar (2021), and read the label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2023 trend for the service line that had a 30.3% trend in 2022?",
+    "answer": "The 2023 trend for People & Change was -11.5%.",
+    "evidence_hint": "Find 30.3% in the 2022 column (People & Change), then read its 2023 value."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the highest growth rate in 2021, and what was the rate?",
+    "answer": "Sales & Marketing had the highest growth rate in 2021 at 30.6%.",
+    "evidence_hint": "Compare all values in the 2021 column to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the highest growth rate in 2022, and what was the rate?",
+    "answer": "People & Change had the highest growth rate in 2022 at 30.3%.",
+    "evidence_hint": "Compare all values in the 2022 column to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the highest growth rate in 2023, and what was the rate?",
+    "answer": "Sales & Marketing had the highest growth rate in 2023 at 20.7%.",
+    "evidence_hint": "Compare all values in the 2023 column to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the lowest growth rate in 2021, and what was the rate?",
+    "answer": "Finance & Risk had the lowest growth rate in 2021 at -1.2%.",
+    "evidence_hint": "Compare all values in the 2021 column to find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the lowest growth rate in 2022, and what was the rate?",
+    "answer": "Sales & Marketing had the lowest growth rate in 2022 at 6.1%.",
+    "evidence_hint": "Compare all values in the 2022 column to find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the lowest growth rate in 2023, and what was the rate?",
+    "answer": "People & Change had the lowest growth rate in 2023 at -11.5%.",
+    "evidence_hint": "Compare all values in the 2023 column to find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the 2023 trend for Sales & Marketing compared to its 2022 trend?",
+    "answer": "It was 14.6 percentage points higher.",
+    "evidence_hint": "Calculate the difference: 20.7% (2023) - 6.1% (2022)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the trend for People & Change drop from 2022 to 2023?",
+    "answer": "It dropped by 41.8 percentage points.",
+    "evidence_hint": "Calculate the difference: 30.3% (2022) - (-11.5%) (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line showed continuous year-over-year growth from 2021 to 2022 to 2023?",
+    "answer": "Finance & Risk showed continuous growth (-1.2% to 13.1% to 15.1%).",
+    "evidence_hint": "Check each row to find strictly increasing values from right to left (2021 -> 2022 -> 2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line showed a continuous year-over-year decline from 2021 to 2023?",
+    "answer": "None of the service lines showed a continuous year-over-year decline.",
+    "evidence_hint": "Check each row to find strictly decreasing values from right to left (2021 -> 2022 -> 2023). None match."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top 3 service lines by their European panel trend in 2023, from highest to lowest.",
+    "answer": "1. Sales & Marketing (20.7%), 2. Technology (15.6%), 3. Finance & Risk (15.1%).",
+    "evidence_hint": "Sort the 2023 column in descending order and list the top 3."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom 3 service lines by their European panel trend in 2023, from lowest to highest.",
+    "answer": "1. People & Change (-11.5%), 2. Operations (11.0%), 3. Strategy (13.5%).",
+    "evidence_hint": "Sort the 2023 column in ascending order and list the bottom 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest trend values in 2023?",
+    "answer": "The difference is 32.2 percentage points.",
+    "evidence_hint": "Calculate: 20.7% (max) - (-11.5%) (min)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest trend values in 2022?",
+    "answer": "The difference is 24.2 percentage points.",
+    "evidence_hint": "Calculate: 30.3% (max) - 6.1% (min)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest trend values in 2021?",
+    "answer": "The difference is 31.8 percentage points.",
+    "evidence_hint": "Calculate: 30.6% (max) - (-1.2%) (min)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest recorded trend for any single service line, and which service line was it?",
+    "answer": "The year 2021 had the highest recorded trend, which was 30.6% for Sales & Marketing.",
+    "evidence_hint": "Find the absolute maximum value across all data cells in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest recorded trend for any single service line, and which service line was it?",
+    "answer": "The year 2023 had the lowest recorded trend, which was -11.5% for People & Change.",
+    "evidence_hint": "Find the absolute minimum value across all data cells in the table."
+  },
+  {
+    "level": "L3",
+    "question": "How many service lines experienced a negative trend in any of the three years shown?",
+    "answer": "Two service lines experienced a negative trend (Finance & Risk in 2021 and People & Change in 2023).",
+    "evidence_hint": "Count the number of rows containing at least one negative value."
+  },
+  {
+    "level": "L3",
+    "question": "Which service lines had a higher trend in 2023 than in 2021?",
+    "answer": "Technology, Finance & Risk, and Strategy had higher trends in 2023 than in 2021.",
+    "evidence_hint": "Compare the 2023 and 2021 columns row by row to find where 2023 > 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Which service lines had a lower trend in 2023 than in 2021?",
+    "answer": "Sales & Marketing, Operations, and People & Change had lower trends in 2023 than in 2021.",
+    "evidence_hint": "Compare the 2023 and 2021 columns row by row to find where 2023 < 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2022 trend of Strategy and Technology. Which was higher and by how much?",
+    "answer": "Strategy was higher by 11.4 percentage points.",
+    "evidence_hint": "Calculate: 22.0% (Strategy) - 10.6% (Technology)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2023 trend of Sales & Marketing and Technology. Which was higher and by how much?",
+    "answer": "Sales & Marketing was higher by 5.1 percentage points.",
+    "evidence_hint": "Calculate: 20.7% (Sales & Marketing) - 15.6% (Technology)."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the most stable (smallest range between max and min) trend across the three years?",
+    "answer": "Operations had the most stable trend, with a range of only 1.9 percentage points.",
+    "evidence_hint": "Calculate the range (max - min) for each row. Operations is 11.2 - 9.3 = 1.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the most volatile (largest range between max and min) trend across the three years?",
+    "answer": "People & Change had the most volatile trend, with a range of 41.8 percentage points.",
+    "evidence_hint": "Calculate the range (max - min) for each row. People & Change is 30.3 - (-11.5) = 41.8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2023 trends for the top two fastest-growing service lines?",
+    "answer": "The average is 18.15%.",
+    "evidence_hint": "Calculate: (20.7% + 15.6%) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, how many service lines had a trend above 10%?",
+    "answer": "Four service lines had a trend above 10% in 2022.",
+    "evidence_hint": "Count values > 10.0% in the 2022 column (Technology, Finance & Risk, Strategy, People & Change)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2021, how many service lines had a trend above 10%?",
+    "answer": "Five service lines had a trend above 10% in 2021.",
+    "evidence_hint": "Count values > 10.0% in the 2021 column (all except Finance & Risk)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2023, how many service lines had a trend above 15%?",
+    "answer": "Three service lines had a trend above 15% in 2023.",
+    "evidence_hint": "Count values > 15.0% in the 2023 column (Sales & Marketing, Technology, Finance & Risk)."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's trend decreased from 2021 to 2022, but increased from 2022 to 2023?",
+    "answer": "Sales & Marketing, Technology, and Operations followed this pattern.",
+    "evidence_hint": "Check rows where 2021 > 2022 and 2022 < 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's trend increased from 2021 to 2022, but decreased from 2022 to 2023?",
+    "answer": "Strategy and People & Change followed this pattern.",
+    "evidence_hint": "Check rows where 2021 < 2022 and 2022 > 2023."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2023 trends for all service lines?",
+    "answer": "The sum is 64.4%.",
+    "evidence_hint": "Calculate: 20.7 + 15.6 + 15.1 + 13.5 + 11.0 - 11.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2022 trends for all service lines?",
+    "answer": "The sum is 91.4%.",
+    "evidence_hint": "Calculate: 6.1 + 10.6 + 13.1 + 22.0 + 9.3 + 30.3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2021 trends for all service lines?",
+    "answer": "The sum is 73.4%.",
+    "evidence_hint": "Calculate: 30.6 + 11.1 - 1.2 + 10.9 + 11.2 + 10.8."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart's X-axis, what is the interval between the major gridlines?",
+    "answer": "The interval is 5.0%.",
+    "evidence_hint": "Observe the X-axis labels: -10.0%, -5.0%, 0.0%, 5.0%, etc."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's 2022 trend was slightly more than double its 2021 trend?",
+    "answer": "Strategy's 2022 trend (22.0%) was slightly more than double its 2021 trend (10.9%).",
+    "evidence_hint": "Compare 2022 to 2021 values to find where 2022 is roughly 2 * 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's 2021 trend was roughly five times its 2022 trend?",
+    "answer": "Sales & Marketing's 2021 trend (30.6%) was roughly five times its 2022 trend (6.1%).",
+    "evidence_hint": "Compare 2021 to 2022 values to find where 2021 is roughly 5 * 2022."
+  },
+  {
+    "level": "L3",
+    "question": "How many service lines had a higher trend in 2022 than in 2023?",
+    "answer": "Two service lines (Strategy and People & Change) had a higher trend in 2022 than in 2023.",
+    "evidence_hint": "Compare 2022 and 2023 columns row by row."
+  },
+  {
+    "level": "L3",
+    "question": "How many service lines had a higher trend in 2023 than in 2022?",
+    "answer": "Four service lines had a higher trend in 2023 than in 2022.",
+    "evidence_hint": "Compare 2023 and 2022 columns row by row."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the second highest trend in 2021?",
+    "answer": "Operations had the second highest trend in 2021 at 11.2%.",
+    "evidence_hint": "Sort 2021 values descending: 30.6, 11.2, 11.1, 10.9, 10.8, -1.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the second highest trend in 2022?",
+    "answer": "Strategy had the second highest trend in 2022 at 22.0%.",
+    "evidence_hint": "Sort 2022 values descending: 30.3, 22.0, 13.1, 10.6, 9.3, 6.1."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the second highest trend in 2023?",
+    "answer": "Technology had the second highest trend in 2023 at 15.6%.",
+    "evidence_hint": "Sort 2023 values descending: 20.7, 15.6, 15.1, 13.5, 11.0, -11.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the second lowest trend in 2021?",
+    "answer": "People & Change had the second lowest trend in 2021 at 10.8%.",
+    "evidence_hint": "Sort 2021 values ascending: -1.2, 10.8, 10.9, 11.1, 11.2, 30.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the second lowest trend in 2022?",
+    "answer": "Operations had the second lowest trend in 2022 at 9.3%.",
+    "evidence_hint": "Sort 2022 values ascending: 6.1, 9.3, 10.6, 13.1, 22.0, 30.3."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line had the second lowest trend in 2023?",
+    "answer": "Operations had the second lowest trend in 2023 at 11.0%.",
+    "evidence_hint": "Sort 2023 values ascending: -11.5, 11.0, 13.5, 15.1, 15.6, 20.7."
+  },
+  {
+    "level": "L3",
+    "question": "If the \"Other\" service line had been included, would it have been considered a homogenous category?",
+    "answer": "No, the footnote explicitly states it is not a homogenous category.",
+    "evidence_hint": "Read the second footnote explaining why 'Other' is excluded."
+  },
+  {
+    "level": "L3",
+    "question": "Does the European panel represent more or less than three-quarters of the European GDP?",
+    "answer": "It represents less than three-quarters, as it accounts for 69%.",
+    "evidence_hint": "Compare 69% (from the footnote) to 75% (three-quarters)."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's trend in 2023 was closest to its trend in 2021?",
+    "answer": "Operations had the closest trends, with 11.0% in 2023 and 11.2% in 2021 (a difference of 0.2%).",
+    "evidence_hint": "Calculate the absolute difference between 2023 and 2021 for each row and find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's trend in 2022 was closest to its trend in 2021?",
+    "answer": "Technology had the closest trends, with 10.6% in 2022 and 11.1% in 2021 (a difference of 0.5%).",
+    "evidence_hint": "Calculate the absolute difference between 2022 and 2021 for each row and find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Which service line's trend in 2023 was closest to its trend in 2022?",
+    "answer": "Operations had the closest trends, with 11.0% in 2023 and 9.3% in 2022 (a difference of 1.7%).",
+    "evidence_hint": "Calculate the absolute difference between 2023 and 2022 for each row and find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any service lines that maintained a trend above 10% across all three years (2021, 2022, and 2023)?",
+    "answer": "Yes, Technology and Strategy maintained a trend above 10% across all three years.",
+    "evidence_hint": "Check each row to find where all three columns have values > 10.0%."
+  }
+]

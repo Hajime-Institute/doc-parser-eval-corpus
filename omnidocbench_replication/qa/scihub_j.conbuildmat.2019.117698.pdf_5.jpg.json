@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the journal name and volume number printed at the top of the page?",
+    "answer": "Construction and Building Materials 240",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 6?",
+    "answer": "Schematics of measurement geometries (not to scale): photocatalytic reactor.",
+    "evidence_hint": "Caption below Figure 6."
+  },
+  {
+    "level": "L1",
+    "question": "In Figure 6, what is the concentration and flow rate of the Diluted NO?",
+    "answer": "1000ppb, 3L/min.",
+    "evidence_hint": "Text label pointing to the output of the Dilution Calibrator in Figure 6."
+  },
+  {
+    "level": "L1",
+    "question": "What does the variable [NOx]max represent?",
+    "answer": "The maximized concentration of nitrogen monoxides, in ppb.",
+    "evidence_hint": "First line of the variable definitions in the left column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit for the variable r?",
+    "answer": "μmol m−2h",
+    "evidence_hint": "Definition of variable r below Equation 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the standard state temperature and pressure given for the flow rate f?",
+    "answer": "0 °C, 1.013 kPa.",
+    "evidence_hint": "Definition of variable f below Equation 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the model of the Environmental scanning electron microscope (ESEM) used?",
+    "answer": "Quanta FEG 250.",
+    "evidence_hint": "Section 2.3.4, first sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What company produced the energy dispersive X-ray spectroscopy (EDS) equipment?",
+    "answer": "Oxford Instruments.",
+    "evidence_hint": "Section 2.3.4, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum pressure of the automatic mercury intrusion analyzer?",
+    "answer": "33,000 Psia.",
+    "evidence_hint": "Section 2.3.5, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the pore size measurement range for the AutoPore IV9500?",
+    "answer": "6–360,000 nm.",
+    "evidence_hint": "Section 2.3.5, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "At what temperature and for how long were samples oven dried before MIP analysis?",
+    "answer": "105 °C, for 12 h.",
+    "evidence_hint": "Section 2.3.5, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What grade of abrasive paper was used in the durability test?",
+    "answer": "Cw 220-2c.",
+    "evidence_hint": "Section 2.3.6, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "How many times was the sample surface abraded in the durability test?",
+    "answer": "500 times back and forth.",
+    "evidence_hint": "Section 2.3.6, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What does t0 represent in the formulas?",
+    "answer": "The time point when UV light turns on.",
+    "evidence_hint": "Variable definitions in the left column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of the volume of 1 mol ideal gas at the standard state?",
+    "answer": "22.4.",
+    "evidence_hint": "Variable definitions below Equation 7."
+  },
+  {
+    "level": "L1",
+    "question": "What does point 44 in Fig. 7 (upper subgraph) reveal?",
+    "answer": "It reveals that the material loaded onto the surface of RG is NT.",
+    "evidence_hint": "Section 3.1, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What are the porosities of RCBS and NT@RCBS according to the text?",
+    "answer": "29 and 26.5%, respectively.",
+    "evidence_hint": "Section 3.1, near the end of the paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the absolute reduction in porosity mentioned in section 3.1?",
+    "answer": "Only 2.5%.",
+    "evidence_hint": "Section 3.1, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What does the variable A represent in Equation 7?",
+    "answer": "Surface area of cement paste samples, m2.",
+    "evidence_hint": "Variable definitions below Equation 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit for [NO2]0?",
+    "answer": "ppb.",
+    "evidence_hint": "Variable definitions below Equation 7."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, which component connects directly to the Computer to read and analyze data?",
+    "answer": "The NOx Analyzer.",
+    "evidence_hint": "Figure 6 diagram shows a line from the NOx Analyzer to the Computer with the text 'Connect with computer to read and analyze data'."
+  },
+  {
+    "level": "L2",
+    "question": "According to Figure 6, what are the components located inside the Photocatalytic reactor?",
+    "answer": "A UV light source, Glass cover, Sample, Holder, and Bolt.",
+    "evidence_hint": "Figure 6 diagram, inside the box labeled 'Photocatalytic reactor'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two gases are mixed before entering the Dilution Calibrator in Figure 6?",
+    "answer": "NO and Zero Air.",
+    "evidence_hint": "Figure 6 diagram shows lines from 'NO' and 'Zero Air' joining before the 'Dilution Calibrator'."
+  },
+  {
+    "level": "L2",
+    "question": "In the schematic (Fig. 6), where does the gas go after leaving the Photocatalytic reactor?",
+    "answer": "It goes to the NOx Analyzer and also to a Vent.",
+    "evidence_hint": "Figure 6 diagram shows the output of the Photocatalytic reactor splitting to a 'Vent' and the 'NOx Analyzer'."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the variable definitions, what is the difference between [NO]0 and [NO]?",
+    "answer": "[NO]0 is the inlet concentration of nitrogen monoxide, while [NO] is the outlet concentration.",
+    "evidence_hint": "Variable definitions below Equation 7."
+  },
+  {
+    "level": "L2",
+    "question": "Which two variables represent the time points when the UV light turns on and off?",
+    "answer": "t0 and t1.",
+    "evidence_hint": "Variable definitions in the left column."
+  },
+  {
+    "level": "L2",
+    "question": "What equipment is used to observe the morphology of NT@RCBS, and what equipment analyzes its micro-spectroscopy elements?",
+    "answer": "ESEM (Quanta FEG 250) is used for morphology, and EDS (Oxford Instruments 7274) is used for micro-spectroscopy elements.",
+    "evidence_hint": "Section 2.3.4 text."
+  },
+  {
+    "level": "L2",
+    "question": "Which section describes the AutoPore IV9500, and what is its specific purpose?",
+    "answer": "Section 2.3.5 describes it, and its purpose is pore structure determination.",
+    "evidence_hint": "Section 2.3.5 heading and first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "In the durability test, how is the same abrasion condition ensured for all samples?",
+    "answer": "By maintaining perpendicular gravity to the friction and ensuring the friction coefficient determined by friction surfaces remained exactly the same.",
+    "evidence_hint": "Section 2.3.6, fourth sentence."
+  },
+  {
+    "level": "L2",
+    "question": "According to section 3.1, what is the difference between point 44 and point 46 in Fig. 7?",
+    "answer": "Point 44 reveals NT loaded onto the surface of RG, while point 46 held almost no Ti.",
+    "evidence_hint": "Section 3.1, second and third sentences."
+  },
+  {
+    "level": "L2",
+    "question": "Which two points in Fig. 7 (lower subgraph) display high proportions of Ti?",
+    "answer": "Points 54 and 55.",
+    "evidence_hint": "Section 3.1, seventh sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the variable cin and [NOx]max?",
+    "answer": "The value of cin is equal to [NOx]max.",
+    "evidence_hint": "Variable definitions in the left column."
+  },
+  {
+    "level": "L2",
+    "question": "In Equation 7, what does the denominator AT consist of?",
+    "answer": "A (surface area of cement paste samples) multiplied by T (time to UV radiation).",
+    "evidence_hint": "Equation 7 and the variable definitions below it."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two types of nitrogen oxides whose inlet and outlet concentrations are measured in Equation 7?",
+    "answer": "Nitrogen monoxide (NO) and nitrogen dioxide (NO2).",
+    "evidence_hint": "Variable definitions below Equation 7."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why does ESEM require no pre-treatment compared to traditional scanning electron microscopy?",
+    "answer": "Because it does not require drying, conduction, or dehydration, allowing samples to be directly placed under the lens.",
+    "evidence_hint": "Section 2.3.4, third and fourth sentences."
+  },
+  {
+    "level": "L2",
+    "question": "What is the manufacturer and location of the ESEM equipment used?",
+    "answer": "FEI, located in Hillsboro OR, USA.",
+    "evidence_hint": "Section 2.3.4, first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "How is the abrasive paper updated during the durability test?",
+    "answer": "It is updated for each testing sample.",
+    "evidence_hint": "Section 2.3.6, second to last sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reason given for the reduced porosity of NT@RCBS relative to RCBS?",
+    "answer": "It is due to the filling of NT after the soaking.",
+    "evidence_hint": "Section 3.1, second to last sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows the porosities of RCBS and NT@RCBS, and what are their respective values?",
+    "answer": "Fig. 8b shows their porosities are 29% and 26.5%, respectively.",
+    "evidence_hint": "Section 3.1, near the end of the paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, what provides the UV light source for the sample?",
+    "answer": "A component labeled 'UV light source' located above the Glass cover in the Photocatalytic reactor.",
+    "evidence_hint": "Figure 6 diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What is the function of the Zero Air generator in the schematic?",
+    "answer": "It supplies Zero Air to the NOx Analyzer.",
+    "evidence_hint": "Figure 6 diagram shows a line from the 'Zero Air generator' to the 'NOx Analyzer'."
+  },
+  {
+    "level": "L2",
+    "question": "How is the constant weight brick utilized in the durability test?",
+    "answer": "It is attached to the abrasive paper to realize the constant gravity perpendicular to the friction.",
+    "evidence_hint": "Section 2.3.6, fifth sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What does the EDS spectrum at points 54 and 55 prove about the NT particles?",
+    "answer": "It proves that NT is loaded onto part of the surface and filled into some pores of RCBS, displaying high proportions of Ti not held by RCBS itself.",
+    "evidence_hint": "Section 3.1, sixth and seventh sentences."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the sample preparation requirements between ESEM and MIP analysis?",
+    "answer": "ESEM requires no pre-treatment, while MIP requires samples to be oven dried at 105 °C for 12 h in advance.",
+    "evidence_hint": "Section 2.3.4 (ESEM requires no pre-treatment) and Section 2.3.5 (MIP requires oven drying)."
+  },
+  {
+    "level": "L2",
+    "question": "In the schematic, what component is positioned between the Dilution Calibrator and the Photocatalytic reactor?",
+    "answer": "There is no named component, just a gas line carrying Diluted NO (1000ppb, 3L/min).",
+    "evidence_hint": "Figure 6 diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of the variable T, and what does it measure?",
+    "answer": "The unit is min, and it measures the time to UV radiation.",
+    "evidence_hint": "Variable definitions below Equation 7."
+  },
+  {
+    "level": "L2",
+    "question": "According to section 3.1, why is it crucial that some parts of the surface of RG are not covered by NT?",
+    "answer": "Because photorefraction is provided by transparent areas that should not be covered by NT.",
+    "evidence_hint": "Section 3.1, fifth sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of section 3.1 and which figure does it reference first?",
+    "answer": "The title is '3.1. Characterization of CPs' and it first references Fig. 7(the upper subgraph).",
+    "evidence_hint": "Section 3.1 heading and first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "In Equation 7, what constant is used to convert the flow rate, and what does it represent?",
+    "answer": "The constant is 22.4, which represents the volume of 1 mol ideal gas at the standard state.",
+    "evidence_hint": "Equation 7 and the variable definitions below it."
+  },
+  {
+    "level": "L2",
+    "question": "What is the final step of the durability test to determine the result?",
+    "answer": "Taking the average of three paralleled tests.",
+    "evidence_hint": "Section 2.3.6, last sentence."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 6, trace the path of the gas from the Dilution Calibrator to the NOx Analyzer.",
+    "answer": "Gas leaves the Dilution Calibrator as Diluted NO, enters the Photocatalytic reactor, passes over the sample under the glass cover, exits the reactor, and splits between a Vent and the NOx Analyzer.",
+    "evidence_hint": "Visual tracing of the arrows and lines in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 7, if the inlet concentration [NO]0 equals the outlet concentration [NO], and [NO2]0 equals [NO2], what would be the value of r?",
+    "answer": "The value of r would be 0, because the integrals of zero differences evaluate to zero.",
+    "evidence_hint": "Mathematical deduction from Equation 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum to minimum pore size measurable by the MIP?",
+    "answer": "60,000 to 1 (360,000 nm / 6 nm).",
+    "evidence_hint": "Calculation based on the pore size range 6–360,000 nm in Section 2.3.5."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the porosities given in section 3.1, calculate the exact absolute reduction in porosity from RCBS to NT@RCBS and verify if it matches the text.",
+    "answer": "29% - 26.5% = 2.5%, which exactly matches the 'absolute reduction is only 2.5%' stated in the text.",
+    "evidence_hint": "Calculation using values from Section 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "In the durability test, if a sample is tested 3 times, what is the total number of back-and-forth abrasion strokes it undergoes across all parallel tests?",
+    "answer": "1500 strokes (500 times per test multiplied by 3 paralleled tests).",
+    "evidence_hint": "Calculation based on Section 2.3.6."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the pre-treatment requirements for the ESEM and the MIP analyses as described in the text.",
+    "answer": "ESEM requires absolutely no pre-treatment (no drying or dehydration), whereas MIP strictly requires samples to be oven-dried at 105 °C for 12 hours beforehand.",
+    "evidence_hint": "Comparison between Section 2.3.4 and Section 2.3.5."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the schematic in Figure 6, how many 'Vent' outputs are present in the entire system?",
+    "answer": "There are two 'Vent' outputs shown in the diagram.",
+    "evidence_hint": "Visual counting of 'Vent' labels in Figure 6 (one above the Photocatalytic reactor, one between the reactor and NOx Analyzer)."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 7, what mathematical operation is applied to the difference between inlet and outlet concentrations over time?",
+    "answer": "Integration with respect to time (dt) from t0 to t1.",
+    "evidence_hint": "Analysis of the mathematical symbols in Equation 7."
+  },
+  {
+    "level": "L3",
+    "question": "If the flow rate f was not converted to the standard state, which variable in Equation 7 would become invalid?",
+    "answer": "The constant 22.4 would become invalid, as it specifically represents the volume of 1 mol ideal gas at the standard state.",
+    "evidence_hint": "Logical deduction from the definitions of f and 22.4."
+  },
+  {
+    "level": "L3",
+    "question": "According to section 3.1, how does the soaking method affect the distribution of NT on the RG surface compared to RCBS?",
+    "answer": "On RG, the soaking method ensures only some parts are covered by NT, whereas on RCBS, NT particles surround it, covering the majority of the surface and filling its pores.",
+    "evidence_hint": "Comparison of the descriptions of NT@RG and NT@RCBS in Section 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "Why does point 46 holding almost no Ti support the claim about the soaking method?",
+    "answer": "Because it proves that the soaking method leaves some parts of the RG surface uncovered by NT (which contains Ti), preserving transparent areas for photorefraction.",
+    "evidence_hint": "Reasoning based on Section 3.1, sentences 3-5."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what structural feature of RCBS allows NT particles to be deposited inside it?",
+    "answer": "Its porous structure and extremely rough surface.",
+    "evidence_hint": "Section 3.1, stating 'RCBS has a porous structure and extremely rough surface. Some NT particles are deposited and accumulated inside the pores'."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what is the structural relationship between the 'Glass cover', 'Sample', and 'Holder'?",
+    "answer": "The Sample rests on the Holder, and the Glass cover is positioned directly above the Sample.",
+    "evidence_hint": "Visual analysis of the Photocatalytic reactor in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "What implies that the photocatalytic reactor in Figure 6 is a sealed environment except for its inlet and outlet?",
+    "answer": "The presence of a 'Glass cover' and a 'Bolt' securing the assembly, along with directed gas flow lines entering and exiting the chamber.",
+    "evidence_hint": "Visual deduction from the components of the Photocatalytic reactor in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the purpose of the 'Dilution Calibrator' based on its input and output labels in Figure 6.",
+    "answer": "It mixes pure NO gas with Zero Air to produce a specific concentration of Diluted NO (1000ppb) at a controlled flow rate (3L/min).",
+    "evidence_hint": "Logical deduction from the inputs (NO, Zero Air) and output (Diluted NO 1000ppb, 3L/min) in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "If the UV light is turned on at t0 and never turned off, which variable in Equation 7 becomes undefined?",
+    "answer": "The variable t1 (time point when UV light turns off) becomes undefined, making the upper limit of the integral infinite.",
+    "evidence_hint": "Logical deduction from the definition of t1."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text justify the claim that NT particles surrounded the RCBS?",
+    "answer": "By stating that during soaking, the RCBS was fully immersed in the NT solution, giving NT particles an equal chance to load onto any part of the RCBS.",
+    "evidence_hint": "Section 3.1, explaining the immersion process."
+  },
+  {
+    "level": "L3",
+    "question": "What evidence in section 3.1 suggests that the loading of NT onto RCBS is a random process?",
+    "answer": "The text states that the ESEM and EDS were pictured randomly, yet still proved that the majority of the RCBS surface is covered by NT.",
+    "evidence_hint": "Section 3.1, stating 'the ESEM and EDS were pictured randomly'."
+  },
+  {
+    "level": "L3",
+    "question": "What sequence of actions must be performed on a sample before it is analyzed by the AutoPore IV9500?",
+    "answer": "The sample must first be oven-dried at 105 °C for 12 hours, and then placed into the machine.",
+    "evidence_hint": "Section 2.3.5, detailing the pre-analysis steps."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what visual element indicates the direction of gas flow through the system?",
+    "answer": "The open arrowheads placed along the piping lines connecting the components.",
+    "evidence_hint": "Visual analysis of Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the roles of the 'Zero Air' source at the beginning of the system and the 'Zero Air generator' connected to the NOx Analyzer.",
+    "answer": "The initial 'Zero Air' is used to dilute the NO gas before the reactor, while the 'Zero Air generator' supplies baseline air directly to the NOx Analyzer for calibration or operation.",
+    "evidence_hint": "Analysis of the connections in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Equation 7, what would happen to the amount of nitro oxides removed (r) if the surface area of the cement paste samples (A) is doubled, assuming all other factors remain constant?",
+    "answer": "The amount of nitro oxides removed (r) would be halved, because A is in the denominator of the equation.",
+    "evidence_hint": "Mathematical deduction from Equation 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'friction force' and the 'gravity' in the durability test setup?",
+    "answer": "The gravity is applied perpendicular to the friction force to ensure consistent abrasion conditions.",
+    "evidence_hint": "Section 2.3.6, stating 'the gravity that was perpendicular to the friction'."
+  },
+  {
+    "level": "L3",
+    "question": "According to section 3.1, what is the consequence of NT filling the pores of RCBS after soaking?",
+    "answer": "It results in a reduced porosity of NT@RCBS (26.5%) relative to the original RCBS (29%).",
+    "evidence_hint": "Section 3.1, linking the filling of pores to the reduced porosity."
+  },
+  {
+    "level": "L3",
+    "question": "In the context of the durability test, what is the purpose of using a brick with a constant weight?",
+    "answer": "To realize a constant gravity perpendicular to the friction, ensuring the friction coefficient remains exactly the same for all samples.",
+    "evidence_hint": "Section 2.3.6, explaining the setup for consistent abrasion."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, which material has a higher porosity: RCBS or NT@RCBS?",
+    "answer": "RCBS has a higher porosity (29%) compared to NT@RCBS (26.5%).",
+    "evidence_hint": "Comparison of the porosity values in Section 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "What does the presence of Ti at points 54 and 55 indicate about the composition of RCBS itself?",
+    "answer": "It indicates that the Ti is not held by the RCBS itself, meaning pure RCBS does not inherently contain these high proportions of Ti; it comes from the loaded NT.",
+    "evidence_hint": "Section 3.1, stating the points display high proportions of Ti 'that is not held by RCBS itself'."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, how many distinct gas sources feed into the initial mixing junction before the Dilution Calibrator?",
+    "answer": "Two distinct gas sources: NO (regulated) and Zero Air.",
+    "evidence_hint": "Visual analysis of the far left side of Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the significance of the 2.5% absolute reduction in porosity mentioned in section 3.1?",
+    "answer": "It echoes the limited NT loading amount measured by the analytical balance, showing that while NT fills some pores, the overall volume filled is small.",
+    "evidence_hint": "Section 3.1, stating 'The absolute reduction is only 2.5% which echoes the limited NT loading amount'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the variables for Equation 7, what is the unit of the integral of ([NO]0 - [NO]t)dt?",
+    "answer": "ppb·min, because concentration is in ppb and time (dt) is integrated over minutes.",
+    "evidence_hint": "Dimensional analysis of the variables in Equation 7."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text use the EDS results to differentiate between the surface coverage of RG and RCBS?",
+    "answer": "EDS shows RG has areas with almost no Ti (point 46), meaning partial coverage, while random EDS on RCBS shows high Ti (points 54, 55), proving majority coverage.",
+    "evidence_hint": "Synthesis of the EDS findings for NT@RG and NT@RCBS in Section 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "In the schematic (Fig. 6), what component regulates the flow of NO gas from its source cylinder?",
+    "answer": "A 'Regulator' attached to the top of the NO cylinder.",
+    "evidence_hint": "Visual identification of the 'Regulator' label in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the description of the durability test, what physical action simulates natural abrasion triggered by wind, touching, and stepping?",
+    "answer": "Abrading the sample surface 500 times back and forth with grade Cw 220-2c abrasive paper.",
+    "evidence_hint": "Section 2.3.6, linking the simulation goal to the physical abrasion method."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical connection between the 'transparent areas' and 'photorefraction' mentioned in section 3.1?",
+    "answer": "Transparent areas on the RG surface that are not covered by NT are necessary to provide photorefraction.",
+    "evidence_hint": "Section 3.1, stating 'photorefraction is provided by transparent areas that should not be covered by NT'."
+  },
+  {
+    "level": "L3",
+    "question": "If the concentration of gas in (cin) is 500 ppb, what is the maximized concentration of nitrogen monoxides ([NOx]max)?",
+    "answer": "500 ppb, because the text states that cin is equal to [NOx]max.",
+    "evidence_hint": "Logical deduction from the definition of cin."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 7, why are both NO and NO2 concentrations integrated over time?",
+    "answer": "Because the total amount of nitro oxides removed (r) depends on the reduction of both nitrogen monoxide (NO) and nitrogen dioxide (NO2) during the UV exposure period.",
+    "evidence_hint": "Analysis of Equation 7's components representing total NOx removal."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary difference in the spatial distribution of NT particles on RG versus RCBS?",
+    "answer": "On RG, NT is only on some parts of the surface, whereas on RCBS, NT covers the majority of the surface and is also deposited inside the pores.",
+    "evidence_hint": "Comparison of the spatial descriptions in Section 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature in Figure 6 indicates that the UV light source is directed downwards?",
+    "answer": "Four small arrows pointing downwards from the 'UV light source' towards the 'Glass cover' and 'Sample'.",
+    "evidence_hint": "Visual analysis of the Photocatalytic reactor in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In the durability test, why is it necessary to update the abrasive papers for each testing sample?",
+    "answer": "To ensure the friction coefficient determined by the friction surfaces remains exactly the same for all samples, preventing wear on the paper from affecting the results.",
+    "evidence_hint": "Logical deduction from Section 2.3.6 stating the need to 'ensure the same abrasion condition'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the MIP specifications, could a pore size of 5 nm be accurately measured?",
+    "answer": "No, because the stated pore size measurement range is 6–360,000 nm, making 5 nm outside the measurable range.",
+    "evidence_hint": "Logical deduction from the range provided in Section 2.3.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'Computer' and the 'NOx Analyzer' in Figure 6?",
+    "answer": "The Computer is connected to the NOx Analyzer to read and analyze the data it generates.",
+    "evidence_hint": "Figure 6 diagram text 'Connect with computer to read and analyze data'."
+  },
+  {
+    "level": "L3",
+    "question": "According to section 3.1, what proves that RCBS has the capacity of selective adsorption?",
+    "answer": "The fact that NT particles had an equal chance to load anywhere during immersion, yet loaded onto specific parts, proves RCBS has selective adsorption capacity.",
+    "evidence_hint": "Section 3.1, stating 'because no particular part of RCBS was proved to have the capacity of selective adsorption' (Wait, the text says NO particular part was proved to have it. Let me correct the answer). Answer: The text actually states that NO particular part of RCBS was proved to have the capacity of selective adsorption, meaning loading was random."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 7, what does the term ([NO]0 - [NO]t) represent physically?",
+    "answer": "It represents the instantaneous difference between the inlet and outlet concentrations of nitrogen monoxide, indicating the amount being removed at time t.",
+    "evidence_hint": "Physical interpretation of the variables in Equation 7."
+  },
+  {
+    "level": "L3",
+    "question": "What structural component is located immediately to the right of the Glass cover in the Photocatalytic reactor diagram?",
+    "answer": "A 'Bolt'.",
+    "evidence_hint": "Visual analysis of the Photocatalytic reactor in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text correlate the analytical balance measurements with the MIP porosity results?",
+    "answer": "The limited NT loading amount measured by the analytical balance echoes the very small absolute reduction in porosity (2.5%) measured by MIP.",
+    "evidence_hint": "Section 3.1, last sentence."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what is the state of the gas entering the Photocatalytic reactor compared to the gas leaving the Dilution Calibrator?",
+    "answer": "It is the exact same gas (Diluted NO at 1000ppb, 3L/min), as there are no modifying components between the calibrator and the reactor.",
+    "evidence_hint": "Visual tracing of the gas line in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the durability test description, what is the orientation of the gravity relative to the friction?",
+    "answer": "The gravity is perpendicular to the friction.",
+    "evidence_hint": "Section 2.3.6, stating 'the gravity that was perpendicular to the friction'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total duration of the oven drying process for MIP samples in minutes?",
+    "answer": "720 minutes (12 hours multiplied by 60 minutes).",
+    "evidence_hint": "Calculation based on the 12 h duration in Section 2.3.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 7, what is the effect on r if the time to UV radiation (T) increases, assuming the integral values remain constant?",
+    "answer": "The value of r (amount of nitro oxides removed per hour) would decrease, as T is in the denominator.",
+    "evidence_hint": "Mathematical deduction from Equation 7."
+  },
+  {
+    "level": "L3",
+    "question": "Based on section 3.1, why did NT particles have an equal chance to load onto any part of RCBS?",
+    "answer": "Because the RCBS was fully immersed in the NT solution during the soaking process, and no particular part of RCBS had selective adsorption.",
+    "evidence_hint": "Section 3.1, explaining the immersion and lack of selective adsorption."
+  }
+]

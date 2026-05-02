@@ -1,0 +1,3 @@
+HOMEOWNER DISCOUNT FACTORS   
+
+<table><tr><td rowspan=1 colspan=1>BI</td><td rowspan=1 colspan=1>PD</td><td rowspan=1 colspan=1>PL</td><td rowspan=1 colspan=1>MP</td><td rowspan=1 colspan=1>PIP</td><td rowspan=1 colspan=1>UM</td><td rowspan=1 colspan=1>UMPD</td><td rowspan=1 colspan=1>Comp</td><td rowspan=1 colspan=1>Coll</td><td rowspan=1 colspan=1>Accessories</td></tr><tr><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td><td rowspan=1 colspan=1>10%</td></tr></table>

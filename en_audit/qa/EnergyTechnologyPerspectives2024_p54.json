@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Chapter 1?",
+    "answer": "The state of manufacturing and trade.",
+    "evidence_hint": "Header text at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of total mass traded in 2023 did clean energy technologies make up?",
+    "answer": "Just 0.2%.",
+    "evidence_hint": "First sentence of the first text block."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of total traded value did clean energy technologies represent in 2023?",
+    "answer": "Approximately 1%.",
+    "evidence_hint": "First sentence of the first text block."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of traded mass did other manufactured goods make up?",
+    "answer": "Just 7%.",
+    "evidence_hint": "Second sentence of the first text block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 1.15?",
+    "answer": "Shares of physical goods in global trade, 2023.",
+    "evidence_hint": "Title above the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two main categories on the y-axis of Figure 1.15?",
+    "answer": "Mass and Value.",
+    "evidence_hint": "Y-axis labels on Figure 1.15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis label of Figure 1.15?",
+    "answer": "Share of global exports in 2023.",
+    "evidence_hint": "X-axis label below the percentage scale in Figure 1.15."
+  },
+  {
+    "level": "L1",
+    "question": "Name three items included in 'Clean energy technology' according to the notes.",
+    "answer": "Batteries, electric vehicles, and electrolysers (or heat pumps, solar PV, wind).",
+    "evidence_hint": "First sentence of the Notes section."
+  },
+  {
+    "level": "L1",
+    "question": "What does 'Other energy' include?",
+    "answer": "Bioenergy, hydrogen, and nuclear fuel.",
+    "evidence_hint": "Notes section detailing category definitions."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of international trade by mass do fossil fuels account for?",
+    "answer": "40%.",
+    "evidence_hint": "Subheading above the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of international trade by value do fossil fuels account for?",
+    "answer": "Only 10%.",
+    "evidence_hint": "Subheading above the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage did global exports of oil and oil products increase between 1973 and 2023?",
+    "answer": "60%.",
+    "evidence_hint": "Second sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "How many barrels did global exports of oil and oil products reach in 2023?",
+    "answer": "More than 24 billion barrels.",
+    "evidence_hint": "Second sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "How much did coal exports increase by between 1973 and 2023?",
+    "answer": "More than sixfold.",
+    "evidence_hint": "Third sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "What volume did natural gas exports reach in 2023?",
+    "answer": "1.3 trillion cubic metres (tcm).",
+    "evidence_hint": "Third sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage did aggregate fossil fuel exports in mass terms increase over 1973-23?",
+    "answer": "160%.",
+    "evidence_hint": "Fourth sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "What mass did aggregate fossil fuel exports reach in 2023?",
+    "answer": "5.8 Gt.",
+    "evidence_hint": "Fourth sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of global coal supply do exports make up today?",
+    "answer": "Around 20%.",
+    "evidence_hint": "Last sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of global natural gas supply do exports make up today?",
+    "answer": "30%.",
+    "evidence_hint": "Last sentence of the second text block."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of global oil products supply do exports make up today?",
+    "answer": "75%.",
+    "evidence_hint": "Last sentence of the second text block."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text and Figure 1.15, what category made up nearly half of traded value but only 7% of traded mass?",
+    "answer": "Other manufactured goods.",
+    "evidence_hint": "First text block referencing Figure 1.15."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure illustrates the shares of physical goods in global trade for 2023?",
+    "answer": "Figure 1.15.",
+    "evidence_hint": "Title of the first chart and reference in the first text block."
+  },
+  {
+    "level": "L2",
+    "question": "What sources were used for the IEA analysis in Figure 1.15?",
+    "answer": "CEPII, (2024); Oxford Economics Limited (2024b); and IEA (2024e).",
+    "evidence_hint": "Source line below the Notes section."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Aluminium' category include scrap?",
+    "answer": "Yes, it includes intermediates such as alumina and scrap.",
+    "evidence_hint": "Notes section defining Aluminium."
+  },
+  {
+    "level": "L2",
+    "question": "Are electric vehicles included in 'Other transport' or 'Clean energy technology'?",
+    "answer": "Clean energy technology.",
+    "evidence_hint": "Notes section defining Clean energy technology."
+  },
+  {
+    "level": "L2",
+    "question": "Which category includes arms and ammunitions?",
+    "answer": "Other manufactured goods.",
+    "evidence_hint": "Notes section defining Other manufactured goods."
+  },
+  {
+    "level": "L2",
+    "question": "What specific types of vehicles are included in 'Other transport'?",
+    "answer": "Non-electric vehicles including hybrids.",
+    "evidence_hint": "Notes section defining Other transport."
+  },
+  {
+    "level": "L2",
+    "question": "Is hydrogen included in 'Fossil fuels' or another category?",
+    "answer": "It is included in 'Other energy'.",
+    "evidence_hint": "Notes section defining Other energy."
+  },
+  {
+    "level": "L2",
+    "question": "What are the units used to measure coal exports and natural gas exports, respectively?",
+    "answer": "Gt of coal equivalent (Gtce) for coal, and trillion cubic metres (tcm) for natural gas.",
+    "evidence_hint": "Second text block detailing export volumes."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure is referenced regarding the percentage of global supply made up by exports of coal, natural gas, and oil products?",
+    "answer": "Figure 1.16.",
+    "evidence_hint": "Last sentence of the second text block."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the notes, which two categories explicitly include 'mineral inputs' and 'intermediates'?",
+    "answer": "Aluminium and Iron and steel.",
+    "evidence_hint": "Notes section defining Aluminium and Iron and steel."
+  },
+  {
+    "level": "L2",
+    "question": "Are hybrids considered 'Clean energy technology' based on the notes?",
+    "answer": "No, they are included in 'Other transport'.",
+    "evidence_hint": "Notes section defining Other transport."
+  },
+  {
+    "level": "L2",
+    "question": "Which category includes cement, plastics, and rubber?",
+    "answer": "Other materials and chemicals.",
+    "evidence_hint": "Notes section defining Other materials and chemicals."
+  },
+  {
+    "level": "L2",
+    "question": "What is the publication year of the Energy Technology Perspectives report mentioned?",
+    "answer": "2024.",
+    "evidence_hint": "Header text at the top left of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What is the page number of this document?",
+    "answer": "52.",
+    "evidence_hint": "Footer text 'PAGE | 52'."
+  },
+  {
+    "level": "L2",
+    "question": "Which organization holds the copyright for the figures on this page?",
+    "answer": "IEA (International Energy Agency).",
+    "evidence_hint": "Copyright text 'IEA. CC BY 4.0.' near the charts."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Iron and steel' category include pig iron?",
+    "answer": "Yes, it is listed as an intermediate.",
+    "evidence_hint": "Notes section defining Iron and steel."
+  },
+  {
+    "level": "L2",
+    "question": "Are pharmaceuticals included in 'Other materials and chemicals'?",
+    "answer": "No, they are included in 'Other manufactured goods'.",
+    "evidence_hint": "Notes section defining Other manufactured goods."
+  },
+  {
+    "level": "L2",
+    "question": "What is the time period over which aggregate fossil fuel exports increased by 160%?",
+    "answer": "1973-23.",
+    "evidence_hint": "Fourth sentence of the second text block."
+  },
+  {
+    "level": "L2",
+    "question": "How many items are listed in the legend for Figure 1.15?",
+    "answer": "11 items.",
+    "evidence_hint": "Legend below Figure 1.15."
+  },
+  {
+    "level": "L2",
+    "question": "Which category includes solar PV and wind?",
+    "answer": "Clean energy technologies.",
+    "evidence_hint": "Notes section defining Clean energy technology."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text state that fossil fuel exports in mass terms reached 5.8 Gt in 1973 or 2023?",
+    "answer": "2023.",
+    "evidence_hint": "Fourth sentence of the second text block."
+  },
+  {
+    "level": "L2",
+    "question": "What specific intermediates are mentioned for 'Iron and steel'?",
+    "answer": "Scrap, pig iron and direct reduced iron.",
+    "evidence_hint": "Notes section defining Iron and steel."
+  },
+  {
+    "level": "L2",
+    "question": "What specific intermediates are mentioned for 'Aluminium'?",
+    "answer": "Alumina and scrap.",
+    "evidence_hint": "Notes section defining Aluminium."
+  },
+  {
+    "level": "L2",
+    "question": "Are aircrafts and ships included in the same category as non-electric vehicles?",
+    "answer": "Yes, they are all in 'Other transport'.",
+    "evidence_hint": "Notes section defining Other transport."
+  },
+  {
+    "level": "L2",
+    "question": "Which category includes bioenergy and nuclear fuel?",
+    "answer": "Other energy.",
+    "evidence_hint": "Notes section defining Other energy."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Other materials and chemicals' category include ethanol and methanol?",
+    "answer": "Yes.",
+    "evidence_hint": "Notes section defining Other materials and chemicals."
+  },
+  {
+    "level": "L2",
+    "question": "Which category includes clothing and electronics?",
+    "answer": "Other manufactured goods.",
+    "evidence_hint": "Notes section defining Other manufactured goods."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of measurement for the 1.2 Gt of coal exports?",
+    "answer": "Coal equivalent (Gtce).",
+    "evidence_hint": "Third sentence of the second text block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of measurement for the 1.3 trillion of natural gas exports?",
+    "answer": "Cubic metres (tcm).",
+    "evidence_hint": "Third sentence of the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.15, does 'Fossil fuels' have a larger share in Mass or Value?",
+    "answer": "Mass.",
+    "evidence_hint": "Visual comparison of the 'Fossil fuels' segment in the Mass and Value bars, supported by the subheading."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.15, does 'Other manufactured goods' have a larger share in Mass or Value?",
+    "answer": "Value.",
+    "evidence_hint": "Visual comparison of the 'Other manufactured goods' segment in the Mass and Value bars, supported by the text."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the traded mass share of clean energy technologies to that of other manufactured goods. Which is larger and by how many times?",
+    "answer": "Other manufactured goods is larger by 35 times (7% vs 0.2%).",
+    "evidence_hint": "Calculation based on the first text block (7 / 0.2 = 35)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of the percentage of traded value to traded mass for clean energy technologies?",
+    "answer": "5 to 1 (1% value to 0.2% mass).",
+    "evidence_hint": "Calculation based on the first text block (1 / 0.2 = 5)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of the percentage of traded value to traded mass for fossil fuels?",
+    "answer": "1 to 4 (10% value to 40% mass).",
+    "evidence_hint": "Calculation based on the subheading (10 / 40 = 0.25)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and Figure 1.15, which category has a larger share of traded value: Fossil fuels or Other manufactured goods?",
+    "answer": "Other manufactured goods.",
+    "evidence_hint": "Comparison of 10% (Fossil fuels) to nearly half (Other manufactured goods) from the text."
+  },
+  {
+    "level": "L3",
+    "question": "Visually in Figure 1.15's Value bar, which category occupies the largest segment?",
+    "answer": "Other manufactured goods.",
+    "evidence_hint": "Visual inspection of the Value bar in Figure 1.15."
+  },
+  {
+    "level": "L3",
+    "question": "How does the growth multiple of natural gas exports compare to that of coal exports between 1973 and 2023?",
+    "answer": "Natural gas exports grew more than fifteen-fold, while coal grew more than sixfold.",
+    "evidence_hint": "Comparison of growth factors in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate volume of natural gas exports in 1973 based on the 2023 figure and the growth multiple.",
+    "answer": "Approximately 0.086 tcm.",
+    "evidence_hint": "Calculation: 1.3 tcm / 15 = ~0.086 tcm."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate volume of coal exports in 1973 based on the 2023 figure and the growth multiple.",
+    "answer": "Approximately 0.2 Gtce.",
+    "evidence_hint": "Calculation: 1.2 Gtce / 6 = 0.2 Gtce."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate volume of oil and oil products exports in 1973 based on the 2023 figure and the growth percentage.",
+    "answer": "Approximately 15 billion barrels.",
+    "evidence_hint": "Calculation: 24 billion / 1.6 = 15 billion."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate aggregate fossil fuel exports in mass terms in 1973 based on the 2023 figure and the growth percentage.",
+    "answer": "Approximately 2.23 Gt.",
+    "evidence_hint": "Calculation: 5.8 Gt / 2.6 = ~2.23 Gt."
+  },
+  {
+    "level": "L3",
+    "question": "Which fossil fuel export grew by the largest factor between 1973 and 2023: oil, coal, or natural gas?",
+    "answer": "Natural gas (more than fifteen-fold).",
+    "evidence_hint": "Comparison of growth factors (60%, >6x, >15x) in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the fossil fuels (coal, natural gas, oil products) by the percentage of their global supply that is exported today, from highest to lowest.",
+    "answer": "Oil products (75%), natural gas (30%), coal (20%).",
+    "evidence_hint": "Ranking based on the last sentence of the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, if a shipment contains both electric vehicles and hybrid vehicles, which two categories would it be split into?",
+    "answer": "Clean energy technology and Other transport.",
+    "evidence_hint": "Cross-referencing definitions of Clean energy technology and Other transport in the notes."
+  },
+  {
+    "level": "L3",
+    "question": "If a shipment contains alumina and pig iron, which two categories are represented?",
+    "answer": "Aluminium and Iron and steel.",
+    "evidence_hint": "Cross-referencing definitions of Aluminium and Iron and steel in the notes."
+  },
+  {
+    "level": "L3",
+    "question": "If a shipment contains hydrogen and methanol, which two categories are represented?",
+    "answer": "Other energy and Other materials and chemicals.",
+    "evidence_hint": "Cross-referencing definitions of Other energy and Other materials and chemicals in the notes."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of the mass share of other manufactured goods to the mass share of clean energy technologies?",
+    "answer": "35 to 1.",
+    "evidence_hint": "Calculation: 7% / 0.2% = 35."
+  },
+  {
+    "level": "L3",
+    "question": "Visually in Figure 1.15, does 'Food' have a larger share in Mass or Value?",
+    "answer": "Mass.",
+    "evidence_hint": "Visual comparison of the 'Food' segment width in the Mass and Value bars."
+  },
+  {
+    "level": "L3",
+    "question": "Visually in Figure 1.15, does 'Iron and steel' have a larger share in Mass or Value?",
+    "answer": "Mass.",
+    "evidence_hint": "Visual comparison of the 'Iron and steel' segment width in the Mass and Value bars."
+  },
+  {
+    "level": "L3",
+    "question": "Visually in Figure 1.15, does 'Other transport' have a larger share in Mass or Value?",
+    "answer": "Value.",
+    "evidence_hint": "Visual comparison of the 'Other transport' segment width in the Mass and Value bars."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the difference in percentage points between the mass share and value share of fossil fuels in international trade?",
+    "answer": "30 percentage points.",
+    "evidence_hint": "Calculation: 40% - 10% = 30."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the difference in percentage points between the mass share and value share of other manufactured goods?",
+    "answer": "Approximately 43 percentage points.",
+    "evidence_hint": "Calculation: nearly half (~50%) - 7% = ~43."
+  },
+  {
+    "level": "L3",
+    "question": "If a trade shipment consists entirely of solar PV, electrolysers, and hydrogen, which two categories from Figure 1.15 are represented?",
+    "answer": "Clean energy technologies and Other energy.",
+    "evidence_hint": "Cross-referencing definitions in the notes."
+  },
+  {
+    "level": "L3",
+    "question": "Are 'arms and ammunitions' and 'clothing' part of the category that makes up nearly half of traded value?",
+    "answer": "Yes, they are in 'Other manufactured goods'.",
+    "evidence_hint": "Combining the notes definition with the first text block."
+  },
+  {
+    "level": "L3",
+    "question": "Is the category containing 'cement' and 'plastics' the same as the one containing 'pharmaceuticals'?",
+    "answer": "No, cement and plastics are in 'Other materials and chemicals', while pharmaceuticals are in 'Other manufactured goods'.",
+    "evidence_hint": "Cross-referencing definitions in the notes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of global coal supply that is NOT exported today?",
+    "answer": "Around 80%.",
+    "evidence_hint": "Calculation: 100% - 20% = 80%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of global natural gas supply that is NOT exported today?",
+    "answer": "70%.",
+    "evidence_hint": "Calculation: 100% - 30% = 70%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of global oil products supply that is NOT exported today?",
+    "answer": "25%.",
+    "evidence_hint": "Calculation: 100% - 75% = 25%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, did aggregate fossil fuel exports in mass terms more than double between 1973 and 2023?",
+    "answer": "Yes, they increased by 160% (a 2.6x increase).",
+    "evidence_hint": "Interpretation of 'increased by 160%' in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, did global exports of oil and oil products more than double between 1973 and 2023?",
+    "answer": "No, they increased by 60% (a 1.6x increase).",
+    "evidence_hint": "Interpretation of 'increased by 60%' in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Which grew faster between 1973 and 2023: aggregate fossil fuel exports in mass terms or global exports of oil and oil products?",
+    "answer": "Aggregate fossil fuel exports in mass terms (160% vs 60%).",
+    "evidence_hint": "Comparison of growth percentages in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.15, what is the position of 'Clean energy technologies' in the legend (reading left to right, top to bottom)?",
+    "answer": "It is in the third column, third row.",
+    "evidence_hint": "Structural observation of the legend below Figure 1.15."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.15, what is the position of 'Fossil fuels' in the legend?",
+    "answer": "It is in the first column, first row.",
+    "evidence_hint": "Structural observation of the legend below Figure 1.15."
+  },
+  {
+    "level": "L3",
+    "question": "How many categories in the legend of Figure 1.15 start with the word 'Other'?",
+    "answer": "Four.",
+    "evidence_hint": "Counting 'Other materials and chemicals', 'Other manufactured goods', 'Other transport', and 'Other energy' in the legend."
+  },
+  {
+    "level": "L3",
+    "question": "Which category in the legend of Figure 1.15 is listed immediately below 'Food'?",
+    "answer": "Ammonia and fertilisers.",
+    "evidence_hint": "Structural observation of the legend below Figure 1.15."
+  },
+  {
+    "level": "L3",
+    "question": "Which category in the legend of Figure 1.15 is listed immediately to the right of 'Iron and steel'?",
+    "answer": "Aluminium.",
+    "evidence_hint": "Structural observation of the legend below Figure 1.15."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, which category encompasses the most diverse list of specific examples provided?",
+    "answer": "Other materials and chemicals (with 9 examples listed).",
+    "evidence_hint": "Counting the number of examples provided for each category in the notes."
+  },
+  {
+    "level": "L3",
+    "question": "How many specific examples are listed for 'Clean energy technology' in the notes?",
+    "answer": "Six.",
+    "evidence_hint": "Counting batteries, electric vehicles, electrolysers, heat pumps, solar PV, and wind."
+  },
+  {
+    "level": "L3",
+    "question": "How many specific examples are listed for 'Other energy' in the notes?",
+    "answer": "Three.",
+    "evidence_hint": "Counting bioenergy, hydrogen, and nuclear fuel."
+  },
+  {
+    "level": "L3",
+    "question": "How many specific examples are listed for 'Other transport' in the notes?",
+    "answer": "Four.",
+    "evidence_hint": "Counting non-electric vehicles (including hybrids), aircrafts, ships, and other transport equipment."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the expansion factor of natural gas exports compared to coal exports between 1973 and 2023?",
+    "answer": "2.5 times greater.",
+    "evidence_hint": "Calculation: >15x / >6x = 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text mention the export volume of oil in mass terms (Gt) or volumetric terms (barrels)?",
+    "answer": "Volumetric terms (barrels).",
+    "evidence_hint": "Observation of the unit 'billion barrels' used for oil in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text mention the export volume of coal in mass terms or volumetric terms?",
+    "answer": "Mass terms (Gtce).",
+    "evidence_hint": "Observation of the unit 'Gt of coal equivalent' used for coal in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text mention the export volume of natural gas in mass terms or volumetric terms?",
+    "answer": "Volumetric terms (tcm).",
+    "evidence_hint": "Observation of the unit 'trillion cubic metres' used for natural gas in the second text block."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the mass share of fossil fuels and other manufactured goods based on the text?",
+    "answer": "47%.",
+    "evidence_hint": "Calculation: 40% + 7% = 47%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the value share of fossil fuels and clean energy technologies based on the text?",
+    "answer": "Approximately 11%.",
+    "evidence_hint": "Calculation: 10% + ~1% = ~11%."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, is the value share of fossil fuels greater or less than the value share of other manufactured goods?",
+    "answer": "Less.",
+    "evidence_hint": "Comparison of 10% (Fossil fuels) to nearly half (Other manufactured goods)."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, is the mass share of fossil fuels greater or less than the mass share of other manufactured goods?",
+    "answer": "Greater.",
+    "evidence_hint": "Comparison of 40% (Fossil fuels) to 7% (Other manufactured goods)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, which is larger: the percentage of global coal supply exported today, or the percentage of global natural gas supply exported today?",
+    "answer": "The percentage of global natural gas supply exported today (30% vs 20%).",
+    "evidence_hint": "Comparison of 30% (natural gas) to 20% (coal) in the last sentence."
+  }
+]

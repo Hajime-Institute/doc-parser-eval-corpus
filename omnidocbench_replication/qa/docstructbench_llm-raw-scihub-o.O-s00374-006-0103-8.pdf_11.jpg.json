@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "291",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the text block located between the two tables?",
+    "answer": "Appendix 2",
+    "evidence_hint": "Bold text between the top and bottom tables."
+  },
+  {
+    "level": "L1",
+    "question": "What unit of measurement is specified in the caption for Appendix 2?",
+    "answer": "no. g^-1 dry weight",
+    "evidence_hint": "Caption text under 'Appendix 2'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Anurida forsslundi' under the '50 days' 'P' column in the top table?",
+    "answer": "0.05",
+    "evidence_hint": "Top table, row 1, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Isotomiella minor' under the '100 days' 'G' column in the top table?",
+    "answer": "0.65",
+    "evidence_hint": "Top table, row 2, column 9."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Oribatida total' under the '50 days' 'F*' column in the top table?",
+    "answer": "8.21",
+    "evidence_hint": "Top table, 'Oribatida total' row, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Collembola total' under the '50 days' 'F*' column in the bottom table?",
+    "answer": "20.7",
+    "evidence_hint": "Bottom table, row 1, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Isotoma notabilis' under the '100 days' 'B' column in the bottom table?",
+    "answer": "47.3",
+    "evidence_hint": "Bottom table, row 2, column 11."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Mesaphorura yosii' under the '50 days' 'S' column in the bottom table?",
+    "answer": "1.72",
+    "evidence_hint": "Bottom table, row 3, column 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Willemia anophthalma' under the '100 days' 'F' column in the bottom table?",
+    "answer": "1.63",
+    "evidence_hint": "Bottom table, row 5, column 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Friesea mirabilis' under the '50 days' 'P' column in the bottom table?",
+    "answer": "0.24",
+    "evidence_hint": "Bottom table, row 7, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Pseudanurophorus binoculatus' under the '100 days' 'P' column in the bottom table?",
+    "answer": "0",
+    "evidence_hint": "Bottom table, row 8, column 8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Isotomiella minor' under the '50 days' 'G' column in the bottom table?",
+    "answer": "0.21",
+    "evidence_hint": "Bottom table, row 9, column 4."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Oppia/Suctobelba spp.' under the '100 days' 'F' column in the top table?",
+    "answer": "7.33",
+    "evidence_hint": "Top table, 'Oppia/Suctobelba spp.' row, column 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Carabodes spp.' under the '50 days' 'B' column in the top table?",
+    "answer": "1.25",
+    "evidence_hint": "Top table, 'Carabodes spp.' row, column 6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Conchogneta trägårdhi' under the '100 days' 'S' column in the top table?",
+    "answer": "0.09",
+    "evidence_hint": "Top table, 'Conchogneta trägårdhi' row, column 10."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Tectocepheus velatus' under the '50 days' 'P' column in the top table?",
+    "answer": "2.49",
+    "evidence_hint": "Top table, 'Tectocepheus velatus' row, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Phthiracarus sp.' under the '100 days' 'G' column in the top table?",
+    "answer": "0.6",
+    "evidence_hint": "Top table, 'Phthiracarus sp.' row, column 9."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Oribatida, juveniles' under the '100 days' 'B' column in the top table?",
+    "answer": "39.0",
+    "evidence_hint": "Top table, last row, column 11."
+  },
+  {
+    "level": "L1",
+    "question": "According to the note below the top table, what has been corrected for differences in extraction efficiency?",
+    "answer": "50 days for Collembola",
+    "evidence_hint": "Text note below the top table."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '50 days' 'P' and '100 days' 'P' values for 'Anurida forsslundi'?",
+    "answer": "0.05 and 0 respectively.",
+    "evidence_hint": "Top table, 'Anurida forsslundi' row, columns 3 and 8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the '50 days' 'S' value for 'Isotomiella minor' in the top table versus the bottom table?",
+    "answer": "0.31 in the top table, and 1.28 in the bottom table.",
+    "evidence_hint": "Top table row 2 column 5; Bottom table row 9 column 5."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '50 days' 'S' and '100 days' 'S' values for 'Pseudachorutes subcrassus'?",
+    "answer": "0.1 and 0.09 respectively.",
+    "evidence_hint": "Top table, 'Pseudachorutes subcrassus' row, columns 5 and 10."
+  },
+  {
+    "level": "L2",
+    "question": "For 'Pseudanurophorus binoculatus' in the top table, what are the values under '50 days' 'B' and '100 days' 'B'?",
+    "answer": "0.05 and 0.09 respectively.",
+    "evidence_hint": "Top table, 'Pseudanurophorus binoculatus' row, columns 6 and 11."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom table, what are the 'F*' and 'F' values for 'Collembola total'?",
+    "answer": "20.7 for 50 days F* and 17.2 for 100 days F.",
+    "evidence_hint": "Bottom table, 'Collembola total' row, columns 2 and 7."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom table, what is the '100 days' 'G' value for 'Isotoma notabilis' compared to 'Mesaphorura yosii'?",
+    "answer": "6.85 for Isotoma notabilis and 0.96 for Mesaphorura yosii.",
+    "evidence_hint": "Bottom table, rows 2 and 3, column 9."
+  },
+  {
+    "level": "L2",
+    "question": "Find 'Micraphorura absoloni' in the bottom table; what are its '50 days' 'P' and '100 days' 'P' values?",
+    "answer": "0.19 and 0.92 respectively.",
+    "evidence_hint": "Bottom table, 'Micraphorura absoloni' row, columns 3 and 8."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom table, what are the '50 days' 'G' values for 'Willemia anophthalma' and 'Anurida pygmaea'?",
+    "answer": "1.0 and 0.04 respectively.",
+    "evidence_hint": "Bottom table, rows 5 and 6, column 4."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '50 days' 'F*' and '100 days' 'F' values for 'Oribatida total'?",
+    "answer": "8.21 and 28.1 respectively.",
+    "evidence_hint": "Top table, 'Oribatida total' row, columns 2 and 7."
+  },
+  {
+    "level": "L2",
+    "question": "For 'Oppia/Suctobelba spp.' in the top table, what is the '50 days' 'P' value and the '100 days' 'P' value?",
+    "answer": "10.84 and 6.86 respectively.",
+    "evidence_hint": "Top table, 'Oppia/Suctobelba spp.' row, columns 3 and 8."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '100 days' 'B' values for 'Carabodes spp.' and 'Conchogneta trägårdhi'?",
+    "answer": "0.74 and 1.55 respectively.",
+    "evidence_hint": "Top table, rows for Carabodes spp. and Conchogneta trägårdhi, column 11."
+  },
+  {
+    "level": "L2",
+    "question": "Find the '50 days' 'S' values for 'Tectocepheus velatus' and 'Phthiracarus sp.' in the top table.",
+    "answer": "1.06 and 0.41 respectively.",
+    "evidence_hint": "Top table, rows for Tectocepheus velatus and Phthiracarus sp., column 5."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '100 days' 'F' values for 'Paleacarus hystricinus' and 'Ceratozetes thienemanni'?",
+    "answer": "0.26 and 0.22 respectively.",
+    "evidence_hint": "Top table, rows for Paleacarus hystricinus and Ceratozetes thienemanni, column 7."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '50 days' 'G' values for 'Eremaeus sylvestris' and 'Liacarus sp.'?",
+    "answer": "0 and 0.19 respectively.",
+    "evidence_hint": "Top table, rows for Eremaeus sylvestris and Liacarus sp., column 4."
+  },
+  {
+    "level": "L2",
+    "question": "What are the '100 days' 'P' values for 'Scheloribates sp.' and 'Nanhermannia sellnicki/nana' in the top table?",
+    "answer": "0 and 0.33 respectively.",
+    "evidence_hint": "Top table, rows for Scheloribates sp. and Nanhermannia sellnicki/nana, column 8."
+  },
+  {
+    "level": "L2",
+    "question": "Find the '50 days' 'B' values for 'Rhysotritia ardua' and 'Camisia biurus' in the top table.",
+    "answer": "0.05 and 0.05 respectively.",
+    "evidence_hint": "Top table, rows for Rhysotritia ardua and Camisia biurus, column 6."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '100 days' 'G' values for 'Nothrus sylvestris' and 'Heminothrus paolianus'?",
+    "answer": "0.15 and 0.09 respectively.",
+    "evidence_hint": "Top table, rows for Nothrus sylvestris and Heminothrus paolianus, column 9."
+  },
+  {
+    "level": "L2",
+    "question": "For 'Atropacarus carinatus' in the top table, what are the '50 days' 'P' and '100 days' 'P' values?",
+    "answer": "0.45 and 0.08 respectively.",
+    "evidence_hint": "Top table, 'Atropacarus carinatus' row, columns 3 and 8."
+  },
+  {
+    "level": "L2",
+    "question": "What are the '50 days' 'S' values for 'Hemileius initialis' and 'Trichoribates trimaculatus' in the top table?",
+    "answer": "0.45 and 0.05 respectively.",
+    "evidence_hint": "Top table, rows for Hemileius initialis and Trichoribates trimaculatus, column 5."
+  },
+  {
+    "level": "L2",
+    "question": "Find the '100 days' 'F' values for 'Eupelops acromios' and 'Chamobates cf. schützii' in the top table.",
+    "answer": "0 and 0 respectively.",
+    "evidence_hint": "Top table, rows for Eupelops acromios and Chamobates cf. schützii, column 7."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '50 days' 'B' values for 'Adoristes poppei' and 'Melanozetes sp.'?",
+    "answer": "0.1 and 0.05 respectively.",
+    "evidence_hint": "Top table, rows for Adoristes poppei and Melanozetes sp., column 6."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '100 days' 'P' and '100 days' 'G' values for 'Pergalumna nervosa'?",
+    "answer": "0.04 and 0 respectively.",
+    "evidence_hint": "Top table, 'Pergalumna nervosa' row, columns 8 and 9."
+  },
+  {
+    "level": "L2",
+    "question": "What are the '50 days' 'F*' and '100 days' 'F' values for 'Oribatida, juveniles' in the top table?",
+    "answer": "0 and 16.9 respectively.",
+    "evidence_hint": "Top table, 'Oribatida, juveniles' row, columns 2 and 7."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom table, what are the '50 days' 'B' values for 'Friesea mirabilis' and 'Pseudanurophorus binoculatus'?",
+    "answer": "0 and 1.18 respectively.",
+    "evidence_hint": "Bottom table, rows for Friesea mirabilis and Pseudanurophorus binoculatus, column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the '100 days' 'S' value for 'Isotomiella minor' in the top table versus the bottom table?",
+    "answer": "0.03 in the top table, and 4.82 in the bottom table.",
+    "evidence_hint": "Top table row 2 column 10; Bottom table row 9 column 10."
+  },
+  {
+    "level": "L2",
+    "question": "Find the '50 days' 'P' values for 'Isotoma viridis' and 'Lepidocyrtus lignorum' in the top table.",
+    "answer": "0 and 0 respectively.",
+    "evidence_hint": "Top table, rows for Isotoma viridis and Lepidocyrtus lignorum, column 3."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what are the '100 days' 'G' values for 'Orchesella flavescens' and 'Oribatida total'?",
+    "answer": "0 and 37.2 respectively.",
+    "evidence_hint": "Top table, rows for Orchesella flavescens and Oribatida total, column 9."
+  },
+  {
+    "level": "L2",
+    "question": "For 'Collembola total' in the bottom table, what are the '50 days' 'G' and '100 days' 'G' values?",
+    "answer": "5.98 and 9.4 respectively.",
+    "evidence_hint": "Bottom table, 'Collembola total' row, columns 4 and 9."
+  },
+  {
+    "level": "L2",
+    "question": "What are the '100 days' 'B' values for 'Isotoma notabilis' and 'Collembola total' in the bottom table?",
+    "answer": "47.3 and 68.8 respectively.",
+    "evidence_hint": "Bottom table, rows for Isotoma notabilis and Collembola total, column 11."
+  },
+  {
+    "level": "L2",
+    "question": "Find the '50 days' 'S' values for 'Mesaphorura yosii' and 'Micraphorura absoloni' in the bottom table.",
+    "answer": "1.72 and 0.18 respectively.",
+    "evidence_hint": "Bottom table, rows for Mesaphorura yosii and Micraphorura absoloni, column 5."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which species has the highest value under '50 days' 'P', excluding 'Oribatida total'?",
+    "answer": "Oppia/Suctobelba spp. at 10.84.",
+    "evidence_hint": "Compare all values in column 3 of the top table, excluding the total row."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, what is the sum of the '50 days' 'F*' values for 'Isotoma notabilis' and 'Willemia anophthalma'?",
+    "answer": "3.56",
+    "evidence_hint": "Add 3.56 (Isotoma notabilis) and 0 (Willemia anophthalma)."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, how many species have a non-zero value for '50 days' 'F*', excluding 'Oribatida total'?",
+    "answer": "7 species.",
+    "evidence_hint": "Count non-zero values in column 2 of the top table (Oppia, Carabodes, Conchogneta, Tectocepheus, Phthiracarus, Ceratozetes, Scheloribates)."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which column under '100 days' has the highest value for 'Collembola total'?",
+    "answer": "Column B at 68.8.",
+    "evidence_hint": "Compare values 17.2, 10.8, 9.4, 16.4, and 68.8 in the 'Collembola total' row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '100 days' 'B' value and '50 days' 'B' value for 'Collembola total' in the bottom table?",
+    "answer": "23.5",
+    "evidence_hint": "Subtract 45.3 from 68.8."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which species has the highest value at '100 days' 'B', excluding 'Oribatida total' and 'Oribatida, juveniles'?",
+    "answer": "Oppia/Suctobelba spp. at 6.26.",
+    "evidence_hint": "Compare values in column 11 of the top table, excluding totals and juveniles."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, rank the top 3 species (excluding 'Collembola total') by their '100 days' 'B' value from highest to lowest.",
+    "answer": "Isotoma notabilis, Micraphorura absoloni, Isotomiella minor.",
+    "evidence_hint": "Compare column 11 values: Isotoma notabilis (47.3), Micraphorura absoloni (7.13), Isotomiella minor (4.52)."
+  },
+  {
+    "level": "L3",
+    "question": "Which is higher for 'Collembola total' in the bottom table, the '50 days' 'F*' value or the '100 days' 'F' value?",
+    "answer": "The '50 days' 'F*' value is higher at 20.7.",
+    "evidence_hint": "Compare 20.7 (50 days F*) to 17.2 (100 days F)."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, what is the sum of the '50 days' 'G' values for 'Isotomiella minor' and 'Pseudachorutes subcrassus'?",
+    "answer": "0.12",
+    "evidence_hint": "Add 0.05 and 0.07."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, how many species have a value greater than 1.0 for '50 days' 'P', excluding 'Collembola total'?",
+    "answer": "3 species (Isotoma notabilis, Mesaphorura yosii, Willemia anophthalma).",
+    "evidence_hint": "Check column 3 in the bottom table for values > 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which column under '50 days' has the highest value for 'Oribatida total'?",
+    "answer": "Column P at 28.4.",
+    "evidence_hint": "Compare 8.21, 28.4, 16.26, 8.07, and 10.4 in the 'Oribatida total' row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '100 days' 'G' value and '50 days' 'G' value for 'Oribatida total' in the top table?",
+    "answer": "20.94",
+    "evidence_hint": "Subtract 16.26 from 37.2."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has the lowest non-zero value at '100 days' 'S'?",
+    "answer": "Anurida pygmaea at 0.09.",
+    "evidence_hint": "Find the smallest value > 0 in column 10 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '100 days' 'P' values for 'Carabodes spp.' and 'Conchogneta trägårdhi'.",
+    "answer": "9.76",
+    "evidence_hint": "Add 9.54 and 0.22."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has a '50 days' 'F*' value of 0 but a '100 days' 'F' value greater than 7.0?",
+    "answer": "Mesaphorura yosii.",
+    "evidence_hint": "Check rows where column 2 is 0 and column 7 is > 7.0."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which species have exactly 0 in all five columns under '50 days'?",
+    "answer": "Paleacarus hystricinus, Eupelops acromios, Chamobates cf. schützii, Pergalumna nervosa, and Oribatida, juveniles.",
+    "evidence_hint": "Scan columns 2-6 for rows containing only 0."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, what is the sum of the '100 days' 'B' values for 'Anurida pygmaea' and 'Friesea mirabilis'?",
+    "answer": "2.24",
+    "evidence_hint": "Add 2.1 and 0.14."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which column under '100 days' has the lowest value for 'Oribatida total'?",
+    "answer": "Column F at 28.1.",
+    "evidence_hint": "Compare 28.1, 39.6, 37.2, 34.4, and 49.4 in the 'Oribatida total' row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '50 days' 'B' value and '100 days' 'B' value for 'Isotoma notabilis' in the bottom table?",
+    "answer": "17.8",
+    "evidence_hint": "Subtract 29.5 from 47.3."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has the highest value at '50 days' 'S', excluding 'Collembola total'?",
+    "answer": "Willemia anophthalma at 8.1.",
+    "evidence_hint": "Compare values in column 5 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '50 days' 'P' values for 'Tectocepheus velatus' and 'Phthiracarus sp.'.",
+    "answer": "3.04",
+    "evidence_hint": "Add 2.49 and 0.55."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, how many species have a value of exactly 0 for '100 days' 'G'?",
+    "answer": "1 species (Pseudanurophorus binoculatus).",
+    "evidence_hint": "Count the number of 0s in column 9 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which species has a highly precise '100 days' 'F' value of 0.13693?",
+    "answer": "Hemileius initialis.",
+    "evidence_hint": "Locate 0.13693 in column 7 of the top table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '50 days' 'P' value and '100 days' 'P' value for 'Oppia/Suctobelba spp.' in the top table?",
+    "answer": "3.98",
+    "evidence_hint": "Subtract 6.86 from 10.84."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species share the lowest non-zero value at '50 days' 'G'?",
+    "answer": "Anurida pygmaea and Friesea mirabilis, both at 0.04.",
+    "evidence_hint": "Find the smallest value > 0 in column 4 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '100 days' 'S' values for 'Ceratozetes thienemanni' and 'Eremaeus sylvestris'.",
+    "answer": "0.27",
+    "evidence_hint": "Add 0.21 and 0.06."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, does 'Mesaphorura yosii' have a higher '100 days' 'F' value or '50 days' 'B' value?",
+    "answer": "Its '100 days' 'F' value is higher at 7.56.",
+    "evidence_hint": "Compare 7.56 (100 days F) to 3.29 (50 days B)."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, how many rows have a value greater than 5.0 for '50 days' 'G'?",
+    "answer": "2 rows (Oribatida total and Oppia/Suctobelba spp.).",
+    "evidence_hint": "Count values > 5.0 in column 4 of the top table."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, what is the sum of the '50 days' 'P' values for 'Micraphorura absoloni' and 'Pseudanurophorus binoculatus'?",
+    "answer": "0.61",
+    "evidence_hint": "Add 0.19 and 0.42."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which column under '50 days' has the highest value for 'Oppia/Suctobelba spp.'?",
+    "answer": "Column P at 10.84.",
+    "evidence_hint": "Compare 4.94, 10.84, 8.14, 3.16, and 4.27 in the 'Oppia/Suctobelba spp.' row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '50 days' 'S' value and '100 days' 'S' value for 'Collembola total' in the bottom table?",
+    "answer": "1.8",
+    "evidence_hint": "Subtract 16.4 from 18.2."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has the highest value at '100 days' 'P', excluding 'Collembola total'?",
+    "answer": "Isotoma notabilis at 5.94.",
+    "evidence_hint": "Compare values in column 8 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '50 days' 'B' values for 'Liacarus sp.' and 'Scheloribates sp.'.",
+    "answer": "0.41",
+    "evidence_hint": "Add 0.36 and 0.05."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, how many species have a value of exactly 0 for '50 days' 'F*'?",
+    "answer": "7 species.",
+    "evidence_hint": "Count the number of 0s in column 2 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which species has a '50 days' 'P' value of exactly 7.69?",
+    "answer": "Conchogneta trägårdhi.",
+    "evidence_hint": "Locate 7.69 in column 3 of the top table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '50 days' 'G' value and '100 days' 'G' value for 'Carabodes spp.' in the top table?",
+    "answer": "2.24",
+    "evidence_hint": "Subtract 1.45 from 3.69."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has the lowest non-zero value at '100 days' 'B'?",
+    "answer": "Friesea mirabilis at 0.14.",
+    "evidence_hint": "Find the smallest value > 0 in column 11 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '100 days' 'G' values for 'Nanhermannia sellnicki/nana' and 'Rhysotritia ardua'.",
+    "answer": "0.3",
+    "evidence_hint": "Add 0 and 0.3."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has a '50 days' 'S' value greater than 8.0?",
+    "answer": "Willemia anophthalma.",
+    "evidence_hint": "Check column 5 in the bottom table for values > 8.0."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, how many rows have a value greater than 1.0 for '100 days' 'F'?",
+    "answer": "4 rows (Oribatida total, Oppia/Suctobelba spp., Carabodes spp., Oribatida juveniles).",
+    "evidence_hint": "Count values > 1.0 in column 7 of the top table."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, what is the sum of the '100 days' 'P' values for 'Willemia anophthalma' and 'Anurida pygmaea'?",
+    "answer": "2.02",
+    "evidence_hint": "Add 1.54 and 0.48."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which column under '100 days' has the highest value for 'Carabodes spp.'?",
+    "answer": "Column P at 9.54.",
+    "evidence_hint": "Compare 1.21, 9.54, 1.45, 0.86, and 0.74 in the 'Carabodes spp.' row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '100 days' 'P' value and '50 days' 'P' value for 'Isotoma notabilis' in the bottom table?",
+    "answer": "2.88",
+    "evidence_hint": "Subtract 3.06 from 5.94."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has the highest value at '50 days' 'G', excluding 'Collembola total'?",
+    "answer": "Isotoma notabilis at 2.51.",
+    "evidence_hint": "Compare values in column 4 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '50 days' 'S' values for 'Camisia biurus' and 'Nothrus sylvestris'.",
+    "answer": "0.2",
+    "evidence_hint": "Add 0.1 and 0.1."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, how many species have a value of exactly 0 for '100 days' 'S'?",
+    "answer": "1 species (Pseudanurophorus binoculatus).",
+    "evidence_hint": "Count the number of 0s in column 10 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which species has a '100 days' 'B' value of exactly 1.55?",
+    "answer": "Conchogneta trägårdhi.",
+    "evidence_hint": "Locate 1.55 in column 11 of the top table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the '100 days' 'F' value and '50 days' 'F*' value for 'Isotoma notabilis' in the bottom table?",
+    "answer": "0.46",
+    "evidence_hint": "Subtract 3.56 from 4.02."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom table, which species has the lowest non-zero value at '50 days' 'P'?",
+    "answer": "Anurida pygmaea at 0.09.",
+    "evidence_hint": "Find the smallest value > 0 in column 3 of the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, calculate the sum of the '100 days' 'P' values for 'Heminothrus paolianus' and 'Atropacarus carinatus'.",
+    "answer": "0.16",
+    "evidence_hint": "Add 0.08 and 0.08."
+  }
+]

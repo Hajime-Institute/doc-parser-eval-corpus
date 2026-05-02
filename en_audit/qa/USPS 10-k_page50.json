@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "UNITED STATES POSTAL SERVICE STATEMENTS OF CASH FLOWS.",
+    "evidence_hint": "Top of the page, document title."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units for the numbers presented in the table?",
+    "answer": "(in millions).",
+    "evidence_hint": "Top left of the table, below the years."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net loss for the year ended September 30, 2025?",
+    "answer": "$ (8,978).",
+    "evidence_hint": "Row 'Net loss', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net loss for 2024?",
+    "answer": "$ (9,520).",
+    "evidence_hint": "Row 'Net loss', column '2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net loss for 2023?",
+    "answer": "$ (6,478).",
+    "evidence_hint": "Row 'Net loss', column '2023'."
+  },
+  {
+    "level": "L1",
+    "question": "How much was Depreciation and amortization in 2025?",
+    "answer": "2,238.",
+    "evidence_hint": "Row 'Depreciation and amortization', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the value of 'Other, net' in 2023?",
+    "answer": "(402).",
+    "evidence_hint": "Row 'Other, net', column '2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the amount for 'Increase in noncurrent operating lease liabilities' in 2024?",
+    "answer": "139.",
+    "evidence_hint": "Row 'Increase in noncurrent operating lease liabilities', column '2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of 'Retirement benefits' in 2025?",
+    "answer": "3,807.",
+    "evidence_hint": "Row 'Retirement benefits', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Net cash (used in) provided by operating activities' for 2025?",
+    "answer": "(1,851).",
+    "evidence_hint": "Row 'Net cash (used in) provided by operating activities', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "How much were 'Purchases of property and equipment' in 2024?",
+    "answer": "(4,199).",
+    "evidence_hint": "Row 'Purchases of property and equipment', column '2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What were the 'Proceeds from sales of property and equipment' in 2023?",
+    "answer": "287.",
+    "evidence_hint": "Row 'Proceeds from sales of property and equipment', column '2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'Redemption of investments' in 2025?",
+    "answer": "12,300.",
+    "evidence_hint": "Row 'Redemption of investments', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Net cash provided by (used in) investing activities' for 2023?",
+    "answer": "(14,495).",
+    "evidence_hint": "Row 'Net cash provided by (used in) investing activities', column '2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What were the 'Proceeds from borrowings' in 2024?",
+    "answer": "3,000.",
+    "evidence_hint": "Row 'Proceeds from borrowings', column '2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What were the 'Repayments of borrowings' in 2024?",
+    "answer": "(1,000).",
+    "evidence_hint": "Row 'Repayments of borrowings', column '2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Net cash (used in) provided by financing activities' for 2025?",
+    "answer": "(34).",
+    "evidence_hint": "Row 'Net cash (used in) provided by financing activities', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Cash, cash equivalents & restricted cash - end of year' for 2025?",
+    "answer": "$ 13,355.",
+    "evidence_hint": "Row 'Cash, cash equivalents & restricted cash - end of year', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "How much was 'Cash paid for interest' in 2025?",
+    "answer": "$ 607.",
+    "evidence_hint": "Row 'Cash paid for interest', column '2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "49.",
+    "evidence_hint": "Footer text '2025 Report on Form 10-K United States Postal Service 49'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for 'Receivables, net' in 2024 and 2025?",
+    "answer": "40 in 2024 and 62 in 2025.",
+    "evidence_hint": "Row 'Receivables, net', columns '2024' and '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for 'Deferred revenue-prepaid postage and other deferred revenue' for the years 2024 and 2025?",
+    "answer": "487 in 2024 and (182) in 2025.",
+    "evidence_hint": "Row 'Deferred revenue-prepaid postage and other deferred revenue', columns '2024' and '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "In which year was the 'Net loss' the highest (most negative)?",
+    "answer": "2024, with $ (9,520).",
+    "evidence_hint": "Row 'Net loss', comparing all three years."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Cash, cash equivalents & restricted cash - beginning of year' for the year that ended with $ 13,355?",
+    "answer": "6,688.",
+    "evidence_hint": "Locate end of year $ 13,355 (2025), then look at beginning of year for 2025."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the 'Purchases of investments' and 'Redemption of investments' for 2024.",
+    "answer": "Purchases were (15,300) and Redemptions were 14,637.",
+    "evidence_hint": "Rows 'Purchases of investments' and 'Redemption of investments', column '2024'."
+  },
+  {
+    "level": "L2",
+    "question": "Which year had no 'Proceeds from borrowings'?",
+    "answer": "2025.",
+    "evidence_hint": "Row 'Proceeds from borrowings', looking for the em dash '—'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Net increase (decrease) in cash, cash equivalents & restricted cash' in the year where 'Cash paid for interest' was $ 379?",
+    "answer": "(13,984).",
+    "evidence_hint": "Locate $ 379 in 'Cash paid for interest' (2023), then find 'Net increase (decrease)...' for 2023."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the values for 'Payments on finance lease obligations' across all three years.",
+    "answer": "(34) in 2025, (28) in 2024, and (27) in 2023.",
+    "evidence_hint": "Row 'Payments on finance lease obligations', columns '2025', '2024', '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Net cash provided by (used in) investing activities' for the year 2024?",
+    "answer": "(4,986).",
+    "evidence_hint": "Row 'Net cash provided by (used in) investing activities', column '2024'."
+  },
+  {
+    "level": "L2",
+    "question": "In 2023, what were the amounts for 'Purchases of restricted investments' and 'Redemption of restricted investments'?",
+    "answer": "Purchases were (3,145) and Redemption was —.",
+    "evidence_hint": "Rows 'Purchases of restricted investments' and 'Redemption of restricted investments', column '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Increase (decrease) in noncurrent workers' compensation' in the year with the lowest 'Depreciation and amortization'?",
+    "answer": "(880) in 2023.",
+    "evidence_hint": "Lowest Depreciation is 1,786 in 2023. Look up workers' comp for 2023."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'Other current assets' for the year ending September 30, 2025.",
+    "answer": "(102).",
+    "evidence_hint": "Row 'Other current assets', column '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "What were the 'Payables, accrued expenses, and other' in 2023 and 2024?",
+    "answer": "(869) in 2023 and 306 in 2024.",
+    "evidence_hint": "Row 'Payables, accrued expenses, and other', columns '2023' and '2024'."
+  },
+  {
+    "level": "L2",
+    "question": "Which year had a positive 'Net cash (used in) provided by operating activities'?",
+    "answer": "2024, with 68.",
+    "evidence_hint": "Row 'Net cash (used in) provided by operating activities', comparing all years."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of 'Increase in other noncurrent liabilities' for the year 2025?",
+    "answer": "3.",
+    "evidence_hint": "Row 'Increase in other noncurrent liabilities', column '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Cash, cash equivalents & restricted cash - end of year' for 2023 and 2024?",
+    "answer": "$ 9,634 in 2023 and $ 6,688 in 2024.",
+    "evidence_hint": "Row 'Cash, cash equivalents & restricted cash - end of year', columns '2023' and '2024'."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Supplemental cash flows disclosures', what are the amounts for 2024 and 2023?",
+    "answer": "$ 569 in 2024 and $ 379 in 2023.",
+    "evidence_hint": "Row 'Cash paid for interest', columns '2024' and '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Net cash (used in) provided by financing activities' for the year 2023?",
+    "answer": "2,973.",
+    "evidence_hint": "Row 'Net cash (used in) provided by financing activities', column '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Operating lease liabilities' change in 2025?",
+    "answer": "30.",
+    "evidence_hint": "Row 'Operating lease liabilities', column '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "Which year shows a positive value for '(Increase) decrease in operating lease right-of-use assets'?",
+    "answer": "2023, with 22.",
+    "evidence_hint": "Row '(Increase) decrease in operating lease right-of-use assets', comparing all years."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Net cash provided by (used in) investing activities' for 2025?",
+    "answer": "8,552.",
+    "evidence_hint": "Row 'Net cash provided by (used in) investing activities', column '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Retirement benefits' adjustment in the year 2024?",
+    "answer": "4,556.",
+    "evidence_hint": "Row 'Retirement benefits', column '2024'."
+  },
+  {
+    "level": "L2",
+    "question": "How much was the 'Redemption of restricted investments' in 2024 and 2025?",
+    "answer": "3,145 in 2024 and 3,275 in 2025.",
+    "evidence_hint": "Row 'Redemption of restricted investments', columns '2024' and '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Cash, cash equivalents & restricted cash - beginning of year' for 2023?",
+    "answer": "23,618.",
+    "evidence_hint": "Row 'Cash, cash equivalents & restricted cash - beginning of year', column '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Net increase (decrease) in cash, cash equivalents & restricted cash' for 2025?",
+    "answer": "6,667.",
+    "evidence_hint": "Row 'Net increase (decrease) in cash, cash equivalents & restricted cash', column '2025'."
+  },
+  {
+    "level": "L2",
+    "question": "Which year had exactly (1,000) in 'Repayments of borrowings'?",
+    "answer": "2024.",
+    "evidence_hint": "Row 'Repayments of borrowings', scanning for (1,000)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of 'Other, net' in 2024?",
+    "answer": "(14).",
+    "evidence_hint": "Row 'Other, net', column '2024'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'Increase in noncurrent operating lease liabilities' in 2023?",
+    "answer": "89.",
+    "evidence_hint": "Row 'Increase in noncurrent operating lease liabilities', column '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Net cash (used in) provided by operating activities' for 2023?",
+    "answer": "(2,462).",
+    "evidence_hint": "Row 'Net cash (used in) provided by operating activities', column '2023'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the report name and year mentioned in the footer?",
+    "answer": "2025 Report on Form 10-K.",
+    "evidence_hint": "Footer text at the bottom left."
+  },
+  {
+    "level": "L3",
+    "question": "Did the 'Net loss' improve (become less negative) or worsen from 2024 to 2025, and by how much?",
+    "answer": "It improved by 542 million (from -9,520 to -8,978).",
+    "evidence_hint": "Compare 'Net loss' for 2024 (-9,520) and 2025 (-8,978)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total 'Depreciation and amortization' across all three years?",
+    "answer": "6,021 million.",
+    "evidence_hint": "Sum of 2,238 (2025) + 1,997 (2024) + 1,786 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest 'Purchases of property and equipment' (in absolute terms)?",
+    "answer": "2024, with (4,199).",
+    "evidence_hint": "Compare absolute values of (3,585), (4,199), and (3,000)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the net difference between 'Purchases of investments' and 'Redemption of investments' in 2025.",
+    "answer": "Net positive 9,300 million.",
+    "evidence_hint": "12,300 (Redemption) + (-3,000) (Purchases) = 9,300."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total 'Cash paid for interest' over the three years shown?",
+    "answer": "$ 1,555 million.",
+    "evidence_hint": "Sum of 607 (2025) + 569 (2024) + 379 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Did 'Retirement benefits' increase or decrease from 2024 to 2025?",
+    "answer": "Decreased from 4,556 to 3,807.",
+    "evidence_hint": "Compare 'Retirement benefits' in 2024 (4,556) and 2025 (3,807)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years by 'Net cash provided by (used in) investing activities' from highest to lowest.",
+    "answer": "2025 (8,552), 2024 (-4,986), 2023 (-14,495).",
+    "evidence_hint": "Compare 8,552, (4,986), and (14,495)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'Proceeds from borrowings' for 2023, 2024, and 2025?",
+    "answer": "6,000 million.",
+    "evidence_hint": "Sum of 0 (2025) + 3,000 (2024) + 3,000 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what was the net cash flow from financing activities, and how is it derived from its components?",
+    "answer": "1,972, derived from 3,000 (Proceeds) - 1,000 (Repayments) - 28 (Payments on finance lease).",
+    "evidence_hint": "Sum the components under 'Cash flows from financing activities' for 2024."
+  },
+  {
+    "level": "L3",
+    "question": "How much did 'Cash, cash equivalents & restricted cash - end of year' drop from 2023 to 2024?",
+    "answer": "It dropped by $ 2,946 million.",
+    "evidence_hint": "9,634 (2023) - 6,688 (2024) = 2,946."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'Net increase (decrease) in cash...' for 2025 equal to the sum of net cash from operating, investing, and financing activities?",
+    "answer": "Yes, (1,851) + 8,552 + (34) = 6,667.",
+    "evidence_hint": "Add the three net cash subtotals for 2025."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute change in 'Cash paid for interest' from 2023 to 2024?",
+    "answer": "It increased by $ 190 million.",
+    "evidence_hint": "569 (2024) - 379 (2023) = 190."
+  },
+  {
+    "level": "L3",
+    "question": "Which operating activity adjustment had the largest positive impact on cash in 2025?",
+    "answer": "Retirement benefits, with 3,807.",
+    "evidence_hint": "Scan the 'Adjustments to reconcile net loss...' section for 2025 for the highest positive number."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cash used for 'Purchases of restricted investments' across all three years?",
+    "answer": "(6,986) million.",
+    "evidence_hint": "Sum of -566 (2025) + -3,275 (2024) + -3,145 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Net cash (used in) provided by operating activities' between 2023 and 2025. Which year used less cash?",
+    "answer": "2025 used less cash (-1,851) compared to 2023 (-2,462).",
+    "evidence_hint": "Compare (1,851) and (2,462)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total 'Proceeds from sales of property and equipment' for the three years?",
+    "answer": "421 million.",
+    "evidence_hint": "Sum of 128 (2025) + 6 (2024) + 287 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "How much greater were the 'Purchases of investments' in 2024 compared to 2025?",
+    "answer": "12,300 million greater.",
+    "evidence_hint": "15,300 (2024) - 3,000 (2025) = 12,300."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net change in 'Operating lease liabilities' over the three years combined?",
+    "answer": "(87) million.",
+    "evidence_hint": "Sum of 30 (2025) + -20 (2024) + -97 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest 'Cash, cash equivalents & restricted cash - end of year'?",
+    "answer": "2024, with $ 6,688.",
+    "evidence_hint": "Compare 13,355 (2025), 6,688 (2024), and 9,634 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'Payments on finance lease obligations' from 2023 to 2025.",
+    "answer": "(89) million.",
+    "evidence_hint": "Sum of -34 (2025) + -28 (2024) + -27 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Did the 'Increase (decrease) in noncurrent workers' compensation' fluctuate between positive and negative over the three years?",
+    "answer": "Yes, it was negative in 2023 (-880), positive in 2024 (2,208), and positive in 2025 (975).",
+    "evidence_hint": "Check the signs for the row 'Increase (decrease) in noncurrent workers' compensation' across all years."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 'Net loss' and 'Net cash (used in) provided by operating activities' in 2025?",
+    "answer": "7,127 million.",
+    "evidence_hint": "-1,851 - (-8,978) = 7,127."
+  },
+  {
+    "level": "L3",
+    "question": "Which category of cash flows (operating, investing, financing) provided the most positive cash in 2025?",
+    "answer": "Investing activities, with 8,552.",
+    "evidence_hint": "Compare Operating (-1,851), Investing (8,552), and Financing (-34)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'Receivables, net' changes for 2024 and 2025?",
+    "answer": "102 million.",
+    "evidence_hint": "62 (2025) + 40 (2024) = 102."
+  },
+  {
+    "level": "L3",
+    "question": "In 2023, what was the total cash used for all purchases (property and equipment, investments, restricted investments)?",
+    "answer": "(19,782) million.",
+    "evidence_hint": "Sum of -3,000 + -13,637 + -3,145 for 2023."
+  },
+  {
+    "level": "L3",
+    "question": "How much did 'Depreciation and amortization' increase from 2023 to 2025?",
+    "answer": "452 million.",
+    "evidence_hint": "2,238 (2025) - 1,786 (2023) = 452."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net impact of 'Deferred revenue-prepaid postage and other deferred revenue' over the three years?",
+    "answer": "188 million.",
+    "evidence_hint": "Sum of -182 (2025) + 487 (2024) + -117 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year saw the largest absolute change in 'Cash, cash equivalents & restricted cash'?",
+    "answer": "2023, with a decrease of (13,984).",
+    "evidence_hint": "Compare absolute values of 6,667, (2,946), and (13,984)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'Redemption of investments' (both restricted and unrestricted) for 2024.",
+    "answer": "17,782 million.",
+    "evidence_hint": "14,637 (unrestricted) + 3,145 (restricted) = 17,782."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'Increase in other noncurrent liabilities' between 2023 and 2025?",
+    "answer": "It decreased by 37 million (from 40 to 3).",
+    "evidence_hint": "40 (2023) - 3 (2025) = 37."
+  },
+  {
+    "level": "L3",
+    "question": "Did the Postal Service borrow more or repay more borrowings in 2024?",
+    "answer": "Borrowed more (3,000 proceeds vs 1,000 repayments).",
+    "evidence_hint": "Compare 'Proceeds from borrowings' (3,000) to 'Repayments of borrowings' (-1,000) in 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total 'Net loss' accumulated over the three years?",
+    "answer": "$ (24,976) million.",
+    "evidence_hint": "Sum of -8,978 + -9,520 + -6,478."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest 'Retirement benefits' adjustment?",
+    "answer": "2023, with 4,574.",
+    "evidence_hint": "Compare 3,807 (2025), 4,556 (2024), and 4,574 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the net cash flow from property and equipment (purchases + sales) in 2025.",
+    "answer": "(3,457) million.",
+    "evidence_hint": "-3,585 (Purchases) + 128 (Proceeds) = -3,457."
+  },
+  {
+    "level": "L3",
+    "question": "How does the 'Cash, cash equivalents & restricted cash - beginning of year' for 2025 relate to the end of year figure for 2024?",
+    "answer": "They are identical ($ 6,688).",
+    "evidence_hint": "Compare 'beginning of year' 2025 to 'end of year' 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of 'Other current assets' changes across all three years?",
+    "answer": "(159) million.",
+    "evidence_hint": "Sum of -102 (2025) + -28 (2024) + -29 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what was the ratio of 'Proceeds from borrowings' to 'Repayments of borrowings' (absolute values)?",
+    "answer": "3 to 1.",
+    "evidence_hint": "3,000 / 1,000 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the smallest absolute value for 'Net cash (used in) provided by financing activities'?",
+    "answer": "2025, with (34).",
+    "evidence_hint": "Compare absolute values of (34), 1,972, and 2,973."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'Payables, accrued expenses, and other' for 2024 and 2025?",
+    "answer": "598 million.",
+    "evidence_hint": "292 (2025) + 306 (2024) = 598."
+  },
+  {
+    "level": "L3",
+    "question": "How much did 'Increase in noncurrent operating lease liabilities' change from 2024 to 2025?",
+    "answer": "Decreased by 13 million (from 139 to 126).",
+    "evidence_hint": "139 (2024) - 126 (2025) = 13."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'Redemption of investments' (unrestricted) across the three years.",
+    "answer": "31,937 million.",
+    "evidence_hint": "Sum of 12,300 (2025) + 14,637 (2024) + 5,000 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest 'Cash paid for interest' over the three years?",
+    "answer": "$ 228 million.",
+    "evidence_hint": "Highest is 607 (2025), lowest is 379 (2023). 607 - 379 = 228."
+  },
+  {
+    "level": "L3",
+    "question": "Did 'Net cash provided by (used in) investing activities' improve or worsen from 2023 to 2024?",
+    "answer": "It improved (became less negative) by 9,509 million.",
+    "evidence_hint": "-4,986 (2024) - (-14,495) (2023) = 9,509."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cash used for 'Purchases of investments' (unrestricted) over the three years?",
+    "answer": "(31,937) million.",
+    "evidence_hint": "Sum of -3,000 (2025) + -15,300 (2024) + -13,637 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the total 'Purchases of investments' and 'Redemption of investments' (both unrestricted) over the three years.",
+    "answer": "They are exactly equal at 31,937 million.",
+    "evidence_hint": "Purchases sum to -31,937 and Redemptions sum to 31,937."
+  },
+  {
+    "level": "L3",
+    "question": "What was the net change in 'Receivables, net' from 2023 to 2024?",
+    "answer": "Increased by 141 million (from -101 to 40).",
+    "evidence_hint": "40 (2024) - (-101) (2023) = 141."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the largest 'Increase (decrease) in noncurrent workers' compensation'?",
+    "answer": "2024, with 2,208.",
+    "evidence_hint": "Compare 975 (2025), 2,208 (2024), and (880) (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'Net cash (used in) provided by financing activities' over the three years.",
+    "answer": "4,911 million.",
+    "evidence_hint": "Sum of -34 (2025) + 1,972 (2024) + 2,973 (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 'Net increase (decrease) in cash...' in 2025 and 2024?",
+    "answer": "9,613 million.",
+    "evidence_hint": "6,667 (2025) - (-2,946) (2024) = 9,613."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the 'Cash, cash equivalents & restricted cash' decrease overall from the beginning of 2023 to the end of 2025?",
+    "answer": "Decreased by $ 10,263 million.",
+    "evidence_hint": "23,618 (beginning of 2023) - 13,355 (end of 2025) = 10,263."
+  }
+]

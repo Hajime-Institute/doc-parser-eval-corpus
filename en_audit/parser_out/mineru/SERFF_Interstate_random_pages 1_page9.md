@@ -1,0 +1,16 @@
+# VII. NUMERICAL DEMONSTRATION FOR NONFORFEITURE VALUES
+
+x $=$ Issue age 35, male, nonsmoker, level death benefit   
+t $=$ 5   
+$\mathrm { _ { 0 } P V B } _ { 3 5 } \mathrm { ^ N }$ $1 , 0 0 0 \cdot \left( \mathbf { M _ { 3 5 } } ^ { \mathrm { N } } - \mathbf { M _ { 4 5 } } ^ { \mathrm { N } } \right) / \mathbf { D _ { 3 5 } } ^ { \mathrm { N } } \ = \ 1 1 . 4 8 2 8$   
+NFLP35 $=$ $\begin{array} { r l r } { 0 \mathrm { P V } \mathrm { B } _ { 3 5 } ^ { \mathrm { ~ N ~ } } / \ddot { \bf { a } } _ { 3 5 : 1 0 } ^ { \mathrm { ~ N ~ } } } & { = } & { 1 1 . 4 8 2 8 / 8 . 4 7 7 1 = 1 . 3 5 4 6 } \end{array}$   
+AAI $=$ 1,000   
+P adj35 $=$ $\mathrm { \Delta [ o P V B _ { 3 5 } ^ { N } s ^ { N } + 0 . 0 1 \cdot ( A A I ) + 1 . 2 5 \cdot M i n ( N F L P _ { 3 5 } , 0 . 0 4 { \cdot } A A I ) ] / \Delta \vec { u } _ { 3 5 : 1 0 } ^ { N } s }$ $=$ $( 1 1 . 4 8 2 8 + 1 0 + 1 . 6 9 3 2 ) / 8 . 4 7 7 1 = 2 . 7 3 3 9$   
+5NCV35 = 5PVB35N – P35adj ∙ ä40:5N   
+5CV35 $\begin{array} { l l l } { { 7 . 4 5 3 9 - ( 2 . 7 3 3 9 \cdot 4 . 6 3 7 5 ) } } & { { = } } & { { - 5 . 2 2 } } \\ { { } } & { { } } & { { } } \\ { { \mathrm { M a x } [ 0 , - 5 . 2 2 ] ~ = } } & { { 0 . 0 0 } } \end{array}$
+
+A table of cash values at all durations for this sample age:
+
+10-Year Term, Age 35, Male, Nonsmoker   
+
+<table><tr><td rowspan=1 colspan=1>x+t</td><td rowspan=1 colspan=1>t</td><td rowspan=1 colspan=1>Gx+t</td><td rowspan=1 colspan=1>tNCVx</td><td rowspan=1 colspan=1>tCVx</td></tr><tr><td rowspan=1 colspan=1>35</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-11.69</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>36</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-10.24</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>37</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-8.88</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>38</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-7.61</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>39</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-6.40</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>40</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-5.22</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>41</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-4.08</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>42</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-2.98</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>43</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-1.94</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>44</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>1.34</td><td rowspan=1 colspan=1>-0.96</td><td rowspan=1 colspan=1>0.00</td></tr><tr><td rowspan=1 colspan=1>45</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>0.000</td><td rowspan=1 colspan=1>0.00</td><td rowspan=1 colspan=1>0.00</td></tr></table>

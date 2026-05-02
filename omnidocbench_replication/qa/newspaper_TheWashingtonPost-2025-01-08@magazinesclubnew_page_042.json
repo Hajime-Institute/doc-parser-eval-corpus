@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date printed at the top right of the page?",
+    "answer": "WEDNESDAY, JANUARY 8, 2025",
+    "evidence_hint": "Top right header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number indicated in the top left corner?",
+    "answer": "D10",
+    "evidence_hint": "Top left header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the property address for the auction scheduled at 11:17 AM?",
+    "answer": "1702 DENNIS COURT, DISTRICT HEIGHTS, MD 20747",
+    "evidence_hint": "First notice, property address block"
+  },
+  {
+    "level": "L1",
+    "question": "What is the original principal balance for the property at 909 MALLARD CIRCLE?",
+    "answer": "$330,000.00",
+    "evidence_hint": "Second notice, first paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the auctioneer listed for all the properties?",
+    "answer": "ALEX COOPER",
+    "evidence_hint": "Bottom of each notice"
+  },
+  {
+    "level": "L1",
+    "question": "What is the deposit required for the property at 1814 DIVISION ROAD?",
+    "answer": "$19,000.00",
+    "evidence_hint": "Third notice, Terms of Sale paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the file number for the 6400 BRIARWOOD DRIVE property?",
+    "answer": "368703-1",
+    "evidence_hint": "Fourth notice, bottom file number"
+  },
+  {
+    "level": "L1",
+    "question": "What time is the auction for 11565 TIMBERBROOK DRIVE?",
+    "answer": "JANUARY 28, 2025 AT 2:00 PM",
+    "evidence_hint": "Fifth notice, auction date/time block"
+  },
+  {
+    "level": "L1",
+    "question": "What is the phone number for Rosenberg & Associates, LLC?",
+    "answer": "(301) 907-8000",
+    "evidence_hint": "Header of Rosenberg & Associates notices"
+  },
+  {
+    "level": "L1",
+    "question": "What is the phone number for BWW Law Group, LLC?",
+    "answer": "(301) 961-6555",
+    "evidence_hint": "Header of BWW Law Group notices"
+  },
+  {
+    "level": "L1",
+    "question": "What is the URL provided in the Washington Post newsletters ad?",
+    "answer": "washingtonpost.com/newsletters",
+    "evidence_hint": "Bottom right advertisement"
+  },
+  {
+    "level": "L1",
+    "question": "What is the original principal balance for 6009 OLD SILVER HILL ROAD?",
+    "answer": "$260,000.00",
+    "evidence_hint": "Sixth notice, first paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the deposit amount for 8013 OTTER CREEK ROAD, SEVERN, MD 21144?",
+    "answer": "$7,000.00",
+    "evidence_hint": "Seventh notice, Terms of Sale paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What date was the Deed of Trust recorded for 8013 OTTER CREEK ROAD, LAUREL, MD 20724?",
+    "answer": "April 25, 2006",
+    "evidence_hint": "Eighth notice, first paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the property address for the auction scheduled at 1:17 PM?",
+    "answer": "11730 MILL BRIDGE ROAD, LUSBY, MD 20657",
+    "evidence_hint": "Ninth notice, property address block"
+  },
+  {
+    "level": "L1",
+    "question": "What county is 11565 TIMBERBROOK DRIVE located in?",
+    "answer": "Charles County",
+    "evidence_hint": "Fifth notice, county header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the file number for the 1702 DENNIS COURT auction?",
+    "answer": "24-002560-MD-F-I",
+    "evidence_hint": "First notice, bottom file number"
+  },
+  {
+    "level": "L1",
+    "question": "What is the deposit required for 11730 MILL BRIDGE ROAD?",
+    "answer": "$20,000.00",
+    "evidence_hint": "Ninth notice, Terms of Sale paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the original principal balance for 11565 TIMBERBROOK DRIVE?",
+    "answer": "$405,000.00",
+    "evidence_hint": "Fifth notice, first paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the Deed of Trust for 6400 BRIARWOOD DRIVE?",
+    "answer": "May 4, 2006",
+    "evidence_hint": "Fourth notice, first paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for the property in Charles County?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Match Charles County header to law firm header in the fifth notice"
+  },
+  {
+    "level": "L2",
+    "question": "What is the deposit amount for the property being auctioned by Rosenberg & Associates, LLC at 11:15 AM?",
+    "answer": "$20,000.00",
+    "evidence_hint": "Find Rosenberg notice at 11:15 AM, check Terms of Sale for deposit"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the auction times for the two properties in Calvert County. What are they?",
+    "answer": "1:15 PM and 1:17 PM",
+    "evidence_hint": "Find both Calvert County notices, extract auction times"
+  },
+  {
+    "level": "L2",
+    "question": "Which property has an original principal balance of $217,000.00 and what is its file number?",
+    "answer": "8013 OTTER CREEK ROAD, SEVERN, MD 21144; File No. 368702-2",
+    "evidence_hint": "Find $217,000.00 balance, extract address and file number"
+  },
+  {
+    "level": "L2",
+    "question": "What are the addresses of the two properties being auctioned in Prince George's County?",
+    "answer": "1702 DENNIS COURT and 6009 OLD SILVER HILL ROAD",
+    "evidence_hint": "Find both Prince George's County notices, extract addresses"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for the property with the highest deposit of $36,000.00?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Find $36,000.00 deposit, extract law firm name"
+  },
+  {
+    "level": "L2",
+    "question": "What is the original principal balance for the property whose auction is scheduled earliest in the day?",
+    "answer": "$280,000.00 for the 9:15 AM auction",
+    "evidence_hint": "Find earliest time (9:15 AM), extract original principal balance"
+  },
+  {
+    "level": "L2",
+    "question": "How many properties are being auctioned in Anne Arundel County?",
+    "answer": "Four",
+    "evidence_hint": "Count notices with Anne Arundel County header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the deposit required for the property with the Deed of Trust dated March 20, 2008?",
+    "answer": "$19,000.00",
+    "evidence_hint": "Find March 20, 2008 date, extract deposit amount"
+  },
+  {
+    "level": "L2",
+    "question": "Which property has a file number of 22-030620-MD-F-I and what is its auction time?",
+    "answer": "8013 OTTER CREEK ROAD, LAUREL, MD 20724; 9:15 AM",
+    "evidence_hint": "Find file number, extract address and auction time"
+  },
+  {
+    "level": "L2",
+    "question": "What are the original principal balances for the two properties located on OTTER CREEK ROAD?",
+    "answer": "$217,000.00 and $280,000.00",
+    "evidence_hint": "Find both OTTER CREEK ROAD notices, extract balances"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for 11730 MILL BRIDGE ROAD and what is the deposit?",
+    "answer": "BWW Law Group, LLC; $20,000.00",
+    "evidence_hint": "Find address, extract law firm and deposit"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date of the Deed of Trust for the property being auctioned at 9:24 AM?",
+    "answer": "April 3, 2001",
+    "evidence_hint": "Find 9:24 AM auction, extract Deed of Trust date"
+  },
+  {
+    "level": "L2",
+    "question": "Which property has the lowest deposit amount listed on the page, and what is that amount?",
+    "answer": "8013 OTTER CREEK ROAD, SEVERN, MD 21144; $7,000.00",
+    "evidence_hint": "Scan all deposits, find lowest ($7,000.00), extract address"
+  },
+  {
+    "level": "L2",
+    "question": "What is the file number for the property with an original principal balance of $144,855.00?",
+    "answer": "368703-1",
+    "evidence_hint": "Find $144,855.00 balance, extract file number"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for the property with a Deed of Trust dated October 10, 2007?",
+    "answer": "Rosenberg & Associates, LLC",
+    "evidence_hint": "Find October 10, 2007 date, extract law firm"
+  },
+  {
+    "level": "L2",
+    "question": "What is the auction time for the property located in Charles County?",
+    "answer": "2:00 PM",
+    "evidence_hint": "Find Charles County notice, extract auction time"
+  },
+  {
+    "level": "L2",
+    "question": "What are the deposit amounts for the two properties in Calvert County?",
+    "answer": "$14,000.00 and $20,000.00",
+    "evidence_hint": "Find both Calvert County notices, extract deposits"
+  },
+  {
+    "level": "L2",
+    "question": "Which property has a Deed of Trust dated January 26, 2007, and what is its original principal balance?",
+    "answer": "1702 DENNIS COURT; $258,400.00",
+    "evidence_hint": "Find January 26, 2007 date, extract address and balance"
+  },
+  {
+    "level": "L2",
+    "question": "What is the file number for the property being auctioned at 9:20 AM?",
+    "answer": "370853-1",
+    "evidence_hint": "Find 9:20 AM auction, extract file number"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for 909 MALLARD CIRCLE and what is the auction date?",
+    "answer": "BWW Law Group, LLC; JANUARY 28, 2025",
+    "evidence_hint": "Find address, extract law firm and auction date"
+  },
+  {
+    "level": "L2",
+    "question": "What is the original principal balance for the property with a deposit of $16,000.00?",
+    "answer": "$330,000.00",
+    "evidence_hint": "Find $16,000.00 deposit, extract balance"
+  },
+  {
+    "level": "L2",
+    "question": "Which property has a Deed of Trust dated August 26, 2005, and what is its file number?",
+    "answer": "11565 TIMBERBROOK DRIVE; 369414-1",
+    "evidence_hint": "Find August 26, 2005 date, extract address and file number"
+  },
+  {
+    "level": "L2",
+    "question": "What is the auction time for the property with a file number of 23-000038-MD-F-I?",
+    "answer": "11:15 AM",
+    "evidence_hint": "Find file number, extract auction time"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for the property with an original principal balance of $450,000.00?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Find $450,000.00 balance, extract law firm"
+  },
+  {
+    "level": "L2",
+    "question": "What is the deposit amount for the property with a Deed of Trust dated March 21, 2006?",
+    "answer": "$20,000.00",
+    "evidence_hint": "Find March 21, 2006 date, extract deposit"
+  },
+  {
+    "level": "L2",
+    "question": "Which property has a file number of 371502-2 and what is its original principal balance?",
+    "answer": "909 MALLARD CIRCLE; $330,000.00",
+    "evidence_hint": "Find file number, extract address and balance"
+  },
+  {
+    "level": "L2",
+    "question": "What is the auction time for the property with a deposit of $19,000.00?",
+    "answer": "9:20 AM",
+    "evidence_hint": "Find $19,000.00 deposit, extract auction time"
+  },
+  {
+    "level": "L2",
+    "question": "Which law firm is handling the auction for 6400 BRIARWOOD DRIVE and what is the auction time?",
+    "answer": "BWW Law Group, LLC; 1:15 PM",
+    "evidence_hint": "Find address, extract law firm and auction time"
+  },
+  {
+    "level": "L2",
+    "question": "What is the original principal balance for the property with a file number of 353548-1?",
+    "answer": "$200,000.00",
+    "evidence_hint": "Find file number, extract balance"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total original principal balance of the two properties being auctioned in Prince George's County?",
+    "answer": "$518,400.00",
+    "evidence_hint": "Add $258,400.00 and $260,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the deposit amounts between the highest and lowest deposits listed on the page.",
+    "answer": "$29,000.00",
+    "evidence_hint": "Subtract $7,000.00 from $36,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Which law firm is handling the majority of the auctions listed on this page?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Count notices per firm: BWW handles 6, Rosenberg handles 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for all properties being auctioned in Calvert County?",
+    "answer": "$34,000.00",
+    "evidence_hint": "Add $14,000.00 and $20,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the original principal balances of the properties in Anne Arundel County from highest to lowest.",
+    "answer": "$450,000.00, $330,000.00, $280,000.00, $217,000.00",
+    "evidence_hint": "Extract balances for Anne Arundel notices and sort descending"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average deposit amount for the two properties located on OTTER CREEK ROAD?",
+    "answer": "$18,500.00",
+    "evidence_hint": "Average of $7,000.00 and $30,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the highest ratio of deposit to original principal balance?",
+    "answer": "8013 OTTER CREEK ROAD, LAUREL, MD 20724",
+    "evidence_hint": "Calculate deposit/balance ratios; $30,000/$280,000 is approx 10.7%, the highest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total original principal balance of all properties being auctioned by Rosenberg & Associates, LLC?",
+    "answer": "$798,400.00",
+    "evidence_hint": "Add $258,400.00, $260,000.00, and $280,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have an original principal balance greater than $300,000.00?",
+    "answer": "Three",
+    "evidence_hint": "Count balances > $300k: 909 MALLARD CIRCLE, 1814 DIVISION ROAD, 11565 TIMBERBROOK DRIVE"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the original principal balances of the two properties in Calvert County?",
+    "answer": "$55,145.00",
+    "evidence_hint": "Subtract $144,855.00 from $200,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Which auction is scheduled to take place last chronologically on January 28, 2025?",
+    "answer": "11565 TIMBERBROOK DRIVE at 2:00 PM",
+    "evidence_hint": "Compare all auction times, 2:00 PM is the latest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for all properties being auctioned by BWW Law Group, LLC?",
+    "answer": "$112,000.00",
+    "evidence_hint": "Add $16,000, $19,000, $14,000, $36,000, $7,000, and $20,000"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total original principal balance of all properties listed on the page.",
+    "answer": "$2,545,255.00",
+    "evidence_hint": "Sum all 9 original principal balances"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the oldest Deed of Trust date?",
+    "answer": "909 MALLARD CIRCLE",
+    "evidence_hint": "Compare all Deed of Trust dates; April 3, 2001 is the oldest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in auction times between the two properties in Prince George's County?",
+    "answer": "2 minutes",
+    "evidence_hint": "Subtract 11:15 AM from 11:17 AM"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have a deposit amount of exactly $20,000.00?",
+    "answer": "Two",
+    "evidence_hint": "Count deposits of $20,000.00: 6009 OLD SILVER HILL ROAD and 11730 MILL BRIDGE ROAD"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total original principal balance of the properties being auctioned in Anne Arundel County?",
+    "answer": "$1,277,000.00",
+    "evidence_hint": "Add $330,000, $450,000, $217,000, and $280,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the lowest original principal balance?",
+    "answer": "6400 BRIARWOOD DRIVE",
+    "evidence_hint": "Compare all balances; $144,855.00 is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the deposit amounts between the two properties on OTTER CREEK ROAD?",
+    "answer": "$23,000.00",
+    "evidence_hint": "Subtract $7,000.00 from $30,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties are being auctioned before 12:00 PM (noon)?",
+    "answer": "Six",
+    "evidence_hint": "Count auction times before 12:00 PM"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for the properties being auctioned in Prince George's County?",
+    "answer": "$46,000.00",
+    "evidence_hint": "Add $26,000.00 and $20,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Which law firm is handling the auction for the property with the newest Deed of Trust date?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Find newest date (March 20, 2008 for 1814 DIVISION ROAD), extract law firm"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the original principal balances of the two properties in Prince George's County?",
+    "answer": "$1,600.00",
+    "evidence_hint": "Subtract $258,400.00 from $260,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have a deposit amount less than $20,000.00?",
+    "answer": "Four",
+    "evidence_hint": "Count deposits < $20k: $16k, $19k, $14k, $7k"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total original principal balance of the properties being auctioned in Calvert County?",
+    "answer": "$344,855.00",
+    "evidence_hint": "Add $144,855.00 and $200,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the highest original principal balance?",
+    "answer": "1814 DIVISION ROAD",
+    "evidence_hint": "Compare all balances; $450,000.00 is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in auction times between the first and last auctions scheduled for January 28, 2025?",
+    "answer": "4 hours and 45 minutes",
+    "evidence_hint": "Subtract 9:15 AM from 2:00 PM"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties are being auctioned by Rosenberg & Associates, LLC?",
+    "answer": "Three",
+    "evidence_hint": "Count notices with Rosenberg & Associates header"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for the properties being auctioned in Anne Arundel County?",
+    "answer": "$72,000.00",
+    "evidence_hint": "Add $16,000, $19,000, $7,000, and $30,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has a deposit amount that is exactly 10% of its original principal balance?",
+    "answer": "11730 MILL BRIDGE ROAD",
+    "evidence_hint": "Check deposit/balance ratios; $20,000 is 10% of $200,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the original principal balances of the highest and lowest valued properties?",
+    "answer": "$305,145.00",
+    "evidence_hint": "Subtract $144,855.00 from $450,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have a Deed of Trust dated in the year 2006?",
+    "answer": "Three",
+    "evidence_hint": "Count dates in 2006: May 4, April 25, March 21"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total original principal balance of the properties being auctioned after 12:00 PM (noon)?",
+    "answer": "$749,855.00",
+    "evidence_hint": "Add balances for PM auctions: $144,855 + $405,000 + $200,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which law firm is handling the auction for the property with the lowest deposit amount?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Find lowest deposit ($7,000), extract law firm"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the deposit amounts between the properties in Prince George's County?",
+    "answer": "$6,000.00",
+    "evidence_hint": "Subtract $20,000.00 from $26,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have a Deed of Trust dated in the year 2007?",
+    "answer": "Three",
+    "evidence_hint": "Count dates in 2007: Jan 26, Oct 10, Mar 30"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for the properties being auctioned after 12:00 PM (noon)?",
+    "answer": "$70,000.00",
+    "evidence_hint": "Add deposits for PM auctions: $14,000 + $36,000 + $20,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the second highest original principal balance?",
+    "answer": "11565 TIMBERBROOK DRIVE",
+    "evidence_hint": "Sort balances descending; $405,000.00 is second highest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in auction times between the two properties in Calvert County?",
+    "answer": "2 minutes",
+    "evidence_hint": "Subtract 1:15 PM from 1:17 PM"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have an original principal balance between $200,000.00 and $300,000.00?",
+    "answer": "Five",
+    "evidence_hint": "Count balances in range: $258.4k, $260k, $217k, $280k, $200k"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for the properties being auctioned by Rosenberg & Associates, LLC?",
+    "answer": "$76,000.00",
+    "evidence_hint": "Add $26,000, $20,000, and $30,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the second lowest deposit amount?",
+    "answer": "6400 BRIARWOOD DRIVE",
+    "evidence_hint": "Sort deposits ascending; $14,000.00 is second lowest"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the original principal balances of the properties on OTTER CREEK ROAD?",
+    "answer": "$63,000.00",
+    "evidence_hint": "Subtract $217,000.00 from $280,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties are being auctioned in Charles County?",
+    "answer": "One",
+    "evidence_hint": "Count notices with Charles County header"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total original principal balance of the properties being auctioned before 12:00 PM (noon)?",
+    "answer": "$1,795,400.00",
+    "evidence_hint": "Add balances for AM auctions: $258,400 + $330,000 + $450,000 + $260,000 + $217,000 + $280,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which law firm is handling the auction for the property with the highest original principal balance?",
+    "answer": "BWW Law Group, LLC",
+    "evidence_hint": "Find highest balance ($450,000), extract law firm"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the deposit amounts between the properties in Calvert County?",
+    "answer": "$6,000.00",
+    "evidence_hint": "Subtract $14,000.00 from $20,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "How many properties have a deposit amount greater than $25,000.00?",
+    "answer": "Three",
+    "evidence_hint": "Count deposits > $25k: $26k, $36k, $30k"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total deposit amount required for all properties listed on the page?",
+    "answer": "$188,000.00",
+    "evidence_hint": "Sum all 9 deposit amounts"
+  },
+  {
+    "level": "L3",
+    "question": "Which property has the third highest original principal balance?",
+    "answer": "909 MALLARD CIRCLE",
+    "evidence_hint": "Sort balances descending; $330,000.00 is third highest"
+  }
+]

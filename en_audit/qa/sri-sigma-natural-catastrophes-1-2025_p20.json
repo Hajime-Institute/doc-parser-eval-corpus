@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 12?",
+    "answer": "The title of Figure 12 is \"US Construction cost indices\".",
+    "evidence_hint": "Directly quotes the title text above the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 13?",
+    "answer": "The title of Figure 13 is \"US homeowner insurance underwriting result\".",
+    "evidence_hint": "Directly quotes the title text above the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What publication and issue number is this page from?",
+    "answer": "This page is from \"Swiss Re Institute sigma No 1/2025\".",
+    "evidence_hint": "Directly extracts the header information at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What was the decade high combined ratio reached in 2023?",
+    "answer": "The decade high combined ratio reached in 2023 was 110%.",
+    "evidence_hint": "Directly extracts the percentage from the main text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How much in net underwriting losses have homeowner insurers incurred over the last 10 years?",
+    "answer": "Homeowner insurers have incurred underwriting losses of USD 35 billion over the last 10 years.",
+    "evidence_hint": "Directly extracts the currency amount from the main text."
+  },
+  {
+    "level": "L1",
+    "question": "In how many years out of the last 10 did homeowner insurers experience an underwriting profit?",
+    "answer": "They experienced underwriting profit in just three of those years.",
+    "evidence_hint": "Directly extracts the number of profitable years from the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What are the sources listed for Figure 13?",
+    "answer": "The sources for Figure 13 are AM Best and Swiss Re Institute.",
+    "evidence_hint": "Directly extracts the source line below Figure 13."
+  },
+  {
+    "level": "L1",
+    "question": "What are the sources listed for Figure 12?",
+    "answer": "The sources for Figure 12 are Bureau of Labor Statistics, Census Bureau, S&P Capital IQ, and Swiss Re Institute.",
+    "evidence_hint": "Directly extracts the source line below Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis range for Figure 12?",
+    "answer": "The y-axis range for Figure 12 is from 100 to 150.",
+    "evidence_hint": "Directly reads the minimum and maximum labels on the y-axis of Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis range for Figure 13?",
+    "answer": "The y-axis range for Figure 13 is from -15% to 10%.",
+    "evidence_hint": "Directly reads the minimum and maximum labels on the y-axis of Figure 13."
+  },
+  {
+    "level": "L1",
+    "question": "What does the dark green area in the legend of Figure 13 represent?",
+    "answer": "The dark green area represents \"Underwriting profit\".",
+    "evidence_hint": "Directly reads the legend label for the dark green square in Figure 13."
+  },
+  {
+    "level": "L1",
+    "question": "What does the light green area in the legend of Figure 13 represent?",
+    "answer": "The light green area represents \"Underwriting loss\".",
+    "evidence_hint": "Directly reads the legend label for the light green square in Figure 13."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document referenced in footnote 41?",
+    "answer": "The title is \"12th national risk assessment: property prices in peril\".",
+    "evidence_hint": "Directly extracts the title from footnote 41 at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who published the report mentioned in footnote 41?",
+    "answer": "The report was published by First Street.",
+    "evidence_hint": "Directly extracts the publisher name from footnote 41."
+  },
+  {
+    "level": "L1",
+    "question": "What date is given for the report in footnote 41?",
+    "answer": "The date given is February 2025.",
+    "evidence_hint": "Directly extracts the date from footnote 41."
+  },
+  {
+    "level": "L1",
+    "question": "According to the left margin text, what have premiums only recently come back on par with?",
+    "answer": "Premiums have only recently come back on par with housing replacement costs.",
+    "evidence_hint": "Directly quotes the text block in the lower left margin."
+  },
+  {
+    "level": "L1",
+    "question": "What does a combined ratio of more than 100% indicate according to the text?",
+    "answer": "It indicates that insurers paid out more in claims and expenses than they collected in premiums.",
+    "evidence_hint": "Directly extracts the definition provided in the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis range for Figure 12?",
+    "answer": "The x-axis range for Figure 12 is from 2020 to 2025.",
+    "evidence_hint": "Directly reads the minimum and maximum year labels on the x-axis of Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis range for Figure 13?",
+    "answer": "The x-axis range for Figure 13 is from 2014 to 2024.",
+    "evidence_hint": "Directly reads the minimum and maximum year labels on the x-axis of Figure 13."
+  },
+  {
+    "level": "L1",
+    "question": "What adversely impacted underwriting results in property insurance?",
+    "answer": "The surge in construction and rebuilding costs adversely impacted underwriting results.",
+    "evidence_hint": "Directly quotes the first sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Which index in Figure 12 is represented by the dark teal line?",
+    "answer": "The dark teal line represents the \"CPI\" (Consumer Price Index).",
+    "evidence_hint": "Cross-references the line color in the chart with the corresponding legend entry."
+  },
+  {
+    "level": "L2",
+    "question": "Which index in Figure 12 is represented by the light green line?",
+    "answer": "The light green line represents \"PPI, Materials & Components for Construction\".",
+    "evidence_hint": "Cross-references the line color in the chart with the corresponding legend entry."
+  },
+  {
+    "level": "L2",
+    "question": "Which index in Figure 12 is represented by the blue line?",
+    "answer": "The blue line represents \"PPI, Final Demand, Construction\".",
+    "evidence_hint": "Cross-references the line color in the chart with the corresponding legend entry."
+  },
+  {
+    "level": "L2",
+    "question": "Which index in Figure 12 is represented by the light blue line?",
+    "answer": "The light blue line represents \"One-Family Houses under Construction, Census\".",
+    "evidence_hint": "Cross-references the line color in the chart with the corresponding legend entry."
+  },
+  {
+    "level": "L2",
+    "question": "According to the color coding in Figure 13, in which specific years did insurers experience an underwriting profit?",
+    "answer": "Insurers experienced an underwriting profit in 2014, 2015, 2016, and briefly in 2019.",
+    "evidence_hint": "Cross-references the 'Underwriting profit' legend color (dark green) with the years on the x-axis where the area is above 0%."
+  },
+  {
+    "level": "L2",
+    "question": "According to the color coding in Figure 13, in which specific years did insurers experience an underwriting loss?",
+    "answer": "Insurers experienced an underwriting loss in 2017, 2018, 2020, 2021, 2022, 2023, and 2024.",
+    "evidence_hint": "Cross-references the 'Underwriting loss' legend color (light green) with the years on the x-axis where the area is below 0%."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the underwriting results from 2020 to 2024, and what color represents this period in Figure 13?",
+    "answer": "The text describes this period as having a combined ratio of more than 100% (indicating losses), which is represented by the light green color in Figure 13.",
+    "evidence_hint": "Connects the text description of the 2020-2024 period to the visual representation (light green for loss) in Figure 13."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions a decade high combined ratio in 2023; what visual feature does Figure 13 show for that same year?",
+    "answer": "Figure 13 shows the deepest downward spike in the light green area (underwriting loss) occurring in 2023.",
+    "evidence_hint": "Connects the text's mention of a peak combined ratio in 2023 to the corresponding lowest point on the Figure 13 chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which two organizations are listed as sources for both Figure 12 and Figure 13?",
+    "answer": "Swiss Re Institute is the only organization listed as a source for both figures.",
+    "evidence_hint": "Compares the source lists of Figure 12 and Figure 13 to find the common entity."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 13, what is the increment between the labeled y-axis grid lines?",
+    "answer": "The increment between the labeled y-axis grid lines is 5%.",
+    "evidence_hint": "Calculates the difference between consecutive y-axis labels (-15%, -10%, -5%, 0%, 5%, 10%) in Figure 13."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 12, what is the increment between the labeled y-axis grid lines?",
+    "answer": "The increment between the labeled y-axis grid lines is 10.",
+    "evidence_hint": "Calculates the difference between consecutive y-axis labels (100, 110, 120, etc.) in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the legend in Figure 13, what visual change occurs when the graph crosses the 0% line?",
+    "answer": "The color of the filled area changes between dark green (profit above 0%) and light green (loss below 0%).",
+    "evidence_hint": "Combines the legend definitions with the visual structure of the chart around the 0% baseline."
+  },
+  {
+    "level": "L2",
+    "question": "What specific metric is plotted on the y-axis of Figure 13?",
+    "answer": "The y-axis plots the underwriting result as a percentage.",
+    "evidence_hint": "Combines the chart title 'underwriting result' with the percentage symbols on the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What specific metric is plotted on the y-axis of Figure 12?",
+    "answer": "The y-axis plots construction cost indices, starting from a baseline of 100.",
+    "evidence_hint": "Combines the chart title 'cost indices' with the numerical scale on the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "The text states insurers paid out more than they collected in premiums; which figure is cited right after this statement?",
+    "answer": "Figure 13 is cited right after this statement.",
+    "evidence_hint": "Locates the specific sentence in the text and identifies the parenthetical reference '(see Figure 13)'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the extended OCR text block for Figure 12, what is the full name of the CPI index?",
+    "answer": "The full name is \"Consumer Price Index, All Urban Consumers, U.S. City Average, All Items, Index\".",
+    "evidence_hint": "Retrieves the full descriptive text from the OCR data corresponding to the CPI legend."
+  },
+  {
+    "level": "L2",
+    "question": "According to the extended OCR text block for Figure 12, what is the full name of the PPI Final Demand index?",
+    "answer": "The full name is \"Producer Price Index, FD-ID, Final Demand, Construction, Index\".",
+    "evidence_hint": "Retrieves the full descriptive text from the OCR data corresponding to the PPI Final Demand legend."
+  },
+  {
+    "level": "L2",
+    "question": "According to the extended OCR text block, which index uses a \"Fisher (Deflator)\"?",
+    "answer": "The \"One-Family Houses\" index uses a Fisher (Deflator).",
+    "evidence_hint": "Matches the term 'Fisher (Deflator)' from the OCR text to the corresponding One-Family Houses index."
+  },
+  {
+    "level": "L2",
+    "question": "How many total years are plotted on the x-axis of Figure 13?",
+    "answer": "There are 11 years plotted on the x-axis (2014 through 2024).",
+    "evidence_hint": "Counts the inclusive number of years listed on the x-axis of Figure 13."
+  },
+  {
+    "level": "L2",
+    "question": "How many total years are plotted on the x-axis of Figure 12?",
+    "answer": "There are 6 years plotted on the x-axis (2020 through 2025).",
+    "evidence_hint": "Counts the inclusive number of years listed on the x-axis of Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure illustrates the \"increased claims costs\" mentioned in the left margin?",
+    "answer": "Figure 12 illustrates the increased claims costs by showing rising construction cost indices.",
+    "evidence_hint": "Connects the thematic concept of 'costs' in the margin text to the 'cost indices' chart (Figure 12)."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure illustrates the \"many years of underwriting losses\" mentioned in the left margin?",
+    "answer": "Figure 13 illustrates the underwriting losses over time.",
+    "evidence_hint": "Connects the thematic concept of 'underwriting losses' in the margin text to the 'underwriting result' chart (Figure 13)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of all indices in Figure 12 at the start of the year 2020?",
+    "answer": "All indices start at a baseline value of 100 in the year 2020.",
+    "evidence_hint": "Observes the convergence point of all four lines on the y-axis at the beginning of the x-axis timeline."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 13, does the underwriting result end on a profit or a loss in 2024?",
+    "answer": "It ends on a loss in 2024, as indicated by the light green area below 0%.",
+    "evidence_hint": "Looks at the final data point on the right side of Figure 13 and checks its color/position relative to the 0% line."
+  },
+  {
+    "level": "L2",
+    "question": "Which line in Figure 12 corresponds to the \"Census Bureau\" source?",
+    "answer": "The light blue line corresponds to the Census Bureau, as it represents \"One-Family Houses under Construction, Census\".",
+    "evidence_hint": "Matches the source name 'Census Bureau' to the specific legend entry containing 'Census'."
+  },
+  {
+    "level": "L2",
+    "question": "Which lines in Figure 12 correspond to the \"Bureau of Labor Statistics\" source?",
+    "answer": "The dark teal (CPI), light green (PPI Materials), and blue (PPI Final Demand) lines correspond to the BLS.",
+    "evidence_hint": "Connects the BLS source to the standard economic indices (CPI and PPI) shown in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what causes the lag in homeowners' premiums catching up to inflation gains?",
+    "answer": "The lag is due to reporting and regulatory processes.",
+    "evidence_hint": "Locates the explanation for the lag in the second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What do the \"ongoing underwriting losses\" suggest about premiums, according to the text?",
+    "answer": "They suggest that premiums are still not commensurate with the risk.",
+    "evidence_hint": "Locates the conclusion drawn from ongoing losses in the final sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "The text states insurers experienced \"underwriting profit in just three of those years\"; what timeframe does \"those years\" refer to?",
+    "answer": "It refers to \"the last 10 years\".",
+    "evidence_hint": "Resolves the pronoun 'those' by looking at the immediately preceding sentence in the text."
+  },
+  {
+    "level": "L2",
+    "question": "Which footnote is cited at the end of the sentence discussing the decade high combined ratio of 110%?",
+    "answer": "Footnote 41 is cited at the end of that sentence.",
+    "evidence_hint": "Locates the superscript '41' in the text following the discussion of the combined ratio."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index shows the highest overall growth by 2025?",
+    "answer": "The \"PPI, Materials & Components for Construction\" (light green line) shows the highest overall growth.",
+    "evidence_hint": "Visually compares the final y-axis positions of all four lines in 2025 to find the highest one."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index shows the lowest overall growth by 2025?",
+    "answer": "The \"CPI\" (dark teal line) shows the lowest overall growth.",
+    "evidence_hint": "Visually compares the final y-axis positions of all four lines in 2025 to find the lowest one."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the four indices in Figure 12 from highest to lowest value at the end of the charted period (2025).",
+    "answer": "1. PPI, Materials & Components; 2. One-Family Houses; 3. PPI, Final Demand; 4. CPI.",
+    "evidence_hint": "Requires visual sorting of the four lines at their rightmost points on the chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, during which year does the \"PPI, Materials & Components for Construction\" experience its sharpest upward slope?",
+    "answer": "It experiences its sharpest upward slope during 2021.",
+    "evidence_hint": "Analyzes the steepness of the light green line across the timeline, identifying the steepest segment."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, do any of the indices drop below their initial 2020 baseline of 100?",
+    "answer": "No, all indices remain above the 100 baseline throughout the entire period.",
+    "evidence_hint": "Scans the entire chart area to confirm no line ever dips below the y=100 axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the approximate peak underwriting profit percentage, and in what year did it occur?",
+    "answer": "The peak underwriting profit is approximately 8%, occurring in 2014.",
+    "evidence_hint": "Locates the highest point of the dark green area and estimates its y-axis value and corresponding x-axis year."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the approximate peak underwriting loss percentage, and in what year did it occur?",
+    "answer": "The peak underwriting loss is approximately -10% to -11%, occurring in 2023.",
+    "evidence_hint": "Locates the lowest point of the light green area and estimates its y-axis value and corresponding x-axis year."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing 2017 and 2018 in Figure 13, which year had a worse underwriting loss?",
+    "answer": "2017 had a worse underwriting loss than 2018.",
+    "evidence_hint": "Compares the depth of the light green area between the two specific years."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing 2021 and 2022 in Figure 13, which year had a worse underwriting loss?",
+    "answer": "2021 had a worse underwriting loss than 2022.",
+    "evidence_hint": "Compares the depth of the light green area between the two specific years."
+  },
+  {
+    "level": "L3",
+    "question": "How many consecutive years of underwriting loss are shown at the end of the period in Figure 13?",
+    "answer": "There are 5 consecutive years of underwriting loss (2020 to 2024).",
+    "evidence_hint": "Counts the continuous block of years where the graph remains below the 0% line at the right side of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many consecutive years of underwriting profit are shown at the beginning of the period in Figure 13?",
+    "answer": "There are 3 consecutive years of underwriting profit (2014 to 2016).",
+    "evidence_hint": "Counts the continuous block of years where the graph remains above the 0% line at the left side of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, the underwriting loss in 2023 corresponds to what combined ratio mentioned in the text?",
+    "answer": "It corresponds to a combined ratio of 110%.",
+    "evidence_hint": "Synthesizes the visual peak loss in 2023 with the text's statement about the 110% combined ratio in the same year."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and Figure 13, if the combined ratio in 2023 was 110%, what is the mathematical relationship to the underwriting loss percentage shown for that year?",
+    "answer": "A combined ratio of 110% corresponds to an underwriting loss of 10%, as the graph dips to approximately the -10% line in 2023.",
+    "evidence_hint": "Calculates the difference between the 110% combined ratio and the 100% breakeven point, matching it to the -10% visual value."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, around what year does the \"One-Family Houses under Construction\" index cross above the \"PPI, Final Demand, Construction\" index?",
+    "answer": "It crosses above the PPI Final Demand index around mid-to-late 2021.",
+    "evidence_hint": "Visually locates the intersection point of the light blue and blue lines and estimates the corresponding x-axis date."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which two indices track most closely together between 2020 and mid-2021?",
+    "answer": "The \"CPI\" and \"PPI, Final Demand, Construction\" indices track most closely together during that period.",
+    "evidence_hint": "Observes the proximity and parallel movement of the dark teal and blue lines early in the timeline."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, is the total area of underwriting loss visually larger or smaller than the total area of underwriting profit over the 11-year period?",
+    "answer": "The total area of underwriting loss (light green) is visually much larger than the area of profit (dark green).",
+    "evidence_hint": "Performs a visual aggregation and comparison of the total geometric areas above and below the 0% line."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary driver for the deep underwriting losses shown in Figure 13 from 2020 to 2024?",
+    "answer": "The primary driver is the surge in construction and rebuilding costs.",
+    "evidence_hint": "Synthesizes the cause-and-effect relationship stated in the text with the specific loss period shown in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, does the CPI line ever exceed 130?",
+    "answer": "No, the CPI line remains below 130 throughout the entire period.",
+    "evidence_hint": "Traces the maximum height of the dark teal line and compares it to the 130 y-axis grid line."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, does the \"PPI, Materials & Components for Construction\" line ever exceed 140?",
+    "answer": "Yes, it exceeds 140 starting around 2022.",
+    "evidence_hint": "Traces the height of the light green line and confirms it crosses above the 140 y-axis grid line."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, how many times does the underwriting result cross the 0% breakeven line?",
+    "answer": "It crosses the 0% line three times (between 2016-2017, 2018-2019, and 2019-2020).",
+    "evidence_hint": "Scans the chart horizontally along the 0% axis and counts the number of intersection points."
+  },
+  {
+    "level": "L3",
+    "question": "Between 2019 and 2020 in Figure 13, what is the approximate percentage point drop in the underwriting result?",
+    "answer": "It drops from a small profit (around 2%) to a loss (around -6%), a drop of approximately 8 percentage points.",
+    "evidence_hint": "Estimates the y-values for 2019 and 2020 and calculates the difference between them."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index exhibits the most volatility (sharp peaks and dips) after 2021?",
+    "answer": "The \"PPI, Materials & Components for Construction\" exhibits the most volatility.",
+    "evidence_hint": "Analyzes the smoothness vs. jaggedness of the lines, noting the frequent fluctuations in the light green line."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, why are premiums still not commensurate with risk despite recent increases?",
+    "answer": "Because the increases represent a delayed \"catch-up effect\" to past inflation, and ongoing losses indicate the rates haven't fully aligned with current risks.",
+    "evidence_hint": "Synthesizes the concepts of the 'catch-up effect', 'lag', and 'ongoing losses' from the second paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If insurers experienced underwriting profit in just three of the last 10 years, how many years did they experience a loss or break-even?",
+    "answer": "They experienced a loss or break-even in 7 years.",
+    "evidence_hint": "Performs a simple subtraction: 10 total years minus 3 profit years equals 7 loss years."
+  },
+  {
+    "level": "L3",
+    "question": "Does Figure 13 contradict the text's claim that insurers experienced underwriting profit in just three of the last 10 years?",
+    "answer": "No, Figure 13 shows exactly three years of profit (2014, 2015, 2016) within the 10-year span prior to 2024.",
+    "evidence_hint": "Verifies the text's numerical claim by counting the profit peaks in the accompanying chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, approximately what value does the CPI reach by 2025?",
+    "answer": "The CPI reaches approximately 120 to 125 by 2025.",
+    "evidence_hint": "Visually estimates the y-axis coordinate of the dark teal line at the far right edge of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, approximately what value does the \"PPI, Materials & Components for Construction\" reach at its peak?",
+    "answer": "It reaches a peak of approximately 142 to 145.",
+    "evidence_hint": "Visually estimates the y-axis coordinate of the highest point on the light green line."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the trend of the underwriting loss from 2023 to 2024?",
+    "answer": "The underwriting loss decreases (improves), moving from around -10% up toward -5%.",
+    "evidence_hint": "Analyzes the slope of the line segment between 2023 and 2024, noting the upward direction."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the trend of the underwriting profit from 2014 to 2016?",
+    "answer": "The underwriting profit steadily declines over those three years, moving closer to 0%.",
+    "evidence_hint": "Analyzes the slope of the line segment between 2014 and 2016, noting the downward direction."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what must happen to sustain the insurance business?",
+    "answer": "Further alignment of premiums with the actual risk is necessary.",
+    "evidence_hint": "Extracts the concluding recommendation from the final sentence of the text."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index is the second highest by the year 2025?",
+    "answer": "The \"One-Family Houses under Construction, Census\" index is the second highest.",
+    "evidence_hint": "Visually ranks the lines at the 2025 mark and identifies the second one from the top."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index is the third highest by the year 2025?",
+    "answer": "The \"PPI, Final Demand, Construction\" index is the third highest.",
+    "evidence_hint": "Visually ranks the lines at the 2025 mark and identifies the third one from the top."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, is the underwriting loss in 2020 greater or less than the underwriting loss in 2017?",
+    "answer": "The underwriting loss in 2020 is slightly less severe than the loss in 2017.",
+    "evidence_hint": "Compares the depth of the light green area at 2020 versus 2017 to see which is closer to 0%."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, is the underwriting loss in 2024 greater or less than the underwriting loss in 2022?",
+    "answer": "The underwriting loss in 2024 is greater (worse) than the loss in 2022.",
+    "evidence_hint": "Compares the depth of the light green area at 2024 versus 2022 to see which is further below 0%."
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence in Figure 12 supports the text's claim of a \"surge in construction and rebuilding costs\"?",
+    "answer": "The steep upward trajectory of all four indices, particularly the PPI Materials index climbing over 40% from its baseline.",
+    "evidence_hint": "Synthesizes the text's claim with the overall upward trend and specific steep slopes shown in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "How does the shape of the \"PPI, Final Demand, Construction\" curve compare to the \"CPI\" curve in Figure 12?",
+    "answer": "The PPI Final Demand curve rises faster and higher than the CPI curve, creating a widening gap between them after 2021.",
+    "evidence_hint": "Compares the trajectories of the blue and dark teal lines, noting their divergence over time."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the approximate underwriting result in 2019?",
+    "answer": "The result is a small profit of approximately 1% to 2%.",
+    "evidence_hint": "Estimates the y-axis value of the small dark green peak occurring at the 2019 mark."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the approximate underwriting result in 2016?",
+    "answer": "The result is a small profit of approximately 1% to 2%.",
+    "evidence_hint": "Estimates the y-axis value of the dark green area just before it crosses the 0% line after 2016."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between the \"catch-up effect\" and the underwriting results in 2024 shown in Figure 13?",
+    "answer": "Despite the catch-up effect in premiums, Figure 13 shows insurers still suffered an underwriting loss in 2024, indicating premiums haven't fully caught up to risks.",
+    "evidence_hint": "Synthesizes the text's explanation of the premium catch-up with the visual fact that 2024 still shows a loss."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, do any of the indices show a significant downward trend lasting more than a year?",
+    "answer": "No, while there are minor dips (especially in PPI Materials), the overall trend for all indices is consistently upward or flat.",
+    "evidence_hint": "Analyzes the macro-trend of all lines to confirm the absence of any prolonged negative slopes."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, which period shows a faster decline in underwriting results: 2016 to 2017 or 2019 to 2020?",
+    "answer": "The decline from 2019 to 2020 is faster (steeper) than the decline from 2016 to 2017.",
+    "evidence_hint": "Compares the steepness of the downward slopes between the two specified pairs of years."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what two factors cause the lag in homeowners' premiums catching up to inflation?",
+    "answer": "The lag is caused by reporting processes and regulatory processes.",
+    "evidence_hint": "Extracts and lists the two specific causes mentioned in the text for the premium lag."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, what is the approximate difference between the highest and lowest index values in 2024?",
+    "answer": "The highest is around 140 and the lowest is around 120, making a difference of approximately 20 points.",
+    "evidence_hint": "Reads the y-values for the top and bottom lines at the 2024 mark and calculates the difference."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, what is the approximate percentage point difference between the peak profit year and the peak loss year?",
+    "answer": "The peak profit is around 8% and peak loss is around -10%, making a difference of approximately 18 percentage points.",
+    "evidence_hint": "Calculates the absolute difference between the highest positive peak and the lowest negative trough."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what does a combined ratio of 110% mean in terms of cash flow for insurers?",
+    "answer": "It means insurers experienced negative cash flow from underwriting, paying out 10% more in claims and expenses than they collected in premiums.",
+    "evidence_hint": "Translates the technical definition of a 110% combined ratio into practical cash flow terms based on the text."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index appears to plateau and remain relatively flat from 2023 to 2025?",
+    "answer": "The \"PPI, Materials & Components for Construction\" index appears to plateau during this period.",
+    "evidence_hint": "Observes the horizontal trajectory of the light green line in the final two years of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, how many years show an underwriting loss worse than -5%?",
+    "answer": "Four years show a loss worse than -5% (2017, 2021, 2023, and 2024).",
+    "evidence_hint": "Counts the number of years where the light green area dips below the -5% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 13, how many years show an underwriting profit better than 5%?",
+    "answer": "Only two years show a profit better than 5% (2014 and 2015).",
+    "evidence_hint": "Counts the number of years where the dark green area rises above the 5% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and Figure 13, did the \"catch-up effect\" in premiums result in an underwriting profit in 2024?",
+    "answer": "No, despite the catch-up effect, Figure 13 shows 2024 still ended in an underwriting loss.",
+    "evidence_hint": "Synthesizes the text's mention of premium increases with the visual evidence of continued loss in 2024."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which index shows the most steady, linear growth without sharp spikes?",
+    "answer": "The \"CPI\" index shows the most steady, linear growth.",
+    "evidence_hint": "Analyzes the smoothness of the four curves, identifying the dark teal line as the least volatile."
+  }
+]

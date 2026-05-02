@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the reference number for PyCrypto in Table I?",
+    "answer": "[42]",
+    "evidence_hint": "Table I lists PyCrypto with the reference number [42]."
+  },
+  {
+    "level": "L1",
+    "question": "How many downloads does cryptography.io have according to Table I?",
+    "answer": "10 481 277",
+    "evidence_hint": "Table I shows the Downloads column for cryptography.io as 10 481 277."
+  },
+  {
+    "level": "L1",
+    "question": "What does an empty circle represent in Table I?",
+    "answer": "does not apply",
+    "evidence_hint": "The legend below Table I states 'O = does not apply'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the app participants were told they were developing code for?",
+    "answer": "CitizenMeasure",
+    "evidence_hint": "The text states: 'We asked participants to imagine they were developing code for an app called CitizenMeasure'."
+  },
+  {
+    "level": "L1",
+    "question": "What version of Python was used in the experimental infrastructure?",
+    "answer": "Python 2.7.11",
+    "evidence_hint": "The text under Experimental infrastructure states: 'We configured Notebook (version 4.2.1) with Python 2.7.11'."
+  },
+  {
+    "level": "L1",
+    "question": "How many Python projects were extracted from the GitHub Archive database?",
+    "answer": "749 609",
+    "evidence_hint": "The text states: 'We extracted all Python projects from the GitHub Archive database [60] between April 2008 and February 2016, giving us 749 609 projects in total.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the reference number for the GitHub Archive database?",
+    "answer": "[60]",
+    "evidence_hint": "The text refers to 'the GitHub Archive database [60]'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the date range for the GitHub Archive database extraction?",
+    "answer": "April 2008 and February 2016",
+    "evidence_hint": "The text states the extraction was 'between April 2008 and February 2016'."
+  },
+  {
+    "level": "L1",
+    "question": "How many randomly chosen Python committers had their email addresses extracted?",
+    "answer": "50 000",
+    "evidence_hint": "The text states: 'we extracted email addresses of 50 000 randomly chosen Python committers.'"
+  },
+  {
+    "level": "L1",
+    "question": "What version of Jupyter Notebook was configured for the study?",
+    "answer": "version 4.2.1",
+    "evidence_hint": "The text states: 'We configured Notebook (version 4.2.1)'."
+  },
+  {
+    "level": "L1",
+    "question": "What cloud service was used to run the Notebook instances?",
+    "answer": "Amazon Web Service (AWS)",
+    "evidence_hint": "The text states participants were assigned to a Notebook running on a 'separate Amazon Web Service (AWS) instance'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the reference number for Jupyter Notebook?",
+    "answer": "[61]",
+    "evidence_hint": "The text refers to 'Jupyter Notebook [61]'."
+  },
+  {
+    "level": "L1",
+    "question": "What button did participants use to move on to the next task?",
+    "answer": "\"Solved, next task\"",
+    "evidence_hint": "The text states participants were given buttons to 'Run and test' their code, and to move on using 'Solved, next task'."
+  },
+  {
+    "level": "L1",
+    "question": "What month and year were the download counts taken from the PyPI ranking website?",
+    "answer": "May 2016",
+    "evidence_hint": "The footnote for Table I states: 'Download counts as of May 2016 were taken from the PyPI ranking website'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the dagger symbol (†) indicate in Table I?",
+    "answer": "No download statistics available.",
+    "evidence_hint": "The footnote for Table I states: '† No download statistics available.'"
+  },
+  {
+    "level": "L1",
+    "question": "How many downloads does PyNaCl have?",
+    "answer": "46 013",
+    "evidence_hint": "Table I lists the downloads for PyNaCl as 46 013."
+  },
+  {
+    "level": "L1",
+    "question": "What is the reference number for pyOpenSSL?",
+    "answer": "[46]",
+    "evidence_hint": "Table I lists pyOpenSSL with the reference number [46]."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "157",
+    "evidence_hint": "The page number 157 is printed at the bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What issues did the CitizenMeasure app claim to measure?",
+    "answer": "water pollution, deforestation, child labor, and human trafficking",
+    "evidence_hint": "The text states the app would make measurements about 'such issues as water pollution, deforestation, child labor, and human trafficking.'"
+  },
+  {
+    "level": "L1",
+    "question": "How many repositories were randomly sampled and cloned?",
+    "answer": "100 000",
+    "evidence_hint": "The text states: 'We randomly sampled 100 000 of these repositories and cloned them.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which library in Table I has reference [48] and how many downloads does it have?",
+    "answer": "bcrypt, with 536 851 downloads.",
+    "evidence_hint": "Table I shows reference [48] corresponds to bcrypt, and its Downloads column shows 536 851."
+  },
+  {
+    "level": "L2",
+    "question": "Does Keyczar support Sym Key generation and Asym Encryption?",
+    "answer": "Yes, it supports both.",
+    "evidence_hint": "In Table I, Keyczar has solid circles for both Sym Key generation and Asym Encryption."
+  },
+  {
+    "level": "L2",
+    "question": "Which two libraries in Table I have no download statistics available?",
+    "answer": "pyDes and tls.",
+    "evidence_hint": "Table I shows '? †' in the Downloads column for pyDes and tls."
+  },
+  {
+    "level": "L2",
+    "question": "In Table I, does PyCrypto have usability claims?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows an empty circle in the 'Usability claims' column for PyCrypto."
+  },
+  {
+    "level": "L2",
+    "question": "What are the reference numbers for the two libraries that have over 10 million downloads?",
+    "answer": "[42] for PyCrypto and [8] for cryptography.io, as well as [46] for pyOpenSSL.",
+    "evidence_hint": "Table I shows PyCrypto (25 149 446), cryptography.io (10 481 277), and pyOpenSSL (10 188 101) have over 10 million downloads. Their references are [42], [8], and [46]."
+  },
+  {
+    "level": "L2",
+    "question": "Does simple-crypt support asymmetric cryptography according to the text and Table I?",
+    "answer": "No, it does not.",
+    "evidence_hint": "The text states 'simple-crypt as it does not support asymmetric cryptography', and Table I shows empty circles for simple-crypt under Asym Key generation and Asym Encryption."
+  },
+  {
+    "level": "L2",
+    "question": "Which library was deprecated as of January 2016 and what is its reference number?",
+    "answer": "pycryptopp, with reference number [50].",
+    "evidence_hint": "The text mentions 'pycryptopp as it was deprecated as of January 2016', and Table I lists pycryptopp with reference [50]."
+  },
+  {
+    "level": "L2",
+    "question": "What is the download count for the library with reference [54]?",
+    "answer": "29 670",
+    "evidence_hint": "Table I shows reference [54] is ed25519, which has 29 670 downloads."
+  },
+  {
+    "level": "L2",
+    "question": "Does M2Crypto support KDF and Digital sig.?",
+    "answer": "It supports Digital sig. but does not support KDF.",
+    "evidence_hint": "In Table I, M2Crypto has an empty circle for KDF and a solid circle for Digital sig."
+  },
+  {
+    "level": "L2",
+    "question": "Which library is listed first in the bottom section of Table I and what is its download count?",
+    "answer": "pyOpenSSL, with 10 188 101 downloads.",
+    "evidence_hint": "The first row below the horizontal line in Table I is pyOpenSSL, showing 10 188 101 downloads."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table I, does PyNaCl support X.509?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows an empty circle for PyNaCl in the X.509 column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the reference numbers for the libraries that support X.509?",
+    "answer": "[8], [43], and [46].",
+    "evidence_hint": "Table I shows solid circles in the X.509 column for cryptography.io [8], M2Crypto [43], and pyOpenSSL [46]."
+  },
+  {
+    "level": "L2",
+    "question": "How many downloads does the library with reference [53] have, and does it support Sym Encryption?",
+    "answer": "It has 49 275 downloads and does not support Sym Encryption.",
+    "evidence_hint": "Table I shows reference [53] is pysodium, which has 49 275 downloads and an empty circle for Sym Encryption."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with the lowest recorded non-zero downloads in Table I support Asym Key generation?",
+    "answer": "No, it does not.",
+    "evidence_hint": "The lowest non-zero downloads is 2 489 for PyMe. Table I shows an empty circle for PyMe under Asym Key generation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reference number for the library that has 140 446 downloads?",
+    "answer": "[51]",
+    "evidence_hint": "Table I shows scrypt has 140 446 downloads, and its reference number is [51]."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with reference [47] support Usability claims?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows reference [47] is tlslite, which has an empty circle in the Usability claims column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the reference numbers for the libraries mentioned in the text as having limited support for encryption or being deprecated?",
+    "answer": "[49] for gnupg and [50] for pycryptopp.",
+    "evidence_hint": "The text mentions 'gnupg for its limited support for encryption' and 'pycryptopp as it was deprecated'. Table I lists gnupg as [49] and pycryptopp as [50]."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with 112 254 downloads support Sym Key generation?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows simple-crypt has 112 254 downloads and an empty circle for Sym Key generation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the download count for bcrypt, and does it support Sym Encryption?",
+    "answer": "536 851 downloads, and it does not support Sym Encryption.",
+    "evidence_hint": "Table I shows bcrypt has 536 851 downloads and an empty circle for Sym Encryption."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with reference [55] support Digital sig.?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows reference [55] is pyaes, which has an empty circle in the Digital sig. column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reference number for PyCryptodome, and does it support Asym Key generation?",
+    "answer": "[56], and yes, it supports Asym Key generation.",
+    "evidence_hint": "Table I lists PyCryptodome with reference [56] and a solid circle for Asym Key generation."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with 189 851 downloads support Sym Encryption?",
+    "answer": "Yes, it does.",
+    "evidence_hint": "Table I shows gnupg has 189 851 downloads and a solid circle for Sym Encryption."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reference number for the library that has 641 488 downloads, and does it support X.509?",
+    "answer": "[47], and no, it does not support X.509.",
+    "evidence_hint": "Table I shows tlslite has 641 488 downloads, reference [47], and an empty circle for X.509."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with reference [44] support Usability claims?",
+    "answer": "Yes, it does.",
+    "evidence_hint": "Table I shows reference [44] is Keyczar, which has a solid circle in the Usability claims column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the download count for the library that is listed immediately after PyNaCl in Table I?",
+    "answer": "10 188 101",
+    "evidence_hint": "The library listed immediately after PyNaCl is pyOpenSSL, which has 10 188 101 downloads."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with reference [58] support KDF?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows reference [58] is pyDes, which has an empty circle in the KDF column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reference number for the library that has 19 091 downloads?",
+    "answer": "[55]",
+    "evidence_hint": "Table I shows pyaes has 19 091 downloads, and its reference number is [55]."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with reference [59] support Sym Key generation?",
+    "answer": "No, it does not.",
+    "evidence_hint": "Table I shows reference [59] is tls, which has an empty circle in the Sym Key generation column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the download count for the library that has reference [49]?",
+    "answer": "189 851",
+    "evidence_hint": "Table I shows reference [49] is gnupg, which has 189 851 downloads."
+  },
+  {
+    "level": "L2",
+    "question": "Does the library with reference [45] support Digital sig.?",
+    "answer": "Yes, it does.",
+    "evidence_hint": "Table I shows reference [45] is PyNaCl, which has a solid circle in the Digital sig. column."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in the top section of Table I support Usability claims?",
+    "answer": "Three libraries.",
+    "evidence_hint": "In the top section of Table I, cryptography.io, Keyczar, and PyNaCl have solid circles for Usability claims."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in the top section of Table I has the highest number of downloads?",
+    "answer": "PyCrypto",
+    "evidence_hint": "In the top section of Table I, PyCrypto has 25 149 446 downloads, which is higher than the others."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in the top section of Table I has the lowest number of downloads?",
+    "answer": "PyNaCl",
+    "evidence_hint": "In the top section of Table I, PyNaCl has 46 013 downloads, which is the lowest among the five."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support X.509?",
+    "answer": "Three libraries.",
+    "evidence_hint": "Table I shows solid circles for X.509 only for cryptography.io, M2Crypto, and pyOpenSSL."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Usability claims?",
+    "answer": "Three libraries.",
+    "evidence_hint": "Table I shows solid circles for Usability claims only for cryptography.io, Keyczar, and PyNaCl."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of downloads for the top two most popular libraries in Table I?",
+    "answer": "35 630 723",
+    "evidence_hint": "The top two are PyCrypto (25 149 446) and cryptography.io (10 481 277). 25 149 446 + 10 481 277 = 35 630 723."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in the bottom section of Table I have over 1 million downloads?",
+    "answer": "One library.",
+    "evidence_hint": "In the bottom section of Table I, only pyOpenSSL has over 1 million downloads (10 188 101)."
+  },
+  {
+    "level": "L3",
+    "question": "Which library has more downloads: tlslite or bcrypt?",
+    "answer": "tlslite",
+    "evidence_hint": "Table I shows tlslite has 641 488 downloads, while bcrypt has 536 851."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support both Sym Key generation and Asym Key generation?",
+    "answer": "Five libraries.",
+    "evidence_hint": "Table I shows solid circles in both columns for cryptography.io, M2Crypto, Keyczar, PyNaCl, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in downloads between PyCrypto and cryptography.io?",
+    "answer": "14 668 169",
+    "evidence_hint": "PyCrypto has 25 149 446 downloads and cryptography.io has 10 481 277. 25 149 446 - 10 481 277 = 14 668 169."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support KDF?",
+    "answer": "Seven libraries.",
+    "evidence_hint": "Table I shows solid circles for KDF for cryptography.io, Keyczar, bcrypt, pycryptopp, scrypt, simple-crypt, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in the bottom section of Table I has the lowest recorded non-zero downloads?",
+    "answer": "PyMe",
+    "evidence_hint": "In the bottom section, PyMe has 2 489 downloads, which is the lowest non-zero number listed."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Digital sig.?",
+    "answer": "Eleven libraries.",
+    "evidence_hint": "Table I shows solid circles for Digital sig. for PyCrypto, cryptography.io, M2Crypto, Keyczar, PyNaCl, pyOpenSSL, gnupg, pycryptopp, ed25519, PyCryptodome, and PyMe."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more libraries that support X.509 or Usability claims in Table I?",
+    "answer": "They are equal.",
+    "evidence_hint": "Three libraries support X.509 and three libraries support Usability claims."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I have no features marked as applying (all empty circles) among the listed columns?",
+    "answer": "Two libraries.",
+    "evidence_hint": "Table I shows all empty circles for pysodium and tls."
+  },
+  {
+    "level": "L3",
+    "question": "Which library supports Sym Encryption, Asym Encryption, and Digital sig., but does not support Key generation for either?",
+    "answer": "pyOpenSSL",
+    "evidence_hint": "Table I shows pyOpenSSL has solid circles for Sym Encryption, Asym Encryption, and Digital sig., but empty circles for Sym Key generation and Asym Key generation."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Sym Encryption?",
+    "answer": "Twelve libraries.",
+    "evidence_hint": "Table I shows solid circles for Sym Encryption for PyCrypto, cryptography.io, M2Crypto, Keyczar, PyNaCl, pyOpenSSL, tlslite, gnupg, simple-crypt, pyaes, PyCryptodome, and pyDes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of sampled repositories to total extracted projects from the GitHub Archive database?",
+    "answer": "100 000 to 749 609.",
+    "evidence_hint": "The text states 100 000 repositories were randomly sampled out of 749 609 total extracted projects."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in the top section of Table I support all four Sym and Asym features (Key generation and Encryption)?",
+    "answer": "Three libraries.",
+    "evidence_hint": "In the top section, cryptography.io, M2Crypto, and Keyczar have solid circles for Sym Key gen, Sym Enc, Asym Key gen, and Asym Enc."
+  },
+  {
+    "level": "L3",
+    "question": "Which library has more downloads: scrypt or pycryptopp?",
+    "answer": "pycryptopp",
+    "evidence_hint": "Table I shows pycryptopp has 140 703 downloads, while scrypt has 140 446."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Asym Encryption?",
+    "answer": "Six libraries.",
+    "evidence_hint": "Table I shows solid circles for Asym Encryption for PyCrypto, cryptography.io, M2Crypto, Keyczar, pyOpenSSL, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of downloads for the libraries that support X.509?",
+    "answer": "23 039 205",
+    "evidence_hint": "The libraries supporting X.509 are cryptography.io (10 481 277), M2Crypto (2 369 827), and pyOpenSSL (10 188 101). 10 481 277 + 2 369 827 + 10 188 101 = 23 039 205."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support exactly one feature among the listed columns?",
+    "answer": "Six libraries.",
+    "evidence_hint": "Table I shows exactly one solid circle for tlslite (Sym Enc), bcrypt (KDF), scrypt (KDF), pyaes (Sym Enc), PyMe (Digital sig), and pyDes (Sym Enc)."
+  },
+  {
+    "level": "L3",
+    "question": "Which library has the highest number of downloads among those that support X.509?",
+    "answer": "cryptography.io",
+    "evidence_hint": "The libraries supporting X.509 are cryptography.io (10 481 277), M2Crypto (2 369 827), and pyOpenSSL (10 188 101). cryptography.io has the highest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of downloads for the libraries that support Usability claims?",
+    "answer": "11 122 567",
+    "evidence_hint": "The libraries supporting Usability claims are cryptography.io (10 481 277), Keyczar (595 277), and PyNaCl (46 013). 10 481 277 + 595 277 + 46 013 = 11 122 567."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support both KDF and Digital sig.?",
+    "answer": "Four libraries.",
+    "evidence_hint": "Table I shows solid circles for both KDF and Digital sig. for cryptography.io, Keyczar, pycryptopp, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in the bottom section of Table I has the highest number of downloads among those that support KDF?",
+    "answer": "bcrypt",
+    "evidence_hint": "In the bottom section, the libraries supporting KDF are bcrypt (536 851), pycryptopp (140 703), scrypt (140 446), simple-crypt (112 254), and PyCryptodome (16 960). bcrypt has the highest."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Sym Encryption but do not support Sym Key generation?",
+    "answer": "Seven libraries.",
+    "evidence_hint": "Table I shows solid circles for Sym Encryption and empty circles for Sym Key generation for PyCrypto, pyOpenSSL, tlslite, gnupg, simple-crypt, pyaes, and pyDes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in downloads between the most popular and second most popular library in the top section of Table I?",
+    "answer": "14 668 169",
+    "evidence_hint": "The most popular is PyCrypto (25 149 446) and the second is cryptography.io (10 481 277). 25 149 446 - 10 481 277 = 14 668 169."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Asym Key generation but not Asym Encryption?",
+    "answer": "Two libraries.",
+    "evidence_hint": "Table I shows solid circles for Asym Key generation and empty circles for Asym Encryption for PyNaCl and ed25519."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in Table I supports all listed features?",
+    "answer": "cryptography.io",
+    "evidence_hint": "Table I shows cryptography.io has solid circles in every feature column."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Digital sig. but not X.509?",
+    "answer": "Eight libraries.",
+    "evidence_hint": "Table I shows solid circles for Digital sig. and empty circles for X.509 for PyCrypto, Keyczar, PyNaCl, gnupg, pycryptopp, ed25519, PyCryptodome, and PyMe."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of downloads for the libraries that support only KDF among the listed features?",
+    "answer": "677 297",
+    "evidence_hint": "The libraries supporting only KDF are bcrypt (536 851) and scrypt (140 446). 536 851 + 140 446 = 677 297."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Sym Encryption and have over 1 million downloads?",
+    "answer": "Four libraries.",
+    "evidence_hint": "The libraries supporting Sym Encryption with >1M downloads are PyCrypto (25 149 446), cryptography.io (10 481 277), M2Crypto (2 369 827), and pyOpenSSL (10 188 101)."
+  },
+  {
+    "level": "L3",
+    "question": "Which library has the lowest number of downloads among those that support Asym Encryption?",
+    "answer": "PyCryptodome",
+    "evidence_hint": "The libraries supporting Asym Encryption are PyCrypto, cryptography.io, M2Crypto, Keyczar, pyOpenSSL, and PyCryptodome. PyCryptodome has the lowest downloads (16 960)."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support both Sym Key generation and KDF?",
+    "answer": "Three libraries.",
+    "evidence_hint": "Table I shows solid circles for both Sym Key generation and KDF for cryptography.io, Keyczar, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "Which two libraries have no download statistics available, and which one of them supports Sym Encryption?",
+    "answer": "pyDes and tls have no statistics available; pyDes supports Sym Encryption.",
+    "evidence_hint": "Table I shows '? †' for pyDes and tls. pyDes has a solid circle for Sym Encryption, while tls has an empty circle."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Asym Encryption but do not support Usability claims?",
+    "answer": "Four libraries.",
+    "evidence_hint": "Table I shows solid circles for Asym Encryption and empty circles for Usability claims for PyCrypto, M2Crypto, pyOpenSSL, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in the top section of Table I supports the fewest features?",
+    "answer": "PyNaCl",
+    "evidence_hint": "In the top section, PyNaCl has 5 solid circles, which is fewer than PyCrypto (6), cryptography.io (8), M2Crypto (6), and Keyczar (7)."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Digital sig. and have fewer than 100 000 downloads?",
+    "answer": "Four libraries.",
+    "evidence_hint": "The libraries supporting Digital sig. with <100k downloads are PyNaCl (46 013), ed25519 (29 670), PyCryptodome (16 960), and PyMe (2 489)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of downloads for the libraries that support X.509 but not Usability claims?",
+    "answer": "12 557 928",
+    "evidence_hint": "The libraries supporting X.509 but not Usability claims are M2Crypto (2 369 827) and pyOpenSSL (10 188 101). 2 369 827 + 10 188 101 = 12 557 928."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Sym Encryption, Asym Encryption, and KDF?",
+    "answer": "Three libraries.",
+    "evidence_hint": "Table I shows solid circles for all three features for cryptography.io, Keyczar, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "Which library has more downloads: simple-crypt or pycryptopp, and which one supports Digital sig.?",
+    "answer": "pycryptopp has more downloads and supports Digital sig.",
+    "evidence_hint": "pycryptopp has 140 703 downloads and a solid circle for Digital sig., while simple-crypt has 112 254 downloads and an empty circle for Digital sig."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Asym Key generation and have over 500 000 downloads?",
+    "answer": "Four libraries.",
+    "evidence_hint": "The libraries supporting Asym Key generation with >500k downloads are PyCrypto (25 149 446), cryptography.io (10 481 277), M2Crypto (2 369 827), and Keyczar (595 277)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in downloads between the most popular library that supports X.509 and the least popular library that supports X.509?",
+    "answer": "8 111 450",
+    "evidence_hint": "The most popular supporting X.509 is cryptography.io (10 481 277) and the least popular is M2Crypto (2 369 827). 10 481 277 - 2 369 827 = 8 111 450."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Sym Key generation but not X.509?",
+    "answer": "Three libraries.",
+    "evidence_hint": "Table I shows solid circles for Sym Key generation and empty circles for X.509 for Keyczar, PyNaCl, and PyCryptodome."
+  },
+  {
+    "level": "L3",
+    "question": "Which library in the bottom section of Table I supports the most features?",
+    "answer": "PyCryptodome",
+    "evidence_hint": "In the bottom section, PyCryptodome has 6 solid circles, which is more than any other library in that section."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support Digital sig. but do not support Sym Encryption?",
+    "answer": "Three libraries.",
+    "evidence_hint": "Table I shows solid circles for Digital sig. and empty circles for Sym Encryption for pycryptopp, ed25519, and PyMe."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of downloads for the libraries that support Sym Encryption but have fewer than 50 000 downloads?",
+    "answer": "82 064",
+    "evidence_hint": "The libraries supporting Sym Encryption with <50k downloads are PyNaCl (46 013), pyaes (19 091), and PyCryptodome (16 960). 46 013 + 19 091 + 16 960 = 82 064."
+  },
+  {
+    "level": "L3",
+    "question": "How many libraries in Table I support both Asym Key generation and Digital sig.?",
+    "answer": "Seven libraries.",
+    "evidence_hint": "Table I shows solid circles for both features for PyCrypto, cryptography.io, M2Crypto, Keyczar, PyNaCl, ed25519, and PyCryptodome."
+  }
+]

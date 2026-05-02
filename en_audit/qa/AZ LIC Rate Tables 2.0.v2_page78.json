@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Lemonade Insurance Company",
+    "evidence_hint": "Top left text block, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What program is this document for?",
+    "answer": "Homeowners Program",
+    "evidence_hint": "Top left text block, second line."
+  },
+  {
+    "level": "L1",
+    "question": "Which state is specified in the document?",
+    "answer": "Arizona",
+    "evidence_hint": "Top left text block, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date of this document?",
+    "answer": "Edition April 2024",
+    "evidence_hint": "Top left text block, fourth line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading for the table section?",
+    "answer": "Bundle Credit",
+    "evidence_hint": "Bold text above the table."
+  },
+  {
+    "level": "L1",
+    "question": "Which forms does this bundle credit apply to?",
+    "answer": "All Forms",
+    "evidence_hint": "Bold text directly below 'Bundle Credit'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "78",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the overarching header for the first two columns of the table?",
+    "answer": "Number of Additional Policies",
+    "evidence_hint": "Top header spanning the first two columns of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the first sub-column under 'Number of Additional Policies'?",
+    "answer": "Car",
+    "evidence_hint": "First column header in the second row of headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the second sub-column under 'Number of Additional Policies'?",
+    "answer": "Other",
+    "evidence_hint": "Second column header in the second row of headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the third column in the table?",
+    "answer": "Factor",
+    "evidence_hint": "Third column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first value listed in the 'Factor' column?",
+    "answer": "1.000",
+    "evidence_hint": "First data row, third column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last value listed in the 'Factor' column?",
+    "answer": "0.900",
+    "evidence_hint": "Fourth data row, third column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first value listed in the 'Car' column?",
+    "answer": "0",
+    "evidence_hint": "First data row, first column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last value listed in the 'Other' column?",
+    "answer": "1+",
+    "evidence_hint": "Fourth data row, second column."
+  },
+  {
+    "level": "L1",
+    "question": "What specific symbol is used to denote one or more policies in the table?",
+    "answer": "+",
+    "evidence_hint": "Used in '1+' throughout the Car and Other columns."
+  },
+  {
+    "level": "L1",
+    "question": "What text appears at the very top left of the page?",
+    "answer": "Lemonade Insurance Company",
+    "evidence_hint": "First line of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the edition line?",
+    "answer": "Edition April 2024",
+    "evidence_hint": "Fourth line of the top left text block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the state line?",
+    "answer": "Arizona",
+    "evidence_hint": "Third line of the top left text block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the program line?",
+    "answer": "Homeowners Program",
+    "evidence_hint": "Second line of the top left text block."
+  },
+  {
+    "level": "L2",
+    "question": "Under the 'Bundle Credit' section, what factor applies if a customer has '0' Car policies and '1+' Other policies?",
+    "answer": "0.900",
+    "evidence_hint": "Intersection of Car '0' and Other '1+' in the third data row."
+  },
+  {
+    "level": "L2",
+    "question": "Which two columns fall under the 'Number of Additional Policies' header?",
+    "answer": "Car and Other",
+    "evidence_hint": "The sub-headers directly below 'Number of Additional Policies'."
+  },
+  {
+    "level": "L2",
+    "question": "For the 'Homeowners Program' in 'Arizona', what is the factor if a customer has '0' Car and '0' Other policies?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of Car '0' and Other '0' in the first data row."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values in the 'Car' and 'Other' columns that result in a factor of 1.000?",
+    "answer": "Car: 0, Other: 0",
+    "evidence_hint": "First data row where Factor is 1.000."
+  },
+  {
+    "level": "L2",
+    "question": "List the 'Car' and 'Other' combinations that result in a factor of 0.900.",
+    "answer": "1+ and 0; 0 and 1+; 1+ and 1+",
+    "evidence_hint": "Data rows 2, 3, and 4 where Factor is 0.900."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for 'All Forms', what is the factor for the row where 'Car' is '1+' and 'Other' is '1+'?",
+    "answer": "0.900",
+    "evidence_hint": "Intersection of Car '1+' and Other '1+' in the fourth data row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Other' policy count when the 'Car' policy count is '1+' and the factor is '0.900' in the second row of data?",
+    "answer": "0",
+    "evidence_hint": "Second data row values."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Car' policy count when the 'Other' policy count is '1+' and the factor is '0.900' in the third row of data?",
+    "answer": "0",
+    "evidence_hint": "Third data row values."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the 'Edition April 2024' document, what is the factor for a customer with '1+' Car policies and '0' Other policies?",
+    "answer": "0.900",
+    "evidence_hint": "Intersection of Car '1+' and Other '0' in the second data row."
+  },
+  {
+    "level": "L2",
+    "question": "Which column determines the multiplier applied for the 'Number of Additional Policies'?",
+    "answer": "Factor",
+    "evidence_hint": "The third column header corresponding to the policy counts."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the 'Factor' column for the first row of the table under 'Bundle Credit'?",
+    "answer": "1.000",
+    "evidence_hint": "First data row, Factor column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the 'Factor' column for the last row of the table under 'Bundle Credit'?",
+    "answer": "0.900",
+    "evidence_hint": "Fourth data row, Factor column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the column headers located immediately below 'Number of Additional Policies'?",
+    "answer": "Car and Other",
+    "evidence_hint": "Sub-headers in the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which company provides the 'Homeowners Program' detailed on page 78?",
+    "answer": "Lemonade Insurance Company",
+    "evidence_hint": "Top left text block combined with page number at the bottom."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Factor' when the 'Number of Additional Policies' for 'Car' is 0 and 'Other' is 0?",
+    "answer": "1.000",
+    "evidence_hint": "First data row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Factor' when the 'Number of Additional Policies' for 'Car' is 1+ and 'Other' is 1+?",
+    "answer": "0.900",
+    "evidence_hint": "Fourth data row."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Bundle Credit' table, what is the 'Other' value in the row where 'Car' is 0 and the 'Factor' is 1.000?",
+    "answer": "0",
+    "evidence_hint": "First data row."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Bundle Credit' table, what is the 'Car' value in the row where 'Other' is 0 and the 'Factor' is 0.900?",
+    "answer": "1+",
+    "evidence_hint": "Second data row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'Other' value in the row where 'Car' is 0 and the 'Factor' is 0.900?",
+    "answer": "1+",
+    "evidence_hint": "Third data row."
+  },
+  {
+    "level": "L2",
+    "question": "In the third row of data, what are the values for Car, Other, and Factor?",
+    "answer": "0, 1+, 0.900",
+    "evidence_hint": "Reading across the third data row."
+  },
+  {
+    "level": "L2",
+    "question": "In the second row of data, what are the values for Car, Other, and Factor?",
+    "answer": "1+, 0, 0.900",
+    "evidence_hint": "Reading across the second data row."
+  },
+  {
+    "level": "L2",
+    "question": "In the fourth row of data, what are the values for Car, Other, and Factor?",
+    "answer": "1+, 1+, 0.900",
+    "evidence_hint": "Reading across the fourth data row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the heading directly above the 'Car' and 'Other' columns?",
+    "answer": "Number of Additional Policies",
+    "evidence_hint": "Top header spanning the first two columns."
+  },
+  {
+    "level": "L2",
+    "question": "What text appears directly above the 'Bundle Credit' heading?",
+    "answer": "Edition April 2024",
+    "evidence_hint": "Last line of the top left text block."
+  },
+  {
+    "level": "L2",
+    "question": "What text appears directly below the 'Bundle Credit' heading?",
+    "answer": "All Forms",
+    "evidence_hint": "Text between 'Bundle Credit' and the table."
+  },
+  {
+    "level": "L2",
+    "question": "What text appears directly above the 'Edition April 2024' line?",
+    "answer": "Arizona",
+    "evidence_hint": "Third line of the top left text block."
+  },
+  {
+    "level": "L2",
+    "question": "What text appears directly above the 'Arizona' line?",
+    "answer": "Homeowners Program",
+    "evidence_hint": "Second line of the top left text block."
+  },
+  {
+    "level": "L2",
+    "question": "What text appears directly above the 'Homeowners Program' line?",
+    "answer": "Lemonade Insurance Company",
+    "evidence_hint": "First line of the top left text block."
+  },
+  {
+    "level": "L2",
+    "question": "Which state and edition date apply to the 'Bundle Credit' table shown?",
+    "answer": "Arizona, Edition April 2024",
+    "evidence_hint": "Top left text block context applied to the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full path of headers to find the value '1+' in the first column of the data?",
+    "answer": "Number of Additional Policies -> Car",
+    "evidence_hint": "Hierarchical column headers for the first column."
+  },
+  {
+    "level": "L3",
+    "question": "How many total rows of data (excluding headers) are in the Bundle Credit table?",
+    "answer": "4",
+    "evidence_hint": "Counting the data rows in the table."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns does the Bundle Credit table have in its data section?",
+    "answer": "3",
+    "evidence_hint": "Counting the columns: Car, Other, Factor."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum factor listed in the table?",
+    "answer": "1.000",
+    "evidence_hint": "Comparing values in the Factor column (1.000 vs 0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum factor listed in the table?",
+    "answer": "0.900",
+    "evidence_hint": "Comparing values in the Factor column (1.000 vs 0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique factor values are present in the table?",
+    "answer": "Two (1.000 and 0.900)",
+    "evidence_hint": "Identifying distinct values in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical difference between the maximum and minimum factor values?",
+    "answer": "0.100",
+    "evidence_hint": "1.000 - 0.900 = 0.100."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows result in a factor of 0.900?",
+    "answer": "3",
+    "evidence_hint": "Counting the occurrences of 0.900 in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows result in a factor of 1.000?",
+    "answer": "1",
+    "evidence_hint": "Counting the occurrences of 1.000 in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "Does adding a 'Car' policy when you already have '0' Car and '0' Other policies decrease the factor?",
+    "answer": "Yes, it decreases the factor from 1.000 to 0.900.",
+    "evidence_hint": "Comparing row 1 (0, 0, 1.000) to row 2 (1+, 0, 0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "Does adding an 'Other' policy when you already have '1+' Car policies change the factor?",
+    "answer": "No, it remains 0.900.",
+    "evidence_hint": "Comparing row 2 (1+, 0, 0.900) to row 4 (1+, 1+, 0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "Does adding a 'Car' policy when you already have '1+' Other policies change the factor?",
+    "answer": "No, it remains 0.900.",
+    "evidence_hint": "Comparing row 3 (0, 1+, 0.900) to row 4 (1+, 1+, 0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "Is there any additional bundle credit (lower factor) for having BOTH '1+' Car and '1+' Other policies compared to just having one of them?",
+    "answer": "No, the factor is 0.900 in all those cases.",
+    "evidence_hint": "Comparing rows 2, 3, and 4 which all have a factor of 0.900."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all the factors listed in the four rows of the table?",
+    "answer": "3.700",
+    "evidence_hint": "1.000 + 0.900 + 0.900 + 0.900 = 3.700."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the factors listed in the four rows of the table?",
+    "answer": "0.925",
+    "evidence_hint": "(1.000 + 0.900 + 0.900 + 0.900) / 4 = 0.925."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value '0' appear in the 'Car' column of the data?",
+    "answer": "2",
+    "evidence_hint": "Counting '0' in the first column of data."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value '1+' appear in the 'Car' column of the data?",
+    "answer": "2",
+    "evidence_hint": "Counting '1+' in the first column of data."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value '0' appear in the 'Other' column of the data?",
+    "answer": "2",
+    "evidence_hint": "Counting '0' in the second column of data."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value '1+' appear in the 'Other' column of the data?",
+    "answer": "2",
+    "evidence_hint": "Counting '1+' in the second column of data."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of rows with a 0.900 factor to rows with a 1.000 factor?",
+    "answer": "3 to 1",
+    "evidence_hint": "3 rows have 0.900, 1 row has 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has 2 Car policies and 0 Other policies, which row's factor applies to them?",
+    "answer": "The second row applies, as 2 falls under '1+', resulting in a factor of 0.900.",
+    "evidence_hint": "Mapping '2' to the '1+' category in the Car column."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has 0 Car policies and 3 Other policies, what factor applies?",
+    "answer": "0.900, because 3 falls under '1+' in the Other column.",
+    "evidence_hint": "Mapping '3' to the '1+' category in the Other column."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has 5 Car policies and 2 Other policies, what factor applies?",
+    "answer": "0.900, because both fall under '1+' in the fourth row.",
+    "evidence_hint": "Mapping '5' and '2' to the '1+' categories in both columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage decrease from the maximum factor to the minimum factor?",
+    "answer": "10%",
+    "evidence_hint": "Calculation: (1.000 - 0.900) / 1.000 = 0.10 or 10%."
+  },
+  {
+    "level": "L3",
+    "question": "Which column spans across multiple sub-columns in the table header?",
+    "answer": "Number of Additional Policies",
+    "evidence_hint": "Observing the table header structure."
+  },
+  {
+    "level": "L3",
+    "question": "How many sub-columns does the 'Number of Additional Policies' header span?",
+    "answer": "2",
+    "evidence_hint": "It spans the 'Car' and 'Other' columns."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'Factor' column a sub-column of 'Number of Additional Policies'?",
+    "answer": "No, it is a separate top-level column next to it.",
+    "evidence_hint": "Observing the table header structure."
+  },
+  {
+    "level": "L3",
+    "question": "How many data cells are in the table?",
+    "answer": "There are 12 data cells (4 rows and 3 columns).",
+    "evidence_hint": "Counting the cells containing data (excluding headers)."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any conditions shown where the factor drops below 0.900?",
+    "answer": "No, 0.900 is the lowest factor shown.",
+    "evidence_hint": "Reviewing all values in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any conditions shown where the factor is greater than 1.000?",
+    "answer": "No, 1.000 is the highest factor shown.",
+    "evidence_hint": "Reviewing all values in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only condition under which a customer does NOT receive a bundle credit (factor < 1.000)?",
+    "answer": "When they have 0 Car and 0 Other additional policies.",
+    "evidence_hint": "Identifying the only row with a factor of 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "How many total policies (Car + Other) must a customer have to guarantee a factor of 0.900?",
+    "answer": "At least 1 additional policy in either category.",
+    "evidence_hint": "Analyzing the '1+' requirements in rows 2, 3, and 4."
+  },
+  {
+    "level": "L3",
+    "question": "Sort the unique factors in the table in ascending order.",
+    "answer": "0.900, 1.000",
+    "evidence_hint": "Extracting unique factors and sorting them."
+  },
+  {
+    "level": "L3",
+    "question": "Sort the unique factors in the table in descending order.",
+    "answer": "1.000, 0.900",
+    "evidence_hint": "Extracting unique factors and sorting them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the highest and lowest factors in the table?",
+    "answer": "0.900",
+    "evidence_hint": "1.000 * 0.900 = 0.900."
+  },
+  {
+    "level": "L3",
+    "question": "If a base premium is multiplied by the factor, will having '1+' Car policies increase or decrease the premium compared to having '0' Car policies?",
+    "answer": "It will decrease the premium, because the factor drops from 1.000 to 0.900.",
+    "evidence_hint": "Comparing row 1 (1.000) to row 2 (0.900) and applying mathematical reasoning."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain at least one '1+' in either the Car or Other columns?",
+    "answer": "3",
+    "evidence_hint": "Counting rows 2, 3, and 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain '0' in both the Car and Other columns?",
+    "answer": "1",
+    "evidence_hint": "Counting row 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mode of the 'Factor' column?",
+    "answer": "0.900",
+    "evidence_hint": "Identifying the most frequent value in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "Which is more frequent in the 'Factor' column: 1.000 or 0.900?",
+    "answer": "0.900",
+    "evidence_hint": "Comparing the frequency of 0.900 (3 times) vs 1.000 (1 time)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table provide different factors for having 1 Car policy versus having 2 Car policies?",
+    "answer": "No, both fall under '1+' and receive the same factor.",
+    "evidence_hint": "Interpreting the '1+' notation."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table structure, are 'Car' and 'Other' mutually exclusive for receiving a discount?",
+    "answer": "No, you can have '1+' of both and still receive the discount.",
+    "evidence_hint": "Analyzing row 4 where both are '1+'."
+  },
+  {
+    "level": "L3",
+    "question": "Is the bundle credit applicable to only specific forms or all forms?",
+    "answer": "All Forms, as stated in the text above the table.",
+    "evidence_hint": "Connecting the 'All Forms' text to the table context."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, what logical condition between having '1+' Car policies and '1+' Other policies is required to receive the 0.900 factor?",
+    "answer": "An OR condition; having '1+' in either Car, Other, or both results in a 0.900 factor.",
+    "evidence_hint": "Synthesizing the logic of rows 2, 3, and 4."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder's factor changes from 1.000 to 0.900, what is the absolute change in the factor?",
+    "answer": "0.100",
+    "evidence_hint": "Calculating the absolute difference: |1.000 - 0.900| = 0.100."
+  },
+  {
+    "level": "L3",
+    "question": "How many total characters are in the word used for the third column header?",
+    "answer": "6 characters in the word 'Factor'.",
+    "evidence_hint": "Counting the letters in 'Factor'."
+  },
+  {
+    "level": "L3",
+    "question": "Which row number (1-4) of the data contains the highest factor?",
+    "answer": "Row 1",
+    "evidence_hint": "Identifying the row with 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "Which row numbers (1-4) of the data contain the lowest factor?",
+    "answer": "Rows 2, 3, and 4",
+    "evidence_hint": "Identifying the rows with 0.900."
+  },
+  {
+    "level": "L3",
+    "question": "If you concatenate the values of the first data row (Car, Other, Factor) in order without spaces, what is the resulting string?",
+    "answer": "001.000",
+    "evidence_hint": "Combining '0', '0', and '1.000'."
+  },
+  {
+    "level": "L3",
+    "question": "Is there any scenario in the table where having more policies results in a higher factor?",
+    "answer": "No, having more policies either decreases the factor to 0.900 or keeps it at 0.900.",
+    "evidence_hint": "Analyzing the trend of factors as policy counts increase."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the document hierarchy, does the 'Bundle Credit' apply to the 'Homeowners Program' or is it a separate program?",
+    "answer": "It applies to the Homeowners Program, as it is listed under that heading.",
+    "evidence_hint": "Inferring structural relationship from the text block order."
+  }
+]

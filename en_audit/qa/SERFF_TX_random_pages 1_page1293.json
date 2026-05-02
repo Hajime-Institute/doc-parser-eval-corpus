@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date of the letter?",
+    "answer": "November 5, 2019",
+    "evidence_hint": "Top left of the letter, below the logo."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the letter addressed to?",
+    "answer": "Ms. Bonnie Tang",
+    "evidence_hint": "Recipient block at the top left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the company in the logo at the top right?",
+    "answer": "LTCG",
+    "evidence_hint": "Logo at the top right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the street address for LTCG?",
+    "answer": "20975 Swenson Drive, Suite 420",
+    "evidence_hint": "Address block below the LTCG logo."
+  },
+  {
+    "level": "L1",
+    "question": "What is the phone number for LTCG?",
+    "answer": "(877) 431-5824",
+    "evidence_hint": "Address block below the LTCG logo."
+  },
+  {
+    "level": "L1",
+    "question": "What is the P.O. Box for the Texas Department of Insurance?",
+    "answer": "P.O. Box 14904",
+    "evidence_hint": "Recipient address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the zip code for the Texas Department of Insurance?",
+    "answer": "78714-9104",
+    "evidence_hint": "Recipient address block."
+  },
+  {
+    "level": "L1",
+    "question": "What insurance company is the subject of the letter?",
+    "answer": "Southern Farm Bureau Life Insurance Company",
+    "evidence_hint": "Re: block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the FILE LOG NUMBER referenced in the letter?",
+    "answer": "FID SFBL-131934914",
+    "evidence_hint": "Re: block."
+  },
+  {
+    "level": "L1",
+    "question": "Who was the October 22, 2019 letter addressed to?",
+    "answer": "Sarah Lee",
+    "evidence_hint": "First paragraph: 'response to your letter to Sarah Lee dated October 22, 2019.'"
+  },
+  {
+    "level": "L1",
+    "question": "What section of the Actuarial Memorandum is mentioned in item 1?",
+    "answer": "Section 10",
+    "evidence_hint": "Item 1 text."
+  },
+  {
+    "level": "L1",
+    "question": "What specific metric is requested in item 1?",
+    "answer": "Average Annual Premium – Premium Paying Policies",
+    "evidence_hint": "Item 1 text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide value for the 3034/3035 Limited policy?",
+    "answer": "2,168",
+    "evidence_hint": "Table, row 1, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Pre-RS value for the 3034/3035 Lifetime policy?",
+    "answer": "2,278",
+    "evidence_hint": "Table, row 2, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What date was the previous response mentioned in item 2 sent?",
+    "answer": "9/4",
+    "evidence_hint": "Item 2 text: 'Regarding item 11 of your 9/4 response...'"
+  },
+  {
+    "level": "L1",
+    "question": "Through what year does the current rate increase filing use historical experience?",
+    "answer": "2018",
+    "evidence_hint": "Item 2 text."
+  },
+  {
+    "level": "L1",
+    "question": "What years cover the Society of Actuaries Long Term Care Intercompany Study mentioned?",
+    "answer": "2000-2011",
+    "evidence_hint": "Item 2 text."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage do the selection factors increase the PV of incurred claims by?",
+    "answer": "26%",
+    "evidence_hint": "Response to item 2, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What exhibit contains information regarding the selection factors applied to the Intercompany Study?",
+    "answer": "Exhibit IV",
+    "evidence_hint": "Response to item 2."
+  },
+  {
+    "level": "L1",
+    "question": "What website is listed at the bottom of the page?",
+    "answer": "ltcg.com",
+    "evidence_hint": "Footer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full address of the recipient, Ms. Bonnie Tang?",
+    "answer": "Life and Health Actuarial Office, Texas Department of Insurance, P.O. Box 14904, Austin, TX 78714-9104",
+    "evidence_hint": "Combines lines from the recipient block."
+  },
+  {
+    "level": "L2",
+    "question": "What are the four Long Term Care Insurance Policy numbers listed in the subject line?",
+    "answer": "3034, 3034Q, 3035, 3035Q",
+    "evidence_hint": "Combines the policy numbers in the Re: block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium for the 3034/3035 Lifetime policy?",
+    "answer": "3,035",
+    "evidence_hint": "Cross-references 'Nationwide' column with '3034/3035 Lifetime' row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Texas Pre-RS premium for the 3034/3035 Limited policy?",
+    "answer": "1,458",
+    "evidence_hint": "Cross-references 'Texas Pre-RS' column with '3034/3035 Limited' row."
+  },
+  {
+    "level": "L2",
+    "question": "The letter dated November 5, 2019 is a response to a letter sent to whom on what date?",
+    "answer": "Sarah Lee on October 22, 2019",
+    "evidence_hint": "Combines the current letter date with the referenced letter details in the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What two assumptions are explicitly stated to have no improvement assumed in this filing?",
+    "answer": "Morbidity and mortality",
+    "evidence_hint": "Combines the two terms from the first sentence of the response to item 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which exhibit provides a numerical demonstration of future incurred claims, and what does it compare?",
+    "answer": "Exhibit II compares claims with and without selection factors applied to the Intercompany Study results.",
+    "evidence_hint": "Combines the exhibit name and its description in the response to item 2."
+  },
+  {
+    "level": "L2",
+    "question": "What study is used in conjunction with historical experience through 2018?",
+    "answer": "The 2000-2011 Society of Actuaries Long Term Care Intercompany Study",
+    "evidence_hint": "Combines the historical experience year with the study name in item 2."
+  },
+  {
+    "level": "L2",
+    "question": "What specific metric does item 2 ask the company to provide a numerical demonstration for?",
+    "answer": "To explain the difference, including selection factors, improvement, etc., regarding the historical experience and Intercompany Study.",
+    "evidence_hint": "Extracts the specific request from the quoted text in item 2."
+  },
+  {
+    "level": "L2",
+    "question": "What assumption's experience year is questioned in item 2?",
+    "answer": "The company’s most current GPV morbidity assumption",
+    "evidence_hint": "Extracts the specific assumption from the second question in item 2."
+  },
+  {
+    "level": "L2",
+    "question": "In the table provided for item 1, what are the two geographic/regional categories compared?",
+    "answer": "Nationwide and Texas Pre-RS",
+    "evidence_hint": "Extracts the two column headers from the table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two policy categories listed in the rows of the table?",
+    "answer": "3034/3035 Limited and 3034/3035 Lifetime",
+    "evidence_hint": "Extracts the two row headers from the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the city and state of the LTCG office?",
+    "answer": "Waukesha, WI",
+    "evidence_hint": "Extracts city and state from the sender address block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the city and state of the Texas Department of Insurance office?",
+    "answer": "Austin, TX",
+    "evidence_hint": "Extracts city and state from the recipient address block."
+  },
+  {
+    "level": "L2",
+    "question": "What department does Ms. Bonnie Tang work in?",
+    "answer": "Life and Health Actuarial Office",
+    "evidence_hint": "Extracts the department name below the recipient's name."
+  },
+  {
+    "level": "L2",
+    "question": "What is the purpose of Exhibit IV as stated in the response to item 2?",
+    "answer": "It contains information regarding the selection factors that were applied to the Intercompany Study.",
+    "evidence_hint": "Links Exhibit IV to its description in the response text."
+  },
+  {
+    "level": "L2",
+    "question": "What does the 26% increase apply to?",
+    "answer": "The PV of incurred claims.",
+    "evidence_hint": "Links the 26% figure to the metric it modifies in the last sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What item number refers to the 9/4 response?",
+    "answer": "Item 11",
+    "evidence_hint": "Extracts the item number from the first sentence of item 2."
+  },
+  {
+    "level": "L2",
+    "question": "What section number refers to the Actuarial Memorandum?",
+    "answer": "Section 10",
+    "evidence_hint": "Extracts the section number from the first sentence of item 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the study spanning 2000-2011?",
+    "answer": "Society of Actuaries Long Term Care Intercompany Study",
+    "evidence_hint": "Combines the date range with the study name in item 2."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the sender's company and who is the recipient's organization?",
+    "answer": "The sender is LTCG and the recipient is the Texas Department of Insurance.",
+    "evidence_hint": "Cross-references the top right logo with the recipient address block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the policy types shown in the table?",
+    "answer": "One is 'Limited' and the other is 'Lifetime' for policies 3034/3035.",
+    "evidence_hint": "Compares the two row headers in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the file log number for the Southern Farm Bureau Life Insurance Company filing?",
+    "answer": "FID SFBL-131934914",
+    "evidence_hint": "Links the company name to the file log number in the Re: block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the October 22 letter and the November 5 letter?",
+    "answer": "The November 5 letter is a response to the October 22 letter.",
+    "evidence_hint": "Connects the date at the top with the statement in the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Where can one find the numerical demonstration of future incurred claims with and without selection factors?",
+    "answer": "In the attached Exhibit II.",
+    "evidence_hint": "Links the requested demonstration to its location in the response to item 2."
+  },
+  {
+    "level": "L2",
+    "question": "What abbreviation is used for the metric that increases by 26% due to selection factors?",
+    "answer": "PV",
+    "evidence_hint": "Extracts 'PV' from 'PV of incurred claims' in the last sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated purpose of the table in the document?",
+    "answer": "To provide the 'Average Annual Premium – Premium Paying Policies' after proposed rate increase requested in item 1.",
+    "evidence_hint": "Connects the table to the text immediately preceding it."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suite number and zip code for LTCG?",
+    "answer": "Suite 420, zip code 53186",
+    "evidence_hint": "Combines two elements from the sender address block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the insurance company and the type of insurance policy discussed?",
+    "answer": "Southern Farm Bureau Life Insurance Company; Long Term Care Insurance Policy.",
+    "evidence_hint": "Combines the first two lines of the Re: block."
+  },
+  {
+    "level": "L2",
+    "question": "What two things are requested in the quoted text of item 2?",
+    "answer": "A numerical demonstration to explain the difference including selection factors/improvement, and the experience year for the most current GPV morbidity assumption.",
+    "evidence_hint": "Summarizes the two distinct questions asked in item 2."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Nationwide premium for the 3034/3035 Lifetime policy compared to the Limited policy?",
+    "answer": "867",
+    "evidence_hint": "Calculates 3,035 - 2,168 from the Nationwide column."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Texas Pre-RS premium for the 3034/3035 Lifetime policy compared to the Limited policy?",
+    "answer": "820",
+    "evidence_hint": "Calculates 2,278 - 1,458 from the Texas Pre-RS column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Nationwide and Texas Pre-RS premiums for the 3034/3035 Limited policy?",
+    "answer": "710",
+    "evidence_hint": "Calculates 2,168 - 1,458 from the Limited row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Nationwide and Texas Pre-RS premiums for the 3034/3035 Lifetime policy?",
+    "answer": "757",
+    "evidence_hint": "Calculates 3,035 - 2,278 from the Lifetime row."
+  },
+  {
+    "level": "L3",
+    "question": "Which policy type has the highest premium in the table, and what is the amount?",
+    "answer": "3034/3035 Lifetime under Nationwide, at 3,035.",
+    "evidence_hint": "Compares all four values in the table to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which policy type has the lowest premium in the table, and what is the amount?",
+    "answer": "3034/3035 Limited under Texas Pre-RS, at 1,458.",
+    "evidence_hint": "Compares all four values in the table to find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Nationwide premium if one were to buy both a Limited and a Lifetime 3034/3035 policy?",
+    "answer": "5,203",
+    "evidence_hint": "Calculates 2,168 + 3,035."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Texas Pre-RS premium for both the Limited and Lifetime 3034/3035 policies combined?",
+    "answer": "3,736",
+    "evidence_hint": "Calculates 1,458 + 2,278."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the premiums for the 3034/3035 Limited policy across both Nationwide and Texas Pre-RS?",
+    "answer": "3,626",
+    "evidence_hint": "Calculates 2,168 + 1,458."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the premiums for the 3034/3035 Lifetime policy across both Nationwide and Texas Pre-RS?",
+    "answer": "5,313",
+    "evidence_hint": "Calculates 3,035 + 2,278."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Nationwide premiums consistently higher or lower than the Texas Pre-RS premiums?",
+    "answer": "Consistently higher.",
+    "evidence_hint": "Compares 2,168 > 1,458 and 3,035 > 2,278."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Lifetime policy cost more or less than the Limited policy in both regions?",
+    "answer": "It costs more in both regions.",
+    "evidence_hint": "Compares 3,035 > 2,168 and 2,278 > 1,458."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Texas Pre-RS premium more or less than 75% of the Nationwide premium for the Limited policy?",
+    "answer": "Less than 75%.",
+    "evidence_hint": "Calculates 1,458 / 2,168 = ~67.2%, which is less than 75%."
+  },
+  {
+    "level": "L3",
+    "question": "If the PV of incurred claims without selection factors was 100, what would it be with selection factors applied?",
+    "answer": "126",
+    "evidence_hint": "Applies the 26% increase stated in the text (100 * 1.26)."
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the letter to Sarah Lee and the response letter?",
+    "answer": "14 days.",
+    "evidence_hint": "Calculates the difference between October 22, 2019, and November 5, 2019."
+  },
+  {
+    "level": "L3",
+    "question": "How many exhibits are explicitly named in the document?",
+    "answer": "Two.",
+    "evidence_hint": "Counts 'Exhibit IV' and 'Exhibit II' in the response to item 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which exhibit was part of the original submission and which is attached to this letter?",
+    "answer": "Exhibit IV was in the original submission, and Exhibit II is attached.",
+    "evidence_hint": "Deduces the structural relationship of the exhibits from the text."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the letter, does the current filing assume that people will live longer or get sick less often than historical data suggests?",
+    "answer": "No, because no morbidity or mortality improvement is assumed.",
+    "evidence_hint": "Interprets 'No morbidity or mortality improvement is assumed in this filing.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Long Term Care Insurance Policy codes listed in the subject line?",
+    "answer": "Four.",
+    "evidence_hint": "Counts 3034, 3034Q, 3035, and 3035Q."
+  },
+  {
+    "level": "L3",
+    "question": "How many years of data are included in the Society of Actuaries Long Term Care Intercompany Study?",
+    "answer": "12 years.",
+    "evidence_hint": "Calculates the inclusive range from 2000 to 2011 (2011 - 2000 + 1)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the historical experience used in the filing more recent than the Intercompany Study?",
+    "answer": "Yes, historical experience goes through 2018, while the study ends in 2011.",
+    "evidence_hint": "Compares the year 2018 to the range 2000-2011."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the two Nationwide premiums shown in the table?",
+    "answer": "2,601.5",
+    "evidence_hint": "Calculates (2,168 + 3,035) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the two Texas Pre-RS premiums shown in the table?",
+    "answer": "1,868",
+    "evidence_hint": "Calculates (1,458 + 2,278) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which premium difference is greater: the difference between Lifetime and Limited Nationwide, or the difference between Lifetime and Limited Texas Pre-RS?",
+    "answer": "The Nationwide difference is greater.",
+    "evidence_hint": "Compares 867 (Nationwide) to 820 (Texas Pre-RS)."
+  },
+  {
+    "level": "L3",
+    "question": "Which premium difference is greater: the Nationwide vs Texas Pre-RS difference for Limited, or for Lifetime?",
+    "answer": "The Lifetime difference is greater.",
+    "evidence_hint": "Compares 710 (Limited) to 757 (Lifetime)."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer switched from a 3034/3035 Limited Texas Pre-RS policy to a Nationwide Lifetime policy, how much would their premium increase?",
+    "answer": "1,577",
+    "evidence_hint": "Calculates 3,035 - 1,458."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer switched from a Nationwide Limited policy to a Texas Pre-RS Lifetime policy, how much would their premium change?",
+    "answer": "It would increase by 110.",
+    "evidence_hint": "Calculates 2,278 - 2,168."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all four premium values in the table?",
+    "answer": "8,939",
+    "evidence_hint": "Calculates 2,168 + 1,458 + 3,035 + 2,278."
+  },
+  {
+    "level": "L3",
+    "question": "In the response to item 2, what is the logical relationship between the selection factors and the PV of incurred claims?",
+    "answer": "Applying the selection factors results in a 26% increase in the PV of incurred claims.",
+    "evidence_hint": "Deduces the cause-and-effect relationship from the last sentence."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide the exact experience year for the company's most current GPV morbidity assumption?",
+    "answer": "No, the response addresses the assumptions and selection factors but does not explicitly state the exact experience year.",
+    "evidence_hint": "Evaluates the response text against the specific question asked in item 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many questions or items from the October 22 letter are explicitly quoted and addressed in this document?",
+    "answer": "Two items.",
+    "evidence_hint": "Counts the numbered list items (1 and 2)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the base 5-digit zip code of the Texas Department of Insurance and the zip code of LTCG?",
+    "answer": "25,528",
+    "evidence_hint": "Calculates 78714 - 53186."
+  },
+  {
+    "level": "L3",
+    "question": "How many digits are in the FILE LOG NUMBER after the prefix 'FID SFBL-'?",
+    "answer": "Nine digits.",
+    "evidence_hint": "Counts the characters in '131934914'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the area code for LTCG's phone number?",
+    "answer": "877",
+    "evidence_hint": "Extracts the first three digits in parentheses from '(877) 431-5824'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the prefix of the FILE LOG NUMBER before the numeric portion?",
+    "answer": "FID SFBL-",
+    "evidence_hint": "Extracts the alphabetical prefix from 'FID SFBL-131934914'."
+  },
+  {
+    "level": "L3",
+    "question": "Which item number in the letter deals with premium rates, and which deals with morbidity/mortality assumptions?",
+    "answer": "Item 1 deals with premium rates; Item 2 deals with morbidity/mortality assumptions.",
+    "evidence_hint": "Categorizes the content of the two numbered items."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase applied to the PV of incurred claims expressed as a decimal?",
+    "answer": "0.26",
+    "evidence_hint": "Converts 26% to a decimal."
+  },
+  {
+    "level": "L3",
+    "question": "If the Texas Pre-RS premium for the Limited policy was increased by $100, would it be higher or lower than the Nationwide Limited premium?",
+    "answer": "It would still be lower.",
+    "evidence_hint": "Calculates 1,458 + 100 = 1,558, which is less than 2,168."
+  },
+  {
+    "level": "L3",
+    "question": "What word is used to describe the policies in the table header for item 1?",
+    "answer": "Premium Paying Policies",
+    "evidence_hint": "Extracts the descriptive phrase from the quoted text in item 1."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, does the 'Lifetime' benefit structure add more absolute dollar cost to the Nationwide premium or the Texas Pre-RS premium?",
+    "answer": "It adds more absolute dollar cost to the Nationwide premium.",
+    "evidence_hint": "Compares the $867 increase for Nationwide to the $820 increase for Texas Pre-RS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Nationwide Lifetime premium to the Nationwide Limited premium (rounded to two decimal places)?",
+    "answer": "1.40",
+    "evidence_hint": "Calculates 3,035 / 2,168."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Texas Pre-RS Lifetime premium to the Texas Pre-RS Limited premium (rounded to two decimal places)?",
+    "answer": "1.56",
+    "evidence_hint": "Calculates 2,278 / 1,458."
+  },
+  {
+    "level": "L3",
+    "question": "Which region's premium increases by a larger percentage when moving from Limited to Lifetime?",
+    "answer": "Texas Pre-RS has the larger percentage increase.",
+    "evidence_hint": "Compares the ~56% increase for Texas Pre-RS to the ~40% increase for Nationwide."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Exhibit' appear in the response to item 2?",
+    "answer": "Two times.",
+    "evidence_hint": "Counts 'Exhibit IV' and 'Exhibit II' in the text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of policy categories listed in the table rows?",
+    "answer": "Two.",
+    "evidence_hint": "Counts the rows '3034/3035 Limited' and '3034/3035 Lifetime'."
+  },
+  {
+    "level": "L3",
+    "question": "Does the letter indicate that the Texas Department of Insurance approved the rate increase?",
+    "answer": "No, it indicates they requested further information regarding the filing.",
+    "evidence_hint": "Deduces the status from 'further information is needed regarding the above-captioned filing.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in years between the end of the Intercompany Study and the end of the historical experience used?",
+    "answer": "7 years.",
+    "evidence_hint": "Calculates 2018 - 2011."
+  },
+  {
+    "level": "L3",
+    "question": "If the PV of incurred claims with selection factors is $126,000, what was the PV without selection factors?",
+    "answer": "$100,000",
+    "evidence_hint": "Calculates 126,000 / 1.26 based on the 26% increase."
+  },
+  {
+    "level": "L3",
+    "question": "Are the policy numbers in the table identical to the policy numbers in the subject line?",
+    "answer": "No, the table omits the 'Q' variants (3034Q, 3035Q) listed in the subject line.",
+    "evidence_hint": "Compares '3034/3035' in the table to '3034, 3034Q, 3035, 3035Q' in the Re: block."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest premium in the table and the lowest premium in the table?",
+    "answer": "1,577",
+    "evidence_hint": "Calculates 3,035 (highest) - 1,458 (lowest)."
+  }
+]

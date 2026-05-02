@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the first table?",
+    "answer": "Regional Sales Performance — FY 2025",
+    "evidence_hint": "Top of the page, above the first table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the revenue for Enterprise Software in North America?",
+    "answer": "$12.4M",
+    "evidence_hint": "Row 'Enterprise Software', Column 'North America Revenue'."
+  },
+  {
+    "level": "L1",
+    "question": "How many units of Cloud Services were sold in Europe?",
+    "answer": "2,860",
+    "evidence_hint": "Row 'Cloud Services', Column 'Europe Units'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Asia-Pacific revenue for Hardware?",
+    "answer": "$7.9M",
+    "evidence_hint": "Row 'Hardware', Column 'Asia-Pacific Revenue'."
+  },
+  {
+    "level": "L1",
+    "question": "How many units of Professional Services were sold in North America?",
+    "answer": "490",
+    "evidence_hint": "Row 'Professional Services', Column 'North America Units'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total revenue for Europe?",
+    "answer": "$36.2M",
+    "evidence_hint": "Row 'Total', Column 'Europe Revenue'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total number of units sold in Asia-Pacific?",
+    "answer": "25,575",
+    "evidence_hint": "Row 'Total', Column 'Asia-Pacific Units'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the sales data?",
+    "answer": "Internal sales tracking system.",
+    "evidence_hint": "Footnote below the first table."
+  },
+  {
+    "level": "L1",
+    "question": "In what currency are the sales figures reported?",
+    "answer": "USD.",
+    "evidence_hint": "Footnote below the first table states 'All figures in USD'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the second table?",
+    "answer": "Employee Satisfaction Survey Results — Q4 2025",
+    "evidence_hint": "Title above the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 2024 satisfaction score for Engineering?",
+    "answer": "4.2",
+    "evidence_hint": "Row 'Engineering', Column '2024 Satisfaction Score'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2025 satisfaction score for Sales?",
+    "answer": "3.9",
+    "evidence_hint": "Row 'Sales', Column '2025 Satisfaction Score'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the voluntary turnover rate for Marketing?",
+    "answer": "10.5%",
+    "evidence_hint": "Row 'Marketing', Column 'Voluntary Turnover'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the average tenure for Operations?",
+    "answer": "4.2",
+    "evidence_hint": "Row 'Operations', Column 'Avg Tenure (yrs)'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 2024 satisfaction score for Human Resources?",
+    "answer": "4.1",
+    "evidence_hint": "Row 'Human Resources', Column '2024 Satisfaction Score'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the voluntary turnover rate for Finance?",
+    "answer": "7.7%",
+    "evidence_hint": "Row 'Finance', Column 'Voluntary Turnover'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Company-wide average tenure?",
+    "answer": "3.9",
+    "evidence_hint": "Row 'Company-wide', Column 'Avg Tenure (yrs)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the scale used for satisfaction scores?",
+    "answer": "1-5 scale.",
+    "evidence_hint": "Footnote below the second table."
+  },
+  {
+    "level": "L1",
+    "question": "How is turnover reported in the survey results?",
+    "answer": "Annualized.",
+    "evidence_hint": "Footnote below the second table states 'Turnover is annualized'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total revenue for North America?",
+    "answer": "$49.2M",
+    "evidence_hint": "Row 'Total', Column 'North America Revenue'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 satisfaction score for the department with an average tenure of 5.1 years?",
+    "answer": "4.3",
+    "evidence_hint": "Find 5.1 in Avg Tenure -> Human Resources -> 2025 score is 4.3."
+  },
+  {
+    "level": "L2",
+    "question": "How many units of Consumer Products were sold in the region with $49.2M total revenue?",
+    "answer": "14,400",
+    "evidence_hint": "Find $49.2M total revenue -> North America -> Consumer Products units is 14,400."
+  },
+  {
+    "level": "L2",
+    "question": "What is the voluntary turnover rate for the department that had a 3.5 satisfaction score in 2024?",
+    "answer": "12.8%",
+    "evidence_hint": "Find 3.5 in 2024 score -> Operations -> Voluntary Turnover is 12.8%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the North America revenue for the product line that sold 21,600 units in Asia-Pacific?",
+    "answer": "$3.6M",
+    "evidence_hint": "Find 21,600 in Asia-Pacific units -> Consumer Products -> North America revenue is $3.6M."
+  },
+  {
+    "level": "L2",
+    "question": "What is the average tenure for the department with the highest voluntary turnover rate?",
+    "answer": "2.4",
+    "evidence_hint": "Highest turnover is 14.2% -> Sales -> Avg Tenure is 2.4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Europe revenue for the product line that generated $18.1M in North America?",
+    "answer": "$14.3M",
+    "evidence_hint": "Find $18.1M in North America revenue -> Cloud Services -> Europe revenue is $14.3M."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 2024 satisfaction score for the department with a 7.7% voluntary turnover?",
+    "answer": "3.9",
+    "evidence_hint": "Find 7.7% turnover -> Finance -> 2024 score is 3.9."
+  },
+  {
+    "level": "L2",
+    "question": "How many units of Hardware were sold in the region with the lowest total revenue?",
+    "answer": "790",
+    "evidence_hint": "Lowest total revenue is $35.4M -> Asia-Pacific -> Hardware units is 790."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Asia-Pacific revenue for the product line that sold 360 units in Europe?",
+    "answer": "$4.1M",
+    "evidence_hint": "Find 360 in Europe units -> Professional Services -> Asia-Pacific revenue is $4.1M."
+  },
+  {
+    "level": "L2",
+    "question": "What is the voluntary turnover for the department that reached a 4.5 satisfaction score in 2025?",
+    "answer": "8.1%",
+    "evidence_hint": "Find 4.5 in 2025 score -> Engineering -> Voluntary Turnover is 8.1%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the average tenure for the department with a 2024 satisfaction score of 4.0?",
+    "answer": "3.1",
+    "evidence_hint": "Find 4.0 in 2024 score -> Marketing -> Avg Tenure is 3.1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the North America revenue for the product line that sold 870 units in Europe?",
+    "answer": "$12.4M",
+    "evidence_hint": "Find 870 in Europe units -> Enterprise Software -> North America revenue is $12.4M."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 satisfaction score for the department with the lowest voluntary turnover?",
+    "answer": "4.3",
+    "evidence_hint": "Lowest turnover is 6.3% -> Human Resources -> 2025 score is 4.3."
+  },
+  {
+    "level": "L2",
+    "question": "How many units of Cloud Services were sold in the region that generated $7.9M in Hardware revenue?",
+    "answer": "2,360",
+    "evidence_hint": "Find $7.9M in Hardware revenue -> Asia-Pacific -> Cloud Services units is 2,360."
+  },
+  {
+    "level": "L2",
+    "question": "What is the voluntary turnover for the department with an average tenure of 4.8 years?",
+    "answer": "7.7%",
+    "evidence_hint": "Find 4.8 in Avg Tenure -> Finance -> Voluntary Turnover is 7.7%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Europe revenue for the product line that sold 14,400 units in North America?",
+    "answer": "$2.9M",
+    "evidence_hint": "Find 14,400 in North America units -> Consumer Products -> Europe revenue is $2.9M."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 2024 satisfaction score for the department with a 12.8% voluntary turnover?",
+    "answer": "3.5",
+    "evidence_hint": "Find 12.8% turnover -> Operations -> 2024 score is 3.5."
+  },
+  {
+    "level": "L2",
+    "question": "How many units of Professional Services were sold in the region with $36.2M total revenue?",
+    "answer": "360",
+    "evidence_hint": "Find $36.2M total revenue -> Europe -> Professional Services units is 360."
+  },
+  {
+    "level": "L2",
+    "question": "What is the average tenure for the department that had a 2025 satisfaction score of 3.9?",
+    "answer": "2.4",
+    "evidence_hint": "Find 3.9 in 2025 score -> Sales -> Avg Tenure is 2.4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Asia-Pacific revenue for the product line that generated $5.3M in North America?",
+    "answer": "$7.9M",
+    "evidence_hint": "Find $5.3M in North America revenue -> Hardware -> Asia-Pacific revenue is $7.9M."
+  },
+  {
+    "level": "L2",
+    "question": "What is the voluntary turnover for the department with a 2024 satisfaction score of 4.2?",
+    "answer": "8.1%",
+    "evidence_hint": "Find 4.2 in 2024 score -> Engineering -> Voluntary Turnover is 8.1%."
+  },
+  {
+    "level": "L2",
+    "question": "How many units of Enterprise Software were sold in the region with 25,575 total units sold?",
+    "answer": "620",
+    "evidence_hint": "Find 25,575 total units -> Asia-Pacific -> Enterprise Software units is 620."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2025 satisfaction score for the department with an average tenure of 3.1 years?",
+    "answer": "4.1",
+    "evidence_hint": "Find 3.1 in Avg Tenure -> Marketing -> 2025 score is 4.1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the North America revenue for the product line that sold 310 units in Europe?",
+    "answer": "$5.3M",
+    "evidence_hint": "Find 310 in Europe units -> Hardware -> North America revenue is $5.3M."
+  },
+  {
+    "level": "L2",
+    "question": "What is the average tenure for the department with a 6.3% voluntary turnover?",
+    "answer": "5.1",
+    "evidence_hint": "Find 6.3% turnover -> Human Resources -> Avg Tenure is 5.1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Europe revenue for the product line that generated $4.1M in Asia-Pacific?",
+    "answer": "$7.2M",
+    "evidence_hint": "Find $4.1M in Asia-Pacific revenue -> Professional Services -> Europe revenue is $7.2M."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 2024 satisfaction score for the department with an average tenure of 4.2 years?",
+    "answer": "3.5",
+    "evidence_hint": "Find 4.2 in Avg Tenure -> Operations -> 2024 score is 3.5."
+  },
+  {
+    "level": "L2",
+    "question": "How many units of Consumer Products were sold in the region with $35.4M total revenue?",
+    "answer": "21,600",
+    "evidence_hint": "Find $35.4M total revenue -> Asia-Pacific -> Consumer Products units is 21,600."
+  },
+  {
+    "level": "L2",
+    "question": "What is the voluntary turnover for the department that had a 2025 satisfaction score of 4.0?",
+    "answer": "7.7%",
+    "evidence_hint": "Find 4.0 in 2025 score -> Finance -> Voluntary Turnover is 7.7%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Asia-Pacific revenue for the product line that sold 2,860 units in Europe?",
+    "answer": "$11.8M",
+    "evidence_hint": "Find 2,860 in Europe units -> Cloud Services -> Asia-Pacific revenue is $11.8M."
+  },
+  {
+    "level": "L3",
+    "question": "Which region generated the highest total revenue?",
+    "answer": "North America",
+    "evidence_hint": "Compare Total Revenue: North America ($49.2M), Europe ($36.2M), Asia-Pacific ($35.4M)."
+  },
+  {
+    "level": "L3",
+    "question": "Which region sold the highest total number of units?",
+    "answer": "Asia-Pacific",
+    "evidence_hint": "Compare Total Units: North America (20,280), Europe (16,000), Asia-Pacific (25,575)."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line generated the most revenue in North America?",
+    "answer": "Cloud Services",
+    "evidence_hint": "Compare North America Revenue column: Cloud Services is highest at $18.1M."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line sold the fewest units in Europe?",
+    "answer": "Hardware",
+    "evidence_hint": "Compare Europe Units column: Hardware is lowest at 310."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in total revenue between North America and Europe?",
+    "answer": "$13.0M",
+    "evidence_hint": "Calculate: $49.2M (North America) - $36.2M (Europe) = $13.0M."
+  },
+  {
+    "level": "L3",
+    "question": "Which department had the highest voluntary turnover rate?",
+    "answer": "Sales",
+    "evidence_hint": "Compare Voluntary Turnover column: Sales is highest at 14.2%."
+  },
+  {
+    "level": "L3",
+    "question": "Which department had the longest average tenure?",
+    "answer": "Human Resources",
+    "evidence_hint": "Compare Avg Tenure column: Human Resources is highest at 5.1 yrs."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Company-wide satisfaction score between 2024 and 2025?",
+    "answer": "0.2",
+    "evidence_hint": "Calculate: 4.1 (2025) - 3.9 (2024) = 0.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which departments saw the largest absolute increase in satisfaction score from 2024 to 2025?",
+    "answer": "Engineering and Operations",
+    "evidence_hint": "Calculate differences: Engineering (4.5-4.2=0.3), Operations (3.8-3.5=0.3). Both increased by 0.3."
+  },
+  {
+    "level": "L3",
+    "question": "Did any department experience a decrease in satisfaction score from 2024 to 2025?",
+    "answer": "No, all departments saw an increase.",
+    "evidence_hint": "Compare 2024 and 2025 scores for all rows; 2025 is strictly greater in every department."
+  },
+  {
+    "level": "L3",
+    "question": "Which product lines generated more revenue in Asia-Pacific than in North America?",
+    "answer": "Hardware and Consumer Products",
+    "evidence_hint": "Compare columns: Hardware ($7.9M > $5.3M) and Consumer Products ($5.4M > $3.6M)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total revenue for Cloud Services across all three regions?",
+    "answer": "$44.2M",
+    "evidence_hint": "Calculate: $18.1M + $14.3M + $11.8M = $44.2M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of units sold for Enterprise Software across all three regions?",
+    "answer": "2,730",
+    "evidence_hint": "Calculate: 1,240 + 870 + 620 = 2,730."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest total revenue?",
+    "answer": "Asia-Pacific",
+    "evidence_hint": "Compare Total Revenue: Asia-Pacific is lowest at $35.4M."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest total number of units sold?",
+    "answer": "Europe",
+    "evidence_hint": "Compare Total Units: Europe is lowest at 16,000."
+  },
+  {
+    "level": "L3",
+    "question": "Which department has the lowest 2025 satisfaction score?",
+    "answer": "Operations",
+    "evidence_hint": "Compare 2025 Satisfaction Score column: Operations is lowest at 3.8."
+  },
+  {
+    "level": "L3",
+    "question": "Which department has the lowest voluntary turnover rate?",
+    "answer": "Human Resources",
+    "evidence_hint": "Compare Voluntary Turnover column: Human Resources is lowest at 6.3%."
+  },
+  {
+    "level": "L3",
+    "question": "Which department has the shortest average tenure?",
+    "answer": "Sales",
+    "evidence_hint": "Compare Avg Tenure column: Sales is lowest at 2.4 yrs."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in voluntary turnover between Sales and Engineering?",
+    "answer": "6.1%",
+    "evidence_hint": "Calculate: 14.2% (Sales) - 8.1% (Engineering) = 6.1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in average tenure between Human Resources and Sales?",
+    "answer": "2.7 yrs",
+    "evidence_hint": "Calculate: 5.1 (HR) - 2.4 (Sales) = 2.7."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line sold the most units in North America?",
+    "answer": "Consumer Products",
+    "evidence_hint": "Compare North America Units column: Consumer Products is highest at 14,400."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line generated the least revenue in Europe?",
+    "answer": "Consumer Products",
+    "evidence_hint": "Compare Europe Revenue column: Consumer Products is lowest at $2.9M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total revenue for Hardware across all three regions?",
+    "answer": "$16.3M",
+    "evidence_hint": "Calculate: $5.3M + $3.1M + $7.9M = $16.3M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of units sold for Consumer Products across all three regions?",
+    "answer": "47,600",
+    "evidence_hint": "Calculate: 14,400 + 11,600 + 21,600 = 47,600."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line has the highest revenue in Europe?",
+    "answer": "Cloud Services",
+    "evidence_hint": "Compare Europe Revenue column: Cloud Services is highest at $14.3M."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line has the lowest revenue in Asia-Pacific?",
+    "answer": "Professional Services",
+    "evidence_hint": "Compare Asia-Pacific Revenue column: Professional Services is lowest at $4.1M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in units sold for Cloud Services between North America and Asia-Pacific?",
+    "answer": "1,260",
+    "evidence_hint": "Calculate: 3,620 (North America) - 2,360 (Asia-Pacific) = 1,260."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in revenue for Professional Services between North America and Europe?",
+    "answer": "$2.6M",
+    "evidence_hint": "Calculate: $9.8M (North America) - $7.2M (Europe) = $2.6M."
+  },
+  {
+    "level": "L3",
+    "question": "Which department had the highest 2024 satisfaction score?",
+    "answer": "Engineering",
+    "evidence_hint": "Compare 2024 Satisfaction Score column: Engineering is highest at 4.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which department had the highest 2025 satisfaction score?",
+    "answer": "Engineering",
+    "evidence_hint": "Compare 2025 Satisfaction Score column: Engineering is highest at 4.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many departments have a voluntary turnover rate higher than the Company-wide average?",
+    "answer": "Three",
+    "evidence_hint": "Company-wide is 9.9%. Sales (14.2%), Marketing (10.5%), and Operations (12.8%) are higher."
+  },
+  {
+    "level": "L3",
+    "question": "How many departments have an average tenure lower than the Company-wide average?",
+    "answer": "Three",
+    "evidence_hint": "Company-wide is 3.9. Engineering (3.8), Sales (2.4), and Marketing (3.1) are lower."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total revenue for Professional Services across all three regions?",
+    "answer": "$21.1M",
+    "evidence_hint": "Calculate: $9.8M + $7.2M + $4.1M = $21.1M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of units sold for Hardware across all three regions?",
+    "answer": "1,630",
+    "evidence_hint": "Calculate: 530 + 310 + 790 = 1,630."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line sold the fewest units in North America?",
+    "answer": "Professional Services",
+    "evidence_hint": "Compare North America Units column: Professional Services is lowest at 490."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line sold the most units in Asia-Pacific?",
+    "answer": "Consumer Products",
+    "evidence_hint": "Compare Asia-Pacific Units column: Consumer Products is highest at 21,600."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in revenue for Enterprise Software between Europe and Asia-Pacific?",
+    "answer": "$2.5M",
+    "evidence_hint": "Calculate: $8.7M (Europe) - $6.2M (Asia-Pacific) = $2.5M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in units sold for Consumer Products between Asia-Pacific and Europe?",
+    "answer": "10,000",
+    "evidence_hint": "Calculate: 21,600 (Asia-Pacific) - 11,600 (Europe) = 10,000."
+  },
+  {
+    "level": "L3",
+    "question": "Which department had the lowest 2024 satisfaction score?",
+    "answer": "Operations",
+    "evidence_hint": "Compare 2024 Satisfaction Score column: Operations is lowest at 3.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the 2025 satisfaction score between Engineering and Sales?",
+    "answer": "0.6",
+    "evidence_hint": "Calculate: 4.5 (Engineering) - 3.9 (Sales) = 0.6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in voluntary turnover between Operations and Finance?",
+    "answer": "5.1%",
+    "evidence_hint": "Calculate: 12.8% (Operations) - 7.7% (Finance) = 5.1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total revenue for Consumer Products across all three regions?",
+    "answer": "$11.9M",
+    "evidence_hint": "Calculate: $3.6M + $2.9M + $5.4M = $11.9M."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of units sold for Professional Services across all three regions?",
+    "answer": "1,055",
+    "evidence_hint": "Calculate: 490 + 360 + 205 = 1,055."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line generated the least revenue in North America?",
+    "answer": "Consumer Products",
+    "evidence_hint": "Compare North America Revenue column: Consumer Products is lowest at $3.6M."
+  },
+  {
+    "level": "L3",
+    "question": "Which product line sold the fewest units in Asia-Pacific?",
+    "answer": "Professional Services",
+    "evidence_hint": "Compare Asia-Pacific Units column: Professional Services is lowest at 205."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in total units sold between North America and Europe?",
+    "answer": "4,280",
+    "evidence_hint": "Calculate: 20,280 (North America) - 16,000 (Europe) = 4,280."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in total revenue between Europe and Asia-Pacific?",
+    "answer": "$0.8M",
+    "evidence_hint": "Calculate: $36.2M (Europe) - $35.4M (Asia-Pacific) = $0.8M."
+  },
+  {
+    "level": "L3",
+    "question": "How many departments have a 2025 satisfaction score of 4.0 or higher?",
+    "answer": "Four",
+    "evidence_hint": "Count departments with >= 4.0: Engineering (4.5), Marketing (4.1), Human Resources (4.3), Finance (4.0)."
+  },
+  {
+    "level": "L3",
+    "question": "How many departments have a voluntary turnover rate below 10%?",
+    "answer": "Three",
+    "evidence_hint": "Count departments with < 10%: Engineering (8.1%), Human Resources (6.3%), Finance (7.7%)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions from highest to lowest total revenue.",
+    "answer": "North America, Europe, Asia-Pacific.",
+    "evidence_hint": "Compare Total Revenue: North America ($49.2M) > Europe ($36.2M) > Asia-Pacific ($35.4M)."
+  }
+]

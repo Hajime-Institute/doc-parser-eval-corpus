@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the top left?",
+    "answer": "26",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What chapter is this page from?",
+    "answer": "CHAPTER 2",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the figure number for the charts?",
+    "answer": "FIG.2.3.",
+    "evidence_hint": "Caption below the charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the figure?",
+    "answer": "Electric and non-electric energy growth rate relative to GDP growth rate (from [1]).",
+    "evidence_hint": "Caption below the charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for the charts?",
+    "answer": "Annual average growth rate (AAGR) in per capita energy use / AAGR of GDP per capita",
+    "evidence_hint": "Vertical text along the left side of the charts."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two time periods shown above the charts?",
+    "answer": "1960-1973 and 1973-1980",
+    "evidence_hint": "Titles above the top and bottom charts."
+  },
+  {
+    "level": "L1",
+    "question": "Name the six countries listed on the x-axis.",
+    "answer": "Italy, France, FRG, UK, Japan, USA",
+    "evidence_hint": "Labels between the two charts."
+  },
+  {
+    "level": "L1",
+    "question": "What does the cross-hatched bar represent in the legend?",
+    "answer": "Total energy",
+    "evidence_hint": "Legend on the right side of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does the empty bar represent in the legend?",
+    "answer": "Electrical energy",
+    "evidence_hint": "Legend on the right side of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does the diagonal-lined bar represent in the legend?",
+    "answer": "Non-electrical energy",
+    "evidence_hint": "Legend on the right side of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Electrical energy for Italy in the 1960-1973 period?",
+    "answer": "1.8",
+    "evidence_hint": "Empty bar above Italy in the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Total energy for the UK in the 1960-1973 period?",
+    "answer": "0.4",
+    "evidence_hint": "Cross-hatched bar above UK in the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Non-electrical energy for the USA in the 1973-1980 period?",
+    "answer": "-1.2",
+    "evidence_hint": "Diagonal-lined bar below USA in the bottom chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Electrical energy for France in the 1973-1980 period?",
+    "answer": "1.9",
+    "evidence_hint": "Empty bar above France in the bottom chart."
+  },
+  {
+    "level": "L1",
+    "question": "How long do developmental shifts typically take to accomplish according to the text?",
+    "answer": "Decades or even lifetimes",
+    "evidence_hint": "First sentence of the text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What timeframe might a system planner be concentrating on according to the text?",
+    "answer": "The next 10-20 years",
+    "evidence_hint": "End of the first sentence in the text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What type of analysis has usually resulted in higher correlations?",
+    "answer": "Analysis of the relationship between energy and GDP across time for a particular nation",
+    "evidence_hint": "Second sentence of the text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What type of comparisons usually result in lower correlations than across time for a particular nation?",
+    "answer": "Cross-sectional comparisons among nations",
+    "evidence_hint": "Second sentence of the text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What year is mentioned in the text as a turning point for these correlations?",
+    "answer": "1973",
+    "evidence_hint": "Last sentence of the text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Total energy for Japan in the 1973-1980 period?",
+    "answer": "-0.2",
+    "evidence_hint": "Cross-hatched bar below Japan in the bottom chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 chart, what is the Non-electrical energy value for the country with a Total energy value of 1.0 and an Electrical energy value of 1.8?",
+    "answer": "0.8",
+    "evidence_hint": "Locate FRG (Total 1.0, Elec 1.8), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Electrical energy value for the country with a Total energy of 1.7?",
+    "answer": "1.8",
+    "evidence_hint": "Locate Italy (Total 1.7), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 chart, what is the Total energy value for the country with an Electrical energy of 0.3?",
+    "answer": "-1.5",
+    "evidence_hint": "Locate UK (Elec 0.3), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Total energy value for the country with a Non-electrical energy of 1.1?",
+    "answer": "1.2",
+    "evidence_hint": "Locate France (Non-elec 1.1), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Non-electrical energy value for the country with a Total energy of -0.5?",
+    "answer": "-1.2",
+    "evidence_hint": "Locate USA (Total -0.5), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 chart, what is the Electrical energy value for the country with a Non-electrical energy of 1.0?",
+    "answer": "1.2",
+    "evidence_hint": "Locate Japan (Non-elec 1.0), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Electrical energy value for the country with a Total energy of 0.1?",
+    "answer": "1.4",
+    "evidence_hint": "Locate FRG (Total 0.1), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Non-electrical energy value for the country with an Electrical energy of 2.0?",
+    "answer": "-0.2",
+    "evidence_hint": "Locate UK (Elec 2.0), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 chart, what are the three values for Italy?",
+    "answer": "Total energy: 1.7, Electrical energy: 1.8, Non-electrical energy: 1.4",
+    "evidence_hint": "Read all three bars for Italy in the top chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 chart, what are the three values for Japan?",
+    "answer": "Total energy: -0.2, Electrical energy: 1.0, Non-electrical energy: -0.8",
+    "evidence_hint": "Read all three bars for Japan in the bottom chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 chart, what is the Total energy value for the country with a Non-electrical energy of -0.7?",
+    "answer": "-0.1",
+    "evidence_hint": "Locate France (Non-elec -0.7), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Total energy value for the country with an Electrical energy of 1.9?",
+    "answer": "1.0",
+    "evidence_hint": "Locate USA (Elec 1.9), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Non-electrical energy value for the country with an Electrical energy of 1.0?",
+    "answer": "-0.8",
+    "evidence_hint": "Locate Japan (Elec 1.0), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 chart, what is the Non-electrical energy value for the country with a Total energy of 1.2?",
+    "answer": "1.1",
+    "evidence_hint": "Locate France (Total 1.2), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Electrical energy value for the country with a Non-electrical energy of -2.2?",
+    "answer": "0.3",
+    "evidence_hint": "Locate UK (Non-elec -2.2), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Electrical energy value for the country with a Total energy of 1.1?",
+    "answer": "1.2",
+    "evidence_hint": "Locate Japan (Total 1.1), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 chart, what is the Total energy value for the country with a Non-electrical energy of -0.5?",
+    "answer": "-0.1",
+    "evidence_hint": "Locate Italy (Non-elec -0.5), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Total energy value for the country with a Non-electrical energy of 0.7?",
+    "answer": "1.0",
+    "evidence_hint": "Locate USA (Non-elec 0.7), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Non-electrical energy value for the country with an Electrical energy of 1.3?",
+    "answer": "-1.2",
+    "evidence_hint": "Locate USA (Elec 1.3), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 chart, what is the Electrical energy value for the country with a Non-electrical energy of 0.8?",
+    "answer": "1.8",
+    "evidence_hint": "Locate FRG (Non-elec 0.8), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Total energy value for the country with an Electrical energy of 1.9?",
+    "answer": "-0.1",
+    "evidence_hint": "Locate France (Elec 1.9), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Non-electrical energy value for the country with a Total energy of 0.4?",
+    "answer": "-0.2",
+    "evidence_hint": "Locate UK (Total 0.4), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 chart, what is the Electrical energy value for the country with a Total energy of -0.2?",
+    "answer": "1.0",
+    "evidence_hint": "Locate Japan (Total -0.2), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Total energy value for the country with an Electrical energy of 1.5?",
+    "answer": "1.2",
+    "evidence_hint": "Locate France (Elec 1.5), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "Which country had an Electrical energy value of 1.4 in the 1973-1980 period besides Italy?",
+    "answer": "FRG",
+    "evidence_hint": "Scan the 1973-1980 chart for empty bars with a value of 1.4."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Non-electrical energy value for the country with a Total energy of -1.5?",
+    "answer": "-2.2",
+    "evidence_hint": "Locate UK (Total -1.5), then read its Non-electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 chart, what is the Electrical energy value for the country with a Total energy of 1.7?",
+    "answer": "1.8",
+    "evidence_hint": "Locate Italy (Total 1.7), then read its Electrical value."
+  },
+  {
+    "level": "L2",
+    "question": "Which country had a Total energy value of 1.0 in the 1960-1973 period besides FRG?",
+    "answer": "USA",
+    "evidence_hint": "Scan the 1960-1973 chart for cross-hatched bars with a value of 1.0."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1973-1980 period, what is the Total energy value for the country with a Non-electrical energy of -0.3?",
+    "answer": "0.1",
+    "evidence_hint": "Locate FRG (Non-elec -0.3), then read its Total energy value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 1960-1973 period, what is the Non-electrical energy value for the country with an Electrical energy of 1.9?",
+    "answer": "0.7",
+    "evidence_hint": "Locate USA (Elec 1.9), then read its Non-electrical value."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total energy value for Italy change from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "It decreased by 1.8 (from 1.7 to -0.1).",
+    "evidence_hint": "Compare Italy's Total energy in top chart (1.7) and bottom chart (-0.1)."
+  },
+  {
+    "level": "L3",
+    "question": "Which country experienced the largest drop in Total energy between the two time periods?",
+    "answer": "UK",
+    "evidence_hint": "Calculate differences: Italy (1.8), France (1.3), FRG (0.9), UK (1.9), Japan (1.3), USA (1.5). UK is largest."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, which country had the highest Total energy value?",
+    "answer": "Italy",
+    "evidence_hint": "Compare all cross-hatched bars in the top chart; Italy is 1.7."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, which country had the lowest Non-electrical energy value?",
+    "answer": "UK",
+    "evidence_hint": "Compare all diagonal-lined bars in the bottom chart; UK is -2.2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Electrical energy values for all six countries in the 1960-1973 period?",
+    "answer": "1.7",
+    "evidence_hint": "Calculate: (1.8 + 1.5 + 1.8 + 2.0 + 1.2 + 1.9) / 6 = 10.2 / 6 = 1.7."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries had a negative Total energy value in the 1973-1980 period?",
+    "answer": "Five",
+    "evidence_hint": "Count cross-hatched bars below 0 in the bottom chart: Italy, France, UK, Japan, USA."
+  },
+  {
+    "level": "L3",
+    "question": "Which country is the only one to have a positive Total energy value in the 1973-1980 period?",
+    "answer": "FRG",
+    "evidence_hint": "Look for the only cross-hatched bar above 0 in the bottom chart (FRG is 0.1)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, what is the difference between the highest and lowest Electrical energy values?",
+    "answer": "0.8",
+    "evidence_hint": "Highest is UK (2.0), lowest is Japan (1.2). 2.0 - 1.2 = 0.8."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Electrical energy value for France increase from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "0.4",
+    "evidence_hint": "France Elec 1960-1973 is 1.5; 1973-1980 is 1.9. 1.9 - 1.5 = 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the smallest difference between its Electrical and Non-electrical energy values in the 1960-1973 period?",
+    "answer": "Japan",
+    "evidence_hint": "Calculate differences: Italy (0.4), France (0.4), FRG (1.0), UK (2.2), Japan (0.2), USA (1.2). Japan is smallest."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, what is the sum of the Total energy values for all six countries?",
+    "answer": "-2.3",
+    "evidence_hint": "Calculate: -0.1 + (-0.1) + 0.1 + (-1.5) + (-0.2) + (-0.5) = -2.3."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the largest difference between its Electrical and Non-electrical energy values in the 1973-1980 period?",
+    "answer": "France",
+    "evidence_hint": "Calculate differences: Italy (1.9), France (2.6), FRG (1.7), UK (2.5), Japan (1.8), USA (2.5). France is largest."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries had a negative Non-electrical energy value in the 1960-1973 period?",
+    "answer": "One",
+    "evidence_hint": "Count diagonal-lined bars below 0 in the top chart: only UK (-0.2)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, how many countries had a negative Non-electrical energy value?",
+    "answer": "Six",
+    "evidence_hint": "Count diagonal-lined bars below 0 in the bottom chart: all six countries."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the UK's Electrical energy in 1960-1973 to its Electrical energy in 1973-1980?",
+    "answer": "2.0 to 0.3 (or approximately 6.67:1)",
+    "evidence_hint": "UK Elec 1960-1973 is 2.0; 1973-1980 is 0.3."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's Total energy value remained the closest to zero in the 1973-1980 period?",
+    "answer": "Italy, France, and FRG",
+    "evidence_hint": "Italy (-0.1), France (-0.1), and FRG (0.1) all have an absolute value of 0.1."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, which country had a Total energy value exactly halfway between those of France and USA?",
+    "answer": "Japan",
+    "evidence_hint": "France is 1.2, USA is 1.0. Halfway is 1.1, which is Japan."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Non-electrical energy value for the USA decrease from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "1.9",
+    "evidence_hint": "USA Non-elec 1960-1973 is 0.7; 1973-1980 is -1.2. 0.7 - (-1.2) = 1.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the highest Electrical energy value in the 1973-1980 period?",
+    "answer": "France",
+    "evidence_hint": "Compare all empty bars in the bottom chart; France is 1.9."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, what is the sum of the Non-electrical energy values for all six countries?",
+    "answer": "4.8",
+    "evidence_hint": "Calculate: 1.4 + 1.1 + 0.8 - 0.2 + 1.0 + 0.7 = 4.8."
+  },
+  {
+    "level": "L3",
+    "question": "Which country experienced a decrease in its Electrical energy value between the two time periods?",
+    "answer": "Italy, FRG, UK, Japan, and USA",
+    "evidence_hint": "Compare empty bars between top and bottom charts. All decreased except France."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries experienced an increase in their Electrical energy value between the two time periods?",
+    "answer": "One",
+    "evidence_hint": "Compare empty bars between top and bottom charts. Only France increased (1.5 to 1.9)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, what is the difference between the highest and lowest Non-electrical energy values?",
+    "answer": "1.9",
+    "evidence_hint": "Highest is FRG (-0.3), lowest is UK (-2.2). -0.3 - (-2.2) = 1.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the lowest Total energy value in the 1960-1973 period?",
+    "answer": "UK",
+    "evidence_hint": "Compare all cross-hatched bars in the top chart; UK is 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total energy value for Japan decrease from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "1.3",
+    "evidence_hint": "Japan Total 1960-1973 is 1.1; 1973-1980 is -0.2. 1.1 - (-0.2) = 1.3."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, which country's Electrical energy value was more than double its Non-electrical energy value?",
+    "answer": "FRG and USA",
+    "evidence_hint": "FRG (1.8 > 2*0.8) and USA (1.9 > 2*0.7)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Total energy values for Italy and France in the 1960-1973 period?",
+    "answer": "2.9",
+    "evidence_hint": "Italy is 1.7, France is 1.2. 1.7 + 1.2 = 2.9."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, what is the sum of the Electrical energy values for FRG and UK?",
+    "answer": "1.7",
+    "evidence_hint": "FRG is 1.4, UK is 0.3. 1.4 + 0.3 = 1.7."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the largest drop in Non-electrical energy between the two time periods?",
+    "answer": "UK",
+    "evidence_hint": "Calculate drops: Italy (1.9), France (1.8), FRG (1.1), UK (2.0), Japan (1.8), USA (1.9). UK is largest."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, what is the difference between Italy's Total energy and the UK's Total energy?",
+    "answer": "1.3",
+    "evidence_hint": "Italy is 1.7, UK is 0.4. 1.7 - 0.4 = 1.3."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Electrical energy value for the USA decrease from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "0.6",
+    "evidence_hint": "USA Elec 1960-1973 is 1.9; 1973-1980 is 1.3. 1.9 - 1.3 = 0.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the highest Non-electrical energy value in the 1960-1973 period?",
+    "answer": "Italy",
+    "evidence_hint": "Compare all diagonal-lined bars in the top chart; Italy is 1.4."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, which country had the highest Non-electrical energy value?",
+    "answer": "FRG",
+    "evidence_hint": "Compare all diagonal-lined bars in the bottom chart; FRG is -0.3 (closest to 0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Total energy values for all six countries in the 1973-1980 period?",
+    "answer": "-0.383",
+    "evidence_hint": "Calculate: (-0.1 - 0.1 + 0.1 - 1.5 - 0.2 - 0.5) / 6 = -2.3 / 6 = -0.383."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries had an Electrical energy value greater than 1.5 in the 1960-1973 period?",
+    "answer": "Four",
+    "evidence_hint": "Count empty bars > 1.5 in top chart: Italy (1.8), FRG (1.8), UK (2.0), USA (1.9)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, how many countries had an Electrical energy value less than 1.0?",
+    "answer": "One",
+    "evidence_hint": "Count empty bars < 1.0 in bottom chart: only UK (0.3)."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's Total energy value in 1960-1973 was exactly equal to Japan's Non-electrical energy value in the same period?",
+    "answer": "FRG and USA",
+    "evidence_hint": "Japan Non-elec is 1.0. FRG and USA Total energy are both 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Non-electrical energy value for France decrease from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "1.8",
+    "evidence_hint": "France Non-elec 1960-1973 is 1.1; 1973-1980 is -0.7. 1.1 - (-0.7) = 1.8."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, what is the sum of the Electrical energy values for Italy, France, and FRG?",
+    "answer": "5.1",
+    "evidence_hint": "Italy is 1.8, France is 1.5, FRG is 1.8. 1.8 + 1.5 + 1.8 = 5.1."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the smallest drop in Total energy between the two time periods?",
+    "answer": "FRG",
+    "evidence_hint": "Calculate drops: Italy (1.8), France (1.3), FRG (0.9), UK (1.9), Japan (1.3), USA (1.5). FRG is smallest."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, what is the difference between the USA's Electrical energy and its Non-electrical energy?",
+    "answer": "2.5",
+    "evidence_hint": "USA Elec is 1.3, Non-elec is -1.2. 1.3 - (-1.2) = 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total energy value for France decrease from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "1.3",
+    "evidence_hint": "France Total 1960-1973 is 1.2; 1973-1980 is -0.1. 1.2 - (-0.1) = 1.3."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the lowest Electrical energy value in the 1960-1973 period?",
+    "answer": "Japan",
+    "evidence_hint": "Compare all empty bars in the top chart; Japan is 1.2."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, what is the sum of the Non-electrical energy values for Japan and USA?",
+    "answer": "-2.0",
+    "evidence_hint": "Japan is -0.8, USA is -1.2. -0.8 + (-1.2) = -2.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries had a Total energy value greater than 1.0 in the 1960-1973 period?",
+    "answer": "Three",
+    "evidence_hint": "Count cross-hatched bars > 1.0 in top chart: Italy (1.7), France (1.2), Japan (1.1)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1960-1973 period, what is the difference between the UK's Electrical energy and its Total energy?",
+    "answer": "1.6",
+    "evidence_hint": "UK Elec is 2.0, Total is 0.4. 2.0 - 0.4 = 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's Electrical energy value in 1973-1980 was exactly equal to Italy's Non-electrical energy value in 1960-1973?",
+    "answer": "Italy and FRG",
+    "evidence_hint": "Italy Non-elec 1960-1973 is 1.4. Italy and FRG Elec 1973-1980 are both 1.4."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Non-electrical energy value for FRG decrease from the 1960-1973 period to the 1973-1980 period?",
+    "answer": "1.1",
+    "evidence_hint": "FRG Non-elec 1960-1973 is 0.8; 1973-1980 is -0.3. 0.8 - (-0.3) = 1.1."
+  },
+  {
+    "level": "L3",
+    "question": "In the 1973-1980 period, what is the difference between France's Electrical energy and Italy's Electrical energy?",
+    "answer": "0.5",
+    "evidence_hint": "France is 1.9, Italy is 1.4. 1.9 - 1.4 = 0.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which country had the largest difference between its Total energy in 1960-1973 and its Total energy in 1973-1980?",
+    "answer": "UK",
+    "evidence_hint": "UK went from 0.4 to -1.5, a difference of 1.9, which is the largest among all countries."
+  }
+]

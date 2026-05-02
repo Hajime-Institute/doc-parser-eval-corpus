@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "Rolling S&P 500 Returns Since 1950",
+    "evidence_hint": "Top left title text."
+  },
+  {
+    "level": "L1",
+    "question": "What does the dashed black line represent?",
+    "answer": "The average return for each rolling chart.",
+    "evidence_hint": "Text paragraph on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the most recent value for the Rolling 5-Year Annualized Return?",
+    "answer": "16.47",
+    "evidence_hint": "Label at the end of the top chart's line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the most recent value for the Rolling 10-Year Annualized Return?",
+    "answer": "15.30",
+    "evidence_hint": "Label at the end of the middle chart's line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the most recent value for the Rolling 15-Year Annualized Return?",
+    "answer": "14.64",
+    "evidence_hint": "Label at the end of the bottom chart's line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the data as stated in the footer?",
+    "answer": "9/30/2025",
+    "evidence_hint": "Footer text at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the source of the data?",
+    "answer": "Cetera Investment Management, FactSet, Standard & Poor’s.",
+    "evidence_hint": "Footer text starting with 'Source:'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number?",
+    "answer": "16",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the example date range given for the most recent 5-year rolling return?",
+    "answer": "10/1/2020 through 9/30/2025",
+    "evidence_hint": "Text paragraph on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What holding periods are shown in the charts?",
+    "answer": "5, 10, and 15-year",
+    "evidence_hint": "Text paragraph on the right side and chart titles."
+  },
+  {
+    "level": "L1",
+    "question": "Are dividend reinvestments included in the returns?",
+    "answer": "Yes, the text states '(including dividend reinvestment)'.",
+    "evidence_hint": "Text paragraph on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "How frequently are returns calculated according to the text?",
+    "answer": "Through the end of each quarter.",
+    "evidence_hint": "Text paragraph on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for the top chart?",
+    "answer": "Rolling 5-Year Annualized Return (%)",
+    "evidence_hint": "Top left of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for the middle chart?",
+    "answer": "Rolling 10-Year Annualized Return (%)",
+    "evidence_hint": "Top left of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for the bottom chart?",
+    "answer": "Rolling 15-Year Annualized Return (%)",
+    "evidence_hint": "Top left of the third chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the starting year on the x-axis?",
+    "answer": "1950",
+    "evidence_hint": "Bottom left of the x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ending year on the x-axis?",
+    "answer": "2025",
+    "evidence_hint": "Bottom right of the x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the investment management company in the footer?",
+    "answer": "Cetera Investment Management",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What does the text say about shorter holding periods?",
+    "answer": "Shorter holding periods have larger variability in returns.",
+    "evidence_hint": "Last sentence of the text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What index is being tracked in the charts?",
+    "answer": "S&P 500",
+    "evidence_hint": "Main title and text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart has a y-axis that goes down to -5?",
+    "answer": "The Rolling 10-Year Annualized Return (%) chart.",
+    "evidence_hint": "Y-axis of the middle chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the most recent 5-year and 10-year annualized returns?",
+    "answer": "1.17",
+    "evidence_hint": "16.47 (5-year) minus 15.30 (10-year)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the most recent 10-year and 15-year annualized returns?",
+    "answer": "0.66",
+    "evidence_hint": "15.30 (10-year) minus 14.64 (15-year)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the most recent 5-year and 15-year annualized returns?",
+    "answer": "1.83",
+    "evidence_hint": "16.47 (5-year) minus 14.64 (15-year)."
+  },
+  {
+    "level": "L2",
+    "question": "Which holding period has the highest most recent annualized return?",
+    "answer": "The 5-year holding period (16.47).",
+    "evidence_hint": "Comparing the labels 16.47, 15.30, and 14.64."
+  },
+  {
+    "level": "L2",
+    "question": "Which holding period has the lowest most recent annualized return?",
+    "answer": "The 15-year holding period (14.64).",
+    "evidence_hint": "Comparing the labels 16.47, 15.30, and 14.64."
+  },
+  {
+    "level": "L2",
+    "question": "In the 5-year rolling return chart, what is the value of the gridline immediately above 0?",
+    "answer": "10",
+    "evidence_hint": "Y-axis labels on the top chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 10-year rolling return chart, what is the value of the gridline immediately above 0?",
+    "answer": "5",
+    "evidence_hint": "Y-axis labels on the middle chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 15-year rolling return chart, what is the value of the gridline immediately above 0?",
+    "answer": "5",
+    "evidence_hint": "Y-axis labels on the bottom chart."
+  },
+  {
+    "level": "L2",
+    "question": "Around what year does the 10-year rolling return experience its lowest point?",
+    "answer": "Around 2008/2009.",
+    "evidence_hint": "Visual inspection of the lowest dip in the middle chart."
+  },
+  {
+    "level": "L2",
+    "question": "Around what year does the 5-year rolling return experience its lowest point?",
+    "answer": "Around 2008/2009.",
+    "evidence_hint": "Visual inspection of the lowest dip in the top chart."
+  },
+  {
+    "level": "L2",
+    "question": "Around what year does the 15-year rolling return experience its lowest point?",
+    "answer": "Around 2010-2012.",
+    "evidence_hint": "Visual inspection of the lowest dip in the bottom chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest y-axis value shown on the 5-year rolling return chart?",
+    "answer": "30",
+    "evidence_hint": "Top value on the y-axis of the first chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest y-axis value shown on the 10-year rolling return chart?",
+    "answer": "25",
+    "evidence_hint": "Top value on the y-axis of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest y-axis value shown on the 15-year rolling return chart?",
+    "answer": "20",
+    "evidence_hint": "Top value on the y-axis of the third chart."
+  },
+  {
+    "level": "L2",
+    "question": "How many sub-charts are included under the main title?",
+    "answer": "Three sub-charts.",
+    "evidence_hint": "Counting the distinct line charts presented."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between the years labeled on the x-axis?",
+    "answer": "5 years.",
+    "evidence_hint": "Observing the sequence 1950, 1955, 1960, etc."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 15-year rolling return chart show any negative returns?",
+    "answer": "No, the lowest value is above 0.",
+    "evidence_hint": "Observing the bottom chart's line relative to the 0 gridline."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 10-year rolling return chart show any negative returns?",
+    "answer": "Yes, it dips below 0.",
+    "evidence_hint": "Observing the middle chart's line relative to the 0 gridline."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 5-year rolling return chart show any negative returns?",
+    "answer": "Yes, it dips below 0.",
+    "evidence_hint": "Observing the top chart's line relative to the 0 gridline."
+  },
+  {
+    "level": "L2",
+    "question": "What visual element represents the average return for the 15-year rolling chart?",
+    "answer": "The dashed black line.",
+    "evidence_hint": "Combining the text description with the bottom chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart has a dashed black line representing its average return?",
+    "answer": "All three charts (5, 10, and 15-year) have a dashed black line.",
+    "evidence_hint": "Visual inspection of all three charts."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text indicate that the dashed black line represents the median or the average return?",
+    "answer": "It represents the average return.",
+    "evidence_hint": "Reading the text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the most recent 5-year return, and what date range does it cover?",
+    "answer": "16.47, covering 10/1/2020 through 9/30/2025.",
+    "evidence_hint": "Combining the chart label and the text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Who provided the data, and what is the 'as of' date?",
+    "answer": "Cetera Investment Management, FactSet, Standard & Poor’s, as of 9/30/2025.",
+    "evidence_hint": "Combining information from the footer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the holding period length and return variability?",
+    "answer": "Shorter holding periods have larger variability in returns.",
+    "evidence_hint": "Last sentence of the text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart shows the largest variability in returns?",
+    "answer": "The Rolling 5-Year Annualized Return chart.",
+    "evidence_hint": "Applying the text's rule about shorter holding periods to the charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart shows the smallest variability in returns?",
+    "answer": "The Rolling 15-Year Annualized Return chart.",
+    "evidence_hint": "Applying the text's rule about shorter holding periods to the charts."
+  },
+  {
+    "level": "L2",
+    "question": "In the 5-year chart, is the peak around 1985 higher or lower than the peak around 1960?",
+    "answer": "Higher.",
+    "evidence_hint": "Comparing the y-values of the peaks in the top chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the 10-year chart, is the peak around 1960 higher or lower than the peak around 1990?",
+    "answer": "Higher.",
+    "evidence_hint": "Comparing the y-values of the peaks in the middle chart."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the lowest points of the 5-year and 10-year rolling returns; which one drops to a lower percentage?",
+    "answer": "The 5-year rolling return drops to a lower percentage.",
+    "evidence_hint": "The 5-year chart drops significantly below 0, while the 10-year chart only drops slightly below 0."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the lowest points of the 10-year and 15-year rolling returns; which one drops to a lower percentage?",
+    "answer": "The 10-year rolling return drops to a lower percentage.",
+    "evidence_hint": "The 10-year chart drops below 0, while the 15-year chart stays above 0."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 15-year rolling return line ever touch or cross the 20% mark on the y-axis?",
+    "answer": "No, it stays below 20%.",
+    "evidence_hint": "Visual inspection of the bottom chart's maximum height."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 10-year rolling return line ever touch or cross the 25% mark on the y-axis?",
+    "answer": "No, it stays below 25%.",
+    "evidence_hint": "Visual inspection of the middle chart's maximum height."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 5-year rolling return line ever touch or cross the 30% mark on the y-axis?",
+    "answer": "Yes, it touches or slightly crosses the 30% mark around 1999.",
+    "evidence_hint": "Visual inspection of the top chart's peak near the year 2000."
+  },
+  {
+    "level": "L3",
+    "question": "Between the years 2000 and 2010, how many distinct times does the 5-year rolling return drop below the 0% line?",
+    "answer": "Twice.",
+    "evidence_hint": "Observing the top chart dipping below 0 around 2002 and again around 2008."
+  },
+  {
+    "level": "L3",
+    "question": "Between the years 2000 and 2010, how many distinct times does the 10-year rolling return drop below the 0% line?",
+    "answer": "Once.",
+    "evidence_hint": "Observing the middle chart dipping below 0 around 2008/2009."
+  },
+  {
+    "level": "L3",
+    "question": "Between the years 2000 and 2010, does the 15-year rolling return ever drop below the 0% line?",
+    "answer": "No.",
+    "evidence_hint": "Observing the bottom chart staying above 0 during that decade."
+  },
+  {
+    "level": "L3",
+    "question": "Is the dashed black line representing the average return in the 5-year chart positioned above or below the 10% mark?",
+    "answer": "Above the 10% mark.",
+    "evidence_hint": "Locating the dashed line relative to the 10 gridline in the top chart."
+  },
+  {
+    "level": "L3",
+    "question": "Is the dashed black line representing the average return in the 10-year chart positioned above or below the 10% mark?",
+    "answer": "Above the 10% mark.",
+    "evidence_hint": "Locating the dashed line relative to the 10 gridline in the middle chart."
+  },
+  {
+    "level": "L3",
+    "question": "Is the dashed black line representing the average return in the 15-year chart positioned above or below the 10% mark?",
+    "answer": "Above the 10% mark.",
+    "evidence_hint": "Locating the dashed line relative to the 10 gridline in the bottom chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual placement of the dashed black lines, do the average returns for the 5, 10, and 15-year periods appear to be approximately the same, or vastly different?",
+    "answer": "They appear to be approximately the same (all slightly above 10%).",
+    "evidence_hint": "Comparing the vertical position of the dashed lines across all three charts."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart exhibits greater volatility in the 1970s: the 5-year rolling return or the 15-year rolling return?",
+    "answer": "The 5-year rolling return.",
+    "evidence_hint": "Comparing the amplitude of the line movements between 1970 and 1980 in the top and bottom charts."
+  },
+  {
+    "level": "L3",
+    "question": "In which decade (e.g., 1970s, 2000s) does the 10-year rolling return hit its absolute lowest point on the chart?",
+    "answer": "The 2000s (specifically around 2008/2009).",
+    "evidence_hint": "Finding the global minimum on the middle chart."
+  },
+  {
+    "level": "L3",
+    "question": "In which decade does the 5-year rolling return hit its absolute lowest point on the chart?",
+    "answer": "The 2000s (specifically around 2008/2009).",
+    "evidence_hint": "Finding the global minimum on the top chart."
+  },
+  {
+    "level": "L3",
+    "question": "In which decade does the 15-year rolling return hit its absolute lowest point on the chart?",
+    "answer": "The 2010s (specifically around 2010-2012).",
+    "evidence_hint": "Finding the global minimum on the bottom chart."
+  },
+  {
+    "level": "L3",
+    "question": "Around the year 2000, all three charts show a peak. Which holding period's peak is the highest in terms of percentage?",
+    "answer": "The 5-year holding period.",
+    "evidence_hint": "Comparing the peak values around the year 2000 across all three charts."
+  },
+  {
+    "level": "L3",
+    "question": "Around the year 2008/2009, all three charts show a trough. Which holding period's trough is the lowest in terms of percentage?",
+    "answer": "The 5-year holding period.",
+    "evidence_hint": "Comparing the trough values around 2008/2009 across all three charts."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average of the three most recent annualized returns labeled on the charts (16.47, 15.30, 14.64).",
+    "answer": "15.47.",
+    "evidence_hint": "(16.47 + 15.30 + 14.64) / 3 = 15.47."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor's 15-year holding period ended in 2010, would their annualized return be positive or negative based on the chart?",
+    "answer": "Positive.",
+    "evidence_hint": "Looking at the 15-year chart at the year 2010, the line is above 0."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor's 10-year holding period ended in 2009, would their annualized return be positive or negative based on the chart?",
+    "answer": "Negative.",
+    "evidence_hint": "Looking at the 10-year chart at the year 2009, the line dips below 0."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor's 5-year holding period ended in 2009, would their annualized return be positive or negative based on the chart?",
+    "answer": "Negative.",
+    "evidence_hint": "Looking at the 5-year chart at the year 2009, the line dips below 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the most recent 5-year (16.47) and 10-year (15.30) annualized returns?",
+    "answer": "31.77.",
+    "evidence_hint": "16.47 + 15.30 = 31.77."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the most recent 10-year (15.30) and 15-year (14.64) annualized returns?",
+    "answer": "29.94.",
+    "evidence_hint": "15.30 + 14.64 = 29.94."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all three most recent annualized returns labeled on the charts?",
+    "answer": "46.41.",
+    "evidence_hint": "16.47 + 15.30 + 14.64 = 46.41."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor's 15-year holding period ended in the year 2000, would their annualized return be closer to 10% or 18% based on the chart?",
+    "answer": "Closer to 18%.",
+    "evidence_hint": "Looking at the 15-year chart around the year 2000, the peak is near 18-19%."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor's 10-year holding period ended in the year 2000, would their annualized return be closer to 10% or 18% based on the chart?",
+    "answer": "Closer to 18%.",
+    "evidence_hint": "Looking at the 10-year chart around the year 2000, the peak is near 18-19%."
+  },
+  {
+    "level": "L3",
+    "question": "During the period from 1950 to 1960, does the 5-year return ever drop below its average line (dashed black line)?",
+    "answer": "Yes.",
+    "evidence_hint": "Observing the top chart between 1950 and 1960 relative to the dashed line."
+  },
+  {
+    "level": "L3",
+    "question": "During the period from 1950 to 1960, does the 10-year return ever drop below its average line?",
+    "answer": "Yes, it begins below the average line around 1950.",
+    "evidence_hint": "Observing the middle chart's starting point relative to the dashed line."
+  },
+  {
+    "level": "L3",
+    "question": "During the period from 1950 to 1960, does the 15-year return ever drop below its average line?",
+    "answer": "Yes, briefly around 1950-1952.",
+    "evidence_hint": "Observing the bottom chart's starting point relative to the dashed line."
+  },
+  {
+    "level": "L3",
+    "question": "In the 15-year chart, does the return line stay entirely below the average line between the years 2010 and 2015?",
+    "answer": "Yes.",
+    "evidence_hint": "Observing the bottom chart between 2010 and 2015."
+  },
+  {
+    "level": "L3",
+    "question": "In the 10-year chart, does the return line stay entirely below the average line between the years 2010 and 2015?",
+    "answer": "Yes.",
+    "evidence_hint": "Observing the middle chart between 2010 and 2015."
+  },
+  {
+    "level": "L3",
+    "question": "In the 5-year chart, does the return line stay entirely below the average line between the years 2010 and 2015?",
+    "answer": "No, it crosses above the average line.",
+    "evidence_hint": "Observing the top chart crossing the dashed line around 2013/2014."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three charts has the most frequent crossings of its average return line?",
+    "answer": "The 5-year rolling return chart.",
+    "evidence_hint": "Counting the intersections of the solid line and dashed line across all charts."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three charts has the fewest crossings of its average return line?",
+    "answer": "The 15-year rolling return chart.",
+    "evidence_hint": "Counting the intersections of the solid line and dashed line across all charts."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 15-year rolling return ever exceed the 20% mark?",
+    "answer": "No.",
+    "evidence_hint": "Visual inspection of the bottom chart's maximum height."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 10-year rolling return ever exceed the 20% mark?",
+    "answer": "Yes, around 1960.",
+    "evidence_hint": "Visual inspection of the middle chart's peak near 1960."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 5-year rolling return ever exceed the 20% mark?",
+    "answer": "Yes, multiple times.",
+    "evidence_hint": "Visual inspection of the top chart crossing the 20 gridline."
+  },
+  {
+    "level": "L3",
+    "question": "Around 1975, the 5-year return drops significantly. Does it go below the 0% line?",
+    "answer": "Yes.",
+    "evidence_hint": "Observing the top chart around 1975."
+  },
+  {
+    "level": "L3",
+    "question": "Around 1975, the 10-year return drops significantly. Does it go below the 0% line?",
+    "answer": "No, it stays slightly above 0%.",
+    "evidence_hint": "Observing the middle chart around 1975."
+  },
+  {
+    "level": "L3",
+    "question": "Around 1975, the 15-year return drops significantly. Does it go below the 0% line?",
+    "answer": "No, it stays above 0%.",
+    "evidence_hint": "Observing the bottom chart around 1975."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak around 1985-1990 in the 5-year chart to the peak around 1995-2000. Which peak is higher?",
+    "answer": "The peak around 1995-2000 is higher.",
+    "evidence_hint": "Comparing the two highest peaks in the top chart."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak around 1985-1990 in the 10-year chart to the peak around 1995-2000. Which peak is higher?",
+    "answer": "The peak around 1995-2000 is higher.",
+    "evidence_hint": "Comparing the two peaks in the middle chart."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak around 1985-1990 in the 15-year chart to the peak around 1995-2000. Which peak is higher?",
+    "answer": "The peak around 1995-2000 is higher.",
+    "evidence_hint": "Comparing the two peaks in the bottom chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the most recent 5-year return (16.47) to the most recent 10-year return (15.30), rounded to two decimal places?",
+    "answer": "1.08.",
+    "evidence_hint": "16.47 / 15.30 = 1.076..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the most recent 10-year return (15.30) to the most recent 15-year return (14.64), rounded to two decimal places?",
+    "answer": "1.05.",
+    "evidence_hint": "15.30 / 14.64 = 1.045..."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence, is the average return (dashed line) closer to the 10% or 15% gridline for the 15-year chart?",
+    "answer": "Closer to the 10% gridline.",
+    "evidence_hint": "Observing the position of the dashed line in the bottom chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence, is the average return (dashed line) closer to the 10% or 15% gridline for the 10-year chart?",
+    "answer": "Closer to the 10% gridline.",
+    "evidence_hint": "Observing the position of the dashed line in the middle chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence, is the average return (dashed line) closer to the 10% or 20% gridline for the 5-year chart?",
+    "answer": "Closer to the 10% gridline.",
+    "evidence_hint": "Observing the position of the dashed line in the top chart."
+  },
+  {
+    "level": "L3",
+    "question": "If the most recent 5-year return is 16.47 and the 15-year is 14.64, what is the percentage increase of the 5-year return over the 15-year return (rounded to two decimal places)?",
+    "answer": "12.50%.",
+    "evidence_hint": "(16.47 - 14.64) / 14.64 = 0.125."
+  }
+]

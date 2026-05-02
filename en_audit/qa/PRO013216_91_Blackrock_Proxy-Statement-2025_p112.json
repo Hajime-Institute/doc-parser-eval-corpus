@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the chart provided in the document?",
+    "answer": "The title of the chart is \"Compensation Actually Paid vs. TSR\".",
+    "evidence_hint": "Chart title at the top of the visual section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the left y-axis label of the chart?",
+    "answer": "The left y-axis label is \"Compensation Actually Paid ($ millions)\".",
+    "evidence_hint": "Left vertical axis label of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the right y-axis label of the chart?",
+    "answer": "The right y-axis label is \"Total Shareholder Return (FYE 2019 Indexed to $100)\".",
+    "evidence_hint": "Right vertical axis label of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Compensation Actually Paid to the CEO in 2020?",
+    "answer": "The Compensation Actually Paid to the CEO in 2020 was $56.9 million.",
+    "evidence_hint": "Orange bar value for the year 2020."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Average Compensation Actually Paid to Non-CEO NEOs in 2021?",
+    "answer": "The Average Compensation Actually Paid to Non-CEO NEOs in 2021 was $39.2 million.",
+    "evidence_hint": "Yellow bar value for the year 2021."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total Shareholder Return in 2022?",
+    "answer": "The Total Shareholder Return in 2022 was $151.62.",
+    "evidence_hint": "Pink line data point for the year 2022."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Peer Group Total Shareholder Return in 2023?",
+    "answer": "The Peer Group Total Shareholder Return in 2023 was $168.44.",
+    "evidence_hint": "Black line data point for the year 2023."
+  },
+  {
+    "level": "L1",
+    "question": "What is BlackRock's Company-Selected Measure according to footnote 6?",
+    "answer": "BlackRock's Company-Selected Measure is Operating Margin, as adjusted.",
+    "evidence_hint": "Footnote (6) text."
+  },
+  {
+    "level": "L1",
+    "question": "What index is used to represent the peer group's TSR?",
+    "answer": "The index used is the S&P U.S. BMI Asset Management & Custody Banks Index.",
+    "evidence_hint": "Text paragraph above the chart and footnote (4)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the initial fixed investment amount used to calculate the cumulative TSR?",
+    "answer": "The initial fixed investment amount is $100.",
+    "evidence_hint": "Footnotes (3) and (4)."
+  },
+  {
+    "level": "L1",
+    "question": "On what date was the initial fixed investment made for the TSR calculations?",
+    "answer": "The initial fixed investment was made on December 31, 2019.",
+    "evidence_hint": "Footnotes (3) and (4)."
+  },
+  {
+    "level": "L1",
+    "question": "What model is used to calculate stock option fair values after the achievement of the price hurdle?",
+    "answer": "They are calculated by a binomial lattice model only.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What model is used to calculate stock option fair values prior to when the price hurdle is achieved?",
+    "answer": "They are calculated by a Monte Carlo simulation model with an embedded binomial lattice model.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What document contains the reconciliation with GAAP for 2020 and 2021?",
+    "answer": "BlackRock’s Annual Report on Form 10-K for the year ended December 31, 2022.",
+    "evidence_hint": "Footnote (6) text."
+  },
+  {
+    "level": "L1",
+    "question": "On what page of the Annual Report on Form 10-K for the year ended December 31, 2022, can the GAAP reconciliation for 2020 and 2021 be found?",
+    "answer": "It can be found on page 37.",
+    "evidence_hint": "Footnote (6) text."
+  },
+  {
+    "level": "L1",
+    "question": "What color bar represents the Compensation Actually Paid to CEO in the chart?",
+    "answer": "The orange bar represents the Compensation Actually Paid to CEO.",
+    "evidence_hint": "Chart legend."
+  },
+  {
+    "level": "L1",
+    "question": "What color bar represents the Average Compensation Actually Paid to Non-CEO NEOs?",
+    "answer": "The yellow bar represents the Average Compensation Actually Paid to Non-CEO NEOs.",
+    "evidence_hint": "Chart legend."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this proxy statement?",
+    "answer": "The page number is 105.",
+    "evidence_hint": "Bottom right corner footer."
+  },
+  {
+    "level": "L1",
+    "question": "What specific metric must be positive for stock options to vest, alongside continued service and a stock price hurdle?",
+    "answer": "Positive Organic Revenue Growth.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What do RSU values represent according to the Equity Award Valuation Assumptions?",
+    "answer": "RSU values represent fair values which are calculated using the stock price as of each measurement date.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, what was the Total Shareholder Return and the Peer Group Total Shareholder Return for the year 2024?",
+    "answer": "The Total Shareholder Return was $231.05 and the Peer Group Total Shareholder Return was $232.43.",
+    "evidence_hint": "Pink and black line data points for 2024."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Compensation Actually Paid to the CEO and the Average Compensation Actually Paid to Non-CEO NEOs in 2022.",
+    "answer": "The CEO's compensation was ($5.8) million, while the non-CEO NEOs' average compensation was ($12.5) million.",
+    "evidence_hint": "Orange and yellow bar values for 2022."
+  },
+  {
+    "level": "L2",
+    "question": "Which year had the highest Total Shareholder Return, and what was the value?",
+    "answer": "2024 had the highest Total Shareholder Return at $231.05.",
+    "evidence_hint": "Comparing all pink line data points across the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which year had the lowest Peer Group Total Shareholder Return, and what was the value?",
+    "answer": "2020 had the lowest Peer Group Total Shareholder Return at $115.88.",
+    "evidence_hint": "Comparing all black line data points across the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What were the two compensation values recorded for 2023 in the bar chart?",
+    "answer": "The values were $26.9 million for the CEO and $20.0 million for the average non-CEO NEOs.",
+    "evidence_hint": "Orange and yellow bar values for 2023."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Total Shareholder Return for BlackRock and its peer group in 2021.",
+    "answer": "BlackRock's TSR was $190.47 and the peer group's TSR was $171.06.",
+    "evidence_hint": "Pink and black line data points for 2021."
+  },
+  {
+    "level": "L2",
+    "question": "According to footnote 3, what does the 2023 TSR represent, and what period does it cover?",
+    "answer": "It represents the four-year TSR covering the period 2020-2023.",
+    "evidence_hint": "Footnote (3) text."
+  },
+  {
+    "level": "L2",
+    "question": "Based on footnote 4, what does the 2022 TSR represent for the S&P U.S. BMI Asset Management & Custody Banks Index?",
+    "answer": "It represents the three-year TSR covering 2020-2022.",
+    "evidence_hint": "Footnote (4) text."
+  },
+  {
+    "level": "L2",
+    "question": "What are the valuation inputs used in the stock option binomial lattice modelling?",
+    "answer": "The inputs include BlackRock stock price, volatility, dividend rates, market risk free rate, and the options’ strike price and term.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Where can the reconciliation with GAAP be found for 2022-2024 versus 2020-2021?",
+    "answer": "For 2022-2024, it is in Annex A; for 2020-2021, it is on page 37 of BlackRock’s Annual Report on Form 10-K for the year ended December 31, 2022.",
+    "evidence_hint": "Footnote (6) text."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Compensation Actually Paid to the CEO in the year when the Total Shareholder Return was $178.70?",
+    "answer": "The compensation was $26.9 million in 2023.",
+    "evidence_hint": "Matching the pink line value of $178.70 to the year 2023, then finding the orange bar value."
+  },
+  {
+    "level": "L2",
+    "question": "In the year the Peer Group Total Shareholder Return was $128.15, what was the Average Compensation Actually Paid to Non-CEO NEOs?",
+    "answer": "The average compensation was ($12.5) million in 2022.",
+    "evidence_hint": "Matching the black line value of $128.15 to the year 2022, then finding the yellow bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the visual representation of Total Shareholder Return versus Peer Group Total Shareholder Return in the chart?",
+    "answer": "Total Shareholder Return is represented by a pink line with dots, while Peer Group Total Shareholder Return is represented by a black line with dots.",
+    "evidence_hint": "Chart legend."
+  },
+  {
+    "level": "L2",
+    "question": "What are the maximum values shown on the left and right y-axes of the chart?",
+    "answer": "The left y-axis maximum is $140 million, and the right y-axis maximum is $250.00.",
+    "evidence_hint": "Top values of both vertical axes."
+  },
+  {
+    "level": "L2",
+    "question": "What are the minimum values shown on the left and right y-axes of the chart?",
+    "answer": "The left y-axis minimum is ($20) million, and the right y-axis minimum is $0.00.",
+    "evidence_hint": "Bottom values of both vertical axes."
+  },
+  {
+    "level": "L2",
+    "question": "How is the BPIP award grant date fair value calculated initially, and how is it adjusted?",
+    "answer": "It is initially calculated using the stock price as of the grant date assuming target performance, and adjusted using the stock price and projected vesting assumptions as of each subsequent measurement date.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What conditions must be met for the performance-based stock options to vest?",
+    "answer": "Vesting is contingent on the NEOs’ continued service, BlackRock’s achievement of a stock price hurdle, and positive Organic Revenue Growth.",
+    "evidence_hint": "Equity Award Valuation Assumptions paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What does footnote 5 state regarding net income?",
+    "answer": "It reflects net income attributable to BlackRock, Inc. in the Company’s Consolidated Statements of Income included in BlackRock’s Annual Reports on Form 10-K for the fiscal years ended December 31, 2024, 2023, 2022, 2021 and 2020.",
+    "evidence_hint": "Footnote (5) text."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Total Shareholder Return in 2020, and what period does it represent according to footnote 3?",
+    "answer": "The TSR was $147.21, and it represents the one-year TSR for 2020.",
+    "evidence_hint": "Pink line value for 2020 and footnote (3)."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Peer Group Total Shareholder Return in 2024, and what period does it represent according to footnote 4?",
+    "answer": "The Peer Group TSR was $232.43, and it represents the five-year TSR for 2020-2024.",
+    "evidence_hint": "Black line value for 2024 and footnote (4)."
+  },
+  {
+    "level": "L2",
+    "question": "Which year shows a negative value for both CEO and Non-CEO NEO compensation, and what are those values?",
+    "answer": "2022 shows negative values: ($5.8) million for the CEO and ($12.5) million for Non-CEO NEOs.",
+    "evidence_hint": "Bar chart values dipping below the $0 line in 2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Compensation Actually Paid to the CEO in the year with the highest Peer Group Total Shareholder Return?",
+    "answer": "In 2024, the CEO compensation was $56.5 million.",
+    "evidence_hint": "Finding the highest black line point (2024) and reading the corresponding orange bar."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Average Compensation Actually Paid to Non-CEO NEOs in the year with the lowest Total Shareholder Return?",
+    "answer": "In 2020, the average compensation was $36.2 million.",
+    "evidence_hint": "Finding the lowest pink line point (2020) and reading the corresponding yellow bar."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the relationship between compensation and TSR trends?",
+    "answer": "The \"compensation actually paid\" aligns to trends with BlackRock’s and the peer group’s TSR over the 2020-2024 period.",
+    "evidence_hint": "Paragraph under 'Relationship between Compensation Actually Paid and Performance Measures'."
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say about BlackRock's TSR relative to its peer group?",
+    "answer": "BlackRock maintained a relatively consistent TSR premium relative to its peer group.",
+    "evidence_hint": "Paragraph under 'Relationship between Compensation Actually Paid and Performance Measures'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the Total Shareholder Return in the year prior to the year it reached $178.70?",
+    "answer": "The TSR was $151.62 in 2022.",
+    "evidence_hint": "Finding $178.70 in 2023, then looking at the 2022 pink line value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the Peer Group Total Shareholder Return in the year following the year it was $171.06?",
+    "answer": "The Peer Group TSR was $128.15 in 2022.",
+    "evidence_hint": "Finding $171.06 in 2021, then looking at the 2022 black line value."
+  },
+  {
+    "level": "L2",
+    "question": "In 2021, what were the values for the CEO compensation and the Total Shareholder Return?",
+    "answer": "CEO compensation was $65.3 million and TSR was $190.47.",
+    "evidence_hint": "Orange bar and pink line values for 2021."
+  },
+  {
+    "level": "L2",
+    "question": "In 2024, what were the values for the Non-CEO NEO compensation and the Peer Group Total Shareholder Return?",
+    "answer": "Non-CEO NEO compensation was $36.6 million and Peer Group TSR was $232.43.",
+    "evidence_hint": "Yellow bar and black line values for 2024."
+  },
+  {
+    "level": "L2",
+    "question": "According to the chart legend, what does the pink line with dots represent, and what does the yellow bar represent?",
+    "answer": "The pink line represents Total Shareholder Return, and the yellow bar represents Average Compensation Actually Paid to Non-CEO NEOs.",
+    "evidence_hint": "Chart legend."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Compensation Actually Paid to the CEO and the Average Compensation Actually Paid to Non-CEO NEOs in 2020.",
+    "answer": "The difference is $20.7 million.",
+    "evidence_hint": "Subtracting $36.2 from $56.9."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Compensation Actually Paid to the CEO and the Average Compensation Actually Paid to Non-CEO NEOs in 2021.",
+    "answer": "The difference is $26.1 million.",
+    "evidence_hint": "Subtracting $39.2 from $65.3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Compensation Actually Paid to the CEO and the Average Compensation Actually Paid to Non-CEO NEOs in 2023.",
+    "answer": "The difference is $6.9 million.",
+    "evidence_hint": "Subtracting $20.0 from $26.9."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Compensation Actually Paid to the CEO and the Average Compensation Actually Paid to Non-CEO NEOs in 2024.",
+    "answer": "The difference is $19.9 million.",
+    "evidence_hint": "Subtracting $36.6 from $56.5."
+  },
+  {
+    "level": "L3",
+    "question": "In which year was the gap between the CEO's compensation and the average Non-CEO NEOs' compensation the largest, and what was the gap?",
+    "answer": "The gap was largest in 2021, at $26.1 million.",
+    "evidence_hint": "Comparing the calculated differences between orange and yellow bars across all years."
+  },
+  {
+    "level": "L3",
+    "question": "In which year was the gap between the CEO's compensation and the average Non-CEO NEOs' compensation the smallest, and what was the gap?",
+    "answer": "The gap was smallest in 2022, at $6.7 million.",
+    "evidence_hint": "Subtracting (-$12.5) from (-$5.8) yields $6.7 million."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the year-over-year change in Compensation Actually Paid to the CEO from 2020 to 2021.",
+    "answer": "It increased by $8.4 million.",
+    "evidence_hint": "Subtracting $56.9 from $65.3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the year-over-year change in Compensation Actually Paid to the CEO from 2023 to 2024.",
+    "answer": "It increased by $29.6 million.",
+    "evidence_hint": "Subtracting $26.9 from $56.5."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the year-over-year change in Average Compensation Actually Paid to Non-CEO NEOs from 2020 to 2021.",
+    "answer": "It increased by $3.0 million.",
+    "evidence_hint": "Subtracting $36.2 from $39.2."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the year-over-year change in Average Compensation Actually Paid to Non-CEO NEOs from 2023 to 2024.",
+    "answer": "It increased by $16.6 million.",
+    "evidence_hint": "Subtracting $20.0 from $36.6."
+  },
+  {
+    "level": "L3",
+    "question": "What was the percentage increase in Total Shareholder Return from the initial $100 investment to the end of 2020?",
+    "answer": "It increased by 47.21%.",
+    "evidence_hint": "Calculating (($147.21 - $100) / $100) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "What was the percentage increase in Peer Group Total Shareholder Return from the initial $100 investment to the end of 2020?",
+    "answer": "It increased by 15.88%.",
+    "evidence_hint": "Calculating (($115.88 - $100) / $100) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between BlackRock's Total Shareholder Return and the Peer Group Total Shareholder Return in 2020.",
+    "answer": "The difference is $31.33.",
+    "evidence_hint": "Subtracting $115.88 from $147.21."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between BlackRock's Total Shareholder Return and the Peer Group Total Shareholder Return in 2021.",
+    "answer": "The difference is $19.41.",
+    "evidence_hint": "Subtracting $171.06 from $190.47."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between BlackRock's Total Shareholder Return and the Peer Group Total Shareholder Return in 2022.",
+    "answer": "The difference is $23.47.",
+    "evidence_hint": "Subtracting $128.15 from $151.62."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between BlackRock's Total Shareholder Return and the Peer Group Total Shareholder Return in 2023.",
+    "answer": "The difference is $10.26.",
+    "evidence_hint": "Subtracting $168.44 from $178.70."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between BlackRock's Total Shareholder Return and the Peer Group Total Shareholder Return in 2024.",
+    "answer": "The difference is -$1.38, meaning the peer group was higher.",
+    "evidence_hint": "Subtracting $232.43 from $231.05."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did the Peer Group Total Shareholder Return exceed BlackRock's Total Shareholder Return, and by how much?",
+    "answer": "In 2024, the Peer Group TSR exceeded BlackRock's TSR by $1.38.",
+    "evidence_hint": "Comparing the pink and black lines; 2024 is the only year the black line is higher ($232.43 vs $231.05)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year saw the largest drop in Total Shareholder Return, and what was the decrease amount?",
+    "answer": "2022 saw the largest drop, decreasing by $38.85 from $190.47 in 2021 to $151.62.",
+    "evidence_hint": "Calculating year-over-year changes for the pink line."
+  },
+  {
+    "level": "L3",
+    "question": "Which year saw the largest drop in Peer Group Total Shareholder Return, and what was the decrease amount?",
+    "answer": "2022 saw the largest drop, decreasing by $42.91 from $171.06 in 2021 to $128.15.",
+    "evidence_hint": "Calculating year-over-year changes for the black line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Compensation Actually Paid to the CEO over the five years shown (2020-2024)?",
+    "answer": "The total is $200.8 million.",
+    "evidence_hint": "Summing $56.9 + $65.3 - $5.8 + $26.9 + $56.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Average Compensation Actually Paid to Non-CEO NEOs over the five years shown (2020-2024)?",
+    "answer": "The total is $100.5 million.",
+    "evidence_hint": "Summing $36.2 + $39.2 - $12.5 + $20.0 + $36.6."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater was the CEO's compensation compared to the average Non-CEO NEO's compensation in 2024?",
+    "answer": "It was approximately 1.54 times greater.",
+    "evidence_hint": "Dividing $56.5 by $36.6."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater was the CEO's compensation compared to the average Non-CEO NEO's compensation in 2020?",
+    "answer": "It was approximately 1.57 times greater.",
+    "evidence_hint": "Dividing $56.9 by $36.2."
+  },
+  {
+    "level": "L3",
+    "question": "Did the CEO's compensation increase or decrease between 2020 and 2024, and by what amount?",
+    "answer": "It decreased by $0.4 million, from $56.9 million to $56.5 million.",
+    "evidence_hint": "Comparing the 2020 orange bar to the 2024 orange bar."
+  },
+  {
+    "level": "L3",
+    "question": "Did the Average Compensation Actually Paid to Non-CEO NEOs increase or decrease between 2020 and 2024, and by what amount?",
+    "answer": "It increased by $0.4 million, from $36.2 million to $36.6 million.",
+    "evidence_hint": "Comparing the 2020 yellow bar to the 2024 yellow bar."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years from highest to lowest based on Compensation Actually Paid to the CEO.",
+    "answer": "2021 ($65.3), 2020 ($56.9), 2024 ($56.5), 2023 ($26.9), 2022 (-$5.8).",
+    "evidence_hint": "Sorting the orange bar values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years from highest to lowest based on Average Compensation Actually Paid to Non-CEO NEOs.",
+    "answer": "2021 ($39.2), 2024 ($36.6), 2020 ($36.2), 2023 ($20.0), 2022 (-$12.5).",
+    "evidence_hint": "Sorting the yellow bar values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years from highest to lowest based on Total Shareholder Return.",
+    "answer": "2024 ($231.05), 2021 ($190.47), 2023 ($178.70), 2022 ($151.62), 2020 ($147.21).",
+    "evidence_hint": "Sorting the pink line values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years from highest to lowest based on Peer Group Total Shareholder Return.",
+    "answer": "2024 ($232.43), 2021 ($171.06), 2023 ($168.44), 2022 ($128.15), 2020 ($115.88).",
+    "evidence_hint": "Sorting the black line values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the highest CEO compensation year to the lowest positive CEO compensation year?",
+    "answer": "The ratio of 2021 ($65.3) to 2023 ($26.9) is approximately 2.43.",
+    "evidence_hint": "Dividing $65.3 by $26.9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the highest Non-CEO NEO compensation year to the lowest positive Non-CEO NEO compensation year?",
+    "answer": "The ratio of 2021 ($39.2) to 2023 ($20.0) is 1.96.",
+    "evidence_hint": "Dividing $39.2 by $20.0."
+  },
+  {
+    "level": "L3",
+    "question": "Between 2022 and 2023, how much did the Total Shareholder Return recover?",
+    "answer": "It recovered by $27.08, increasing from $151.62 to $178.70.",
+    "evidence_hint": "Subtracting $151.62 from $178.70."
+  },
+  {
+    "level": "L3",
+    "question": "Between 2022 and 2023, how much did the Peer Group Total Shareholder Return recover?",
+    "answer": "It recovered by $40.29, increasing from $128.15 to $168.44.",
+    "evidence_hint": "Subtracting $128.15 from $168.44."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, both compensation metrics were negative. What was the combined total of the CEO compensation and the average Non-CEO NEO compensation?",
+    "answer": "The combined total was ($18.3) million.",
+    "evidence_hint": "Adding (-$5.8) and (-$12.5)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2021, what was the combined total of the CEO compensation and the average Non-CEO NEO compensation?",
+    "answer": "The combined total was $104.5 million.",
+    "evidence_hint": "Adding $65.3 and $39.2."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, the chart shows compensation aligns with TSR trends. Does the data support this for the year 2022?",
+    "answer": "Yes, in 2022 both BlackRock's TSR and the Peer Group TSR dropped significantly, and correspondingly, both CEO and Non-CEO NEO compensation fell to negative values.",
+    "evidence_hint": "Correlating the dip in both line graphs with the negative bar graphs in 2022."
+  },
+  {
+    "level": "L3",
+    "question": "The text states BlackRock maintained a \"relatively consistent TSR premium\" relative to its peer group. Is this true for all years shown in the chart?",
+    "answer": "No, in 2024 the Peer Group TSR ($232.43) slightly exceeded BlackRock's TSR ($231.05), meaning there was no premium that year.",
+    "evidence_hint": "Comparing the pink and black lines; the black line crosses above the pink line in 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What was the average Total Shareholder Return across the five years (2020-2024)?",
+    "answer": "The average is $179.81.",
+    "evidence_hint": "Calculating ($147.21 + $190.47 + $151.62 + $178.70 + $231.05) / 5."
+  },
+  {
+    "level": "L3",
+    "question": "What was the average Peer Group Total Shareholder Return across the five years (2020-2024)?",
+    "answer": "The average is $163.19.",
+    "evidence_hint": "Calculating ($115.88 + $171.06 + $128.15 + $168.44 + $232.43) / 5."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the average Total Shareholder Return compared to the average Peer Group Total Shareholder Return over the five-year period?",
+    "answer": "It was $16.62 higher.",
+    "evidence_hint": "Subtracting the calculated average Peer Group TSR ($163.19) from the average TSR ($179.81)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage change in Total Shareholder Return from 2023 to 2024.",
+    "answer": "It increased by approximately 29.3%.",
+    "evidence_hint": "Calculating (($231.05 - $178.70) / $178.70) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage change in Peer Group Total Shareholder Return from 2023 to 2024.",
+    "answer": "It increased by approximately 38.0%.",
+    "evidence_hint": "Calculating (($232.43 - $168.44) / $168.44) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor bought $100 of BlackRock common stock on December 31, 2019, what was the absolute dollar growth of that investment by December 31, 2024?",
+    "answer": "The absolute dollar growth was $131.05, as the value reached $231.05.",
+    "evidence_hint": "Subtracting the initial $100 investment from the 2024 TSR value of $231.05."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor invested $100 in the S&P U.S. BMI Asset Management & Custody Banks Index on December 31, 2019, what was the absolute dollar growth by December 31, 2024?",
+    "answer": "The absolute dollar growth was $132.43, as the value reached $232.43.",
+    "evidence_hint": "Subtracting the initial $100 investment from the 2024 Peer Group TSR value of $232.43."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the recovery of CEO compensation and Non-CEO NEO compensation from 2022 to 2023.",
+    "answer": "CEO compensation recovered by $32.7 million (from -$5.8 to $26.9), while Non-CEO NEO compensation recovered by $32.5 million (from -$12.5 to $20.0).",
+    "evidence_hint": "Calculating the difference between 2023 and 2022 values for both orange and yellow bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which metric experienced a larger absolute dollar increase from 2020 to 2024: BlackRock's TSR or the Peer Group's TSR?",
+    "answer": "The Peer Group's TSR experienced a larger increase of $116.55, compared to BlackRock's TSR increase of $83.84.",
+    "evidence_hint": "Calculating ($232.43 - $115.88) vs ($231.05 - $147.21)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest values of Compensation Actually Paid to the CEO over the five-year period?",
+    "answer": "The difference is $71.1 million.",
+    "evidence_hint": "Subtracting the lowest value (-$5.8 in 2022) from the highest value ($65.3 in 2021)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest values of Average Compensation Actually Paid to Non-CEO NEOs over the five-year period?",
+    "answer": "The difference is $51.7 million.",
+    "evidence_hint": "Subtracting the lowest value (-$12.5 in 2022) from the highest value ($39.2 in 2021)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which year did the Peer Group TSR grow at a faster rate than BlackRock's TSR, leading to the lines crossing?",
+    "answer": "In 2024, the Peer Group TSR grew faster and crossed above BlackRock's TSR, reaching $232.43 compared to $231.05.",
+    "evidence_hint": "Observing the slopes of the pink and black lines between 2023 and 2024, and their final values."
+  }
+]

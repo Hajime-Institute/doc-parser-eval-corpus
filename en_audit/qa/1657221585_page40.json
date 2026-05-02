@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date printed on the top left of the page?",
+    "answer": "The date printed on the top left is 4.7.2022.",
+    "evidence_hint": "Top left corner of the page header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section 6?",
+    "answer": "The title is 'Forages and roughage, and products derived thereof'.",
+    "evidence_hint": "Section 6 header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for number 6.1.1?",
+    "answer": "The description is 'Leaves of Beta spp.'.",
+    "evidence_hint": "Row 6.1.1, Description column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.2.1?",
+    "answer": "The name is 'Cereal plants11'.",
+    "evidence_hint": "Row 6.2.1, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the compulsory declaration for 6.3.2?",
+    "answer": "The compulsory declaration is 'Sodium, if treated with NaOH'.",
+    "evidence_hint": "Row 6.3.2, Compulsory declarations column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.3.1?",
+    "answer": "The name is 'Cereals straw11'.",
+    "evidence_hint": "Row 6.3.1, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for 6.6.1 Hay?",
+    "answer": "The description is 'Species of any grass or legumes plants or herbs, field dried or artificially dried'.",
+    "evidence_hint": "Row 6.6.1, Description column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.6.4?",
+    "answer": "The name is 'Green silage'.",
+    "evidence_hint": "Row 6.6.4, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.6.5?",
+    "answer": "The name is 'Haylage'.",
+    "evidence_hint": "Row 6.6.5, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the compulsory declaration for Hemp fibre?",
+    "answer": "The compulsory declaration is 'Crude fibre'.",
+    "evidence_hint": "Row 6.7.2, Compulsory declarations column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.8.1?",
+    "answer": "The name is 'Horse bean straw'.",
+    "evidence_hint": "Row 6.8.1, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Official Journal number listed on the top right?",
+    "answer": "The Official Journal number is L 177/43.",
+    "evidence_hint": "Top right corner of the page header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the language code printed at the top?",
+    "answer": "The language code is EN.",
+    "evidence_hint": "Top header, next to the date."
+  },
+  {
+    "level": "L1",
+    "question": "What is the compulsory declaration for Hemp flour?",
+    "answer": "The compulsory declaration is 'Crude protein'.",
+    "evidence_hint": "Row 6.7.1, Compulsory declarations column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for 6.6.3?",
+    "answer": "The description is 'Fresh biomass consisting of grass, legume plants or herbs'.",
+    "evidence_hint": "Row 6.6.3, Description column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.7.2?",
+    "answer": "The name is 'Hemp fibre'.",
+    "evidence_hint": "Row 6.7.2, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for 6.3.1?",
+    "answer": "The description is 'Straw of cereals'.",
+    "evidence_hint": "Row 6.3.1, Description column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.4.1?",
+    "answer": "The name is 'Clover meal'.",
+    "evidence_hint": "Row 6.4.1, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name for number 6.1.1?",
+    "answer": "The name is 'Beet leaves'.",
+    "evidence_hint": "Row 6.1.1, Name1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for 6.8.1?",
+    "answer": "The description is 'Straw of horse bean (Vicia faba L. ssp. faba var. equina Pers. and var. minuta (Alef.) Mansf.)'.",
+    "evidence_hint": "Row 6.8.1, Description column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number corresponds to 'Leaves of Beta spp.'?",
+    "answer": "The product number is 6.1.1.",
+    "evidence_hint": "Match description 'Leaves of Beta spp.' to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the compulsory declarations for Clover meal?",
+    "answer": "The compulsory declarations are Crude protein, Crude fibre, and Ash insoluble, in HCl, if > 3,5 % of dry matter.",
+    "evidence_hint": "Locate 'Clover meal' in Name1, read Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the product that requires a compulsory declaration of 'Sodium, if treated with NaOH'?",
+    "answer": "The product name is 'Cereal straw, treated11'.",
+    "evidence_hint": "Match declaration 'Sodium, if treated with NaOH' to Name1 column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number describes 'Fresh biomass consisting of grass, legume plants or herbs'?",
+    "answer": "The product number is 6.6.3.",
+    "evidence_hint": "Match description to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the compulsory declaration for the product described as 'Whole plants of cereal species or parts thereof'?",
+    "answer": "The compulsory declaration is 'Ash insoluble, in HCl, if > 3,5 % of dry matter'.",
+    "evidence_hint": "Match description to Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product name corresponds to the description 'Ensiled biomass from arable land and grassland consisting of any grass, legume plants or herbs'?",
+    "answer": "The product name is 'Green silage'.",
+    "evidence_hint": "Match description to Name1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the product number for the item that has 'Crude fibre' as its only compulsory declaration?",
+    "answer": "The product number is 6.7.2.",
+    "evidence_hint": "Match declaration 'Crude fibre' to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description of the product with number 6.7.1?",
+    "answer": "The description is 'Flour ground from stems from hemp from varieties of Cannabis sativa L. with a tetrahydrocannabinol content < 0,2 % according to the quantification method established in Regulation (EU) No 639/2014'.",
+    "evidence_hint": "Locate 6.7.1 in Number column, read Description column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number is associated with the name 'Grass; herbs; legume plants, dried'?",
+    "answer": "The product number is 6.6.2.",
+    "evidence_hint": "Match Name1 to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the compulsory declarations for Forage meal?",
+    "answer": "The compulsory declarations are Crude protein, Crude fibre, and Ash insoluble, in HCl, if > 3,5 % of dry matter.",
+    "evidence_hint": "Locate 'Forage meal' in Name1, read Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the product described as 'Straw of cereals'?",
+    "answer": "The product name is 'Cereals straw11'.",
+    "evidence_hint": "Match description to Name1 column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number requires a declaration of 'Crude protein' as its only compulsory declaration?",
+    "answer": "The product number is 6.7.1.",
+    "evidence_hint": "Match declaration 'Crude protein' to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the product named 'Haylage'?",
+    "answer": "The description is 'Ensiled or dried arable crops consisting of grass, legume plants or herbs with a minimum of 50 % dry matter content, wrapped in bales or stored in silos'.",
+    "evidence_hint": "Locate 'Haylage' in Name1, read Description column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number corresponds to the description 'Straw of horse bean (Vicia faba L. ssp. faba var. equina Pers. and var. minuta (Alef.) Mansf.)'?",
+    "answer": "The product number is 6.8.1.",
+    "evidence_hint": "Match description to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the product that is 'Product obtained by an appropriate treatment of cereal straw'?",
+    "answer": "The product name is 'Cereal straw, treated11'.",
+    "evidence_hint": "Match description to Name1 column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number is associated with the name 'Beet leaves'?",
+    "answer": "The product number is 6.1.1.",
+    "evidence_hint": "Match Name1 to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the product named 'Hay'?",
+    "answer": "The description is 'Species of any grass or legumes plants or herbs, field dried or artificially dried'.",
+    "evidence_hint": "Locate 'Hay' in Name1, read Description column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number corresponds to the name 'Cereal plants11'?",
+    "answer": "The product number is 6.2.1.",
+    "evidence_hint": "Match Name1 to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the compulsory declaration for the product named 'Grass; herbs; legume plants; [green forage]'?",
+    "answer": "The compulsory declaration is 'Ash insoluble, in HCl, if > 3,5 % of dry matter'.",
+    "evidence_hint": "Locate Name1, read Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number describes 'Product obtained from grass, herbs or legume plants that has been artificially dehydrated (in any form)'?",
+    "answer": "The product number is 6.6.2.",
+    "evidence_hint": "Match description to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the product with number 6.7.1?",
+    "answer": "The product name is 'Hemp flour'.",
+    "evidence_hint": "Locate 6.7.1 in Number column, read Name1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the compulsory declaration for the product described as 'Ensiled biomass from arable land and grassland consisting of any grass, legume plants or herbs'?",
+    "answer": "The compulsory declaration is 'Ash insoluble, in HCl, if > 3,5 % of dry matter'.",
+    "evidence_hint": "Match description to Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number corresponds to the name 'Cereals straw11'?",
+    "answer": "The product number is 6.3.1.",
+    "evidence_hint": "Match Name1 to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the product named 'Hemp fibre'?",
+    "answer": "The description is 'Product obtained during the mechanical processing of hemp stems from varieties of Cannabis sativa L. with a tetrahydrocannabinol content < 0,2 % according to the quantification method established in Regulation (EU) No 639/2014'.",
+    "evidence_hint": "Locate 'Hemp fibre' in Name1, read Description column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number is associated with the name 'Cereal straw, treated11'?",
+    "answer": "The product number is 6.3.2.",
+    "evidence_hint": "Match Name1 to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the compulsory declaration for the product named 'Haylage'?",
+    "answer": "The compulsory declaration is 'Ash insoluble, in HCl, if > 3,5 % of dry matter'.",
+    "evidence_hint": "Locate 'Haylage' in Name1, read Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number describes 'Product obtained by drying and milling and in some cases compacting forage plants (2)'?",
+    "answer": "The product number is 6.5.1.",
+    "evidence_hint": "Match description to Number column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the product with number 6.8.1?",
+    "answer": "The product name is 'Horse bean straw'.",
+    "evidence_hint": "Locate 6.8.1 in Number column, read Name1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the compulsory declaration for the product named 'Hay'?",
+    "answer": "The compulsory declaration is 'Ash insoluble, in HCl, if > 3,5 % of dry matter'.",
+    "evidence_hint": "Locate 'Hay' in Name1, read Compulsory declarations column."
+  },
+  {
+    "level": "L2",
+    "question": "Which product number corresponds to the name 'Forage meal (1) [grass meal (1)]; [green meal (1)]'?",
+    "answer": "The product number is 6.5.1.",
+    "evidence_hint": "Match Name1 to Number column."
+  },
+  {
+    "level": "L3",
+    "question": "How many products in the table have no compulsory declarations listed?",
+    "answer": "There are three products with no compulsory declarations: 6.1.1, 6.3.1, and 6.8.1.",
+    "evidence_hint": "Count the empty cells in the Compulsory declarations column."
+  },
+  {
+    "level": "L3",
+    "question": "Which products share the exact same set of three compulsory declarations?",
+    "answer": "6.4.1 Clover meal and 6.5.1 Forage meal share the exact same three compulsory declarations.",
+    "evidence_hint": "Compare the Compulsory declarations column for all rows; 6.4.1 and 6.5.1 both list Crude protein, Crude fibre, and Ash insoluble."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common threshold percentage for the 'Ash insoluble, in HCl' declaration across all products that require it?",
+    "answer": "The common threshold percentage is > 3,5 % of dry matter.",
+    "evidence_hint": "Observe the recurring phrase 'Ash insoluble, in HCl, if > 3,5 % of dry matter' in multiple rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many products in the 6.6.x series require the declaration 'Ash insoluble, in HCl, if > 3,5 % of dry matter'?",
+    "answer": "Five products in the 6.6.x series require this declaration (6.6.1, 6.6.2, 6.6.3, 6.6.4, and 6.6.5).",
+    "evidence_hint": "Filter rows starting with 6.6 and check their Compulsory declarations."
+  },
+  {
+    "level": "L3",
+    "question": "Which two products mention 'Regulation (EU) No 639/2014' in their description?",
+    "answer": "6.7.1 Hemp flour and 6.7.2 Hemp fibre mention this regulation.",
+    "evidence_hint": "Scan the Description column for 'Regulation (EU) No 639/2014'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the maximum allowed percentage of lucerne in Clover meal compared to the maximum tetrahydrocannabinol content in Hemp flour?",
+    "answer": "Clover meal allows up to 20 % lucerne, while Hemp flour allows < 0,2 % tetrahydrocannabinol.",
+    "evidence_hint": "Extract the percentage from 6.4.1 description and compare it to the percentage in 6.7.1 description."
+  },
+  {
+    "level": "L3",
+    "question": "Which product requires a minimum dry matter content of 50% according to its description?",
+    "answer": "6.6.5 Haylage requires a minimum of 50 % dry matter content.",
+    "evidence_hint": "Scan the Description column for 'minimum of 50 % dry matter content'."
+  },
+  {
+    "level": "L3",
+    "question": "Which two products share the exact same maximum percentage limit for tetrahydrocannabinol content?",
+    "answer": "6.7.1 Hemp flour and 6.7.2 Hemp fibre both have a limit of < 0,2 %.",
+    "evidence_hint": "Find 'tetrahydrocannabinol content' in descriptions and compare the values."
+  },
+  {
+    "level": "L3",
+    "question": "Which product's compulsory declaration is conditional on being treated with a specific chemical, and what is that chemical?",
+    "answer": "6.3.2 Cereal straw, treated11 has a conditional declaration depending on treatment with NaOH.",
+    "evidence_hint": "Look for conditional statements in Compulsory declarations; 6.3.2 says 'Sodium, if treated with NaOH'."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have 'Crude protein' listed as a compulsory declaration?",
+    "answer": "Three products have 'Crude protein' listed: 6.4.1, 6.5.1, and 6.7.1.",
+    "evidence_hint": "Count occurrences of 'Crude protein' in the Compulsory declarations column."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have 'Crude fibre' listed as a compulsory declaration?",
+    "answer": "Three products have 'Crude fibre' listed: 6.4.1, 6.5.1, and 6.7.2.",
+    "evidence_hint": "Count occurrences of 'Crude fibre' in the Compulsory declarations column."
+  },
+  {
+    "level": "L3",
+    "question": "How many product descriptions explicitly mention a Latin genus or species name?",
+    "answer": "Five products explicitly mention a Latin name: 6.1.1 (Beta spp.), 6.4.1 (Trifolium spp., Medicago sativa), 6.7.1 (Cannabis sativa), 6.7.2 (Cannabis sativa), and 6.8.1 (Vicia faba).",
+    "evidence_hint": "Scan the Description column for italicized Latin botanical names."
+  },
+  {
+    "level": "L3",
+    "question": "Which product requires both Crude protein and Crude fibre declarations but does NOT mention 'compacting' in its description?",
+    "answer": "6.4.1 Clover meal requires both declarations and does not mention compacting.",
+    "evidence_hint": "Find products with both declarations (6.4.1 and 6.5.1), then filter out 6.5.1 which mentions 'compacting'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of products listed under the '6.6' sub-category, and what common compulsory declaration do they all share?",
+    "answer": "There are five products (6.6.1 to 6.6.5), and they all share the declaration 'Ash insoluble, in HCl, if > 3,5 % of dry matter'.",
+    "evidence_hint": "Count rows starting with 6.6 and identify their shared compulsory declaration."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the compulsory declarations of 6.3.1 and 6.3.2. What is the difference?",
+    "answer": "6.3.1 has no compulsory declarations, while 6.3.2 requires 'Sodium, if treated with NaOH'.",
+    "evidence_hint": "Look at the Compulsory declarations column for rows 6.3.1 and 6.3.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which product has the longest list of alternative names in brackets within the 'Name1' column?",
+    "answer": "6.5.1 Forage meal (1) [grass meal (1)]; [green meal (1)] has the longest list of alternative names.",
+    "evidence_hint": "Examine the Name1 column for multiple bracketed terms."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in compulsory declarations between Hemp flour and Hemp fibre?",
+    "answer": "Hemp flour requires a 'Crude protein' declaration, while Hemp fibre requires a 'Crude fibre' declaration.",
+    "evidence_hint": "Compare the Compulsory declarations for 6.7.1 and 6.7.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which products in the 6.3.x series have a compulsory declaration?",
+    "answer": "Only 6.3.2 Cereal straw, treated11 has a compulsory declaration.",
+    "evidence_hint": "Check the Compulsory declarations column for all 6.3.x rows (6.3.1 is blank)."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have a name that includes the word 'straw' (case-insensitive)?",
+    "answer": "Three products include the word 'straw': 6.3.1 Cereals straw11, 6.3.2 Cereal straw, treated11, and 6.8.1 Horse bean straw.",
+    "evidence_hint": "Search the Name1 column for 'straw'."
+  },
+  {
+    "level": "L3",
+    "question": "Among the products that mention 'grass, legume plants or herbs' in their description, which one specifies a minimum dry matter content?",
+    "answer": "6.6.5 Haylage specifies a minimum of 50 % dry matter content.",
+    "evidence_hint": "Filter descriptions containing 'grass, legume plants or herbs' (6.6.3, 6.6.4, 6.6.5) and find the one mentioning dry matter content."
+  },
+  {
+    "level": "L3",
+    "question": "Which two products are derived from 'Cannabis sativa L.' and how do their compulsory declarations differ?",
+    "answer": "6.7.1 Hemp flour requires Crude protein, while 6.7.2 Hemp fibre requires Crude fibre.",
+    "evidence_hint": "Find 'Cannabis sativa L.' in descriptions, identify the products, and compare their declarations."
+  },
+  {
+    "level": "L3",
+    "question": "List the product numbers that contain the word 'biomass' in their description.",
+    "answer": "The product numbers are 6.6.3 and 6.6.4.",
+    "evidence_hint": "Search the Description column for the word 'biomass'."
+  },
+  {
+    "level": "L3",
+    "question": "Which product's description includes the highest percentage value mentioned anywhere in the table?",
+    "answer": "6.6.5 Haylage includes the highest percentage value, which is 50 %.",
+    "evidence_hint": "Scan all descriptions for percentage values (20 %, 50 %, < 0,2 %) and identify the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which product's description includes the lowest percentage value mentioned anywhere in the table?",
+    "answer": "6.7.1 Hemp flour and 6.7.2 Hemp fibre include the lowest percentage value, which is < 0,2 %.",
+    "evidence_hint": "Scan all descriptions for percentage values and identify the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have a compulsory declaration that includes a mathematical inequality symbol?",
+    "answer": "Eight products have a declaration with an inequality symbol (>): 6.2.1, 6.4.1, 6.5.1, 6.6.1, 6.6.2, 6.6.3, 6.6.4, and 6.6.5.",
+    "evidence_hint": "Search the Compulsory declarations column for the '>' symbol."
+  },
+  {
+    "level": "L3",
+    "question": "Which product numbers have descriptions that reference a specific EU Regulation?",
+    "answer": "Product numbers 6.7.1 and 6.7.2 reference Regulation (EU) No 639/2014.",
+    "evidence_hint": "Search the Description column for 'Regulation (EU)'."
+  },
+  {
+    "level": "L3",
+    "question": "Which product name includes footnote indicators '(1)' multiple times?",
+    "answer": "6.5.1 Forage meal (1) [grass meal (1)]; [green meal (1)] includes the indicator multiple times.",
+    "evidence_hint": "Examine the Name1 column for repeated '(1)' markers."
+  },
+  {
+    "level": "L3",
+    "question": "Which product names include the footnote indicator '11'?",
+    "answer": "The products are 6.2.1 Cereal plants11, 6.3.1 Cereals straw11, and 6.3.2 Cereal straw, treated11.",
+    "evidence_hint": "Search the Name1 column for the '11' indicator."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have exactly one compulsory declaration listed?",
+    "answer": "Nine products have exactly one compulsory declaration: 6.2.1, 6.3.2, 6.6.1, 6.6.2, 6.6.3, 6.6.4, 6.6.5, 6.7.1, and 6.7.2.",
+    "evidence_hint": "Count the rows in the Compulsory declarations column that contain only a single line/item."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have exactly three compulsory declarations listed?",
+    "answer": "Two products have exactly three compulsory declarations: 6.4.1 and 6.5.1.",
+    "evidence_hint": "Count the rows in the Compulsory declarations column that contain three distinct items."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only product in the table that mentions a chemical formula (NaOH) in its compulsory declaration?",
+    "answer": "6.3.2 Cereal straw, treated11 mentions NaOH.",
+    "evidence_hint": "Search the Compulsory declarations column for 'NaOH'."
+  },
+  {
+    "level": "L3",
+    "question": "How many products have a blank 'Compulsory declarations' cell?",
+    "answer": "Three products have a blank cell: 6.1.1, 6.3.1, and 6.8.1.",
+    "evidence_hint": "Count the empty cells in the Compulsory declarations column."
+  },
+  {
+    "level": "L3",
+    "question": "Which product category (by first two digits) contains the most entries in this table?",
+    "answer": "The 6.6 category contains the most entries, with five products (6.6.1 to 6.6.5).",
+    "evidence_hint": "Group the Number column by the first two digits and count the entries."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest product number listed in the table?",
+    "answer": "The highest product number is 6.8.1.",
+    "evidence_hint": "Look at the Number column and find the maximum numerical value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest product number listed in the table?",
+    "answer": "The lowest product number is 6.1.1.",
+    "evidence_hint": "Look at the Number column and find the minimum numerical value."
+  },
+  {
+    "level": "L3",
+    "question": "Which product descriptions mention the word 'artificially'?",
+    "answer": "6.6.1 Hay and 6.6.2 Grass; herbs; legume plants, dried mention the word 'artificially'.",
+    "evidence_hint": "Search the Description column for 'artificially'."
+  },
+  {
+    "level": "L3",
+    "question": "Which product name includes the word 'treated' and what treatment is specified in its compulsory declaration?",
+    "answer": "6.3.2 Cereal straw, treated11 includes the word 'treated', and its declaration specifies treatment with NaOH.",
+    "evidence_hint": "Find 'treated' in Name1, then read the corresponding Compulsory declarations cell."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the state of the biomass between 6.6.3 and 6.6.4?",
+    "answer": "6.6.3 is described as 'Fresh biomass', while 6.6.4 is described as 'Ensiled biomass'.",
+    "evidence_hint": "Compare the first words of the descriptions for 6.6.3 and 6.6.4."
+  },
+  {
+    "level": "L3",
+    "question": "How many products are in the 6.6.x series?",
+    "answer": "There are five products in the 6.6.x series (6.6.1 to 6.6.5).",
+    "evidence_hint": "Count the rows starting with 6.6 in the Number column."
+  },
+  {
+    "level": "L3",
+    "question": "How many products are in the 6.7.x series?",
+    "answer": "There are two products in the 6.7.x series (6.7.1 and 6.7.2).",
+    "evidence_hint": "Count the rows starting with 6.7 in the Number column."
+  },
+  {
+    "level": "L3",
+    "question": "Which product description lists the most botanical varieties (var.)?",
+    "answer": "6.8.1 Horse bean straw lists the most varieties (var. equina and var. minuta).",
+    "evidence_hint": "Scan the Description column for 'var.' and count occurrences per row."
+  },
+  {
+    "level": "L3",
+    "question": "Which product description lists the most botanical species (spp. or L.)?",
+    "answer": "6.4.1 Clover meal lists the most species (Trifolium spp. and Medicago sativa L.).",
+    "evidence_hint": "Scan the Description column for 'spp.' or 'L.' and count occurrences per row."
+  },
+  {
+    "level": "L3",
+    "question": "How many products are described as being 'ground' or 'milled'?",
+    "answer": "Three products are described this way: 6.4.1 Clover meal, 6.5.1 Forage meal, and 6.7.1 Hemp flour.",
+    "evidence_hint": "Search the Description column for 'ground', 'milling', or 'milled'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only product whose compulsory declaration depends on the treatment method rather than a percentage threshold?",
+    "answer": "6.3.2 Cereal straw, treated11 depends on treatment with NaOH, rather than a > 3,5 % threshold.",
+    "evidence_hint": "Compare all conditional statements in the Compulsory declarations column."
+  },
+  {
+    "level": "L3",
+    "question": "Which product names contain brackets '[]'?",
+    "answer": "6.5.1 Forage meal (1) [grass meal (1)]; [green meal (1)] and 6.6.3 Grass; herbs; legume plants; [green forage] contain brackets.",
+    "evidence_hint": "Search the Name1 column for '[' and ']'."
+  },
+  {
+    "level": "L3",
+    "question": "Which product names contain a semicolon ';'?",
+    "answer": "6.6.2 Grass; herbs; legume plants, dried and 6.6.3 Grass; herbs; legume plants; [green forage] contain a semicolon.",
+    "evidence_hint": "Search the Name1 column for ';'."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any products in the 6.1.x series that have a compulsory declaration?",
+    "answer": "No, the only product in the 6.1.x series (6.1.1 Beet leaves) has no compulsory declaration.",
+    "evidence_hint": "Check the Compulsory declarations column for row 6.1.1."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any products in the 6.8.x series that have a compulsory declaration?",
+    "answer": "No, the only product in the 6.8.x series (6.8.1 Horse bean straw) has no compulsory declaration.",
+    "evidence_hint": "Check the Compulsory declarations column for row 6.8.1."
+  },
+  {
+    "level": "L3",
+    "question": "Which product is the only one to mention 'arable land' in its description?",
+    "answer": "6.6.4 Green silage is the only product to mention 'arable land'.",
+    "evidence_hint": "Search the Description column for 'arable land'."
+  },
+  {
+    "level": "L3",
+    "question": "Which product is the only one to mention 'arable crops' in its description?",
+    "answer": "6.6.5 Haylage is the only product to mention 'arable crops'.",
+    "evidence_hint": "Search the Description column for 'arable crops'."
+  }
+]

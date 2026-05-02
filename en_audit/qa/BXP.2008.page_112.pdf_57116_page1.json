@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Item number and title of the section?",
+    "answer": "Item 7A. Quantitative and Qualitative Disclosures about Market Risk",
+    "evidence_hint": "Text at the top of the page"
+  },
+  {
+    "level": "L1",
+    "question": "As of December 31, 2008, what amount of borrowings bore interest at fixed rates?",
+    "answer": "approximately $5.9 billion",
+    "evidence_hint": "First paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "What was the GAAP weighted average interest rate on the variable rate debt as of December 31, 2008?",
+    "answer": "3.62% per annum",
+    "evidence_hint": "First paragraph of text"
+  },
+  {
+    "level": "L1",
+    "question": "What are the units for the dollar amounts in the table?",
+    "answer": "(dollars in thousands)",
+    "evidence_hint": "Table header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Fair Value of Secured debt Fixed Rate?",
+    "answer": "$2,239,309",
+    "evidence_hint": "Table, Secured debt, Fixed Rate row, Fair Value column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Debt for 2009?",
+    "answer": "$278,810",
+    "evidence_hint": "Table, Total Debt row, 2009 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Debt for 2014+?",
+    "answer": "$2,674,516",
+    "evidence_hint": "Table, Total Debt row, 2014+ column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Fair Value of Total Debt?",
+    "answer": "$5,396,094",
+    "evidence_hint": "Table, Total Debt row, Fair Value column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Average Interest Rate for Secured debt in 2010?",
+    "answer": "7.83%",
+    "evidence_hint": "Table, Secured debt, Average Interest Rate row, 2010 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Variable Rate for Secured debt in 2009?",
+    "answer": "183,125",
+    "evidence_hint": "Table, Secured debt, Variable Rate row, 2009 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Fixed Rate for Unsecured debt in 2013?",
+    "answer": "$ 923,580",
+    "evidence_hint": "Table, Unsecured debt, Fixed Rate row, 2013 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Average Interest Rate for Unsecured exchangeable debt in 2012?",
+    "answer": "3.46%",
+    "evidence_hint": "Table, Unsecured exchangeable debt, Average Interest Rate row, 2012 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Fixed Rate for Unsecured exchangeable debt?",
+    "answer": "$2,038,899",
+    "evidence_hint": "Table, Unsecured exchangeable debt, Fixed Rate row, Total column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Variable Rate for Unsecured debt in 2010?",
+    "answer": "100,000",
+    "evidence_hint": "Table, Unsecured debt, Variable Rate row, 2010 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Variable Rate for Secured debt?",
+    "answer": "$ 285,492",
+    "evidence_hint": "Table, Secured debt, Variable Rate row, Total column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Fair Value of Unsecured debt Variable Rate?",
+    "answer": "$ 100,111",
+    "evidence_hint": "Table, Unsecured debt, Variable Rate row, Fair Value column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Debt for 2011?",
+    "answer": "$623,413",
+    "evidence_hint": "Table, Total Debt row, 2011 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Debt for 2012?",
+    "answer": "$955,052",
+    "evidence_hint": "Table, Total Debt row, 2012 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Debt for 2013?",
+    "answer": "$1,474,648",
+    "evidence_hint": "Table, Total Debt row, 2013 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "100",
+    "evidence_hint": "Bottom of the page"
+  },
+  {
+    "level": "L2",
+    "question": "Which category of debt has a Fixed Rate of $106,642 in 2012?",
+    "answer": "Secured debt",
+    "evidence_hint": "Table, 2012 column, match $106,642 to Secured debt Fixed Rate"
+  },
+  {
+    "level": "L2",
+    "question": "In what year does Unsecured debt first show a Fixed Rate amount?",
+    "answer": "2013",
+    "evidence_hint": "Table, Unsecured debt Fixed Rate row, scan columns left to right"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average Interest Rate for the debt category that has a Variable Rate of 100,000 in 2010?",
+    "answer": "There is no Average Interest Rate listed for Unsecured debt in 2010, it is '—'.",
+    "evidence_hint": "Table, match 100,000 to Unsecured debt Variable Rate in 2010, check Average Interest Rate for same category/year"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fair Value of the debt category that has a Total Fixed Rate of $1,472,375?",
+    "answer": "$1,202,875",
+    "evidence_hint": "Table, match $1,472,375 to Unsecured debt Fixed Rate Total, check Fair Value column"
+  },
+  {
+    "level": "L2",
+    "question": "Which year has an Average Interest Rate of 5.47% for Unsecured debt?",
+    "answer": "2014+",
+    "evidence_hint": "Table, Unsecured debt Average Interest Rate row, match 5.47% to column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt amount in the year where Secured debt Variable Rate is 71,693?",
+    "answer": "$623,413",
+    "evidence_hint": "Table, match 71,693 to 2011, check Total Debt for 2011"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fixed Rate amount in 2014+ for the debt category with a Total Average Interest Rate of 3.65%?",
+    "answer": "$ 740,489",
+    "evidence_hint": "Table, match 3.65% to Unsecured exchangeable debt, check Fixed Rate in 2014+"
+  },
+  {
+    "level": "L2",
+    "question": "Which debt category has no Variable Rate amounts across all years?",
+    "answer": "Unsecured exchangeable debt",
+    "evidence_hint": "Table, scan Variable Rate rows for all categories"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fair Value of the Variable Rate debt that totals $ 285,492?",
+    "answer": "$ 282,263",
+    "evidence_hint": "Table, match $ 285,492 to Secured debt Variable Rate Total, check Fair Value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total amount of Fixed Rate debt for the category that has an Average Interest Rate of 3.46% in 2012?",
+    "answer": "$2,038,899",
+    "evidence_hint": "Table, match 3.46% to Unsecured exchangeable debt, check Fixed Rate Total"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fixed Rate for the debt category that has a Variable Rate of 100,000 in 2010, for the year 2013?",
+    "answer": "$ 923,580",
+    "evidence_hint": "Table, match 100,000 to Unsecured debt, check Fixed Rate in 2013"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average Interest Rate for Secured debt in the year its Fixed Rate is $551,720?",
+    "answer": "7.02%",
+    "evidence_hint": "Table, match $551,720 to 2011, check Average Interest Rate for Secured debt in 2011"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Unsecured exchangeable debt Fixed Rate is $848,410?",
+    "answer": "$955,052",
+    "evidence_hint": "Table, match $848,410 to 2012, check Total Debt in 2012"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fair Value of the Fixed Rate debt that has a Total of $2,375,150?",
+    "answer": "$2,239,309",
+    "evidence_hint": "Table, match $2,375,150 to Secured debt Fixed Rate Total, check Fair Value"
+  },
+  {
+    "level": "L2",
+    "question": "Which debt category has a Variable Rate of 183,125 in 2009?",
+    "answer": "Secured debt",
+    "evidence_hint": "Table, 2009 column, match 183,125 to category"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average Interest Rate in 2013 for the debt category that has a Total Fixed Rate of $2,038,899?",
+    "answer": "3.79%",
+    "evidence_hint": "Table, match $2,038,899 to Unsecured exchangeable debt, check Average Interest Rate in 2013"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Secured debt Average Interest Rate is 7.83%?",
+    "answer": "$265,477",
+    "evidence_hint": "Table, match 7.83% to 2010, check Total Debt in 2010"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fixed Rate for Secured debt in the year where its Average Interest Rate is 5.68%?",
+    "answer": "$106,642",
+    "evidence_hint": "Table, match 5.68% to 2012, check Fixed Rate for Secured debt in 2012"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Unsecured debt Variable Rate is 100,000?",
+    "answer": "$265,477",
+    "evidence_hint": "Table, match 100,000 to 2010, check Total Debt in 2010"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fair Value of the Fixed Rate debt for the category that has no Variable Rate listed?",
+    "answer": "$1,571,536",
+    "evidence_hint": "Table, identify Unsecured exchangeable debt as having no Variable Rate, check Fixed Rate Fair Value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Fixed Rate for the debt category that has an Average Interest Rate of 6.36% in 2013?",
+    "answer": "$1,472,375",
+    "evidence_hint": "Table, match 6.36% to Unsecured debt, check Fixed Rate Total"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Secured debt Fixed Rate is $1,385,232?",
+    "answer": "$2,674,516",
+    "evidence_hint": "Table, match $1,385,232 to 2014+, check Total Debt in 2014+"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average Interest Rate for the debt category that has a Fixed Rate of $95,685 in 2009?",
+    "answer": "6.38%",
+    "evidence_hint": "Table, match $95,685 to Secured debt, check Average Interest Rate in 2009"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Unsecured exchangeable debt Fixed Rate is $450,000?",
+    "answer": "$1,474,648",
+    "evidence_hint": "Table, match $450,000 to 2013, check Total Debt in 2013"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fair Value of the Variable Rate debt for the category that has a Total Fixed Rate of $1,472,375?",
+    "answer": "$ 100,111",
+    "evidence_hint": "Table, match $1,472,375 to Unsecured debt, check Variable Rate Fair Value"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Variable Rate for the debt category that has a Fixed Rate of $134,803 in 2010?",
+    "answer": "$ 285,492",
+    "evidence_hint": "Table, match $134,803 to Secured debt, check Variable Rate Total"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average Interest Rate in 2014+ for the debt category that has a Fair Value of $1,202,875 for its Fixed Rate?",
+    "answer": "5.47%",
+    "evidence_hint": "Table, match $1,202,875 to Unsecured debt, check Average Interest Rate in 2014+"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Secured debt Variable Rate is 30,674?",
+    "answer": "$265,477",
+    "evidence_hint": "Table, match 30,674 to 2010, check Total Debt in 2010"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Fixed Rate in 2014+ for the debt category that has a Variable Rate of 100,000 in 2010?",
+    "answer": "$ 548,795",
+    "evidence_hint": "Table, match 100,000 to Unsecured debt, check Fixed Rate in 2014+"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Debt in the year where Secured debt Fixed Rate is $95,685?",
+    "answer": "$278,810",
+    "evidence_hint": "Table, match $95,685 to 2009, check Total Debt in 2009"
+  },
+  {
+    "level": "L3",
+    "question": "How many debt categories have a Variable Rate listed for at least one year?",
+    "answer": "Two categories: Secured debt and Unsecured debt.",
+    "evidence_hint": "Table, count categories with non-empty Variable Rate rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the highest Total Debt?",
+    "answer": "2014+, with $2,674,516.",
+    "evidence_hint": "Table, Total Debt row, compare all years"
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the lowest Total Debt?",
+    "answer": "2010, with $265,477.",
+    "evidence_hint": "Table, Total Debt row, compare all years"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Total Debt in 2014+ and 2013?",
+    "answer": "$1,199,868",
+    "evidence_hint": "Table, Total Debt row, calculate $2,674,516 - $1,474,648"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has the highest Total Fixed Rate?",
+    "answer": "Secured debt, at $2,375,150.",
+    "evidence_hint": "Table, Fixed Rate Total column, compare all categories"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has the lowest Total Fixed Rate?",
+    "answer": "Unsecured debt, at $1,472,375.",
+    "evidence_hint": "Table, Fixed Rate Total column, compare all categories"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Total Fixed Rate for all three debt categories?",
+    "answer": "$5,886,424",
+    "evidence_hint": "Table, Fixed Rate Total column, calculate $2,375,150 + $1,472,375 + $2,038,899"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Total Variable Rate for all debt categories?",
+    "answer": "$385,492",
+    "evidence_hint": "Table, Variable Rate Total column, calculate $285,492 + $100,000"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Total Fair Value of Total Debt higher or lower than the Total of Total Debt?",
+    "answer": "Lower. The Total Fair Value is $5,396,094, while the Total is $6,271,916.",
+    "evidence_hint": "Table, Total Debt row, compare Total and Fair Value columns"
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the highest Average Interest Rate for Secured debt?",
+    "answer": "2010, at 7.83%.",
+    "evidence_hint": "Table, Secured debt Average Interest Rate row, compare all years"
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the lowest Average Interest Rate for Secured debt?",
+    "answer": "2012, at 5.68%.",
+    "evidence_hint": "Table, Secured debt Average Interest Rate row, compare all years"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Average Interest Rate for Secured debt?",
+    "answer": "2.15%",
+    "evidence_hint": "Table, Secured debt Average Interest Rate row, calculate 7.83% - 5.68%"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has the highest Average Interest Rate in the Total column?",
+    "answer": "Secured debt, at 6.33%.",
+    "evidence_hint": "Table, Average Interest Rate Total column, compare all categories"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has the lowest Average Interest Rate in the Total column?",
+    "answer": "Unsecured exchangeable debt, at 3.65%.",
+    "evidence_hint": "Table, Average Interest Rate Total column, compare all categories"
+  },
+  {
+    "level": "L3",
+    "question": "In 2013, which debt category has the highest Fixed Rate?",
+    "answer": "Unsecured debt, at $923,580.",
+    "evidence_hint": "Table, 2013 column, compare Fixed Rates across categories"
+  },
+  {
+    "level": "L3",
+    "question": "In 2014+, which debt category has the highest Fixed Rate?",
+    "answer": "Secured debt, at $1,385,232.",
+    "evidence_hint": "Table, 2014+ column, compare Fixed Rates across categories"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Fixed Rate across all categories in 2012?",
+    "answer": "$955,052",
+    "evidence_hint": "Table, 2012 column, calculate $106,642 + $848,410"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Fixed Rate across all categories in 2009?",
+    "answer": "$95,685",
+    "evidence_hint": "Table, 2009 column, sum Fixed Rates"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Variable Rate across all categories in 2009?",
+    "answer": "183,125",
+    "evidence_hint": "Table, 2009 column, sum Variable Rates"
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of Fixed Rate and Variable Rate for Secured debt in 2009 equal the Total Debt for 2009?",
+    "answer": "Yes, $95,685 + 183,125 = $278,810.",
+    "evidence_hint": "Table, 2009 column, calculate and compare to Total Debt"
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of Fixed Rate and Variable Rate for all categories in 2010 equal the Total Debt for 2010?",
+    "answer": "Yes, $134,803 + 30,674 + 100,000 = $265,477.",
+    "evidence_hint": "Table, 2010 column, calculate and compare to Total Debt"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Secured debt Total Fixed Rate to Unsecured debt Total Fixed Rate?",
+    "answer": "Approximately 1.61 ($2,375,150 / $1,472,375).",
+    "evidence_hint": "Table, Fixed Rate Total column, calculate ratio"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has a Fair Value that is higher than its Total amount?",
+    "answer": "Unsecured debt Variable Rate, with a Fair Value of $100,111 compared to a Total of $100,000.",
+    "evidence_hint": "Table, compare Total and Fair Value columns for all rows"
+  },
+  {
+    "level": "L3",
+    "question": "For Secured debt Fixed Rate, what is the difference between the Total and the Fair Value?",
+    "answer": "$135,841",
+    "evidence_hint": "Table, Secured debt Fixed Rate, calculate $2,375,150 - $2,239,309"
+  },
+  {
+    "level": "L3",
+    "question": "For Unsecured debt Fixed Rate, what is the difference between the Total and the Fair Value?",
+    "answer": "$269,500",
+    "evidence_hint": "Table, Unsecured debt Fixed Rate, calculate $1,472,375 - $1,202,875"
+  },
+  {
+    "level": "L3",
+    "question": "For Unsecured exchangeable debt Fixed Rate, what is the difference between the Total and the Fair Value?",
+    "answer": "$467,363",
+    "evidence_hint": "Table, Unsecured exchangeable debt Fixed Rate, calculate $2,038,899 - $1,571,536"
+  },
+  {
+    "level": "L3",
+    "question": "Which Fixed Rate debt category has the largest absolute difference between its Total and Fair Value?",
+    "answer": "Unsecured exchangeable debt, with a difference of $467,363.",
+    "evidence_hint": "Table, compare differences between Total and Fair Value for all Fixed Rate rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Average Interest Rate for Unsecured debt in 2012?",
+    "answer": "There is no rate listed, it is '—'.",
+    "evidence_hint": "Table, Unsecured debt Average Interest Rate row, 2012 column"
+  },
+  {
+    "level": "L3",
+    "question": "How many years have a Variable Rate listed for Secured debt?",
+    "answer": "Three years: 2009, 2010, and 2011.",
+    "evidence_hint": "Table, Secured debt Variable Rate row, count non-empty years"
+  },
+  {
+    "level": "L3",
+    "question": "How many years have a Fixed Rate listed for Unsecured debt?",
+    "answer": "Two years: 2013 and 2014+.",
+    "evidence_hint": "Table, Unsecured debt Fixed Rate row, count non-empty years"
+  },
+  {
+    "level": "L3",
+    "question": "How many years have a Fixed Rate listed for Unsecured exchangeable debt?",
+    "answer": "Three years: 2012, 2013, and 2014+.",
+    "evidence_hint": "Table, Unsecured exchangeable debt Fixed Rate row, count non-empty years"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Total Debt from 2009 to 2011?",
+    "answer": "$389,233.33",
+    "evidence_hint": "Table, Total Debt row, calculate ($278,810 + $265,477 + $623,413) / 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Total Debt for the years 2012, 2013, and 2014+?",
+    "answer": "$5,104,216",
+    "evidence_hint": "Table, Total Debt row, calculate $955,052 + $1,474,648 + $2,674,516"
+  },
+  {
+    "level": "L3",
+    "question": "Which year shows the largest year-over-year increase in Total Debt?",
+    "answer": "2014+, increasing by $1,199,868 from 2013.",
+    "evidence_hint": "Table, Total Debt row, calculate differences between consecutive years"
+  },
+  {
+    "level": "L3",
+    "question": "Is there any year where Total Debt decreased from the previous year?",
+    "answer": "Yes, from 2009 to 2010, it decreased from $278,810 to $265,477.",
+    "evidence_hint": "Table, Total Debt row, compare consecutive years"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the Total Debt's Total ($6,271,916) is the Secured debt Total Fixed Rate ($2,375,150)?",
+    "answer": "Approximately 37.87%.",
+    "evidence_hint": "Table, calculate $2,375,150 / $6,271,916"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the Total Debt's Total ($6,271,916) is the Unsecured exchangeable debt Total Fixed Rate ($2,038,899)?",
+    "answer": "Approximately 32.51%.",
+    "evidence_hint": "Table, calculate $2,038,899 / $6,271,916"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has the highest Fair Value for Fixed Rate?",
+    "answer": "Secured debt, at $2,239,309.",
+    "evidence_hint": "Table, Fixed Rate Fair Value column, compare categories"
+  },
+  {
+    "level": "L3",
+    "question": "Which debt category has the lowest Fair Value for Fixed Rate?",
+    "answer": "Unsecured debt, at $1,202,875.",
+    "evidence_hint": "Table, Fixed Rate Fair Value column, compare categories"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Fair Value of all Fixed Rate debt?",
+    "answer": "$5,013,720",
+    "evidence_hint": "Table, Fixed Rate Fair Value column, calculate $2,239,309 + $1,202,875 + $1,571,536"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Fair Value of all Variable Rate debt?",
+    "answer": "$382,374",
+    "evidence_hint": "Table, Variable Rate Fair Value column, calculate $282,263 + $100,111"
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of the Fair Values of all Fixed and Variable Rate debts equal the Total Debt Fair Value?",
+    "answer": "Yes, $5,013,720 + $382,374 = $5,396,094.",
+    "evidence_hint": "Table, calculate sum of all Fair Values and compare to Total Debt Fair Value"
+  },
+  {
+    "level": "L3",
+    "question": "In 2011, what percentage of the Total Debt is the Secured debt Fixed Rate?",
+    "answer": "Approximately 88.5% ($551,720 / $623,413).",
+    "evidence_hint": "Table, 2011 column, calculate $551,720 / $623,413"
+  },
+  {
+    "level": "L3",
+    "question": "In 2013, what percentage of the Total Debt is the Unsecured debt Fixed Rate?",
+    "answer": "Approximately 62.6% ($923,580 / $1,474,648).",
+    "evidence_hint": "Table, 2013 column, calculate $923,580 / $1,474,648"
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the highest Average Interest Rate for Unsecured exchangeable debt?",
+    "answer": "2014+, at 4.04%.",
+    "evidence_hint": "Table, Unsecured exchangeable debt Average Interest Rate row, compare years"
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the lowest Average Interest Rate for Unsecured exchangeable debt?",
+    "answer": "2012, at 3.46%.",
+    "evidence_hint": "Table, Unsecured exchangeable debt Average Interest Rate row, compare years"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Total Debt in 2011 and 2009?",
+    "answer": "$344,603",
+    "evidence_hint": "Table, Total Debt row, calculate $623,413 - $278,810"
+  },
+  {
+    "level": "L3",
+    "question": "How many categories of debt are listed in the table?",
+    "answer": "Three: Secured debt, Unsecured debt, and Unsecured exchangeable debt.",
+    "evidence_hint": "Table, count main row headers"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Variable Rate for Secured debt in 2009 and 2010?",
+    "answer": "213,799",
+    "evidence_hint": "Table, Secured debt Variable Rate row, calculate 183,125 + 30,674"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Fixed Rate for Secured debt in 2014+ and 2013?",
+    "answer": "$1,284,164",
+    "evidence_hint": "Table, Secured debt Fixed Rate row, calculate $1,385,232 - $101,068"
+  }
+]

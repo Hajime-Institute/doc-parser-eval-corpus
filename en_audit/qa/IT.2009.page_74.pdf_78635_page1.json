@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table presented in the document?",
+    "answer": "The title of the table is \"RESULTS OF OPERATIONS\".",
+    "evidence_hint": "Table title above the main data table."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units for the dollar amounts in the table?",
+    "answer": "The dollar amounts are in thousands.",
+    "evidence_hint": "Text immediately preceding the table: \"(dollars in thousands)\"."
+  },
+  {
+    "level": "L1",
+    "question": "What two assumptions are mentioned as highly complex and subjective for calculating the fair value of stock compensation awards?",
+    "answer": "The expected life of the stock compensation awards and the Company's Common Stock price volatility.",
+    "evidence_hint": "Second paragraph of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What types of costs might be recorded under \"Restructuring and other accruals\"?",
+    "answer": "Severance costs, costs associated with excess facilities, contract terminations, asset impairments, and other costs.",
+    "evidence_hint": "Third paragraph under \"Restructuring and other accruals\"."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total revenues for the Twelve Months Ended December 31, 2009?",
+    "answer": "$1,139,800",
+    "evidence_hint": "Table row 'Total revenues', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total revenues for the Twelve Months Ended December 31, 2008?",
+    "answer": "$1,279,065",
+    "evidence_hint": "Table row 'Total revenues', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net income for the Twelve Months Ended December 31, 2009?",
+    "answer": "$82,964",
+    "evidence_hint": "Table row 'Net income', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net income for the Twelve Months Ended December 31, 2008?",
+    "answer": "$103,871",
+    "evidence_hint": "Table row 'Net income', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating income for the Twelve Months Ended December 31, 2009?",
+    "answer": "134,477",
+    "evidence_hint": "Table row 'Operating income', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating income for the Twelve Months Ended December 31, 2008?",
+    "answer": "164,368",
+    "evidence_hint": "Table row 'Operating income', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L1",
+    "question": "What companies were acquired in December 2009?",
+    "answer": "AMR Research and Burton Group.",
+    "evidence_hint": "Footnote (a) below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "16",
+    "evidence_hint": "Bottom left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Dollar Increase (Decrease) for Total revenues in 2009 vs. 2008?",
+    "answer": "$(139,265)",
+    "evidence_hint": "Table row 'Total revenues', column 'Dollar Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Percentage Increase (Decrease) for Total revenues in 2008 vs. 2007?",
+    "answer": "9%",
+    "evidence_hint": "Table row 'Total revenues', column 'Percentage Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Provision for income taxes for the Twelve Months Ended December 31, 2009?",
+    "answer": "32,562",
+    "evidence_hint": "Table row 'Provision for income taxes', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Provision for income taxes for the Twelve Months Ended December 31, 2008?",
+    "answer": "47,593",
+    "evidence_hint": "Table row 'Provision for income taxes', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Depreciation for the Twelve Months Ended December 31, 2009?",
+    "answer": "25,387",
+    "evidence_hint": "Table row 'Depreciation', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Amortization of intangibles for the Twelve Months Ended December 31, 2007?",
+    "answer": "2,091",
+    "evidence_hint": "Table row 'Amortization of intangibles', column 'Twelve Months Ended December 31, 2007'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net income for the Twelve Months Ended December 31, 2007?",
+    "answer": "$73,553",
+    "evidence_hint": "Table row 'Net income', column 'Twelve Months Ended December 31, 2007'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating income for the Twelve Months Ended December 31, 2007?",
+    "answer": "129,458",
+    "evidence_hint": "Table row 'Operating income', column 'Twelve Months Ended December 31, 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Cost of services and product development for 2009 vs. 2008?",
+    "answer": "73,845",
+    "evidence_hint": "Table row 'Cost of services and product development', column 'Dollar Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Selling, general and administrative expenses for 2008 vs. 2007?",
+    "answer": "(13)%",
+    "evidence_hint": "Table row 'Selling, general and administrative', column 'Percentage Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Percentage Increase (Decrease) for Depreciation in 2009 vs. 2008 as shown in the table?",
+    "answer": "2%",
+    "evidence_hint": "Table row 'Depreciation', column 'Percentage Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Amortization of intangibles for 2008 vs. 2007?",
+    "answer": "476",
+    "evidence_hint": "Table row 'Amortization of intangibles', column 'Dollar Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Acquisition and integration charges for 2009 vs. 2008?",
+    "answer": "(100)%",
+    "evidence_hint": "Table row 'Acquisition and integration charges', column 'Percentage Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Other charges for the Twelve Months Ended December 31, 2007?",
+    "answer": "9,084",
+    "evidence_hint": "Table row 'Other charges', column 'Twelve Months Ended December 31, 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Interest expense, net for 2009 vs. 2008?",
+    "answer": "17%",
+    "evidence_hint": "Table row 'Interest expense, net', column 'Percentage Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Other (expense) income, net for 2008 vs. 2007?",
+    "answer": "(3,551)",
+    "evidence_hint": "Table row 'Other (expense) income, net', column 'Dollar Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Provision for income taxes for 2009 vs. 2008?",
+    "answer": "32%",
+    "evidence_hint": "Table row 'Provision for income taxes', column 'Percentage Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Income from continuing operations for 2008 vs. 2007?",
+    "answer": "26,482",
+    "evidence_hint": "Table row 'Income from continuing operations', column 'Dollar Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Income from discontinued operations, net of taxes for 2009 vs. 2008?",
+    "answer": "(100)%",
+    "evidence_hint": "Table row 'Income from discontinued operations, net of taxes', column 'Percentage Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Net income for 2009 vs. 2008?",
+    "answer": "$(20,907)",
+    "evidence_hint": "Table row 'Net income', column 'Dollar Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Net income for 2008 vs. 2007?",
+    "answer": "41%",
+    "evidence_hint": "Table row 'Net income', column 'Percentage Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote (a) associated with in the table?",
+    "answer": "It is associated with the column header \"Twelve Months Ended December 31, 2009 (a)\".",
+    "evidence_hint": "Table header and corresponding footnote at the bottom."
+  },
+  {
+    "level": "L2",
+    "question": "How much did total revenues decrease in 2009 compared to 2008 according to the text section \"2009 VERSUS 2008\"?",
+    "answer": "$139.3 million",
+    "evidence_hint": "Text under '2009 VERSUS 2008': \"TOTAL REVENUES... decreased $139.3 million\"."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage decrease in total revenues in 2009 compared to 2008 according to the text section \"2009 VERSUS 2008\"?",
+    "answer": "11%",
+    "evidence_hint": "Text under '2009 VERSUS 2008': \"decreased $139.3 million, or 11%\"."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Acquisition and integration charges for the Twelve Months Ended December 31, 2009?",
+    "answer": "2,934",
+    "evidence_hint": "Table row 'Acquisition and integration charges', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Acquisition and integration charges for the Twelve Months Ended December 31, 2008?",
+    "answer": "—",
+    "evidence_hint": "Table row 'Acquisition and integration charges', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Other charges for the Twelve Months Ended December 31, 2009?",
+    "answer": "—",
+    "evidence_hint": "Table row 'Other charges', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Other charges for the Twelve Months Ended December 31, 2008?",
+    "answer": "—",
+    "evidence_hint": "Table row 'Other charges', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Income from discontinued operations, net of taxes for the Twelve Months Ended December 31, 2009?",
+    "answer": "—",
+    "evidence_hint": "Table row 'Income from discontinued operations, net of taxes', column 'Twelve Months Ended December 31, 2009'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Income from discontinued operations, net of taxes for the Twelve Months Ended December 31, 2008?",
+    "answer": "6,723",
+    "evidence_hint": "Table row 'Income from discontinued operations, net of taxes', column 'Twelve Months Ended December 31, 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the dollar amount of Income from discontinued operations, net of taxes for the Twelve Months Ended December 31, 2007?",
+    "answer": "2,887",
+    "evidence_hint": "Table row 'Income from discontinued operations, net of taxes', column 'Twelve Months Ended December 31, 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Operating income for 2009 vs. 2008?",
+    "answer": "(29,891)",
+    "evidence_hint": "Table row 'Operating income', column 'Dollar Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Operating income for 2008 vs. 2007?",
+    "answer": "27%",
+    "evidence_hint": "Table row 'Operating income', column 'Percentage Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Interest expense, net for 2008 vs. 2007?",
+    "answer": "2,885",
+    "evidence_hint": "Table row 'Interest expense, net', column 'Dollar Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Interest expense, net for 2008 vs. 2007?",
+    "answer": "13%",
+    "evidence_hint": "Table row 'Interest expense, net', column 'Percentage Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Dollar Increase (Decrease) in Other (expense) income, net for 2009 vs. 2008?",
+    "answer": "(2,561)",
+    "evidence_hint": "Table row 'Other (expense) income, net', column 'Dollar Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Other (expense) income, net for 2009 vs. 2008?",
+    "answer": ">(100)%",
+    "evidence_hint": "Table row 'Other (expense) income, net', column 'Percentage Increase (Decrease)' under '2009 vs. 2008'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Percentage Increase (Decrease) in Provision for income taxes for 2008 vs. 2007?",
+    "answer": "(19)%",
+    "evidence_hint": "Table row 'Provision for income taxes', column 'Percentage Increase (Decrease)' under '2008 vs. 2007'."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Total revenues among 2007, 2008, and 2009?",
+    "answer": "2008",
+    "evidence_hint": "Compare Total revenues: 2009 ($1,139,800), 2008 ($1,279,065), 2007 ($1,168,475)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Net income among 2007, 2008, and 2009?",
+    "answer": "2007",
+    "evidence_hint": "Compare Net income: 2009 ($82,964), 2008 ($103,871), 2007 ($73,553)."
+  },
+  {
+    "level": "L3",
+    "question": "Did Total revenues increase or decrease from 2007 to 2008, and then from 2008 to 2009?",
+    "answer": "Total revenues increased from 2007 to 2008, then decreased from 2008 to 2009.",
+    "evidence_hint": "2007: 1,168,475; 2008: 1,279,065 (increase); 2009: 1,139,800 (decrease)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total revenues between 2009 and 2007?",
+    "answer": "$28,675",
+    "evidence_hint": "Calculate: 1,168,475 (2007) - 1,139,800 (2009) = 28,675."
+  },
+  {
+    "level": "L3",
+    "question": "Which expense category under \"Costs and expenses\" had the highest dollar amount in 2009?",
+    "answer": "Cost of services and product development",
+    "evidence_hint": "Compare 2009 expenses: Cost of services (498,363) is higher than Selling (477,003) and others."
+  },
+  {
+    "level": "L3",
+    "question": "Which expense category under \"Costs and expenses\" had the highest dollar amount in 2008?",
+    "answer": "Cost of services and product development",
+    "evidence_hint": "Compare 2008 expenses: Cost of services (572,208) is higher than Selling (514,994) and others."
+  },
+  {
+    "level": "L3",
+    "question": "Which expense category under \"Costs and expenses\" had the highest dollar amount in 2007?",
+    "answer": "Cost of services and product development",
+    "evidence_hint": "Compare 2007 expenses: Cost of services (546,569) is higher than Selling (456,975) and others."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of Cost of services and product development and Selling, general and administrative expenses in 2009?",
+    "answer": "975,366",
+    "evidence_hint": "Calculate: 498,363 + 477,003 = 975,366."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of Cost of services and product development and Selling, general and administrative expenses in 2008?",
+    "answer": "1,087,202",
+    "evidence_hint": "Calculate: 572,208 + 514,994 = 1,087,202."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of Cost of services and product development and Selling, general and administrative expenses in 2007?",
+    "answer": "1,003,544",
+    "evidence_hint": "Calculate: 546,569 + 456,975 = 1,003,544."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was Operating income in 2008 compared to 2009?",
+    "answer": "29,891",
+    "evidence_hint": "Calculate: 164,368 (2008) - 134,477 (2009) = 29,891."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was Operating income in 2008 compared to 2007?",
+    "answer": "34,910",
+    "evidence_hint": "Calculate: 164,368 (2008) - 129,458 (2007) = 34,910."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Operating income?",
+    "answer": "2008",
+    "evidence_hint": "Compare Operating income: 2009 (134,477), 2008 (164,368), 2007 (129,458)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Operating income?",
+    "answer": "2007",
+    "evidence_hint": "Compare Operating income: 2009 (134,477), 2008 (164,368), 2007 (129,458)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Net income for 2007, 2008, and 2009?",
+    "answer": "260,388",
+    "evidence_hint": "Calculate: 73,553 + 103,871 + 82,964 = 260,388."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Net income for the three years presented (2007, 2008, 2009)?",
+    "answer": "86,796",
+    "evidence_hint": "Calculate: (73,553 + 103,871 + 82,964) / 3 = 86,796."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table represent the decrease in Cost of services and product development from 2008 to 2009 as a positive or negative number in the Dollar Increase (Decrease) column?",
+    "answer": "Positive",
+    "evidence_hint": "The value decreased from 572,208 to 498,363, and the Dollar Increase (Decrease) is shown as 73,845 (positive)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table represent the decrease in Total revenues from 2008 to 2009 as a positive or negative number in the Dollar Increase (Decrease) column?",
+    "answer": "Negative",
+    "evidence_hint": "The value decreased from 1,279,065 to 1,139,800, and the Dollar Increase (Decrease) is shown as (139,265) (negative)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Net income to Total revenues in 2009? (Calculate as a percentage to one decimal place)",
+    "answer": "7.3%",
+    "evidence_hint": "Calculate: 82,964 / 1,139,800 = 0.07278, or 7.3%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Net income to Total revenues in 2008? (Calculate as a percentage to one decimal place)",
+    "answer": "8.1%",
+    "evidence_hint": "Calculate: 103,871 / 1,279,065 = 0.0812, or 8.1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Net income to Total revenues in 2007? (Calculate as a percentage to one decimal place)",
+    "answer": "6.3%",
+    "evidence_hint": "Calculate: 73,553 / 1,168,475 = 0.0629, or 6.3%."
+  },
+  {
+    "level": "L3",
+    "question": "Did the profit margin (Net income to Total revenues ratio) increase or decrease from 2008 to 2009?",
+    "answer": "Decrease",
+    "evidence_hint": "The ratio was 8.1% in 2008 and dropped to 7.3% in 2009."
+  },
+  {
+    "level": "L3",
+    "question": "Did the profit margin (Net income to Total revenues ratio) increase or decrease from 2007 to 2008?",
+    "answer": "Increase",
+    "evidence_hint": "The ratio was 6.3% in 2007 and rose to 8.1% in 2008."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Provision for income taxes?",
+    "answer": "2008",
+    "evidence_hint": "Compare Provision for income taxes: 2009 (32,562), 2008 (47,593), 2007 (39,831)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Provision for income taxes?",
+    "answer": "2009",
+    "evidence_hint": "Compare Provision for income taxes: 2009 (32,562), 2008 (47,593), 2007 (39,831)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Income from continuing operations and Net income in 2009?",
+    "answer": "0",
+    "evidence_hint": "Calculate: 82,964 (Income from continuing operations) - 82,964 (Net income) = 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Income from continuing operations and Net income in 2008?",
+    "answer": "6,723",
+    "evidence_hint": "Calculate: 103,871 (Net income) - 97,148 (Income from continuing operations) = 6,723."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Income from continuing operations and Net income in 2007?",
+    "answer": "2,887",
+    "evidence_hint": "Calculate: 73,553 (Net income) - 70,666 (Income from continuing operations) = 2,887."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did the company record the highest Income from discontinued operations, net of taxes?",
+    "answer": "2008",
+    "evidence_hint": "Compare values: 2009 (—), 2008 (6,723), 2007 (2,887)."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did the company record zero Income from discontinued operations, net of taxes?",
+    "answer": "2009",
+    "evidence_hint": "The value for 2009 is '—' (zero)."
+  },
+  {
+    "level": "L3",
+    "question": "Which line item had a percentage change of >(100)% in 2009 vs. 2008?",
+    "answer": "Other (expense) income, net",
+    "evidence_hint": "Look for '>(100)%' in the 'Percentage Increase (Decrease)' column for 2009 vs. 2008."
+  },
+  {
+    "level": "L3",
+    "question": "Which line item had a percentage change of >(100)% in 2008 vs. 2007?",
+    "answer": "Other (expense) income, net",
+    "evidence_hint": "Look for '>(100)%' in the 'Percentage Increase (Decrease)' column for 2008 vs. 2007."
+  },
+  {
+    "level": "L3",
+    "question": "Which line item had a percentage change of >100% in 2008 vs. 2007?",
+    "answer": "Income from discontinued operations, net of taxes",
+    "evidence_hint": "Look for '>100%' in the 'Percentage Increase (Decrease)' column for 2008 vs. 2007."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of Depreciation and Amortization of intangibles in 2009?",
+    "answer": "27,023",
+    "evidence_hint": "Calculate: 25,387 (Depreciation) + 1,636 (Amortization) = 27,023."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of Depreciation and Amortization of intangibles in 2008?",
+    "answer": "27,495",
+    "evidence_hint": "Calculate: 25,880 (Depreciation) + 1,615 (Amortization) = 27,495."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of Depreciation and Amortization of intangibles in 2007?",
+    "answer": "26,389",
+    "evidence_hint": "Calculate: 24,298 (Depreciation) + 2,091 (Amortization) = 26,389."
+  },
+  {
+    "level": "L3",
+    "question": "Did the total of Depreciation and Amortization of intangibles increase or decrease from 2008 to 2009?",
+    "answer": "Decrease",
+    "evidence_hint": "The total was 27,495 in 2008 and dropped to 27,023 in 2009."
+  },
+  {
+    "level": "L3",
+    "question": "Did the total of Depreciation and Amortization of intangibles increase or decrease from 2007 to 2008?",
+    "answer": "Increase",
+    "evidence_hint": "The total was 26,389 in 2007 and rose to 27,495 in 2008."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Interest expense, net (in terms of absolute dollar amount)?",
+    "answer": "2007",
+    "evidence_hint": "Compare absolute values: 2009 (16,032), 2008 (19,269), 2007 (22,154)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Interest expense, net (in terms of absolute dollar amount)?",
+    "answer": "2009",
+    "evidence_hint": "Compare absolute values: 2009 (16,032), 2008 (19,269), 2007 (22,154)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in absolute dollar amount of Interest expense, net between 2008 and 2009?",
+    "answer": "3,237",
+    "evidence_hint": "Calculate: 19,269 - 16,032 = 3,237."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in absolute dollar amount of Interest expense, net between 2007 and 2008?",
+    "answer": "2,885",
+    "evidence_hint": "Calculate: 22,154 - 19,269 = 2,885."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Other (expense) income, net (in terms of absolute dollar amount)?",
+    "answer": "2007",
+    "evidence_hint": "Compare absolute values: 2009 (2,919), 2008 (358), 2007 (3,193)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Other (expense) income, net (in terms of absolute dollar amount)?",
+    "answer": "2008",
+    "evidence_hint": "Compare absolute values: 2009 (2,919), 2008 (358), 2007 (3,193)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in absolute dollar amount of Other (expense) income, net between 2008 and 2009?",
+    "answer": "2,561",
+    "evidence_hint": "Calculate: 2,919 - 358 = 2,561."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in absolute dollar amount of Other (expense) income, net between 2007 and 2008?",
+    "answer": "2,835",
+    "evidence_hint": "Calculate: 3,193 - 358 = 2,835."
+  },
+  {
+    "level": "L3",
+    "question": "How many line items under \"Costs and expenses\" had a positive value in the Dollar Increase (Decrease) column for 2009 vs. 2008?",
+    "answer": "3",
+    "evidence_hint": "Count positive values: Cost of services (73,845), Selling (37,991), Depreciation (493)."
+  },
+  {
+    "level": "L3",
+    "question": "How many line items under \"Costs and expenses\" had a negative value in the Dollar Increase (Decrease) column for 2009 vs. 2008?",
+    "answer": "2",
+    "evidence_hint": "Count negative values: Amortization ((21)), Acquisition ((2,934))."
+  },
+  {
+    "level": "L3",
+    "question": "How many line items under \"Costs and expenses\" had a positive value in the Dollar Increase (Decrease) column for 2008 vs. 2007?",
+    "answer": "2",
+    "evidence_hint": "Count positive values: Amortization (476), Other charges (9,084)."
+  },
+  {
+    "level": "L3",
+    "question": "How many line items under \"Costs and expenses\" had a negative value in the Dollar Increase (Decrease) column for 2008 vs. 2007?",
+    "answer": "3",
+    "evidence_hint": "Count negative values: Cost of services ((25,639)), Selling ((58,019)), Depreciation ((1,582))."
+  }
+]

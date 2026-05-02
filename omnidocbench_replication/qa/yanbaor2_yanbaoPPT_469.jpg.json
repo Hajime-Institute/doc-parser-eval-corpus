@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Exhibit 2?",
+    "answer": "Most companies can ramp up their analytics capacity, but many struggle to produce analytics.",
+    "evidence_hint": "Top of the page under 'Exhibit 2'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the y-axis of the chart represent?",
+    "answer": "Analytical maturity",
+    "evidence_hint": "Label on the top left of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the x-axis of the chart represent?",
+    "answer": "Organizational maturity (breadth of use)",
+    "evidence_hint": "Label on the top right of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Basic' analytical maturity?",
+    "answer": "Excel culture, reporting only",
+    "evidence_hint": "Text directly below the 'Basic:' label on the y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Advanced' analytical maturity?",
+    "answer": "Standard business intelligence disconnected from decision support system",
+    "evidence_hint": "Text directly below the 'Advanced:' label on the y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Leading' analytical maturity?",
+    "answer": "Data-driven decision making embedded in business processes",
+    "evidence_hint": "Text directly below the 'Leading:' label on the y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three stages of organizational maturity listed on the x-axis?",
+    "answer": "Lab, Pilot and proof of value, Enterprise-wide adoption",
+    "evidence_hint": "Labels along the bottom of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the legend with the three dots represent?",
+    "answer": "Status of the majority of North American grocers",
+    "evidence_hint": "Text next to the three dots in the top right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What year is written inside the light grey bubble?",
+    "answer": "2015",
+    "evidence_hint": "Inside the bottom-left bubble."
+  },
+  {
+    "level": "L1",
+    "question": "What year is written inside the dark grey bubble?",
+    "answer": "2020",
+    "evidence_hint": "Inside the middle bubble."
+  },
+  {
+    "level": "L1",
+    "question": "What year is written inside the black bubble?",
+    "answer": "2025",
+    "evidence_hint": "Inside the top-right bubble."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first bullet point listed under 'Analytics-led'?",
+    "answer": "Build a small team of data scientists",
+    "evidence_hint": "First item in the Analytics-led list below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first bullet point listed under 'Business-led'?",
+    "answer": "Roll out analytics products across the business",
+    "evidence_hint": "First item in the Business-led list below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "Who is cited as the source of the analysis?",
+    "answer": "McKinsey analysis",
+    "evidence_hint": "Source line below the bulleted lists."
+  },
+  {
+    "level": "L1",
+    "question": "What are the fundamental use cases tackled by leaders in analytics?",
+    "answer": "pricing, mass promotion, and assortment optimization",
+    "evidence_hint": "First paragraph of the body text."
+  },
+  {
+    "level": "L1",
+    "question": "Who needs to use and understand the best analytics solution for it to help?",
+    "answer": "the respective decision makers, such as category managers",
+    "evidence_hint": "Second paragraph of the body text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main barrier to going beyond partial adoption?",
+    "answer": "organizational maturity",
+    "evidence_hint": "Third paragraph of the body text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the report mentioned in the footer?",
+    "answer": "Disruption and uncertainty: The state of grocery 2021–China",
+    "evidence_hint": "Footer text at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom right?",
+    "answer": "27",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What role is given as an example of strong representation at the board level?",
+    "answer": "chief analytics officer",
+    "evidence_hint": "Last bullet point under the Business-led list."
+  },
+  {
+    "level": "L2",
+    "question": "In what year was the status of North American grocers at the 'Lab' stage?",
+    "answer": "2015",
+    "evidence_hint": "The 2015 bubble aligns with the 'Lab' column on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In what year was the status of North American grocers at the 'Pilot and proof of value' stage?",
+    "answer": "2020",
+    "evidence_hint": "The 2020 bubble aligns with the 'Pilot and proof of value' column on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What organizational maturity stage is projected for 2025?",
+    "answer": "Enterprise-wide adoption",
+    "evidence_hint": "The 2025 bubble aligns with the 'Enterprise-wide adoption' column on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which year corresponds to an 'Excel culture, reporting only'?",
+    "answer": "2015",
+    "evidence_hint": "The 2015 bubble aligns with the 'Basic' row on the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which year corresponds to 'Standard business intelligence disconnected from decision support system'?",
+    "answer": "2020",
+    "evidence_hint": "The 2020 bubble aligns with the 'Advanced' row on the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which year corresponds to 'Data-driven decision making embedded in business processes'?",
+    "answer": "2025",
+    "evidence_hint": "The 2025 bubble aligns with the 'Leading' row on the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the organizational maturity stage when analytical maturity is 'Basic'?",
+    "answer": "Lab",
+    "evidence_hint": "The 2015 bubble intersects 'Basic' on the y-axis and 'Lab' on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the organizational maturity stage when analytical maturity is 'Advanced'?",
+    "answer": "Pilot and proof of value",
+    "evidence_hint": "The 2020 bubble intersects 'Advanced' on the y-axis and 'Pilot and proof of value' on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the organizational maturity stage when analytical maturity is 'Leading'?",
+    "answer": "Enterprise-wide adoption",
+    "evidence_hint": "The 2025 bubble intersects 'Leading' on the y-axis and 'Enterprise-wide adoption' on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which direction does the 'Analytics-led' arrow point in the chart?",
+    "answer": "Upward",
+    "evidence_hint": "The arrow labeled 'Analytics-led' points vertically up the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which direction does the 'Business-led' arrow point in the chart?",
+    "answer": "Rightward",
+    "evidence_hint": "The arrow labeled 'Business-led' points horizontally to the right along the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What color is the bubble for the year 2015?",
+    "answer": "Light grey",
+    "evidence_hint": "Matches the first dot in the legend and the bubble labeled 2015."
+  },
+  {
+    "level": "L2",
+    "question": "What color is the bubble for the year 2020?",
+    "answer": "Dark grey",
+    "evidence_hint": "Matches the second dot in the legend and the bubble labeled 2020."
+  },
+  {
+    "level": "L2",
+    "question": "What color is the bubble for the year 2025?",
+    "answer": "Black",
+    "evidence_hint": "Matches the third dot in the legend and the bubble labeled 2025."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the outcome of efforts driven by a strong analytics unit?",
+    "answer": "The level of adoption across a business varies.",
+    "evidence_hint": "End of the first paragraph in the body text."
+  },
+  {
+    "level": "L2",
+    "question": "Which axis does the 'Analytics-led' arrow correspond to?",
+    "answer": "Analytical maturity",
+    "evidence_hint": "The vertical arrow aligns with the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which axis does the 'Business-led' arrow correspond to?",
+    "answer": "Organizational maturity (breadth of use)",
+    "evidence_hint": "The horizontal arrow aligns with the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which bulleted list mentions 'data scientists' and which mentions a 'chief analytics officer'?",
+    "answer": "Analytics-led mentions data scientists, and Business-led mentions a chief analytics officer.",
+    "evidence_hint": "Comparing the two bulleted lists below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What type of data are grocers using to improve existing use cases?",
+    "answer": "more granular, real-time data",
+    "evidence_hint": "Middle of the first paragraph in the body text."
+  },
+  {
+    "level": "L2",
+    "question": "What two processes does organizational maturity encompass according to the text?",
+    "answer": "Technically embedding and continually improving use cases, and enacting constant change management.",
+    "evidence_hint": "Third paragraph of the body text."
+  },
+  {
+    "level": "L2",
+    "question": "Which maturity axis is associated with 'breadth of use'?",
+    "answer": "Organizational maturity",
+    "evidence_hint": "The x-axis label includes '(breadth of use)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the bubble color between the 'Lab' stage and the 'Enterprise-wide adoption' stage?",
+    "answer": "The Lab stage bubble is light grey, while the Enterprise-wide adoption bubble is black.",
+    "evidence_hint": "Comparing the 2015 and 2025 bubbles."
+  },
+  {
+    "level": "L2",
+    "question": "Which stage of organizational maturity is associated with the dark grey bubble?",
+    "answer": "Pilot and proof of value",
+    "evidence_hint": "The dark grey bubble (2020) aligns with this x-axis stage."
+  },
+  {
+    "level": "L2",
+    "question": "What analytical maturity level is associated with the light grey bubble?",
+    "answer": "Basic",
+    "evidence_hint": "The light grey bubble (2015) aligns with this y-axis level."
+  },
+  {
+    "level": "L2",
+    "question": "What analytical maturity level is associated with the black bubble?",
+    "answer": "Leading",
+    "evidence_hint": "The black bubble (2025) aligns with this y-axis level."
+  },
+  {
+    "level": "L2",
+    "question": "Which bullet point under 'Business-led' corresponds conceptually to the 'Enterprise-wide adoption' stage on the x-axis?",
+    "answer": "Roll out analytics products across the business",
+    "evidence_hint": "Matches the first bullet point of Business-led with the final stage of the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What specific role is mentioned as an example of a decision maker in the text?",
+    "answer": "category managers",
+    "evidence_hint": "Second paragraph of the body text."
+  },
+  {
+    "level": "L2",
+    "question": "What specific role is mentioned as an example of board-level representation?",
+    "answer": "chief analytics officer",
+    "evidence_hint": "Last bullet point of the Business-led list."
+  },
+  {
+    "level": "L2",
+    "question": "Which section mentions identifying 'quick wins'?",
+    "answer": "Analytics-led",
+    "evidence_hint": "Third bullet point under Analytics-led."
+  },
+  {
+    "level": "L2",
+    "question": "Which section mentions creating 'new processes based on insights'?",
+    "answer": "Business-led",
+    "evidence_hint": "Second bullet point under Business-led."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of years between the first recorded status and the second status of North American grocers.",
+    "answer": "5 years (2020 - 2015).",
+    "evidence_hint": "Subtracting the year in the light grey bubble from the year in the dark grey bubble."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of years between the second status and the projected future status.",
+    "answer": "5 years (2025 - 2020).",
+    "evidence_hint": "Subtracting the year in the dark grey bubble from the year in the black bubble."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total time span represented by the three bubbles in the chart?",
+    "answer": "10 years (from 2015 to 2025).",
+    "evidence_hint": "Subtracting the earliest year (2015) from the latest year (2025)."
+  },
+  {
+    "level": "L3",
+    "question": "Describe the overall trajectory of the bubbles in the chart.",
+    "answer": "The bubbles move diagonally upward and to the right, indicating simultaneous growth in both analytical and organizational maturity.",
+    "evidence_hint": "Observing the visual placement of the 2015, 2020, and 2025 bubbles across both axes."
+  },
+  {
+    "level": "L3",
+    "question": "Which axis measures the transition from a 'Lab' environment to 'Enterprise-wide adoption'?",
+    "answer": "The x-axis, labeled 'Organizational maturity (breadth of use)'.",
+    "evidence_hint": "Reading the labels along the bottom horizontal axis."
+  },
+  {
+    "level": "L3",
+    "question": "Which axis measures the transition from an 'Excel culture' to 'Data-driven decision making'?",
+    "answer": "The y-axis, labeled 'Analytical maturity'.",
+    "evidence_hint": "Reading the labels along the left vertical axis."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of action items listed under 'Analytics-led' and 'Business-led'.",
+    "answer": "Both sections list exactly 4 action items.",
+    "evidence_hint": "Counting the bullet points under each heading below the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagonal placement of the bubbles, do companies typically max out analytical maturity before starting organizational maturity?",
+    "answer": "No, the diagonal trend suggests both types of maturity are developed concurrently.",
+    "evidence_hint": "Analyzing the step-by-step progression of the bubbles across both axes simultaneously."
+  },
+  {
+    "level": "L3",
+    "question": "What combination of maturity levels characterized the majority of North American grocers in 2015?",
+    "answer": "'Basic' analytical maturity and 'Lab' organizational maturity.",
+    "evidence_hint": "Locating the 2015 bubble's position on both the y-axis and x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What combination of maturity levels characterized the majority of North American grocers in 2020?",
+    "answer": "'Advanced' analytical maturity and 'Pilot and proof of value' organizational maturity.",
+    "evidence_hint": "Locating the 2020 bubble's position on both the y-axis and x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What combination of maturity levels is projected for the majority of North American grocers in 2025?",
+    "answer": "'Leading' analytical maturity and 'Enterprise-wide adoption' organizational maturity.",
+    "evidence_hint": "Locating the 2025 bubble's position on both the y-axis and x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How does the visual size of the bubbles correlate with the progression of years?",
+    "answer": "The bubbles grow larger over time, with 2015 being the smallest and 2025 being the largest.",
+    "evidence_hint": "Comparing the relative diameters of the three bubbles in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the primary obstacle preventing companies from realizing the full potential of analytics?",
+    "answer": "Organizational maturity is cited as the main barrier to going beyond partial adoption.",
+    "evidence_hint": "Synthesizing the first sentence of the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Why might a company at the 'Advanced' stage still have disconnected decision support?",
+    "answer": "Because 'Advanced' maturity is defined as having standard business intelligence that is 'disconnected from decision support system'.",
+    "evidence_hint": "Reading the definition provided under the 'Advanced' label on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the stages of organizational maturity from lowest to highest breadth of use.",
+    "answer": "Lab, Pilot and proof of value, Enterprise-wide adoption.",
+    "evidence_hint": "Reading the x-axis labels from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the stages of analytical maturity from lowest to highest capability.",
+    "answer": "Basic, Advanced, Leading.",
+    "evidence_hint": "Reading the y-axis labels from bottom to top."
+  },
+  {
+    "level": "L3",
+    "question": "Which 'Analytics-led' action item represents the initial staffing requirement?",
+    "answer": "'Build a small team of data scientists'.",
+    "evidence_hint": "Identifying the first bullet point under the Analytics-led list."
+  },
+  {
+    "level": "L3",
+    "question": "Which 'Business-led' action item represents the highest level of executive integration?",
+    "answer": "'Strong representation at board level (eg, through a chief analytics officer)'.",
+    "evidence_hint": "Identifying the final bullet point under the Business-led list."
+  },
+  {
+    "level": "L3",
+    "question": "How does the 'Leading' definition align with the 'Business-led' action items?",
+    "answer": "Both emphasize embedding analytics into the business, via 'embedded in business processes' and 'Embed organizational change'.",
+    "evidence_hint": "Comparing the y-axis definition of 'Leading' with the third bullet of 'Business-led'."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element connects the 'Analytics-led' concept to the y-axis?",
+    "answer": "A vertical arrow labeled 'Analytics-led' points upward parallel to the y-axis.",
+    "evidence_hint": "Observing the arrow inside the chart area."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element connects the 'Business-led' concept to the x-axis?",
+    "answer": "A horizontal arrow labeled 'Business-led' points rightward parallel to the x-axis.",
+    "evidence_hint": "Observing the arrow inside the chart area."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what renders the 'best analytics solution' unhelpful?",
+    "answer": "If it is not used and understood by the respective decision makers.",
+    "evidence_hint": "Reading the second paragraph of the body text."
+  },
+  {
+    "level": "L3",
+    "question": "What two processes must be combined to overcome the barrier of organizational maturity?",
+    "answer": "Technically embedding/improving use cases and enacting constant change management.",
+    "evidence_hint": "Synthesizing the final sentence of the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the primary focus of 'Analytics-led' vs 'Business-led' based on their first bullet points.",
+    "answer": "Analytics-led focuses on building a team of data scientists, while Business-led focuses on rolling out products across the business.",
+    "evidence_hint": "Comparing the first bullet points of both lists."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the two strategic approaches (Analytics-led or Business-led) is more focused on proving potential?",
+    "answer": "Analytics-led, as it includes 'Identify and leverage quick wins to prove potential'.",
+    "evidence_hint": "Locating the keyword 'prove potential' in the Analytics-led list."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the two strategic approaches is more focused on structural transformation?",
+    "answer": "Business-led, as it includes 'Create new processes based on insights' and 'Embed organizational change'.",
+    "evidence_hint": "Analyzing the themes of the Business-led bullet points."
+  },
+  {
+    "level": "L3",
+    "question": "How does the legend explain the meaning of the three bubbles in the chart?",
+    "answer": "The legend uses three dots to show that the bubbles represent the 'Status of the majority of North American grocers'.",
+    "evidence_hint": "Connecting the visual dots in the legend to the bubbles in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the three dots in the legend and the bubbles in the chart?",
+    "answer": "The dots in the legend match the shading (light grey, dark grey, black) of the 2015, 2020, and 2025 bubbles.",
+    "evidence_hint": "Visually matching the legend colors to the chart data points."
+  },
+  {
+    "level": "L3",
+    "question": "After tackling fundamental use cases, what two new directions do analytics leaders pursue?",
+    "answer": "Pursuing new use cases along the value chain and improving existing use cases.",
+    "evidence_hint": "Reading the middle of the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Despite having a strong analytics unit, what inconsistency remains across businesses?",
+    "answer": "The level of adoption across a business varies.",
+    "evidence_hint": "Reading the final sentence of the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the layout position the 'Analytics-led' and 'Business-led' text blocks relative to the chart?",
+    "answer": "They are positioned directly below the chart, acting as detailed explanations for the vertical and horizontal arrows.",
+    "evidence_hint": "Observing the structural layout of the page."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the scope of adoption between the 2015 and 2025 bubbles?",
+    "answer": "The 2015 bubble is limited to a 'Lab' scope, while the 2025 bubble expands to 'Enterprise-wide adoption'.",
+    "evidence_hint": "Comparing the x-axis positions of the 2015 and 2025 bubbles."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the leadership roles mentioned in the 'Analytics-led' and 'Business-led' sections.",
+    "answer": "Analytics-led mentions a 'strong sponsor', while Business-led specifies 'Strong representation at board level' like a chief analytics officer.",
+    "evidence_hint": "Comparing the second bullet of Analytics-led with the fourth bullet of Business-led."
+  },
+  {
+    "level": "L3",
+    "question": "How does the toolset change from 'Basic' to 'Leading' analytical maturity?",
+    "answer": "It shifts from an 'Excel culture, reporting only' to 'Data-driven decision making embedded in business processes'.",
+    "evidence_hint": "Comparing the definitions of the bottom and top y-axis labels."
+  },
+  {
+    "level": "L3",
+    "question": "What is the intermediate step between a 'Lab' and 'Enterprise-wide adoption'?",
+    "answer": "The 'Pilot and proof of value' stage.",
+    "evidence_hint": "Identifying the middle column on the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the 2020 bubble positioned in the middle of the chart?",
+    "answer": "Because it represents the transitional phase of 'Advanced' analytical maturity and 'Pilot and proof of value' organizational maturity.",
+    "evidence_hint": "Synthesizing the coordinates of the 2020 bubble."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart depict any scenario where analytical maturity outpaces organizational maturity by a full stage?",
+    "answer": "No, the bubbles stay on a perfect diagonal, indicating they advance in tandem.",
+    "evidence_hint": "Observing the lack of bubbles in the top-left or bottom-right quadrants."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is required to move from 'partial adoption' to 'full potential'?",
+    "answer": "Overcoming the barrier of organizational maturity.",
+    "evidence_hint": "Synthesizing the first sentence of the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the mention of 'category managers' illustrate the 'Business-led' approach?",
+    "answer": "Category managers are the 'respective decision makers' who must use and understand the analytics for it to be effective.",
+    "evidence_hint": "Connecting the second paragraph to the Business-led theme of rolling out products to the business."
+  },
+  {
+    "level": "L3",
+    "question": "How does the use of 'granular, real-time data' relate to the chart's axes?",
+    "answer": "It represents an improvement in 'Analytical maturity' (the y-axis) by upgrading existing use cases.",
+    "evidence_hint": "Connecting the text in the first paragraph to the y-axis concept."
+  },
+  {
+    "level": "L3",
+    "question": "Synthesize the main message of Exhibit 2 using its title and chart.",
+    "answer": "While companies can increase their analytical capacity over time, they struggle to produce analytics without simultaneously increasing organizational breadth of use.",
+    "evidence_hint": "Combining the title text with the diagonal trend of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text support the title's claim that 'many struggle to produce analytics'?",
+    "answer": "By stating that organizational maturity is the main barrier to realizing the full potential of analytics.",
+    "evidence_hint": "Connecting the title to the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What visual progression indicates the passage of time in the chart?",
+    "answer": "The bubbles move from bottom-left to top-right, changing from light grey to black, and increasing in size from 2015 to 2025.",
+    "evidence_hint": "Aggregating the visual changes (position, color, size, label) of the three bubbles."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between 'technically embedding' and 'change management'?",
+    "answer": "They are the two encompassing processes of organizational maturity needed to overcome adoption barriers.",
+    "evidence_hint": "Synthesizing the final sentence of the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the 'Advanced' stage serve as a bridge in analytical maturity?",
+    "answer": "It moves beyond basic Excel reporting to standard business intelligence, but is not yet fully embedded in decision processes like the 'Leading' stage.",
+    "evidence_hint": "Comparing the definitions of all three y-axis stages."
+  },
+  {
+    "level": "L3",
+    "question": "How does the 'Pilot and proof of value' stage serve as a bridge in organizational maturity?",
+    "answer": "It scales analytics out of the isolated 'Lab' environment but has not yet reached 'Enterprise-wide adoption'.",
+    "evidence_hint": "Comparing the definitions of all three x-axis stages."
+  },
+  {
+    "level": "L3",
+    "question": "What implies that the 2025 data point is a forecast rather than historical data?",
+    "answer": "The report is dated 2021, making 2025 a future projection.",
+    "evidence_hint": "Comparing the 2025 bubble label with the '2021' date in the footer."
+  },
+  {
+    "level": "L3",
+    "question": "How does the footer contextualize the geographic scope of the report versus the chart?",
+    "answer": "The footer mentions 'China', but the chart specifically details the 'Status of the majority of North American grocers'.",
+    "evidence_hint": "Contrasting the footer text with the chart legend."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ultimate goal for North American grocers as depicted by the 2025 bubble?",
+    "answer": "To achieve 'Leading' analytical maturity and 'Enterprise-wide adoption'.",
+    "evidence_hint": "Identifying the axes coordinates for the final 2025 bubble."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the consequence of focusing only on a 'strong analytics unit' without organizational change?",
+    "answer": "The level of adoption across the business will vary, and the solution will not be used by decision makers.",
+    "evidence_hint": "Synthesizing the end of the first paragraph and the second paragraph."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the equation given for y?",
+    "answer": "y = f(x) = 3x²",
+    "evidence_hint": "Top line of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of variable a?",
+    "answer": "2",
+    "evidence_hint": "Top line of the text, 'a = 2'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of variable b?",
+    "answer": "4",
+    "evidence_hint": "Top line of the text, 'b = 4'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the integrand in the area formula?",
+    "answer": "3x²",
+    "evidence_hint": "Inside the integral sign: ∫ 3x² dx."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lower limit of the integral?",
+    "answer": "2",
+    "evidence_hint": "Bottom number on the integral sign."
+  },
+  {
+    "level": "L1",
+    "question": "What is the upper limit of the integral?",
+    "answer": "4",
+    "evidence_hint": "Top number on the integral sign."
+  },
+  {
+    "level": "L1",
+    "question": "What is the expression inside the square brackets after integration?",
+    "answer": "x³",
+    "evidence_hint": "Second step of the calculation: = [ x³ ]."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first term in the subtraction step?",
+    "answer": "4³",
+    "evidence_hint": "Third step of the calculation: = [ 4³ ] - [ 2³ ]."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second term in the subtraction step?",
+    "answer": "2³",
+    "evidence_hint": "Third step of the calculation: = [ 4³ ] - [ 2³ ]."
+  },
+  {
+    "level": "L1",
+    "question": "What does 4³ evaluate to in the calculation?",
+    "answer": "64",
+    "evidence_hint": "Fourth step of the calculation: = 64 - 8."
+  },
+  {
+    "level": "L1",
+    "question": "What does 2³ evaluate to in the calculation?",
+    "answer": "8",
+    "evidence_hint": "Fourth step of the calculation: = 64 - 8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the final calculated area?",
+    "answer": "56 units²",
+    "evidence_hint": "Final line of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What letter represents the shaded area in the graph?",
+    "answer": "A",
+    "evidence_hint": "Inside the shaded region on the graph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest labeled value on the y-axis?",
+    "answer": "60",
+    "evidence_hint": "Topmost label on the vertical axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest labeled value on the y-axis?",
+    "answer": "10",
+    "evidence_hint": "Bottommost label on the vertical axis above the origin."
+  },
+  {
+    "level": "L1",
+    "question": "What is the leftmost labeled value on the x-axis?",
+    "answer": "-4",
+    "evidence_hint": "Leftmost label on the horizontal axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rightmost labeled value on the x-axis?",
+    "answer": "4",
+    "evidence_hint": "Rightmost label on the horizontal axis."
+  },
+  {
+    "level": "L1",
+    "question": "What variable is integrated with respect to?",
+    "answer": "x",
+    "evidence_hint": "Indicated by 'dx' in the integral."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label of the vertical axis?",
+    "answer": "y",
+    "evidence_hint": "Top of the vertical axis in the graph."
+  },
+  {
+    "level": "L1",
+    "question": "What word precedes 'Area A ='?",
+    "answer": "then",
+    "evidence_hint": "Second line of text: 'then Area A ='."
+  },
+  {
+    "level": "L2",
+    "question": "How do the values of 'a' and 'b' relate to the integral expression?",
+    "answer": "They are used as the lower (2) and upper (4) limits of the integral.",
+    "evidence_hint": "Compare 'a = 2 and b = 4' with the integral bounds."
+  },
+  {
+    "level": "L2",
+    "question": "Which axis represents the variable 'x' from the equation?",
+    "answer": "The horizontal axis.",
+    "evidence_hint": "The horizontal axis has labels -4, -2, 2, 4 which correspond to the limits of integration for x."
+  },
+  {
+    "level": "L2",
+    "question": "The area 'A' in the graph is bounded between which two x-axis values?",
+    "answer": "2 and 4.",
+    "evidence_hint": "The shaded region A is between the vertical lines at x=2 and x=4."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical operation connects the evaluated limits 64 and 8?",
+    "answer": "Subtraction.",
+    "evidence_hint": "The line reads '= 64 - 8'."
+  },
+  {
+    "level": "L2",
+    "question": "The vertical line on the left of area A corresponds to which variable in the text?",
+    "answer": "a = 2",
+    "evidence_hint": "The left boundary of A is at x=2, which matches 'a = 2'."
+  },
+  {
+    "level": "L2",
+    "question": "The vertical line on the right of area A corresponds to which variable in the text?",
+    "answer": "b = 4",
+    "evidence_hint": "The right boundary of A is at x=4, which matches 'b = 4'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the function f(x) and the curve in the graph?",
+    "answer": "The curve is the graphical representation of y = f(x) = 3x².",
+    "evidence_hint": "The graph shows a parabola, which is the shape of the quadratic function given."
+  },
+  {
+    "level": "L2",
+    "question": "Which step immediately follows the integration of 3x² dx?",
+    "answer": "= [ x³ ] evaluated from 2 to 4.",
+    "evidence_hint": "The line below the integral is '= [ x³ ]' with limits 4 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "What expression is substituted for x in the upper limit evaluation?",
+    "answer": "4",
+    "evidence_hint": "The term [ 4³ ] replaces x with 4."
+  },
+  {
+    "level": "L2",
+    "question": "What expression is substituted for x in the lower limit evaluation?",
+    "answer": "2",
+    "evidence_hint": "The term [ 2³ ] replaces x with 2."
+  },
+  {
+    "level": "L2",
+    "question": "The final answer 56 units² corresponds to what visual element in the graph?",
+    "answer": "The shaded region labeled 'A'.",
+    "evidence_hint": "The calculation is for 'Area A', which is visually shaded in the graph."
+  },
+  {
+    "level": "L2",
+    "question": "How many major grid lines are between the y-axis labels 10 and 30?",
+    "answer": "One, which represents 20.",
+    "evidence_hint": "Looking at the y-axis, there is one tick mark between 10 and 30, labeled 20."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the upper and lower limits of the integral?",
+    "answer": "2",
+    "evidence_hint": "Upper limit is 4, lower limit is 2. 4 - 2 = 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which part of the equation y = f(x) = 3x² dictates the shape of the graphed curve?",
+    "answer": "The x² term.",
+    "evidence_hint": "The x² term makes it a parabola, matching the visual curve."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate y-value of the curve at the lower limit of area A based on the graph's grid?",
+    "answer": "Slightly above 10.",
+    "evidence_hint": "At x=2, the curve crosses just above the horizontal grid line for 10."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate y-value of the curve at the upper limit of area A based on the graph's grid?",
+    "answer": "Slightly below 50.",
+    "evidence_hint": "At x=4, the curve crosses just below the horizontal grid line for 50."
+  },
+  {
+    "level": "L2",
+    "question": "Does the graph show negative x values, and are they used in the area calculation?",
+    "answer": "Yes, -2 and -4 are shown, but they are not used in the calculation.",
+    "evidence_hint": "The x-axis has -2 and -4, but the integral limits are 2 and 4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the step immediately preceding '= 64 - 8'?",
+    "answer": "= [ 4³ ] - [ 2³ ]",
+    "evidence_hint": "This is the line directly above '= 64 - 8'."
+  },
+  {
+    "level": "L2",
+    "question": "How is the area A denoted in the integral expression?",
+    "answer": "Area A = ∫ 3x² dx from 2 to 4.",
+    "evidence_hint": "This is the full equation on the second line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of measurement for the final result?",
+    "answer": "units²",
+    "evidence_hint": "The final line says '= 56 units²'."
+  },
+  {
+    "level": "L2",
+    "question": "Which limit of integration corresponds to the rightmost boundary of the shaded area?",
+    "answer": "The upper limit, 4.",
+    "evidence_hint": "The shaded area ends at x=4, which is the top number on the integral."
+  },
+  {
+    "level": "L2",
+    "question": "Which limit of integration corresponds to the leftmost boundary of the shaded area?",
+    "answer": "The lower limit, 2.",
+    "evidence_hint": "The shaded area starts at x=2, which is the bottom number on the integral."
+  },
+  {
+    "level": "L2",
+    "question": "In the expression [ x³ ], what do the numbers 4 and 2 outside the bracket represent?",
+    "answer": "The upper and lower limits of evaluation.",
+    "evidence_hint": "They are positioned at the top right and bottom right of the bracket, corresponding to the integral limits."
+  },
+  {
+    "level": "L2",
+    "question": "What is the visual representation of the dx in the graph?",
+    "answer": "The horizontal width along the x-axis.",
+    "evidence_hint": "dx represents an infinitesimal change in x, which lies along the horizontal axis."
+  },
+  {
+    "level": "L2",
+    "question": "How many steps are shown to calculate the area after setting up the integral?",
+    "answer": "Four steps.",
+    "evidence_hint": "The steps are: antiderivative, substitution, exponentiation, and final subtraction."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest y-axis label shown, and does the curve reach it within the visible graph?",
+    "answer": "60, and yes, the curve extends past it on the right.",
+    "evidence_hint": "The top label is 60, and the curve continues upward past this line on the far right."
+  },
+  {
+    "level": "L2",
+    "question": "Are the x-axis tick marks spaced equally, and what is the interval between labeled marks?",
+    "answer": "Yes, the interval between labeled marks is 2.",
+    "evidence_hint": "The labels are -4, -2, (0), 2, 4, showing a spacing of 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between labeled marks on the y-axis?",
+    "answer": "10",
+    "evidence_hint": "The labels are 10, 20, 30, 40, 50, 60."
+  },
+  {
+    "level": "L2",
+    "question": "Is the region labeled 'A' a rectangle?",
+    "answer": "No, its top boundary is curved.",
+    "evidence_hint": "The top of region A follows the parabola y = 3x², so it is not flat."
+  },
+  {
+    "level": "L2",
+    "question": "What text introduces the initial conditions of the problem?",
+    "answer": "eg if y = f(x) = 3x² and a = 2 and b = 4",
+    "evidence_hint": "This is the very first line of the document."
+  },
+  {
+    "level": "L3",
+    "question": "If the upper limit 'b' were changed to 3, what would the new substitution step look like?",
+    "answer": "= [ 3³ ] - [ 2³ ]",
+    "evidence_hint": "The upper limit replaces the 4 in the original [ 4³ ] term."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the area if the limits were from a=0 to b=2.",
+    "answer": "8 units²",
+    "evidence_hint": "Evaluate [ x³ ] from 0 to 2: 2³ - 0³ = 8 - 0 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the final answer in 'units²'?",
+    "answer": "Because it represents a two-dimensional area.",
+    "evidence_hint": "The calculation is for 'Area A', and area is measured in square units."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the function y = 3x², what is the exact y-value at x = 2?",
+    "answer": "12",
+    "evidence_hint": "Substitute x=2 into the equation: 3 * (2)² = 3 * 4 = 12."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the function y = 3x², what is the exact y-value at x = 4?",
+    "answer": "48",
+    "evidence_hint": "Substitute x=4 into the equation: 3 * (4)² = 3 * 16 = 48."
+  },
+  {
+    "level": "L3",
+    "question": "Does the visual representation of the vertical line at x=4 align with the calculated y-value of 48?",
+    "answer": "Yes, it ends slightly below the 50 grid line.",
+    "evidence_hint": "The thick black line at x=4 stops just short of the horizontal line for 50."
+  },
+  {
+    "level": "L3",
+    "question": "Does the visual representation of the vertical line at x=2 align with the calculated y-value of 12?",
+    "answer": "Yes, it ends slightly above the 10 grid line.",
+    "evidence_hint": "The thick black line at x=2 stops just above the horizontal line for 10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the y-value at x=4 to the y-value at x=2?",
+    "answer": "4",
+    "evidence_hint": "The y-values are 48 and 12. 48 / 12 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "If the function was f(x) = x², what would the antiderivative be instead of x³?",
+    "answer": "x³/3",
+    "evidence_hint": "The integral of x² is x³/3. The coefficient 3 in the original problem cancels the denominator."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the evaluated upper limit term compared to the evaluated lower limit term?",
+    "answer": "56 larger (or 8 times larger).",
+    "evidence_hint": "The terms are 64 and 8. 64 - 8 = 56, and 64 / 8 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "What geometric shape does the curve y = 3x² form?",
+    "answer": "A parabola.",
+    "evidence_hint": "The equation is a quadratic, and the graph shows a U-shaped curve."
+  },
+  {
+    "level": "L3",
+    "question": "Is the area 'A' located in the first, second, third, or fourth quadrant of the graph?",
+    "answer": "First quadrant.",
+    "evidence_hint": "The area is bounded by positive x values (2 to 4) and positive y values."
+  },
+  {
+    "level": "L3",
+    "question": "If the area was calculated from x=-4 to x=-2, would the result be the same as from x=2 to x=4?",
+    "answer": "Yes, because the function 3x² is symmetric about the y-axis.",
+    "evidence_hint": "The graph shows symmetry, and (-x)² = x², so the areas are identical."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average rate of change of the function y = 3x² between x=2 and x=4?",
+    "answer": "18",
+    "evidence_hint": "(f(4) - f(2)) / (4 - 2) = (48 - 12) / 2 = 36 / 2 = 18."
+  },
+  {
+    "level": "L3",
+    "question": "How many major grid squares wide is the area 'A' if each major grid square is 2 units wide?",
+    "answer": "One major grid square wide.",
+    "evidence_hint": "The area spans from x=2 to x=4, which is exactly the width of one grid interval."
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the area of 'A' by treating it as a trapezoid with heights 12 and 48 and width 2.",
+    "answer": "60 units²",
+    "evidence_hint": "Area of trapezoid = 0.5 * (h1 + h2) * w = 0.5 * (12 + 48) * 2 = 60."
+  },
+  {
+    "level": "L3",
+    "question": "How does the trapezoidal estimate (60) compare to the exact integral area (56)?",
+    "answer": "The trapezoidal estimate is an overestimate by 4 units².",
+    "evidence_hint": "60 - 56 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the trapezoidal estimate an overestimate for this specific curve?",
+    "answer": "Because the curve y = 3x² is concave up, so the straight secant line lies above the curve.",
+    "evidence_hint": "The graph shows a curve bending upwards, meaning a straight line between the endpoints covers more area."
+  },
+  {
+    "level": "L3",
+    "question": "What is the derivative of the antiderivative x³?",
+    "answer": "3x²",
+    "evidence_hint": "Taking the derivative of x³ yields 3x², which is the original integrand."
+  },
+  {
+    "level": "L3",
+    "question": "If the function was shifted up by 1 unit (y = 3x² + 1), how much would the area from x=2 to x=4 increase?",
+    "answer": "By 2 units².",
+    "evidence_hint": "The added area is a rectangle of width 2 (from 2 to 4) and height 1. 2 * 1 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of mathematical equality signs (=) shown in the text?",
+    "answer": "7",
+    "evidence_hint": "Count them: y=, f(x)=, a=, b=, Area A=, =, =, =, =."
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater: the area from x=0 to x=2, or the area from x=2 to x=4?",
+    "answer": "The area from x=2 to x=4 is much greater.",
+    "evidence_hint": "Visually, the curve is much higher between 2 and 4. Mathematically, 56 > 8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the evaluated limits before subtraction?",
+    "answer": "72",
+    "evidence_hint": "The evaluated limits are 64 and 8. 64 + 8 = 72."
+  },
+  {
+    "level": "L3",
+    "question": "If the area 'A' was a rectangle with width 2 and height equal to the maximum y-value in the interval (48), what would its area be?",
+    "answer": "96 units²",
+    "evidence_hint": "Width 2 * Height 48 = 96."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the bounding rectangle's area (96 units²) is the actual area under the curve (56 units²)?",
+    "answer": "Approximately 58.33%",
+    "evidence_hint": "56 / 96 = 0.5833..."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the curve intersect the x-axis?",
+    "answer": "Once, at the origin.",
+    "evidence_hint": "The vertex of the parabola y = 3x² is at (0,0)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the function y = 3x² an even or odd function?",
+    "answer": "Even function.",
+    "evidence_hint": "It is symmetric across the y-axis, and f(-x) = f(x)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the value of the integral if the limits were reversed (from 4 to 2)?",
+    "answer": "-56 units²",
+    "evidence_hint": "Reversing the limits of integration negates the result: 8 - 64 = -56."
+  },
+  {
+    "level": "L3",
+    "question": "If the constant multiplier in the function was 6 instead of 3, what would the new area be?",
+    "answer": "112 units²",
+    "evidence_hint": "Doubling the function doubles the area: 56 * 2 = 112."
+  },
+  {
+    "level": "L3",
+    "question": "What is the area of the region bounded by x=0, x=2, and the curve?",
+    "answer": "8 units²",
+    "evidence_hint": "Integral of 3x² from 0 to 2 is [x³] from 0 to 2, which is 8 - 0 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many major horizontal grid lines are crossed by the vertical line at x=4?",
+    "answer": "Four.",
+    "evidence_hint": "It crosses the lines for 10, 20, 30, and 40, stopping before 50."
+  },
+  {
+    "level": "L3",
+    "question": "How many major horizontal grid lines are crossed by the vertical line at x=2?",
+    "answer": "One.",
+    "evidence_hint": "It crosses only the line for 10, stopping at 12."
+  },
+  {
+    "level": "L3",
+    "question": "What is the slope of the curve at x=2?",
+    "answer": "12",
+    "evidence_hint": "The derivative is y' = 6x. At x=2, y' = 6(2) = 12."
+  },
+  {
+    "level": "L3",
+    "question": "What is the slope of the curve at x=4?",
+    "answer": "24",
+    "evidence_hint": "The derivative is y' = 6x. At x=4, y' = 6(4) = 24."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the slopes, how does the steepness of the curve change from x=2 to x=4?",
+    "answer": "It doubles in steepness.",
+    "evidence_hint": "The slope goes from 12 to 24, which is a factor of 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the x-axis represents time in seconds and y represents velocity in m/s, what does the area 'A' represent?",
+    "answer": "Distance traveled in meters (56 m).",
+    "evidence_hint": "The integral of velocity over time yields distance."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the x-coordinates of the left and right boundaries of the graph shown?",
+    "answer": "8 units.",
+    "evidence_hint": "The graph spans from -4 to 4. 4 - (-4) = 8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total range of y-values explicitly labeled on the y-axis?",
+    "answer": "50 units.",
+    "evidence_hint": "The labels go from 10 to 60. 60 - 10 = 50."
+  },
+  {
+    "level": "L3",
+    "question": "If the graph's grid squares are 2 units wide and 10 units high, what is the area of one single grid square?",
+    "answer": "20 units²",
+    "evidence_hint": "Area = width * height = 2 * 10 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "Approximately how many full grid squares (20 units² each) fit inside area 'A' (56 units²)?",
+    "answer": "Almost 3 full grid squares.",
+    "evidence_hint": "56 / 20 = 2.8, which is nearly 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the value of x when y = 27?",
+    "answer": "3 or -3",
+    "evidence_hint": "3x² = 27 -> x² = 9 -> x = 3 or -3."
+  },
+  {
+    "level": "L3",
+    "question": "Does the point (3, 27) lie within the shaded region 'A'?",
+    "answer": "No, it lies on the boundary curve of region 'A'.",
+    "evidence_hint": "The point satisfies y = 3x² and is between x=2 and x=4, so it is exactly on the top edge."
+  },
+  {
+    "level": "L3",
+    "question": "What is the midpoint of the interval [a, b]?",
+    "answer": "3",
+    "evidence_hint": "The interval is [2, 4]. (2 + 4) / 2 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the value of the function at the midpoint of the interval?",
+    "answer": "27",
+    "evidence_hint": "f(3) = 3(3)² = 3 * 9 = 27."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the area using the midpoint rectangle method with one rectangle.",
+    "answer": "54 units²",
+    "evidence_hint": "Width * f(midpoint) = 2 * 27 = 54."
+  },
+  {
+    "level": "L3",
+    "question": "How does the midpoint approximation (54) compare to the exact area (56)?",
+    "answer": "It is an underestimate by 2 units².",
+    "evidence_hint": "56 - 54 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the upper and lower limits of integration?",
+    "answer": "8",
+    "evidence_hint": "Upper limit is 4, lower limit is 2. 4 * 2 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "If the integral was evaluated as [x³] from -2 to 2, what would the result be?",
+    "answer": "16",
+    "evidence_hint": "2³ - (-2)³ = 8 - (-8) = 16."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the coefficients and constants in the initial equation 'y = f(x) = 3x²'?",
+    "answer": "3",
+    "evidence_hint": "The only numerical coefficient/constant in the expression 3x² is 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct numerical digits appear in the final answer line '= 56 units²'?",
+    "answer": "Three: 5, 6, and 2.",
+    "evidence_hint": "The digits are 5, 6 (from 56) and 2 (from the squared symbol)."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "Table 1 PLGG with KIAA1549-BRAF fusion: patient characteristics, response, and toxicity with trametinib",
+    "evidence_hint": "Table title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the age at diagnosis and sex for Case 1?",
+    "answer": "1.5; F",
+    "evidence_hint": "Row for Case 1, column 'Age at diagnosis (years); sex'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the histologic diagnosis and tumor location for Case 2?",
+    "answer": "PMA; hypothalamic-chiasmatic",
+    "evidence_hint": "Row for Case 2, column 'Histologic diagnosis; tumor location'."
+  },
+  {
+    "level": "L1",
+    "question": "What prior surgery is listed for Case 3?",
+    "answer": "Biopsy",
+    "evidence_hint": "Row for Case 3, column 'Prior surgery'."
+  },
+  {
+    "level": "L1",
+    "question": "What prior therapy did Case 4 receive?",
+    "answer": "CPT 11-CDDP; VBL; BEV-CDDP; BEV",
+    "evidence_hint": "Row for Case 4, column 'Prior therapy'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the age on treatment onset for Case 5?",
+    "answer": "12.5",
+    "evidence_hint": "Row for Case 5, column 'Age on treatment onset (years)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the time on treatment in months for Case 6?",
+    "answer": "15",
+    "evidence_hint": "Row for Case 6, column 'Time on treatment (months)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the best overall response for Case 7?",
+    "answer": "PD",
+    "evidence_hint": "Row for Case 7, column 'Best overall response'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the functional response for Case 8?",
+    "answer": "Increased hemiparesis and cranial nerve abnormalities",
+    "evidence_hint": "Row for Case 8, column 'Functional response'."
+  },
+  {
+    "level": "L1",
+    "question": "What side effects are listed for Case 9?",
+    "answer": "Skin (grade II), Abdominal pain (grade I), CPK increased (grade II), AST and LDH increased (grade I)",
+    "evidence_hint": "Row for Case 9, column 'Side effects'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the age at diagnosis and sex for Case 10?",
+    "answer": "0.4; M",
+    "evidence_hint": "Row for Case 10, column 'Age at diagnosis (years); sex'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the histologic diagnosis and tumor location for Case 11?",
+    "answer": "GG; intramedullary",
+    "evidence_hint": "Row for Case 11, column 'Histologic diagnosis; tumor location'."
+  },
+  {
+    "level": "L1",
+    "question": "What prior surgery is listed for Case 9?",
+    "answer": "PR",
+    "evidence_hint": "Row for Case 9, column 'Prior surgery'."
+  },
+  {
+    "level": "L1",
+    "question": "What prior therapy did Case 8 receive?",
+    "answer": "VCR-CBCDA; VBL",
+    "evidence_hint": "Row for Case 8, column 'Prior therapy'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the age on treatment onset for Case 7?",
+    "answer": "2.8",
+    "evidence_hint": "Row for Case 7, column 'Age on treatment onset (years)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the time on treatment for Case 1?",
+    "answer": "20",
+    "evidence_hint": "Row for Case 1, column 'Time on treatment (months)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the best overall response for Case 5?",
+    "answer": "PD",
+    "evidence_hint": "Row for Case 5, column 'Best overall response'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the functional response for Case 6?",
+    "answer": "Resolution of paresthesia in hands",
+    "evidence_hint": "Row for Case 6, column 'Functional response'."
+  },
+  {
+    "level": "L1",
+    "question": "What side effects are listed for Case 2?",
+    "answer": "Skin (grade I), Cheilitis (grade I)",
+    "evidence_hint": "Row for Case 2, column 'Side effects'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the age on treatment onset for Case 11?",
+    "answer": "10.8",
+    "evidence_hint": "Row for Case 11, column 'Age on treatment onset (years)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the functional response for the 1.5-year-old female patient?",
+    "answer": "Stable",
+    "evidence_hint": "Find '1.5; F' in Age at diagnosis, which is Case 1, then read Functional response."
+  },
+  {
+    "level": "L2",
+    "question": "Which case has a histologic diagnosis of 'GG; intramedullary' and what was their best overall response?",
+    "answer": "Case 11 had a best overall response of SD.",
+    "evidence_hint": "Find 'GG; intramedullary' in Histologic diagnosis, which is Case 11, then read Best overall response."
+  },
+  {
+    "level": "L2",
+    "question": "What prior therapy was given to the patient who experienced 'Visual deterioration'?",
+    "answer": "CPT 11-CDDP; VBL; BEV-CDDP",
+    "evidence_hint": "Find 'Visual deterioration' in Functional response, which is Case 5, then read Prior therapy."
+  },
+  {
+    "level": "L2",
+    "question": "For the patient with 'Diencephalic syndrome improvement', what was their time on treatment?",
+    "answer": "14 (continue)",
+    "evidence_hint": "Find 'Diencephalic syndrome improvement' in Functional response, which is Case 10, then read Time on treatment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the age on treatment onset for the patient whose prior surgery was only 'PR'?",
+    "answer": "9.6",
+    "evidence_hint": "Find 'PR' in Prior surgery, which is Case 9, then read Age on treatment onset."
+  },
+  {
+    "level": "L2",
+    "question": "What are the side effects for the patient with a time on treatment of 20 months?",
+    "answer": "Skin (grade II), Abdominal pain (grade II), Cheilitis (grade I), CPK and AP increased (grade I)",
+    "evidence_hint": "Find '20' in Time on treatment, which is Case 1, then read Side effects."
+  },
+  {
+    "level": "L2",
+    "question": "What is the histologic diagnosis for the patient who received 'VCR-CBCDA; 5 DR-BEV' as prior therapy?",
+    "answer": "PMA; hypothalamic-chiasmatic",
+    "evidence_hint": "Find 'VCR-CBCDA; 5 DR-BEV' in Prior therapy, which is Case 2, then read Histologic diagnosis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the best overall response for the patient with 'PAs; hypothalamic-chiasmatic' tumor location?",
+    "answer": "PD",
+    "evidence_hint": "Find 'PAs; hypothalamic-chiasmatic' in Histologic diagnosis, which is Case 8, then read Best overall response."
+  },
+  {
+    "level": "L2",
+    "question": "What is the age at diagnosis for the patient who had 'Resolution of paresthesia in hands'?",
+    "answer": "5.8; F",
+    "evidence_hint": "Find 'Resolution of paresthesia in hands' in Functional response, which is Case 6, then read Age at diagnosis."
+  },
+  {
+    "level": "L2",
+    "question": "What prior surgery did the patient with a time on treatment of 5 months have?",
+    "answer": "Biopsy",
+    "evidence_hint": "Find '5' in Time on treatment, which is Case 4, then read Prior surgery."
+  },
+  {
+    "level": "L2",
+    "question": "What is the functional response of the patient who received 'VCR-CBCDA; BEV' prior therapy?",
+    "answer": "Stable",
+    "evidence_hint": "Find 'VCR-CBCDA; BEV' in Prior therapy, which is Case 7, then read Functional response."
+  },
+  {
+    "level": "L2",
+    "question": "What side effects did the 4.4-year-old female patient experience?",
+    "answer": "Skin (grade II), Alopecia (grade II), Cheilitis (grade III), Mucositis oral (grade II), Fatigue and anorexia (grade II)",
+    "evidence_hint": "Find '4.4; F' in Age at diagnosis, which is Case 5, then read Side effects."
+  },
+  {
+    "level": "L2",
+    "question": "What is the time on treatment for the patient with 'medulla oblongata with leptomeningeal dissemination'?",
+    "answer": "20",
+    "evidence_hint": "Find 'medulla oblongata with leptomeningeal dissemination' in Histologic diagnosis, which is Case 1, then read Time on treatment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the age on treatment onset for the male patient diagnosed at 0.4 years?",
+    "answer": "1.8",
+    "evidence_hint": "Find '0.4; M' in Age at diagnosis, which is Case 10, then read Age on treatment onset."
+  },
+  {
+    "level": "L2",
+    "question": "What is the best overall response for the patient who experienced 'Vasculitis (grade III)'?",
+    "answer": "SD",
+    "evidence_hint": "Find 'Vasculitis (grade III)' in Side effects, which is Case 3, then read Best overall response."
+  },
+  {
+    "level": "L2",
+    "question": "What prior therapy did the patient with 'Lymph gland infection (grade III)' receive?",
+    "answer": "CPT 11-CDDP; VBL; VCR-CBCDA; BEV-CPT 11",
+    "evidence_hint": "Find 'Lymph gland infection (grade III)' in Side effects, which is Case 11, then read Prior therapy."
+  },
+  {
+    "level": "L2",
+    "question": "What is the functional response for the patient diagnosed at 3.9 years old?",
+    "answer": "Stable",
+    "evidence_hint": "Find '3.9; M' in Age at diagnosis, which is Case 9, then read Functional response."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tumor location for the patient who had 'Increased hemiparesis and cranial nerve abnormalities'?",
+    "answer": "PAs; hypothalamic-chiasmatic",
+    "evidence_hint": "Find 'Increased hemiparesis and cranial nerve abnormalities' in Functional response, which is Case 8, then read Histologic diagnosis; tumor location."
+  },
+  {
+    "level": "L2",
+    "question": "What is the age on treatment onset for the patient who had 'VCR-CBCDA; CPT 11-CDDP' prior therapy?",
+    "answer": "12",
+    "evidence_hint": "Find 'VCR-CBCDA; CPT 11-CDDP' in Prior therapy, which is Case 3, then read Age on treatment onset."
+  },
+  {
+    "level": "L2",
+    "question": "What are the side effects for the patient with a best overall response of 'PR'?",
+    "answer": "Skin (grade II), Abdominal pain (grade II), Cheilitis (grade I), CPK and AP increased (grade I)",
+    "evidence_hint": "Find 'PR' in Best overall response, which is Case 1, then read Side effects."
+  },
+  {
+    "level": "L2",
+    "question": "What is the time on treatment for the patient whose functional response was 'Improvement of brachial hemiparesis, resolution of paresthesia in hands and torticollis'?",
+    "answer": "15",
+    "evidence_hint": "Find the specified functional response, which is Case 3, then read Time on treatment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the histologic diagnosis for the patient diagnosed at 0.8 years old?",
+    "answer": "PMA; hypothalamic-chiasmatic",
+    "evidence_hint": "Find '0.8; F' in Age at diagnosis, which is Case 7, then read Histologic diagnosis."
+  },
+  {
+    "level": "L2",
+    "question": "What prior surgery did the patient who experienced 'Cheilitis (grade III)' have?",
+    "answer": "Biopsy, PR",
+    "evidence_hint": "Find 'Cheilitis (grade III)' in Side effects, which is Case 5, then read Prior surgery."
+  },
+  {
+    "level": "L2",
+    "question": "What is the age at diagnosis for the patient who received 'VCR-CBCDA; VBL-BEV' prior therapy?",
+    "answer": "0.4; M",
+    "evidence_hint": "Find 'VCR-CBCDA; VBL-BEV' in Prior therapy, which is Case 10, then read Age at diagnosis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the best overall response for the patient with a time on treatment of 8 months?",
+    "answer": "PD",
+    "evidence_hint": "Find '8' in Time on treatment, which is Case 5, then read Best overall response."
+  },
+  {
+    "level": "L2",
+    "question": "What is the functional response for the patient who received 'VCR-CBCDA; VBL' prior therapy?",
+    "answer": "Increased hemiparesis and cranial nerve abnormalities",
+    "evidence_hint": "Find 'VCR-CBCDA; VBL' in Prior therapy, which is Case 8, then read Functional response."
+  },
+  {
+    "level": "L2",
+    "question": "What side effects did the patient with 'PAs; hypothalamic-chiasmatic' experience?",
+    "answer": "Skin (grade I)",
+    "evidence_hint": "Find 'PAs; hypothalamic-chiasmatic' in Histologic diagnosis, which is Case 8, then read Side effects."
+  },
+  {
+    "level": "L2",
+    "question": "What is the age on treatment onset for the patient diagnosed with 'GG; intramedullary'?",
+    "answer": "10.8",
+    "evidence_hint": "Find 'GG; intramedullary' in Histologic diagnosis, which is Case 11, then read Age on treatment onset."
+  },
+  {
+    "level": "L2",
+    "question": "What is the time on treatment for the patient who experienced 'Cystitis (grade II)'?",
+    "answer": "12 (continue)",
+    "evidence_hint": "Find 'Cystitis (grade II)' in Side effects, which is Case 11, then read Time on treatment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the histologic diagnosis for the patient who had 'CPT 11-CDDP; VBL; BEV-CDDP; BEV' prior therapy?",
+    "answer": "PMA; hypothalamic-chiasmatic",
+    "evidence_hint": "Find 'CPT 11-CDDP; VBL; BEV-CDDP; BEV' in Prior therapy, which is Case 4, then read Histologic diagnosis."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had a best overall response of 'PD'?",
+    "answer": "3 patients.",
+    "evidence_hint": "Count occurrences of 'PD' in the Best overall response column (Cases 5, 7, 8)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had a best overall response of 'PD'?",
+    "answer": "Cases 5, 7, and 8.",
+    "evidence_hint": "Identify rows with 'PD' in the Best overall response column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients are female (F)?",
+    "answer": "6 patients.",
+    "evidence_hint": "Count 'F' in the Age at diagnosis (years); sex column (Cases 1, 3, 5, 6, 7, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients are male (M)?",
+    "answer": "5 patients.",
+    "evidence_hint": "Count 'M' in the Age at diagnosis (years); sex column (Cases 2, 4, 8, 9, 10)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average age at diagnosis for the male patients?",
+    "answer": "1.52 years.",
+    "evidence_hint": "Extract ages for 'M' patients: 0.5, 1, 1.8, 3.9, 0.4. Sum = 7.6. 7.6 / 5 = 1.52."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average age at diagnosis for the female patients?",
+    "answer": "Approximately 2.42 years.",
+    "evidence_hint": "Extract ages for 'F' patients: 1.5, 0.9, 4.4, 5.8, 0.8, 1.1. Sum = 14.5. 14.5 / 6 = 2.416."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the longest time on treatment, and how many months was it?",
+    "answer": "Case 1 had the longest time on treatment at 20 months.",
+    "evidence_hint": "Compare values in Time on treatment column. 20 is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the shortest time on treatment, and how many months was it?",
+    "answer": "Case 4 had the shortest time on treatment at 5 months.",
+    "evidence_hint": "Compare values in Time on treatment column. 5 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had 'continue' noted in their time on treatment?",
+    "answer": "3 patients.",
+    "evidence_hint": "Count occurrences of '(continue)' in the Time on treatment column (Cases 9, 10, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had 'continue' noted in their time on treatment?",
+    "answer": "Cases 9, 10, and 11.",
+    "evidence_hint": "Identify rows with '(continue)' in the Time on treatment column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had 'hypothalamic-chiasmatic' as part of their tumor location?",
+    "answer": "7 patients.",
+    "evidence_hint": "Count occurrences of 'hypothalamic-chiasmatic' in the Histologic diagnosis column (Cases 2, 4, 5, 7, 8, 9, 10)."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had 'intramedullary' as part of their tumor location?",
+    "answer": "3 patients.",
+    "evidence_hint": "Count occurrences of 'intramedullary' in the Histologic diagnosis column (Cases 3, 6, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in age on treatment onset between the oldest and youngest patient at treatment onset?",
+    "answer": "11.5 years.",
+    "evidence_hint": "Max age on treatment onset is 12.5 (Case 5). Min is 1 (Case 2). 12.5 - 1 = 11.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had 'Stable' as their functional response?",
+    "answer": "6 patients.",
+    "evidence_hint": "Count 'Stable' in Functional response column (Cases 1, 2, 4, 7, 9, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases experienced 'Skin (grade II)' as a side effect?",
+    "answer": "Cases 1, 3, 4, 5, 7, 9, and 10.",
+    "evidence_hint": "Identify rows containing 'Skin (grade II)' in the Side effects column."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases experienced 'Skin (grade I)' as a side effect?",
+    "answer": "Cases 2, 6, 8, and 11.",
+    "evidence_hint": "Identify rows containing 'Skin (grade I)' in the Side effects column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had 'Biopsy, PR' listed as their prior surgery?",
+    "answer": "5 patients.",
+    "evidence_hint": "Count 'Biopsy, PR' in Prior surgery column (Cases 2, 5, 6, 10, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the highest age at diagnosis, and what was the age?",
+    "answer": "Case 6 had the highest age at diagnosis at 5.8 years.",
+    "evidence_hint": "Compare values in Age at diagnosis column. 5.8 is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the lowest age at diagnosis, and what was the age?",
+    "answer": "Case 10 had the lowest age at diagnosis at 0.4 years.",
+    "evidence_hint": "Compare values in Age at diagnosis column. 0.4 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients received 'CPT 11-CDDP' as part of their prior therapy?",
+    "answer": "7 patients.",
+    "evidence_hint": "Count occurrences of 'CPT 11-CDDP' in Prior therapy column (Cases 1, 3, 4, 5, 6, 9, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients received 'BEV' (including combinations) as part of their prior therapy?",
+    "answer": "7 patients.",
+    "evidence_hint": "Count occurrences of 'BEV' in Prior therapy column (Cases 2, 4, 5, 6, 7, 10, 11)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total time on treatment for all patients combined?",
+    "answer": "133 months.",
+    "evidence_hint": "Sum the Time on treatment column: 20+18+15+5+8+15+6+6+14+14+12 = 133."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had a best overall response of 'SD'?",
+    "answer": "Cases 2, 3, 4, 6, 9, 10, and 11.",
+    "evidence_hint": "Identify rows with 'SD' in the Best overall response column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients experienced 'Alopecia' (any grade) as a side effect?",
+    "answer": "4 patients.",
+    "evidence_hint": "Count occurrences of 'Alopecia' in Side effects column (Cases 3, 5, 6, 7)."
+  },
+  {
+    "level": "L3",
+    "question": "List the cases that experienced a grade III side effect and specify the effect.",
+    "answer": "Case 3 (Vasculitis), Case 5 (Cheilitis), and Case 11 (Lymph gland infection).",
+    "evidence_hint": "Scan Side effects column for '(grade III)' and extract the corresponding case and effect."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had exactly 'PA' as their histologic diagnosis (excluding PAs or PMA)?",
+    "answer": "5 patients.",
+    "evidence_hint": "Count exact 'PA' in Histologic diagnosis column (Cases 1, 3, 5, 6, 9)."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had 'PMA' as their histologic diagnosis?",
+    "answer": "4 patients.",
+    "evidence_hint": "Count 'PMA' in Histologic diagnosis column (Cases 2, 4, 7, 10)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had 'leptomeningeal dissemination' in their tumor location?",
+    "answer": "Cases 1 and 9.",
+    "evidence_hint": "Identify rows containing 'leptomeningeal dissemination' in the Histologic diagnosis column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median time on treatment for all cases?",
+    "answer": "14 months.",
+    "evidence_hint": "Sort Time on treatment values: 5, 6, 6, 8, 12, 14, 14, 15, 15, 18, 20. The 6th value is 14."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in age at diagnosis between Case 6 and Case 10?",
+    "answer": "5.4 years.",
+    "evidence_hint": "Case 6 age is 5.8. Case 10 age is 0.4. 5.8 - 0.4 = 5.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had a functional response indicating 'deterioration', and what was the specific response?",
+    "answer": "Case 5 had 'Visual deterioration'.",
+    "evidence_hint": "Scan Functional response column for 'deterioration'."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients experienced 'Abdominal pain' (any grade) as a side effect?",
+    "answer": "5 patients.",
+    "evidence_hint": "Count occurrences of 'Abdominal pain' in Side effects column (Cases 1, 4, 7, 9, 10)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases experienced 'Vomiting' as a side effect?",
+    "answer": "Case 10.",
+    "evidence_hint": "Scan Side effects column for 'Vomiting'."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had an increase in CPK (any grade) as a side effect?",
+    "answer": "6 patients.",
+    "evidence_hint": "Count occurrences of 'CPK' in Side effects column (Cases 1, 3, 4, 6, 9, 10)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had an increase in LDH (any grade) as a side effect?",
+    "answer": "Cases 6, 9, and 11.",
+    "evidence_hint": "Identify rows containing 'LDH' in the Side effects column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of male to female patients in this table?",
+    "answer": "5:6 (5 males, 6 females).",
+    "evidence_hint": "Count 'M' (5) and 'F' (6) in the Age at diagnosis column."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the largest difference between age on treatment onset and age at diagnosis?",
+    "answer": "Case 3, with a difference of 11.1 years.",
+    "evidence_hint": "Calculate difference for each row. Case 3: 12 - 0.9 = 11.1, which is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the smallest difference between age on treatment onset and age at diagnosis?",
+    "answer": "Case 2, with a difference of 0.5 years.",
+    "evidence_hint": "Calculate difference for each row. Case 2: 1 - 0.5 = 0.5, which is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had only 'Biopsy' listed as their prior surgery?",
+    "answer": "5 patients.",
+    "evidence_hint": "Count exact 'Biopsy' in Prior surgery column (Cases 1, 3, 4, 7, 8)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had a functional response involving 'hemiparesis'?",
+    "answer": "Cases 3 and 8.",
+    "evidence_hint": "Identify rows containing 'hemiparesis' in the Functional response column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients experienced 'Cheilitis' (any grade) as a side effect?",
+    "answer": "4 patients.",
+    "evidence_hint": "Count occurrences of 'Cheilitis' in Side effects column (Cases 1, 2, 4, 5)."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases experienced 'Mucositis oral' (any grade) as a side effect?",
+    "answer": "Cases 4, 5, and 6.",
+    "evidence_hint": "Identify rows containing 'Mucositis oral' in the Side effects column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients had a best overall response of 'PR'?",
+    "answer": "1 patient (Case 1).",
+    "evidence_hint": "Count 'PR' in Best overall response column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average age on treatment onset for patients with a best overall response of 'PD'?",
+    "answer": "Approximately 6.07 years.",
+    "evidence_hint": "Extract ages for PD cases (Cases 5, 7, 8): 12.5, 2.8, 2.9. Sum = 18.2. 18.2 / 3 = 6.066."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average time on treatment for patients with a best overall response of 'SD'?",
+    "answer": "Approximately 13.29 months.",
+    "evidence_hint": "Extract times for SD cases (Cases 2, 3, 4, 6, 9, 10, 11): 18, 15, 5, 15, 14, 14, 12. Sum = 93. 93 / 7 = 13.285."
+  },
+  {
+    "level": "L3",
+    "question": "Which cases had a functional response involving 'paresthesia'?",
+    "answer": "Cases 3 and 6.",
+    "evidence_hint": "Identify rows containing 'paresthesia' in the Functional response column."
+  },
+  {
+    "level": "L3",
+    "question": "How many patients experienced 'Fatigue and anorexia' as a side effect?",
+    "answer": "2 patients.",
+    "evidence_hint": "Count occurrences of 'Fatigue and anorexia' in Side effects column (Cases 4, 5)."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had 'Cystitis' as a side effect, and what grade was it?",
+    "answer": "Case 11 experienced Cystitis (grade II).",
+    "evidence_hint": "Scan Side effects column for 'Cystitis'."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any patients who received 'VCR-CBCDA' but not 'CPT 11-CDDP' or 'CDDP' in their prior therapy?",
+    "answer": "Yes, Cases 2, 7, 8, and 10.",
+    "evidence_hint": "Filter Prior therapy column for 'VCR-CBCDA' and exclude any containing 'CPT 11-CDDP' or 'CDDP'."
+  },
+  {
+    "level": "L3",
+    "question": "Which case had the highest number of distinct side effects listed, and how many were there?",
+    "answer": "Case 4 had the highest number with 6 distinct side effects.",
+    "evidence_hint": "Count comma-separated items in Side effects column for each row. Case 4 has 6 items."
+  }
+]

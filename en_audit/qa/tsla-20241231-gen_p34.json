@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the chart?",
+    "answer": "Comparison of 60 Months Cumulative Total Return",
+    "evidence_hint": "Chart title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of the chart?",
+    "answer": "$1,600",
+    "evidence_hint": "Topmost label on the y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum value on the y-axis of the chart?",
+    "answer": "$-",
+    "evidence_hint": "Bottommost label on the y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the increment value on the y-axis of the chart?",
+    "answer": "$100",
+    "evidence_hint": "Difference between consecutive y-axis labels."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first date label on the x-axis?",
+    "answer": "Dec-19",
+    "evidence_hint": "Leftmost label on the x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last date label on the x-axis?",
+    "answer": "Dec-24",
+    "evidence_hint": "Rightmost label on the x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "Which entity is represented by the dotted line in the chart?",
+    "answer": "Tesla",
+    "evidence_hint": "Chart legend at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "Which entity is represented by the solid line in the chart?",
+    "answer": "Motor Vehicles and Passenger Car Bodies Public Company Group",
+    "evidence_hint": "Chart legend at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "Which entity is represented by the dashed line in the chart?",
+    "answer": "NASDAQ Composite",
+    "evidence_hint": "Chart legend at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the interest rate of the Convertible Senior Notes mentioned in the text?",
+    "answer": "2.00%",
+    "evidence_hint": "First sentence of the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "In what month and year were the Convertible Senior Notes due 2024 offered?",
+    "answer": "May 2019",
+    "evidence_hint": "First sentence of the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of common stock were issued between October 1, 2024 and October 15, 2024?",
+    "answer": "2,894,424 shares",
+    "evidence_hint": "Second sentence of the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Which rule provided the exemption from registration for the issued shares?",
+    "answer": "Rule 3(a)(9)",
+    "evidence_hint": "Last sentence of the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "31",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the status of 'Purchases of Equity Securities by the Issuer and Affiliated Purchasers'?",
+    "answer": "None.",
+    "evidence_hint": "Text directly under the heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the text under 'ITEM 6.'?",
+    "answer": "[RESERVED]",
+    "evidence_hint": "Text next to ITEM 6."
+  },
+  {
+    "level": "L1",
+    "question": "Who was Credit Suisse Capital LLC's warrant later assigned to?",
+    "answer": "UBS AG, London Branch",
+    "evidence_hint": "Parenthetical in the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What collective term is used for the entities that bought warrants in May 2019?",
+    "answer": "2019 Warrantholders",
+    "evidence_hint": "End of the first sentence in the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What act is mentioned in relation to the exemption from registration?",
+    "answer": "Securities Act of 1933",
+    "evidence_hint": "Last sentence of the first text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the section discussing the issuance of 2,894,424 shares?",
+    "answer": "Unregistered Sales of Equity Securities and Use of Proceeds",
+    "evidence_hint": "Heading above the first text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the legend, what type of line represents the NASDAQ Composite?",
+    "answer": "A dashed line.",
+    "evidence_hint": "Cross-referencing the legend text with the line style."
+  },
+  {
+    "level": "L2",
+    "question": "Which bank's London Branch was assigned the warrants originally sold to Credit Suisse Capital LLC?",
+    "answer": "UBS AG, London Branch.",
+    "evidence_hint": "Cross-referencing Credit Suisse Capital LLC with its parenthetical assignment."
+  },
+  {
+    "level": "L2",
+    "question": "What are the start and end dates of the period during which 2,894,424 shares were issued?",
+    "answer": "October 1, 2024 and October 15, 2024.",
+    "evidence_hint": "Cross-referencing the share amount with the dates in the same sentence."
+  },
+  {
+    "level": "L2",
+    "question": "How many entities originally made up the '2019 Warrantholders' before any assignments?",
+    "answer": "Four entities.",
+    "evidence_hint": "Counting the entities listed before the collective term: Société Générale, Wells Fargo Bank, Credit Suisse Capital LLC, and Goldman, Sachs & Co. LLC."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis value corresponding to the starting point of all three lines in Dec-19?",
+    "answer": "$100.",
+    "evidence_hint": "Tracing the start of the lines at Dec-19 to the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, what is the approximate value of Tesla's cumulative total return in Dec-22?",
+    "answer": "Approximately $450.",
+    "evidence_hint": "Tracing the dotted line at Dec-22 to the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate value of Tesla's cumulative total return at the end of the chart (Dec-24)?",
+    "answer": "Approximately $1,450.",
+    "evidence_hint": "Tracing the dotted line at Dec-24 to the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate value of the Motor Vehicles and Passenger Car Bodies Public Company Group's return in Dec-24?",
+    "answer": "Approximately $300.",
+    "evidence_hint": "Tracing the solid line at Dec-24 to the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate value of the NASDAQ Composite's return in Dec-24?",
+    "answer": "Approximately $250.",
+    "evidence_hint": "Tracing the dashed line at Dec-24 to the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which line style represents the group that includes 'Passenger Car Bodies'?",
+    "answer": "The solid line.",
+    "evidence_hint": "Cross-referencing the group name with the legend line style."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date label immediately following Dec-19 on the x-axis?",
+    "answer": "Feb-20.",
+    "evidence_hint": "Looking at the sequence of x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date label immediately preceding Dec-24 on the x-axis?",
+    "answer": "Oct-24.",
+    "evidence_hint": "Looking at the sequence of x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "How many months are covered by the cumulative total return chart according to its title?",
+    "answer": "60 Months.",
+    "evidence_hint": "Reading the chart title."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity had its warrants assigned to UBS AG, London Branch?",
+    "answer": "Credit Suisse Capital LLC.",
+    "evidence_hint": "Cross-referencing the assignment parenthetical with the preceding entity name."
+  },
+  {
+    "level": "L2",
+    "question": "What type of notes were offered in May 2019 that led to the sale of warrants?",
+    "answer": "2.00% Convertible Senior Notes due 2024.",
+    "evidence_hint": "Cross-referencing the date with the note description in the first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity is listed immediately after Société Générale in the text?",
+    "answer": "Wells Fargo Bank, National Association.",
+    "evidence_hint": "Reading the list of entities in the first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity is listed immediately before Goldman, Sachs & Co. LLC?",
+    "answer": "Credit Suisse Capital LLC (later assigned to UBS AG, London Branch).",
+    "evidence_hint": "Reading the list of entities in the first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the entity that was later assigned to UBS AG, London Branch?",
+    "answer": "Credit Suisse Capital LLC.",
+    "evidence_hint": "Cross-referencing the assignment with the entity name."
+  },
+  {
+    "level": "L2",
+    "question": "Which rule and act are cited together for the exemption from registration?",
+    "answer": "Rule 3(a)(9) of the Securities Act of 1933.",
+    "evidence_hint": "Combining the rule and act from the last sentence of the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the May 2019 offering and the October 2024 share issuance?",
+    "answer": "Warrants sold during the May 2019 offering were exercised for shares in October 2024.",
+    "evidence_hint": "Connecting the first and second sentences of the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in line style between Tesla and the NASDAQ Composite?",
+    "answer": "Tesla is a dotted line, while the NASDAQ Composite is a dashed line.",
+    "evidence_hint": "Comparing the legend entries for both entities."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in line style between the Motor Vehicles group and Tesla?",
+    "answer": "The Motor Vehicles group is a solid line, while Tesla is a dotted line.",
+    "evidence_hint": "Comparing the legend entries for both entities."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in line style between the NASDAQ Composite and the Motor Vehicles group?",
+    "answer": "The NASDAQ Composite is a dashed line, while the Motor Vehicles group is a solid line.",
+    "evidence_hint": "Comparing the legend entries for both entities."
+  },
+  {
+    "level": "L2",
+    "question": "Which section heading is located immediately above 'ITEM 6. [RESERVED]'?",
+    "answer": "Purchases of Equity Securities by the Issuer and Affiliated Purchasers.",
+    "evidence_hint": "Looking at the structural order of headings."
+  },
+  {
+    "level": "L2",
+    "question": "Which section heading is located immediately below the chart?",
+    "answer": "Unregistered Sales of Equity Securities and Use of Proceeds.",
+    "evidence_hint": "Looking at the structural order of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What is the text regarding the exercise prices of the warrants when shares were issued?",
+    "answer": "The shares were net of the applicable exercise prices.",
+    "evidence_hint": "Reading the clause at the end of the second sentence in the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact number of shares issued and the specific dates they were issued between?",
+    "answer": "2,894,424 shares were issued between October 1, 2024 and October 15, 2024.",
+    "evidence_hint": "Combining the share count and date range from the second sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact interest rate, type of notes, and due year mentioned in the first sentence?",
+    "answer": "2.00% Convertible Senior Notes due 2024.",
+    "evidence_hint": "Extracting the full description of the notes from the first sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the group represented by the solid line and the index represented by the dashed line?",
+    "answer": "Motor Vehicles and Passenger Car Bodies Public Company Group; NASDAQ Composite.",
+    "evidence_hint": "Combining the legend names for the solid and dashed lines."
+  },
+  {
+    "level": "L2",
+    "question": "What is the page number and what item is reserved on that page?",
+    "answer": "Page 31; ITEM 6.",
+    "evidence_hint": "Combining the page number and the reserved item text."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three tracked entities had the highest cumulative total return at the end of the 60-month period?",
+    "answer": "Tesla.",
+    "evidence_hint": "Comparing the final y-values of all three lines at Dec-24; the dotted line is highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three tracked entities had the lowest cumulative total return at the end of the 60-month period?",
+    "answer": "NASDAQ Composite.",
+    "evidence_hint": "Comparing the final y-values of all three lines at Dec-24; the dashed line is lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Did Tesla's cumulative total return ever drop below its initial Dec-19 value during the 60-month period?",
+    "answer": "No, it remained above $100 throughout the period.",
+    "evidence_hint": "Observing the dotted line's minimum value across the entire x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Approximately how many times greater is Tesla's return in Dec-24 compared to its initial value in Dec-19?",
+    "answer": "Approximately 14.5 times greater.",
+    "evidence_hint": "Calculating the ratio of the final value (~$1,450) to the initial value ($100)."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did Tesla's cumulative total return first surpass $1,000?",
+    "answer": "2021.",
+    "evidence_hint": "Tracing the dotted line to where it first crosses the $1,000 gridline, which occurs around Aug-21/Oct-21."
+  },
+  {
+    "level": "L3",
+    "question": "Between Dec-21 and Dec-22, did Tesla's cumulative total return generally increase or decrease?",
+    "answer": "Decrease.",
+    "evidence_hint": "Observing the downward trend of the dotted line between those two dates."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity experienced the most volatility in its cumulative total return over the 60 months?",
+    "answer": "Tesla.",
+    "evidence_hint": "Comparing the amplitude of fluctuations among the three lines; the dotted line has massive swings."
+  },
+  {
+    "level": "L3",
+    "question": "Did the Motor Vehicles and Passenger Car Bodies Public Company Group ever exceed a return of $500?",
+    "answer": "No.",
+    "evidence_hint": "Observing that the solid line never crosses the $500 gridline."
+  },
+  {
+    "level": "L3",
+    "question": "Did the NASDAQ Composite ever exceed a return of $500?",
+    "answer": "No.",
+    "evidence_hint": "Observing that the dashed line never crosses the $500 gridline."
+  },
+  {
+    "level": "L3",
+    "question": "In Dec-24, is the return of the Motor Vehicles group higher or lower than the NASDAQ Composite?",
+    "answer": "Higher.",
+    "evidence_hint": "Comparing the positions of the solid and dashed lines at the Dec-24 mark."
+  },
+  {
+    "level": "L3",
+    "question": "Approximately what was the peak value of Tesla's return before its sharp decline in 2022?",
+    "answer": "Approximately $1,350 to $1,400.",
+    "evidence_hint": "Finding the highest point of the dotted line in late 2021 before it drops."
+  },
+  {
+    "level": "L3",
+    "question": "How many major peaks (above $1,000) can be observed in Tesla's return line?",
+    "answer": "Three major peaks.",
+    "evidence_hint": "Counting the distinct crests above the $1,000 line (late 2021, mid 2022, late 2024)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall trend of the NASDAQ Composite from Dec-19 to Dec-24?",
+    "answer": "Slightly positive.",
+    "evidence_hint": "Comparing the start value ($100) to the end value (~$250) of the dashed line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall trend of the Motor Vehicles group from Dec-19 to Dec-24?",
+    "answer": "Slightly positive.",
+    "evidence_hint": "Comparing the start value ($100) to the end value (~$300) of the solid line."
+  },
+  {
+    "level": "L3",
+    "question": "How does the final return of Tesla compare to the final return of the Motor Vehicles group?",
+    "answer": "Tesla's return is significantly higher (approx. $1,450 vs $300).",
+    "evidence_hint": "Comparing the final y-values of the dotted and solid lines."
+  },
+  {
+    "level": "L3",
+    "question": "How does the final return of the Motor Vehicles group compare to the final return of the NASDAQ Composite?",
+    "answer": "The Motor Vehicles group is slightly higher (approx. $300 vs $250).",
+    "evidence_hint": "Comparing the final y-values of the solid and dashed lines."
+  },
+  {
+    "level": "L3",
+    "question": "During the period from Dec-19 to Dec-20, which entity had the highest growth rate?",
+    "answer": "Tesla.",
+    "evidence_hint": "Observing which line has the steepest upward slope in the first year."
+  },
+  {
+    "level": "L3",
+    "question": "In approximately what month and year did Tesla's return drop to its lowest point after its initial peak in late 2021?",
+    "answer": "Dec-22.",
+    "evidence_hint": "Finding the lowest trough of the dotted line after the 2021 peak."
+  },
+  {
+    "level": "L3",
+    "question": "How many entities are included in the definition of '2019 Warrantholders'?",
+    "answer": "Four.",
+    "evidence_hint": "Counting the distinct entities listed in the text: Société Générale, Wells Fargo Bank, Credit Suisse Capital LLC, and Goldman, Sachs & Co. LLC."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of shares issued per day, on average, between October 1, 2024 and October 15, 2024 (inclusive of both dates, 15 days)?",
+    "answer": "192,961.6 shares per day.",
+    "evidence_hint": "Calculating 2,894,424 shares divided by 15 days."
+  },
+  {
+    "level": "L3",
+    "question": "If the 2,894,424 shares were distributed equally among the four original 2019 Warrantholders, how many shares would each receive?",
+    "answer": "723,606 shares.",
+    "evidence_hint": "Calculating 2,894,424 divided by 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which line on the chart crosses the $800 mark first?",
+    "answer": "Tesla (the dotted line).",
+    "evidence_hint": "Tracing the $800 gridline from left to right to see which line intersects it first."
+  },
+  {
+    "level": "L3",
+    "question": "Does the solid line ever cross the dotted line after Dec-19?",
+    "answer": "No.",
+    "evidence_hint": "Observing that the dotted line remains strictly above the solid line after the starting point."
+  },
+  {
+    "level": "L3",
+    "question": "Does the dashed line ever cross the solid line?",
+    "answer": "Yes, multiple times.",
+    "evidence_hint": "Observing the intersections between the solid and dashed lines throughout the chart."
+  },
+  {
+    "level": "L3",
+    "question": "In what year did the offering of the Convertible Senior Notes occur relative to the start of the chart?",
+    "answer": "2019, the same year the chart starts.",
+    "evidence_hint": "Comparing the offering date (May 2019) to the chart's start date (Dec-19)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years after the offering of the Convertible Senior Notes were the 2,894,424 shares issued?",
+    "answer": "5 years and 5 months.",
+    "evidence_hint": "Calculating the time difference between May 2019 and October 2024."
+  },
+  {
+    "level": "L3",
+    "question": "Is the end date of the chart (Dec-24) before or after the issuance of the 2,894,424 shares?",
+    "answer": "After.",
+    "evidence_hint": "Comparing Dec-24 to the issuance dates of October 1-15, 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum y-axis value and the minimum y-axis value?",
+    "answer": "$1,600.",
+    "evidence_hint": "Subtracting $- (0) from $1,600."
+  },
+  {
+    "level": "L3",
+    "question": "How many $100 increments are there on the y-axis?",
+    "answer": "16 increments.",
+    "evidence_hint": "Counting the gaps between the labels from $- to $1,600."
+  },
+  {
+    "level": "L3",
+    "question": "How many bimonthly date labels are present on the x-axis for the year 2020?",
+    "answer": "Six.",
+    "evidence_hint": "Counting the labels ending in '-20' (Feb, Apr, Jun, Aug, Oct, Dec)."
+  },
+  {
+    "level": "L3",
+    "question": "How many bimonthly date labels are present on the x-axis for the year 2021?",
+    "answer": "Six.",
+    "evidence_hint": "Counting the labels ending in '-21'."
+  },
+  {
+    "level": "L3",
+    "question": "How many bimonthly date labels are present on the x-axis for the year 2022?",
+    "answer": "Six.",
+    "evidence_hint": "Counting the labels ending in '-22'."
+  },
+  {
+    "level": "L3",
+    "question": "How many bimonthly date labels are present on the x-axis for the year 2023?",
+    "answer": "Six.",
+    "evidence_hint": "Counting the labels ending in '-23'."
+  },
+  {
+    "level": "L3",
+    "question": "How many bimonthly date labels are present on the x-axis for the year 2024?",
+    "answer": "Six.",
+    "evidence_hint": "Counting the labels ending in '-24'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of date labels on the x-axis?",
+    "answer": "31 labels.",
+    "evidence_hint": "Adding 1 label for 2019 and 6 labels each for 2020, 2021, 2022, 2023, and 2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity's return line shows a sharp drop immediately following Oct-22?",
+    "answer": "Tesla.",
+    "evidence_hint": "Observing the steep downward slope of the dotted line after Oct-22."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity's return line shows a sharp increase immediately preceding Dec-24?",
+    "answer": "Tesla.",
+    "evidence_hint": "Observing the steep upward slope of the dotted line before Dec-24."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the volatility of the solid line to the dashed line; which appears more volatile?",
+    "answer": "They appear similarly low in volatility, with the solid line having slightly higher peaks.",
+    "evidence_hint": "Visually comparing the amplitude of fluctuations between the solid and dashed lines."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the volatility of the dotted line to the solid line; which appears more volatile?",
+    "answer": "The dotted line is vastly more volatile.",
+    "evidence_hint": "Visually comparing the massive swings of the dotted line to the relatively flat solid line."
+  },
+  {
+    "level": "L3",
+    "question": "At the start of the chart (Dec-19), what is the difference in return between the three entities?",
+    "answer": "$0.",
+    "evidence_hint": "Observing that all three lines start at the exact same point ($100)."
+  },
+  {
+    "level": "L3",
+    "question": "In approximately what month and year did Tesla's return first cross the $600 mark?",
+    "answer": "Aug-20.",
+    "evidence_hint": "Tracing the dotted line to where it intersects the $600 gridline."
+  },
+  {
+    "level": "L3",
+    "question": "In approximately what month and year did Tesla's return first cross the $1,200 mark?",
+    "answer": "Oct-21.",
+    "evidence_hint": "Tracing the dotted line to where it intersects the $1,200 gridline."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference in return between Tesla and the Motor Vehicles group in Dec-24?",
+    "answer": "Approximately $1,150.",
+    "evidence_hint": "Subtracting the solid line's value (~$300) from the dotted line's value (~$1,450) at Dec-24."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference in return between the Motor Vehicles group and the NASDAQ Composite in Dec-24?",
+    "answer": "Approximately $50.",
+    "evidence_hint": "Subtracting the dashed line's value (~$250) from the solid line's value (~$300) at Dec-24."
+  },
+  {
+    "level": "L3",
+    "question": "Did the issuance of shares in October 2024 occur before or after the maturity year of the Convertible Senior Notes?",
+    "answer": "During the maturity year (2024).",
+    "evidence_hint": "Comparing the issuance year (2024) to the notes' due year (2024)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of months between the first x-axis label (Dec-19) and the last x-axis label (Dec-24).",
+    "answer": "60 months.",
+    "evidence_hint": "Calculating 5 years multiplied by 12 months."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the Tesla line cross the $1,000 mark?",
+    "answer": "5 times.",
+    "evidence_hint": "Counting the intersections of the dotted line with the $1,000 gridline (up, down, up, down, up)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum y-axis value to the minimum positive y-axis increment?",
+    "answer": "16.",
+    "evidence_hint": "Dividing $1,600 by $100."
+  },
+  {
+    "level": "L3",
+    "question": "How many years of data are represented in the chart?",
+    "answer": "5 years.",
+    "evidence_hint": "Calculating the difference between Dec-19 and Dec-24."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity had a cumulative total return closest to $300 in Dec-24?",
+    "answer": "Motor Vehicles and Passenger Car Bodies Public Company Group.",
+    "evidence_hint": "Observing that the solid line ends exactly around the $300 mark."
+  }
+]

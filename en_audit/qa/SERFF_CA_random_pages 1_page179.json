@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Allstate Insurance Company.",
+    "evidence_hint": "Header text."
+  },
+  {
+    "level": "L1",
+    "question": "What state is this filing for?",
+    "answer": "California.",
+    "evidence_hint": "Header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the memorandum?",
+    "answer": "Explanatory Memorandum.",
+    "evidence_hint": "Header text."
+  },
+  {
+    "level": "L1",
+    "question": "How many new coverage forms are included in the filing package?",
+    "answer": "Two.",
+    "evidence_hint": "'This filing package includes two new...'"
+  },
+  {
+    "level": "L1",
+    "question": "How many revised coverage forms are included?",
+    "answer": "One.",
+    "evidence_hint": "'...and one revised coverage forms...'"
+  },
+  {
+    "level": "L1",
+    "question": "What optional coverages consist of components for first and third-party exposures?",
+    "answer": "CyberOne.",
+    "evidence_hint": "'CyberOne are optional coverages...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the form number for CYBERONE COVERAGE?",
+    "answer": "HP CW 30.",
+    "evidence_hint": "Proprietary Forms table, row 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date for HP CW 12?",
+    "answer": "01 15.",
+    "evidence_hint": "Proprietary Forms table, row 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Broaden/Restrict/Clarify status for HP CW 15?",
+    "answer": "BROADEN.",
+    "evidence_hint": "Proprietary Forms table, row 3."
+  },
+  {
+    "level": "L1",
+    "question": "What edition does HP CW 12 replace?",
+    "answer": "The 11 09 edition.",
+    "evidence_hint": "Proprietary Forms table, row 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ISO Designation Number for the first PROPOSED row?",
+    "answer": "CF-2011-OFR11.",
+    "evidence_hint": "ISO Filing Adoption table, row 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the CDI File Number for Form # CP 00 10 06 07?",
+    "answer": "07-5796.",
+    "evidence_hint": "ISO Filing Adoption table, row 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Form # for CDI File Number 12-1385?",
+    "answer": "CP 00 17 10 12.",
+    "evidence_hint": "ISO Filing Adoption table, row 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the status of ISO Designation Number CF-2007-OFR07 in the second row?",
+    "answer": "CURRENT.",
+    "evidence_hint": "ISO Filing Adoption table, row 2."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom?",
+    "answer": "Page 1 of 5.",
+    "evidence_hint": "Footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the first table?",
+    "answer": "Proprietary Forms to be Filed:.",
+    "evidence_hint": "Section title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the second section?",
+    "answer": "ISO Filing Adoption.",
+    "evidence_hint": "Section title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Form # for CDI File Number 07-5798?",
+    "answer": "CP 00 18 06 07.",
+    "evidence_hint": "ISO Filing Adoption table, row 6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the CDI File Number for Form # CP 00 30 10 12?",
+    "answer": "12-1388.",
+    "evidence_hint": "ISO Filing Adoption table, row 9."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ISO Designation Number for Form # CP 00 40 06 07?",
+    "answer": "CF-2007-OFR07.",
+    "evidence_hint": "ISO Filing Adoption table, row 14."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the form that has the Form Number HP CW 30 and an Edition Date of 01 15?",
+    "answer": "CYBERONE COVERAGE.",
+    "evidence_hint": "Match Form Number HP CW 30 and Edition Date 01 15."
+  },
+  {
+    "level": "L2",
+    "question": "Which Form Number corresponds to the DATA COMPROMISE COVERAGE that replaces the 11 09 edition?",
+    "answer": "HP CW 12.",
+    "evidence_hint": "Match Title to Form Number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Broaden/Restrict/Clarify status for the form titled CYBERONE COVERAGE?",
+    "answer": "BROADEN.",
+    "evidence_hint": "Match Title CYBERONE COVERAGE to Broaden/Restrict/Clarify column."
+  },
+  {
+    "level": "L2",
+    "question": "Which form number corresponds to the title 'DATA COMPROMISE COVERAGE - RESPONSE EXPENSES AND DEFENSE AND LIABILITY'?",
+    "answer": "HP CW 15.",
+    "evidence_hint": "Match Title to Form Number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the PROPOSED form with Form # CP 00 17 10 12?",
+    "answer": "12-1385.",
+    "evidence_hint": "Match PROPOSED and Form # CP 00 17 10 12."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the CURRENT filing that has CDI File Number 07-5799?",
+    "answer": "CP 00 20 06 07.",
+    "evidence_hint": "Match CURRENT and CDI File Number 07-5799."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ISO Designation Number for the PROPOSED filing that has CDI File Number 12-1388?",
+    "answer": "CF-2011-OFR11.",
+    "evidence_hint": "Match PROPOSED and CDI File Number 12-1388."
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the filing with Form # CP 00 32 06 07 and CDI File Number 07-5801?",
+    "answer": "CURRENT.",
+    "evidence_hint": "Match Form # CP 00 32 06 07 and CDI File Number 07-5801."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the PROPOSED filing with ISO Designation Number CF-2011-OFR11 and CDI File Number 12-1390?",
+    "answer": "CP 00 40 10 12.",
+    "evidence_hint": "Match PROPOSED, CF-2011-OFR11, and 12-1390."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 40 06 07?",
+    "answer": "07-5802.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 40 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the PROPOSED filing with CDI File Number 12-1391?",
+    "answer": "CP 00 50 10 12.",
+    "evidence_hint": "Match PROPOSED and CDI File Number 12-1391."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ISO Designation Number for the CURRENT filing with CDI File Number 07-5796?",
+    "answer": "CF-2007-OFR07.",
+    "evidence_hint": "Match CURRENT and CDI File Number 07-5796."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the PROPOSED filing with CDI File Number 12-1384?",
+    "answer": "CP 00 10 10 12.",
+    "evidence_hint": "Match PROPOSED and CDI File Number 12-1384."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 17 06 07?",
+    "answer": "07-5797.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 17 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the PROPOSED filing with CDI File Number 12-1386?",
+    "answer": "CP 00 18 10 12.",
+    "evidence_hint": "Match PROPOSED and CDI File Number 12-1386."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 18 06 07?",
+    "answer": "07-5798.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 18 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the PROPOSED filing with CDI File Number 12-1387?",
+    "answer": "CP 00 20 10 12.",
+    "evidence_hint": "Match PROPOSED and CDI File Number 12-1387."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 20 06 07?",
+    "answer": "07-5799.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 20 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the filing that has Form # CP 00 30 10 12?",
+    "answer": "PROPOSED.",
+    "evidence_hint": "Match Form # CP 00 30 10 12 to status column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 30 06 07?",
+    "answer": "07-5800.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 30 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ISO Designation Number for the filing with CDI File Number 12-1389?",
+    "answer": "CF-2011-OFR11.",
+    "evidence_hint": "Match CDI File Number 12-1389 to ISO Designation Number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 32 06 07?",
+    "answer": "07-5801.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 32 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the filing with CDI File Number 12-1390?",
+    "answer": "PROPOSED.",
+    "evidence_hint": "Match CDI File Number 12-1390 to status column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CDI File Number for the CURRENT filing with Form # CP 00 40 06 07?",
+    "answer": "07-5802.",
+    "evidence_hint": "Match CURRENT and Form # CP 00 40 06 07."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ISO Designation Number for the filing that has Form # CP 00 50 10 12?",
+    "answer": "CF-2011-OFR11.",
+    "evidence_hint": "Match Form # CP 00 50 10 12 to ISO Designation Number."
+  },
+  {
+    "level": "L2",
+    "question": "Which form replaces the 11 09 edition and what is its edition date?",
+    "answer": "HP CW 12, edition date 01 15.",
+    "evidence_hint": "Match Title to Form Number and Edition Date."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Broaden/Restrict/Clarify status of the form that covers 'RESPONSE EXPENSES AND DEFENSE AND LIABILITY'?",
+    "answer": "BROADEN.",
+    "evidence_hint": "Match Title to Broaden/Restrict/Clarify column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ISO Designation Number for the filing with CDI File Number 12-1385?",
+    "answer": "CF-2011-OFR11.",
+    "evidence_hint": "Match CDI File Number 12-1385 to ISO Designation Number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the filing with CDI File Number 07-5797?",
+    "answer": "CURRENT.",
+    "evidence_hint": "Match CDI File Number 07-5797 to status column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form # for the filing with ISO Designation Number CF-2011-OFR11 and CDI File Number 12-1386?",
+    "answer": "CP 00 18 10 12.",
+    "evidence_hint": "Match ISO Designation Number CF-2011-OFR11 and CDI File Number 12-1386 to Form #."
+  },
+  {
+    "level": "L3",
+    "question": "How many proprietary forms are listed to be filed?",
+    "answer": "3.",
+    "evidence_hint": "Count the data rows in the Proprietary Forms table."
+  },
+  {
+    "level": "L3",
+    "question": "How many ISO filings are listed in the ISO Filing Adoption table?",
+    "answer": "15.",
+    "evidence_hint": "Count the data rows in the ISO Filing Adoption table."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the ISO filings are marked as PROPOSED?",
+    "answer": "8.",
+    "evidence_hint": "Count the rows with status PROPOSED in the ISO Filing Adoption table."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the ISO filings are marked as CURRENT?",
+    "answer": "7.",
+    "evidence_hint": "Count the rows with status CURRENT in the ISO Filing Adoption table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of PROPOSED to CURRENT filings in the ISO Filing Adoption table?",
+    "answer": "8 to 7.",
+    "evidence_hint": "Compare the count of PROPOSED (8) to CURRENT (7) filings."
+  },
+  {
+    "level": "L3",
+    "question": "Do all proprietary forms have the same edition date? If so, what is it?",
+    "answer": "Yes, 01 15.",
+    "evidence_hint": "Check the Edition Date column for all rows in the Proprietary Forms table."
+  },
+  {
+    "level": "L3",
+    "question": "Do all proprietary forms have the same Broaden/Restrict/Clarify status? If so, what is it?",
+    "answer": "Yes, BROADEN.",
+    "evidence_hint": "Check the Broaden/Restrict/Clarify column for all rows in the Proprietary Forms table."
+  },
+  {
+    "level": "L3",
+    "question": "How many proprietary forms are related to 'DATA COMPROMISE COVERAGE'?",
+    "answer": "2.",
+    "evidence_hint": "Count the rows in the Proprietary Forms table with 'DATA COMPROMISE COVERAGE' in the Title."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of new and revised coverage forms mentioned in the explanatory memorandum?",
+    "answer": "3.",
+    "evidence_hint": "Add the two new and one revised coverage forms mentioned in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Which ISO Designation Number is consistently associated with PROPOSED filings?",
+    "answer": "CF-2011-OFR11.",
+    "evidence_hint": "Observe the ISO Designation Number for all PROPOSED rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which ISO Designation Number is consistently associated with CURRENT filings?",
+    "answer": "CF-2007-OFR07.",
+    "evidence_hint": "Observe the ISO Designation Number for all CURRENT rows."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any PROPOSED filings with an ISO Designation Number other than CF-2011-OFR11?",
+    "answer": "No.",
+    "evidence_hint": "Check all PROPOSED rows; they all have CF-2011-OFR11."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any CURRENT filings with an ISO Designation Number other than CF-2007-OFR07?",
+    "answer": "No.",
+    "evidence_hint": "Check all CURRENT rows; they all have CF-2007-OFR07."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of CDI File Numbers for the PROPOSED filings?",
+    "answer": "They are consecutive numbers from 12-1384 to 12-1391.",
+    "evidence_hint": "Observe the CDI File Numbers for PROPOSED rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of CDI File Numbers for the CURRENT filings?",
+    "answer": "They are consecutive numbers from 07-5796 to 07-5802.",
+    "evidence_hint": "Observe the CDI File Numbers for CURRENT rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest CDI File Number among the PROPOSED filings?",
+    "answer": "12-1384.",
+    "evidence_hint": "Find the minimum CDI File Number among PROPOSED rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest CDI File Number among the PROPOSED filings?",
+    "answer": "12-1391.",
+    "evidence_hint": "Find the maximum CDI File Number among PROPOSED rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest CDI File Number among the CURRENT filings?",
+    "answer": "07-5796.",
+    "evidence_hint": "Find the minimum CDI File Number among CURRENT rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest CDI File Number among the CURRENT filings?",
+    "answer": "07-5802.",
+    "evidence_hint": "Find the maximum CDI File Number among CURRENT rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique ISO Designation Numbers are present in the ISO Filing Adoption table?",
+    "answer": "2.",
+    "evidence_hint": "Count the distinct values in the ISO Designation Number column."
+  },
+  {
+    "level": "L3",
+    "question": "List the unique ISO Designation Numbers found in the ISO Filing Adoption table.",
+    "answer": "CF-2011-OFR11 and CF-2007-OFR07.",
+    "evidence_hint": "List the distinct values in the ISO Designation Number column."
+  },
+  {
+    "level": "L3",
+    "question": "How many PROPOSED filings have a Form # starting with 'CP 00 1'?",
+    "answer": "3.",
+    "evidence_hint": "Count PROPOSED rows where Form # starts with 'CP 00 1'."
+  },
+  {
+    "level": "L3",
+    "question": "How many CURRENT filings have a Form # starting with 'CP 00 1'?",
+    "answer": "3.",
+    "evidence_hint": "Count CURRENT rows where Form # starts with 'CP 00 1'."
+  },
+  {
+    "level": "L3",
+    "question": "How many PROPOSED filings have a Form # starting with 'CP 00 2'?",
+    "answer": "1.",
+    "evidence_hint": "Count PROPOSED rows where Form # starts with 'CP 00 2'."
+  },
+  {
+    "level": "L3",
+    "question": "How many CURRENT filings have a Form # starting with 'CP 00 2'?",
+    "answer": "1.",
+    "evidence_hint": "Count CURRENT rows where Form # starts with 'CP 00 2'."
+  },
+  {
+    "level": "L3",
+    "question": "How many PROPOSED filings have a Form # starting with 'CP 00 3'?",
+    "answer": "2.",
+    "evidence_hint": "Count PROPOSED rows where Form # starts with 'CP 00 3'."
+  },
+  {
+    "level": "L3",
+    "question": "How many CURRENT filings have a Form # starting with 'CP 00 3'?",
+    "answer": "2.",
+    "evidence_hint": "Count CURRENT rows where Form # starts with 'CP 00 3'."
+  },
+  {
+    "level": "L3",
+    "question": "How many PROPOSED filings have a Form # starting with 'CP 00 4'?",
+    "answer": "1.",
+    "evidence_hint": "Count PROPOSED rows where Form # starts with 'CP 00 4'."
+  },
+  {
+    "level": "L3",
+    "question": "How many CURRENT filings have a Form # starting with 'CP 00 4'?",
+    "answer": "1.",
+    "evidence_hint": "Count CURRENT rows where Form # starts with 'CP 00 4'."
+  },
+  {
+    "level": "L3",
+    "question": "How many PROPOSED filings have a Form # starting with 'CP 00 5'?",
+    "answer": "1.",
+    "evidence_hint": "Count PROPOSED rows where Form # starts with 'CP 00 5'."
+  },
+  {
+    "level": "L3",
+    "question": "Is there a CURRENT filing corresponding to the PROPOSED filing with Form # CP 00 50 10 12?",
+    "answer": "No.",
+    "evidence_hint": "The table ends with the PROPOSED filing for CP 00 50 10 12, with no corresponding CURRENT row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the numerical difference between the suffix of the highest and lowest CDI File Numbers for the PROPOSED filings (1391 - 1384)?",
+    "answer": "7.",
+    "evidence_hint": "Subtract the suffix of the lowest PROPOSED CDI File Number (1384) from the highest (1391)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the numerical difference between the suffix of the highest and lowest CDI File Numbers for the CURRENT filings (5802 - 5796)?",
+    "answer": "6.",
+    "evidence_hint": "Subtract the suffix of the lowest CURRENT CDI File Number (5796) from the highest (5802)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Form # ends in '10 12' and has the highest CDI File Number?",
+    "answer": "CP 00 50 10 12.",
+    "evidence_hint": "Find the Form # ending in '10 12' with the highest CDI File Number (12-1391)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Form # ends in '06 07' and has the lowest CDI File Number?",
+    "answer": "CP 00 10 06 07.",
+    "evidence_hint": "Find the Form # ending in '06 07' with the lowest CDI File Number (07-5796)."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the Proprietary Forms table have 'HP CW' in their Form Number?",
+    "answer": "3.",
+    "evidence_hint": "Count the rows in the Proprietary Forms table where Form Number contains 'HP CW'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the numerical digits in the Edition Date '01 15'?",
+    "answer": "7.",
+    "evidence_hint": "Add the digits in '01 15' (0 + 1 + 1 + 5)."
+  },
+  {
+    "level": "L3",
+    "question": "Which proprietary form has the highest numerical value in its Form Number?",
+    "answer": "HP CW 30.",
+    "evidence_hint": "Compare the numerical parts of the Form Numbers (30, 12, 15)."
+  },
+  {
+    "level": "L3",
+    "question": "Which proprietary form has the lowest numerical value in its Form Number?",
+    "answer": "HP CW 12.",
+    "evidence_hint": "Compare the numerical parts of the Form Numbers (30, 12, 15)."
+  },
+  {
+    "level": "L3",
+    "question": "In the ISO Filing Adoption table, do the PROPOSED and CURRENT rows alternate perfectly throughout the entire table?",
+    "answer": "No, the last row is PROPOSED without a following CURRENT row.",
+    "evidence_hint": "Observe the alternating pattern in the first column of the ISO Filing Adoption table."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'BROADEN' appear in the Proprietary Forms table?",
+    "answer": "3.",
+    "evidence_hint": "Count the occurrences of the word 'BROADEN' in the Proprietary Forms table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns in the ISO Filing Adoption table?",
+    "answer": "4.",
+    "evidence_hint": "Count the columns in the ISO Filing Adoption table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns in the Proprietary Forms table?",
+    "answer": "4.",
+    "evidence_hint": "Count the columns in the Proprietary Forms table."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data (excluding headers) are in the Proprietary Forms table?",
+    "answer": "3.",
+    "evidence_hint": "Count the data rows in the Proprietary Forms table."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data (excluding headers) are in the ISO Filing Adoption table?",
+    "answer": "15.",
+    "evidence_hint": "Count the data rows in the ISO Filing Adoption table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of words in the title of the first proprietary form?",
+    "answer": "2.",
+    "evidence_hint": "Count words in 'CYBERONE COVERAGE'."
+  },
+  {
+    "level": "L3",
+    "question": "How many proprietary forms have a title that includes the word 'COMPROMISE'?",
+    "answer": "2.",
+    "evidence_hint": "Count rows in the Proprietary Forms table containing 'COMPROMISE' in the Title."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the year part of the ISO Designation Numbers between the PROPOSED and CURRENT filings?",
+    "answer": "4.",
+    "evidence_hint": "Subtract 2007 (from CF-2007-OFR07) from 2011 (from CF-2011-OFR11)."
+  },
+  {
+    "level": "L3",
+    "question": "Do all Form Numbers in the Proprietary Forms table have the same number of characters? If so, how many?",
+    "answer": "Yes, 8 characters.",
+    "evidence_hint": "Count characters in 'HP CW 30', 'HP CW 12', and 'HP CW 15'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Allstate' appear in the header and explanatory memorandum combined?",
+    "answer": "4.",
+    "evidence_hint": "Count 'Allstate' in the header (2) and the memorandum paragraph (2)."
+  }
+]

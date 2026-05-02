@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 1.17?",
+    "answer": "Global exports of selected clean technologies and materials, 2010-2023.",
+    "evidence_hint": "Figure 1.17 title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base year for the index of Solar PV modules?",
+    "answer": "2010.",
+    "evidence_hint": "Y-axis label for Solar PV modules reads 'Index (2010 = 100)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base year for the index of Electric cars?",
+    "answer": "2015.",
+    "evidence_hint": "Notes state: 'For electric cars, the index is based on units (not mass) and scaled in 2015 = 100.'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the light blue line represent in the charts?",
+    "answer": "Value.",
+    "evidence_hint": "Legend at the bottom of the charts shows a light blue line labeled 'Value'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the dark blue line represent in the charts?",
+    "answer": "Mass.",
+    "evidence_hint": "Legend at the bottom of the charts shows a dark blue line labeled 'Mass'."
+  },
+  {
+    "level": "L1",
+    "question": "Name the three clean technologies shown in the top row of charts.",
+    "answer": "Solar PV modules, Electric cars*, and Heat pumps.",
+    "evidence_hint": "Titles of the three charts in the top row."
+  },
+  {
+    "level": "L1",
+    "question": "Name the three materials shown in the bottom row of charts.",
+    "answer": "Aluminum, Iron and steel, and Fertiliser.",
+    "evidence_hint": "Titles of the three charts in the bottom row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum y-axis value shown for Solar PV modules?",
+    "answer": "2 000.",
+    "evidence_hint": "Top value on the y-axis of the Solar PV modules chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum y-axis value shown for Heat pumps?",
+    "answer": "200.",
+    "evidence_hint": "Top value on the y-axis of the Heat pumps chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum y-axis value shown for Aluminum?",
+    "answer": "200.",
+    "evidence_hint": "Top value on the y-axis of the Aluminum chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "55.",
+    "evidence_hint": "Footer reads 'PAGE | 55'."
+  },
+  {
+    "level": "L1",
+    "question": "What chapter is this page from?",
+    "answer": "Chapter 1: The state of manufacturing and trade.",
+    "evidence_hint": "Header text at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What publication is this page from?",
+    "answer": "Energy Technology Perspectives 2024.",
+    "evidence_hint": "Header text at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what three established sectors are compared to clean technologies?",
+    "answer": "Food, pharmaceuticals, and textiles and clothing.",
+    "evidence_hint": "Text states: '...more established sectors of the economy like food, pharmaceuticals, and textiles and clothing...'"
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage did trade increase in mass terms for food, pharmaceuticals, and textiles over 2010-2023?",
+    "answer": "Between 25% to 50%.",
+    "evidence_hint": "Text states: 'For these three sectors, trade increased by between 25% to 50% in mass terms over the period...'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the combined export mass of electric cars, solar PV, and heat pumps compared to food in 2023?",
+    "answer": "Just above 5%.",
+    "evidence_hint": "Text states: '...and just above 5% of that of food in 2023.'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the combined export mass of electric cars, solar PV, and heat pumps compared to textile and clothing in 2023?",
+    "answer": "Around 60%.",
+    "evidence_hint": "Text states: '...were around 60% of that of textile and clothing...'"
+  },
+  {
+    "level": "L1",
+    "question": "Name two intermediates included in the definition of Aluminium.",
+    "answer": "Alumina and scrap.",
+    "evidence_hint": "Notes state: 'Aluminium includes mineral inputs, intermediates (such as alumina and scrap)...'"
+  },
+  {
+    "level": "L1",
+    "question": "Name three intermediates included in the definition of Iron and steel.",
+    "answer": "Scrap, pig iron and direct reduced iron.",
+    "evidence_hint": "Notes state: 'Iron and steel include mineral inputs, intermediates (such as scrap, pig iron and direct reduced iron)...'"
+  },
+  {
+    "level": "L1",
+    "question": "What metric is the electric cars index based on instead of mass?",
+    "answer": "Units.",
+    "evidence_hint": "Notes state: 'For electric cars, the index is based on units (not mass)...'"
+  },
+  {
+    "level": "L2",
+    "question": "Which chart has a different base year for its index compared to the others, and what is that year?",
+    "answer": "Electric cars*, which is scaled in 2015 = 100.",
+    "evidence_hint": "Y-axis labels show '2010 = 100' for the rows, but the notes specify Electric cars is scaled in 2015 = 100."
+  },
+  {
+    "level": "L2",
+    "question": "Which two charts have a maximum y-axis value of 2 000?",
+    "answer": "Solar PV modules and Electric cars*.",
+    "evidence_hint": "Comparing the y-axis scales of all six charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which four charts have a maximum y-axis value of 200?",
+    "answer": "Heat pumps, Aluminum, Iron and steel, and Fertiliser.",
+    "evidence_hint": "Comparing the y-axis scales of all six charts."
+  },
+  {
+    "level": "L2",
+    "question": "In the Solar PV modules chart, which metric (Value or Mass) reaches a higher index value by 2023?",
+    "answer": "Mass.",
+    "evidence_hint": "In the Solar PV modules chart, the dark blue line (Mass) ends significantly higher than the light blue line (Value)."
+  },
+  {
+    "level": "L2",
+    "question": "In the Electric cars chart, which metric reaches a higher index value by 2023?",
+    "answer": "Value.",
+    "evidence_hint": "In the Electric cars chart, the light blue line (Value) ends higher than the dark blue line (Mass/Units)."
+  },
+  {
+    "level": "L2",
+    "question": "In the Aluminum chart, which metric (Value or Mass) shows higher volatility and reaches a higher peak?",
+    "answer": "Value.",
+    "evidence_hint": "The light blue line (Value) in the Aluminum chart fluctuates more and peaks higher than the dark blue line (Mass)."
+  },
+  {
+    "level": "L2",
+    "question": "In the Iron and steel chart, does Value or Mass remain more stable near the 100 index mark?",
+    "answer": "Mass.",
+    "evidence_hint": "The dark blue line (Mass) in the Iron and steel chart stays relatively flat near 100 compared to the fluctuating Value line."
+  },
+  {
+    "level": "L2",
+    "question": "In the Fertiliser chart, which metric spikes significantly around 2021-2022 before dropping?",
+    "answer": "Value.",
+    "evidence_hint": "The light blue line (Value) in the Fertiliser chart shows a sharp peak near 2022, while Mass remains flat."
+  },
+  {
+    "level": "L2",
+    "question": "According to the notes, does the trade value of selected technologies account for embedded materials separately?",
+    "answer": "No, it reflects only the final exported unit.",
+    "evidence_hint": "Notes state: 'The trade value of the selected technologies reflects only the final exported unit and does not separately account for the value of the materials and components embedded in them.'"
+  },
+  {
+    "level": "L2",
+    "question": "Does 'Trade in materials' refer only to materials used for manufacturing clean energy technologies?",
+    "answer": "No, it refers to total trade.",
+    "evidence_hint": "Notes state: 'Trade in materials refers to total trade, not just the materials used for manufacturing clean energy technologies.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which clean technology chart shows the Value line dropping below the Mass line around 2012-2013 before both rise?",
+    "answer": "Solar PV modules.",
+    "evidence_hint": "Observing the intersection of the light and dark blue lines in the Solar PV modules chart early in the timeline."
+  },
+  {
+    "level": "L2",
+    "question": "Which material chart shows the Value line consistently above the Mass line for almost the entire period after 2010?",
+    "answer": "Aluminum.",
+    "evidence_hint": "In the Aluminum chart, the light blue line stays above the dark blue line from roughly 2010 to 2023."
+  },
+  {
+    "level": "L2",
+    "question": "Which material chart shows the Value line dipping below the Mass line around 2015-2016?",
+    "answer": "Iron and steel.",
+    "evidence_hint": "In the Iron and steel chart, the light blue line dips below the dark blue line near the 2015 mark."
+  },
+  {
+    "level": "L2",
+    "question": "Which material chart shows the Value line dipping below the Mass line around 2016 and 2020?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "In the Fertiliser chart, the light blue line dips below the dark blue line at two distinct points near 2016 and 2020."
+  },
+  {
+    "level": "L2",
+    "question": "What is the copyright license applied to the charts and page?",
+    "answer": "IEA. CC BY 4.0.",
+    "evidence_hint": "Text 'IEA. CC BY 4.0.' appears above the notes and in the bottom right margin."
+  },
+  {
+    "level": "L2",
+    "question": "Which organization's analysis is the primary source for the charts?",
+    "answer": "IEA analysis.",
+    "evidence_hint": "Source line begins: 'Source: IEA analysis based on...'"
+  },
+  {
+    "level": "L2",
+    "question": "Name three specific sources cited in the IEA analysis for Figure 1.17.",
+    "answer": "EV Volumes (2024), CEPII (2024), and Oxford Economics Limited (2024b).",
+    "evidence_hint": "Source line lists multiple sources including these three."
+  },
+  {
+    "level": "L2",
+    "question": "How does the increase in mass terms for food, pharma, and textiles compare to the three selected materials?",
+    "answer": "The increase is similar.",
+    "evidence_hint": "Text states: '...an increase similar to that of the three selected materials and all of their precursors.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the precursors mentioned in the text related to?",
+    "answer": "The three selected materials.",
+    "evidence_hint": "Text states: '...the three selected materials and all of their precursors.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three clean technologies whose combined exports are compared to food and textiles in 2023?",
+    "answer": "Electric cars, solar PV and heat pumps.",
+    "evidence_hint": "Text states: '...the combined exports of the three technologies mentioned above, electric cars, solar PV and heat pumps...'"
+  },
+  {
+    "level": "L2",
+    "question": "In the Heat pumps chart, do Value and Mass track closely together, or diverge significantly by 2023?",
+    "answer": "They track closely together.",
+    "evidence_hint": "The light and dark blue lines in the Heat pumps chart remain very close to each other throughout the timeline."
+  },
+  {
+    "level": "L2",
+    "question": "In the Electric cars chart, does the index start at 100 in 2010?",
+    "answer": "No, it starts near 0 in 2010 and is scaled to 100 in 2015.",
+    "evidence_hint": "The chart lines for Electric cars start near 0 on the y-axis in 2010, and the notes confirm it is scaled in 2015 = 100."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis label for the bottom row of charts?",
+    "answer": "Index (2010 = 100).",
+    "evidence_hint": "The y-axis label on the left side of the bottom row reads 'Index (2010 = 100)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis label for the top row of charts?",
+    "answer": "Index (2010 = 100).",
+    "evidence_hint": "The y-axis label on the left side of the top row reads 'Index (2010 = 100)'."
+  },
+  {
+    "level": "L2",
+    "question": "Are the x-axis tick marks labeled in 1-year or 5-year major increments?",
+    "answer": "5-year major increments.",
+    "evidence_hint": "The x-axis labels are 2010, 2015, and 2020."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart shows the most exponential growth curve for both Value and Mass/Units?",
+    "answer": "Electric cars*.",
+    "evidence_hint": "The Electric cars chart shows a sharp, exponential upward curve for both lines starting around 2015."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text state that clean energy technology exports are increasing rapidly in value, mass, or both?",
+    "answer": "Both value and mass terms.",
+    "evidence_hint": "The section heading reads: 'Exports of clean energy technologies are increasing rapidly in value and mass terms.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which chart shows the Value line ending lower in 2023 than its peak around 2022?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "The Fertiliser chart shows a sharp spike in Value around 2022 followed by a steep drop in 2023."
+  },
+  {
+    "level": "L2",
+    "question": "Does the Aluminum chart show the Value line ending lower in 2023 than its peak around 2022?",
+    "answer": "Yes.",
+    "evidence_hint": "The light blue line in the Aluminum chart peaks around 2022 and drops slightly by 2023."
+  },
+  {
+    "level": "L2",
+    "question": "Does the Iron and steel chart show the Value line ending lower in 2023 than its peak around 2022?",
+    "answer": "Yes.",
+    "evidence_hint": "The light blue line in the Iron and steel chart peaks around 2022 and drops by 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the y-axis scales of the clean technologies to the materials. What is the difference in magnitude for the highest growth charts?",
+    "answer": "The highest growth clean technologies have a scale 10 times larger (2 000) than the materials (200).",
+    "evidence_hint": "Solar PV and Electric cars have a max y-axis of 2 000, while all materials have a max y-axis of 200. 2000 / 200 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the charts, did the export value of Solar PV modules grow more or less than 10-fold between 2010 and 2023?",
+    "answer": "More than 10-fold.",
+    "evidence_hint": "The base index is 100 in 2010. A 10-fold increase would be an index of 1000. The Value line for Solar PV ends well above 1000 in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the charts, did the export value of Electric cars grow more or less than 10-fold between 2015 and 2023?",
+    "answer": "More than 10-fold.",
+    "evidence_hint": "The index is 100 in 2015. The Value line for Electric cars ends near 1500 in 2023, which is a 15-fold increase."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three materials shows the highest peak in export Value index over the period?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "The Value line for Fertiliser spikes very close to the 200 mark around 2022, higher than the peaks for Aluminum or Iron and steel."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three materials shows the lowest overall growth in export Mass index over the period?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "The Mass line for Fertiliser remains almost completely flat near the 100 mark from 2010 to 2023, showing less growth than Aluminum or Iron and steel."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three clean technologies from highest to lowest based on their maximum y-axis scale.",
+    "answer": "Solar PV modules and Electric cars (tied at 2 000), followed by Heat pumps (200).",
+    "evidence_hint": "Observing the top y-axis values: Solar PV (2000), Electric cars (2000), Heat pumps (200)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three materials from highest to lowest based on their peak Value index around 2022.",
+    "answer": "Fertiliser, Aluminum, Iron and steel.",
+    "evidence_hint": "Around 2022, Fertiliser peaks near 200, Aluminum peaks around 175, and Iron and steel peaks around 130-140."
+  },
+  {
+    "level": "L3",
+    "question": "In 2023, the combined export mass of electric cars, solar PV, and heat pumps was around 60% of textiles and clothing. If textiles and clothing export mass was 100 units, what was the combined mass of the three clean technologies?",
+    "answer": "60 units.",
+    "evidence_hint": "Calculation: 60% of 100 is 60. Based on the text stating 'around 60% of that of textile and clothing'."
+  },
+  {
+    "level": "L3",
+    "question": "In 2023, the combined export mass of the three clean technologies was just above 5% of food. If the clean tech mass was 5 units, what is the approximate minimum mass of food exports?",
+    "answer": "Just under 100 units.",
+    "evidence_hint": "Calculation: If 5 units is slightly more than 5% of food, then 100% of food is slightly less than 100 units (5 / 0.05 = 100)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if food trade increased by 30% in mass terms, what is the expected approximate increase for the three selected materials?",
+    "answer": "Approximately 30%.",
+    "evidence_hint": "The text states the 25% to 50% increase for food/pharma/textiles is 'an increase similar to that of the three selected materials'."
+  },
+  {
+    "level": "L3",
+    "question": "Why does the Electric cars chart not have a line starting at 100 in 2010 like the other charts?",
+    "answer": "Because its index is scaled to 100 in the year 2015, not 2010.",
+    "evidence_hint": "Notes state: 'For electric cars, the index is... scaled in 2015 = 100.'"
+  },
+  {
+    "level": "L3",
+    "question": "In the Solar PV modules chart, the Mass line is significantly higher than the Value line in 2023. What does this imply about the price per unit of mass over time?",
+    "answer": "It implies the price per unit of mass has decreased.",
+    "evidence_hint": "If mass grows much faster than value, the value (price) per unit of mass must be falling."
+  },
+  {
+    "level": "L3",
+    "question": "In the Aluminum chart, the Value line is significantly higher than the Mass line in 2022. What does this imply about the price of Aluminum at that time?",
+    "answer": "It implies the price of Aluminum increased significantly.",
+    "evidence_hint": "If value grows much faster than mass, the value (price) per unit of mass must be rising."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Value and Mass lines for Heat pumps. What does their close proximity throughout the period suggest about the price per unit of mass?",
+    "answer": "It suggests the price per unit of mass remained relatively stable.",
+    "evidence_hint": "Because value and mass grew at almost the exact same rate, the ratio of value to mass (price) did not change significantly."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart exhibits a sudden, sharp spike in Value around 2021-2022 while Mass remains relatively flat, indicating a massive price shock?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "The Fertiliser chart shows the light blue line shooting up near 200 while the dark blue line stays near 100."
+  },
+  {
+    "level": "L3",
+    "question": "How many charts show the Value index exceeding 150 at any point?",
+    "answer": "Five charts.",
+    "evidence_hint": "Solar PV, Electric cars, Heat pumps, Aluminum, and Fertiliser all clearly exceed 150. Iron and steel peaks below 150."
+  },
+  {
+    "level": "L3",
+    "question": "How many charts show the Mass index exceeding 1000 at any point?",
+    "answer": "Two charts.",
+    "evidence_hint": "Only Solar PV modules and Electric cars have y-axes that go up to 2000, and both have Mass/Units lines that cross 1000."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Iron and steel chart show a higher growth in Value or Mass between 2010 and 2020?",
+    "answer": "Mass.",
+    "evidence_hint": "In 2020, the dark blue line (Mass) is above the light blue line (Value) in the Iron and steel chart."
+  },
+  {
+    "level": "L3",
+    "question": "According to the notes, if a solar PV module contains aluminum, is the value of that aluminum counted in the 'Solar PV modules' trade value or the 'Aluminum' trade value?",
+    "answer": "It is counted in the Solar PV modules trade value, as it reflects the final exported unit.",
+    "evidence_hint": "Notes state: 'The trade value of the selected technologies reflects only the final exported unit and does not separately account for the value of the materials and components embedded in them.'"
+  },
+  {
+    "level": "L3",
+    "question": "According to the notes, if aluminum is used to manufacture a non-clean energy product, is it included in the 'Aluminum' trade data shown?",
+    "answer": "Yes, because trade in materials refers to total trade.",
+    "evidence_hint": "Notes state: 'Trade in materials refers to total trade, not just the materials used for manufacturing clean energy technologies.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the base year scaling between Electric cars and Heat pumps?",
+    "answer": "Electric cars are scaled to 100 in 2015, while Heat pumps are scaled to 100 in 2010.",
+    "evidence_hint": "Notes specify Electric cars = 2015 base. The y-axis for Heat pumps specifies 2010 = 100."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the index for Solar PV Mass reached exactly 2000 in 2023, what is the percentage increase from its 2010 baseline?",
+    "answer": "1900%.",
+    "evidence_hint": "Baseline is 100. Increase from 100 to 2000 is 1900. 1900 / 100 = 1900%."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the index for Electric cars Value reached exactly 1500 in 2023, what is the percentage increase from its 2015 baseline?",
+    "answer": "1400%.",
+    "evidence_hint": "Baseline is 100 in 2015. Increase from 100 to 1500 is 1400. 1400 / 100 = 1400%."
+  },
+  {
+    "level": "L3",
+    "question": "Which sector experienced faster export growth from 2010 to 2023: pharmaceuticals or solar PV modules?",
+    "answer": "Solar PV modules.",
+    "evidence_hint": "Text states clean technologies increased 'more quickly than those of other more established sectors... like food, pharmaceuticals...'"
+  },
+  {
+    "level": "L3",
+    "question": "Which sector experienced faster export growth from 2010 to 2023: food or electric cars?",
+    "answer": "Electric cars.",
+    "evidence_hint": "Text states clean technologies increased 'more quickly than those of other more established sectors... like food...'"
+  },
+  {
+    "level": "L3",
+    "question": "Which sector experienced faster export growth from 2010 to 2023: textiles and clothing or heat pumps?",
+    "answer": "Heat pumps.",
+    "evidence_hint": "Text states clean technologies increased 'more quickly than those of other more established sectors... like... textiles and clothing...'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the absolute volume of trade in clean technologies currently larger or smaller than that of food?",
+    "answer": "Smaller.",
+    "evidence_hint": "Text states the volume remains small, and combined exports were 'just above 5% of that of food in 2023'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the absolute volume of trade in clean technologies currently larger or smaller than that of textiles and clothing?",
+    "answer": "Smaller.",
+    "evidence_hint": "Text states combined exports were 'around 60% of that of textile and clothing'."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the six charts shows the most stable Mass index (closest to a horizontal line at 100) throughout the 2010-2023 period?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "The dark blue line in the Fertiliser chart barely deviates from the 100 mark across the entire x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In the Fertiliser chart, the Value line drops sharply after 2022. Does the Mass line show a corresponding sharp drop?",
+    "answer": "No, the Mass line remains relatively flat.",
+    "evidence_hint": "Observing the Fertiliser chart, the dark blue line does not dip significantly when the light blue line crashes in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "In the Aluminum chart, the Value line drops after 2022. Does the Mass line show a corresponding sharp drop?",
+    "answer": "No, the Mass line remains relatively stable.",
+    "evidence_hint": "Observing the Aluminum chart, the dark blue line stays steady while the light blue line drops slightly in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "In the Iron and steel chart, the Value line drops after 2022. Does the Mass line show a corresponding sharp drop?",
+    "answer": "No, the Mass line remains relatively stable.",
+    "evidence_hint": "Observing the Iron and steel chart, the dark blue line stays steady while the light blue line drops in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2010-2023 Mass index growth of Aluminum to Iron and steel. Which appears to have grown more?",
+    "answer": "Aluminum.",
+    "evidence_hint": "The dark blue line for Aluminum ends near 150, while the dark blue line for Iron and steel ends closer to 125-130."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2010-2023 Mass index growth of Iron and steel to Fertiliser. Which appears to have grown more?",
+    "answer": "Iron and steel.",
+    "evidence_hint": "The dark blue line for Iron and steel rises to around 125-130, while Fertiliser stays very close to 100."
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence in the Solar PV modules chart indicates that the cost of solar PV modules dropped significantly relative to their mass?",
+    "answer": "The Mass line rises much higher and faster than the Value line.",
+    "evidence_hint": "A higher mass index compared to value index means more mass is being exported for less relative value."
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence in the Electric cars chart indicates that the value per unit increased slightly or remained stable compared to the number of units?",
+    "answer": "The Value line tracks slightly above the Units (Mass) line.",
+    "evidence_hint": "Because the light blue line is higher than the dark blue line, the total value grew faster than the total number of units."
+  },
+  {
+    "level": "L3",
+    "question": "If the Electric cars index is based on units rather than mass, what does the dark blue line in the Electric cars chart represent?",
+    "answer": "The number of units exported (scaled to 2015=100).",
+    "evidence_hint": "The legend says dark blue is 'Mass', but the notes specify 'For electric cars, the index is based on units (not mass)'."
+  },
+  {
+    "level": "L3",
+    "question": "The text states trade for food, pharma, and textiles increased by 25% to 50% in mass terms. Does the Mass line for Aluminum in the chart appear to fall within or near this 25-50% increase range (index 125-150) by 2023?",
+    "answer": "Yes, it ends near the 150 index mark.",
+    "evidence_hint": "The dark blue line for Aluminum ends roughly halfway between 100 and 200, representing a ~50% increase."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Mass line for Iron and steel appear to fall within or near the 25-50% increase range (index 125-150) by 2023?",
+    "answer": "Yes, it ends around the 125-130 index mark.",
+    "evidence_hint": "The dark blue line for Iron and steel ends slightly above the 100 mark, consistent with a ~25-30% increase."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Mass line for Fertiliser appear to fall within or near the 25-50% increase range (index 125-150) by 2023?",
+    "answer": "No, it stays closer to 100-110, indicating less than a 25% increase.",
+    "evidence_hint": "The dark blue line for Fertiliser barely rises above 100, falling short of the 125 mark."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three clean technologies shows the least divergence between its Value and Mass/Units lines by 2023?",
+    "answer": "Heat pumps.",
+    "evidence_hint": "The lines for Heat pumps are nearly overlapping in 2023, unlike Solar PV and Electric cars which show significant gaps."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three clean technologies shows the greatest divergence between its Value and Mass/Units lines by 2023?",
+    "answer": "Solar PV modules.",
+    "evidence_hint": "The gap between the Mass line (~2000) and Value line (~1000) in the Solar PV chart is the largest absolute difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three materials shows the greatest divergence between its Value and Mass lines at its peak around 2022?",
+    "answer": "Fertiliser.",
+    "evidence_hint": "At its peak, Fertiliser's Value is near 200 while Mass is near 100, a gap of ~100 points, larger than Aluminum or Iron and steel."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three materials shows the least divergence between its Value and Mass lines at its peak around 2022?",
+    "answer": "Iron and steel.",
+    "evidence_hint": "At its peak, Iron and steel's Value is around 140 and Mass is around 125, a gap of only ~15 points, smaller than Aluminum or Fertiliser."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, if a country exports scrap iron, is it counted in the Iron and steel chart?",
+    "answer": "Yes, because scrap is listed as an included intermediate.",
+    "evidence_hint": "Notes state: 'Iron and steel include... intermediates (such as scrap...)'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, if a country exports alumina, is it counted in the Aluminum chart?",
+    "answer": "Yes, because alumina is listed as an included intermediate.",
+    "evidence_hint": "Notes state: 'Aluminium includes... intermediates (such as alumina...)'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, if a country exports pig iron, is it counted in the Iron and steel chart?",
+    "answer": "Yes, because pig iron is listed as an included intermediate.",
+    "evidence_hint": "Notes state: 'Iron and steel include... intermediates (such as... pig iron...)'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, if a country exports direct reduced iron, is it counted in the Iron and steel chart?",
+    "answer": "Yes, because direct reduced iron is listed as an included intermediate.",
+    "evidence_hint": "Notes state: 'Iron and steel include... intermediates (such as... direct reduced iron)'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the notes, if a country exports an electric car, is the mass of the car used to calculate the dark blue line in its chart?",
+    "answer": "No, the index is based on units, not mass.",
+    "evidence_hint": "Notes state: 'For electric cars, the index is based on units (not mass)...'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between the mass increase of the three established sectors and the three selected materials over 2010-2023?",
+    "answer": "They experienced a similar increase of between 25% to 50%.",
+    "evidence_hint": "Text states trade for the established sectors increased by 25% to 50%, which is 'an increase similar to that of the three selected materials'."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the number of the Remark at the top of the page?",
+    "answer": "Remark 2.2.",
+    "evidence_hint": "Found at the very top of the page: 'Remark 2.2.'"
+  },
+  {
+    "level": "L1",
+    "question": "What representation is dual to the one conventionally used in the literature?",
+    "answer": "V_{q_1}^*.",
+    "evidence_hint": "Remark 2.2 states: 'We have used the version of the vector representation V_{q_1}^* that is dual to the representation conventionally used in the literature'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the operator R(x|v) act on?",
+    "answer": "A wavefunction that corresponds to a diagram sitting above the crossing in the picture.",
+    "evidence_hint": "Remark 2.2 states: 'this means that the operator R(x|v) acts on a wavefunction that corresponds to a diagram sitting above the crossing in the picture.'"
+  },
+  {
+    "level": "L1",
+    "question": "What theorem is used to find the R-matrix acting on (V_{q_1}^*)^{\\otimes N} \\otimes \\mathcal{F}_{q_2,q_3}^{(1,0)}(v)?",
+    "answer": "Theorem 2.1.",
+    "evidence_hint": "Text below Remark 2.2: 'Using Theorem 2.1 it is easy to find the R-matrix acting on (V_{q_1}^*)^{\\otimes N} \\otimes \\mathcal{F}_{q_2,q_3}^{(1,0)}(v)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the result of the composition of N R-matrices along the horizontal line?",
+    "answer": "A difference operator in x_i, i=1,\\dots,N which is also a vertex operator acting on \\mathcal{F}_{q_2,q_3}^{(1,0)}(v).",
+    "evidence_hint": "Text below Remark 2.2: 'The result is a difference operator in x_i i=1,\\dots,N which is also a vertex operator acting on \\mathcal{F}_{q_2,q_3}^{(1,0)}(v).'"
+  },
+  {
+    "level": "L1",
+    "question": "What matrix element is defined in Definition 2.3?",
+    "answer": "\\mathcal{O}(\\vec{x}|v).",
+    "evidence_hint": "Definition 2.3 starts with: 'Let \\mathcal{O}(\\vec{x}|v) : (V_{q_1}^*)^{\\otimes N} \\to (V_{q_1}^*)^{\\otimes N} be matrix element...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for the definition of the transfer matrix?",
+    "answer": "(2.3).",
+    "evidence_hint": "Equation (2.3) defines \\mathcal{O}_N(\\vec{x}|v), which is called the transfer matrix in the text below it."
+  },
+  {
+    "level": "L1",
+    "question": "What are the Trigonometric Ruijsenaars-Schneider Hamiltonians also known as, according to the footnote?",
+    "answer": "Macdonald difference operators.",
+    "evidence_hint": "Footnote 1 states: 'These are also known as Macdonald difference operators.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for the Trigonometric Ruijsenaars-Schneider Hamiltonians?",
+    "answer": "(2.4).",
+    "evidence_hint": "Definition 2.4 introduces the Trigonometric Ruijsenaars-Schneider Hamiltonians in equation (2.4)."
+  },
+  {
+    "level": "L1",
+    "question": "What polynomials give the common polynomial eigenfunctions of the Trigonometric RS Hamiltonians?",
+    "answer": "Macdonald symmetric polynomials P_\\lambda(\\vec{x}).",
+    "evidence_hint": "Text below eq (2.4): 'their common polynomial eigenfunctions are given by Macdonald symmetric polynomials P_\\lambda(\\vec{x})'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for the common polynomial eigenfunctions?",
+    "answer": "(2.5).",
+    "evidence_hint": "Equation (2.5) shows the eigenvalue equation for the Hamiltonians and the polynomials."
+  },
+  {
+    "level": "L1",
+    "question": "What does \\lambda represent in the context of Macdonald symmetric polynomials?",
+    "answer": "A partition (Young diagram).",
+    "evidence_hint": "Text below eq (2.5): 'and \\lambda = (\\lambda_1, \\lambda_2, \\dots, \\lambda_N) is a partition (Young diagram).'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the generating function of tRS Hamiltonians?",
+    "answer": "\\mathcal{O}_N(\\vec{x}|v).",
+    "evidence_hint": "Text above Theorem 2.5: 'We notice that \\mathcal{O}_N(\\vec{x}|v) is the generating function of tRS Hamiltonians:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the number of the Theorem that expresses the generating function in terms of tRS Hamiltonians?",
+    "answer": "Theorem 2.5.",
+    "evidence_hint": "Theorem 2.5 provides the equation linking the generating function to the tRS Hamiltonians."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for Theorem 2.5?",
+    "answer": "(2.6).",
+    "evidence_hint": "Equation (2.6) is the main equation of Theorem 2.5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for the definition of F_{q_1,q_2}(\\vec{x})?",
+    "answer": "(2.7).",
+    "evidence_hint": "Equation (2.7) defines F_{q_1,q_2}(\\vec{x}) following the word 'where'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the number of the Remark that states the overall shift commutes with all H_k^{tRS,(N)}?",
+    "answer": "Remark 2.6.",
+    "evidence_hint": "Remark 2.6 states: 'The overall shift q_1^{-\\frac{1}{2} \\sum_{i=1}^N x_i \\partial_{x_i}} commutes with all H_k^{tRS,(N)}(\\vec{x}, q_1, q_2).'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first step in the proof at the bottom of the page?",
+    "answer": "Let us first evaluate \\mathcal{O}_N(\\vec{x}|v). Expanding the product we get",
+    "evidence_hint": "The Proof section begins with: 'Proof. Let us first evaluate \\mathcal{O}_N(\\vec{x}|v). Expanding the product we get'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for the expanded product in the proof?",
+    "answer": "(2.8).",
+    "evidence_hint": "Equation (2.8) shows the expanded product in the proof."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "4.",
+    "evidence_hint": "The number '4' is centered at the bottom of the page."
+  },
+  {
+    "level": "L2",
+    "question": "In Definition 2.3, what space does the R-matrix act on to define \\mathcal{O}(\\vec{x}|v)?",
+    "answer": "(V_{q_1}^*)^{\\otimes N} \\otimes \\mathcal{F}_{q_2,q_3}^{(1,0)}(v).",
+    "evidence_hint": "Definition 2.3 states it is the matrix element of the R-matrix acting on (V_{q_1}^*)^{\\otimes N} \\otimes \\mathcal{F}_{q_2,q_3}^{(1,0)}(v)."
+  },
+  {
+    "level": "L2",
+    "question": "What are the states between which the matrix element is taken in Definition 2.3?",
+    "answer": "The vacuum states in the Fock representation: \\langle \\varnothing, v | and | \\varnothing, v \\rangle.",
+    "evidence_hint": "Definition 2.3 mentions 'between the vacuum states in the Fock representation' and eq (2.3) shows \\langle \\varnothing, v | and | \\varnothing, v \\rangle."
+  },
+  {
+    "level": "L2",
+    "question": "In equation (2.3), what is the product index i running from and to?",
+    "answer": "From i=1 to N.",
+    "evidence_hint": "Equation (2.3) contains the product symbol \\prod_{i=1}^N."
+  },
+  {
+    "level": "L2",
+    "question": "What does the variable x_i represent in the context of the transfer matrix?",
+    "answer": "The variable on which the functions in the i-th V_{q_1}^* tensor factor depend.",
+    "evidence_hint": "Text below eq (2.3): 'where x_i is understood as the variable on which the functions in the i-th V_{q_1}^* tensor factor depend.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Definition 2.4, what is the range of k for the Hamiltonians H_k^{tRS,(N)}?",
+    "answer": "k = 0, \\dots, N.",
+    "evidence_hint": "Equation (2.4) ends with 'k = 0, \\dots, N.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the exponent of q_2 in the leading coefficient of equation (2.4)?",
+    "answer": "- \\frac{k(k-1)}{2}.",
+    "evidence_hint": "Equation (2.4) starts with q_2^{-\\frac{k(k-1)}{2}}."
+  },
+  {
+    "level": "L2",
+    "question": "In equation (2.5), what are the arguments of the elementary symmetric functions e_k?",
+    "answer": "\\vec{u}.",
+    "evidence_hint": "Equation (2.5) contains e_k(\\vec{u})."
+  },
+  {
+    "level": "L2",
+    "question": "How is u_i defined in the text below equation (2.5)?",
+    "answer": "u_i = q_1^{\\lambda_i} q_2^{i-N} for i=1,\\dots,N.",
+    "evidence_hint": "Text below eq (2.5): 'where u_i = q_1^{\\lambda_i} q_2^{i-N} for i=1,\\dots,N'"
+  },
+  {
+    "level": "L2",
+    "question": "Are the eigenfunctions for generic parameters u_i polynomial or non-polynomial?",
+    "answer": "Non-polynomial.",
+    "evidence_hint": "Text below eq (2.5): 'In what follows we will mostly be interested in the eigenfunctions for generic parameters u_i; these are non-polynomial.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Theorem 2.5, what operator is conjugated by F_{q_1,q_2}(\\vec{x})?",
+    "answer": "\\mathcal{O}_N(\\vec{x}|v).",
+    "evidence_hint": "Equation (2.6) shows (F_{q_1,q_2}(\\vec{x}))^{-1} \\mathcal{O}_N(\\vec{x}|v) F_{q_1,q_2}(\\vec{x})."
+  },
+  {
+    "level": "L2",
+    "question": "What is the summation index and its range in equation (2.6)?",
+    "answer": "k=0 to N.",
+    "evidence_hint": "Equation (2.6) contains the sum \\sum_{k=0}^N."
+  },
+  {
+    "level": "L2",
+    "question": "In equation (2.7), what is the product condition for the indices k and l?",
+    "answer": "k < l.",
+    "evidence_hint": "Equation (2.7) contains the product symbol \\prod_{k<l}^N."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exponent of the overall shift mentioned in Remark 2.6?",
+    "answer": "-\\frac{1}{2} \\sum_{i=1}^N x_i \\partial_{x_i}.",
+    "evidence_hint": "Remark 2.6 mentions 'The overall shift q_1^{-\\frac{1}{2} \\sum_{i=1}^N x_i \\partial_{x_i}}'."
+  },
+  {
+    "level": "L2",
+    "question": "In the proof, what expression is substituted for R_{q_2,q_3}^{q_1}(x_i|v) in the first line of equation (2.8)?",
+    "answer": "V_{q_2,q_3}^+(x_i) q_1^{x_i \\partial_{x_i}} - (v/q_1)^{-1} V_{q_2,q_3}^-(x_i) q_1^{-\\frac{1}{2} x_i \\partial_{x_i}}.",
+    "evidence_hint": "The first line of eq (2.8) shows this substitution inside the product over i=1 to N."
+  },
+  {
+    "level": "L2",
+    "question": "In the final expression of equation (2.8), what is the condition on the indices i_1, \\dots, i_k?",
+    "answer": "0 \\le i_1 < \\dots < i_k \\le N.",
+    "evidence_hint": "The sum in eq (2.8) has the condition 0 \\le i_1 < \\dots < i_k \\le N."
+  },
+  {
+    "level": "L2",
+    "question": "What visual elements are present in the diagram of equation (2.3)?",
+    "answer": "Blue dashed vertical lines with downward arrows, and a solid black horizontal line with rightward arrows.",
+    "evidence_hint": "The diagram in eq (2.3) visually depicts these exact elements."
+  },
+  {
+    "level": "L2",
+    "question": "How many vertical dashed lines are explicitly shown in the diagram of equation (2.3)?",
+    "answer": "Four.",
+    "evidence_hint": "Counting the blue dashed vertical lines in the diagram of eq (2.3) yields four."
+  },
+  {
+    "level": "L2",
+    "question": "What labels are at the ends of the horizontal line in the diagram of equation (2.3)?",
+    "answer": "\\langle \\varnothing, v | on the left and | \\varnothing, v \\rangle on the right.",
+    "evidence_hint": "The diagram in eq (2.3) has these labels at the far left and far right of the horizontal line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the superscript on the H_k operator in equation (2.4)?",
+    "answer": "tRS,(N).",
+    "evidence_hint": "Equation (2.4) defines H_k^{tRS,(N)}."
+  },
+  {
+    "level": "L2",
+    "question": "What is the subscript of the P polynomial in equation (2.5)?",
+    "answer": "\\lambda.",
+    "evidence_hint": "Equation (2.5) uses P_\\lambda^{(q_1,q_2)}."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base of the logarithm in the exponent of equation (2.7)?",
+    "answer": "There is no base specified, it's written as \\frac{\\ln q_2}{\\ln q_1}.",
+    "evidence_hint": "The exponent in eq (2.7) is exactly \\frac{\\ln q_2}{\\ln q_1}."
+  },
+  {
+    "level": "L2",
+    "question": "What is the argument of the infinite q-Pochhammer symbol in the numerator of equation (2.7)?",
+    "answer": "x_l/x_k ; q_1.",
+    "evidence_hint": "The numerator in eq (2.7) is (x_l/x_k ; q_1)_\\infty."
+  },
+  {
+    "level": "L2",
+    "question": "What is the argument of the infinite q-Pochhammer symbol in the denominator of equation (2.7)?",
+    "answer": "q_2^{-1} x_l/x_k ; q_1.",
+    "evidence_hint": "The denominator in eq (2.7) is (q_2^{-1} x_l/x_k ; q_1)_\\infty."
+  },
+  {
+    "level": "L2",
+    "question": "In equation (2.8), what is the power of (-v/q_1)?",
+    "answer": "k-N.",
+    "evidence_hint": "The sum in eq (2.8) contains the term (-v/q_1)^{k-N}."
+  },
+  {
+    "level": "L2",
+    "question": "What is the subscript of the vacuum state bra in equation (2.3)?",
+    "answer": "There is no subscript, it is \\langle \\varnothing, v |.",
+    "evidence_hint": "Equation (2.3) shows \\langle \\varnothing, v | without any subscript."
+  },
+  {
+    "level": "L2",
+    "question": "What is the superscript of the \\mathcal{F} symbol in Definition 2.3?",
+    "answer": "(1,0).",
+    "evidence_hint": "Definition 2.3 uses \\mathcal{F}_{q_2,q_3}^{(1,0)}(v)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the subscript of the \\mathcal{F} symbol in Definition 2.3?",
+    "answer": "q_2,q_3.",
+    "evidence_hint": "Definition 2.3 uses \\mathcal{F}_{q_2,q_3}^{(1,0)}(v)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol used for the transfer matrix?",
+    "answer": "\\mathcal{O}(\\vec{x}|v).",
+    "evidence_hint": "Definition 2.3 and the text below eq (2.3) refer to \\mathcal{O}(\\vec{x}|v) as the transfer matrix."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol used for the R-matrix in equation (2.3)?",
+    "answer": "R_{q_2,q_3}^{q_1}.",
+    "evidence_hint": "Equation (2.3) contains R_{q_2,q_3}^{q_1}(x_i|v)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with the Trigonometric Ruijsenaars-Schneider Hamiltonians?",
+    "answer": "1.",
+    "evidence_hint": "Definition 2.4 has a superscript '1' next to 'Hamiltonians', linking to footnote 1."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the exponents of q_1 in the two terms inside the parentheses in the first line of equation (2.8).",
+    "answer": "x_i \\partial_{x_i} - (-\\frac{1}{2} x_i \\partial_{x_i}) = \\frac{3}{2} x_i \\partial_{x_i}.",
+    "evidence_hint": "The first term has exponent x_i \\partial_{x_i} and the second has -\\frac{1}{2} x_i \\partial_{x_i}. Subtracting them gives \\frac{3}{2} x_i \\partial_{x_i}."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of distinct product symbols (\\prod) used in equation (2.4).",
+    "answer": "Two.",
+    "evidence_hint": "Equation (2.4) has \\prod_{i \\in I, j \\notin I} and \\prod_{i \\in I}."
+  },
+  {
+    "level": "L3",
+    "question": "In equation (2.4), what is the cardinality of the set I in the summation?",
+    "answer": "k.",
+    "evidence_hint": "The summation condition is I \\subset \\{1, \\dots, N\\} and |I| = k, meaning the cardinality is k."
+  },
+  {
+    "level": "L3",
+    "question": "In equation (2.4), what is the cardinality of the set of indices j in the first product?",
+    "answer": "N-k.",
+    "evidence_hint": "The product is over j \\notin I. Since I has k elements out of N, there are N-k elements not in I."
+  },
+  {
+    "level": "L3",
+    "question": "In equation (2.4), what is the cardinality of the set of indices i in the second product?",
+    "answer": "k.",
+    "evidence_hint": "The product is over i \\in I, and the summation condition specifies |I| = k."
+  },
+  {
+    "level": "L3",
+    "question": "Count the total number of summation symbols (\\sum) explicitly written in equation (2.8).",
+    "answer": "Three.",
+    "evidence_hint": "Equation (2.8) has one main sum \\sum_{k=0}^N and two sums in the final exponent: \\sum_{j=1}^k and \\sum_{i=1}^N."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the power of (-v/q_1) in equation (2.6) if k=N.",
+    "answer": "N-N = 0.",
+    "evidence_hint": "The term is (-v/q_1)^{k-N}. Substituting k=N gives exponent 0."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the structural anomaly (likely typo) in the indices of the V operators following V_{q_2,q_3}^+(x_{i_1}) in equation (2.8).",
+    "answer": "The index goes from x_{i_1} back to x_{i_1-1} instead of advancing to x_{i_1+1}.",
+    "evidence_hint": "Equation (2.8) shows V_{q_2,q_3}^+(x_{i_1}) V_{q_2,q_3}^-(x_{i_1-1}) \\dots which structurally goes backward in index."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of intersections between the horizontal line and the vertical dashed lines in the diagram of equation (2.3).",
+    "answer": "Four.",
+    "evidence_hint": "The diagram visually shows the solid horizontal line crossing four dashed vertical lines."
+  },
+  {
+    "level": "L3",
+    "question": "If N=5 and k=2, how many V^+ operators are in each term of the expanded sum in equation (2.8)?",
+    "answer": "2.",
+    "evidence_hint": "The sum is over indices i_1, \\dots, i_k, which correspond to the V^+ operators. Since k=2, there are 2 such operators."
+  },
+  {
+    "level": "L3",
+    "question": "If N=5 and k=2, how many V^- operators are in each term of the expanded sum in equation (2.8)?",
+    "answer": "3.",
+    "evidence_hint": "There are N total operators in each term. With k=2 being V^+, the remaining N-k = 5-2 = 3 must be V^-."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of logarithms in the exponent of the bracketed term in equation (2.7)?",
+    "answer": "\\frac{\\ln q_2}{\\ln q_1}.",
+    "evidence_hint": "The exponent is explicitly written as the ratio \\frac{\\ln q_2}{\\ln q_1}."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the numerator and denominator of the fraction inside the first product of equation (2.4). What is the difference?",
+    "answer": "The numerator has a factor of q_2^{-1} on x_i which the denominator lacks.",
+    "evidence_hint": "Numerator is q_2^{-1} x_i - x_j, denominator is x_i - x_j."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the leading coefficient q_2^{-\\frac{k(k-1)}{2}} in equation (2.4) for k=3.",
+    "answer": "q_2^{-3}.",
+    "evidence_hint": "Substitute k=3: -3(3-1)/2 = -3(2)/2 = -3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the leading coefficient q_2^{-\\frac{k(k-1)}{2}} in equation (2.4) for k=4.",
+    "answer": "q_2^{-6}.",
+    "evidence_hint": "Substitute k=4: -4(4-1)/2 = -4(3)/2 = -6."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the exponent of q_1 in the overall shift of Remark 2.6 to the exponent of q_1 in the second product of equation (2.4).",
+    "answer": "The overall shift is a sum over all N variables multiplied by -1/2, while the product applies the operator without the -1/2 factor and only for i \\in I.",
+    "evidence_hint": "Remark 2.6 has -\\frac{1}{2} \\sum_{i=1}^N x_i \\partial_{x_i}. Eq (2.4) has q_1^{x_i \\partial_{x_i}} for i \\in I."
+  },
+  {
+    "level": "L3",
+    "question": "How many arguments does the Hamiltonian H_k^{tRS,(N)} take in equation (2.5)?",
+    "answer": "Three (\\vec{x}, q_1, q_2).",
+    "evidence_hint": "Equation (2.5) writes H_k^{tRS,(N)}(\\vec{x}, q_1, q_2)."
+  },
+  {
+    "level": "L3",
+    "question": "How many arguments does the polynomial P_\\lambda^{(q_1,q_2)} take in equation (2.5)?",
+    "answer": "One (\\vec{x}).",
+    "evidence_hint": "Equation (2.5) writes P_\\lambda^{(q_1,q_2)}(\\vec{x})."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the power of q_2 in the definition of u_i if i=N.",
+    "answer": "q_2^0 = 1.",
+    "evidence_hint": "u_i = q_1^{\\lambda_i} q_2^{i-N}. If i=N, the exponent of q_2 is N-N=0."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the power of q_2 in the definition of u_i if i=1 and N=3.",
+    "answer": "q_2^{-2}.",
+    "evidence_hint": "u_i = q_1^{\\lambda_i} q_2^{i-N}. If i=1 and N=3, the exponent is 1-3 = -2."
+  },
+  {
+    "level": "L3",
+    "question": "Count the total number of V operators (both + and -) in the product acting on the vacuum state in the expanded sum of equation (2.8).",
+    "answer": "N.",
+    "evidence_hint": "The expanded sum shows a sequence of V operators from index x_1 to x_N, totaling N operators."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the first term in the exponent of q_1 at the end of equation (2.8) to the indices of the V^+ operators.",
+    "answer": "The sum is exactly over the indices i_j of the V^+ operators.",
+    "evidence_hint": "The exponent has \\sum_{j=1}^k x_{i_j} \\partial_{x_{i_j}}, and the V^+ operators are exactly at indices i_1, \\dots, i_k."
+  },
+  {
+    "level": "L3",
+    "question": "In the diagram of equation (2.3), how many arrows are explicitly drawn on the vertical dashed lines?",
+    "answer": "Four.",
+    "evidence_hint": "Each of the four vertical dashed lines has exactly one downward arrow."
+  },
+  {
+    "level": "L3",
+    "question": "In the diagram of equation (2.3), how many arrows are explicitly drawn on the horizontal solid line?",
+    "answer": "Five.",
+    "evidence_hint": "The horizontal line has arrows between each intersection and at the ends, totaling five rightward arrows."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the visual styling of the vertical and horizontal lines in the diagram of equation (2.3).",
+    "answer": "Vertical lines are blue and dashed; the horizontal line is black and solid.",
+    "evidence_hint": "Visual inspection of the diagram in eq (2.3)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the inverse of the operator F_{q_1,q_2}(\\vec{x}) as it appears in equation (2.6)?",
+    "answer": "(F_{q_1,q_2}(\\vec{x}))^{-1}.",
+    "evidence_hint": "Equation (2.6) starts with (F_{q_1,q_2}(\\vec{x}))^{-1}."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the coefficient of the V^- operator in the first line of equation (2.8) if v=q_1.",
+    "answer": "-(1)^{-1} = -1.",
+    "evidence_hint": "The coefficient is -(v/q_1)^{-1}. If v=q_1, this is -(1)^{-1} = -1."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the power of (-v/q_1) in equation (2.8) if k=0.",
+    "answer": "-N.",
+    "evidence_hint": "The power is k-N. If k=0, it is -N."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the power of (-v/q_1) in equation (2.8) if k=N/2.",
+    "answer": "-N/2.",
+    "evidence_hint": "The power is k-N. If k=N/2, it is N/2 - N = -N/2."
+  },
+  {
+    "level": "L3",
+    "question": "If N=3, how many terms are in the product over k<l in equation (2.7)?",
+    "answer": "3 terms (pairs 1,2; 1,3; 2,3).",
+    "evidence_hint": "The product is over k<l up to N. For N=3, the pairs are (1,2), (1,3), (2,3)."
+  },
+  {
+    "level": "L3",
+    "question": "If N=4, how many terms are in the product over k<l in equation (2.7)?",
+    "answer": "6 terms.",
+    "evidence_hint": "For N=4, the pairs are (1,2), (1,3), (1,4), (2,3), (2,4), (3,4), which is 4 choose 2 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the arguments of the infinite q-Pochhammer symbols in the numerator and denominator of equation (2.7).",
+    "answer": "The denominator's argument is multiplied by q_2^{-1} compared to the numerator's argument.",
+    "evidence_hint": "Numerator is x_l/x_k, denominator is q_2^{-1} x_l/x_k."
+  },
+  {
+    "level": "L3",
+    "question": "In equation (2.6), what is the coefficient of H_k^{tRS,(N)} in the sum when k=N-1?",
+    "answer": "(-v/q_1)^{-1}.",
+    "evidence_hint": "The coefficient is (-v/q_1)^{k-N}. For k=N-1, it is (-v/q_1)^{-1}."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of operators acting on the vacuum state in the first line of equation (2.8) before expansion.",
+    "answer": "The product is from i=1 to N, and each term has two operators (V^+ and V^-), so there are 2N operators.",
+    "evidence_hint": "The product \\prod_{i=1}^N contains a binomial with V^+ and V^-, meaning 2N operators are present before expanding."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the subscripts of the V operators in equation (2.8) to the subscripts of the R-matrix in equation (2.3).",
+    "answer": "Both are q_2,q_3.",
+    "evidence_hint": "Eq (2.8) uses V_{q_2,q_3}^\\pm and eq (2.3) uses R_{q_2,q_3}^{q_1}."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the exponents of q_1 in the first line of equation (2.8) for a single term i.",
+    "answer": "x_i \\partial_{x_i} + (-\\frac{1}{2} x_i \\partial_{x_i}) = \\frac{1}{2} x_i \\partial_{x_i}.",
+    "evidence_hint": "The exponents are x_i \\partial_{x_i} and -\\frac{1}{2} x_i \\partial_{x_i}. Their sum is \\frac{1}{2} x_i \\partial_{x_i}."
+  },
+  {
+    "level": "L3",
+    "question": "If N=2, write out the condition on the indices i_1, \\dots, i_k in equation (2.8).",
+    "answer": "0 \\le i_1 < \\dots < i_k \\le 2.",
+    "evidence_hint": "The condition is 0 \\le i_1 < \\dots < i_k \\le N. Substituting N=2 gives 0 \\le i_1 < \\dots < i_k \\le 2."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the base of the exponent in the leading coefficient of equation (2.4) to the base of the exponent in the second product.",
+    "answer": "The leading coefficient uses base q_2, while the second product uses base q_1.",
+    "evidence_hint": "Leading coefficient is q_2^{-\\frac{k(k-1)}{2}}, second product has q_1^{x_i \\partial_{x_i}}."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the value of the exponent -\\frac{1}{2} \\sum_{i=1}^N x_i \\partial_{x_i} if N=1.",
+    "answer": "-\\frac{1}{2} x_1 \\partial_{x_1}.",
+    "evidence_hint": "Substituting N=1 into the sum yields a single term -\\frac{1}{2} x_1 \\partial_{x_1}."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the arguments of the V^+ and V^- operators in the first line of equation (2.8).",
+    "answer": "Both take the same argument x_i.",
+    "evidence_hint": "The first line shows V_{q_2,q_3}^+(x_i) and V_{q_2,q_3}^-(x_i)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of parameters in the generic parameter set u_i defined below equation (2.5).",
+    "answer": "N parameters (from i=1 to N).",
+    "evidence_hint": "The definition states 'for i=1,\\dots,N', meaning there are N parameters."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the superscript of the Fock representation \\mathcal{F} in Definition 2.3 to the superscript of the R-matrix in equation (2.3).",
+    "answer": "The Fock representation has superscript (1,0), while the R-matrix has superscript q_1.",
+    "evidence_hint": "Definition 2.3 uses \\mathcal{F}_{q_2,q_3}^{(1,0)} and eq (2.3) uses R_{q_2,q_3}^{q_1}."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of equations explicitly numbered on this page.",
+    "answer": "Six (2.3, 2.4, 2.5, 2.6, 2.7, 2.8).",
+    "evidence_hint": "Scanning the right margin reveals equation numbers (2.3) through (2.8)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the left-hand side of equation (2.6) to the left-hand side of equation (2.8).",
+    "answer": "Equation (2.6) has (F_{q_1,q_2}(\\vec{x}))^{-1} \\mathcal{O}_N(\\vec{x}|v) F_{q_1,q_2}(\\vec{x}), while equation (2.8) just has \\mathcal{O}_N(\\vec{x}|v).",
+    "evidence_hint": "Direct comparison of the left sides of eq (2.6) and eq (2.8)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of distinct variables in the vector \\vec{x} based on the product limits in equation (2.3).",
+    "answer": "N variables.",
+    "evidence_hint": "The product is from i=1 to N over variables x_i, implying \\vec{x} has N components."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the operator R(x|v) mentioned in Remark 2.2 to the operator R_{q_2,q_3}^{q_1}(x_i|v) in equation (2.3).",
+    "answer": "The latter has specific subscripts q_2,q_3 and superscript q_1, and uses the variable x_i instead of x.",
+    "evidence_hint": "Remark 2.2 uses generic R(x|v), while eq (2.3) uses the fully decorated R_{q_2,q_3}^{q_1}(x_i|v)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of times the symbol \\varnothing appears in equation (2.3).",
+    "answer": "Three times.",
+    "evidence_hint": "It appears in \\langle \\varnothing, v |, | \\varnothing, v \\rangle, and again in \\langle \\varnothing, v | in the middle expression."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the structure of the bra and ket vectors in equation (2.3).",
+    "answer": "The bra is \\langle \\varnothing, v | and the ket is | \\varnothing, v \\rangle; they are dual to each other.",
+    "evidence_hint": "Equation (2.3) shows the inner product between these dual states."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of times the variable v appears in the first line of equation (2.8).",
+    "answer": "Three times (in \\mathcal{O}_N(\\vec{x}|v), in (v/q_1)^{-1}, and in | \\varnothing, v \\rangle).",
+    "evidence_hint": "Scanning the first line of eq (2.8) reveals exactly three instances of 'v'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the index of the summation in equation (2.6) to the index of the summation in equation (2.8).",
+    "answer": "Both use the index k, but equation (2.8) also has a nested condition 0 \\le i_1 < \\dots < i_k \\le N.",
+    "evidence_hint": "Eq (2.6) has \\sum_{k=0}^N. Eq (2.8) has \\sum_{k=0}^N \\sum_{0 \\le i_1 < \\dots < i_k \\le N}."
+  }
+]

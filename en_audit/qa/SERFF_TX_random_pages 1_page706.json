@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What state is listed at the top of the document?",
+    "answer": "TX",
+    "evidence_hint": "STATE: TX"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exhibit and page number?",
+    "answer": "EXHIBIT 2 - Page 2 of 7",
+    "evidence_hint": "EXHIBIT 2 - Page 2 of 7"
+  },
+  {
+    "level": "L1",
+    "question": "What is the plan name?",
+    "answer": "UNL - STANDARDIZED MEDICARE SUPPLEMENT EXPERIENCE - PLAN A",
+    "evidence_hint": "UNL - STANDARDIZED MEDICARE SUPPLEMENT EXPERIENCE - PLAN A"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the first projected experience section?",
+    "answer": "Projected Experience Assuming Requested Increase Is Implemented Dec-1-2014",
+    "evidence_hint": "Projected Experience Assuming Requested Increase Is Implemented Dec-1-2014"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the second projected experience section?",
+    "answer": "Projected Experience Assuming No Increase Is Implemented Dec-1-2014",
+    "evidence_hint": "Projected Experience Assuming No Increase Is Implemented Dec-1-2014"
+  },
+  {
+    "level": "L1",
+    "question": "What does the single asterisk (*) footnote state?",
+    "answer": "* Premium trend reflects our average request, and includes attained age premium changes, if applicable.",
+    "evidence_hint": "* Premium trend reflects our average request, and includes attained age premium changes, if applicable."
+  },
+  {
+    "level": "L1",
+    "question": "What does the double asterisk (**) footnote state?",
+    "answer": "** Claim trend includes inflation of benefits, increased utilization, selection, and aging, as documented in Appendix A.",
+    "evidence_hint": "** Claim trend includes inflation of benefits, increased utilization, selection, and aging, as documented in Appendix A."
+  },
+  {
+    "level": "L1",
+    "question": "What does footnote (a) indicate?",
+    "answer": "(a) Without interest",
+    "evidence_hint": "(a) Without interest"
+  },
+  {
+    "level": "L1",
+    "question": "What does footnote (b) indicate?",
+    "answer": "(b) Accumulated and discounted to 12/31/2014 at 4.0% interest",
+    "evidence_hint": "(b) Accumulated and discounted to 12/31/2014 at 4.0% interest"
+  },
+  {
+    "level": "L1",
+    "question": "What is the interest rate mentioned in footnote (b)?",
+    "answer": "4.0%",
+    "evidence_hint": "4.0% interest"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date mentioned in footnote (b)?",
+    "answer": "12/31/2014",
+    "evidence_hint": "12/31/2014"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Earned Premium for the period 4-12/2014 in the first section?",
+    "answer": "$276,115",
+    "evidence_hint": "4-12/2014 ... $276,115"
+  },
+  {
+    "level": "L1",
+    "question": "What are the Incurred Claims for 2015 in the first section?",
+    "answer": "$605,901",
+    "evidence_hint": "2015 ... $605,901"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Actual Claim Ratio for 2016 in the first section?",
+    "answer": "198.3%",
+    "evidence_hint": "2016 ... 198.3%"
+  },
+  {
+    "level": "L1",
+    "question": "How many Life Years are recorded for 2017 in the first section?",
+    "answer": "30.7",
+    "evidence_hint": "2017 ... 30.7"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Premium Trend for 2015 in the second section?",
+    "answer": "3.3%",
+    "evidence_hint": "2015 ... 3.3%"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Claim Trend for 2018 in the second section?",
+    "answer": "6.0%",
+    "evidence_hint": "2018 ... 6.0%"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Persistency rate for 2019 in the second section?",
+    "answer": "80.0%",
+    "evidence_hint": "2019 ... 80.0%"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Earned Premium for 2020 in the second section?",
+    "answer": "$131,526",
+    "evidence_hint": "2020 ... $131,526"
+  },
+  {
+    "level": "L1",
+    "question": "What are the Incurred Claims for 2021 in the second section?",
+    "answer": "$225,308",
+    "evidence_hint": "2021 ... $225,308"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Premium Trend for 2015 between the requested increase and no increase sections.",
+    "answer": "It is 5.2% assuming a requested increase and 3.3% assuming no increase.",
+    "evidence_hint": "First section 2015 Premium Trend: 5.2%. Second section 2015 Premium Trend: 3.3%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Earned Premium for 2022 assuming requested increase versus no increase?",
+    "answer": "$96,356 assuming requested increase, and $94,581 assuming no increase.",
+    "evidence_hint": "First section 2022 Earned Premium: $96,356. Second section 2022 Earned Premium: $94,581."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Actual Claim Ratio for 2023 in the first section.",
+    "answer": "198.3%",
+    "evidence_hint": "First section 2023 Actual Claim Ratio: 198.3%."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Life Years for 2024 in the second section.",
+    "answer": "6.4",
+    "evidence_hint": "Second section 2024 Life Years: 6.4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sub-Tot (a) Earned Premium in the first section?",
+    "answer": "$2,198,775",
+    "evidence_hint": "First section Sub-Tot (a) Earned Premium: $2,198,775."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sub-Tot (b) Incurred Claims in the second section?",
+    "answer": "$3,596,302",
+    "evidence_hint": "Second section Sub-Tot (b) Incurred Claims: $3,596,302."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total (a) Actual Claim Ratio in the first section?",
+    "answer": "204.0%",
+    "evidence_hint": "First section Total (a) Actual Claim Ratio: 204.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total (b) Earned Premium in the second section?",
+    "answer": "$2,053,010",
+    "evidence_hint": "Second section Total (b) Earned Premium: $2,053,010."
+  },
+  {
+    "level": "L2",
+    "question": "Look up the Incurred Claims for 2025 in both sections.",
+    "answer": "The Incurred Claims for 2025 are $116,509 in both sections.",
+    "evidence_hint": "First section 2025 Incurred Claims: $116,509. Second section 2025 Incurred Claims: $116,509."
+  },
+  {
+    "level": "L2",
+    "question": "Look up the Earned Premium for 2026 in both sections.",
+    "answer": "$49,827 assuming requested increase, and $48,909 assuming no increase.",
+    "evidence_hint": "First section 2026 Earned Premium: $49,827. Second section 2026 Earned Premium: $48,909."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Actual Claim Ratio for 2027 in the first section?",
+    "answer": "198.3%",
+    "evidence_hint": "First section 2027 Actual Claim Ratio: 198.3%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Actual Claim Ratio for 2028 in the second section?",
+    "answer": "202.0%",
+    "evidence_hint": "Second section 2028 Actual Claim Ratio: 202.0%."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Life Years for 2029 in the first section.",
+    "answer": "2.1",
+    "evidence_hint": "First section 2029 Life Years: 2.1."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Life Years for 2030 in the second section.",
+    "answer": "1.7",
+    "evidence_hint": "Second section 2030 Life Years: 1.7."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Earned Premium for 2031 assuming requested increase?",
+    "answer": "$21,850",
+    "evidence_hint": "First section 2031 Earned Premium: $21,850."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Earned Premium for 2032 assuming no increase?",
+    "answer": "$18,187",
+    "evidence_hint": "Second section 2032 Earned Premium: $18,187."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Incurred Claims for 2033 assuming requested increase?",
+    "answer": "$31,155",
+    "evidence_hint": "First section 2033 Incurred Claims: $31,155."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Incurred Claims for 2033 assuming no increase?",
+    "answer": "$31,155",
+    "evidence_hint": "Second section 2033 Incurred Claims: $31,155."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Premium Trend for 4-12/2014 in the first section?",
+    "answer": "56.9%",
+    "evidence_hint": "First section 4-12/2014 Premium Trend: 56.9%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Premium Trend for 4-12/2014 in the second section?",
+    "answer": "56.9%",
+    "evidence_hint": "Second section 4-12/2014 Premium Trend: 56.9%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Claim Trend for 2015 in the first section?",
+    "answer": "6.0%",
+    "evidence_hint": "First section 2015 Claim Trend: 6.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Claim Trend for 2015 in the second section?",
+    "answer": "6.0%",
+    "evidence_hint": "Second section 2015 Claim Trend: 6.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Persistency for 2016 in the first section?",
+    "answer": "80.0%",
+    "evidence_hint": "First section 2016 Persistency: 80.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Persistency for 2016 in the second section?",
+    "answer": "80.0%",
+    "evidence_hint": "Second section 2016 Persistency: 80.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Total (a) Life Years in the first section?",
+    "answer": "928.6",
+    "evidence_hint": "First section Total (a) Life Years: 928.6."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Total (a) Life Years in the second section?",
+    "answer": "928.6",
+    "evidence_hint": "Second section Total (a) Life Years: 928.6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sub-Tot (a) Actual Claim Ratio in the first section?",
+    "answer": "199.6%",
+    "evidence_hint": "First section Sub-Tot (a) Actual Claim Ratio: 199.6%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sub-Tot (a) Actual Claim Ratio in the second section?",
+    "answer": "202.9%",
+    "evidence_hint": "Second section Sub-Tot (a) Actual Claim Ratio: 202.9%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sub-Tot (b) Earned Premium in the first section?",
+    "answer": "$1,799,050",
+    "evidence_hint": "First section Sub-Tot (b) Earned Premium: $1,799,050."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sub-Tot (b) Earned Premium in the second section?",
+    "answer": "$1,770,893",
+    "evidence_hint": "Second section Sub-Tot (b) Earned Premium: $1,770,893."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2015 between the requested increase and no increase scenarios.",
+    "answer": "$305,568 - $299,938 = $5,630.",
+    "evidence_hint": "First section 2015 Earned Premium: $305,568. Second section 2015 Earned Premium: $299,938."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2016 between the two scenarios.",
+    "answer": "$259,122 - $254,348 = $4,774.",
+    "evidence_hint": "First section 2016 Earned Premium: $259,122. Second section 2016 Earned Premium: $254,348."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2017 between the two scenarios.",
+    "answer": "$219,735 - $215,687 = $4,048.",
+    "evidence_hint": "First section 2017 Earned Premium: $219,735. Second section 2017 Earned Premium: $215,687."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2018 between the two scenarios.",
+    "answer": "$186,335 - $182,902 = $3,433.",
+    "evidence_hint": "First section 2018 Earned Premium: $186,335. Second section 2018 Earned Premium: $182,902."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2019 between the two scenarios.",
+    "answer": "$158,012 - $155,101 = $2,911.",
+    "evidence_hint": "First section 2019 Earned Premium: $158,012. Second section 2019 Earned Premium: $155,101."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2020 between the two scenarios.",
+    "answer": "$133,995 - $131,526 = $2,469.",
+    "evidence_hint": "First section 2020 Earned Premium: $133,995. Second section 2020 Earned Premium: $131,526."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2021 between the two scenarios.",
+    "answer": "$113,627 - $111,534 = $2,093.",
+    "evidence_hint": "First section 2021 Earned Premium: $113,627. Second section 2021 Earned Premium: $111,534."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2022 between the two scenarios.",
+    "answer": "$96,356 - $94,581 = $1,775.",
+    "evidence_hint": "First section 2022 Earned Premium: $96,356. Second section 2022 Earned Premium: $94,581."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2023 between the two scenarios.",
+    "answer": "$81,710 - $80,205 = $1,505.",
+    "evidence_hint": "First section 2023 Earned Premium: $81,710. Second section 2023 Earned Premium: $80,205."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2024 between the two scenarios.",
+    "answer": "$69,290 - $68,013 = $1,277.",
+    "evidence_hint": "First section 2024 Earned Premium: $69,290. Second section 2024 Earned Premium: $68,013."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2025 between the two scenarios.",
+    "answer": "$58,758 - $57,675 = $1,083.",
+    "evidence_hint": "First section 2025 Earned Premium: $58,758. Second section 2025 Earned Premium: $57,675."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2026 between the two scenarios.",
+    "answer": "$49,827 - $48,909 = $918.",
+    "evidence_hint": "First section 2026 Earned Premium: $49,827. Second section 2026 Earned Premium: $48,909."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2027 between the two scenarios.",
+    "answer": "$42,253 - $41,475 = $778.",
+    "evidence_hint": "First section 2027 Earned Premium: $42,253. Second section 2027 Earned Premium: $41,475."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2028 between the two scenarios.",
+    "answer": "$35,831 - $35,170 = $661.",
+    "evidence_hint": "First section 2028 Earned Premium: $35,831. Second section 2028 Earned Premium: $35,170."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2029 between the two scenarios.",
+    "answer": "$30,384 - $29,825 = $559.",
+    "evidence_hint": "First section 2029 Earned Premium: $30,384. Second section 2029 Earned Premium: $29,825."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2030 between the two scenarios.",
+    "answer": "$25,766 - $25,291 = $475.",
+    "evidence_hint": "First section 2030 Earned Premium: $25,766. Second section 2030 Earned Premium: $25,291."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2031 between the two scenarios.",
+    "answer": "$21,850 - $21,447 = $403.",
+    "evidence_hint": "First section 2031 Earned Premium: $21,850. Second section 2031 Earned Premium: $21,447."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2032 between the two scenarios.",
+    "answer": "$18,528 - $18,187 = $341.",
+    "evidence_hint": "First section 2032 Earned Premium: $18,528. Second section 2032 Earned Premium: $18,187."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Earned Premium for 2033 between the two scenarios.",
+    "answer": "$15,712 - $15,423 = $289.",
+    "evidence_hint": "First section 2033 Earned Premium: $15,712. Second section 2033 Earned Premium: $15,423."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Sub-Tot (a) Earned Premium between the two scenarios.",
+    "answer": "$2,198,775 - $2,163,353 = $35,422.",
+    "evidence_hint": "First section Sub-Tot (a) Earned Premium: $2,198,775. Second section Sub-Tot (a) Earned Premium: $2,163,353."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Sub-Tot (b) Earned Premium between the two scenarios.",
+    "answer": "$1,799,050 - $1,770,893 = $28,157.",
+    "evidence_hint": "First section Sub-Tot (b) Earned Premium: $1,799,050. Second section Sub-Tot (b) Earned Premium: $1,770,893."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total (a) Earned Premium between the two scenarios.",
+    "answer": "$2,547,539 - $2,512,117 = $35,422.",
+    "evidence_hint": "First section Total (a) Earned Premium: $2,547,539. Second section Total (a) Earned Premium: $2,512,117."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total (b) Earned Premium between the two scenarios.",
+    "answer": "$2,081,166 - $2,053,010 = $28,156.",
+    "evidence_hint": "First section Total (b) Earned Premium: $2,081,166. Second section Total (b) Earned Premium: $2,053,010."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Incurred Claims for any year different between the two scenarios?",
+    "answer": "No, the Incurred Claims are identical for all years in both scenarios.",
+    "evidence_hint": "Compare Incurred Claims column in both sections; they match exactly for every year."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Life Years for any year different between the two scenarios?",
+    "answer": "No, the Life Years are identical for all years in both scenarios.",
+    "evidence_hint": "Compare Life Years column in both sections; they match exactly for every year."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest Earned Premium in the first section (excluding totals)?",
+    "answer": "$305,568 in the year 2015.",
+    "evidence_hint": "Scan Earned Premium column in first section; $305,568 is the highest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest Earned Premium in the first section (excluding totals)?",
+    "answer": "$15,712 in the year 2033.",
+    "evidence_hint": "Scan Earned Premium column in first section; $15,712 is the lowest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest Incurred Claims in the first section (excluding totals)?",
+    "answer": "$605,901 in the year 2015.",
+    "evidence_hint": "Scan Incurred Claims column in first section; $605,901 is the highest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest Incurred Claims in the first section (excluding totals)?",
+    "answer": "$31,155 in the year 2033.",
+    "evidence_hint": "Scan Incurred Claims column in first section; $31,155 is the lowest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest Actual Claim Ratio in the first section (excluding totals)?",
+    "answer": "209.0% for the period 4-12/2014.",
+    "evidence_hint": "Scan Actual Claim Ratio column in first section; 209.0% is the highest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest Actual Claim Ratio in the first section (excluding totals)?",
+    "answer": "198.3%, which applies to all years from 2015 to 2033.",
+    "evidence_hint": "Scan Actual Claim Ratio column in first section; 198.3% is the lowest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest Life Years value in the first section (excluding totals)?",
+    "answer": "48.0 in the year 2015.",
+    "evidence_hint": "Scan Life Years column in first section; 48.0 is the highest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest Life Years value in the first section (excluding totals)?",
+    "answer": "0.9 in the year 2033.",
+    "evidence_hint": "Scan Life Years column in first section; 0.9 is the lowest value."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Actual Claim Ratio change from 2015 to 2033 in the first section?",
+    "answer": "It remains constant at 198.3%.",
+    "evidence_hint": "Observe Actual Claim Ratio column in first section for years 2015-2033."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Actual Claim Ratio change from 2015 to 2033 in the second section?",
+    "answer": "It remains constant at 202.0%.",
+    "evidence_hint": "Observe Actual Claim Ratio column in second section for years 2015-2033."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Actual Claim Ratio for 2015 between the two scenarios?",
+    "answer": "202.0% - 198.3% = 3.7%.",
+    "evidence_hint": "First section 2015 Actual Claim Ratio: 198.3%. Second section 2015 Actual Claim Ratio: 202.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Actual Claim Ratio for 2016 between the two scenarios?",
+    "answer": "202.0% - 198.3% = 3.7%.",
+    "evidence_hint": "First section 2016 Actual Claim Ratio: 198.3%. Second section 2016 Actual Claim Ratio: 202.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Actual Claim Ratio for 2033 between the two scenarios?",
+    "answer": "202.0% - 198.3% = 3.7%.",
+    "evidence_hint": "First section 2033 Actual Claim Ratio: 198.3%. Second section 2033 Actual Claim Ratio: 202.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total (a) Actual Claim Ratio between the two scenarios?",
+    "answer": "206.9% - 204.0% = 2.9%.",
+    "evidence_hint": "First section Total (a) Actual Claim Ratio: 204.0%. Second section Total (a) Actual Claim Ratio: 206.9%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total (b) Actual Claim Ratio between the two scenarios?",
+    "answer": "210.3% - 207.5% = 2.8%.",
+    "evidence_hint": "First section Total (b) Actual Claim Ratio: 207.5%. Second section Total (b) Actual Claim Ratio: 210.3%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Sub-Tot (a) Actual Claim Ratio between the two scenarios?",
+    "answer": "202.9% - 199.6% = 3.3%.",
+    "evidence_hint": "First section Sub-Tot (a) Actual Claim Ratio: 199.6%. Second section Sub-Tot (a) Actual Claim Ratio: 202.9%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Sub-Tot (b) Actual Claim Ratio between the two scenarios?",
+    "answer": "203.1% - 199.9% = 3.2%.",
+    "evidence_hint": "First section Sub-Tot (b) Actual Claim Ratio: 199.9%. Second section Sub-Tot (b) Actual Claim Ratio: 203.1%."
+  },
+  {
+    "level": "L3",
+    "question": "In the first section, what is the ratio of Total (a) Incurred Claims to Total (a) Earned Premium?",
+    "answer": "$5,196,442 / $2,547,539 equals approximately 204.0%.",
+    "evidence_hint": "First section Total (a) Incurred Claims: $5,196,442. Total (a) Earned Premium: $2,547,539. Ratio is 204.0%."
+  },
+  {
+    "level": "L3",
+    "question": "In the second section, what is the ratio of Total (a) Incurred Claims to Total (a) Earned Premium?",
+    "answer": "$5,196,442 / $2,512,117 equals approximately 206.9%.",
+    "evidence_hint": "Second section Total (a) Incurred Claims: $5,196,442. Total (a) Earned Premium: $2,512,117. Ratio is 206.9%."
+  },
+  {
+    "level": "L3",
+    "question": "Which scenario results in a higher Total (a) Earned Premium?",
+    "answer": "The requested increase scenario results in a higher Total (a) Earned Premium ($2,547,539 vs $2,512,117).",
+    "evidence_hint": "Compare Total (a) Earned Premium in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Which scenario results in a higher Total (b) Earned Premium?",
+    "answer": "The requested increase scenario results in a higher Total (b) Earned Premium ($2,081,166 vs $2,053,010).",
+    "evidence_hint": "Compare Total (b) Earned Premium in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Which scenario results in a higher Total (a) Actual Claim Ratio?",
+    "answer": "The no increase scenario results in a higher Total (a) Actual Claim Ratio (206.9% vs 204.0%).",
+    "evidence_hint": "Compare Total (a) Actual Claim Ratio in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Which scenario results in a higher Total (b) Actual Claim Ratio?",
+    "answer": "The no increase scenario results in a higher Total (b) Actual Claim Ratio (210.3% vs 207.5%).",
+    "evidence_hint": "Compare Total (b) Actual Claim Ratio in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Premium Trend for 2015 increase or decrease when assuming no increase compared to assuming requested increase?",
+    "answer": "It decreases from 5.2% to 3.3%.",
+    "evidence_hint": "First section 2015 Premium Trend: 5.2%. Second section 2015 Premium Trend: 3.3%."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Persistency rate constant across all years in both scenarios?",
+    "answer": "Yes, the Persistency rate is constant at 80.0% for all years in both scenarios.",
+    "evidence_hint": "Scan Persistency column in both sections; all values are 80.0%."
+  }
+]

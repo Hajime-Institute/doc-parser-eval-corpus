@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main question asked at the top of the page?",
+    "answer": "\"Where did Amy go on vacation?\"",
+    "evidence_hint": "Top black text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the red text at the bottom of the page?",
+    "answer": "\"London Eye\"",
+    "evidence_hint": "Bottom red text"
+  },
+  {
+    "level": "L1",
+    "question": "Whose vacation is being asked about?",
+    "answer": "Amy",
+    "evidence_hint": "Top text mentions 'Amy'"
+  },
+  {
+    "level": "L1",
+    "question": "What color is the text \"London Eye\"?",
+    "answer": "Red",
+    "evidence_hint": "Text color at the bottom"
+  },
+  {
+    "level": "L1",
+    "question": "What color is the text \"Where did Amy go on vacation?\"?",
+    "answer": "Black",
+    "evidence_hint": "Text color at the top"
+  },
+  {
+    "level": "L1",
+    "question": "How many photographs are shown on the page?",
+    "answer": "Two",
+    "evidence_hint": "Count of images in the center"
+  },
+  {
+    "level": "L1",
+    "question": "What major landmark is featured in both photographs?",
+    "answer": "A large Ferris wheel (the London Eye).",
+    "evidence_hint": "Main subject of both photos"
+  },
+  {
+    "level": "L1",
+    "question": "What is the background theme at the bottom of the page?",
+    "answer": "Green grass, leaves, vines, and small houses.",
+    "evidence_hint": "Bottom background illustration"
+  },
+  {
+    "level": "L1",
+    "question": "What color is the sky in the right photograph?",
+    "answer": "Blue with white clouds.",
+    "evidence_hint": "Sky in the right photo"
+  },
+  {
+    "level": "L1",
+    "question": "Is there a body of water visible in the left photograph?",
+    "answer": "Yes.",
+    "evidence_hint": "Foreground of the left photo"
+  },
+  {
+    "level": "L1",
+    "question": "Are there boats visible in the right photograph?",
+    "answer": "Yes.",
+    "evidence_hint": "Water area in the right photo"
+  },
+  {
+    "level": "L1",
+    "question": "What punctuation mark ends the top text?",
+    "answer": "A question mark.",
+    "evidence_hint": "End of the top sentence"
+  },
+  {
+    "level": "L1",
+    "question": "How many words are in the top heading?",
+    "answer": "Seven.",
+    "evidence_hint": "Count of words in 'Where did Amy go on vacation?'"
+  },
+  {
+    "level": "L1",
+    "question": "How many words are in the bottom red text?",
+    "answer": "Two.",
+    "evidence_hint": "Count of words in 'London Eye'"
+  },
+  {
+    "level": "L1",
+    "question": "Are there leaves depicted in the top left corner of the page?",
+    "answer": "Yes.",
+    "evidence_hint": "Top left background illustration"
+  },
+  {
+    "level": "L1",
+    "question": "What color are the vines and leaves framing the page?",
+    "answer": "Green.",
+    "evidence_hint": "Color of the illustrative border elements"
+  },
+  {
+    "level": "L1",
+    "question": "Is the left photograph a wide shot or a close-up?",
+    "answer": "A wide shot.",
+    "evidence_hint": "Perspective of the left photo"
+  },
+  {
+    "level": "L1",
+    "question": "Does the right photograph show the structural support legs of the wheel?",
+    "answer": "Yes.",
+    "evidence_hint": "Right photo details"
+  },
+  {
+    "level": "L1",
+    "question": "Are there buildings visible behind the wheel in the left photograph?",
+    "answer": "Yes.",
+    "evidence_hint": "Background of the left photo"
+  },
+  {
+    "level": "L1",
+    "question": "What color are the small cartoon roofs at the bottom center?",
+    "answer": "Red, blue, and grey/brown.",
+    "evidence_hint": "Details of the miniature houses at the bottom"
+  },
+  {
+    "level": "L2",
+    "question": "Which photograph is positioned directly above the word \"London\"?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Spatial relationship between left photo and bottom text"
+  },
+  {
+    "level": "L2",
+    "question": "Which photograph is positioned directly above the word \"Eye\"?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Spatial relationship between right photo and bottom text"
+  },
+  {
+    "level": "L2",
+    "question": "Does the right photograph overlap the left photograph, or vice versa?",
+    "answer": "The right photograph overlaps the right edge of the left photograph.",
+    "evidence_hint": "Intersection of the two images"
+  },
+  {
+    "level": "L2",
+    "question": "What text is positioned between the top leaves and the photographs?",
+    "answer": "\"Where did Amy go on vacation?\"",
+    "evidence_hint": "Vertical layout of elements"
+  },
+  {
+    "level": "L2",
+    "question": "What text is positioned between the photographs and the bottom grassy area?",
+    "answer": "\"London Eye\"",
+    "evidence_hint": "Vertical layout of elements"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the sky in both photos: which one has distinct white clouds?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Visual comparison of the skies"
+  },
+  {
+    "level": "L2",
+    "question": "In which photo does the Ferris wheel appear larger and closer?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Visual comparison of scale"
+  },
+  {
+    "level": "L2",
+    "question": "Are the small cartoon houses located above or below the text \"London Eye\"?",
+    "answer": "Below.",
+    "evidence_hint": "Spatial relationship at the bottom"
+  },
+  {
+    "level": "L2",
+    "question": "Which photo shows a large, long, symmetrical building directly behind the wheel?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Visual comparison of backgrounds"
+  },
+  {
+    "level": "L2",
+    "question": "Which photo shows the wheel from a sharp angle revealing its central hub and support beams clearly?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Visual comparison of perspective"
+  },
+  {
+    "level": "L2",
+    "question": "How many distinct text elements (phrases/sentences) are on the page?",
+    "answer": "Two.",
+    "evidence_hint": "Counting text blocks"
+  },
+  {
+    "level": "L2",
+    "question": "What is the spatial relationship between the black text and the red text?",
+    "answer": "The black text is at the top, and the red text is at the bottom.",
+    "evidence_hint": "Overall layout"
+  },
+  {
+    "level": "L2",
+    "question": "Are the green leaves only at the bottom, or at the top as well?",
+    "answer": "They are at both the top left and the bottom.",
+    "evidence_hint": "Distribution of background elements"
+  },
+  {
+    "level": "L2",
+    "question": "Which photo extends further down the page?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Alignment of the bottom edges of the photos"
+  },
+  {
+    "level": "L2",
+    "question": "Which photo extends further up the page?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Alignment of the top edges of the photos"
+  },
+  {
+    "level": "L2",
+    "question": "Is the text \"London Eye\" centered under the left photo, right photo, or across both?",
+    "answer": "It is roughly centered across the bottom of both photos combined.",
+    "evidence_hint": "Alignment of bottom text relative to images"
+  },
+  {
+    "level": "L2",
+    "question": "In the left photo, is the boat on the left or right side of the wheel's center?",
+    "answer": "Left side.",
+    "evidence_hint": "Position of object in left photo"
+  },
+  {
+    "level": "L2",
+    "question": "In the right photo, are the boats docked on the near or far side of the river?",
+    "answer": "Far side, near the wheel and buildings.",
+    "evidence_hint": "Position of objects in right photo"
+  },
+  {
+    "level": "L2",
+    "question": "What color is the background behind the top text?",
+    "answer": "A pale, faded yellowish-green.",
+    "evidence_hint": "Background color at the top"
+  },
+  {
+    "level": "L2",
+    "question": "Do the vines at the bottom overlap the text \"London Eye\"?",
+    "answer": "No, they are below and to the sides of it.",
+    "evidence_hint": "Spatial relationship between text and vines"
+  },
+  {
+    "level": "L2",
+    "question": "Which photo has a more muted, sepia or yellowish tone in the sky?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Color comparison of photos"
+  },
+  {
+    "level": "L2",
+    "question": "Are the passenger pods visible on the rim of the wheel in the right photo?",
+    "answer": "Yes.",
+    "evidence_hint": "Detail in right photo"
+  },
+  {
+    "level": "L2",
+    "question": "Are the passenger pods visible on the rim of the wheel in the left photo?",
+    "answer": "Yes, but they appear much smaller.",
+    "evidence_hint": "Detail in left photo"
+  },
+  {
+    "level": "L2",
+    "question": "Which word in the top text is capitalized besides the first word?",
+    "answer": "\"Amy\"",
+    "evidence_hint": "Capitalization in top text"
+  },
+  {
+    "level": "L2",
+    "question": "Are both words in the bottom text capitalized?",
+    "answer": "Yes.",
+    "evidence_hint": "Capitalization in bottom text"
+  },
+  {
+    "level": "L2",
+    "question": "What is the position of the tallest building in the left photo relative to the wheel?",
+    "answer": "It is behind the left side of the wheel.",
+    "evidence_hint": "Spatial relationship in left photo"
+  },
+  {
+    "level": "L2",
+    "question": "In the right photo, is the main support structure of the wheel on the left or right side of the wheel's center?",
+    "answer": "Right side.",
+    "evidence_hint": "Spatial relationship in right photo"
+  },
+  {
+    "level": "L2",
+    "question": "Are there any cartoon trees mixed with the cartoon houses at the bottom?",
+    "answer": "Yes, small round green trees.",
+    "evidence_hint": "Details of bottom illustration"
+  },
+  {
+    "level": "L2",
+    "question": "Which photo shows a wider expanse of the river?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Comparison of water area"
+  },
+  {
+    "level": "L2",
+    "question": "Does the top text span across the width of both photos?",
+    "answer": "Yes, it is centered above them.",
+    "evidence_hint": "Alignment of top text"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and images, what is the answer to the question \"Where did Amy go on vacation?\"?",
+    "answer": "The London Eye.",
+    "evidence_hint": "Connecting the question to the provided answer text"
+  },
+  {
+    "level": "L3",
+    "question": "If you count the number of photos and the number of text lines, what is the total?",
+    "answer": "Four (2 photos + 2 text lines).",
+    "evidence_hint": "Aggregation of major elements"
+  },
+  {
+    "level": "L3",
+    "question": "How does the perspective of the left photo differ from the right photo regarding the wheel's shape?",
+    "answer": "The left photo shows the wheel as a near-perfect circle from the front, while the right shows it as an oval due to the angled perspective.",
+    "evidence_hint": "Structural reasoning based on perspective"
+  },
+  {
+    "level": "L3",
+    "question": "Which photograph was likely taken on a sunnier, clearer day based on the sky?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Deduction from weather/lighting conditions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of letters in the red text.",
+    "answer": "Nine letters.",
+    "evidence_hint": "Counting letters in 'London Eye'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of letters in the black text.",
+    "answer": "Twenty-six letters.",
+    "evidence_hint": "Counting letters in 'Where did Amy go on vacation?'"
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence suggests the two photos are of the same landmark?",
+    "answer": "Both feature a massive Ferris wheel next to a river with similar passenger pods.",
+    "evidence_hint": "Comparative reasoning of visual subjects"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the text elements by font size, from largest to smallest.",
+    "answer": "\"London Eye\", then \"Where did Amy go on vacation?\".",
+    "evidence_hint": "Comparison of typography"
+  },
+  {
+    "level": "L3",
+    "question": "Is the total width of the two photos combined wider or narrower than the top text?",
+    "answer": "Wider.",
+    "evidence_hint": "Spatial comparison of element widths"
+  },
+  {
+    "level": "L3",
+    "question": "What architectural feature is prominent in the building behind the wheel in the left photo?",
+    "answer": "A long facade with repeating windows and a central dome/tower.",
+    "evidence_hint": "Structural analysis of background building"
+  },
+  {
+    "level": "L3",
+    "question": "In the right photo, how many main diagonal support beams are visible holding up the center of the wheel?",
+    "answer": "Two main beams forming an A-shape or V-shape.",
+    "evidence_hint": "Structural analysis of the wheel"
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the time of day or weather difference between the two photos.",
+    "answer": "The right photo is bright and sunny, while the left is overcast or taken during a different time with muted light.",
+    "evidence_hint": "Reasoning based on lighting and sky color"
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct cartoon houses with red roofs are visible at the bottom?",
+    "answer": "Two.",
+    "evidence_hint": "Counting specific illustrative elements"
+  },
+  {
+    "level": "L3",
+    "question": "Are the vines at the bottom symmetrical?",
+    "answer": "No, they have different curls and leaf placements.",
+    "evidence_hint": "Structural analysis of the border"
+  },
+  {
+    "level": "L3",
+    "question": "Which photo provides a better view of the wheel's central spindle?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Comparison of visual clarity based on angle"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of black text lines to red text lines?",
+    "answer": "1:1.",
+    "evidence_hint": "Calculation based on text elements"
+  },
+  {
+    "level": "L3",
+    "question": "If Amy visited the location in the photos, what mode of transport could she see on the water?",
+    "answer": "Boats or ferries.",
+    "evidence_hint": "Deduction from visual evidence in photos"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the water surface in both photos: which appears to have more ripples or waves?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Visual comparison of textures"
+  },
+  {
+    "level": "L3",
+    "question": "What structural element of the wheel is clearly visible crossing the center in the right photo but not the left?",
+    "answer": "The tension cables/spokes connecting the rim to the hub.",
+    "evidence_hint": "Structural comparison of the wheel"
+  },
+  {
+    "level": "L3",
+    "question": "How does the alignment of the two photos create a stepped effect?",
+    "answer": "The left photo is placed higher, and the right photo is placed lower, creating a downward step from left to right.",
+    "evidence_hint": "Structural analysis of layout"
+  },
+  {
+    "level": "L3",
+    "question": "Which photo shows a building covered in scaffolding or green netting on the right side?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Detailed visual analysis of background"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the layout, what serves as the title of the slide?",
+    "answer": "\"Where did Amy go on vacation?\"",
+    "evidence_hint": "Reasoning based on document structure"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the layout, what serves as the caption or answer?",
+    "answer": "\"London Eye\"",
+    "evidence_hint": "Reasoning based on document structure"
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of words in the entire document.",
+    "answer": "Nine words.",
+    "evidence_hint": "Aggregation of all text"
+  },
+  {
+    "level": "L3",
+    "question": "What color dominates the top and bottom borders of the slide?",
+    "answer": "Green.",
+    "evidence_hint": "Aggregation of border colors"
+  },
+  {
+    "level": "L3",
+    "question": "In the left photo, is the tallest building taller or shorter than the Ferris wheel?",
+    "answer": "Shorter.",
+    "evidence_hint": "Comparison of scale within the image"
+  },
+  {
+    "level": "L3",
+    "question": "In the right photo, does the wheel extend above the top edge of the frame?",
+    "answer": "No, the entire top curve is visible.",
+    "evidence_hint": "Spatial analysis of image framing"
+  },
+  {
+    "level": "L3",
+    "question": "Which photo has a higher contrast between the sky and the wheel?",
+    "answer": "The right photograph.",
+    "evidence_hint": "Comparison of visual contrast"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any people clearly visible and identifiable in the photos?",
+    "answer": "No, the scale is too large and distant.",
+    "evidence_hint": "Deduction based on scale and resolution"
+  },
+  {
+    "level": "L3",
+    "question": "What geometric shape do the passenger pods on the wheel resemble?",
+    "answer": "Ovals or capsules.",
+    "evidence_hint": "Structural analysis of objects"
+  },
+  {
+    "level": "L3",
+    "question": "How many question marks are on the page?",
+    "answer": "One.",
+    "evidence_hint": "Counting specific punctuation"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the left and right edges of the combined photo block: which edge is straight and which is staggered?",
+    "answer": "Both outer edges are straight, but the top and bottom edges of the block are staggered.",
+    "evidence_hint": "Structural analysis of the combined image layout"
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary purpose of the red text in relation to the black text?",
+    "answer": "It provides the answer to the question asked in the black text.",
+    "evidence_hint": "Reasoning about semantic relationship"
+  },
+  {
+    "level": "L3",
+    "question": "In the right photo, what color is the central hub of the wheel?",
+    "answer": "White or light grey.",
+    "evidence_hint": "Detailed visual analysis"
+  },
+  {
+    "level": "L3",
+    "question": "Which photo shows a wider angle of the city skyline?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Comparison of photographic composition"
+  },
+  {
+    "level": "L3",
+    "question": "Are the cartoon houses at the bottom drawn in a realistic or stylized manner?",
+    "answer": "Stylized/cartoonish.",
+    "evidence_hint": "Analysis of illustration style"
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the word \"Amy\" relative to the left photograph?",
+    "answer": "It is directly above the left photograph.",
+    "evidence_hint": "Spatial relationship between specific word and image"
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the word \"vacation\" relative to the right photograph?",
+    "answer": "It is directly above the right photograph.",
+    "evidence_hint": "Spatial relationship between specific word and image"
+  },
+  {
+    "level": "L3",
+    "question": "Which photo shows a large white boat moving on the water?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Detailed visual analysis"
+  },
+  {
+    "level": "L3",
+    "question": "In the right photo, are the boats mostly stationary at a pier or moving in open water?",
+    "answer": "Stationary at a pier/dock.",
+    "evidence_hint": "Deduction from visual evidence"
+  },
+  {
+    "level": "L3",
+    "question": "How does the color of the text \"London Eye\" contrast with its immediate background?",
+    "answer": "The red text contrasts sharply with the pale green/white background.",
+    "evidence_hint": "Analysis of visual contrast"
+  },
+  {
+    "level": "L3",
+    "question": "What visual element frames the word \"London Eye\" from below?",
+    "answer": "The green vines, leaves, and miniature houses.",
+    "evidence_hint": "Structural analysis of layout"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Ferris wheel in the left photo perfectly centered horizontally within its frame?",
+    "answer": "No, it is slightly to the left.",
+    "evidence_hint": "Spatial analysis of image composition"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Ferris wheel in the right photo perfectly centered horizontally within its frame?",
+    "answer": "No, it is slightly to the left to make room for the support structure and buildings on the right.",
+    "evidence_hint": "Spatial analysis of image composition"
+  },
+  {
+    "level": "L3",
+    "question": "What type of landscape is depicted at the very bottom edge of the page?",
+    "answer": "A rolling green grassy hill.",
+    "evidence_hint": "Analysis of background illustration"
+  },
+  {
+    "level": "L3",
+    "question": "Which photo has a darker overall exposure?",
+    "answer": "The left photograph.",
+    "evidence_hint": "Comparison of image lighting"
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct clusters of cartoon buildings/trees are at the bottom?",
+    "answer": "There is one continuous cluster spread across the bottom center-right.",
+    "evidence_hint": "Structural analysis of illustration"
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the top left green leaves and the bottom green leaves?",
+    "answer": "They share the same illustrative style and color, creating a cohesive border.",
+    "evidence_hint": "Reasoning about design consistency"
+  },
+  {
+    "level": "L3",
+    "question": "If you draw a line connecting the centers of the two Ferris wheels, what is the angle?",
+    "answer": "It slopes downwards from left to right.",
+    "evidence_hint": "Structural reasoning based on layout"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence, is the London Eye located inland or on a riverbank?",
+    "answer": "On a riverbank.",
+    "evidence_hint": "Deduction from the presence of water and boats"
+  }
+]

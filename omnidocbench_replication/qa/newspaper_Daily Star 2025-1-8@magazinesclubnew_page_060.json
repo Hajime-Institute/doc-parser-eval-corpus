@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date printed at the top of the page?",
+    "answer": "Wednesday, January 8, 2025",
+    "evidence_hint": "Top left corner date text."
+  },
+  {
+    "level": "L1",
+    "question": "What newspaper is this page from?",
+    "answer": "DAILY STAR",
+    "evidence_hint": "Top left corner newspaper name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number?",
+    "answer": "4",
+    "evidence_hint": "Top left corner page number."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main headline in large red letters?",
+    "answer": "PUZZLES",
+    "evidence_hint": "Large red text at the top."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two difficulty levels for the Sudoku puzzles?",
+    "answer": "EASY and HARD",
+    "evidence_hint": "Labels next to the two Sudoku grids."
+  },
+  {
+    "level": "L1",
+    "question": "What is the code printed in the top right corner?",
+    "answer": "DS1ST",
+    "evidence_hint": "Top right corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What are the instructions for the Double Jigword?",
+    "answer": "Arrange these crossword fragments to create two completed symmetrical crosswords.",
+    "evidence_hint": "Text below the DOUBLE JIGWORD heading."
+  },
+  {
+    "level": "L1",
+    "question": "What are the instructions for the Sudoku?",
+    "answer": "Fill the grid so that every column, row and 3x3 square includes all the digits from 1 to 9",
+    "evidence_hint": "Text below the SUDOKU heading."
+  },
+  {
+    "level": "L1",
+    "question": "What are the instructions for the Arrow Word?",
+    "answer": "The arrows show the direction in which the answer to each clue should be placed.",
+    "evidence_hint": "Text below the ARROW WORD heading."
+  },
+  {
+    "level": "L1",
+    "question": "In the Easy Sudoku, what is the first number in the top row?",
+    "answer": "6",
+    "evidence_hint": "First given number in the top row of the Easy Sudoku grid."
+  },
+  {
+    "level": "L1",
+    "question": "In the Hard Sudoku, what is the last number in the bottom row?",
+    "answer": "3",
+    "evidence_hint": "Last given number in the bottom row of the Hard Sudoku grid."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first clue listed in the top-left box of the Arrow Word?",
+    "answer": "Fitting",
+    "evidence_hint": "Top-left box in the Arrow Word grid."
+  },
+  {
+    "level": "L1",
+    "question": "What is the clue located directly below 'Fitting' in the Arrow Word?",
+    "answer": "Stage",
+    "evidence_hint": "Box below 'Fitting' in the Arrow Word grid."
+  },
+  {
+    "level": "L1",
+    "question": "What is the clue located directly below 'Stage' in the Arrow Word?",
+    "answer": "Plant part",
+    "evidence_hint": "Box below 'Stage' in the Arrow Word grid."
+  },
+  {
+    "level": "L1",
+    "question": "In the Double Jigword fragments, what letter is in the top row of the first fragment?",
+    "answer": "L",
+    "evidence_hint": "Top row of the top-left 3x3 fragment."
+  },
+  {
+    "level": "L1",
+    "question": "What is the clue located directly below 'Grieving wife' in the Arrow Word?",
+    "answer": "Ascend",
+    "evidence_hint": "Box below 'Grieving wife' in the Arrow Word grid."
+  },
+  {
+    "level": "L1",
+    "question": "What is the clue located directly below 'Ascend' in the Arrow Word?",
+    "answer": "Heavens",
+    "evidence_hint": "Box below 'Ascend' in the Arrow Word grid."
+  },
+  {
+    "level": "L1",
+    "question": "What is the clue located directly below 'Heavens' in the Arrow Word?",
+    "answer": "Not that",
+    "evidence_hint": "Box below 'Heavens' in the Arrow Word grid."
+  },
+  {
+    "level": "L1",
+    "question": "In the Double Jigword fragments, what letters are in the top row of the second fragment?",
+    "answer": "C N E",
+    "evidence_hint": "Top row of the second 3x3 fragment from the left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the clue located directly below 'Operate' in the Arrow Word?",
+    "answer": "Pyre",
+    "evidence_hint": "Box below 'Operate' in the Arrow Word grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Easy Sudoku, what numbers are given in the third row?",
+    "answer": "9, 4, 1, 7",
+    "evidence_hint": "Third row of the Easy Sudoku grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Hard Sudoku, what numbers are given in the fourth row?",
+    "answer": "4, 9, 7",
+    "evidence_hint": "Fourth row of the Hard Sudoku grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box to the right of 'Fitting'?",
+    "answer": "Sheep and Gripped",
+    "evidence_hint": "Box adjacent to the right of 'Fitting'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box to the right of 'Flexible pipe'?",
+    "answer": "Bravery and Urban areas",
+    "evidence_hint": "Box adjacent to the right of 'Flexible pipe'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Plural of is'?",
+    "answer": "Plural of is and Element",
+    "evidence_hint": "Box containing 'Plural of is'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Grieving wife'?",
+    "answer": "Grieving wife and Celtic language",
+    "evidence_hint": "Box containing 'Grieving wife'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Tidying up'?",
+    "answer": "Tidying up and Submits",
+    "evidence_hint": "Box containing 'Tidying up'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Wager'?",
+    "answer": "Wager and Snow runner",
+    "evidence_hint": "Box containing 'Wager'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Drink'?",
+    "answer": "Drink and Male child",
+    "evidence_hint": "Box containing 'Drink'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Court penalty'?",
+    "answer": "Court penalty and Caustic",
+    "evidence_hint": "Box containing 'Court penalty'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what two clues are in the box containing 'Spike of wheat'?",
+    "answer": "Spike of wheat and Ocean",
+    "evidence_hint": "Box containing 'Spike of wheat'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'C N E' in the top row. What letters are in its bottom row?",
+    "answer": "I C S",
+    "evidence_hint": "Bottom row of the fragment starting with C N E."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'O M A' in the top row. What letters are in its bottom row?",
+    "answer": "S and S, separated by a black square.",
+    "evidence_hint": "Bottom row of the fragment starting with O M A."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'J E C' in the top row. What letters are in its bottom row?",
+    "answer": "G and Y, separated by a black square.",
+    "evidence_hint": "Bottom row of the fragment starting with J E C."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'E I R' in the top row. What letters are in its bottom row?",
+    "answer": "S E S",
+    "evidence_hint": "Bottom row of the fragment starting with E I R."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'E T C' in the top row. What letters are in its bottom row?",
+    "answer": "D A, preceded by a black square.",
+    "evidence_hint": "Bottom row of the fragment starting with E T C."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'A U T' in the top row. What letters are in its bottom row?",
+    "answer": "D D O",
+    "evidence_hint": "Bottom row of the fragment starting with A U T."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'T I C' in the top row. What letters are in its bottom row?",
+    "answer": "E K E",
+    "evidence_hint": "Bottom row of the fragment starting with T I C."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'I D O' in the top row. What letters are in its bottom row?",
+    "answer": "C O, followed by a black square.",
+    "evidence_hint": "Bottom row of the fragment starting with I D O."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'P R O' in the top row. What letters are in its bottom row?",
+    "answer": "A G O",
+    "evidence_hint": "Bottom row of the fragment starting with P R O."
+  },
+  {
+    "level": "L2",
+    "question": "In the Double Jigword, look at the fragment with 'H' and 'H' in the top row. What letters are in its bottom row?",
+    "answer": "R E S",
+    "evidence_hint": "Bottom row of the fragment starting with H [black square] H."
+  },
+  {
+    "level": "L2",
+    "question": "In the Easy Sudoku, what numbers are given in the first column?",
+    "answer": "9, 6, 4, 5, 8",
+    "evidence_hint": "First column of the Easy Sudoku grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Easy Sudoku, what numbers are given in the last column?",
+    "answer": "7, 9, 8, 1",
+    "evidence_hint": "Last column of the Easy Sudoku grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Hard Sudoku, what numbers are given in the first column?",
+    "answer": "9, 4, 8, 5",
+    "evidence_hint": "First column of the Hard Sudoku grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Hard Sudoku, what numbers are given in the last column?",
+    "answer": "5, 2, 6, 9",
+    "evidence_hint": "Last column of the Hard Sudoku grid."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what clue is immediately to the right of 'Ale'?",
+    "answer": "Flexible pipe",
+    "evidence_hint": "Box adjacent to the right of 'Ale'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what clue is immediately to the right of 'Relieve'?",
+    "answer": "Be in debt",
+    "evidence_hint": "Box adjacent to the right of 'Relieve'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what clue is immediately to the right of 'Operate'?",
+    "answer": "Price",
+    "evidence_hint": "Box adjacent to the right of 'Operate'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what clue is immediately to the right of 'Finish'?",
+    "answer": "Beloved",
+    "evidence_hint": "Box adjacent to the right of 'Finish'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arrow Word, what clue is immediately to the right of 'Pyre'?",
+    "answer": "Truck",
+    "evidence_hint": "Box adjacent to the right of 'Pyre'."
+  },
+  {
+    "level": "L3",
+    "question": "How many total given numbers are there in the Easy Sudoku grid?",
+    "answer": "There are 36 given numbers.",
+    "evidence_hint": "Count of all numbers in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "How many total given numbers are there in the Hard Sudoku grid?",
+    "answer": "There are 26 given numbers.",
+    "evidence_hint": "Count of all numbers in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "Which Sudoku grid has more given numbers, Easy or Hard?",
+    "answer": "The Easy grid has more given numbers (36 compared to 26).",
+    "evidence_hint": "Comparison of the total counts of given numbers in both grids."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, which rows have the most given numbers?",
+    "answer": "Rows 4 and 6 both have 5 given numbers.",
+    "evidence_hint": "Count of numbers per row in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, which rows have the most given numbers?",
+    "answer": "Rows 1 and 9 both have 4 given numbers.",
+    "evidence_hint": "Count of numbers per row in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "How many 3x3 fragments are provided for the Double Jigword puzzle?",
+    "answer": "There are 18 fragments.",
+    "evidence_hint": "Count of the 3x3 crossword fragments."
+  },
+  {
+    "level": "L3",
+    "question": "How many empty 9x9 grids are provided for the Double Jigword puzzle?",
+    "answer": "There are 2 empty grids.",
+    "evidence_hint": "Count of the empty grids below the fragments."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the first row?",
+    "answer": "23",
+    "evidence_hint": "Sum of 6, 7, 2, 8."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the second row?",
+    "answer": "10",
+    "evidence_hint": "Sum of 1, 5, 4."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the third row?",
+    "answer": "21",
+    "evidence_hint": "Sum of 9, 4, 1, 7."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the fourth row?",
+    "answer": "27",
+    "evidence_hint": "Sum of 6, 2, 3, 7, 9."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the fifth row?",
+    "answer": "20",
+    "evidence_hint": "Sum of 4, 8, 7, 1."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the sixth row?",
+    "answer": "29",
+    "evidence_hint": "Sum of 5, 7, 6, 3, 8."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the seventh row?",
+    "answer": "17",
+    "evidence_hint": "Sum of 8, 3, 5, 1."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the eighth row?",
+    "answer": "21",
+    "evidence_hint": "Sum of 9, 4, 8."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, what is the sum of the numbers given in the ninth row?",
+    "answer": "24",
+    "evidence_hint": "Sum of 7, 3, 5, 9."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the first row?",
+    "answer": "19",
+    "evidence_hint": "Sum of 6, 2, 4, 7."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the second row?",
+    "answer": "24",
+    "evidence_hint": "Sum of 9, 8, 7."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the third row?",
+    "answer": "8",
+    "evidence_hint": "Sum of 3, 5."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the fourth row?",
+    "answer": "20",
+    "evidence_hint": "Sum of 4, 9, 7."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the fifth row?",
+    "answer": "10",
+    "evidence_hint": "Sum of 8, 2."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the sixth row?",
+    "answer": "12",
+    "evidence_hint": "Sum of 5, 1, 6."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the seventh row?",
+    "answer": "13",
+    "evidence_hint": "Sum of 5, 8."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the eighth row?",
+    "answer": "14",
+    "evidence_hint": "Sum of 4, 1, 9."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, what is the sum of the numbers given in the ninth row?",
+    "answer": "12",
+    "evidence_hint": "Sum of 2, 1, 6, 3."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '1' appear as a given digit?",
+    "answer": "4 times",
+    "evidence_hint": "Count of '1's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '2' appear as a given digit?",
+    "answer": "2 times",
+    "evidence_hint": "Count of '2's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '3' appear as a given digit?",
+    "answer": "4 times",
+    "evidence_hint": "Count of '3's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '4' appear as a given digit?",
+    "answer": "4 times",
+    "evidence_hint": "Count of '4's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '5' appear as a given digit?",
+    "answer": "4 times",
+    "evidence_hint": "Count of '5's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '6' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '6's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '7' appear as a given digit?",
+    "answer": "6 times",
+    "evidence_hint": "Count of '7's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '8' appear as a given digit?",
+    "answer": "5 times",
+    "evidence_hint": "Count of '8's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Easy Sudoku, how many times does the number '9' appear as a given digit?",
+    "answer": "4 times",
+    "evidence_hint": "Count of '9's in the Easy Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '1' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '1's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '2' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '2's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '3' appear as a given digit?",
+    "answer": "2 times",
+    "evidence_hint": "Count of '3's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '4' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '4's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '5' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '5's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '6' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '6's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '7' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '7's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '8' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '8's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "In the Hard Sudoku, how many times does the number '9' appear as a given digit?",
+    "answer": "3 times",
+    "evidence_hint": "Count of '9's in the Hard Sudoku grid."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the frequency of the number '7' in the Easy and Hard Sudoku grids. Which grid has more '7's?",
+    "answer": "The Easy grid has more '7's (6 compared to 3).",
+    "evidence_hint": "Comparison of the count of '7's in both grids."
+  },
+  {
+    "level": "L3",
+    "question": "In the Double Jigword fragments, how many fragments contain the letter 'Z'?",
+    "answer": "0",
+    "evidence_hint": "Visual scan of all letters in the fragments."
+  },
+  {
+    "level": "L3",
+    "question": "In the Double Jigword fragments, how many fragments contain the letter 'J'?",
+    "answer": "1 fragment",
+    "evidence_hint": "Visual scan of all letters in the fragments (only J E C contains it)."
+  },
+  {
+    "level": "L3",
+    "question": "In the Arrow Word, how many clues are in the box containing 'Flexible pipe'?",
+    "answer": "3 clues",
+    "evidence_hint": "Count of clues in the specific box (Flexible pipe, On top of, Total up)."
+  },
+  {
+    "level": "L3",
+    "question": "In the Arrow Word, how many clues are in the box containing 'Female person'?",
+    "answer": "3 clues",
+    "evidence_hint": "Count of clues in the specific box (Female person, Rent, Info)."
+  },
+  {
+    "level": "L3",
+    "question": "In the Arrow Word, what is the total number of arrows pointing out of the box containing 'Drink' and 'Male child'?",
+    "answer": "2 arrows",
+    "evidence_hint": "Count of arrows originating from that specific box."
+  },
+  {
+    "level": "L3",
+    "question": "In the Arrow Word, what is the total number of arrows pointing out of the box containing 'Flexible pipe', 'On top of', and 'Total up'?",
+    "answer": "3 arrows",
+    "evidence_hint": "Count of arrows originating from that specific box."
+  }
+]

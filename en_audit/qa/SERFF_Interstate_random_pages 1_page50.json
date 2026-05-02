@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Term Life Appendix IV",
+    "evidence_hint": "Document title at the top of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Mortality Rate for Policy Year 31?",
+    "answer": "0.00926",
+    "evidence_hint": "Row for Policy Year 31, column Mortality Rate"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Death Benefit for Age 66?",
+    "answer": "100,000",
+    "evidence_hint": "Row for Age 66, column Death Benefit"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Annual Premium for Policy Year 35?",
+    "answer": "4,200.00",
+    "evidence_hint": "Row for Policy Year 35, column Annual Premium"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Minimum Cash Value for Policy Year 55?",
+    "answer": "0.00",
+    "evidence_hint": "Row for Policy Year 55, column Minimum Cash Value"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of 'v' for Age 70?",
+    "answer": "0.27569",
+    "evidence_hint": "Row for Age 70, column v"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PV of Benefits for Policy Year 40?",
+    "answer": "48,348.12",
+    "evidence_hint": "Row for Policy Year 40, column PV of Benefits"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net Premium for Age 75?",
+    "answer": "3,466.12",
+    "evidence_hint": "Row for Age 75, column Net Premium"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PV of Premiums for Policy Year 50?",
+    "answer": "117,363.82",
+    "evidence_hint": "Row for Policy Year 50, column PV of Premiums"
+  },
+  {
+    "level": "L1",
+    "question": "What is the NLP äx for Age 80?",
+    "answer": "6.5352",
+    "evidence_hint": "Row for Age 80, column NLP äx"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PV of Net Premium for Policy Year 45?",
+    "answer": "65,517.58",
+    "evidence_hint": "Row for Policy Year 45, column PV of Net Premium"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PV of Death Benefit for Age 85?",
+    "answer": "0.4137",
+    "evidence_hint": "Row for Age 85, column PV of Death Benefit"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Mortality Rate for Age 90?",
+    "answer": "0.16549",
+    "evidence_hint": "Row for Age 90, column Mortality Rate"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Annual Premium for Policy Year 54?",
+    "answer": "36,738.00",
+    "evidence_hint": "Row for Policy Year 54, column Annual Premium"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Death Benefit for Policy Year 55?",
+    "answer": "0",
+    "evidence_hint": "Row for Policy Year 55, column Death Benefit"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PV of Benefits for Age 89?",
+    "answer": "14,233.25",
+    "evidence_hint": "Row for Age 89, column PV of Benefits"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net Premium for Policy Year 31?",
+    "answer": "1,245.97",
+    "evidence_hint": "Row for Policy Year 31, column Net Premium"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PV of Premiums for Age 67?",
+    "answer": "126,294.26",
+    "evidence_hint": "Row for Age 67, column PV of Premiums"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Minimum Cash Value for Age 77?",
+    "answer": "0.00",
+    "evidence_hint": "Row for Age 77, column Minimum Cash Value"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of 'v' for Policy Year 55?",
+    "answer": "0.13202",
+    "evidence_hint": "Row for Policy Year 55, column v"
+  },
+  {
+    "level": "L2",
+    "question": "For the policy year where the Age is 72, what is the PV of Benefits?",
+    "answer": "46,234.91",
+    "evidence_hint": "Find row with Age 72, read column PV of Benefits"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net Premium when the Mortality Rate is 0.01129?",
+    "answer": "1,519.12",
+    "evidence_hint": "Find row with Mortality Rate 0.01129, read column Net Premium"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Annual Premium for the policy year with a PV of Premiums of 145,603.49?",
+    "answer": "7,728.00",
+    "evidence_hint": "Find row with PV of Premiums 145,603.49, read column Annual Premium"
+  },
+  {
+    "level": "L2",
+    "question": "When the NLP äx is 7.0396, what is the Policy Year?",
+    "answer": "44",
+    "evidence_hint": "Find row with NLP äx 7.0396, read column Policy Year"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Net Premium for the age with a Death Benefit of 0?",
+    "answer": "0.00",
+    "evidence_hint": "Find row with Death Benefit 0, read column PV of Net Premium"
+  },
+  {
+    "level": "L2",
+    "question": "For the policy year with an Annual Premium of 15,783.00, what is the Age?",
+    "answer": "81",
+    "evidence_hint": "Find row with Annual Premium 15,783.00, read column Age"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mortality Rate when the PV of Death Benefit is 0.4940 and the Age is 78?",
+    "answer": "0.03657",
+    "evidence_hint": "Find row with Age 78 and PV of Death Benefit 0.4940, read column Mortality Rate"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of 'v' for the policy year where the Net Premium is 1,883.76?",
+    "answer": "0.27569",
+    "evidence_hint": "Find row with Net Premium 1,883.76, read column v"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Benefits when the Minimum Cash Value is 0.00 and the Age is 88?",
+    "answer": "24,519.21",
+    "evidence_hint": "Find row with Age 88, read column PV of Benefits"
+  },
+  {
+    "level": "L2",
+    "question": "For Policy Year 48, what are the Annual Premium and Net Premium?",
+    "answer": "The Annual Premium is 20,304.00 and the Net Premium is 9,106.65.",
+    "evidence_hint": "Find row with Policy Year 48, read columns Annual Premium and Net Premium"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Premiums when the Mortality Rate is 0.02899?",
+    "answer": "146,828.11",
+    "evidence_hint": "Find row with Mortality Rate 0.02899, read column PV of Premiums"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Age corresponding to a PV of Net Premium of 65,854.59?",
+    "answer": "76",
+    "evidence_hint": "Find row with PV of Net Premium 65,854.59, read column Age"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Death Benefit when the NLP äx is 1.0000?",
+    "answer": "100,000",
+    "evidence_hint": "Find row with NLP äx 1.0000, read column Death Benefit"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Death Benefit for the policy year with an Annual Premium of 6,846.00?",
+    "answer": "0.4774",
+    "evidence_hint": "Find row with Annual Premium 6,846.00, read column PV of Death Benefit"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net Premium when the PV of Benefits is 41,373.56?",
+    "answer": "11,836.76",
+    "evidence_hint": "Find row with PV of Benefits 41,373.56, read column Net Premium"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mortality Rate for the policy year where the PV of Premiums is 147,802.41?",
+    "answer": "0.03657",
+    "evidence_hint": "Find row with PV of Premiums 147,802.41, read column Mortality Rate"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of 'v' when the Age is 83?",
+    "answer": "0.17083",
+    "evidence_hint": "Find row with Age 83, read column v"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Net Premium for the policy year with a Net Premium of 12,849.05?",
+    "answer": "46,415.98",
+    "evidence_hint": "Find row with Net Premium 12,849.05, read column PV of Net Premium"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Annual Premium when the PV of Death Benefit is 0.4623?",
+    "answer": "5,337.00",
+    "evidence_hint": "Find row with PV of Death Benefit 0.4623, read column Annual Premium"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Age when the PV of Benefits is 49,402.07?",
+    "answer": "79",
+    "evidence_hint": "Find row with PV of Benefits 49,402.07, read column Age"
+  },
+  {
+    "level": "L2",
+    "question": "What is the NLP äx for the policy year where the Mortality Rate is 0.05959?",
+    "answer": "5.5006",
+    "evidence_hint": "Find row with Mortality Rate 0.05959, read column NLP äx"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Premiums when the Net Premium is 2,117.89?",
+    "answer": "137,344.80",
+    "evidence_hint": "Find row with Net Premium 2,117.89, read column PV of Premiums"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Death Benefit for the policy year with a PV of Net Premium of 59,199.23?",
+    "answer": "100,000",
+    "evidence_hint": "Find row with PV of Net Premium 59,199.23, read column Death Benefit"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Death Benefit when the Age is 76?",
+    "answer": "0.4884",
+    "evidence_hint": "Find row with Age 76, read column PV of Death Benefit"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net Premium for the policy year where the Annual Premium is 23,124.00?",
+    "answer": "10,371.46",
+    "evidence_hint": "Find row with Annual Premium 23,124.00, read column Net Premium"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mortality Rate when the NLP äx is 9.9453?",
+    "answer": "0.02015",
+    "evidence_hint": "Find row with NLP äx 9.9453, read column Mortality Rate"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Benefits for the policy year with a value of 'v' of 0.20536?",
+    "answer": "49,399.94",
+    "evidence_hint": "Find row with v 0.20536, read column PV of Benefits"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Age corresponding to an Annual Premium of 31,158.00?",
+    "answer": "87",
+    "evidence_hint": "Find row with Annual Premium 31,158.00, read column Age"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Premiums for the policy year where the Death Benefit drops to 0?",
+    "answer": "0.00",
+    "evidence_hint": "Find row with Death Benefit 0, read column PV of Premiums"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PV of Net Premium when the Mortality Rate is 0.04651?",
+    "answer": "65,517.58",
+    "evidence_hint": "Find row with Mortality Rate 0.04651, read column PV of Net Premium"
+  },
+  {
+    "level": "L3",
+    "question": "How does the Mortality Rate change from Policy Year 31 to 55?",
+    "answer": "It consistently increases from 0.00926 in Policy Year 31 to 0.16549 in Policy Year 55.",
+    "evidence_hint": "Observe the trend in the Mortality Rate column from Policy Year 31 to 55"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Annual Premium between Age 66 and Age 67?",
+    "answer": "The difference is 288.00 (3,066.00 - 2,778.00).",
+    "evidence_hint": "Find Annual Premium for Age 66 and Age 67, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "Which Policy Year has the highest PV of Premiums?",
+    "answer": "Policy Year 43 has the highest PV of Premiums at 147,802.41.",
+    "evidence_hint": "Scan the PV of Premiums column for the maximum value, then read the corresponding Policy Year"
+  },
+  {
+    "level": "L3",
+    "question": "Which Age has the highest PV of Benefits?",
+    "answer": "Age 79 has the highest PV of Benefits at 49,402.07.",
+    "evidence_hint": "Scan the PV of Benefits column for the maximum value, then read the corresponding Age"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Death Benefit for Policy Years 54 and 55 combined?",
+    "answer": "The total is 100,000, as Policy Year 54 is 100,000 and Policy Year 55 is 0.",
+    "evidence_hint": "Find Death Benefit for Policy Years 54 and 55, then add"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the PV of Premiums and the PV of Net Premium for Policy Year 31.",
+    "answer": "The difference is 68,042.34 (123,380.19 - 55,337.85).",
+    "evidence_hint": "Find PV of Premiums and PV of Net Premium for Policy Year 31, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "Does the value of 'v' increase or decrease as the Age increases?",
+    "answer": "The value of 'v' consistently decreases as the Age increases.",
+    "evidence_hint": "Observe the trend in the 'v' column as Age increases"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Death Benefit at Age 88 to the Death Benefit at Age 89?",
+    "answer": "The ratio is 1, since both are 100,000.",
+    "evidence_hint": "Find Death Benefit for Age 88 and Age 89, then divide"
+  },
+  {
+    "level": "L3",
+    "question": "Which Policy Year has a PV of Death Benefit closest to 0.4800?",
+    "answer": "Policy Year 39 has a PV of Death Benefit of 0.4774, which is closest to 0.4800.",
+    "evidence_hint": "Scan the PV of Death Benefit column for the value nearest to 0.4800, then read Policy Year"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Annual Premium for Policy Years 31, 32, and 33?",
+    "answer": "The average is 3,077.00 ((2,778.00 + 3,066.00 + 3,387.00) / 3).",
+    "evidence_hint": "Find Annual Premium for Policy Years 31, 32, 33, sum them, and divide by 3"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Net Premium increase from Age 88 to Age 89?",
+    "answer": "It increases by 1,284.10 (16,477.54 - 15,193.44).",
+    "evidence_hint": "Find Net Premium for Age 88 and Age 89, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater at Age 75: the Annual Premium or the Net Premium?",
+    "answer": "The Annual Premium (7,728.00) is greater than the Net Premium (3,466.12).",
+    "evidence_hint": "Compare Annual Premium and Net Premium for Age 75"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in NLP äx between Policy Year 40 and Policy Year 41?",
+    "answer": "The difference is 0.4809 (8.9945 - 8.5136).",
+    "evidence_hint": "Find NLP äx for Policy Year 40 and 41, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "At what Age does the PV of Premiums first exceed 140,000?",
+    "answer": "At Age 73, the PV of Premiums reaches 142,028.47.",
+    "evidence_hint": "Scan PV of Premiums column from top to bottom for the first value > 140,000, read Age"
+  },
+  {
+    "level": "L3",
+    "question": "At what Age does the PV of Premiums drop below 100,000 after peaking?",
+    "answer": "At Age 87, the PV of Premiums drops to 86,323.94.",
+    "evidence_hint": "Scan PV of Premiums column after its peak for the first value < 100,000, read Age"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Minimum Cash Value for all listed policy years?",
+    "answer": "The sum is 0.00, as every listed value is 0.00.",
+    "evidence_hint": "Observe that all values in the Minimum Cash Value column are 0.00"
+  },
+  {
+    "level": "L3",
+    "question": "Which Policy Year has the lowest non-zero PV of Benefits?",
+    "answer": "Policy Year 54 has the lowest non-zero PV of Benefits at 14,233.25.",
+    "evidence_hint": "Scan the PV of Benefits column for the minimum value greater than 0, read Policy Year"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest and lowest Annual Premium (excluding 0.00).",
+    "answer": "The difference is 33,960.00 (36,738.00 - 2,778.00).",
+    "evidence_hint": "Find max and min non-zero Annual Premium, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a Mortality Rate greater than 0.10000?",
+    "answer": "Five policy years (51 through 55) have a Mortality Rate greater than 0.10000.",
+    "evidence_hint": "Count rows where Mortality Rate > 0.10000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage drop in Death Benefit from Age 89 to Age 90?",
+    "answer": "The Death Benefit drops by 100%, from 100,000 to 0.",
+    "evidence_hint": "Find Death Benefit for Age 89 and Age 90, calculate percentage decrease"
+  },
+  {
+    "level": "L3",
+    "question": "Which Age corresponds to the maximum PV of Net Premium?",
+    "answer": "Age 78 corresponds to the maximum PV of Net Premium at 66,291.58.",
+    "evidence_hint": "Scan PV of Net Premium column for the maximum value, read Age"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PV of Benefits and PV of Net Premium at Age 70?",
+    "answer": "The difference is 15,950.89 (60,427.16 - 44,476.27).",
+    "evidence_hint": "Find PV of Benefits and PV of Net Premium for Age 70, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have an Annual Premium strictly less than 5,000.00?",
+    "answer": "Six policy years (31 through 36) have an Annual Premium less than 5,000.00.",
+    "evidence_hint": "Count rows where Annual Premium < 5,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Net Premium for Policy Years 54 and 55?",
+    "answer": "The sum is 16,477.54 (16,477.54 + 0.00).",
+    "evidence_hint": "Find Net Premium for Policy Years 54 and 55, then add"
+  },
+  {
+    "level": "L3",
+    "question": "Does the NLP äx value ever increase as the Policy Year increases?",
+    "answer": "No, the NLP äx value consistently decreases from 13.1049 to 0.0000.",
+    "evidence_hint": "Observe the trend in the NLP äx column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Mortality Rate between Age 80 and Age 81?",
+    "answer": "The difference is 0.00610 (0.05261 - 0.04651).",
+    "evidence_hint": "Find Mortality Rate for Age 80 and Age 81, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "Which Policy Year has a Net Premium that is exactly 0.00?",
+    "answer": "Policy Year 55 has a Net Premium of 0.00.",
+    "evidence_hint": "Scan Net Premium column for 0.00, read Policy Year"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Annual Premium and Net Premium at Age 66.",
+    "answer": "The difference is 1,532.03 (2,778.00 - 1,245.97).",
+    "evidence_hint": "Find Annual Premium and Net Premium for Age 66, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the PV of Premiums at Age 78 compared to Age 77?",
+    "answer": "It is 212.76 larger (147,802.41 - 147,589.65).",
+    "evidence_hint": "Find PV of Premiums for Age 78 and Age 77, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum and minimum values of 'v' shown in the table?",
+    "answer": "The difference is 0.18740 (0.31942 - 0.13202).",
+    "evidence_hint": "Find max and min values in column 'v', then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "At what Policy Year does the PV of Death Benefit reach its maximum value?",
+    "answer": "It reaches its maximum value of 0.4940 at Policy Years 43 and 44.",
+    "evidence_hint": "Scan PV of Death Benefit column for the maximum value, read Policy Year"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Annual Premium for the last three policy years listed (53, 54, 55)?",
+    "answer": "The total is 70,613.00 (33,875.00 + 36,738.00 + 0.00).",
+    "evidence_hint": "Find Annual Premium for Policy Years 53, 54, 55, then sum"
+  },
+  {
+    "level": "L3",
+    "question": "Which Age has a PV of Benefits of 49,402.07, and how does it compare to the previous year?",
+    "answer": "Age 79 has a PV of Benefits of 49,402.07, which is an increase of 2.13 from the previous year's 49,399.94.",
+    "evidence_hint": "Find row with PV of Benefits 49,402.07, read Age, compare with previous row's PV of Benefits"
+  },
+  {
+    "level": "L3",
+    "question": "Is the PV of Net Premium always lower than the PV of Premiums for Policy Years 31 through 54?",
+    "answer": "Yes, the PV of Net Premium is consistently lower than the PV of Premiums for those years.",
+    "evidence_hint": "Compare PV of Net Premium and PV of Premiums columns for Policy Years 31-54"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PV of Death Benefit at Age 66 and Age 90?",
+    "answer": "The difference is 0.4062 (0.4062 - 0.0000).",
+    "evidence_hint": "Find PV of Death Benefit for Age 66 and Age 90, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a Net Premium greater than 10,000.00?",
+    "answer": "Six policy years (49 through 54) have a Net Premium greater than 10,000.00.",
+    "evidence_hint": "Count rows where Net Premium > 10,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PV of Death Benefit for Policy Years 31 and 32?",
+    "answer": "The sum is 0.8223 (0.4062 + 0.4161).",
+    "evidence_hint": "Find PV of Death Benefit for Policy Years 31 and 32, then add"
+  },
+  {
+    "level": "L3",
+    "question": "What is the increase in Annual Premium from Policy Year 53 to Policy Year 54?",
+    "answer": "The increase is 2,863.00 (36,738.00 - 33,875.00).",
+    "evidence_hint": "Find Annual Premium for Policy Year 53 and 54, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in PV of Benefits between the year it peaks and the subsequent year?",
+    "answer": "The difference is 240.44 (49,402.07 at Age 79 minus 49,161.63 at Age 80).",
+    "evidence_hint": "Find max PV of Benefits, find value in the next row, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the Death Benefit change value in the provided table?",
+    "answer": "It changes value only once, dropping from 100,000 to 0 at Policy Year 55.",
+    "evidence_hint": "Observe the Death Benefit column for changes in value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the Death Benefit and the PV of Death Benefit for Policy Year 55?",
+    "answer": "The product is 0, since both values are 0.",
+    "evidence_hint": "Find Death Benefit and PV of Death Benefit for Policy Year 55, then multiply"
+  },
+  {
+    "level": "L3",
+    "question": "Which Age has a Mortality Rate closest to 0.05000?",
+    "answer": "Age 81 has a Mortality Rate of 0.05261, which is closest to 0.05000.",
+    "evidence_hint": "Scan Mortality Rate column for value nearest to 0.05000, read Age"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PV of Premiums and PV of Benefits at Age 90?",
+    "answer": "The difference is 0.00, as both values are 0.00.",
+    "evidence_hint": "Find PV of Premiums and PV of Benefits for Age 90, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the value of 'v' decrease from Age 66 to Age 67?",
+    "answer": "It decreases by 0.01154 (0.31942 - 0.30788).",
+    "evidence_hint": "Find 'v' for Age 66 and Age 67, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the NLP äx for Policy Years 54 and 55?",
+    "answer": "The sum is 1.0000 (1.0000 + 0.0000).",
+    "evidence_hint": "Find NLP äx for Policy Years 54 and 55, then add"
+  },
+  {
+    "level": "L3",
+    "question": "Which Policy Year has an Annual Premium of 12,351.00, and what is the Net Premium for that year?",
+    "answer": "Policy Year 44 has an Annual Premium of 12,351.00, and its Net Premium is 5,539.61.",
+    "evidence_hint": "Find row with Annual Premium 12,351.00, read Policy Year and Net Premium"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Net Premium and Annual Premium at Age 85?",
+    "answer": "The difference is 14,554.24 (26,391.00 - 11,836.76).",
+    "evidence_hint": "Find Net Premium and Annual Premium for Age 85, then subtract"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a PV of Net Premium between 60,000.00 and 65,000.00?",
+    "answer": "Eight policy years (35, 36, 37, 38, 39, 46, 47, 48) fall in this range.",
+    "evidence_hint": "Count rows where PV of Net Premium is >= 60,000.00 and <= 65,000.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the PV of Benefits to the Death Benefit at Age 75?",
+    "answer": "The ratio is 0.4834812 (48,348.12 / 100,000).",
+    "evidence_hint": "Find PV of Benefits and Death Benefit for Age 75, then divide"
+  },
+  {
+    "level": "L3",
+    "question": "Which Age has the highest Mortality Rate, and what is the corresponding Minimum Cash Value?",
+    "answer": "Age 90 has the highest Mortality Rate (0.16549), and its Minimum Cash Value is 0.00.",
+    "evidence_hint": "Scan Mortality Rate column for max value, read Age and Minimum Cash Value"
+  }
+]

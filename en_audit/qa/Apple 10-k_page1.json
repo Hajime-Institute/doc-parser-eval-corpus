@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What form is this document?",
+    "answer": "FORM 10-K",
+    "evidence_hint": "Located in large bold text near the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact name of the registrant?",
+    "answer": "Apple Inc.",
+    "evidence_hint": "Found under the Apple logo, specified as the exact name of the Registrant."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Commission File Number?",
+    "answer": "001-36743",
+    "evidence_hint": "Located above the Apple logo."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fiscal year end date?",
+    "answer": "September 27, 2025",
+    "evidence_hint": "Found under the checked box for the ANNUAL REPORT."
+  },
+  {
+    "level": "L1",
+    "question": "What is the state of incorporation?",
+    "answer": "California",
+    "evidence_hint": "Located under the registrant name on the left side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the I.R.S. Employer Identification No.?",
+    "answer": "94-2404110",
+    "evidence_hint": "Located under the registrant name on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the address of the principal executive offices?",
+    "answer": "One Apple Park Way, Cupertino, California",
+    "evidence_hint": "Found in the address block on the left side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the zip code of the principal executive offices?",
+    "answer": "95014",
+    "evidence_hint": "Found in the address block on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the registrant's telephone number?",
+    "answer": "(408) 996-1010",
+    "evidence_hint": "Located centrally below the address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the trading symbol for the Common Stock?",
+    "answer": "AAPL",
+    "evidence_hint": "Found in the Section 12(b) securities table under 'Trading symbol(s)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the par value per share of the Common Stock?",
+    "answer": "$0.00001",
+    "evidence_hint": "Found in the 'Title of each class' column for the Common Stock."
+  },
+  {
+    "level": "L1",
+    "question": "On which exchange are the securities registered?",
+    "answer": "The Nasdaq Stock Market LLC",
+    "evidence_hint": "Found in the 'Name of each exchange on which registered' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the interest rate for the Notes due 2025?",
+    "answer": "0.000%",
+    "evidence_hint": "Found in the 'Title of each class' column for the 2025 Notes."
+  },
+  {
+    "level": "L1",
+    "question": "What is the interest rate for the Notes due 2042?",
+    "answer": "3.600%",
+    "evidence_hint": "Found in the 'Title of each class' column for the 2042 Notes."
+  },
+  {
+    "level": "L1",
+    "question": "Are there any securities registered pursuant to Section 12(g) of the Act?",
+    "answer": "None",
+    "evidence_hint": "Located below the Section 12(b) securities table."
+  },
+  {
+    "level": "L1",
+    "question": "Is the registrant a well-known seasoned issuer?",
+    "answer": "Yes",
+    "evidence_hint": "Found in the first 'Indicate by check mark' question at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "Is the registrant not required to file reports pursuant to Section 13 or Section 15(d)?",
+    "answer": "No",
+    "evidence_hint": "Found in the second 'Indicate by check mark' question at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "Under which act is the annual report filed?",
+    "answer": "SECURITIES EXCHANGE ACT OF 1934",
+    "evidence_hint": "Found next to the checked box for the ANNUAL REPORT."
+  },
+  {
+    "level": "L1",
+    "question": "What city is the SEC located in according to the header?",
+    "answer": "Washington, D.C.",
+    "evidence_hint": "Found in the header under SECURITIES AND EXCHANGE COMMISSION."
+  },
+  {
+    "level": "L1",
+    "question": "What is the zip code of the SEC?",
+    "answer": "20549",
+    "evidence_hint": "Found in the header next to Washington, D.C."
+  },
+  {
+    "level": "L2",
+    "question": "Which security has the trading symbol AAPL and where is it registered?",
+    "answer": "Common Stock, $0.00001 par value per share; The Nasdaq Stock Market LLC.",
+    "evidence_hint": "Cross-references the 'Title of each class' and 'Name of each exchange' columns for the AAPL symbol."
+  },
+  {
+    "level": "L2",
+    "question": "What is the trading symbol for the 1.625% Notes due 2026?",
+    "answer": "—",
+    "evidence_hint": "Looks up the 1.625% Notes in the table and checks the corresponding trading symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two notes listed that are due in 2029?",
+    "answer": "1.375% Notes and 3.050% Notes.",
+    "evidence_hint": "Scans the 'Title of each class' column for the year 2029."
+  },
+  {
+    "level": "L2",
+    "question": "What is the address and phone number of the registrant?",
+    "answer": "One Apple Park Way, Cupertino, California 95014; (408) 996-1010.",
+    "evidence_hint": "Combines the principal executive offices address block with the telephone number below it."
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of incorporation and the IRS EIN for Apple Inc.?",
+    "answer": "California; 94-2404110.",
+    "evidence_hint": "Combines the jurisdiction on the left with the Employer Identification No. on the right."
+  },
+  {
+    "level": "L2",
+    "question": "Which box is checked: Annual Report or Transition Report?",
+    "answer": "Annual Report.",
+    "evidence_hint": "Checks the status of the two checkboxes under the FORM 10-K heading."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the class of security that has a 0.500% rate, and when is it due?",
+    "answer": "0.500% Notes due 2031.",
+    "evidence_hint": "Locates the 0.500% rate in the table and reads the full title."
+  },
+  {
+    "level": "L2",
+    "question": "Does the registrant have securities registered under Section 12(b) and Section 12(g)?",
+    "answer": "Yes under Section 12(b), but None under Section 12(g).",
+    "evidence_hint": "Compares the populated Section 12(b) table with the 'None' statement for Section 12(g)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the trading symbol for the security with a $0.00001 par value?",
+    "answer": "AAPL.",
+    "evidence_hint": "Finds the par value in the title column and reads the adjacent trading symbol."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the exchange for the 2.000% Notes due 2027?",
+    "answer": "The Nasdaq Stock Market LLC.",
+    "evidence_hint": "Locates the 2027 Notes and reads the corresponding exchange column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the class of security with the highest interest rate listed?",
+    "answer": "3.600% Notes due 2042.",
+    "evidence_hint": "Scans the interest rates in the title column to find the maximum value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the class of security with the lowest interest rate listed?",
+    "answer": "0.000% Notes due 2025.",
+    "evidence_hint": "Scans the interest rates in the title column to find the minimum value."
+  },
+  {
+    "level": "L2",
+    "question": "How many classes of Notes are registered on The Nasdaq Stock Market LLC?",
+    "answer": "7.",
+    "evidence_hint": "Counts the rows in the table that contain 'Notes' and are registered on the specified exchange."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total number of securities classes registered pursuant to Section 12(b)?",
+    "answer": "8.",
+    "evidence_hint": "Counts all the rows listed under the Section 12(b) heading."
+  },
+  {
+    "level": "L2",
+    "question": "Is the box checked indicating the registrant is a well-known seasoned issuer, and what rule defines this?",
+    "answer": "Yes; Rule 405 of the Securities Act.",
+    "evidence_hint": "Combines the checked 'Yes' box with the rule cited in the same sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Is the box checked indicating the registrant is not required to file reports, and under what sections?",
+    "answer": "No; Section 13 or Section 15(d) of the Act.",
+    "evidence_hint": "Combines the checked 'No' box with the sections cited in the same sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the fiscal year end date for the Annual Report filed under Section 13 or 15(d)?",
+    "answer": "September 27, 2025.",
+    "evidence_hint": "Links the checked Annual Report box to its corresponding fiscal year end date."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Commission File Number for the company located at One Apple Park Way?",
+    "answer": "001-36743.",
+    "evidence_hint": "Connects the address block to the Commission File Number at the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the registrant with IRS EIN 94-2404110?",
+    "answer": "Apple Inc.",
+    "evidence_hint": "Connects the IRS EIN to the registrant name above it."
+  },
+  {
+    "level": "L2",
+    "question": "What is the trading symbol for the 3.050% Notes due 2029?",
+    "answer": "—",
+    "evidence_hint": "Locates the 3.050% Notes and reads the trading symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "Which security class is listed immediately after the Common Stock?",
+    "answer": "0.000% Notes due 2025.",
+    "evidence_hint": "Looks at the row directly below the Common Stock in the Section 12(b) table."
+  },
+  {
+    "level": "L2",
+    "question": "Which security class is listed immediately before the 0.500% Notes due 2031?",
+    "answer": "3.050% Notes due 2029.",
+    "evidence_hint": "Looks at the row directly above the 2031 Notes in the Section 12(b) table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interest rate of the Notes due in 2026?",
+    "answer": "1.625%.",
+    "evidence_hint": "Finds the year 2026 in the title column and extracts the percentage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interest rate of the Notes due in 2027?",
+    "answer": "2.000%.",
+    "evidence_hint": "Finds the year 2027 in the title column and extracts the percentage."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the exchange for the Common Stock?",
+    "answer": "The Nasdaq Stock Market LLC.",
+    "evidence_hint": "Locates the Common Stock row and reads the exchange column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the zip code for the principal executive offices in Cupertino?",
+    "answer": "95014.",
+    "evidence_hint": "Connects the city 'Cupertino' to the zip code on the right."
+  },
+  {
+    "level": "L2",
+    "question": "What is the area code for the registrant's telephone number?",
+    "answer": "408.",
+    "evidence_hint": "Extracts the area code from the telephone number (408) 996-1010."
+  },
+  {
+    "level": "L2",
+    "question": "What is the par value per share for the security with trading symbol AAPL?",
+    "answer": "$0.00001.",
+    "evidence_hint": "Locates AAPL in the trading symbol column and extracts the par value from the title."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any trading symbols listed for the Notes?",
+    "answer": "No, they are marked with '—'.",
+    "evidence_hint": "Observes the trading symbol column for all rows containing 'Notes'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the document and the name of the commission it is filed with?",
+    "answer": "FORM 10-K; SECURITIES AND EXCHANGE COMMISSION.",
+    "evidence_hint": "Combines the large form title with the commission name at the very top."
+  },
+  {
+    "level": "L3",
+    "question": "How many total checkboxes are visible on the page, and how many are checked?",
+    "answer": "6 checkboxes total, 3 are checked.",
+    "evidence_hint": "Counts 2 checkboxes for report type, 2 for well-known issuer, and 2 for not required to file. 1 is checked in each of the 3 sections."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in interest rates between the two Notes due in 2029?",
+    "answer": "1.675%.",
+    "evidence_hint": "Subtracts 1.375% from 3.050%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the interest rates for all Notes due in the 2020s (2025-2029)?",
+    "answer": "8.050%.",
+    "evidence_hint": "Adds 0.000 + 1.625 + 2.000 + 1.375 + 3.050."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average interest rate of the two Notes due in 2029?",
+    "answer": "2.2125%.",
+    "evidence_hint": "Calculates (1.375 + 3.050) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many years after the fiscal year end (2025) are the latest maturing Notes due?",
+    "answer": "17 years.",
+    "evidence_hint": "Subtracts 2025 from 2042."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the interest rates of the Notes due in 2026, 2027, and 2031 from lowest to highest.",
+    "answer": "0.500%, 1.625%, 2.000%.",
+    "evidence_hint": "Compares the rates for 2031 (0.500%), 2026 (1.625%), and 2027 (2.000%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which maturity year has more than one class of Notes listed?",
+    "answer": "2029.",
+    "evidence_hint": "Observes that 2029 appears twice in the Section 12(b) table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of digits in the IRS Employer Identification No. (excluding the hyphen)?",
+    "answer": "9.",
+    "evidence_hint": "Counts the digits in 94-2404110."
+  },
+  {
+    "level": "L3",
+    "question": "How many classes of securities listed under Section 12(b) are NOT Common Stock?",
+    "answer": "7.",
+    "evidence_hint": "Subtracts the 1 Common Stock row from the 8 total rows."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed Section 12(b) securities have a specific trading symbol provided?",
+    "answer": "12.5%.",
+    "evidence_hint": "Calculates 1 out of 8 total securities."
+  },
+  {
+    "level": "L3",
+    "question": "Are all the securities listed under Section 12(b) registered on the same exchange?",
+    "answer": "Yes.",
+    "evidence_hint": "Observes that 'The Nasdaq Stock Market LLC' is listed for every row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maturity years between the earliest and latest Notes listed?",
+    "answer": "17 years.",
+    "evidence_hint": "Subtracts 2025 from 2042."
+  },
+  {
+    "level": "L3",
+    "question": "How many Notes have an interest rate strictly greater than 1.500% and strictly less than 3.000%?",
+    "answer": "2.",
+    "evidence_hint": "Identifies the 1.625% and 2.000% Notes."
+  },
+  {
+    "level": "L3",
+    "question": "If you bought 100,000 shares of Common Stock at par value, what would be the total par value?",
+    "answer": "$1.00.",
+    "evidence_hint": "Multiplies 100,000 by $0.00001."
+  },
+  {
+    "level": "L3",
+    "question": "Which Note has an interest rate exactly four times the 0.500% Notes?",
+    "answer": "2.000% Notes due 2027.",
+    "evidence_hint": "Multiplies 0.500% by 4 to get 2.000%, then finds the corresponding Note."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of checked boxes to unchecked boxes in the 'Indicate by check mark' section at the bottom?",
+    "answer": "1:1.",
+    "evidence_hint": "Counts 2 checked boxes and 2 unchecked boxes in the bottom section."
+  },
+  {
+    "level": "L3",
+    "question": "How many years separate the maturity of the 1.625% Notes and the 2.000% Notes?",
+    "answer": "1 year.",
+    "evidence_hint": "Subtracts 2026 from 2027."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in interest rates between the highest yielding Note and the lowest yielding Note?",
+    "answer": "3.600%.",
+    "evidence_hint": "Subtracts 0.000% from 3.600%."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters (including letters and numbers, excluding symbols) are in the trading symbol for the Common Stock?",
+    "answer": "4.",
+    "evidence_hint": "Counts the letters in 'AAPL'."
+  },
+  {
+    "level": "L3",
+    "question": "Is the fiscal year end date in the first half or the second half of the calendar year?",
+    "answer": "Second half.",
+    "evidence_hint": "Determines that September is in the second half of the year."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'California' appear in the address and jurisdiction sections combined?",
+    "answer": "2.",
+    "evidence_hint": "Counts 'California' under the registrant name and in the Cupertino address."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the maturity years for the two Notes that have an interest rate above 3.000%?",
+    "answer": "4071.",
+    "evidence_hint": "Adds 2029 (for 3.050%) and 2042 (for 3.600%)."
+  },
+  {
+    "level": "L3",
+    "question": "How many classes of Notes mature in the 2030s?",
+    "answer": "1.",
+    "evidence_hint": "Identifies only the 2031 Notes."
+  },
+  {
+    "level": "L3",
+    "question": "How many classes of Notes mature in the 2040s?",
+    "answer": "1.",
+    "evidence_hint": "Identifies only the 2042 Notes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of securities registered under Section 12(g)?",
+    "answer": "0.",
+    "evidence_hint": "Reads 'None' next to Section 12(g)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the company have more classes of Notes maturing before 2030 or after 2030?",
+    "answer": "Before 2030.",
+    "evidence_hint": "Compares 5 classes before 2030 to 2 classes after 2030."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the zip code of the SEC and the zip code of Apple Inc.?",
+    "answer": "74465.",
+    "evidence_hint": "Calculates |20549 - 95014|."
+  },
+  {
+    "level": "L3",
+    "question": "How many Notes have an interest rate of exactly 0.000%?",
+    "answer": "1.",
+    "evidence_hint": "Counts the 2025 Notes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the interest rates of the two Notes due in 2029?",
+    "answer": "4.19375.",
+    "evidence_hint": "Multiplies 1.375 by 3.050."
+  },
+  {
+    "level": "L3",
+    "question": "Which is higher: the interest rate of the Notes due in 2031 or the Notes due in 2025?",
+    "answer": "Notes due in 2031.",
+    "evidence_hint": "Compares 0.500% to 0.000%."
+  },
+  {
+    "level": "L3",
+    "question": "How many total columns are in the 'Securities registered pursuant to Section 12(b)' table?",
+    "answer": "3.",
+    "evidence_hint": "Counts 'Title of each class', 'Trading symbol(s)', and 'Name of each exchange...'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median interest rate of the 7 classes of Notes listed?",
+    "answer": "1.625%.",
+    "evidence_hint": "Orders the rates (0.000, 0.500, 1.375, 1.625, 2.000, 3.050, 3.600) and finds the middle value."
+  },
+  {
+    "level": "L3",
+    "question": "How many Notes have an interest rate starting with the digit '1'?",
+    "answer": "2.",
+    "evidence_hint": "Identifies 1.625% and 1.375%."
+  },
+  {
+    "level": "L3",
+    "question": "How many Notes have an interest rate starting with the digit '3'?",
+    "answer": "2.",
+    "evidence_hint": "Identifies 3.050% and 3.600%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the interest rates for the Notes maturing after 2030?",
+    "answer": "4.100%.",
+    "evidence_hint": "Adds 0.500% (2031) and 3.600% (2042)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maturity years between the two Notes with the lowest interest rates?",
+    "answer": "6 years.",
+    "evidence_hint": "Subtracts 2025 (0.000%) from 2031 (0.500%)."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Notes listed that mature in an even-numbered year?",
+    "answer": "Yes, 2026 and 2042.",
+    "evidence_hint": "Checks the maturity years for even numbers."
+  },
+  {
+    "level": "L3",
+    "question": "How many Notes mature in an odd-numbered year?",
+    "answer": "5.",
+    "evidence_hint": "Counts 2025, 2027, 2029, 2029, and 2031."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the Section 12(b) securities table (excluding the header)?",
+    "answer": "8.",
+    "evidence_hint": "Counts 1 Common Stock row and 7 Notes rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which Note has an interest rate that is exactly 0.375% higher than the 1.625% Notes?",
+    "answer": "2.000% Notes due 2027.",
+    "evidence_hint": "Adds 0.375% to 1.625% to get 2.000%."
+  },
+  {
+    "level": "L3",
+    "question": "Which Note has an interest rate that is exactly 0.250% lower than the 1.625% Notes?",
+    "answer": "1.375% Notes due 2029.",
+    "evidence_hint": "Subtracts 0.250% from 1.625% to get 1.375%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the digits in the Commission File Number (ignoring the hyphen and leading zeros)?",
+    "answer": "24.",
+    "evidence_hint": "Adds 1 + 3 + 6 + 7 + 4 + 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the digits in the zip code for Cupertino?",
+    "answer": "19.",
+    "evidence_hint": "Adds 9 + 5 + 0 + 1 + 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the exact name of the registrant?",
+    "answer": "2.",
+    "evidence_hint": "Counts the words in 'Apple Inc.'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the interest rate of the longest-maturing Note and the shortest-maturing Note?",
+    "answer": "3.600%.",
+    "evidence_hint": "Subtracts 0.000% (2025) from 3.600% (2042)."
+  },
+  {
+    "level": "L3",
+    "question": "If the par value per share is $0.00001, how many shares equal $1 in par value?",
+    "answer": "100,000.",
+    "evidence_hint": "Divides 1 by 0.00001."
+  },
+  {
+    "level": "L3",
+    "question": "How many checkboxes are associated with the 'well-known seasoned issuer' question?",
+    "answer": "2.",
+    "evidence_hint": "Counts the 'Yes' and 'No' checkboxes for that specific question."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Indicate by check mark' questions at the bottom, do the checked boxes align in the same column?",
+    "answer": "No.",
+    "evidence_hint": "Observes that the first question has 'Yes' checked, while the second has 'No' checked."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of distinct maturity years listed for the Notes?",
+    "answer": "6.",
+    "evidence_hint": "Counts unique years: 2025, 2026, 2027, 2029, 2031, 2042."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the maturity years of all Notes listed?",
+    "answer": "14209.",
+    "evidence_hint": "Adds 2025 + 2026 + 2027 + 2029 + 2029 + 2031 + 2042."
+  }
+]

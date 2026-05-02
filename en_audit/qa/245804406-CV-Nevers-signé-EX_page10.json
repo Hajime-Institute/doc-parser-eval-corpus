@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of section 1.1?",
+    "answer": "1.1. La géographie des quartiers prioritaires",
+    "evidence_hint": "Title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the decree mentioned in the text?",
+    "answer": "28 décembre 2023",
+    "evidence_hint": "First sentence of the text."
+  },
+  {
+    "level": "L1",
+    "question": "How many priority neighborhoods are there in the agglomeration of Nevers?",
+    "answer": "3",
+    "evidence_hint": "Text states 'l’agglomération de Nevers compte désormais 3 quartiers prioritaires'."
+  },
+  {
+    "level": "L1",
+    "question": "In which commune are all the priority neighborhoods located?",
+    "answer": "Nevers",
+    "evidence_hint": "Text states 'tous situés sur la commune de Nevers'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the code for the neighborhood Grande Pâture – Les Montôts?",
+    "answer": "QN05801M",
+    "evidence_hint": "First bullet point in the list."
+  },
+  {
+    "level": "L1",
+    "question": "What is the code for the neighborhood Le Banlay?",
+    "answer": "QN05802M",
+    "evidence_hint": "Second bullet point in the list."
+  },
+  {
+    "level": "L1",
+    "question": "What is the code for the neighborhood Bords de Loire – Courlis – La Baratte?",
+    "answer": "QN05803M",
+    "evidence_hint": "Third bullet point in the list."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total population of the priority neighborhoods according to the bottom text?",
+    "answer": "5 700 habitants",
+    "evidence_hint": "Footer text below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What data source and year are used for the total population of 5 700?",
+    "answer": "données FILOSOFI 2019",
+    "evidence_hint": "Parentheses in the footer text."
+  },
+  {
+    "level": "L1",
+    "question": "How is the total population of 5 700 rounded according to the text?",
+    "answer": "arrondies à la centaine supérieure",
+    "evidence_hint": "Parentheses in the footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the number of inhabitants for Grande Pâture – Les Montôts?",
+    "answer": "1600",
+    "evidence_hint": "Table row 1, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the median income for Le Banlay?",
+    "answer": "7 193 €",
+    "evidence_hint": "Table row 2, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the poverty rate for Grande Pâture – Les Montôts?",
+    "answer": "51,4 %",
+    "evidence_hint": "Table row 1, column 4."
+  },
+  {
+    "level": "L1",
+    "question": "What is the employment rate for Le Banlay?",
+    "answer": "31,8 %",
+    "evidence_hint": "Table row 2, column 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage of single-parent families in Grande Pâture – Les Montôts?",
+    "answer": "26,7 %",
+    "evidence_hint": "Table row 1, column 6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of 16-25 year olds not in school and unemployed in Le Banlay?",
+    "answer": "38,5 %",
+    "evidence_hint": "Table row 2, column 7."
+  },
+  {
+    "level": "L1",
+    "question": "What data source and year are used for 'Nombre d’habitants' in the table?",
+    "answer": "FILOSOFI 2019",
+    "evidence_hint": "Table header for column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What data source and year are used for 'Taux d’emploi' in the table?",
+    "answer": "recensement 2019",
+    "evidence_hint": "Table header for column 5."
+  },
+  {
+    "level": "L1",
+    "question": "What data source and year are used for 'Part des 16-25 ans non scolarisés et sans emploi'?",
+    "answer": "recensement 2018",
+    "evidence_hint": "Table header for column 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "10",
+    "evidence_hint": "Page number at the bottom center."
+  },
+  {
+    "level": "L2",
+    "question": "Which neighborhood corresponds to the code QN05802M, and what is its median income?",
+    "answer": "Le Banlay, with a median income of 7 193 €.",
+    "evidence_hint": "Match code from bullet list to table row 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the poverty rate for the neighborhood that has 1700 inhabitants?",
+    "answer": "51,7 %",
+    "evidence_hint": "Find 1700 in column 2, read column 4."
+  },
+  {
+    "level": "L2",
+    "question": "For the neighborhood Grande Pâture – Les Montôts, what are the employment rate and the poverty rate?",
+    "answer": "The employment rate is 32,6 % and the poverty rate is 51,4 %.",
+    "evidence_hint": "Table row 1, columns 4 and 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the median income specifically for the 'Bords de Loire' part of the third neighborhood?",
+    "answer": "6 734 €",
+    "evidence_hint": "Table row 3, column 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the median income specifically for the 'Baratte-Courlis' part?",
+    "answer": "8 275 €",
+    "evidence_hint": "Table row 4 (sub-row), column 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the poverty rate associated with the median income of 8 275 €?",
+    "answer": "45,9 %",
+    "evidence_hint": "Table row 4 (sub-row), columns 3 and 4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of single-parent families for the 'Bords de Loire' part?",
+    "answer": "41,5 %",
+    "evidence_hint": "Table row 3, column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the employment rate for the 'Baratte-Courlis' part?",
+    "answer": "33,5 %",
+    "evidence_hint": "Table row 4 (sub-row), column 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of 16-25 year olds not in school and unemployed for the 'Bords de Loire' part?",
+    "answer": "51,5 %",
+    "evidence_hint": "Table row 3, column 7."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of 16-25 year olds not in school and unemployed for the 'Baratte-Courlis' part?",
+    "answer": "30,6 %",
+    "evidence_hint": "Table row 4 (sub-row), column 7."
+  },
+  {
+    "level": "L2",
+    "question": "Which neighborhood has a median income of 7 193 €, and what is its code?",
+    "answer": "Le Banlay, code QN05802M.",
+    "evidence_hint": "Match income in table to bullet list."
+  },
+  {
+    "level": "L2",
+    "question": "What is the number of inhabitants for the neighborhood with a poverty rate of 51,4 %?",
+    "answer": "1600",
+    "evidence_hint": "Find 51,4 % in column 4, read column 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the employment rate for the neighborhood that has 1600 inhabitants?",
+    "answer": "32,6 %",
+    "evidence_hint": "Find 1600 in column 2, read column 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of single-parent families in the neighborhood with code QN05801M?",
+    "answer": "26,7 %",
+    "evidence_hint": "Match code to Grande Pâture, read column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of 16-25 year olds not in school and unemployed in the neighborhood with code QN05802M?",
+    "answer": "38,5 %",
+    "evidence_hint": "Match code to Le Banlay, read column 7."
+  },
+  {
+    "level": "L2",
+    "question": "For the neighborhood with 2400 inhabitants, what are the two different median incomes listed?",
+    "answer": "6 734 € and 8 275 €.",
+    "evidence_hint": "Find 2400 in column 2, read column 3 for both sub-rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the poverty rate for the Bords de Loire part of the neighborhood with 2400 inhabitants?",
+    "answer": "50,7 %",
+    "evidence_hint": "Find 2400, look at Bords de Loire sub-row, read column 4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the employment rate for the Bords de Loire part of the neighborhood with 2400 inhabitants?",
+    "answer": "27,2 %",
+    "evidence_hint": "Find 2400, look at Bords de Loire sub-row, read column 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of single-parent families for the Baratte-Courlis part of the neighborhood with 2400 inhabitants?",
+    "answer": "26,6 %",
+    "evidence_hint": "Find 2400, look at Baratte-Courlis sub-row, read column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the poverty rate for the Baratte-Courlis part of the neighborhood with 2400 inhabitants?",
+    "answer": "45,9 %",
+    "evidence_hint": "Find 2400, look at Baratte-Courlis sub-row, read column 4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the code for the neighborhood that has 2400 inhabitants?",
+    "answer": "QN05803M",
+    "evidence_hint": "Find 2400 in table, match name to bullet list."
+  },
+  {
+    "level": "L2",
+    "question": "What is the poverty rate for the neighborhood with code QN05803M?",
+    "answer": "50,7 % (for Bords de Loire) and 45,9 % (for Baratte-Courlis).",
+    "evidence_hint": "Match code to Bords de Loire, read column 4 for both sub-rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the employment rate for the neighborhood with a median income of 7 193 €?",
+    "answer": "31,8 %",
+    "evidence_hint": "Find 7 193 € in column 3, read column 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the employment rate for the neighborhood with 1700 inhabitants?",
+    "answer": "31,8 %",
+    "evidence_hint": "Find 1700 in column 2, read column 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of single-parent families for the neighborhood with 1700 inhabitants?",
+    "answer": "40,8 %",
+    "evidence_hint": "Find 1700 in column 2, read column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of 16-25 year olds not in school and unemployed for the neighborhood with 1700 inhabitants?",
+    "answer": "38,5 %",
+    "evidence_hint": "Find 1700 in column 2, read column 7."
+  },
+  {
+    "level": "L2",
+    "question": "What is the median income for the neighborhood with 1600 inhabitants?",
+    "answer": "7 723 €",
+    "evidence_hint": "Find 1600 in column 2, read column 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of single-parent families for the neighborhood with a poverty rate of 51,4 %?",
+    "answer": "26,7 %",
+    "evidence_hint": "Find 51,4 % in column 4, read column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of single-parent families for the neighborhood with 1600 inhabitants?",
+    "answer": "26,7 %",
+    "evidence_hint": "Find 1600 in column 2, read column 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of 16-25 year olds not in school and unemployed for the neighborhood with 1600 inhabitants?",
+    "answer": "27,2 %",
+    "evidence_hint": "Find 1600 in column 2, read column 7."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the highest poverty rate, and what is the rate?",
+    "answer": "Le Banlay has the highest poverty rate at 51,7 %.",
+    "evidence_hint": "Compare values in column 4: 51,4 %, 51,7 %, 50,7 %, 45,9 %."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the lowest poverty rate, and what is the rate?",
+    "answer": "The Baratte-Courlis part has the lowest poverty rate at 45,9 %.",
+    "evidence_hint": "Compare values in column 4: 51,4 %, 51,7 %, 50,7 %, 45,9 %."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the highest median income overall?",
+    "answer": "The Baratte-Courlis part has the highest median income at 8 275 €.",
+    "evidence_hint": "Compare values in column 3: 7 723, 7 193, 6 734, 8 275."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the lowest median income overall?",
+    "answer": "The Bords de Loire part has the lowest median income at 6 734 €.",
+    "evidence_hint": "Compare values in column 3: 7 723, 7 193, 6 734, 8 275."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in median income between Grande Pâture – Les Montôts and Le Banlay?",
+    "answer": "The difference is 530 € (7 723 € - 7 193 €).",
+    "evidence_hint": "Subtract 7 193 from 7 723."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in median income between the Baratte-Courlis part and the Bords de Loire part?",
+    "answer": "The difference is 1 541 € (8 275 € - 6 734 €).",
+    "evidence_hint": "Subtract 6 734 from 8 275."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the highest employment rate?",
+    "answer": "The Baratte-Courlis part has the highest employment rate at 33,5 %.",
+    "evidence_hint": "Compare values in column 5: 32,6 %, 31,8 %, 27,2 %, 33,5 %."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the lowest employment rate?",
+    "answer": "The Bords de Loire part has the lowest employment rate at 27,2 %.",
+    "evidence_hint": "Compare values in column 5: 32,6 %, 31,8 %, 27,2 %, 33,5 %."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in employment rate between the Baratte-Courlis part and the Bords de Loire part?",
+    "answer": "The difference is 6,3 % (33,5 % - 27,2 %).",
+    "evidence_hint": "Subtract 27,2 from 33,5."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the highest percentage of single-parent families?",
+    "answer": "The Bords de Loire part has the highest percentage at 41,5 %.",
+    "evidence_hint": "Compare values in column 6: 26,7 %, 40,8 %, 41,5 %, 26,6 %."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the lowest percentage of single-parent families?",
+    "answer": "The Baratte-Courlis part has the lowest percentage at 26,6 %.",
+    "evidence_hint": "Compare values in column 6: 26,7 %, 40,8 %, 41,5 %, 26,6 %."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the percentage of single-parent families between Le Banlay and Grande Pâture – Les Montôts?",
+    "answer": "The difference is 14,1 % (40,8 % - 26,7 %).",
+    "evidence_hint": "Subtract 26,7 from 40,8."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the highest share of 16-25 year olds not in school and unemployed?",
+    "answer": "The Bords de Loire part has the highest share at 51,5 %.",
+    "evidence_hint": "Compare values in column 7: 27,2 %, 38,5 %, 51,5 %, 30,6 %."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the lowest share of 16-25 year olds not in school and unemployed?",
+    "answer": "Grande Pâture – Les Montôts has the lowest share at 27,2 %.",
+    "evidence_hint": "Compare values in column 7: 27,2 %, 38,5 %, 51,5 %, 30,6 %."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the share of 16-25 year olds not in school and unemployed between the Bords de Loire part and the Baratte-Courlis part?",
+    "answer": "The difference is 20,9 % (51,5 % - 30,6 %).",
+    "evidence_hint": "Subtract 30,6 from 51,5."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three main neighborhoods by number of inhabitants from highest to lowest.",
+    "answer": "Bords de Loire – Courlis – La Baratte (2400), Le Banlay (1700), Grande Pâture – Les Montôts (1600).",
+    "evidence_hint": "Sort column 2 descending."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three main neighborhoods by median income (using the first listed value for the third) from highest to lowest.",
+    "answer": "Grande Pâture – Les Montôts (7 723 €), Le Banlay (7 193 €), Bords de Loire – Courlis – La Baratte (6 734 €).",
+    "evidence_hint": "Sort column 3 descending using the main row values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three main neighborhoods by poverty rate (using the first listed value for the third) from highest to lowest.",
+    "answer": "Le Banlay (51,7 %), Grande Pâture – Les Montôts (51,4 %), Bords de Loire – Courlis – La Baratte (50,7 %).",
+    "evidence_hint": "Sort column 4 descending using the main row values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three main neighborhoods by employment rate (using the first listed value for the third) from highest to lowest.",
+    "answer": "Grande Pâture – Les Montôts (32,6 %), Le Banlay (31,8 %), Bords de Loire – Courlis – La Baratte (27,2 %).",
+    "evidence_hint": "Sort column 5 descending using the main row values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three main neighborhoods by percentage of single-parent families (using the first listed value for the third) from highest to lowest.",
+    "answer": "Bords de Loire – Courlis – La Baratte (41,5 %), Le Banlay (40,8 %), Grande Pâture – Les Montôts (26,7 %).",
+    "evidence_hint": "Sort column 6 descending using the main row values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three main neighborhoods by share of 16-25 year olds not in school and unemployed (using the first listed value for the third) from highest to lowest.",
+    "answer": "Bords de Loire – Courlis – La Baratte (51,5 %), Le Banlay (38,5 %), Grande Pâture – Les Montôts (27,2 %).",
+    "evidence_hint": "Sort column 7 descending using the main row values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of inhabitants in the three priority neighborhoods according to the table?",
+    "answer": "5 700 inhabitants (1600 + 1700 + 2400).",
+    "evidence_hint": "Sum the values in column 2."
+  },
+  {
+    "level": "L3",
+    "question": "How does the sum of inhabitants from the table compare to the total population mentioned in the text at the bottom?",
+    "answer": "They are exactly the same (5 700).",
+    "evidence_hint": "Compare sum of column 2 to the footer text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average number of inhabitants per priority neighborhood based on the table?",
+    "answer": "1 900 inhabitants per neighborhood.",
+    "evidence_hint": "Divide 5700 by 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood's median income is closest to 7 000 €?",
+    "answer": "Le Banlay, with 7 193 €.",
+    "evidence_hint": "Compare absolute differences: |7723-7000|=723, |7193-7000|=193, |6734-7000|=266, |8275-7000|=1275."
+  },
+  {
+    "level": "L3",
+    "question": "Which part of Bords de Loire – Courlis – La Baratte has a higher poverty rate?",
+    "answer": "The Bords de Loire part (50,7 % vs 45,9 %).",
+    "evidence_hint": "Compare 50,7 % and 45,9 % in column 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which part of Bords de Loire – Courlis – La Baratte has a higher employment rate?",
+    "answer": "The Baratte-Courlis part (33,5 % vs 27,2 %).",
+    "evidence_hint": "Compare 27,2 % and 33,5 % in column 5."
+  },
+  {
+    "level": "L3",
+    "question": "Which part of Bords de Loire – Courlis – La Baratte has a higher percentage of single-parent families?",
+    "answer": "The Bords de Loire part (41,5 % vs 26,6 %).",
+    "evidence_hint": "Compare 41,5 % and 26,6 % in column 6."
+  },
+  {
+    "level": "L3",
+    "question": "Which part of Bords de Loire – Courlis – La Baratte has a higher share of 16-25 year olds not in school and unemployed?",
+    "answer": "The Bords de Loire part (51,5 % vs 30,6 %).",
+    "evidence_hint": "Compare 51,5 % and 30,6 % in column 7."
+  },
+  {
+    "level": "L3",
+    "question": "Is the poverty rate higher in Le Banlay or in Grande Pâture – Les Montôts?",
+    "answer": "It is higher in Le Banlay (51,7 % vs 51,4 %).",
+    "evidence_hint": "Compare 51,7 % and 51,4 %."
+  },
+  {
+    "level": "L3",
+    "question": "Is the employment rate higher in Le Banlay or in Grande Pâture – Les Montôts?",
+    "answer": "It is higher in Grande Pâture – Les Montôts (32,6 % vs 31,8 %).",
+    "evidence_hint": "Compare 32,6 % and 31,8 %."
+  },
+  {
+    "level": "L3",
+    "question": "Is the percentage of single-parent families higher in Le Banlay or in Grande Pâture – Les Montôts?",
+    "answer": "It is higher in Le Banlay (40,8 % vs 26,7 %).",
+    "evidence_hint": "Compare 40,8 % and 26,7 %."
+  },
+  {
+    "level": "L3",
+    "question": "Is the share of 16-25 year olds not in school and unemployed higher in Le Banlay or in Grande Pâture – Les Montôts?",
+    "answer": "It is higher in Le Banlay (38,5 % vs 27,2 %).",
+    "evidence_hint": "Compare 38,5 % and 27,2 %."
+  },
+  {
+    "level": "L3",
+    "question": "How many neighborhoods or sub-parts have a poverty rate above 50%?",
+    "answer": "Three (Grande Pâture, Le Banlay, and the Bords de Loire part).",
+    "evidence_hint": "Count values > 50 in column 4: 51,4, 51,7, 50,7."
+  },
+  {
+    "level": "L3",
+    "question": "How many neighborhoods or sub-parts have an employment rate below 30%?",
+    "answer": "One (the Bords de Loire part at 27,2 %).",
+    "evidence_hint": "Count values < 30 in column 5: 27,2."
+  },
+  {
+    "level": "L3",
+    "question": "How many neighborhoods or sub-parts have a percentage of single-parent families above 40%?",
+    "answer": "Two (Le Banlay and the Bords de Loire part).",
+    "evidence_hint": "Count values > 40 in column 6: 40,8, 41,5."
+  },
+  {
+    "level": "L3",
+    "question": "How many neighborhoods or sub-parts have a share of 16-25 year olds not in school and unemployed above 50%?",
+    "answer": "One (the Bords de Loire part at 51,5 %).",
+    "evidence_hint": "Count values > 50 in column 7: 51,5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest median incomes shown in the table?",
+    "answer": "1 541 € (8 275 € - 6 734 €).",
+    "evidence_hint": "Subtract min (6 734) from max (8 275)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest poverty rates shown in the table?",
+    "answer": "5,8 % (51,7 % - 45,9 %).",
+    "evidence_hint": "Subtract min (45,9) from max (51,7)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest employment rates shown in the table?",
+    "answer": "6,3 % (33,5 % - 27,2 %).",
+    "evidence_hint": "Subtract min (27,2) from max (33,5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest percentages of single-parent families shown in the table?",
+    "answer": "14,9 % (41,5 % - 26,6 %).",
+    "evidence_hint": "Subtract min (26,6) from max (41,5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest shares of 16-25 year olds not in school and unemployed shown in the table?",
+    "answer": "24,3 % (51,5 % - 27,2 %).",
+    "evidence_hint": "Subtract min (27,2) from max (51,5)."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood has a poverty rate of exactly 51,7 %, and how does its median income compare to Grande Pâture – Les Montôts?",
+    "answer": "Le Banlay. Its median income (7 193 €) is lower than that of Grande Pâture – Les Montôts (7 723 €).",
+    "evidence_hint": "Find 51,7 % in column 4, then compare column 3 values."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood has exactly 2400 inhabitants, and how many sub-parts are its statistics divided into?",
+    "answer": "Bords de Loire – Courlis – La Baratte, which is divided into 2 sub-parts.",
+    "evidence_hint": "Find 2400 in column 2, observe the two sub-rows for columns 3-7."
+  },
+  {
+    "level": "L3",
+    "question": "If you add the number of inhabitants of Grande Pâture – Les Montôts and Le Banlay, what is the total?",
+    "answer": "3 300 inhabitants.",
+    "evidence_hint": "Sum 1600 and 1700."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the population of Bords de Loire – Courlis – La Baratte compared to Le Banlay?",
+    "answer": "It is larger by 700 inhabitants.",
+    "evidence_hint": "Subtract 1700 from 2400."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the population of Bords de Loire – Courlis – La Baratte compared to Grande Pâture – Les Montôts?",
+    "answer": "It is larger by 800 inhabitants.",
+    "evidence_hint": "Subtract 1600 from 2400."
+  },
+  {
+    "level": "L3",
+    "question": "Which data source is used more frequently in the table headers: FILOSOFI 2019 or recensement 2019?",
+    "answer": "FILOSOFI 2019 is used more frequently (3 times vs 2 times for recensement 2019).",
+    "evidence_hint": "Count occurrences in headers."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any neighborhoods where the employment rate is higher than the poverty rate?",
+    "answer": "No, the poverty rate is always higher than the employment rate.",
+    "evidence_hint": "Compare column 4 and column 5 for all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which neighborhood or sub-part has the largest gap between its poverty rate and employment rate?",
+    "answer": "The Bords de Loire part has the largest gap at 23,5 % (50,7 % - 27,2 %).",
+    "evidence_hint": "Calculate differences between column 4 and 5 for all rows."
+  }
+]

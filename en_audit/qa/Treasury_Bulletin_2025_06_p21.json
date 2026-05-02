@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number shown in the document?",
+    "answer": "The page number is 14.",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact title of the first chart?",
+    "answer": "The title is 'CHART FFO-A.—Monthly Receipts and Outlays, 2024-2025'.",
+    "evidence_hint": "Heading above the top line chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact title of the second chart?",
+    "answer": "The title is 'CHART FFO-B.—Budget Receipts by Source, Fiscal Year to Date, 2024-2025'.",
+    "evidence_hint": "Heading above the bottom bar chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement specified for CHART FFO-A?",
+    "answer": "The unit is '(In billions of dollars)'.",
+    "evidence_hint": "Text immediately below the title of CHART FFO-A."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the Y-axis of CHART FFO-A?",
+    "answer": "The maximum value is 700.0.",
+    "evidence_hint": "Top label on the Y-axis of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum value on the Y-axis of CHART FFO-A?",
+    "answer": "The minimum value is 0.0.",
+    "evidence_hint": "Bottom label on the Y-axis of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the Y-axis of CHART FFO-B?",
+    "answer": "The maximum value is 1200.",
+    "evidence_hint": "Top label on the Y-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum value on the Y-axis of CHART FFO-B?",
+    "answer": "The minimum value is 0.",
+    "evidence_hint": "Bottom label on the Y-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first month listed on the X-axis of CHART FFO-A?",
+    "answer": "The first month listed is Mar.",
+    "evidence_hint": "Far left label on the X-axis of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last month listed on the X-axis of CHART FFO-A?",
+    "answer": "The last month listed is Mar.",
+    "evidence_hint": "Far right label on the X-axis of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first category listed on the X-axis of CHART FFO-B?",
+    "answer": "The first category is 'Individual income taxes'.",
+    "evidence_hint": "Far left label on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second category listed on the X-axis of CHART FFO-B?",
+    "answer": "The second category is 'Social insurance and retirement receipts'.",
+    "evidence_hint": "Second label from the left on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the third category listed on the X-axis of CHART FFO-B?",
+    "answer": "The third category is 'Corporate income taxes'.",
+    "evidence_hint": "Third label from the left on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fourth category listed on the X-axis of CHART FFO-B?",
+    "answer": "The fourth category is 'Misc. Receipts'.",
+    "evidence_hint": "Fourth label from the left on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fifth category listed on the X-axis of CHART FFO-B?",
+    "answer": "The fifth category is 'Excise taxes'.",
+    "evidence_hint": "Fifth label from the left on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sixth category listed on the X-axis of CHART FFO-B?",
+    "answer": "The sixth category is 'Custom duties'.",
+    "evidence_hint": "Sixth label from the left on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the seventh category listed on the X-axis of CHART FFO-B?",
+    "answer": "The seventh category is 'Estate/gift taxes'.",
+    "evidence_hint": "Far right label on the X-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What are the four items listed in the legend of CHART FFO-A?",
+    "answer": "The items are 'On-budget receipts', 'Off-budget receipts', 'On-budget outlays', and 'Off-budget outlays'.",
+    "evidence_hint": "Legend on the right side of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two years listed in the legend of CHART FFO-B?",
+    "answer": "The years are 2024 and 2025.",
+    "evidence_hint": "Legend at the bottom of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the footnote in CHART FFO-B?",
+    "answer": "The text is '*Prior-year data are for the comparable year'.",
+    "evidence_hint": "Bottom right corner of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what color is used to represent 'On-budget receipts'?",
+    "answer": "The color blue is used.",
+    "evidence_hint": "Legend of CHART FFO-A matching the blue line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what color is used to represent 'Off-budget receipts'?",
+    "answer": "The color orange is used.",
+    "evidence_hint": "Legend of CHART FFO-A matching the orange line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what color is used to represent 'On-budget outlays'?",
+    "answer": "The color dark red is used.",
+    "evidence_hint": "Legend of CHART FFO-A matching the dark red line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what color is used to represent 'Off-budget outlays'?",
+    "answer": "The color green is used.",
+    "evidence_hint": "Legend of CHART FFO-A matching the green line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, what color represents the data for the year 2024?",
+    "answer": "The color blue represents 2024.",
+    "evidence_hint": "Legend at the bottom of CHART FFO-B."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, what color represents the data for the year 2025?",
+    "answer": "The color red represents 2025.",
+    "evidence_hint": "Legend at the bottom of CHART FFO-B."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, during which month does the 'On-budget receipts' line reach its highest peak?",
+    "answer": "It reaches its highest peak in April.",
+    "evidence_hint": "The highest point of the blue line aligns with 'Apr' on the X-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Based on CHART FFO-A, what is the approximate peak value of 'On-budget receipts' in April?",
+    "answer": "The approximate peak value is 650.0 billion dollars.",
+    "evidence_hint": "The blue line peaks halfway between 600.0 and 700.0 in April."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what is the approximate value of 'On-budget outlays' in August?",
+    "answer": "The approximate value is 350.0 billion dollars.",
+    "evidence_hint": "The dark red line dips halfway between 300.0 and 400.0 in August."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which category has the tallest bars overall?",
+    "answer": "The 'Individual income taxes' category has the tallest bars.",
+    "evidence_hint": "The first pair of bars on the left are visually the highest in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which category has the second tallest bars?",
+    "answer": "The 'Social insurance and retirement receipts' category has the second tallest bars.",
+    "evidence_hint": "The second pair of bars are visually the second highest."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which category has the third tallest bars?",
+    "answer": "The 'Corporate income taxes' category has the third tallest bars.",
+    "evidence_hint": "The third pair of bars are visually the third highest."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which year has a higher bar for 'Individual income taxes'?",
+    "answer": "The year 2025 has a higher bar.",
+    "evidence_hint": "The red bar (2025) is taller than the blue bar (2024) in the first category."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which year has a higher bar for 'Corporate income taxes'?",
+    "answer": "The year 2024 has a higher bar.",
+    "evidence_hint": "The blue bar (2024) is taller than the red bar (2025) in the third category."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, which of the four plotted lines maintains the highest value for the majority of the months shown?",
+    "answer": "The 'On-budget outlays' line maintains the highest value for most months.",
+    "evidence_hint": "The dark red line is visually above all other lines except during April."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, which two lines remain relatively flat near the bottom of the chart?",
+    "answer": "The 'Off-budget receipts' and 'Off-budget outlays' lines remain relatively flat.",
+    "evidence_hint": "The orange and green lines stay near the 100.0 mark throughout the year."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, are the bars for 'Misc. Receipts' higher or lower than the 150 mark?",
+    "answer": "They are lower than the 150 mark.",
+    "evidence_hint": "The bars for the fourth category are well below the first grid line (150)."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, are the bars for 'Excise taxes' higher or lower than the 150 mark?",
+    "answer": "They are lower than the 150 mark.",
+    "evidence_hint": "The bars for the fifth category are well below the first grid line (150)."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, are the bars for 'Custom duties' higher or lower than the 150 mark?",
+    "answer": "They are lower than the 150 mark.",
+    "evidence_hint": "The bars for the sixth category are well below the first grid line (150)."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, are the bars for 'Estate/gift taxes' higher or lower than the 150 mark?",
+    "answer": "They are lower than the 150 mark.",
+    "evidence_hint": "The bars for the seventh category are well below the first grid line (150)."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, how many times does the 'On-budget receipts' line intersect the 400.0 horizontal grid line?",
+    "answer": "It intersects the 400.0 line exactly 6 times.",
+    "evidence_hint": "The blue line crosses 400.0 going up/down around Mar-May, Aug-Oct, and Dec-Feb."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, how many times does the 'On-budget outlays' line drop below the 400.0 mark?",
+    "answer": "It drops below 400.0 twice.",
+    "evidence_hint": "The dark red line dips below 400.0 in August and at the very end in March."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, does the 2024 bar for 'Social insurance and retirement receipts' exceed 750?",
+    "answer": "Yes, it exceeds 750.",
+    "evidence_hint": "The blue bar in the second category is above the 750 grid line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, does the 2025 bar for 'Social insurance and retirement receipts' exceed 900?",
+    "answer": "No, it does not exceed 900.",
+    "evidence_hint": "The red bar in the second category is below the 900 grid line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, does the 2024 bar for 'Individual income taxes' exceed 1050?",
+    "answer": "Yes, it exceeds 1050.",
+    "evidence_hint": "The blue bar in the first category is above the 1050 grid line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, does the 2025 bar for 'Individual income taxes' exceed 1200?",
+    "answer": "No, it does not exceed 1200.",
+    "evidence_hint": "The red bar in the first category is below the 1200 grid line."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what is the approximate value of 'Off-budget outlays' in October?",
+    "answer": "The approximate value is slightly above 100.0 billion dollars.",
+    "evidence_hint": "The green line is just above the 100.0 grid line at the 'Oct' mark."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-A, what is the approximate value of 'Off-budget receipts' in October?",
+    "answer": "The approximate value is around 100.0 billion dollars.",
+    "evidence_hint": "The orange line is resting on the 100.0 grid line at the 'Oct' mark."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which category is positioned directly between 'Corporate income taxes' and 'Excise taxes'?",
+    "answer": "The 'Misc. Receipts' category is positioned between them.",
+    "evidence_hint": "X-axis labels show Misc. Receipts as the fourth category."
+  },
+  {
+    "level": "L2",
+    "question": "In CHART FFO-B, which category is positioned directly between 'Excise taxes' and 'Estate/gift taxes'?",
+    "answer": "The 'Custom duties' category is positioned between them.",
+    "evidence_hint": "X-axis labels show Custom duties as the sixth category."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, what is the visual difference in trend between 'Individual income taxes' and 'Corporate income taxes' from 2024 to 2025?",
+    "answer": "Individual income taxes increased from 2024 to 2025, while Corporate income taxes decreased.",
+    "evidence_hint": "Comparing the blue and red bars for the first and third categories."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, during which month does 'On-budget receipts' exceed 'On-budget outlays' by the largest margin?",
+    "answer": "The largest margin occurs in April.",
+    "evidence_hint": "In April, the blue line peaks at ~650 while the dark red line is at ~450, creating the largest positive gap."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, during which months does 'On-budget outlays' exceed 'On-budget receipts' by the largest margin?",
+    "answer": "The largest margins occur in May and July.",
+    "evidence_hint": "In both May and July, the dark red line peaks at ~550 while the blue line dips to ~200, creating a gap of ~350."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, approximately how much higher is the 2025 'Individual income taxes' bar compared to the 2024 bar?",
+    "answer": "It is approximately 50 to 70 units higher.",
+    "evidence_hint": "The blue bar is around 1080 and the red bar is around 1150, showing a small absolute increase."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, approximately how much lower is the 2025 'Corporate income taxes' bar compared to the 2024 bar?",
+    "answer": "It is approximately 20 to 30 units lower.",
+    "evidence_hint": "The blue bar is around 180 and the red bar is around 160."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, how many months show 'On-budget receipts' higher than 'On-budget outlays'?",
+    "answer": "Only one month, April, shows receipts higher than outlays.",
+    "evidence_hint": "The blue line is above the dark red line only at the 'Apr' mark."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, how many months show 'On-budget outlays' higher than 'On-budget receipts'?",
+    "answer": "Twelve months show outlays higher than receipts.",
+    "evidence_hint": "The dark red line is above the blue line for every month except April."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, rank the top three sources of budget receipts for 2025 from highest to lowest.",
+    "answer": "1. Individual income taxes, 2. Social insurance and retirement receipts, 3. Corporate income taxes.",
+    "evidence_hint": "Comparing the heights of the red bars across all categories."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, rank the top three sources of budget receipts for 2024 from highest to lowest.",
+    "answer": "1. Individual income taxes, 2. Social insurance and retirement receipts, 3. Corporate income taxes.",
+    "evidence_hint": "Comparing the heights of the blue bars across all categories."
+  },
+  {
+    "level": "L3",
+    "question": "How do the 'Off-budget' lines in CHART FFO-A compare in volatility and magnitude to the 'On-budget' lines?",
+    "answer": "The off-budget lines are much lower in magnitude and significantly less volatile than the on-budget lines.",
+    "evidence_hint": "The orange and green lines are flat near 100, while the blue and red lines fluctuate wildly between 200 and 650."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, which four categories appear to have receipts below 150 for both years?",
+    "answer": "Misc. Receipts, Excise taxes, Custom duties, and Estate/gift taxes.",
+    "evidence_hint": "The bars for the last four categories are all below the first horizontal grid line (150)."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what is the approximate difference between the peak and trough values of 'On-budget receipts'?",
+    "answer": "The difference is approximately 450.0 billion dollars.",
+    "evidence_hint": "The peak is ~650.0 in April and the trough is ~200.0 in May/Jul/Nov/Feb."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what is the approximate difference between the peak and trough values of 'On-budget outlays'?",
+    "answer": "The difference is approximately 200.0 billion dollars.",
+    "evidence_hint": "The peak is ~550.0 in May/Jul/Oct and the trough is ~350.0 in August."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, is the sum of 'Corporate income taxes' and 'Social insurance and retirement receipts' for 2025 greater than 'Individual income taxes' for 2025?",
+    "answer": "No, the sum is less than Individual income taxes.",
+    "evidence_hint": "Corporate (~160) + Social (~820) = 980, which is less than Individual (~1150)."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, is the sum of 'Corporate income taxes' and 'Social insurance and retirement receipts' for 2024 greater than 'Individual income taxes' for 2024?",
+    "answer": "No, the sum is less than Individual income taxes.",
+    "evidence_hint": "Corporate (~180) + Social (~800) = 980, which is less than Individual (~1080)."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, how does the volatility of 'On-budget receipts' compare to 'On-budget outlays'?",
+    "answer": "'On-budget receipts' is more volatile, featuring sharper peaks and deeper troughs than 'On-budget outlays'.",
+    "evidence_hint": "The blue line has a wider range (~450) compared to the dark red line's range (~200)."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, which category shows the most significant absolute decrease from 2024 to 2025?",
+    "answer": "The 'Corporate income taxes' category shows the most significant decrease.",
+    "evidence_hint": "The blue bar is visibly higher than the red bar in the third category, unlike the others."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, which category shows the most significant absolute increase from 2024 to 2025?",
+    "answer": "The 'Individual income taxes' category shows the most significant increase.",
+    "evidence_hint": "The red bar is visibly higher than the blue bar by the largest margin in the first category."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what happens to 'On-budget outlays' immediately after its lowest point in August?",
+    "answer": "It rises sharply in September and peaks again in October.",
+    "evidence_hint": "The dark red line goes from ~350 in Aug to ~450 in Sep, then ~550 in Oct."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what happens to 'On-budget receipts' immediately after its highest point in April?",
+    "answer": "It drops sharply to its lowest level in May.",
+    "evidence_hint": "The blue line falls from ~650 in Apr to ~200 in May."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, roughly what multiple is 'Individual income taxes' compared to 'Corporate income taxes' in 2025?",
+    "answer": "It is roughly 7 times larger.",
+    "evidence_hint": "Individual is ~1150 and Corporate is ~160. 1150 / 160 is approximately 7.1."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, roughly what multiple is 'Social insurance and retirement receipts' compared to 'Corporate income taxes' in 2024?",
+    "answer": "It is roughly 4.5 times larger.",
+    "evidence_hint": "Social is ~800 and Corporate is ~180. 800 / 180 is approximately 4.44."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, do 'Off-budget outlays' ever exceed 'Off-budget receipts'?",
+    "answer": "Yes, they consistently exceed receipts throughout the chart.",
+    "evidence_hint": "The green line is always slightly above the orange line."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, do 'On-budget outlays' ever drop below 'Off-budget outlays'?",
+    "answer": "No, they are always significantly higher.",
+    "evidence_hint": "The dark red line never drops below 350, while the green line stays near 100."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, do 'On-budget receipts' ever drop below 'Off-budget receipts'?",
+    "answer": "No, they are always higher.",
+    "evidence_hint": "The blue line never drops below 200, while the orange line stays near 100."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, if you combine all tax categories (Individual, Corporate, Excise, Estate/gift), do they exceed Social insurance and retirement receipts in 2025?",
+    "answer": "Yes, Individual income taxes alone exceed Social insurance receipts.",
+    "evidence_hint": "Individual (~1150) is greater than Social (~820), so adding the other taxes makes the sum even larger."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, how many distinct peaks (local maxima) does the 'On-budget receipts' line have?",
+    "answer": "It has four distinct peaks.",
+    "evidence_hint": "The blue line peaks in April, June, September, and January."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, how many distinct peaks (local maxima) does the 'On-budget outlays' line have?",
+    "answer": "It has four distinct peaks.",
+    "evidence_hint": "The dark red line peaks in May, July, October, and January."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, do the peaks of 'On-budget receipts' and 'On-budget outlays' generally occur in the same months?",
+    "answer": "No, they often alternate, except in January where both show a peak.",
+    "evidence_hint": "Receipts peak in Apr/Jun/Sep while outlays peak in May/Jul/Oct."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, which of the four smallest categories appears to have the highest value in 2024?",
+    "answer": "Excise taxes and Custom duties appear roughly equal and slightly higher than the others.",
+    "evidence_hint": "Comparing the blue bars for the last four categories, Excise and Custom are slightly taller."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what is the approximate total of On-budget and Off-budget receipts in April?",
+    "answer": "The total is approximately 750.0 billion dollars.",
+    "evidence_hint": "On-budget is ~650.0 and Off-budget is ~100.0. Sum is 750.0."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what is the approximate total of On-budget and Off-budget outlays in May?",
+    "answer": "The total is approximately 660.0 billion dollars.",
+    "evidence_hint": "On-budget is ~550.0 and Off-budget is ~110.0. Sum is 660.0."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, what is the approximate difference between 'Individual income taxes' and 'Social insurance and retirement receipts' in 2025?",
+    "answer": "The difference is approximately 330 units.",
+    "evidence_hint": "Individual is ~1150 and Social is ~820. 1150 - 820 = 330."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, what is the approximate difference between 'Individual income taxes' and 'Social insurance and retirement receipts' in 2024?",
+    "answer": "The difference is approximately 280 units.",
+    "evidence_hint": "Individual is ~1080 and Social is ~800. 1080 - 800 = 280."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, between September and October, what are the directional trends of On-budget receipts and outlays?",
+    "answer": "On-budget receipts decrease, while On-budget outlays increase.",
+    "evidence_hint": "The blue line goes down from Sep to Oct, while the dark red line goes up."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, between November and December, what are the directional trends of On-budget receipts and outlays?",
+    "answer": "On-budget receipts increase, while On-budget outlays remain relatively flat.",
+    "evidence_hint": "The blue line goes up from Nov to Dec, while the dark red line stays horizontal."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, which categories show an increase from 2024 to 2025?",
+    "answer": "Individual income taxes and Social insurance and retirement receipts show an increase.",
+    "evidence_hint": "The red bars are taller than the blue bars for the first two categories."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, which categories show a decrease from 2024 to 2025?",
+    "answer": "Corporate income taxes show a decrease.",
+    "evidence_hint": "The red bar is shorter than the blue bar for the third category."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what is the approximate ratio of On-budget outlays to Off-budget outlays in August?",
+    "answer": "The ratio is roughly 3:1.",
+    "evidence_hint": "On-budget is ~350.0 and Off-budget is ~110.0. 350 / 110 is approximately 3.18."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what is the approximate ratio of On-budget receipts to Off-budget receipts in April?",
+    "answer": "The ratio is roughly 6.5:1.",
+    "evidence_hint": "On-budget is ~650.0 and Off-budget is ~100.0. 650 / 100 is 6.5."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, what is the approximate sum of the values for the top three categories in 2025 based on the Y-axis scale?",
+    "answer": "The sum is approximately 2130 units.",
+    "evidence_hint": "Individual (~1150) + Social (~820) + Corporate (~160) = 2130."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, what is the approximate sum of the values for the top three categories in 2024 based on the Y-axis scale?",
+    "answer": "The sum is approximately 2060 units.",
+    "evidence_hint": "Individual (~1080) + Social (~800) + Corporate (~180) = 2060."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, during which consecutive two-month period does 'On-budget outlays' show the steepest decline?",
+    "answer": "The steepest decline is from July to August.",
+    "evidence_hint": "The dark red line drops from its peak of ~550 in July to its trough of ~350 in August."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, during which consecutive two-month period does 'On-budget receipts' show the steepest decline?",
+    "answer": "The steepest decline is from April to May.",
+    "evidence_hint": "The blue line drops from its peak of ~650 in April to its trough of ~200 in May."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, how does the combined value of the four smallest categories compare to 'Corporate income taxes' in 2025?",
+    "answer": "The combined value of the four smallest categories is less than Corporate income taxes.",
+    "evidence_hint": "The four smallest are each ~20-40 (total ~120), which is less than Corporate at ~160."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, is the area under the 'On-budget outlays' curve visually larger or smaller than the area under the 'On-budget receipts' curve?",
+    "answer": "It is visually larger, indicating total outlays exceed total receipts.",
+    "evidence_hint": "The dark red line is consistently higher than the blue line for 12 out of 13 months."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, what percentage of the 1200 Y-axis maximum does the 2025 'Individual income taxes' bar reach?",
+    "answer": "It reaches approximately 96% of the maximum.",
+    "evidence_hint": "The bar is at ~1150. 1150 / 1200 = 0.958."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, what percentage of the 700.0 Y-axis maximum does the peak of 'On-budget receipts' reach?",
+    "answer": "It reaches approximately 93% of the maximum.",
+    "evidence_hint": "The peak is at ~650.0. 650 / 700 = 0.928."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-B, how many categories have values that are less than half of the 'Corporate income taxes' value in 2024?",
+    "answer": "Four categories have values less than half.",
+    "evidence_hint": "Corporate is ~180. Half is 90. Misc, Excise, Custom, and Estate are all well below 90."
+  },
+  {
+    "level": "L3",
+    "question": "In CHART FFO-A, comparing the start (Mar) and end (Mar) of the timeline, which line shows a net decrease?",
+    "answer": "The 'On-budget outlays' line shows a net decrease.",
+    "evidence_hint": "The dark red line starts at ~450 in the first March and ends at ~380 in the final March."
+  }
+]

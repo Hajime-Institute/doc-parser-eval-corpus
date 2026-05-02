@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What were the net sales for the U.S. in 2025?",
+    "answer": "$ 151,790",
+    "evidence_hint": "Net sales table, U.S. row, 2025 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the net sales for China (1) in 2024?",
+    "answer": "66,952",
+    "evidence_hint": "Net sales table, China (1) row, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the net sales for Other countries in 2023?",
+    "answer": "172,153",
+    "evidence_hint": "Net sales table, Other countries row, 2023 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total net sales in 2025?",
+    "answer": "$ 416,161",
+    "evidence_hint": "Net sales table, Total net sales row, 2025 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total net sales in 2023?",
+    "answer": "$ 383,285",
+    "evidence_hint": "Net sales table, Total net sales row, 2023 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the long-lived assets for the U.S. in 2025?",
+    "answer": "$ 40,274",
+    "evidence_hint": "Long-lived assets table, U.S. row, 2025 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the long-lived assets for China (1) in 2024?",
+    "answer": "4,797",
+    "evidence_hint": "Long-lived assets table, China (1) row, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the long-lived assets for Other countries in 2025?",
+    "answer": "5,943",
+    "evidence_hint": "Long-lived assets table, Other countries row, 2025 column"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total long-lived assets in 2024?",
+    "answer": "$ 45,680",
+    "evidence_hint": "Long-lived assets table, Total long-lived assets row, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the amounts in the tables?",
+    "answer": "in millions",
+    "evidence_hint": "Introductory paragraph text"
+  },
+  {
+    "level": "L1",
+    "question": "What regions are included in China according to footnote 1?",
+    "answer": "Hong Kong and Taiwan",
+    "evidence_hint": "Footnote (1) text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for long-lived assets in 2025?",
+    "answer": "September 27, 2025",
+    "evidence_hint": "Introductory paragraph text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for long-lived assets in 2024?",
+    "answer": "September 28, 2024",
+    "evidence_hint": "Introductory paragraph text"
+  },
+  {
+    "level": "L1",
+    "question": "What company's Form 10-K is this from?",
+    "answer": "Apple Inc.",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "48",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage threshold determines if a country is listed individually?",
+    "answer": "10% or more",
+    "evidence_hint": "Introductory paragraph text"
+  },
+  {
+    "level": "L1",
+    "question": "What were the net sales for the U.S. in 2023?",
+    "answer": "$ 138,573",
+    "evidence_hint": "Net sales table, U.S. row, 2023 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the net sales for Other countries in 2024?",
+    "answer": "181,887",
+    "evidence_hint": "Net sales table, Other countries row, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the long-lived assets for the U.S. in 2024?",
+    "answer": "$ 35,664",
+    "evidence_hint": "Long-lived assets table, U.S. row, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What were the long-lived assets for China (1) in 2025?",
+    "answer": "3,617",
+    "evidence_hint": "Long-lived assets table, China (1) row, 2025 column"
+  },
+  {
+    "level": "L2",
+    "question": "Which table includes data for the year 2023?",
+    "answer": "The Net sales table.",
+    "evidence_hint": "Column headers in both tables"
+  },
+  {
+    "level": "L2",
+    "question": "Does the Long-lived assets table include data for 2023?",
+    "answer": "No, it only includes 2025 and 2024.",
+    "evidence_hint": "Column headers in Long-lived assets table"
+  },
+  {
+    "level": "L2",
+    "question": "What are the net sales and long-lived assets for the U.S. in 2025?",
+    "answer": "Net sales were $ 151,790 million and long-lived assets were $ 40,274 million.",
+    "evidence_hint": "U.S. row in both tables under 2025"
+  },
+  {
+    "level": "L2",
+    "question": "What are the net sales and long-lived assets for China (1) in 2024?",
+    "answer": "Net sales were 66,952 million and long-lived assets were 4,797 million.",
+    "evidence_hint": "China (1) row in both tables under 2024"
+  },
+  {
+    "level": "L2",
+    "question": "What are the total net sales and total long-lived assets for 2025?",
+    "answer": "Total net sales were $ 416,161 million and total long-lived assets were $ 49,834 million.",
+    "evidence_hint": "Total rows in both tables under 2025"
+  },
+  {
+    "level": "L2",
+    "question": "What are the total net sales and total long-lived assets for 2024?",
+    "answer": "Total net sales were $ 391,035 million and total long-lived assets were $ 45,680 million.",
+    "evidence_hint": "Total rows in both tables under 2024"
+  },
+  {
+    "level": "L2",
+    "question": "Which geographic category had 199,994 in net sales in 2025 and 5,943 in long-lived assets in 2025?",
+    "answer": "Other countries.",
+    "evidence_hint": "Other countries row in both tables under 2025"
+  },
+  {
+    "level": "L2",
+    "question": "Which geographic category had $ 142,196 in net sales in 2024 and $ 35,664 in long-lived assets in 2024?",
+    "answer": "U.S.",
+    "evidence_hint": "U.S. row in both tables under 2024"
+  },
+  {
+    "level": "L2",
+    "question": "What footnote applies to the China row in both tables?",
+    "answer": "Footnote (1), which states China includes Hong Kong and Taiwan.",
+    "evidence_hint": "China (1) row and footnote text"
+  },
+  {
+    "level": "L2",
+    "question": "For the region that includes Hong Kong and Taiwan, what were its net sales in 2025?",
+    "answer": "64,377 million.",
+    "evidence_hint": "Footnote 1 and China (1) row in Net sales table under 2025"
+  },
+  {
+    "level": "L2",
+    "question": "For the region that includes Hong Kong and Taiwan, what were its long-lived assets in 2025?",
+    "answer": "3,617 million.",
+    "evidence_hint": "Footnote 1 and China (1) row in Long-lived assets table under 2025"
+  },
+  {
+    "level": "L2",
+    "question": "For the region that includes Hong Kong and Taiwan, what were its net sales in 2023?",
+    "answer": "72,559 million.",
+    "evidence_hint": "Footnote 1 and China (1) row in Net sales table under 2023"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of long-lived assets in 2024 for the country that had $ 138,573 in net sales in 2023?",
+    "answer": "$ 35,664 million.",
+    "evidence_hint": "U.S. row in Net sales (2023) and Long-lived assets (2024)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of net sales in 2025 for the country that had 4,797 in long-lived assets in 2024?",
+    "answer": "64,377 million.",
+    "evidence_hint": "China (1) row in Long-lived assets (2024) and Net sales (2025)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of long-lived assets in 2025 for the category that had 172,153 in net sales in 2023?",
+    "answer": "5,943 million.",
+    "evidence_hint": "Other countries row in Net sales (2023) and Long-lived assets (2025)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the total net sales for the year ending September 28, 2024?",
+    "answer": "$ 391,035 million.",
+    "evidence_hint": "Intro paragraph dates and Total net sales row under 2024"
+  },
+  {
+    "level": "L2",
+    "question": "What is the total long-lived assets as of September 27, 2025?",
+    "answer": "$ 49,834 million.",
+    "evidence_hint": "Intro paragraph dates and Total long-lived assets row under 2025"
+  },
+  {
+    "level": "L2",
+    "question": "What is the U.S. net sales for the year corresponding to long-lived assets of $ 40,274?",
+    "answer": "$ 151,790 million.",
+    "evidence_hint": "U.S. row in Long-lived assets (2025) and Net sales (2025)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the China (1) net sales for the year corresponding to long-lived assets of 4,797?",
+    "answer": "66,952 million.",
+    "evidence_hint": "China (1) row in Long-lived assets (2024) and Net sales (2024)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Other countries net sales for the year corresponding to long-lived assets of 5,219?",
+    "answer": "181,887 million.",
+    "evidence_hint": "Other countries row in Long-lived assets (2024) and Net sales (2024)"
+  },
+  {
+    "level": "L2",
+    "question": "Look at the country with footnote (1); what are its net sales for 2024 and 2025?",
+    "answer": "66,952 in 2024 and 64,377 in 2025.",
+    "evidence_hint": "China (1) row in Net sales table"
+  },
+  {
+    "level": "L2",
+    "question": "Look at the country with footnote (1); what are its long-lived assets for 2024 and 2025?",
+    "answer": "4,797 in 2024 and 3,617 in 2025.",
+    "evidence_hint": "China (1) row in Long-lived assets table"
+  },
+  {
+    "level": "L2",
+    "question": "Which category represents aggregate amounts for remaining countries not individually accounting for 10% or more?",
+    "answer": "Other countries.",
+    "evidence_hint": "Intro paragraph text and Other countries row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the net sales in 2025 for the aggregate of remaining countries?",
+    "answer": "199,994 million.",
+    "evidence_hint": "Intro paragraph text and Other countries row in Net sales (2025)"
+  },
+  {
+    "level": "L2",
+    "question": "What are the long-lived assets in 2024 for the aggregate of remaining countries?",
+    "answer": "5,219 million.",
+    "evidence_hint": "Intro paragraph text and Other countries row in Long-lived assets (2024)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the document and year referenced in the footer?",
+    "answer": "Apple Inc. | 2025 Form 10-K.",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L2",
+    "question": "In the Net sales table, which years have a total greater than $ 390,000 million?",
+    "answer": "2025 and 2024.",
+    "evidence_hint": "Total net sales row"
+  },
+  {
+    "level": "L2",
+    "question": "In the Long-lived assets table, which year has a total less than $ 46,000 million?",
+    "answer": "2024.",
+    "evidence_hint": "Total long-lived assets row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the net sales for the U.S. across all three years shown?",
+    "answer": "$ 151,790 in 2025, $ 142,196 in 2024, and $ 138,573 in 2023.",
+    "evidence_hint": "U.S. row in Net sales table"
+  },
+  {
+    "level": "L2",
+    "question": "What are the net sales for China (1) across all three years shown?",
+    "answer": "64,377 in 2025, 66,952 in 2024, and 72,559 in 2023.",
+    "evidence_hint": "China (1) row in Net sales table"
+  },
+  {
+    "level": "L3",
+    "question": "Did U.S. net sales increase or decrease from 2023 to 2024?",
+    "answer": "Increase.",
+    "evidence_hint": "U.S. net sales: 138,573 in 2023 to 142,196 in 2024"
+  },
+  {
+    "level": "L3",
+    "question": "Did U.S. net sales increase or decrease from 2024 to 2025?",
+    "answer": "Increase.",
+    "evidence_hint": "U.S. net sales: 142,196 in 2024 to 151,790 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did China (1) net sales increase or decrease from 2023 to 2024?",
+    "answer": "Decrease.",
+    "evidence_hint": "China net sales: 72,559 in 2023 to 66,952 in 2024"
+  },
+  {
+    "level": "L3",
+    "question": "Did China (1) net sales increase or decrease from 2024 to 2025?",
+    "answer": "Decrease.",
+    "evidence_hint": "China net sales: 66,952 in 2024 to 64,377 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did Other countries net sales increase or decrease from 2023 to 2025?",
+    "answer": "Increase.",
+    "evidence_hint": "Other countries net sales: 172,153 in 2023 to 199,994 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did Total net sales increase or decrease from 2023 to 2025?",
+    "answer": "Increase.",
+    "evidence_hint": "Total net sales: 383,285 in 2023 to 416,161 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did U.S. long-lived assets increase or decrease from 2024 to 2025?",
+    "answer": "Increase.",
+    "evidence_hint": "U.S. long-lived assets: 35,664 in 2024 to 40,274 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did China (1) long-lived assets increase or decrease from 2024 to 2025?",
+    "answer": "Decrease.",
+    "evidence_hint": "China long-lived assets: 4,797 in 2024 to 3,617 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did Other countries long-lived assets increase or decrease from 2024 to 2025?",
+    "answer": "Increase.",
+    "evidence_hint": "Other countries long-lived assets: 5,219 in 2024 to 5,943 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Did Total long-lived assets increase or decrease from 2024 to 2025?",
+    "answer": "Increase.",
+    "evidence_hint": "Total long-lived assets: 45,680 in 2024 to 49,834 in 2025"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in U.S. net sales between 2025 and 2024.",
+    "answer": "$ 9,594 million.",
+    "evidence_hint": "151,790 - 142,196"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in China (1) net sales between 2024 and 2025.",
+    "answer": "2,575 million decrease.",
+    "evidence_hint": "66,952 - 64,377"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total net sales between 2025 and 2024.",
+    "answer": "$ 25,126 million.",
+    "evidence_hint": "416,161 - 391,035"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total net sales between 2024 and 2023.",
+    "answer": "$ 7,750 million.",
+    "evidence_hint": "391,035 - 383,285"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in U.S. long-lived assets between 2025 and 2024.",
+    "answer": "$ 4,610 million.",
+    "evidence_hint": "40,274 - 35,664"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in China (1) long-lived assets between 2024 and 2025.",
+    "answer": "1,180 million decrease.",
+    "evidence_hint": "4,797 - 3,617"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total long-lived assets between 2025 and 2024.",
+    "answer": "$ 4,154 million.",
+    "evidence_hint": "49,834 - 45,680"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the highest net sales in 2025?",
+    "answer": "Other countries.",
+    "evidence_hint": "Comparing 151,790, 64,377, and 199,994"
+  },
+  {
+    "level": "L3",
+    "question": "Which individual country had the highest net sales in 2025?",
+    "answer": "U.S.",
+    "evidence_hint": "Comparing U.S. (151,790) and China (64,377)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the lowest net sales in 2025?",
+    "answer": "China (1).",
+    "evidence_hint": "Comparing 151,790, 64,377, and 199,994"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the highest long-lived assets in 2025?",
+    "answer": "U.S.",
+    "evidence_hint": "Comparing 40,274, 3,617, and 5,943"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the lowest long-lived assets in 2025?",
+    "answer": "China (1).",
+    "evidence_hint": "Comparing 40,274, 3,617, and 5,943"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by net sales in 2025 from highest to lowest.",
+    "answer": "Other countries, U.S., China (1).",
+    "evidence_hint": "199,994 > 151,790 > 64,377"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by net sales in 2023 from highest to lowest.",
+    "answer": "Other countries, U.S., China (1).",
+    "evidence_hint": "172,153 > 138,573 > 72,559"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by long-lived assets in 2025 from highest to lowest.",
+    "answer": "U.S., Other countries, China (1).",
+    "evidence_hint": "40,274 > 5,943 > 3,617"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by long-lived assets in 2024 from highest to lowest.",
+    "answer": "U.S., Other countries, China (1).",
+    "evidence_hint": "35,664 > 5,219 > 4,797"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of net sales for U.S. and China (1) in 2025?",
+    "answer": "216,167 million.",
+    "evidence_hint": "151,790 + 64,377"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of net sales for U.S. and China (1) in 2024?",
+    "answer": "209,148 million.",
+    "evidence_hint": "142,196 + 66,952"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of long-lived assets for U.S. and China (1) in 2025?",
+    "answer": "43,891 million.",
+    "evidence_hint": "40,274 + 3,617"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of long-lived assets for U.S. and China (1) in 2024?",
+    "answer": "40,461 million.",
+    "evidence_hint": "35,664 + 4,797"
+  },
+  {
+    "level": "L3",
+    "question": "In 2025, were the net sales of the U.S. greater than the net sales of China (1) and Other countries combined?",
+    "answer": "No, U.S. net sales were 151,790, while China and Other countries combined were 264,371.",
+    "evidence_hint": "151,790 vs (64,377 + 199,994)"
+  },
+  {
+    "level": "L3",
+    "question": "In 2025, were the long-lived assets of the U.S. greater than the long-lived assets of China (1) and Other countries combined?",
+    "answer": "Yes, U.S. long-lived assets were 40,274, while China and Other countries combined were 9,560.",
+    "evidence_hint": "40,274 vs (3,617 + 5,943)"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger are U.S. long-lived assets compared to Other countries in 2025?",
+    "answer": "34,331 million larger.",
+    "evidence_hint": "40,274 - 5,943"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger are U.S. net sales compared to China (1) net sales in 2025?",
+    "answer": "87,413 million larger.",
+    "evidence_hint": "151,790 - 64,377"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger are Other countries net sales compared to U.S. net sales in 2025?",
+    "answer": "48,204 million larger.",
+    "evidence_hint": "199,994 - 151,790"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger are U.S. long-lived assets compared to China (1) long-lived assets in 2024?",
+    "answer": "30,867 million larger.",
+    "evidence_hint": "35,664 - 4,797"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total decrease in China (1)'s net sales from 2023 to 2025?",
+    "answer": "8,182 million.",
+    "evidence_hint": "72,559 - 64,377"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total increase in U.S. net sales from 2023 to 2025?",
+    "answer": "13,217 million.",
+    "evidence_hint": "151,790 - 138,573"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total increase in Other countries net sales from 2023 to 2025?",
+    "answer": "27,841 million.",
+    "evidence_hint": "199,994 - 172,153"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total increase in Total net sales from 2023 to 2025?",
+    "answer": "32,876 million.",
+    "evidence_hint": "416,161 - 383,285"
+  },
+  {
+    "level": "L3",
+    "question": "Which region experienced a continuous decline in net sales across 2023, 2024, and 2025?",
+    "answer": "China (1).",
+    "evidence_hint": "72,559 -> 66,952 -> 64,377"
+  },
+  {
+    "level": "L3",
+    "question": "Which regions experienced continuous growth in net sales across 2023, 2024, and 2025?",
+    "answer": "U.S. and Other countries.",
+    "evidence_hint": "U.S.: 138,573 -> 142,196 -> 151,790; Other: 172,153 -> 181,887 -> 199,994"
+  },
+  {
+    "level": "L3",
+    "question": "Did any region experience a decline in long-lived assets from 2024 to 2025?",
+    "answer": "Yes, China (1).",
+    "evidence_hint": "4,797 -> 3,617"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Total net sales and the sum of U.S. and China (1) net sales in 2025?",
+    "answer": "199,994 million.",
+    "evidence_hint": "416,161 - (151,790 + 64,377)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Total long-lived assets and the sum of U.S. and China (1) long-lived assets in 2024?",
+    "answer": "5,219 million.",
+    "evidence_hint": "45,680 - (35,664 + 4,797)"
+  },
+  {
+    "level": "L3",
+    "question": "If China (1)'s net sales had remained the same in 2025 as they were in 2024, what would the Total net sales have been in 2025?",
+    "answer": "418,736 million.",
+    "evidence_hint": "416,161 + (66,952 - 64,377)"
+  },
+  {
+    "level": "L3",
+    "question": "If U.S. long-lived assets had remained the same in 2025 as they were in 2024, what would the Total long-lived assets have been in 2025?",
+    "answer": "45,224 million.",
+    "evidence_hint": "49,834 - (40,274 - 35,664)"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the smallest year-over-year growth in Total net sales?",
+    "answer": "2024.",
+    "evidence_hint": "Growth in 2024 was 7,750; growth in 2025 was 25,126"
+  },
+  {
+    "level": "L3",
+    "question": "Is the ratio of U.S. net sales to China (1) net sales higher in 2025 or 2024?",
+    "answer": "It is higher in 2025.",
+    "evidence_hint": "2025: 151,790/64,377 ≈ 2.36; 2024: 142,196/66,952 ≈ 2.12"
+  },
+  {
+    "level": "L3",
+    "question": "Is the ratio of U.S. long-lived assets to China (1) long-lived assets higher in 2025 or 2024?",
+    "answer": "It is higher in 2025.",
+    "evidence_hint": "2025: 40,274/3,617 ≈ 11.1; 2024: 35,664/4,797 ≈ 7.4"
+  }
+]

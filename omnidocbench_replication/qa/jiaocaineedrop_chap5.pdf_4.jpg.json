@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the chapter in the header?",
+    "answer": "Chapter 5 Exercise Answers, Page 5",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the book title mentioned in the header?",
+    "answer": "Compiler Construction: Principles and Practice",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the action for step 1 in the parsing table?",
+    "answer": "shift 3",
+    "evidence_hint": "Row 1, Action column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the parsing stack at step 12?",
+    "answer": "$ 0 D 1",
+    "evidence_hint": "Row 12, Parsing stack column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input string at step 2?",
+    "answer": "x,y,z$",
+    "evidence_hint": "Row 2, Input column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the action at step 12?",
+    "answer": "accept",
+    "evidence_hint": "Row 12, Action column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input at step 10?",
+    "answer": "$",
+    "evidence_hint": "Row 10, Input column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the parsing stack at step 5?",
+    "answer": "$ 0 T 2 V 5",
+    "evidence_hint": "Row 5, Parsing stack column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first item listed in state 0 of the diagram?",
+    "answer": "[D' -> . D , $]",
+    "evidence_hint": "Top item inside the box for state 0."
+  },
+  {
+    "level": "L1",
+    "question": "What terminal transitions state 0 to state 3?",
+    "answer": "int",
+    "evidence_hint": "Arrow from state 0 to state 3 labeled 'int'."
+  },
+  {
+    "level": "L1",
+    "question": "What terminal transitions state 0 to state 4?",
+    "answer": "float",
+    "evidence_hint": "Arrow from state 0 to state 4 labeled 'float'."
+  },
+  {
+    "level": "L1",
+    "question": "What non-terminal transitions state 0 to state 1?",
+    "answer": "D",
+    "evidence_hint": "Arrow from state 0 to state 1 labeled 'D'."
+  },
+  {
+    "level": "L1",
+    "question": "What non-terminal transitions state 0 to state 2?",
+    "answer": "T",
+    "evidence_hint": "Arrow from state 0 to state 2 labeled 'T'."
+  },
+  {
+    "level": "L1",
+    "question": "What terminal transitions state 2 to state 6?",
+    "answer": "id",
+    "evidence_hint": "Arrow from state 2 to state 6 labeled 'id'."
+  },
+  {
+    "level": "L1",
+    "question": "What terminal transitions state 5 to state 7?",
+    "answer": ",",
+    "evidence_hint": "Arrow from state 5 to state 7 labeled ','."
+  },
+  {
+    "level": "L1",
+    "question": "What terminal transitions state 7 to state 8?",
+    "answer": "id",
+    "evidence_hint": "Arrow from state 7 to state 8 labeled 'id'."
+  },
+  {
+    "level": "L1",
+    "question": "What parsing table is mentioned in section (f)?",
+    "answer": "The LALR(1) parsing table",
+    "evidence_hint": "Text in section (f)."
+  },
+  {
+    "level": "L1",
+    "question": "What exercise number is at the bottom of the page?",
+    "answer": "Exercise 5.10",
+    "evidence_hint": "Bold underlined text above the bottom paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is referenced in the text for Exercise 5.10?",
+    "answer": "page 210",
+    "evidence_hint": "First sentence under Exercise 5.10."
+  },
+  {
+    "level": "L1",
+    "question": "What algorithm is defined in Exercise 5.10?",
+    "answer": "The SLR(1) parsing algorithm",
+    "evidence_hint": "Bold italic text in Exercise 5.10."
+  },
+  {
+    "level": "L2",
+    "question": "In the parsing table, which steps have the action 'reduce 4'?",
+    "answer": "Steps 7 and 10.",
+    "evidence_hint": "Look for 'reduce 4' in the Action column and find the corresponding row numbers."
+  },
+  {
+    "level": "L2",
+    "question": "Which steps in the parsing table have the input ',y,z$'?",
+    "answer": "Steps 4 and 5.",
+    "evidence_hint": "Look for ',y,z$' in the Input column and find the corresponding row numbers."
+  },
+  {
+    "level": "L2",
+    "question": "What is the parsing stack when the action is 'reduce 1'?",
+    "answer": "$ 0 T 2 V 5",
+    "evidence_hint": "Find 'reduce 1' in the Action column (row 11) and read the Parsing stack."
+  },
+  {
+    "level": "L2",
+    "question": "What is the input when the parsing stack is '$ 0 int 3'?",
+    "answer": "x,y,z$",
+    "evidence_hint": "Find '$ 0 int 3' in the Parsing stack column (row 2) and read the Input."
+  },
+  {
+    "level": "L2",
+    "question": "In the state diagram, which state contains the item '[V -> id . , $/,]'?",
+    "answer": "State 6.",
+    "evidence_hint": "Locate the item in the diagram and identify the circled state number attached to its box."
+  },
+  {
+    "level": "L2",
+    "question": "Which state is reached by the transition 'T' from state 0?",
+    "answer": "State 2.",
+    "evidence_hint": "Follow the arrow labeled 'T' originating from state 0."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two items in state 5?",
+    "answer": "[D -> T V . , $] and [V -> V . , id , $/,]",
+    "evidence_hint": "Read the contents of the box labeled with circled number 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the item in state 8?",
+    "answer": "[V -> V , id . , $/,]",
+    "evidence_hint": "Read the contents of the box labeled with circled number 8."
+  },
+  {
+    "level": "L2",
+    "question": "In the parsing table, what is the action immediately following 'reduce 2'?",
+    "answer": "shift 6",
+    "evidence_hint": "Find 'reduce 2' (row 2) and look at the Action in the next row (row 3)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the parsing stack immediately before the 'accept' action?",
+    "answer": "$ 0 T 2 V 5",
+    "evidence_hint": "Find 'accept' (row 12) and look at the Parsing stack in the previous row (row 11)."
+  },
+  {
+    "level": "L2",
+    "question": "In the parsing table, what is the input string for the first 'shift 8' action?",
+    "answer": "y,z$",
+    "evidence_hint": "Find the first occurrence of 'shift 8' (row 6) and read the Input."
+  },
+  {
+    "level": "L2",
+    "question": "In the parsing table, what is the parsing stack for the second 'shift 7' action?",
+    "answer": "$ 0 T 2 V 5",
+    "evidence_hint": "Find the second occurrence of 'shift 7' (row 8) and read the Parsing stack."
+  },
+  {
+    "level": "L2",
+    "question": "Which state in the diagram has a transition on the terminal ','?",
+    "answer": "State 5.",
+    "evidence_hint": "Find the arrow labeled ',' and identify its source state."
+  },
+  {
+    "level": "L2",
+    "question": "Which state transitions to state 8, and on what symbol?",
+    "answer": "State 7 on symbol 'id'.",
+    "evidence_hint": "Find the incoming arrow to state 8, read its label and source state."
+  },
+  {
+    "level": "L2",
+    "question": "What is the item in state 3?",
+    "answer": "[T -> int . , id]",
+    "evidence_hint": "Read the contents of the box labeled with circled number 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the item in state 4?",
+    "answer": "[T -> float . , id]",
+    "evidence_hint": "Read the contents of the box labeled with circled number 4."
+  },
+  {
+    "level": "L2",
+    "question": "In Exercise 5.10, what does 's' represent?",
+    "answer": "The current state whose number is at the top of the parsing stack.",
+    "evidence_hint": "Read the definition of 's' in the first paragraph of Exercise 5.10."
+  },
+  {
+    "level": "L2",
+    "question": "In Exercise 5.10, what is the form of the item required for the defined action?",
+    "answer": "A -> α . X β",
+    "evidence_hint": "Read condition (1) in Exercise 5.10."
+  },
+  {
+    "level": "L2",
+    "question": "In Exercise 5.10, what is pushed onto the stack after removing the current input token?",
+    "answer": "The number of the state containing the item A -> α X . β.",
+    "evidence_hint": "Read the conclusion of condition (1) in Exercise 5.10."
+  },
+  {
+    "level": "L2",
+    "question": "According to section (f), the LALR(1) parsing table is the same as which other table?",
+    "answer": "The SLR(1) parsing table shown in (c).",
+    "evidence_hint": "Read the single sentence in section (f)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the input string when the parsing stack is '$ 0 T 2 id 6'?",
+    "answer": ",y,z$",
+    "evidence_hint": "Find '$ 0 T 2 id 6' in the Parsing stack column (row 4) and read the Input."
+  },
+  {
+    "level": "L2",
+    "question": "What is the input string when the parsing stack is '$ 0 T 2 V 5 , 7 id 8' at step 7?",
+    "answer": ",z$",
+    "evidence_hint": "Find row 7, verify the Parsing stack, and read the Input."
+  },
+  {
+    "level": "L2",
+    "question": "What is the input string when the parsing stack is '$ 0 T 2 V 5 , 7 id 8' at step 10?",
+    "answer": "$",
+    "evidence_hint": "Find row 10, verify the Parsing stack, and read the Input."
+  },
+  {
+    "level": "L2",
+    "question": "Which state contains the item '[D' -> D . , $]'?",
+    "answer": "State 1.",
+    "evidence_hint": "Locate the item in the diagram and identify the circled state number."
+  },
+  {
+    "level": "L2",
+    "question": "Which state contains the item '[D -> T . V , $]'?",
+    "answer": "State 2.",
+    "evidence_hint": "Locate the item in the diagram and identify the circled state number."
+  },
+  {
+    "level": "L2",
+    "question": "Which state contains the item '[V -> V , . id , $/,]'?",
+    "answer": "State 7.",
+    "evidence_hint": "Locate the item in the diagram and identify the circled state number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the action at step 3, and what is the parsing stack?",
+    "answer": "The action is 'shift 6' and the parsing stack is '$ 0 T 2'.",
+    "evidence_hint": "Read the Action and Parsing stack columns for row 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the action at step 6, and what is the parsing stack?",
+    "answer": "The action is 'shift 8' and the parsing stack is '$ 0 T 2 V 5 , 7'.",
+    "evidence_hint": "Read the Action and Parsing stack columns for row 6."
+  },
+  {
+    "level": "L2",
+    "question": "In the parsing table, what is the action at step 9?",
+    "answer": "shift 8",
+    "evidence_hint": "Read the Action column for row 9."
+  },
+  {
+    "level": "L2",
+    "question": "In the parsing table, what is the parsing stack at step 8?",
+    "answer": "$ 0 T 2 V 5",
+    "evidence_hint": "Read the Parsing stack column for row 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many total steps are shown in the parsing table in section (d)?",
+    "answer": "12 steps.",
+    "evidence_hint": "Count the numbered rows in the parsing table."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'shift' actions are there in the parsing table?",
+    "answer": "6 shift actions.",
+    "evidence_hint": "Count the occurrences of the word 'shift' in the Action column."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'reduce' actions are there in the parsing table?",
+    "answer": "5 reduce actions.",
+    "evidence_hint": "Count the occurrences of the word 'reduce' in the Action column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 'shift' to 'reduce' actions in the parsing table?",
+    "answer": "6 to 5.",
+    "evidence_hint": "Compare the count of 'shift' actions (6) to 'reduce' actions (5)."
+  },
+  {
+    "level": "L3",
+    "question": "List all unique reduce actions present in the parsing table.",
+    "answer": "reduce 2, reduce 5, reduce 4, reduce 1.",
+    "evidence_hint": "Extract all distinct 'reduce X' strings from the Action column."
+  },
+  {
+    "level": "L3",
+    "question": "List all unique shift actions present in the parsing table.",
+    "answer": "shift 3, shift 6, shift 7, shift 8.",
+    "evidence_hint": "Extract all distinct 'shift X' strings from the Action column."
+  },
+  {
+    "level": "L3",
+    "question": "How many states are depicted in the state transition diagram in section (e)?",
+    "answer": "9 states.",
+    "evidence_hint": "Count the circled numbers in the diagram (0 through 8)."
+  },
+  {
+    "level": "L3",
+    "question": "Which state in the diagram has the most items, and how many items does it have?",
+    "answer": "State 0, with 4 items.",
+    "evidence_hint": "Count the number of bracketed items in each state box."
+  },
+  {
+    "level": "L3",
+    "question": "Which states in the diagram contain exactly one item?",
+    "answer": "States 1, 3, 4, 6, 7, and 8.",
+    "evidence_hint": "Identify all state boxes that contain only a single bracketed item."
+  },
+  {
+    "level": "L3",
+    "question": "Which states in the diagram contain exactly two items?",
+    "answer": "State 5.",
+    "evidence_hint": "Identify all state boxes that contain exactly two bracketed items."
+  },
+  {
+    "level": "L3",
+    "question": "Which states in the diagram contain exactly three items?",
+    "answer": "State 2.",
+    "evidence_hint": "Identify all state boxes that contain exactly three bracketed items."
+  },
+  {
+    "level": "L3",
+    "question": "How many transitions leave state 0?",
+    "answer": "4 transitions.",
+    "evidence_hint": "Count the outgoing arrows from the box for state 0."
+  },
+  {
+    "level": "L3",
+    "question": "How many transitions leave state 2?",
+    "answer": "2 transitions.",
+    "evidence_hint": "Count the outgoing arrows from the box for state 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of transitions shown in the state diagram?",
+    "answer": "8 transitions.",
+    "evidence_hint": "Count all the arrows connecting the state boxes."
+  },
+  {
+    "level": "L3",
+    "question": "Which non-terminals are used as transition symbols in the diagram?",
+    "answer": "D, T, and V.",
+    "evidence_hint": "Identify the uppercase letters labeling the transition arrows."
+  },
+  {
+    "level": "L3",
+    "question": "Which terminals are used as transition symbols in the diagram?",
+    "answer": "int, float, id, and ,",
+    "evidence_hint": "Identify the lowercase words and punctuation labeling the transition arrows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the parsing stack contain the sequence 'V 5'?",
+    "answer": "7 times.",
+    "evidence_hint": "Count the occurrences of 'V 5' in the Parsing stack column (rows 5 through 11)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the input string contain the terminal 'z'?",
+    "answer": "9 times.",
+    "evidence_hint": "Count the occurrences of 'z' in the Input column (rows 1 through 9)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the longest string in the 'Parsing stack' column, measured by character length?",
+    "answer": "$ 0 T 2 V 5 , 7 id 8",
+    "evidence_hint": "Compare the lengths of all strings in the Parsing stack column."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what is the sequence of transition symbols to reach state 8 from state 0?",
+    "answer": "T, V, ,, id",
+    "evidence_hint": "Trace the path of arrows from state 0 to state 8 and list their labels."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what is the sequence of transition symbols to reach state 6 from state 0?",
+    "answer": "T, id",
+    "evidence_hint": "Trace the path of arrows from state 0 to state 6 and list their labels."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the items in state 3 and state 4?",
+    "answer": "State 3 contains the terminal 'int', while state 4 contains the terminal 'float'.",
+    "evidence_hint": "Compare the text of the items in state 3 and state 4."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, which step number corresponds to the first time the input string is reduced to just '$'?",
+    "answer": "Step 10.",
+    "evidence_hint": "Scan the Input column from top to bottom to find the first occurrence of '$'."
+  },
+  {
+    "level": "L3",
+    "question": "How many steps in the parsing table have an input string of exactly '$'?",
+    "answer": "3 steps.",
+    "evidence_hint": "Count the rows where the Input column is exactly '$' (rows 10, 11, 12)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of actions from step 7 to step 9?",
+    "answer": "reduce 4, shift 7, shift 8",
+    "evidence_hint": "Read the Action column for rows 7, 8, and 9 in order."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of actions from step 10 to step 12?",
+    "answer": "reduce 4, reduce 1, accept",
+    "evidence_hint": "Read the Action column for rows 10, 11, and 12 in order."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, what token is removed from the input string between step 1 and step 2?",
+    "answer": "int",
+    "evidence_hint": "Compare the Input at step 1 ('int x,y,z$') with step 2 ('x,y,z$')."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, what token is removed from the input string between step 3 and step 4?",
+    "answer": "x",
+    "evidence_hint": "Compare the Input at step 3 ('x,y,z$') with step 4 (',y,z$')."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, what token is removed from the input string between step 5 and step 6?",
+    "answer": ",",
+    "evidence_hint": "Compare the Input at step 5 (',y,z$') with step 6 ('y,z$')."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, what token is removed from the input string between step 6 and step 7?",
+    "answer": "y",
+    "evidence_hint": "Compare the Input at step 6 ('y,z$') with step 7 (',z$')."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, what token is removed from the input string between step 8 and step 9?",
+    "answer": ",",
+    "evidence_hint": "Compare the Input at step 8 (',z$') with step 9 ('z$')."
+  },
+  {
+    "level": "L3",
+    "question": "In the parsing table, what token is removed from the input string between step 9 and step 10?",
+    "answer": "z",
+    "evidence_hint": "Compare the Input at step 9 ('z$') with step 10 ('$')."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the parsing table's first step, what is the complete sequence of tokens in the input string before the '$' symbol?",
+    "answer": "int, x, ,, y, ,, z",
+    "evidence_hint": "Parse the string 'int x,y,z$' into its constituent tokens."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what is the lookahead symbol for the item '[D' -> D . , $]' in state 1?",
+    "answer": "$",
+    "evidence_hint": "Look at the symbol after the comma in the item bracket."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what are the lookahead symbols for the item '[V -> id . , $/,]' in state 6?",
+    "answer": "$/,",
+    "evidence_hint": "Look at the symbols after the comma in the item bracket."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what are the lookahead symbols for the item '[T -> int . , id]' in state 3?",
+    "answer": "id",
+    "evidence_hint": "Look at the symbol after the comma in the item bracket."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what is the lookahead symbol for the item '[D -> T V . , $]' in state 5?",
+    "answer": "$",
+    "evidence_hint": "Look at the symbol after the comma in the item bracket."
+  },
+  {
+    "level": "L3",
+    "question": "In the state diagram, what are the lookahead symbols for the item '[V -> V , id . , $/,]' in state 8?",
+    "answer": "$/,",
+    "evidence_hint": "Look at the symbols after the comma in the item bracket."
+  },
+  {
+    "level": "L3",
+    "question": "How many items in state 0 have a lookahead of '$'?",
+    "answer": "2 items.",
+    "evidence_hint": "Count the items in state 0 that end with ', $]'."
+  },
+  {
+    "level": "L3",
+    "question": "How many items in state 0 have a lookahead of 'id'?",
+    "answer": "2 items.",
+    "evidence_hint": "Count the items in state 0 that end with ', id]'."
+  },
+  {
+    "level": "L3",
+    "question": "According to Exercise 5.10, what must state 's' contain for a shift action to occur?",
+    "answer": "It must contain an item of the form A -> α . X β, where X is a terminal and the next token in the input string.",
+    "evidence_hint": "Read the conditional clause in point (1) of Exercise 5.10."
+  },
+  {
+    "level": "L3",
+    "question": "According to Exercise 5.10, how does the item pushed onto the stack differ from the item in state 's'?",
+    "answer": "The dot is moved one position to the right, past the terminal X, resulting in the form A -> α X . β.",
+    "evidence_hint": "Compare 'A -> α . X β' with 'A -> α X . β' in point (1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest state number referenced in the 'Action' column of the parsing table?",
+    "answer": "8",
+    "evidence_hint": "Scan the numbers following 'shift' and 'reduce' in the Action column to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest state number referenced in the 'Parsing stack' column of the parsing table?",
+    "answer": "8",
+    "evidence_hint": "Scan the numbers in the Parsing stack column to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest state number referenced in the 'Parsing stack' column of the parsing table?",
+    "answer": "0",
+    "evidence_hint": "Scan the numbers in the Parsing stack column to find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the state number '2' appear in the 'Parsing stack' column?",
+    "answer": "9 times.",
+    "evidence_hint": "Count the occurrences of the number '2' in the Parsing stack column (rows 3 through 11)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the state number '5' appear in the 'Parsing stack' column?",
+    "answer": "7 times.",
+    "evidence_hint": "Count the occurrences of the number '5' in the Parsing stack column (rows 5 through 11)."
+  },
+  {
+    "level": "L3",
+    "question": "Which states are leaf nodes (have no outgoing transitions) in the state diagram?",
+    "answer": "States 1, 3, 4, 6, and 8.",
+    "evidence_hint": "Identify all state boxes that do not have any arrows pointing away from them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum depth of the state diagram from state 0 (number of transitions in the longest path)?",
+    "answer": "4 transitions.",
+    "evidence_hint": "Trace the longest path: 0 -> 2 -> 5 -> 7 -> 8, which consists of 4 arrows."
+  },
+  {
+    "level": "L3",
+    "question": "Which states in the diagram have outgoing transitions on both a terminal and a non-terminal symbol?",
+    "answer": "States 0 and 2.",
+    "evidence_hint": "Check the outgoing arrows for each state. State 0 has D, T (non-terminals) and int, float (terminals). State 2 has V (non-terminal) and id (terminal)."
+  }
+]

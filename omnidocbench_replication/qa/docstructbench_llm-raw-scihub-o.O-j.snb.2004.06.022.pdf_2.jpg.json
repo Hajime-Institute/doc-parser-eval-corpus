@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the journal published at the top of the page?",
+    "answer": "Sensors and Actuators B",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the volume and year of the journal?",
+    "answer": "105 (2005)",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown in the top right corner?",
+    "answer": "341",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the first author listed in the header?",
+    "answer": "W.P. Jakubik",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the substrate material mentioned in the caption of Fig. 1?",
+    "answer": "alundum substrate",
+    "evidence_hint": "Caption of Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three thin layers mentioned in the caption of Fig. 1?",
+    "answer": "silver, metal-free phthalocyanine and palladium",
+    "evidence_hint": "Caption of Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the model of the automatic data acquisition unit mentioned in the caption of Fig. 2?",
+    "answer": "Agilent 34970A",
+    "evidence_hint": "Caption of Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "What measurement method is shown in Fig. 2?",
+    "answer": "two-point method",
+    "evidence_hint": "Caption of Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main goal of the paper according to the first paragraph?",
+    "answer": "To investigate the electric resistance of a layered phthalocyanine and palladium (Pc + Pd) structure under the influence of various hydrogen concentrations in nitrogen and air.",
+    "evidence_hint": "First sentence of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the x-axis in Fig. 3(a)?",
+    "answer": "Time [s]",
+    "evidence_hint": "X-axis label of Fig. 3(a)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the left y-axis in Fig. 3(a)?",
+    "answer": "R [Ω]",
+    "evidence_hint": "Left y-axis label of Fig. 3(a)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the temperature specified in the legend of Fig. 3?",
+    "answer": "T ~ 25°C",
+    "evidence_hint": "Legend box in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the flow rate (Q) specified in the legend of Fig. 3?",
+    "answer": "Q = 1000 ml/min",
+    "evidence_hint": "Legend box in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest hydrogen concentration labeled in Fig. 3(a)?",
+    "answer": "0.5% H2 in nitrogen",
+    "evidence_hint": "Data label on the first peak in Fig. 3(a)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest hydrogen concentration labeled in Fig. 3(b)?",
+    "answer": "4%",
+    "evidence_hint": "Data label on the last peak in Fig. 3(b)."
+  },
+  {
+    "level": "L1",
+    "question": "According to the caption of Fig. 3, what thickness corresponds to the circle marker?",
+    "answer": "55 nm",
+    "evidence_hint": "Caption of Fig. 3."
+  },
+  {
+    "level": "L1",
+    "question": "According to the caption of Fig. 3, what thickness corresponds to the triangle marker?",
+    "answer": "80 nm",
+    "evidence_hint": "Caption of Fig. 3."
+  },
+  {
+    "level": "L1",
+    "question": "According to the caption of Fig. 3, which axis does the circle marker correspond to?",
+    "answer": "left axis",
+    "evidence_hint": "Caption of Fig. 3."
+  },
+  {
+    "level": "L1",
+    "question": "According to the caption of Fig. 3, which axis does the triangle marker correspond to?",
+    "answer": "right axis",
+    "evidence_hint": "Caption of Fig. 3."
+  },
+  {
+    "level": "L1",
+    "question": "What effect does the resistance change correspond to in the SAW sensor system?",
+    "answer": "an acousto-electric effect",
+    "evidence_hint": "Second paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, what material does the label 'Ag' represent based on the caption?",
+    "answer": "silver",
+    "evidence_hint": "Cross-referencing the label 'Ag' in Fig. 1 with the caption 'silver (for electric contact)'."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, what material does the label 'Pc' represent based on the caption?",
+    "answer": "metal-free phthalocyanine",
+    "evidence_hint": "Cross-referencing the label 'Pc' in Fig. 1 with the caption."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, what material does the label 'Pd' represent based on the caption?",
+    "answer": "palladium",
+    "evidence_hint": "Cross-referencing the label 'Pd' in Fig. 1 with the caption."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the legend in Fig. 3, what is the full composition of the structure represented by circles?",
+    "answer": "55 nm H2Pc [+] + 10 nm Pd [-]",
+    "evidence_hint": "Legend in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the legend in Fig. 3, what is the full composition of the structure represented by triangles?",
+    "answer": "80 nm H2Pc [+] + 10 nm Pd [-]",
+    "evidence_hint": "Legend in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the left y-axis in Fig. 3(a)?",
+    "answer": "5300 to 5900",
+    "evidence_hint": "Left y-axis scale in Fig. 3(a)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the right y-axis in Fig. 3(a)?",
+    "answer": "1800 to 2400",
+    "evidence_hint": "Right y-axis scale in Fig. 3(a)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the left y-axis in Fig. 3(b)?",
+    "answer": "5200 to 5800",
+    "evidence_hint": "Left y-axis scale in Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the right y-axis in Fig. 3(b)?",
+    "answer": "1700 to 2300",
+    "evidence_hint": "Right y-axis scale in Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the x-axis in Fig. 3(a)?",
+    "answer": "2000 to 14000",
+    "evidence_hint": "X-axis scale in Fig. 3(a)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the x-axis in Fig. 3(b)?",
+    "answer": "2000 to 10000",
+    "evidence_hint": "X-axis scale in Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "Which sub-figure shows the interaction at higher hydrogen concentrations?",
+    "answer": "Fig. 3(b)",
+    "evidence_hint": "Caption of Fig. 3 states '(b) at higher concentrations 2.5-4%'."
+  },
+  {
+    "level": "L2",
+    "question": "Which sub-figure shows the interaction at lower hydrogen concentrations?",
+    "answer": "Fig. 3(a)",
+    "evidence_hint": "Caption of Fig. 3 states '(a) at lower hydrogen concentrations 0.5-2.5%'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the specific hydrogen concentrations tested in Fig. 3(a)?",
+    "answer": "0.5%, 1%, 1.5%, 2%, 2.5%",
+    "evidence_hint": "Data labels on the peaks in Fig. 3(a)."
+  },
+  {
+    "level": "L2",
+    "question": "What are the specific hydrogen concentrations tested in Fig. 3(b)?",
+    "answer": "2.5%, 3%, 3.5%, 4%",
+    "evidence_hint": "Data labels on the peaks in Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, which two layers are directly connected to the resistance measurement circuit 'R'?",
+    "answer": "The Pd and Ag layers.",
+    "evidence_hint": "Diagram in Fig. 2 showing lines connecting 'R' to the top 'Pd' layer and bottom 'Ag' layer."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text and Fig. 2 caption, what carrier gases are used for the various hydrogen concentrations?",
+    "answer": "nitrogen or in air",
+    "evidence_hint": "Caption of Fig. 2 and first paragraph of text."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3(a), at what approximate time does the 1% H2 interaction peak occur?",
+    "answer": "Around 4000 s.",
+    "evidence_hint": "Locating the '1%' label in Fig. 3(a) and reading the corresponding x-axis value."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3(a), at what approximate time does the 2% H2 interaction peak occur?",
+    "answer": "Around 10000 s.",
+    "evidence_hint": "Locating the '2%' label in Fig. 3(a) and reading the corresponding x-axis value."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3(b), at what approximate time does the 3% H2 interaction peak occur?",
+    "answer": "Around 4000 s.",
+    "evidence_hint": "Locating the '3%' label in Fig. 3(b) and reading the corresponding x-axis value."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3(b), at what approximate time does the 4% H2 interaction peak occur?",
+    "answer": "Around 9000 s.",
+    "evidence_hint": "Locating the '4%' label in Fig. 3(b) and reading the corresponding x-axis value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the maximum x-axis value between Fig. 3(a) and Fig. 3(b)?",
+    "answer": "4000 s (14000 vs 10000).",
+    "evidence_hint": "Comparing the maximum x-axis tick marks of Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the maximum left y-axis value between Fig. 3(a) and Fig. 3(b)?",
+    "answer": "100 Ω (5900 vs 5800).",
+    "evidence_hint": "Comparing the maximum left y-axis tick marks of Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the maximum right y-axis value between Fig. 3(a) and Fig. 3(b)?",
+    "answer": "100 Ω (2400 vs 2300).",
+    "evidence_hint": "Comparing the maximum right y-axis tick marks of Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3(a), which curve (circle or triangle) shows a higher absolute resistance value?",
+    "answer": "The circle curve.",
+    "evidence_hint": "The circle curve is read on the left axis (5300-5900 Ω), which is higher than the triangle curve read on the right axis (1800-2400 Ω)."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3(b), which curve shows a lower absolute resistance value?",
+    "answer": "The triangle curve.",
+    "evidence_hint": "The triangle curve is read on the right axis (1700-2300 Ω), which is lower than the circle curve read on the left axis (5200-5800 Ω)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the common hydrogen concentration tested in both Fig. 3(a) and Fig. 3(b)?",
+    "answer": "2.5% H2 in nitrogen",
+    "evidence_hint": "Comparing the data labels in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Fig. 3 caption, what material does the 55 nm thickness refer to?",
+    "answer": "metal-free phthalocyanine",
+    "evidence_hint": "Caption of Fig. 3 states 'two different thicknesses of metal-free phthalocyanine (55 nm...'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Fig. 3 caption, what material does the 80 nm thickness refer to?",
+    "answer": "metal-free phthalocyanine",
+    "evidence_hint": "Caption of Fig. 3 states 'two different thicknesses of metal-free phthalocyanine (... and 80 nm...'."
+  },
+  {
+    "level": "L2",
+    "question": "In the Fig. 3 legends, what is the thickness of the Pd layer for both structures?",
+    "answer": "10 nm",
+    "evidence_hint": "Legend in Fig. 3 shows '+ 10 nm Pd [-]' for both the circle and triangle structures."
+  },
+  {
+    "level": "L3",
+    "question": "How does the baseline resistance of the 55 nm H2Pc structure compare to the 80 nm H2Pc structure?",
+    "answer": "The 55 nm structure has a significantly higher baseline resistance (around 5450 Ω) compared to the 80 nm structure (around 1900 Ω).",
+    "evidence_hint": "Comparing the starting points of the circle curve (left axis) and triangle curve (right axis) in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), does the resistance increase or decrease when exposed to hydrogen?",
+    "answer": "The resistance increases.",
+    "evidence_hint": "Observing the upward peaks corresponding to the hydrogen concentration labels in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), how does the magnitude of the resistance change correlate with the hydrogen concentration?",
+    "answer": "The magnitude of the resistance change increases as the hydrogen concentration increases from 0.5% to 2.5%.",
+    "evidence_hint": "Observing that the peak heights grow taller with each subsequent higher concentration label in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), how does the magnitude of the resistance change correlate with the hydrogen concentration?",
+    "answer": "The magnitude of the resistance change generally increases as the hydrogen concentration increases from 2.5% to 3.5%, but plateaus or slightly decreases at 4%.",
+    "evidence_hint": "Observing the peak heights in Fig. 3(b); the 4% peak is not taller than the 3.5% peak."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak resistance of the 55 nm structure at 0.5% H2 and 2.5% H2 in Fig. 3(a).",
+    "answer": "The peak resistance at 2.5% H2 is significantly higher (over 5800 Ω) compared to the peak at 0.5% H2 (around 5600 Ω).",
+    "evidence_hint": "Reading the left y-axis values for the first and last peaks of the circle curve in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak resistance of the 80 nm structure at 0.5% H2 and 2.5% H2 in Fig. 3(a).",
+    "answer": "The peak resistance at 2.5% H2 is higher (over 2200 Ω) compared to the peak at 0.5% H2 (around 2000 Ω).",
+    "evidence_hint": "Reading the right y-axis values for the first and last peaks of the triangle curve in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate peak resistance for the 55 nm structure at 4% H2?",
+    "answer": "Approximately 5600 Ω.",
+    "evidence_hint": "Reading the left y-axis value for the last peak of the circle curve in Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate peak resistance for the 80 nm structure at 4% H2?",
+    "answer": "Approximately 2100 Ω.",
+    "evidence_hint": "Reading the right y-axis value for the last peak of the triangle curve in Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate change in resistance (ΔR) for the 55 nm structure at 2.5% H2 in Fig. 3(a), assuming a baseline of 5450 Ω.",
+    "answer": "Approximately 400 Ω.",
+    "evidence_hint": "Subtracting the baseline (5450 Ω) from the peak value (approx 5850 Ω) on the left axis of Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate change in resistance (ΔR) for the 80 nm structure at 2.5% H2 in Fig. 3(a), assuming a baseline of 1900 Ω.",
+    "answer": "Approximately 350 Ω.",
+    "evidence_hint": "Subtracting the baseline (1900 Ω) from the peak value (approx 2250 Ω) on the right axis of Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), how many distinct interaction peaks are visible for each curve?",
+    "answer": "There are 5 distinct peaks for each curve.",
+    "evidence_hint": "Counting the upward spikes in the graph of Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), how many distinct interaction peaks are visible for each curve?",
+    "answer": "There are 4 distinct peaks for each curve.",
+    "evidence_hint": "Counting the upward spikes in the graph of Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hydrogen interaction peaks shown across both graphs in Fig. 3 for a single structure?",
+    "answer": "9 peaks.",
+    "evidence_hint": "Adding the 5 peaks from Fig. 3(a) and the 4 peaks from Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), what is the approximate time interval between the start of the 1% H2 peak and the 1.5% H2 peak?",
+    "answer": "Approximately 2000 s.",
+    "evidence_hint": "Subtracting the start time of the 1% peak (~4000 s) from the start time of the 1.5% peak (~6000 s)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate time interval between the start of the 3% H2 peak and the 3.5% H2 peak?",
+    "answer": "Approximately 2000 s.",
+    "evidence_hint": "Subtracting the start time of the 3% peak (~4000 s) from the start time of the 3.5% peak (~6000 s)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the graphs, does the resistance return to its baseline value after each hydrogen exposure?",
+    "answer": "Yes, the resistance drops back down to approximately the initial baseline level after each peak.",
+    "evidence_hint": "Observing the valleys between the peaks in both graphs of Fig. 3."
+  },
+  {
+    "level": "L3",
+    "question": "Is the recovery time (time to return to baseline) faster or slower than the response time (time to reach peak) in Fig. 3(a)?",
+    "answer": "The recovery time appears slower.",
+    "evidence_hint": "Observing that the downward slope of each peak is less steep than the upward slope in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), which structure (55 nm or 80 nm) shows a larger absolute change in resistance at 2% H2?",
+    "answer": "The 55 nm structure shows a larger absolute change.",
+    "evidence_hint": "Calculating ΔR: 55 nm rises from ~5450 to ~5800 Ω (Δ350 Ω), while 80 nm rises from ~1900 to ~2200 Ω (Δ300 Ω)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), which structure shows a larger absolute change in resistance at 3% H2?",
+    "answer": "The 55 nm structure shows a larger absolute change.",
+    "evidence_hint": "Calculating ΔR: 55 nm rises from ~5250 to ~5600 Ω (Δ350 Ω), while 80 nm rises from ~1750 to ~2050 Ω (Δ300 Ω)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the left y-axis scale range to the right y-axis scale range in Fig. 3(a)?",
+    "answer": "1:1",
+    "evidence_hint": "Left range is 5900-5300=600. Right range is 2400-1800=600. 600/600 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the left y-axis scale range to the right y-axis scale range in Fig. 3(b)?",
+    "answer": "1:1",
+    "evidence_hint": "Left range is 5800-5200=600. Right range is 2300-1700=600. 600/600 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "Given the 1:1 scale range ratio, how do the visual heights of the peaks compare between the two curves in Fig. 3(a)?",
+    "answer": "Because the scale ranges are equal, the visual heights directly represent the absolute resistance changes, showing the 55 nm structure has slightly larger absolute changes.",
+    "evidence_hint": "Combining the 1:1 ratio calculation with the visual observation that the circle peaks are slightly taller than the triangle peaks."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), what is the approximate baseline resistance for the 55 nm structure before the first hydrogen exposure?",
+    "answer": "Approximately 5450 Ω.",
+    "evidence_hint": "Reading the left y-axis value of the circle curve at time 2000 s."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), what is the approximate baseline resistance for the 80 nm structure before the first hydrogen exposure?",
+    "answer": "Approximately 1900 Ω.",
+    "evidence_hint": "Reading the right y-axis value of the triangle curve at time 2000 s."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate baseline resistance for the 55 nm structure before the first hydrogen exposure?",
+    "answer": "Approximately 5250 Ω.",
+    "evidence_hint": "Reading the left y-axis value of the circle curve at time 1000 s."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate baseline resistance for the 80 nm structure before the first hydrogen exposure?",
+    "answer": "Approximately 1750 Ω.",
+    "evidence_hint": "Reading the right y-axis value of the triangle curve at time 1000 s."
+  },
+  {
+    "level": "L3",
+    "question": "How does the baseline resistance of the 55 nm structure change from the beginning of Fig. 3(a) to the beginning of Fig. 3(b)?",
+    "answer": "It decreases from approximately 5450 Ω to 5250 Ω.",
+    "evidence_hint": "Comparing the initial baseline values read from the left y-axis in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the baseline resistance of the 80 nm structure change from the beginning of Fig. 3(a) to the beginning of Fig. 3(b)?",
+    "answer": "It decreases from approximately 1900 Ω to 1750 Ω.",
+    "evidence_hint": "Comparing the initial baseline values read from the right y-axis in Fig. 3(a) and Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), at what time does the 2.5% H2 exposure begin?",
+    "answer": "Approximately at 11000 s.",
+    "evidence_hint": "Locating the start of the upward slope for the peak labeled '2.5%' in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), at what time does the 2.5% H2 exposure begin?",
+    "answer": "Approximately at 1000 s.",
+    "evidence_hint": "Locating the start of the upward slope for the peak labeled '2.5% H2 in nitrogen' in Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak shape of the 0.5% H2 exposure to the 2.5% H2 exposure in Fig. 3(a).",
+    "answer": "The 2.5% peak is much taller and broader than the 0.5% peak.",
+    "evidence_hint": "Visual comparison of the first and last peaks in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 1, what is the spatial relationship between the Pd and Pc layers?",
+    "answer": "The Pd layer is situated on top of the Pc layer.",
+    "evidence_hint": "Observing the cross-section diagram in Fig. 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 1, what is the spatial relationship between the Pc and Ag layers?",
+    "answer": "The Pc layer partially covers the Ag layer and the Alund substrate.",
+    "evidence_hint": "Observing the cross-section diagram in Fig. 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, which layers are directly connected to the resistance measurement circuit (R)?",
+    "answer": "The Pd and Ag layers.",
+    "evidence_hint": "Tracing the lines from the 'R' circle to the layers in the schematic of Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 1 and Fig. 2, what role does the Ag layer play?",
+    "answer": "It serves as an electric contact.",
+    "evidence_hint": "Fig. 1 caption states 'silver (for electric contact)' and Fig. 2 shows it connected to the circuit."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 1 and Fig. 2, what role does the Alund layer play?",
+    "answer": "It serves as the substrate on which the other layers are fabricated.",
+    "evidence_hint": "Fig. 1 caption states 'fabricated on an alundum substrate' and it is the bottom-most layer in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), what is the approximate resistance of the 55 nm structure at the peak of the 1.5% H2 exposure?",
+    "answer": "Approximately 5700 Ω.",
+    "evidence_hint": "Reading the left y-axis value for the third peak of the circle curve in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(a), what is the approximate resistance of the 80 nm structure at the peak of the 1.5% H2 exposure?",
+    "answer": "Approximately 2100 Ω.",
+    "evidence_hint": "Reading the right y-axis value for the third peak of the triangle curve in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate resistance of the 55 nm structure at the peak of the 3.5% H2 exposure?",
+    "answer": "Approximately 5650 Ω.",
+    "evidence_hint": "Reading the left y-axis value for the third peak of the circle curve in Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), what is the approximate resistance of the 80 nm structure at the peak of the 3.5% H2 exposure?",
+    "answer": "Approximately 2100 Ω.",
+    "evidence_hint": "Reading the right y-axis value for the third peak of the triangle curve in Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the trend in the maximum resistance reached for each subsequent peak in Fig. 3(a)?",
+    "answer": "The maximum resistance reached increases with each subsequent peak as the hydrogen concentration increases.",
+    "evidence_hint": "Observing the ascending height of the peaks from left to right in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), does the peak resistance of the 55 nm structure strictly increase with higher hydrogen concentrations?",
+    "answer": "No, the peak resistance at 4% H2 is slightly lower than the peak resistance at 3.5% H2.",
+    "evidence_hint": "Comparing the height of the 3.5% peak (~5650 Ω) to the 4% peak (~5600 Ω) on the left axis of Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3(b), does the peak resistance of the 80 nm structure strictly increase with higher hydrogen concentrations?",
+    "answer": "No, the peak resistance at 4% H2 is approximately the same as the peak resistance at 3.5% H2.",
+    "evidence_hint": "Comparing the height of the 3.5% peak (~2100 Ω) to the 4% peak (~2100 Ω) on the right axis of Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total duration of the experiment shown in Fig. 3(a), assuming it starts at 0 s and ends at the last x-axis tick.",
+    "answer": "14000 s.",
+    "evidence_hint": "Reading the maximum value on the x-axis of Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total duration of the experiment shown in Fig. 3(b), assuming it starts at 0 s and ends at the last x-axis tick.",
+    "answer": "10000 s.",
+    "evidence_hint": "Reading the maximum value on the x-axis of Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the baseline resistance of the 55 nm structure between the start of Fig. 3(a) and the end of Fig. 3(a)?",
+    "answer": "There is little to no difference; it starts and ends at approximately 5450 Ω.",
+    "evidence_hint": "Comparing the y-value of the circle curve at 2000 s and 14000 s in Fig. 3(a)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the baseline resistance of the 80 nm structure between the start of Fig. 3(b) and the end of Fig. 3(b)?",
+    "answer": "There is little to no difference; it starts and ends at approximately 1750 Ω.",
+    "evidence_hint": "Comparing the y-value of the triangle curve at 1000 s and 10000 s in Fig. 3(b)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what physical phenomenon is responsible for the resistance change in the SAW sensor system?",
+    "answer": "An acousto-electric effect.",
+    "evidence_hint": "Second paragraph states 'This would correspond to an acousto-electric effect in the SAW sensor system'."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, what is the unit of the gas flow rate (Q)?",
+    "answer": "ml/min",
+    "evidence_hint": "Legend in Fig. 3 shows 'Q = 1000 ml/min'."
+  },
+  {
+    "level": "L3",
+    "question": "Which structure, 55 nm or 80 nm, exhibits a higher relative baseline resistance compared to its peak resistance at 2.5% H2 in Fig 3(a)?",
+    "answer": "The 55 nm structure has a higher relative baseline (5450/5850 ≈ 93%) compared to the 80 nm structure (1900/2250 ≈ 84%).",
+    "evidence_hint": "Calculating the ratio of baseline to peak resistance for both curves in Fig. 3(a)."
+  }
+]

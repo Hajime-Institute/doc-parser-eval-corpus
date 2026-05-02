@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 6?",
+    "answer": "Logit model results.",
+    "evidence_hint": "Table 6 title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the journal name, volume, and year listed in the header?",
+    "answer": "Research Policy 52 (2023) 104768.",
+    "evidence_hint": "Header text on the top right."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the first author listed in the header?",
+    "answer": "J.P. Vassallo et al.",
+    "evidence_hint": "Header text on the top left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Observations' in the Main Model (6)?",
+    "answer": "422.",
+    "evidence_hint": "Table 6, 'Observations' row, 'Main Model (6)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sensitivity of the model mentioned in the text?",
+    "answer": "69.200 %.",
+    "evidence_hint": "Text below the table: 'The sensitivity, specificity, and accuracy of our model are 69.200 %...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the specificity of the model mentioned in the text?",
+    "answer": "74.418 %.",
+    "evidence_hint": "Text below the table: '...74.418 %, and 71.327 %, respectively.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the accuracy of the model mentioned in the text?",
+    "answer": "71.327 %.",
+    "evidence_hint": "Text below the table: '...and 71.327 %, respectively.'"
+  },
+  {
+    "level": "L1",
+    "question": "How many respondents were predicted correctly as true positives?",
+    "answer": "173.",
+    "evidence_hint": "Text below the table: 'Table 7 shows that 173 respondents were predicted correctly as true positives.'"
+  },
+  {
+    "level": "L1",
+    "question": "How many respondents were predicted as true negatives?",
+    "answer": "128.",
+    "evidence_hint": "Text below the table: 'However, 128 respondents were predicted as true negatives.'"
+  },
+  {
+    "level": "L1",
+    "question": "How many false negatives are reported in the text?",
+    "answer": "77.",
+    "evidence_hint": "Text below the table: '...a total of 77 respondents are false negatives...'"
+  },
+  {
+    "level": "L1",
+    "question": "How many false positives are reported in the text?",
+    "answer": "44.",
+    "evidence_hint": "Text below the table: '...and 44 are false positives.'"
+  },
+  {
+    "level": "L1",
+    "question": "What label is given to the 128 true negative employees?",
+    "answer": "Alienated.",
+    "evidence_hint": "Text below the table: 'We label these public sector employees alienated...'"
+  },
+  {
+    "level": "L1",
+    "question": "What label is given to the 77 false negative employees?",
+    "answer": "Serendipitous.",
+    "evidence_hint": "Text below the table: 'We label the 77 public sector employees serendipitous...'"
+  },
+  {
+    "level": "L1",
+    "question": "What label is given to the 44 false positive employees?",
+    "answer": "Lackadaisical.",
+    "evidence_hint": "Text below the table: 'We label the 44 public sector employees lackadaisical...'"
+  },
+  {
+    "level": "L1",
+    "question": "What label is given to the 173 true positive employees?",
+    "answer": "Equipped.",
+    "evidence_hint": "Text below the table: 'These public sector employees display the three key traits... We label these public sector employees equipped...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the McFadden's R^2 for Controls (2)?",
+    "answer": "0.126.",
+    "evidence_hint": "Table 6, 'McFadden's R^2' row, 'Controls (2)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the McFadden's R^2 for Main Model (6)?",
+    "answer": "0.217.",
+    "evidence_hint": "Table 6, 'McFadden's R^2' row, 'Main Model (6)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Intercept value for Model with Gaussian copula (7)?",
+    "answer": "-11.475* (4.871).",
+    "evidence_hint": "Table 6, 'Intercept' row, 'Model with Gaussian copula (7)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What does the single asterisk (*) denote in the table notes?",
+    "answer": "p < .05.",
+    "evidence_hint": "Table 6 notes at the bottom: '* p < .05.'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the triple asterisk (***) denote in the table notes?",
+    "answer": "p < .001.",
+    "evidence_hint": "Table 6 notes at the bottom: '*** p < .001.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the coefficient and standard error for 'Risk-taking propensity (H1)' in the 'Main Model (6)'?",
+    "answer": "1.327*** (0.299).",
+    "evidence_hint": "Intersection of row 'Risk-taking propensity (H1)' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Emotional empathy (H2)' in 'Emotional empathy & controls (4)'?",
+    "answer": "-0.436** (0.155).",
+    "evidence_hint": "Intersection of row 'Emotional empathy (H2)' and column 'Emotional empathy & controls (4)'."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the 'Observations' count across all six models shown in Table 6. Are they the same, and if so, what is the number?",
+    "answer": "Yes, they are all 422.",
+    "evidence_hint": "Row 'Observations' shows 422 for columns (2) through (7)."
+  },
+  {
+    "level": "L2",
+    "question": "Which model column contains the variable 'Copula risk-taking propensity'?",
+    "answer": "Model with Gaussian copula (7).",
+    "evidence_hint": "Row 'Copula risk-taking propensity' only has a value in column (7)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loglikelihood (chi-square) for 'Cognitive empathy & controls (5)'?",
+    "answer": "-241.997*** (0.000).",
+    "evidence_hint": "Intersection of row 'Loglikelihood (chi-square)' and column 'Cognitive empathy & controls (5)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Gender' in the 'Controls (2)' model?",
+    "answer": "-0.143 (0.312).",
+    "evidence_hint": "Intersection of row 'Gender' and column 'Controls (2)'."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Main Model (6)', what is the value for 'Doctorate'?",
+    "answer": "1.178 (0.632).",
+    "evidence_hint": "Intersection of row 'Doctorate' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'City corporation' in 'Risk-taking propensity & controls (3)'?",
+    "answer": "-0.607 (1.080).",
+    "evidence_hint": "Intersection of row 'City corporation' and column 'Risk-taking propensity & controls (3)'."
+  },
+  {
+    "level": "L2",
+    "question": "In 'Model with Gaussian copula (7)', what is the value for 'Copula emotional empathy'?",
+    "answer": "2.491 (1.874).",
+    "evidence_hint": "Intersection of row 'Copula emotional empathy' and column 'Model with Gaussian copula (7)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the McFadden's R^2 for the model that includes 'Emotional empathy & controls (4)'?",
+    "answer": "0.140.",
+    "evidence_hint": "Intersection of row 'McFadden's R^2' and column 'Emotional empathy & controls (4)'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what are the three key traits evaluated for their effect on innovation implementation?",
+    "answer": "Risk-taking propensity, cognitive empathy, and emotional empathy.",
+    "evidence_hint": "Text below table: 'three key traits—risk-taking propensity, cognitive empathy, and emotional empathy...'"
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Discussion and conclusions' section, how is emotional empathy associated with innovation implementation?",
+    "answer": "It is negatively associated.",
+    "evidence_hint": "Section 5: '...emotional empathy was negatively associated... with innovation implementation.'"
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Discussion and conclusions' section, how is cognitive empathy associated with innovation implementation?",
+    "answer": "It is positively associated.",
+    "evidence_hint": "Section 5: '...and cognitive empathy positively associated, with innovation implementation.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Cohort3' in the 'Main Model (6)'?",
+    "answer": "0.448 (0.350).",
+    "evidence_hint": "Intersection of row 'Cohort3' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the standard error for 'Ministry' in 'Controls (2)'?",
+    "answer": "(0.849).",
+    "evidence_hint": "Intersection of row 'Ministry' and column 'Controls (2)', standard error is in parentheses."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the coefficient for 'Sylhet' in 'Model with Gaussian copula (7)'?",
+    "answer": "-0.252 (0.491).",
+    "evidence_hint": "Intersection of row 'Sylhet' and column 'Model with Gaussian copula (7)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for '42-51 years' in 'Cognitive empathy & controls (5)'?",
+    "answer": "-0.579 (0.412).",
+    "evidence_hint": "Intersection of row '42-51 years' and column 'Cognitive empathy & controls (5)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Natural science' in 'Main Model (6)'?",
+    "answer": "0.115 (0.367).",
+    "evidence_hint": "Intersection of row 'Natural science' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for '1 to 3 years' in 'Risk-taking propensity & controls (3)'?",
+    "answer": "-0.201 (0.545).",
+    "evidence_hint": "Intersection of row '1 to 3 years' and column 'Risk-taking propensity & controls (3)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Citizen relations' in 'Emotional empathy & controls (4)'?",
+    "answer": "0.383** (0.125).",
+    "evidence_hint": "Intersection of row 'Citizen relations' and column 'Emotional empathy & controls (4)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Energy' in 'Model with Gaussian copula (7)'?",
+    "answer": "-0.159 (0.201).",
+    "evidence_hint": "Intersection of row 'Energy' and column 'Model with Gaussian copula (7)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'External collaboration' in 'Main Model (6)'?",
+    "answer": "-0.019 (0.130).",
+    "evidence_hint": "Intersection of row 'External collaboration' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Upazila (sub-district)' in 'Controls (2)'?",
+    "answer": "-0.313 (1.008).",
+    "evidence_hint": "Intersection of row 'Upazila (sub-district)' and column 'Controls (2)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Division' in 'Cognitive empathy & controls (5)'?",
+    "answer": "1.134 (0.807).",
+    "evidence_hint": "Intersection of row 'Division' and column 'Cognitive empathy & controls (5)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Municipality' in 'Main Model (6)'?",
+    "answer": "0.680 (0.807).",
+    "evidence_hint": "Intersection of row 'Municipality' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Directorate' in 'Model with Gaussian copula (7)'?",
+    "answer": "0.229 (0.757).",
+    "evidence_hint": "Intersection of row 'Directorate' and column 'Model with Gaussian copula (7)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Cohort1' in 'Risk-taking propensity & controls (3)'?",
+    "answer": "-0.450 (0.389).",
+    "evidence_hint": "Intersection of row 'Cohort1' and column 'Risk-taking propensity & controls (3)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Cohort2' in 'Emotional empathy & controls (4)'?",
+    "answer": "-0.095 (0.357).",
+    "evidence_hint": "Intersection of row 'Cohort2' and column 'Emotional empathy & controls (4)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coefficient for 'Copula cognitive empathy' in 'Model with Gaussian copula (7)'?",
+    "answer": "-2.377 (2.127).",
+    "evidence_hint": "Intersection of row 'Copula cognitive empathy' and column 'Model with Gaussian copula (7)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loglikelihood (chi-square) for 'Main Model (6)'?",
+    "answer": "-223.425*** (0.000).",
+    "evidence_hint": "Intersection of row 'Loglikelihood (chi-square)' and column 'Main Model (6)'."
+  },
+  {
+    "level": "L3",
+    "question": "Which model in Table 6 has the highest McFadden's R^2 value?",
+    "answer": "Model with Gaussian copula (7) with 0.222.",
+    "evidence_hint": "Comparing the 'McFadden's R^2' row across all columns: 0.126, 0.174, 0.140, 0.152, 0.217, 0.222."
+  },
+  {
+    "level": "L3",
+    "question": "Which model in Table 6 has the lowest McFadden's R^2 value?",
+    "answer": "Controls (2) with 0.126.",
+    "evidence_hint": "Comparing the 'McFadden's R^2' row across all columns: 0.126 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', which of the three key traits (Risk-taking propensity, Emotional empathy, Cognitive empathy) has a negative coefficient?",
+    "answer": "Emotional empathy (H2) with -0.734***.",
+    "evidence_hint": "Looking at the first three rows under 'Main Model (6)': 1.327, -0.734, 0.993."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of respondents discussed in the text regarding Table 7 (true positives, true negatives, false negatives, false positives).",
+    "answer": "422.",
+    "evidence_hint": "173 (true positives) + 128 (true negatives) + 77 (false negatives) + 44 (false positives) = 422."
+  },
+  {
+    "level": "L3",
+    "question": "Does the total number of respondents calculated from the text match the 'Observations' count in Table 6?",
+    "answer": "Yes, both are 422.",
+    "evidence_hint": "Text sum is 173+128+77+44=422. Table 6 'Observations' row is 422."
+  },
+  {
+    "level": "L3",
+    "question": "Among the age groups (25-31 years, 32-41 years, 42-51 years) in the 'Main Model (6)', which has the most negative coefficient?",
+    "answer": "25-31 years with -0.890.",
+    "evidence_hint": "Comparing -0.890, -0.230, and -0.355 in column (6)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Controls (2)' model, which location variable (Dhaka, Barisal, Khulna, Chittagong, Sylhet, Rajshahi) has the most negative coefficient?",
+    "answer": "Barisal with -1.073.",
+    "evidence_hint": "Comparing location rows in column (2): -0.489, -1.073, -0.633, -0.553, -0.259, -0.269."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the coefficients for 'Doctorate' and 'Postgraduate' in the 'Model with Gaussian copula (7)'. Which is higher?",
+    "answer": "Doctorate is higher (1.254* vs 0.920*).",
+    "evidence_hint": "Comparing 1.254* and 0.920* in column (7)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', is the coefficient for 'Social science' higher or lower than 'Natural science'?",
+    "answer": "Higher (0.122 vs 0.115).",
+    "evidence_hint": "Comparing 0.122 and 0.115 in column (6)."
+  },
+  {
+    "level": "L3",
+    "question": "Looking at the 'Main Model (6)', which cohort (Cohort1, Cohort2, Cohort3) has a positive coefficient?",
+    "answer": "Cohort3 (0.448).",
+    "evidence_hint": "Comparing -0.603, -0.117, and 0.448 in column (6)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', how many predictor variables (excluding Intercept and bottom statistics) have a significance level of p < .001 (***)?",
+    "answer": "Three: Risk-taking propensity (H1), Emotional empathy (H2), and Cognitive empathy (H3).",
+    "evidence_hint": "Scanning column (6) for ***: 1.327***, -0.734***, 0.993***."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Model with Gaussian copula (7)', how many predictor variables (excluding Intercept and bottom statistics) have a significance level of p < .05 (*) or better?",
+    "answer": "Five: Risk-taking propensity (H1), Emotional empathy (H2), Cognitive empathy (H3), Doctorate, and Postgraduate.",
+    "evidence_hint": "Scanning column (7) for *: 1.636*, -1.674*, 2.237*, 1.254*, 0.920*."
+  },
+  {
+    "level": "L3",
+    "question": "Which model shows a higher coefficient for 'Risk-taking propensity (H1)': 'Risk-taking propensity & controls (3)' or 'Main Model (6)'?",
+    "answer": "Risk-taking propensity & controls (3) (1.444*** vs 1.327***).",
+    "evidence_hint": "Comparing 1.444 in column (3) to 1.327 in column (6)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', what is the difference between the coefficients of 'Municipality' and 'City corporation'?",
+    "answer": "1.882.",
+    "evidence_hint": "0.680 - (-1.202) = 1.882."
+  },
+  {
+    "level": "L3",
+    "question": "Which organizational level variable (Upazila, Zila, Division, City corporation, Municipality, Ministry, Directorate) has the highest positive coefficient in 'Controls (2)'?",
+    "answer": "Ministry (1.211).",
+    "evidence_hint": "Comparing -0.313, 0.628, 1.172, -0.091, 1.049, 1.211, 0.752 in column (2)."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Model with Gaussian copula (7)', what is the sum of the coefficients for 'Copula risk-taking propensity', 'Copula emotional empathy', and 'Copula cognitive empathy'?",
+    "answer": "-0.443.",
+    "evidence_hint": "-0.557 + 2.491 - 2.377 = -0.443."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what distinguishes 'serendipitous' employees from 'equipped' employees?",
+    "answer": "'Serendipitous' employees do not exhibit the three key traits but are successful at innovation implementation, whereas 'equipped' employees display the traits and are successful.",
+    "evidence_hint": "Text definitions of 'serendipitous' (false negatives) and 'equipped' (true positives)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what distinguishes 'lackadaisical' employees from 'alienated' employees?",
+    "answer": "'Lackadaisical' employees have the three key traits but are not successful, whereas 'alienated' employees have none of the traits and are not successful.",
+    "evidence_hint": "Text definitions of 'lackadaisical' (false positives) and 'alienated' (true negatives)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 6, which model has the least negative Loglikelihood (chi-square) value?",
+    "answer": "Model with Gaussian copula (7) (-221.969***).",
+    "evidence_hint": "Comparing Loglikelihood values: -249.179, -235.644, -245.256, -241.997, -223.425, -221.969."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 6, which model has the most negative Loglikelihood (chi-square) value?",
+    "answer": "Controls (2) (-249.179***).",
+    "evidence_hint": "Comparing Loglikelihood values across columns."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the standard errors of the 'Intercept' across all models. Which model has the highest standard error for the Intercept?",
+    "answer": "Model with Gaussian copula (7) (4.871).",
+    "evidence_hint": "Comparing standard errors in parentheses for Intercept: 1.415, 1.555, 1.508, 1.603, 1.689, 4.871."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', are the coefficients for all three age groups (25-31, 32-41, 42-51) positive or negative?",
+    "answer": "Negative.",
+    "evidence_hint": "Values are -0.890, -0.230, -0.355."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three empathy/risk traits in the 'Main Model (6)' has the largest absolute coefficient value?",
+    "answer": "Risk-taking propensity (H1) (|1.327|).",
+    "evidence_hint": "Comparing |1.327|, |-0.734|, |0.993|."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Cognitive empathy & controls (5)', what is the ratio of the coefficient of 'Cognitive empathy (H3)' to its standard error (rounded to two decimal places)?",
+    "answer": "3.74.",
+    "evidence_hint": "0.882 / 0.236 = 3.737."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Risk-taking propensity & controls (3)', what is the ratio of the coefficient of 'Risk-taking propensity (H1)' to its standard error (rounded to two decimal places)?",
+    "answer": "5.01.",
+    "evidence_hint": "1.444 / 0.288 = 5.0138."
+  },
+  {
+    "level": "L3",
+    "question": "How does the coefficient for 'Gender' change from 'Controls (2)' to 'Main Model (6)'?",
+    "answer": "It changes from -0.143 to -0.012 (becomes less negative).",
+    "evidence_hint": "Comparing -0.143 in column (2) to -0.012 in column (6)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', which location variable (Dhaka, Barisal, Khulna, Chittagong, Sylhet, Rajshahi) is the only one with a positive coefficient?",
+    "answer": "Chittagong (0.543).",
+    "evidence_hint": "Scanning location rows in column (6): -0.626, -1.605, -0.599, 0.543, -0.306, -0.079."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Model with Gaussian copula (7)', which location variable has the most negative coefficient?",
+    "answer": "Barisal (-1.617).",
+    "evidence_hint": "Scanning location rows in column (7): -0.594, -1.617, -0.495, 0.655, -0.252, -0.024."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the coefficients of '1 to 3 years' and '4 to 9 years' in the 'Main Model (6)'. Which is more negative?",
+    "answer": "1 to 3 years (-0.446 vs -0.395).",
+    "evidence_hint": "Comparing -0.446 and -0.395 in column (6)."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Controls (2)', what is the difference between the coefficients of 'Doctorate' and 'Postgraduate'?",
+    "answer": "0.362.",
+    "evidence_hint": "1.146 - 0.784 = 0.362."
+  },
+  {
+    "level": "L3",
+    "question": "Which model introduces the variables 'Copula risk-taking propensity', 'Copula emotional empathy', and 'Copula cognitive empathy'?",
+    "answer": "Model with Gaussian copula (7).",
+    "evidence_hint": "These rows are empty for columns (2) through (6) and only have values in column (7)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', what is the sum of the coefficients for 'Energy' and 'Resources'?",
+    "answer": "0.004.",
+    "evidence_hint": "-0.159 + 0.163 = 0.004."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Model with Gaussian copula (7)', what is the sum of the coefficients for 'Energy' and 'Resources'?",
+    "answer": "0.027.",
+    "evidence_hint": "-0.159 + 0.186 = 0.027."
+  },
+  {
+    "level": "L3",
+    "question": "Across all models in Table 6, does the variable 'Citizen relations' ever have a negative coefficient?",
+    "answer": "No, it is positive in all models.",
+    "evidence_hint": "Row 'Citizen relations' values: 0.374, 0.198, 0.383, 0.334, 0.155, 0.157."
+  },
+  {
+    "level": "L3",
+    "question": "Across all models in Table 6, does the variable 'Power and responsibility' ever have a negative coefficient?",
+    "answer": "No, it is positive in all models.",
+    "evidence_hint": "Row 'Power and responsibility' values: 0.176, 0.236, 0.163, 0.157, 0.179, 0.188."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', which variable has a larger standard error: 'City corporation' or 'Municipality'?",
+    "answer": "City corporation (1.084 vs 0.807).",
+    "evidence_hint": "Comparing standard errors in parentheses: (1.084) vs (0.807)."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Controls (2)', which variable has a larger standard error: 'Upazila (sub-district)' or 'Zila (district)'?",
+    "answer": "Upazila (sub-district) (1.008 vs 0.874).",
+    "evidence_hint": "Comparing standard errors in parentheses: (1.008) vs (0.874)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in McFadden's R^2 between 'Main Model (6)' and 'Controls (2)'?",
+    "answer": "0.091.",
+    "evidence_hint": "0.217 - 0.126 = 0.091."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in McFadden's R^2 between 'Model with Gaussian copula (7)' and 'Main Model (6)'?",
+    "answer": "0.005.",
+    "evidence_hint": "0.222 - 0.217 = 0.005."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Emotional empathy & controls (4)', is the coefficient for 'Emotional empathy (H2)' significant at the p < .01 level?",
+    "answer": "Yes, it has two asterisks (**).",
+    "evidence_hint": "Value is -0.436**, and notes say '** p < .01'."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Cognitive empathy & controls (5)', is the coefficient for 'Cognitive empathy (H3)' significant at the p < .001 level?",
+    "answer": "Yes, it has three asterisks (***).",
+    "evidence_hint": "Value is 0.882***, and notes say '*** p < .001'."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Model with Gaussian copula (7)', is the coefficient for 'Cognitive empathy (H3)' significant at the p < .05 level?",
+    "answer": "Yes, it has one asterisk (*), indicating p < .05.",
+    "evidence_hint": "Value is 2.237*, and notes say '* p < .05'."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', rank the cohorts (Cohort1, Cohort2, Cohort3) from highest to lowest coefficient.",
+    "answer": "Cohort3 (0.448), Cohort2 (-0.117), Cohort1 (-0.603).",
+    "evidence_hint": "Comparing values 0.448, -0.117, -0.603."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Controls (2)', rank the age groups (25-31, 32-41, 42-51) from most negative to least negative coefficient.",
+    "answer": "25-31 years (-0.920), 42-51 years (-0.577), 32-41 years (-0.431).",
+    "evidence_hint": "Comparing values -0.920, -0.577, -0.431."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what percentage of the total 422 respondents are classified as 'equipped' (true positives)?",
+    "answer": "41.00%.",
+    "evidence_hint": "173 / 422 = 0.40995."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what percentage of the total 422 respondents are classified as 'alienated' (true negatives)?",
+    "answer": "30.33%.",
+    "evidence_hint": "128 / 422 = 0.3033."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what percentage of the total 422 respondents are classified as 'serendipitous' (false negatives)?",
+    "answer": "18.25%.",
+    "evidence_hint": "77 / 422 = 0.18246."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what percentage of the total 422 respondents are classified as 'lackadaisical' (false positives)?",
+    "answer": "10.43%.",
+    "evidence_hint": "44 / 422 = 0.10426."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Main Model (6)', what is the difference between the coefficient of 'Risk-taking propensity (H1)' and 'Cognitive empathy (H3)'?",
+    "answer": "0.334.",
+    "evidence_hint": "1.327 - 0.993 = 0.334."
+  },
+  {
+    "level": "L3",
+    "question": "In 'Model with Gaussian copula (7)', what is the difference between the coefficient of 'Risk-taking propensity (H1)' and 'Cognitive empathy (H3)'?",
+    "answer": "-0.601.",
+    "evidence_hint": "1.636 - 2.237 = -0.601."
+  }
+]

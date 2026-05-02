@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the heading text at the very top of the page?",
+    "answer": "Generally, this is what we could do:",
+    "evidence_hint": "Top line of text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula given for the 'Area of 1 rectangle'?",
+    "answer": "≈ f(x) × h",
+    "evidence_hint": "First equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula given for the 'Area of all the rectangles'?",
+    "answer": "≈ ∑ f(x) × h",
+    "evidence_hint": "Second equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What does the text state the 'Actual area under the curve' is equal to?",
+    "answer": "lim_{h→0} ∑ f(x) × h",
+    "evidence_hint": "Third equation line"
+  },
+  {
+    "level": "L1",
+    "question": "How is the actual area under the curve 'written as' according to the text?",
+    "answer": "∫ f(x) dx",
+    "evidence_hint": "Fourth text/equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text written inside the parentheses at the bottom of the page?",
+    "answer": "( but evaluating this limit is incredibly complicated)",
+    "evidence_hint": "Bottom line of text"
+  },
+  {
+    "level": "L1",
+    "question": "What label is placed next to the vertical double-headed arrow in the diagram?",
+    "answer": "f(x)",
+    "evidence_hint": "Diagram left side"
+  },
+  {
+    "level": "L1",
+    "question": "What label is placed below the horizontal double-headed arrow in the diagram?",
+    "answer": "h",
+    "evidence_hint": "Diagram bottom side"
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical symbol is used to denote 'approximately equal to' in the first two formulas?",
+    "answer": "≈",
+    "evidence_hint": "First and second equation lines"
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical operation symbol is placed between f(x) and h in the first formula?",
+    "answer": "×",
+    "evidence_hint": "First equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What Greek letter is used in the formula for the area of all rectangles?",
+    "answer": "∑",
+    "evidence_hint": "Second equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What limit condition is specified directly under the 'lim' text?",
+    "answer": "h→0",
+    "evidence_hint": "Third equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What word immediately precedes 'area under the curve' in the third equation?",
+    "answer": "Actual",
+    "evidence_hint": "Third equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What geometric shape is explicitly mentioned in the text of the first two equations?",
+    "answer": "rectangle (and its plural, rectangles)",
+    "evidence_hint": "First and second equation lines"
+  },
+  {
+    "level": "L1",
+    "question": "What is the very last word on the page?",
+    "answer": "complicated)",
+    "evidence_hint": "Bottom line of text"
+  },
+  {
+    "level": "L1",
+    "question": "What variable is located inside the parentheses of the function f?",
+    "answer": "x",
+    "evidence_hint": "Throughout the equations and diagram"
+  },
+  {
+    "level": "L1",
+    "question": "What differential term follows f(x) in the integral expression?",
+    "answer": "dx",
+    "evidence_hint": "Fourth text/equation line"
+  },
+  {
+    "level": "L1",
+    "question": "What punctuation mark ends the first line of text?",
+    "answer": ": (colon)",
+    "evidence_hint": "Top line of text"
+  },
+  {
+    "level": "L1",
+    "question": "What word describes the limit evaluation in the final parentheses?",
+    "answer": "complicated",
+    "evidence_hint": "Bottom line of text"
+  },
+  {
+    "level": "L1",
+    "question": "What adverb modifies the word 'complicated' at the bottom of the page?",
+    "answer": "incredibly",
+    "evidence_hint": "Bottom line of text"
+  },
+  {
+    "level": "L2",
+    "question": "Which two formulas on the page use the approximation symbol (≈)?",
+    "answer": "The formulas for 'Area of 1 rectangle' and 'Area of all the rectangles'.",
+    "evidence_hint": "Compare first and second equation lines"
+  },
+  {
+    "level": "L2",
+    "question": "How does the mathematical expression for 'Area of all the rectangles' differ from the expression for 'Area of 1 rectangle'?",
+    "answer": "It adds the summation symbol '∑' before the 'f(x) × h' term.",
+    "evidence_hint": "Compare first and second equation lines"
+  },
+  {
+    "level": "L2",
+    "question": "What visual element in the diagram corresponds to the variable 'h' in the formula 'f(x) × h'?",
+    "answer": "The horizontal width of the rectangle, indicated by the horizontal double-headed arrow.",
+    "evidence_hint": "Cross-reference diagram bottom label with first equation"
+  },
+  {
+    "level": "L2",
+    "question": "What visual element in the diagram corresponds to 'f(x)' in the formulas?",
+    "answer": "The vertical height of the rectangle, indicated by the vertical double-headed arrow.",
+    "evidence_hint": "Cross-reference diagram left label with equations"
+  },
+  {
+    "level": "L2",
+    "question": "The expression '∫ f(x) dx' is presented as an alternative way to write which other mathematical expression?",
+    "answer": "lim_{h→0} ∑ f(x) × h",
+    "evidence_hint": "Cross-reference third and fourth equation lines"
+  },
+  {
+    "level": "L2",
+    "question": "Which equation uses an exact equals sign (=) instead of an approximation sign (≈)?",
+    "answer": "The equation for 'Actual area under the curve'.",
+    "evidence_hint": "Scan all equation lines for '=' vs '≈'"
+  },
+  {
+    "level": "L2",
+    "question": "What specific limit condition makes the sum of the rectangle areas exactly equal to the 'Actual area under the curve'?",
+    "answer": "The limit as h approaches 0, written as 'h→0'.",
+    "evidence_hint": "Look at the condition under 'lim' in the third equation"
+  },
+  {
+    "level": "L2",
+    "question": "The text phrase 'which is written as' connects which two mathematical concepts?",
+    "answer": "The limit of the sum ('lim_{h→0} ∑ f(x) × h') and the integral ('∫ f(x) dx').",
+    "evidence_hint": "Read the transition from the third to the fourth equation line"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the labels in the diagram and the first equation?",
+    "answer": "The diagram's labels 'f(x)' and 'h' are the two variables multiplied together in the first equation to calculate the area of the rectangle.",
+    "evidence_hint": "Combine diagram labels with the first equation"
+  },
+  {
+    "level": "L2",
+    "question": "Which two mathematical expressions represent the exact same value according to the text's logical flow?",
+    "answer": "'lim_{h→0} ∑ f(x) × h' and '∫ f(x) dx'.",
+    "evidence_hint": "Follow the 'which is written as' connection"
+  },
+  {
+    "level": "L2",
+    "question": "In the progression of the formulas, what symbol replaces the summation sign '∑' when moving from the limit expression to the final written form?",
+    "answer": "The integral symbol '∫'.",
+    "evidence_hint": "Compare the third and fourth mathematical expressions"
+  },
+  {
+    "level": "L2",
+    "question": "What term replaces the '× h' part of the limit expression in the final integral form?",
+    "answer": "dx",
+    "evidence_hint": "Compare the end of the third expression with the end of the fourth expression"
+  },
+  {
+    "level": "L2",
+    "question": "Based on the context of the page, what specific 'limit' is referred to in the final parenthetical statement?",
+    "answer": "The limit expression 'lim_{h→0} ∑ f(x) × h'.",
+    "evidence_hint": "Link the word 'limit' in the footer to the only limit shown on the page"
+  },
+  {
+    "level": "L2",
+    "question": "How many times does the exact expression 'f(x)' appear on the entire page, including the diagram?",
+    "answer": "Five times.",
+    "evidence_hint": "Count occurrences in the 4 equations and 1 diagram label"
+  },
+  {
+    "level": "L2",
+    "question": "How many times does the variable 'h' appear on the page?",
+    "answer": "Five times.",
+    "evidence_hint": "Count occurrences: 3 in formulas, 1 in limit condition, 1 in diagram"
+  },
+  {
+    "level": "L2",
+    "question": "Which line of text acts as an introductory clause for the mathematical methods shown below it?",
+    "answer": "'Generally, this is what we could do:'",
+    "evidence_hint": "Identify the top line's function relative to the rest of the page"
+  },
+  {
+    "level": "L2",
+    "question": "What is the visual difference between the curve shown in the diagram and the top edge of the rectangle?",
+    "answer": "The curve is sloped upwards, while the top of the rectangle is a flat, horizontal line, leaving a gap between them.",
+    "evidence_hint": "Observe the top section of the diagram"
+  },
+  {
+    "level": "L2",
+    "question": "Which formula represents the intermediate step between calculating a single rectangle's area and finding the actual area under the curve?",
+    "answer": "Area of all the rectangles ≈ ∑ f(x) × h",
+    "evidence_hint": "Identify the middle step in the logical progression of the three main equations"
+  },
+  {
+    "level": "L2",
+    "question": "What is the only mathematical expression on the page that does not contain the variable 'h'?",
+    "answer": "∫ f(x) dx",
+    "evidence_hint": "Scan all mathematical expressions for the absence of 'h'"
+  },
+  {
+    "level": "L2",
+    "question": "What phrase is used to describe the difficulty of evaluating the expression 'lim_{h→0} ∑ f(x) × h'?",
+    "answer": "'incredibly complicated'",
+    "evidence_hint": "Connect the third equation to the final parenthetical statement"
+  },
+  {
+    "level": "L2",
+    "question": "Does the diagram visually depict the 'Actual area under the curve' or the 'Area of 1 rectangle'?",
+    "answer": "It depicts the 'Area of 1 rectangle', as it shows a single rectangular block rather than the exact area under the curved line.",
+    "evidence_hint": "Match the visual of a single rectangle to the text descriptions"
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical operation is implied between the summation symbol and the function in the second formula?",
+    "answer": "Multiplication, as it is summing the products of f(x) and h.",
+    "evidence_hint": "Analyze the syntax of '∑ f(x) × h'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two lines of text begin with the exact word 'Area'?",
+    "answer": "The lines defining 'Area of 1 rectangle' and 'Area of all the rectangles'.",
+    "evidence_hint": "Scan the first word of every line"
+  },
+  {
+    "level": "L2",
+    "question": "What is the spatial relationship between the 'f(x)' label and the 'h' label in the diagram?",
+    "answer": "'f(x)' is positioned vertically on the left side, and 'h' is positioned horizontally at the bottom.",
+    "evidence_hint": "Observe the layout of the diagram"
+  },
+  {
+    "level": "L2",
+    "question": "What part of the diagram illustrates why 'Area of 1 rectangle ≈ f(x) × h' is an approximation rather than an exact equality?",
+    "answer": "The empty white space (gap) between the flat top of the rectangle and the actual curved line above it.",
+    "evidence_hint": "Connect the '≈' symbol to the visual discrepancy in the diagram"
+  },
+  {
+    "level": "L2",
+    "question": "Which specific mathematical expression is described as being 'incredibly complicated' to evaluate?",
+    "answer": "The limit expression 'lim_{h→0} ∑ f(x) × h'.",
+    "evidence_hint": "Link the pronoun 'this limit' in the footer to the limit expression above it"
+  },
+  {
+    "level": "L2",
+    "question": "How many distinct mathematical equations or approximations are listed sequentially in the main text block?",
+    "answer": "Four.",
+    "evidence_hint": "Count the distinct math lines: Area of 1, Area of all, Actual area, and the integral"
+  },
+  {
+    "level": "L2",
+    "question": "What specific word connects the third equation to the fourth mathematical expression?",
+    "answer": "which",
+    "evidence_hint": "Read the transition text 'which is written as'"
+  },
+  {
+    "level": "L2",
+    "question": "In the context of the page's progression, what does the integral sign (∫) logically replace from the previous step?",
+    "answer": "The limit of the sum, denoted by 'lim_{h→0} ∑'.",
+    "evidence_hint": "Compare the components of the third and fourth expressions"
+  },
+  {
+    "level": "L2",
+    "question": "What is the only text on the page that is enclosed in parentheses?",
+    "answer": "( but evaluating this limit is incredibly complicated)",
+    "evidence_hint": "Scan the page for parenthesis characters enclosing text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical progression of the four mathematical statements presented on the page?",
+    "answer": "It progresses from the area of a single discrete element, to the sum of multiple elements, to the exact limit of that sum, and finally to standard integral notation.",
+    "evidence_hint": "Analyze the sequence of concepts from '1 rectangle' to '∫'"
+  },
+  {
+    "level": "L3",
+    "question": "Why does the formula for 'Actual area under the curve' use an equals sign (=) while the previous two formulas use an approximation sign (≈)?",
+    "answer": "Because taking the limit as h approaches 0 removes the approximation error, making the sum exactly equal to the true area.",
+    "evidence_hint": "Deduce the mathematical effect of adding 'lim_{h→0}' to the approximation"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagram, if the value of 'h' were to decrease, what would happen to the visual difference between the rectangle's top and the curve?",
+    "answer": "The visual difference (gap) would become smaller, illustrating why the limit as h→0 provides the actual area.",
+    "evidence_hint": "Reason geometrically about shrinking the width 'h' in the diagram"
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the geometric meaning of the expression 'f(x) × h' strictly from the provided diagram.",
+    "answer": "It represents the area of a rectangle calculated by multiplying its height, f(x), by its width, h.",
+    "evidence_hint": "Combine the diagram labels with the standard area formula implied by the text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the number of times the approximation symbol (≈) is used to the number of times the equals sign (=) is used on the page?",
+    "answer": "2 to 1.",
+    "evidence_hint": "Count '≈' (2 times) and '=' (1 time) and form a ratio"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the structure of the 'Area of all the rectangles' formula and the 'Actual area' formula; what is the exact structural addition?",
+    "answer": "The addition of the limit operator 'lim_{h→0}' before the summation symbol.",
+    "evidence_hint": "Perform a character-by-character comparison of the right sides of equations 2 and 3"
+  },
+  {
+    "level": "L3",
+    "question": "If you were to evaluate the limit mentioned in the final sentence, what exact mathematical expression are you evaluating?",
+    "answer": "lim_{h→0} ∑ f(x) × h",
+    "evidence_hint": "Identify the antecedent of 'this limit' in the text"
+  },
+  {
+    "level": "L3",
+    "question": "What visual cue in the diagram indicates that 'h' represents a horizontal distance?",
+    "answer": "The double-headed arrow pointing left and right directly below the rectangle.",
+    "evidence_hint": "Analyze the orientation of the arrow associated with 'h'"
+  },
+  {
+    "level": "L3",
+    "question": "What visual cue indicates that 'f(x)' represents a vertical distance in the diagram?",
+    "answer": "The double-headed arrow pointing up and down to the left of the rectangle.",
+    "evidence_hint": "Analyze the orientation of the arrow associated with 'f(x)'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the text structurally separate the conceptual definition of the actual area from its standard mathematical notation?",
+    "answer": "It uses the transitional phrase 'which is written as' on a new line to introduce the standard integral notation.",
+    "evidence_hint": "Analyze the layout and wording between the third and fourth equations"
+  },
+  {
+    "level": "L3",
+    "question": "Analyze the alignment of the text and equations on the page: are they centered, left-aligned, or right-aligned?",
+    "answer": "They are left-aligned.",
+    "evidence_hint": "Observe the starting position of each line of text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total count of the multiplication symbol '×' on the page?",
+    "answer": "Three times.",
+    "evidence_hint": "Count occurrences in the first three equations"
+  },
+  {
+    "level": "L3",
+    "question": "Which mathematical symbol acts as the transition point from discrete geometry to continuous calculus on this page?",
+    "answer": "The limit operator 'lim_{h→0}'.",
+    "evidence_hint": "Identify the symbol that changes the approximation of discrete rectangles into an exact continuous area"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence in the diagram, is the curve shown increasing or decreasing as it moves from left to right?",
+    "answer": "Increasing, as the right side of the curve is visually higher than the left side.",
+    "evidence_hint": "Observe the slope of the curved line at the top of the diagram"
+  },
+  {
+    "level": "L3",
+    "question": "Does the rectangle in the diagram overestimate or underestimate the area under the specific curve shown?",
+    "answer": "It underestimates the area, because the curve is entirely above the flat top edge of the rectangle.",
+    "evidence_hint": "Compare the area inside the rectangle to the total area under the curve in the drawing"
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural purpose of the parentheses in the final sentence of the document?",
+    "answer": "To add a side note or caveat about the practical difficulty of evaluating the mathematical theory just presented.",
+    "evidence_hint": "Analyze the rhetorical function of the final parenthetical statement"
+  },
+  {
+    "level": "L3",
+    "question": "Count the total number of words in the introductory sentence at the top of the page.",
+    "answer": "Seven words.",
+    "evidence_hint": "Count words: Generally, this is what we could do:"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only capitalized word in the parenthetical statement at the bottom of the page?",
+    "answer": "There are no capitalized words in the parenthetical statement.",
+    "evidence_hint": "Check the case of each word in '( but evaluating this limit is incredibly complicated)'"
+  },
+  {
+    "level": "L3",
+    "question": "Which equation contains the most distinct mathematical symbols (operators, variables, Greek letters)?",
+    "answer": "The third equation: 'Actual area under the curve = lim_{h→0} ∑ f(x) × h'.",
+    "evidence_hint": "Compare the complexity and symbol count of all equations"
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'dx' in the final expression and the variables in the previous expressions?",
+    "answer": "'dx' represents the infinitesimally small width that the variable 'h' becomes as it approaches 0.",
+    "evidence_hint": "Deduce the calculus relationship based on the substitution of 'dx' for 'h' after the limit is applied"
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct lines or blocks of text/equations are present on the page, excluding the diagram?",
+    "answer": "Six distinct lines/blocks.",
+    "evidence_hint": "Count the vertical text groupings from top to bottom"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only punctuation mark used inside the mathematical expressions themselves?",
+    "answer": "The parentheses used in the function notation 'f(x)'.",
+    "evidence_hint": "Scan the math formulas for punctuation marks"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the font size of the limit condition 'h→0' to the rest of the equation it belongs to.",
+    "answer": "It is written in a smaller, subscript-style font size below the 'lim' text.",
+    "evidence_hint": "Observe the typography of the third equation"
+  },
+  {
+    "level": "L3",
+    "question": "Is the diagram positioned to the left, right, or center relative to the first equation?",
+    "answer": "To the right of the first equation.",
+    "evidence_hint": "Analyze the spatial layout of the page"
+  },
+  {
+    "level": "L3",
+    "question": "What geometric shape is roughly formed by the empty space between the top of the rectangle and the curve in the diagram?",
+    "answer": "A roughly triangular shape with a curved top hypotenuse.",
+    "evidence_hint": "Analyze the negative space in the diagram"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'area' (case-insensitive) appear on the page?",
+    "answer": "Three times.",
+    "evidence_hint": "Count occurrences: 'Area', 'Area', 'area'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of the first words of each of the six main lines of text?",
+    "answer": "'Generally,', 'Area', 'Area', 'Actual', 'which', '('.",
+    "evidence_hint": "Extract the first word/character of each vertical line block"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the progression of formulas, what concept does the symbol '∑' represent before the limit is applied?",
+    "answer": "The discrete addition or summation of multiple finite rectangular areas.",
+    "evidence_hint": "Deduce the meaning of Sigma in the context of 'Area of all the rectangles'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of arrowheads present in the diagram?",
+    "answer": "Four arrowheads in total (on two double-headed arrow lines).",
+    "evidence_hint": "Count the individual arrowheads on the dimension lines"
+  },
+  {
+    "level": "L3",
+    "question": "Which line of text is the longest in terms of character length (including spaces)?",
+    "answer": "The final line: '( but evaluating this limit is incredibly complicated)'.",
+    "evidence_hint": "Visually compare the length of the text strings"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only word on the page that contains a hyphen or dash?",
+    "answer": "There are no hyphenated words on the page.",
+    "evidence_hint": "Scan all text for hyphens (distinguishing from the math arrow →)"
+  },
+  {
+    "level": "L3",
+    "question": "How does the capitalization of the word 'area' change across the three equations it appears in?",
+    "answer": "It is capitalized as 'Area' in the first two equations, and lowercase as 'area' in the third.",
+    "evidence_hint": "Compare the case of the word 'area' in lines 2, 3, and 4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the spatial relationship between the text 'which is written as' and the integral expression '∫ f(x) dx'?",
+    "answer": "They are on the same line, with the text positioned to the left of the integral expression.",
+    "evidence_hint": "Observe the layout of the fifth line block"
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the meaning of the word 'this' in the introductory phrase 'Generally, this is what we could do:'.",
+    "answer": "It refers to the subsequent mathematical method shown below for approximating and calculating the area under a curve.",
+    "evidence_hint": "Analyze the pronoun reference in the context of the document structure"
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature distinguishes the integral symbol '∫' from the summation symbol '∑' on this page?",
+    "answer": "The integral is a smooth, elongated S-curve, while the summation is an angular, zigzag Greek letter.",
+    "evidence_hint": "Compare the typography of the two symbols"
+  },
+  {
+    "level": "L3",
+    "question": "If the area of 1 rectangle is f(x) × h, what does the '∑' logically require to exist that is not explicitly drawn in the diagram?",
+    "answer": "Multiple rectangles adjacent to each other to be summed up.",
+    "evidence_hint": "Deduce the implication of 'all the rectangles' versus the single rectangle drawn"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only mathematical operator explicitly written out as a symbol in the first formula but omitted in standard algebraic notation in the final formula?",
+    "answer": "The multiplication sign '×'.",
+    "evidence_hint": "Compare 'f(x) × h' to 'f(x) dx'"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three equations that start with the word 'Area' or 'Actual area' by the number of words in their left-hand side descriptions.",
+    "answer": "1. 'Actual area under the curve' (5 words) and 'Area of all the rectangles' (5 words) are tied. 3. 'Area of 1 rectangle' (4 words).",
+    "evidence_hint": "Count and rank the words before the ≈ or = signs"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only mathematical expression on the page that does not contain the function 'f(x)'?",
+    "answer": "None, all four mathematical expressions contain 'f(x)'.",
+    "evidence_hint": "Scan all formulas for 'f(x)'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual layout, which specific equation does the diagram act as a direct visual aid for?",
+    "answer": "The first equation ('Area of 1 rectangle ≈ f(x) × h'), as it illustrates a single rectangle.",
+    "evidence_hint": "Match the visual of one rectangle to the text '1 rectangle'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical contrast between the phrase 'what we could do' at the top and the final parenthetical statement at the bottom?",
+    "answer": "'what we could do' suggests a practical method, but the final statement says evaluating it is 'incredibly complicated', implying it is not always practically feasible.",
+    "evidence_hint": "Compare the tone and meaning of the first and last sentences"
+  },
+  {
+    "level": "L3",
+    "question": "How many times is the root word 'rectangle' (including plural forms) used on the page?",
+    "answer": "Twice.",
+    "evidence_hint": "Count 'rectangle' and 'rectangles'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact character sequence of the limit condition shown below 'lim'?",
+    "answer": "h→0",
+    "evidence_hint": "Extract the exact string under 'lim'"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the left side of the first two equations. What are the exact words that change between them?",
+    "answer": "The word '1' changes to 'all the', and 'rectangle' becomes plural 'rectangles'.",
+    "evidence_hint": "Perform a diff on 'Area of 1 rectangle' and 'Area of all the rectangles'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only word on the page that ends with the letter 'y'?",
+    "answer": "Generally,",
+    "evidence_hint": "Scan the end letters of all words"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only word on the page that begins with the capital letter 'G'?",
+    "answer": "Generally,",
+    "evidence_hint": "Scan the first letters of all words"
+  },
+  {
+    "level": "L3",
+    "question": "Deduce why the limit is necessary to find the 'Actual area' based on the visual evidence in the diagram.",
+    "answer": "Because a finite width 'h' leaves an unmeasured gap between the flat rectangle and the curve; shrinking 'h' to 0 eliminates this gap.",
+    "evidence_hint": "Combine the visual gap with the mathematical concept of h→0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of parenthesis characters '(' or ')' used on the entire page?",
+    "answer": "Twelve (two for each of the five 'f(x)' instances, plus the two enclosing the final sentence).",
+    "evidence_hint": "Count every single parenthesis character"
+  },
+  {
+    "level": "L3",
+    "question": "What is the vertical ordering of the three main mathematical operators introduced sequentially on the page?",
+    "answer": "First multiplication '×', then summation '∑', then integration '∫'.",
+    "evidence_hint": "Track the introduction of new operators from top to bottom"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the document's narrative flow, what is the ultimate purpose of introducing the 'incredibly complicated' limit?",
+    "answer": "To establish the theoretical foundation for the integral '∫ f(x) dx', which is the standard, simpler way it is 'written as'.",
+    "evidence_hint": "Synthesize the progression from the limit to the integral and the final caveat"
+  }
+]

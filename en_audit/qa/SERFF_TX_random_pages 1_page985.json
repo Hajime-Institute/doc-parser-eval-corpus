@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "AMERICO FINANCIAL LIFE AND ANNUITY INSURANCE COMPANY",
+    "evidence_hint": "Title of the document"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exhibit number?",
+    "answer": "Exhibit 3",
+    "evidence_hint": "Subtitle of the document"
+  },
+  {
+    "level": "L1",
+    "question": "What state's rate increase history is shown?",
+    "answer": "Texas",
+    "evidence_hint": "Subtitle of the document"
+  },
+  {
+    "level": "L1",
+    "question": "What is the approval date for the year 2016?",
+    "answer": "7/20/2016",
+    "evidence_hint": "Row 2016, Approval Date column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the effective date for the year 2017?",
+    "answer": "7/1/2017",
+    "evidence_hint": "Row 2017, Effective Date column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan A in 2016?",
+    "answer": "0.0%",
+    "evidence_hint": "Row 2016, Plan A column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan C in 2017?",
+    "answer": "0.0%",
+    "evidence_hint": "Row 2017, Plan C column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan D in 2018?",
+    "answer": "0.0%",
+    "evidence_hint": "Row 2018, Plan D column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan F in 2019?",
+    "answer": "9.0%",
+    "evidence_hint": "Row 2019, Plan F column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan HDF in 2020?",
+    "answer": "0.0%",
+    "evidence_hint": "Row 2020, Plan HDF column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan G in 2016?",
+    "answer": "-5.0%",
+    "evidence_hint": "Row 2016, Plan G column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan N in 2017?",
+    "answer": "-5.0%",
+    "evidence_hint": "Row 2017, Plan N column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the approval date for the year 2018?",
+    "answer": "4/5/2018",
+    "evidence_hint": "Row 2018, Approval Date column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the effective date for the year 2019?",
+    "answer": "7/1/2019",
+    "evidence_hint": "Row 2019, Effective Date column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the approval date for the year 2020?",
+    "answer": "5/14/2020",
+    "evidence_hint": "Row 2020, Approval Date column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan A in 2020?",
+    "answer": "10.0%",
+    "evidence_hint": "Row 2020, Plan A column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan C in 2020?",
+    "answer": "14.5%",
+    "evidence_hint": "Row 2020, Plan C column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan D in 2020?",
+    "answer": "14.5%",
+    "evidence_hint": "Row 2020, Plan D column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan F in 2020?",
+    "answer": "12.0%",
+    "evidence_hint": "Row 2020, Plan F column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate increase for Plan G in 2020?",
+    "answer": "11.7%",
+    "evidence_hint": "Row 2020, Plan G column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan A on the effective date of 8/22/2016?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 8/22/2016, then look at Plan A column"
+  },
+  {
+    "level": "L2",
+    "question": "Which plan had a -5.0% rate increase approved on 7/20/2016?",
+    "answer": "Plan G",
+    "evidence_hint": "Find approval date 7/20/2016, then find the column with -5.0%"
+  },
+  {
+    "level": "L2",
+    "question": "What was the effective date when Plan N had a -5.0% rate increase?",
+    "answer": "7/1/2017",
+    "evidence_hint": "Find -5.0% in Plan N column, then look at Effective Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the approval date for the year when Plan A had an 8.0% increase?",
+    "answer": "5/18/2017",
+    "evidence_hint": "Find 8.0% in Plan A column, then look at Approval Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan F when the approval date was 4/5/2018?",
+    "answer": "6.9%",
+    "evidence_hint": "Find approval date 4/5/2018, then look at Plan F column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan G on the effective date of 7/1/2019?",
+    "answer": "9.0%",
+    "evidence_hint": "Find effective date 7/1/2019, then look at Plan G column"
+  },
+  {
+    "level": "L2",
+    "question": "Which plans had a 14.5% rate increase approved on 5/14/2020?",
+    "answer": "Plan C and Plan D",
+    "evidence_hint": "Find approval date 5/14/2020, then find columns with 14.5%"
+  },
+  {
+    "level": "L2",
+    "question": "What was the effective date for the year when Plan F had a 12.0% increase?",
+    "answer": "7/1/2020",
+    "evidence_hint": "Find 12.0% in Plan F column, then look at Effective Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan HDF on the effective date of 7/1/2018?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 7/1/2018, then look at Plan HDF column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the approval date for the year when Plan N had a 6.0% increase?",
+    "answer": "3/11/2019",
+    "evidence_hint": "Find 6.0% in Plan N column, then look at Approval Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan C on the effective date of 7/1/2017?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 7/1/2017, then look at Plan C column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan D on the effective date of 7/1/2019?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 7/1/2019, then look at Plan D column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan G when the approval date was 5/18/2017?",
+    "answer": "0.0%",
+    "evidence_hint": "Find approval date 5/18/2017, then look at Plan G column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan N when the approval date was 4/5/2018?",
+    "answer": "2.9%",
+    "evidence_hint": "Find approval date 4/5/2018, then look at Plan N column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the effective date for the year when Plan A had a 6.9% increase?",
+    "answer": "7/1/2018",
+    "evidence_hint": "Find 6.9% in Plan A column, then look at Effective Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan C when the approval date was 3/11/2019?",
+    "answer": "0.0%",
+    "evidence_hint": "Find approval date 3/11/2019, then look at Plan C column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan D when the approval date was 5/14/2020?",
+    "answer": "14.5%",
+    "evidence_hint": "Find approval date 5/14/2020, then look at Plan D column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan F on the effective date of 7/1/2017?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 7/1/2017, then look at Plan F column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan HDF when the approval date was 7/20/2016?",
+    "answer": "0.0%",
+    "evidence_hint": "Find approval date 7/20/2016, then look at Plan HDF column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan G on the effective date of 7/1/2020?",
+    "answer": "11.7%",
+    "evidence_hint": "Find effective date 7/1/2020, then look at Plan G column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan N on the effective date of 8/22/2016?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 8/22/2016, then look at Plan N column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the approval date for the year when Plan C had a 14.5% increase?",
+    "answer": "5/14/2020",
+    "evidence_hint": "Find 14.5% in Plan C column, then look at Approval Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the effective date for the year when Plan G had a 9.0% increase?",
+    "answer": "7/1/2019",
+    "evidence_hint": "Find 9.0% in Plan G column, then look at Effective Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan A when the approval date was 3/11/2019?",
+    "answer": "9.0%",
+    "evidence_hint": "Find approval date 3/11/2019, then look at Plan A column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan F when the approval date was 5/14/2020?",
+    "answer": "12.0%",
+    "evidence_hint": "Find approval date 5/14/2020, then look at Plan F column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan HDF on the effective date of 7/1/2019?",
+    "answer": "0.0%",
+    "evidence_hint": "Find effective date 7/1/2019, then look at Plan HDF column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan G when the approval date was 4/5/2018?",
+    "answer": "4.6%",
+    "evidence_hint": "Find approval date 4/5/2018, then look at Plan G column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the rate increase for Plan N on the effective date of 7/1/2020?",
+    "answer": "9.5%",
+    "evidence_hint": "Find effective date 7/1/2020, then look at Plan N column"
+  },
+  {
+    "level": "L2",
+    "question": "What was the approval date for the year when Plan D had a 0.0% increase and Plan A had an 8.0% increase?",
+    "answer": "5/18/2017",
+    "evidence_hint": "Find the row where Plan D is 0.0% and Plan A is 8.0%, then look at Approval Date"
+  },
+  {
+    "level": "L2",
+    "question": "What was the effective date for the year when Plan F had a 6.9% increase?",
+    "answer": "7/1/2018",
+    "evidence_hint": "Find 6.9% in Plan F column, then look at Effective Date column"
+  },
+  {
+    "level": "L3",
+    "question": "How many years are listed in the Texas Rate Increase History?",
+    "answer": "5 years",
+    "evidence_hint": "Count the number of rows in the Year column (2016 to 2020)"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had the highest rate increase in 2020?",
+    "answer": "Plan C and Plan D",
+    "evidence_hint": "Compare all rate increases in the 2020 row; 14.5% is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had the lowest rate increase in 2016?",
+    "answer": "Plan G",
+    "evidence_hint": "Compare all rate increases in the 2016 row; -5.0% is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had the lowest rate increase in 2017?",
+    "answer": "Plan N",
+    "evidence_hint": "Compare all rate increases in the 2017 row; -5.0% is the lowest"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans had a 0.0% rate increase in 2016?",
+    "answer": "6 plans",
+    "evidence_hint": "Count the number of 0.0% entries in the 2016 row"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans had a 0.0% rate increase in 2017?",
+    "answer": "5 plans",
+    "evidence_hint": "Count the number of 0.0% entries in the 2017 row"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans had a 0.0% rate increase in 2018?",
+    "answer": "3 plans",
+    "evidence_hint": "Count the number of 0.0% entries in the 2018 row"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans had a 0.0% rate increase in 2019?",
+    "answer": "3 plans",
+    "evidence_hint": "Count the number of 0.0% entries in the 2019 row"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans had a 0.0% rate increase in 2020?",
+    "answer": "1 plan",
+    "evidence_hint": "Count the number of 0.0% entries in the 2020 row"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had a consistent 0.0% rate increase across all years?",
+    "answer": "Plan HDF",
+    "evidence_hint": "Check all columns to find which one has 0.0% in every row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the rate increase for Plan A between 2020 and 2016?",
+    "answer": "10.0%",
+    "evidence_hint": "Subtract Plan A 2016 (0.0%) from Plan A 2020 (10.0%)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the rate increase for Plan C between 2020 and 2019?",
+    "answer": "14.5%",
+    "evidence_hint": "Subtract Plan C 2019 (0.0%) from Plan C 2020 (14.5%)"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest rate increase for Plan A?",
+    "answer": "2020",
+    "evidence_hint": "Compare all values in the Plan A column; 10.0% is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest rate increase for Plan G?",
+    "answer": "2020",
+    "evidence_hint": "Compare all values in the Plan G column; 11.7% is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest rate increase for Plan N?",
+    "answer": "2020",
+    "evidence_hint": "Compare all values in the Plan N column; 9.5% is the highest"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any years where Plan C and Plan D had different rate increases?",
+    "answer": "No, they had the exact same rate increases every year.",
+    "evidence_hint": "Compare Plan C and Plan D columns row by row"
+  },
+  {
+    "level": "L3",
+    "question": "In which year did Plan F first see a rate increase greater than 0.0%?",
+    "answer": "2018",
+    "evidence_hint": "Look down the Plan F column to find the first value > 0.0%"
+  },
+  {
+    "level": "L3",
+    "question": "In which year did Plan G have a negative rate increase?",
+    "answer": "2016",
+    "evidence_hint": "Look down the Plan G column to find a negative value"
+  },
+  {
+    "level": "L3",
+    "question": "In which year did Plan N have a negative rate increase?",
+    "answer": "2017",
+    "evidence_hint": "Look down the Plan N column to find a negative value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of rate increases for Plan A from 2016 to 2020?",
+    "answer": "33.9%",
+    "evidence_hint": "Add all values in the Plan A column: 0.0 + 8.0 + 6.9 + 9.0 + 10.0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of rate increases for Plan F from 2016 to 2020?",
+    "answer": "27.9%",
+    "evidence_hint": "Add all values in the Plan F column: 0.0 + 0.0 + 6.9 + 9.0 + 12.0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of rate increases for Plan G from 2016 to 2020?",
+    "answer": "20.3%",
+    "evidence_hint": "Add all values in the Plan G column: -5.0 + 0.0 + 4.6 + 9.0 + 11.7"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of rate increases for Plan N from 2016 to 2020?",
+    "answer": "13.4%",
+    "evidence_hint": "Add all values in the Plan N column: 0.0 + -5.0 + 2.9 + 6.0 + 9.5"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had a higher rate increase in 2018: Plan A or Plan G?",
+    "answer": "Plan A",
+    "evidence_hint": "Compare Plan A (6.9%) and Plan G (4.6%) in 2018"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had a higher rate increase in 2019: Plan F or Plan N?",
+    "answer": "Plan F",
+    "evidence_hint": "Compare Plan F (9.0%) and Plan N (6.0%) in 2019"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan had a higher rate increase in 2020: Plan C or Plan A?",
+    "answer": "Plan C",
+    "evidence_hint": "Compare Plan C (14.5%) and Plan A (10.0%) in 2020"
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the Approval Date and Effective Date in 2016?",
+    "answer": "33 days",
+    "evidence_hint": "Calculate days between 7/20/2016 and 8/22/2016"
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the Approval Date and Effective Date in 2017?",
+    "answer": "44 days",
+    "evidence_hint": "Calculate days between 5/18/2017 and 7/1/2017"
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the Approval Date and Effective Date in 2018?",
+    "answer": "87 days",
+    "evidence_hint": "Calculate days between 4/5/2018 and 7/1/2018"
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the Approval Date and Effective Date in 2019?",
+    "answer": "112 days",
+    "evidence_hint": "Calculate days between 3/11/2019 and 7/1/2019"
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the Approval Date and Effective Date in 2020?",
+    "answer": "48 days",
+    "evidence_hint": "Calculate days between 5/14/2020 and 7/1/2020"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the longest gap between Approval Date and Effective Date?",
+    "answer": "2019",
+    "evidence_hint": "Compare the calculated gaps for all years; 2019 is 112 days"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the shortest gap between Approval Date and Effective Date?",
+    "answer": "2016",
+    "evidence_hint": "Compare the calculated gaps for all years; 2016 is 33 days"
+  },
+  {
+    "level": "L3",
+    "question": "Did Plan A's rate increase strictly increase every year from 2016 to 2020?",
+    "answer": "No, it dropped from 8.0% in 2017 to 6.9% in 2018.",
+    "evidence_hint": "Check if each year's value is strictly greater than the previous year for Plan A"
+  },
+  {
+    "level": "L3",
+    "question": "Did Plan F's rate increase strictly increase every year from 2016 to 2020?",
+    "answer": "No, it remained at 0.0% from 2016 to 2017, which is non-decreasing but not strictly increasing.",
+    "evidence_hint": "Check if each year's value is strictly greater than the previous year for Plan F"
+  },
+  {
+    "level": "L3",
+    "question": "Which plans had the exact same rate increases in 2020?",
+    "answer": "Plan C and Plan D",
+    "evidence_hint": "Compare all values in the 2020 row; both are 14.5%"
+  },
+  {
+    "level": "L3",
+    "question": "Which plans had a 9.0% rate increase in 2019?",
+    "answer": "Plan A, Plan F, and Plan G",
+    "evidence_hint": "Look across the 2019 row for all 9.0% values"
+  },
+  {
+    "level": "L3",
+    "question": "Which plans had a 6.9% rate increase in 2018?",
+    "answer": "Plan A and Plan F",
+    "evidence_hint": "Look across the 2018 row for all 6.9% values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average rate increase for Plan C over the 5 years?",
+    "answer": "2.9%",
+    "evidence_hint": "Sum Plan C values (14.5%) and divide by 5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average rate increase for Plan D over the 5 years?",
+    "answer": "2.9%",
+    "evidence_hint": "Sum Plan D values (14.5%) and divide by 5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average rate increase for Plan HDF over the 5 years?",
+    "answer": "0.0%",
+    "evidence_hint": "Sum Plan HDF values (0.0%) and divide by 5"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans experienced at least one negative rate increase during the 5-year period?",
+    "answer": "2 plans",
+    "evidence_hint": "Scan all columns for negative numbers; Plan G and Plan N have them"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the most plans with a rate increase greater than 0.0%?",
+    "answer": "2020",
+    "evidence_hint": "Count plans > 0.0% per year; 2020 has 6 plans"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the fewest plans with a rate increase greater than 0.0%?",
+    "answer": "2016",
+    "evidence_hint": "Count plans > 0.0% per year; 2016 has 0 plans"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median rate increase for Plan A over the 5 years?",
+    "answer": "8.0%",
+    "evidence_hint": "Sort Plan A values (0.0, 6.9, 8.0, 9.0, 10.0) and find the middle value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median rate increase for Plan F over the 5 years?",
+    "answer": "6.9%",
+    "evidence_hint": "Sort Plan F values (0.0, 0.0, 6.9, 9.0, 12.0) and find the middle value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median rate increase for Plan G over the 5 years?",
+    "answer": "4.6%",
+    "evidence_hint": "Sort Plan G values (-5.0, 0.0, 4.6, 9.0, 11.7) and find the middle value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median rate increase for Plan N over the 5 years?",
+    "answer": "2.9%",
+    "evidence_hint": "Sort Plan N values (-5.0, 0.0, 2.9, 6.0, 9.5) and find the middle value"
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate increase for Plan A in 2020 more than double its rate increase in 2018?",
+    "answer": "No, 10.0% is not more than double 6.9% (13.8%).",
+    "evidence_hint": "Compare Plan A 2020 (10.0%) to 2 * Plan A 2018 (6.9%)"
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate increase for Plan F in 2020 more than double its rate increase in 2018?",
+    "answer": "No, 12.0% is not more than double 6.9% (13.8%).",
+    "evidence_hint": "Compare Plan F 2020 (12.0%) to 2 * Plan F 2018 (6.9%)"
+  }
+]

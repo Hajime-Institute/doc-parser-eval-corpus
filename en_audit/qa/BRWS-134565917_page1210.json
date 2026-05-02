@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for Model Year 1996?",
+    "answer": "The ALL factor for Model Year 1996 is 0.4320.",
+    "evidence_hint": "Model Year Factor table, row 1996, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Vehicle Age Group for Model Year group 2014-2016?",
+    "answer": "The Vehicle Age Group is D.",
+    "evidence_hint": "Model Year Groups table, row 2014-2016."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RA factor for Model Year 2005?",
+    "answer": "The RA factor for Model Year 2005 is 2.1400.",
+    "evidence_hint": "Model Year Factor table, row 2005, RA column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for Model Year 2027+?",
+    "answer": "The BI factor for Model Year 2027+ is 0.9000.",
+    "evidence_hint": "Model Year Factor table, row 2027+, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIM factor for Model Year 1995 & older?",
+    "answer": "The UIM factor for Model Year 1995 & older is 0.6826.",
+    "evidence_hint": "Model Year Factor table, row 1995 & older, UIM column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Vehicle Age Group for Model Year group 2007 & older?",
+    "answer": "The Vehicle Age Group is G.",
+    "evidence_hint": "Model Year Groups table, row 2007 & older."
+  },
+  {
+    "level": "L1",
+    "question": "What is the EXTR factor for Model Year 2010?",
+    "answer": "The EXTR factor for Model Year 2010 is 0.4798.",
+    "evidence_hint": "Model Year Factor table, row 2010, EXTR column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for Model Year 2015?",
+    "answer": "The MP factor for Model Year 2015 is 1.0386.",
+    "evidence_hint": "Model Year Factor table, row 2015, MP column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the OTC factor for Model Year 2020?",
+    "answer": "The OTC factor for Model Year 2020 is 1.1718.",
+    "evidence_hint": "Model Year Factor table, row 2020, OTC column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD factor for Model Year 2025?",
+    "answer": "The PD factor for Model Year 2025 is 0.9699.",
+    "evidence_hint": "Model Year Factor table, row 2025, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UMBI factor for Model Year 9999?",
+    "answer": "The UMBI factor for Model Year 9999 is 1.0000.",
+    "evidence_hint": "Model Year Factor table, row 9999, UMBI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL factor for Model Year 2000?",
+    "answer": "The COL factor for Model Year 2000 is 0.3144.",
+    "evidence_hint": "Model Year Factor table, row 2000, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Vehicle Age Group for Model Year group 9999?",
+    "answer": "The Vehicle Age Group is Z.",
+    "evidence_hint": "Model Year Groups table, row 9999."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for Model Year 2008?",
+    "answer": "The ALL factor for Model Year 2008 is 0.4766.",
+    "evidence_hint": "Model Year Factor table, row 2008, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RA factor for Model Year 2012?",
+    "answer": "The RA factor for Model Year 2012 is 1.7500.",
+    "evidence_hint": "Model Year Factor table, row 2012, RA column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for Model Year 2018?",
+    "answer": "The BI factor for Model Year 2018 is 1.0568.",
+    "evidence_hint": "Model Year Factor table, row 2018, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIM factor for Model Year 2022?",
+    "answer": "The UIM factor for Model Year 2022 is 1.1887.",
+    "evidence_hint": "Model Year Factor table, row 2022, UIM column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Vehicle Age Group for Model Year group 2020-2022?",
+    "answer": "The Vehicle Age Group is B.",
+    "evidence_hint": "Model Year Groups table, row 2020-2022."
+  },
+  {
+    "level": "L1",
+    "question": "What is the EXTR factor for Model Year 2003?",
+    "answer": "The EXTR factor for Model Year 2003 is 0.3144.",
+    "evidence_hint": "Model Year Factor table, row 2003, EXTR column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for Model Year 1998?",
+    "answer": "The MP factor for Model Year 1998 is 0.7149.",
+    "evidence_hint": "Model Year Factor table, row 1998, MP column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for the oldest specific year listed in the Model Year Factor table?",
+    "answer": "The ALL factor for 1995 & older is 0.4320.",
+    "evidence_hint": "Identify oldest year (1995 & older), lookup ALL column."
+  },
+  {
+    "level": "L2",
+    "question": "For the Model Year group assigned to Vehicle Age Group C, what is the RA factor for the first year in that range (2017)?",
+    "answer": "The RA factor for 2017 is 1.5300.",
+    "evidence_hint": "Lookup Group C -> 2017-2019. Lookup RA for 2017."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the Model Year that corresponds to the start of Vehicle Age Group B (2020)?",
+    "answer": "The BI factor for 2020 is 1.0568.",
+    "evidence_hint": "Lookup Group B -> 2020-2022. Lookup BI for 2020."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL factor for the latest year in Vehicle Age Group E (2013)?",
+    "answer": "The COL factor for 2013 is 0.6377.",
+    "evidence_hint": "Lookup Group E -> 2011-2013. Lookup COL for 2013."
+  },
+  {
+    "level": "L2",
+    "question": "For Vehicle Age Group A, what is the UIM factor for the year 2024?",
+    "answer": "The UIM factor for 2024 is 1.2149.",
+    "evidence_hint": "Lookup Group A -> 2023-2027+. Lookup UIM for 2024."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the Model Year 9999, which belongs to Vehicle Age Group Z?",
+    "answer": "The PD factor for 9999 is 1.0000.",
+    "evidence_hint": "Lookup Group Z -> 9999. Lookup PD for 9999."
+  },
+  {
+    "level": "L2",
+    "question": "What is the EXTR factor for the year 2008, which is the start of Vehicle Age Group F?",
+    "answer": "The EXTR factor for 2008 is 0.4001.",
+    "evidence_hint": "Lookup Group F -> 2008-2010. Lookup EXTR for 2008."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for the year 2016, the end of Vehicle Age Group D?",
+    "answer": "The MP factor for 2016 is 1.0386.",
+    "evidence_hint": "Lookup Group D -> 2014-2016. Lookup MP for 2016."
+  },
+  {
+    "level": "L2",
+    "question": "What is the OTC factor for the year 2011, the start of Vehicle Age Group E?",
+    "answer": "The OTC factor for 2011 is 0.5733.",
+    "evidence_hint": "Lookup Group E -> 2011-2013. Lookup OTC for 2011."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for the year 2019, the end of Vehicle Age Group C?",
+    "answer": "The UMBI factor for 2019 is 1.0998.",
+    "evidence_hint": "Lookup Group C -> 2017-2019. Lookup UMBI for 2019."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the ALL and OTC factors for Model Year 2001; what are their values?",
+    "answer": "Both the ALL and OTC factors for 2001 are 0.4320.",
+    "evidence_hint": "Lookup ALL and OTC for 2001."
+  },
+  {
+    "level": "L2",
+    "question": "What are the COL and EXTR factors for Model Year 2026?",
+    "answer": "Both the COL and EXTR factors for 2026 are 1.5760.",
+    "evidence_hint": "Lookup COL and EXTR for 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What are the UIM and UMBI factors for Model Year 2014?",
+    "answer": "Both the UIM and UMBI factors for 2014 are 1.0386.",
+    "evidence_hint": "Lookup UIM and UMBI for 2014."
+  },
+  {
+    "level": "L2",
+    "question": "For Vehicle Age Group B, what is the RA factor for the middle year, 2021?",
+    "answer": "The RA factor for 2021 is 0.9300.",
+    "evidence_hint": "Lookup Group B -> 2020-2022. Middle year is 2021. Lookup RA for 2021."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the year 2007, which is part of Vehicle Age Group G?",
+    "answer": "The BI factor for 2007 is 0.9787.",
+    "evidence_hint": "Lookup Group G -> 2007 & older. Lookup BI for 2007."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the year 2010, the end of Vehicle Age Group F?",
+    "answer": "The PD factor for 2010 is 0.9578.",
+    "evidence_hint": "Lookup Group F -> 2008-2010. Lookup PD for 2010."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for the year 2022, the end of Vehicle Age Group B?",
+    "answer": "The MP factor for 2022 is 1.1887.",
+    "evidence_hint": "Lookup Group B -> 2020-2022. Lookup MP for 2022."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for the year 2017, the start of Vehicle Age Group C?",
+    "answer": "The ALL factor for 2017 is 0.9830.",
+    "evidence_hint": "Lookup Group C -> 2017-2019. Lookup ALL for 2017."
+  },
+  {
+    "level": "L2",
+    "question": "What are the COL and EXTR factors for the year 1999?",
+    "answer": "Both the COL and EXTR factors for 1999 are 0.3144.",
+    "evidence_hint": "Lookup COL and EXTR for 1999."
+  },
+  {
+    "level": "L2",
+    "question": "What are the UIM and UMBI factors for the year 2004?",
+    "answer": "Both the UIM and UMBI factors for 2004 are 0.8537.",
+    "evidence_hint": "Lookup UIM and UMBI for 2004."
+  },
+  {
+    "level": "L2",
+    "question": "What is the RA factor for the year 2015, the middle year of Vehicle Age Group D?",
+    "answer": "The RA factor for 2015 is 1.6600.",
+    "evidence_hint": "Lookup Group D -> 2014-2016. Middle year is 2015. Lookup RA for 2015."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the year 2018, the middle year of Vehicle Age Group C?",
+    "answer": "The BI factor for 2018 is 1.0568.",
+    "evidence_hint": "Lookup Group C -> 2017-2019. Middle year is 2018. Lookup BI for 2018."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the year 2009, the middle year of Vehicle Age Group F?",
+    "answer": "The PD factor for 2009 is 0.9578.",
+    "evidence_hint": "Lookup Group F -> 2008-2010. Middle year is 2009. Lookup PD for 2009."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for the year 2012, the middle year of Vehicle Age Group E?",
+    "answer": "The MP factor for 2012 is 1.0065.",
+    "evidence_hint": "Lookup Group E -> 2011-2013. Middle year is 2012. Lookup MP for 2012."
+  },
+  {
+    "level": "L2",
+    "question": "What is the OTC factor for the year 2025, which is in Vehicle Age Group A?",
+    "answer": "The OTC factor for 2025 is 1.4158.",
+    "evidence_hint": "Lookup Group A -> 2023-2027+. Lookup OTC for 2025."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for the year 2023, the start of Vehicle Age Group A?",
+    "answer": "The ALL factor for 2023 is 1.4089.",
+    "evidence_hint": "Lookup Group A -> 2023-2027+. Lookup ALL for 2023."
+  },
+  {
+    "level": "L2",
+    "question": "What are the COL and EXTR factors for the year 2006?",
+    "answer": "Both the COL and EXTR factors for 2006 are 0.3144.",
+    "evidence_hint": "Lookup COL and EXTR for 2006."
+  },
+  {
+    "level": "L2",
+    "question": "What are the UIM and UMBI factors for the year 2002?",
+    "answer": "Both the UIM and UMBI factors for 2002 are 0.7580.",
+    "evidence_hint": "Lookup UIM and UMBI for 2002."
+  },
+  {
+    "level": "L2",
+    "question": "What are the RA and BI factors for the year 1997?",
+    "answer": "The RA factor is 2.1400 and the BI factor is 0.7750.",
+    "evidence_hint": "Lookup RA and BI for 1997."
+  },
+  {
+    "level": "L2",
+    "question": "What are the PD and MP factors for the year 2005?",
+    "answer": "The PD factor is 0.9030 and the MP factor is 0.8576.",
+    "evidence_hint": "Lookup PD and MP for 2005."
+  },
+  {
+    "level": "L3",
+    "question": "How does the ALL factor change from Model Year 1995 & older to 2006?",
+    "answer": "It remains constant at 0.4320.",
+    "evidence_hint": "Compare ALL factor values from 1995 & older through 2006."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the RA factor between Model Year 2026 and 2027+?",
+    "answer": "There is no difference; both are 0.2600.",
+    "evidence_hint": "Compare RA for 2026 and 2027+."
+  },
+  {
+    "level": "L3",
+    "question": "Which Model Year has the highest BI factor, and what is it?",
+    "answer": "Model Year 2015 has the highest BI factor at 1.0982.",
+    "evidence_hint": "Scan BI column for maximum value."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest and lowest RA factors in the table.",
+    "answer": "The highest RA factor is 2.1400 and the lowest is 0.2600, making the difference 1.8800.",
+    "evidence_hint": "Find max RA (2.1400) and min RA (0.2600), subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Are the COL and EXTR factors identical for every Model Year listed?",
+    "answer": "Yes, the COL and EXTR factors have the exact same values for every Model Year.",
+    "evidence_hint": "Compare COL and EXTR columns row by row."
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors identical for every Model Year listed?",
+    "answer": "Yes, the UIM and UMBI factors have the exact same values for every Model Year.",
+    "evidence_hint": "Compare UIM and UMBI columns row by row."
+  },
+  {
+    "level": "L3",
+    "question": "Are the ALL and OTC factors identical for every Model Year listed?",
+    "answer": "Yes, the ALL and OTC factors have the exact same values for every Model Year.",
+    "evidence_hint": "Compare ALL and OTC columns row by row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the trend of the RA factor from Model Year 2008 to 2027+?",
+    "answer": "The RA factor strictly decreases from 2.1400 in 2008 to 0.2600 in 2027+.",
+    "evidence_hint": "Observe RA values from 2008 downwards."
+  },
+  {
+    "level": "L3",
+    "question": "Which Vehicle Age Group covers the largest span of specific years, excluding open-ended ranges?",
+    "answer": "Groups B, C, D, E, and F all cover exactly 3 years each.",
+    "evidence_hint": "Count years in ranges 2020-2022, 2017-2019, etc."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the COL factors for Vehicle Age Group B (2020-2022)?",
+    "answer": "The sum is 3.9329 (1.2571 + 1.2753 + 1.4005).",
+    "evidence_hint": "Add COL for 2020, 2021, 2022."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the RA factors for Vehicle Age Group C (2017-2019)?",
+    "answer": "The sum is 4.2400 (1.5300 + 1.4200 + 1.2900).",
+    "evidence_hint": "Add RA for 2017, 2018, 2019."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the MP factor for 2027+ compared to 1995 & older?",
+    "answer": "It is 0.5234 higher (1.2060 - 0.6826).",
+    "evidence_hint": "Subtract MP 1995 & older from MP 2027+."
+  },
+  {
+    "level": "L3",
+    "question": "In which year does the BI factor first exceed 1.0000 when reading chronologically?",
+    "answer": "The BI factor first exceeds 1.0000 in Model Year 2012, with a value of 1.0322.",
+    "evidence_hint": "Scan BI column top to bottom for first value > 1.0000."
+  },
+  {
+    "level": "L3",
+    "question": "In which year does the ALL factor first exceed 1.0000 when reading chronologically?",
+    "answer": "The ALL factor first exceeds 1.0000 in Model Year 2019, with a value of 1.1636.",
+    "evidence_hint": "Scan ALL column top to bottom for first value > 1.0000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PD factor for 2027+ and 1995 & older?",
+    "answer": "The difference is 0.0765 (0.8245 - 0.7480).",
+    "evidence_hint": "Subtract PD 1995 & older from PD 2027+."
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is higher for Model Year 2020: BI or MP?",
+    "answer": "The MP factor (1.1398) is higher than the BI factor (1.0568).",
+    "evidence_hint": "Compare BI and MP for 2020."
+  },
+  {
+    "level": "L3",
+    "question": "For Model Year 2015, rank the ALL, BI, and RA factors from lowest to highest.",
+    "answer": "The order is ALL (0.8241), BI (1.0982), and RA (1.6600).",
+    "evidence_hint": "Lookup ALL, BI, RA for 2015 and sort."
+  },
+  {
+    "level": "L3",
+    "question": "How many Model Years have an RA factor of exactly 2.1400?",
+    "answer": "14 Model Years have an RA factor of exactly 2.1400 (1995 & older through 2008).",
+    "evidence_hint": "Count rows with RA = 2.1400."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the COL factor from 2025 to 2026?",
+    "answer": "There is a 0% increase, as it remains 1.5760.",
+    "evidence_hint": "Compare COL for 2025 and 2026."
+  },
+  {
+    "level": "L3",
+    "question": "Which Model Year group has the Vehicle Age Group code 'E'?",
+    "answer": "The 2011-2013 Model Year group.",
+    "evidence_hint": "Lookup 'E' in Vehicle Age Group column."
+  },
+  {
+    "level": "L3",
+    "question": "Does the PD factor consistently increase from 1995 & older to 2020?",
+    "answer": "No, it fluctuates and plateaus in certain years, such as remaining 1.0517 from 2013 to 2016.",
+    "evidence_hint": "Observe PD column trend from 1995 to 2020."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the UIM factors for the years in Vehicle Age Group E (2011-2013)?",
+    "answer": "The sum is 2.9732 (0.9281 + 1.0065 + 1.0386).",
+    "evidence_hint": "Add UIM for 2011, 2012, 2013."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the MP factor for the first and last years of Vehicle Age Group D (2014 and 2016).",
+    "answer": "Both years have the exact same MP factor of 1.0386.",
+    "evidence_hint": "Lookup MP for 2014 and 2016."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the ALL factor and the COL factor for Model Year 2024?",
+    "answer": "The absolute difference is 0.0289 (1.4378 - 1.4089).",
+    "evidence_hint": "Subtract ALL from COL for 2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which column has the highest value for Model Year 1999?",
+    "answer": "The RA column has the highest value at 2.1400.",
+    "evidence_hint": "Scan all columns for 1999 to find max."
+  },
+  {
+    "level": "L3",
+    "question": "Which column has the lowest value for Model Year 2026?",
+    "answer": "The RA column has the lowest value at 0.2600.",
+    "evidence_hint": "Scan all columns for 2026 to find min."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns have a value of exactly 1.0000 for Model Year 9999?",
+    "answer": "All 10 factor columns have a value of exactly 1.0000.",
+    "evidence_hint": "Count columns with 1.0000 in row 9999."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the ALL and BI factors for Model Year 9999?",
+    "answer": "The product is 1.0000 (1.0000 * 1.0000).",
+    "evidence_hint": "Multiply ALL and BI for 9999."
+  },
+  {
+    "level": "L3",
+    "question": "For Model Year 2010, is the PD factor greater than the MP factor?",
+    "answer": "Yes, the PD factor (0.9578) is greater than the MP factor (0.9281).",
+    "evidence_hint": "Compare PD and MP for 2010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the BI factor for 2023 and 2024?",
+    "answer": "The difference is 0.0504 (1.0076 - 0.9572).",
+    "evidence_hint": "Subtract BI 2024 from BI 2023."
+  },
+  {
+    "level": "L3",
+    "question": "How many Model Years have a BI factor of exactly 1.0568?",
+    "answer": "7 Model Years have a BI factor of exactly 1.0568 (2016 through 2022).",
+    "evidence_hint": "Count rows with BI = 1.0568."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the EXTR factors for Vehicle Age Group F (2008-2010)?",
+    "answer": "The sum is 1.3555 (0.4001 + 0.4756 + 0.4798).",
+    "evidence_hint": "Add EXTR for 2008, 2009, 2010."
+  },
+  {
+    "level": "L3",
+    "question": "Which Model Year has the lowest BI factor?",
+    "answer": "Model Year 1995 & older has the lowest BI factor at 0.7485.",
+    "evidence_hint": "Scan BI column for minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Which Model Year has the highest COL factor?",
+    "answer": "Model Years 2025, 2026, and 2027+ tie for the highest COL factor at 1.5760.",
+    "evidence_hint": "Scan COL column for maximum value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest MP factors in the table?",
+    "answer": "The difference is 0.5601 (1.2427 in 2023 minus 0.6826 in 1995 & older).",
+    "evidence_hint": "Find max MP and min MP, subtract."
+  },
+  {
+    "level": "L3",
+    "question": "For Vehicle Age Group C (2017-2019), what is the trend of the ALL factor?",
+    "answer": "The ALL factor increases over this period (0.9830, 0.9845, 1.1636).",
+    "evidence_hint": "Observe ALL values for 2017, 2018, 2019."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PD factors for the years 2000, 2001, and 2002?",
+    "answer": "The sum is 2.4186 (0.7965 + 0.8062 + 0.8159).",
+    "evidence_hint": "Add PD for 2000, 2001, 2002."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the RA factor drop from 2021 to 2022?",
+    "answer": "The RA factor drops by 0.1700 (0.9300 - 0.7600).",
+    "evidence_hint": "Subtract RA 2022 from RA 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Is the UIM factor for 2005 higher or lower than for 2006?",
+    "answer": "They are exactly the same, both being 0.8576.",
+    "evidence_hint": "Compare UIM for 2005 and 2006."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the RA and ALL factors for Model Year 1996?",
+    "answer": "The difference is 1.7080 (2.1400 - 0.4320).",
+    "evidence_hint": "Subtract ALL from RA for 1996."
+  },
+  {
+    "level": "L3",
+    "question": "Which Vehicle Age Group contains the year with the highest RA factor?",
+    "answer": "Vehicle Age Group G (2007 & older) contains years with the highest RA factor of 2.1400.",
+    "evidence_hint": "Find max RA, identify corresponding year and group."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI factors for Vehicle Age Group D (2014-2016)?",
+    "answer": "The sum is 3.2379 (1.0829 + 1.0982 + 1.0568).",
+    "evidence_hint": "Add BI for 2014, 2015, 2016."
+  },
+  {
+    "level": "L3",
+    "question": "How many years in the table have an MP factor of exactly 1.0386?",
+    "answer": "5 years have an MP factor of exactly 1.0386 (2013 through 2017).",
+    "evidence_hint": "Count rows with MP = 1.0386."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the UMBI factor for 2020 and 2021?",
+    "answer": "The difference is 0.0266 (1.1664 - 1.1398).",
+    "evidence_hint": "Subtract UMBI 2020 from UMBI 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is lower for Model Year 2008: COL or OTC?",
+    "answer": "The COL factor (0.4001) is lower than the OTC factor (0.4766).",
+    "evidence_hint": "Compare COL and OTC for 2008."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the ALL factors for the years 2025, 2026, and 2027+?",
+    "answer": "The sum is 4.2474 (1.4158 + 1.4158 + 1.4158).",
+    "evidence_hint": "Add ALL for 2025, 2026, 2027+."
+  },
+  {
+    "level": "L3",
+    "question": "Does the EXTR factor ever decrease when moving chronologically from 1995 & older to 2027+?",
+    "answer": "No, the EXTR factor only increases or remains the same; it never decreases.",
+    "evidence_hint": "Observe EXTR column trend top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PD factor for 2023 and 2024?",
+    "answer": "The difference is 0.0852 (1.0570 - 0.9718).",
+    "evidence_hint": "Subtract PD 2024 from PD 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Which Model Year has the highest PD factor?",
+    "answer": "Model Year 2020 has the highest PD factor at 1.1426.",
+    "evidence_hint": "Scan PD column for maximum value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the MP factors for the years in Vehicle Age Group B (2020-2022)?",
+    "answer": "The sum is 3.4949 (1.1398 + 1.1664 + 1.1887).",
+    "evidence_hint": "Add MP for 2020, 2021, 2022."
+  }
+]

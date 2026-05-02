@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Chapter 5?",
+    "answer": "Chapter 5. Exorbitant Privilege",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 5.6?",
+    "answer": "Figure 5.6. Poor countries finance the privilege through asymmetric portfolios",
+    "evidence_hint": "Title text above the first set of charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 5.7?",
+    "answer": "Figure 5.7. Poorer countries face lower asset returns and higher liability costs",
+    "evidence_hint": "Title text above the second set of charts."
+  },
+  {
+    "level": "L1",
+    "question": "What does the letter 'A' stand for in Figure 5.6?",
+    "answer": "Assets",
+    "evidence_hint": "Subtitle 'Decomposition of assets (A) and liabilities (L)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the letter 'L' stand for in Figure 5.6?",
+    "answer": "Liabilities",
+    "evidence_hint": "Subtitle 'Decomposition of assets (A) and liabilities (L)'."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two time periods compared in Figure 5.6?",
+    "answer": "1970–1999 and 2000–2025",
+    "evidence_hint": "Titles above the two bar charts in Figure 5.6."
+  },
+  {
+    "level": "L1",
+    "question": "What are the four categories listed in the legend of Figure 5.6?",
+    "answer": "Debt, Equity, FDI, Reserves",
+    "evidence_hint": "Legend below the bar charts in Figure 5.6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for the charts in Figure 5.7?",
+    "answer": "Average return per income group (%), MER",
+    "evidence_hint": "Vertical axis label on the left side of Figure 5.7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum percentage shown on the y-axis of Figure 5.6?",
+    "answer": "100%",
+    "evidence_hint": "Top value on the y-axis of the bar charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum percentage shown on the y-axis of Figure 5.7?",
+    "answer": "11%",
+    "evidence_hint": "Top value on the y-axis of the line charts."
+  },
+  {
+    "level": "L1",
+    "question": "What are the five income groups listed on the x-axis of Figure 5.6?",
+    "answer": "Bottom 20%, 20−40%, 40−60%, 60−80%, Top 20%",
+    "evidence_hint": "Labels above the bar groups in Figure 5.6."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 'Debt' in the legend of Figure 5.6?",
+    "answer": "Blue",
+    "evidence_hint": "Color swatch next to 'Debt' in the legend."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 'World' in the legend of Figure 5.7?",
+    "answer": "Black",
+    "evidence_hint": "Color line next to 'World' in the legend."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents the 'Top 20%' in the legend of Figure 5.7?",
+    "answer": "Red",
+    "evidence_hint": "Color line next to 'Top 20%' in the legend."
+  },
+  {
+    "level": "L1",
+    "question": "What are the sources listed for Figure 5.6?",
+    "answer": "Nievas and Sodano (2025) and wir2026.wid.world/methodology.",
+    "evidence_hint": "Text at the end of the Interpretation paragraph for Figure 5.6."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "110",
+    "evidence_hint": "Number at the bottom left corner."
+  },
+  {
+    "level": "L1",
+    "question": "According to the interpretation of Figure 5.6, what do rich countries hold fewer of?",
+    "answer": "Foreign exchange reserves",
+    "evidence_hint": "Second sentence of the Interpretation text for Figure 5.6."
+  },
+  {
+    "level": "L1",
+    "question": "According to the interpretation of Figure 5.7, who has managed to reduce liability costs significantly?",
+    "answer": "Only the top 20%",
+    "evidence_hint": "Fourth sentence of the Interpretation text for Figure 5.7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of Figure 5.7?",
+    "answer": "Return to foreign assets and liabilities, 1970−2025",
+    "evidence_hint": "Text immediately below the title of Figure 5.7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of Figure 5.6?",
+    "answer": "Decomposition of assets (A) and liabilities (L)",
+    "evidence_hint": "Text immediately below the title of Figure 5.6."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows data broken down into Debt, Equity, FDI, and Reserves?",
+    "answer": "Figure 5.6",
+    "evidence_hint": "Matches the legend categories to the specific figure."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, which income group is explicitly referred to as 'Rich countries' in the interpretation text?",
+    "answer": "Top 20%",
+    "evidence_hint": "Matches the text 'Rich countries (top 20%)' to the chart label."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, which income groups make up the 'poorer countries' according to the interpretation text?",
+    "answer": "Bottom 80%",
+    "evidence_hint": "Matches the text 'poorer countries (bottom 80%)' to the chart labels."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two specific metrics being compared in the left and right panels of Figure 5.7?",
+    "answer": "Returns on foreign assets (left) and Returns on foreign liabilities (right)",
+    "evidence_hint": "Combines the titles of the two line charts in Figure 5.7."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, for the 1970–1999 period, what is the largest component of liabilities (L) for the Top 20%?",
+    "answer": "Debt",
+    "evidence_hint": "Locates the Top 20% 'L' bar in the first chart and identifies the largest color segment (blue) via the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, for the 2000–2025 period, what is the largest component of assets (A) for the Bottom 20%?",
+    "answer": "Reserves",
+    "evidence_hint": "Locates the Bottom 20% 'A' bar in the second chart and identifies the largest color segment (yellow) via the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, which income group line is consistently highest in the 'Returns on foreign assets' chart?",
+    "answer": "Top 20% (red line)",
+    "evidence_hint": "Observes the highest line in the left chart and matches its color to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, which income group line is consistently lowest in the 'Returns on foreign liabilities' chart in recent years?",
+    "answer": "Top 20% (red line)",
+    "evidence_hint": "Observes the lowest line in the right chart and matches its color to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what two specific components are associated with lower net returns for poorer countries?",
+    "answer": "Reserves as assets and FDI as liabilities",
+    "evidence_hint": "Combines facts from the Interpretation text of Figure 5.6."
+  },
+  {
+    "level": "L2",
+    "question": "What two components typically yield higher returns for rich countries according to Figure 5.6's interpretation?",
+    "answer": "Equity and FDI assets",
+    "evidence_hint": "Extracts the two high-return components mentioned in the text."
+  },
+  {
+    "level": "L2",
+    "question": "Why do rich countries rely on debt issuance according to the interpretation text?",
+    "answer": "Because it is safer and lower-cost due to their strong credit ratings and reserve currency status.",
+    "evidence_hint": "Locates the reasoning provided in the Figure 5.6 text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the structural result of the return differentials mentioned in Figure 5.7's text?",
+    "answer": "Structurally transferring income from poor to rich through global financial flows.",
+    "evidence_hint": "Extracts the concluding sentence of the Figure 5.7 interpretation."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure uses line charts to display its data over time?",
+    "answer": "Figure 5.7",
+    "evidence_hint": "Visually identifies the chart type and matches it to the figure number."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure uses stacked bar charts to display its data?",
+    "answer": "Figure 5.6",
+    "evidence_hint": "Visually identifies the chart type and matches it to the figure number."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, how many bars are shown for each income group within a single time period?",
+    "answer": "Two (one for A/Assets and one for L/Liabilities)",
+    "evidence_hint": "Counts the bars under each income group label."
+  },
+  {
+    "level": "L2",
+    "question": "What specific years are marked on the x-axis of the charts in Figure 5.7?",
+    "answer": "1980, 1990, 2000, 2010, 2020",
+    "evidence_hint": "Reads the labels across the bottom of the line charts."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, what color is the FDI component, and what does the acronym stand for according to the text?",
+    "answer": "Green, standing for foreign direct investment.",
+    "evidence_hint": "Matches the legend color to the full term defined in the text."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, what income group does the purple line represent?",
+    "answer": "Bottom 20%",
+    "evidence_hint": "Matches the line color to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, what income group does the pink line represent?",
+    "answer": "40%−60%",
+    "evidence_hint": "Matches the line color to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, what income group does the light blue line represent?",
+    "answer": "20%−40%",
+    "evidence_hint": "Matches the line color to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, what income group does the brown/orange line represent?",
+    "answer": "60%−80%",
+    "evidence_hint": "Matches the line color to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, which time period shows a visible increase in the Equity share of assets for the Top 20% compared to the other period?",
+    "answer": "2000–2025",
+    "evidence_hint": "Compares the red segment of the 'A' bar for the Top 20% across both charts."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, what component is completely absent from the Liabilities (L) bars across all income groups?",
+    "answer": "Reserves (yellow)",
+    "evidence_hint": "Scans all 'L' bars and identifies the missing color from the legend."
+  },
+  {
+    "level": "L2",
+    "question": "According to Figure 5.7's interpretation, what kind of return differential do poorer countries have?",
+    "answer": "A negative differential",
+    "evidence_hint": "Locates the specific term used for poorer countries in the text."
+  },
+  {
+    "level": "L2",
+    "question": "According to Figure 5.7's interpretation, what kind of return differential do the richest countries have?",
+    "answer": "A positive return differential",
+    "evidence_hint": "Locates the specific term used for richest countries in the text."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, which income group has the smallest share of Reserves in their assets during 2000–2025?",
+    "answer": "Top 20%",
+    "evidence_hint": "Scans the 'A' bars in the second chart for the smallest yellow segment."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.6, which income group has the largest share of FDI in their liabilities during 2000–2025?",
+    "answer": "Bottom 20%",
+    "evidence_hint": "Scans the 'L' bars in the second chart for the largest green segment."
+  },
+  {
+    "level": "L2",
+    "question": "Are the sources cited for Figure 5.6 and Figure 5.7 identical?",
+    "answer": "Yes, both cite Nievas and Sodano (2025) and wir2026.wid.world/methodology.",
+    "evidence_hint": "Compares the source text at the bottom of both interpretation paragraphs."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, around what year did the return on foreign assets for the Top 20% reach its highest peak?",
+    "answer": "Around 1980",
+    "evidence_hint": "Finds the highest point on the red line in the left chart and reads the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 5.7, around what year did the return on foreign liabilities for the Bottom 20% reach its highest peak?",
+    "answer": "Around 1980-1985",
+    "evidence_hint": "Finds the highest point on the purple line in the right chart and reads the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How does the composition of assets for the Bottom 20% structurally change from 1970–1999 to 2000–2025 in Figure 5.6?",
+    "answer": "The share of Reserves (yellow) increases significantly, while the share of Debt (blue) decreases.",
+    "evidence_hint": "Compares the 'A' bar for the Bottom 20% across the two time periods."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Liabilities of the Top 20% and the Bottom 20% in the 2000–2025 period of Figure 5.6.",
+    "answer": "The Top 20%'s liabilities are overwhelmingly Debt, whereas the Bottom 20%'s liabilities have a much larger share of FDI alongside Debt.",
+    "evidence_hint": "Analyzes and contrasts the 'L' bars of the two extreme income groups in the second chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 5.6, why is the Top 20%'s liability portfolio considered 'lower-cost'?",
+    "answer": "Because it is heavily composed of debt, which the text states is safer and lower-cost due to strong credit ratings.",
+    "evidence_hint": "Connects the visual dominance of the blue bar (Debt) to the text's explanation of debt costs."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, how does the gap between the Top 20% and Bottom 20% in 'Returns on foreign liabilities' change from 1980 to 2020?",
+    "answer": "The gap widens significantly; the Top 20%'s costs drop to near 1-2%, while the Bottom 20%'s costs remain much higher, around 4-5%.",
+    "evidence_hint": "Analyzes the distance between the red and purple lines over time in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the asset composition in Figure 5.6 and the asset returns in Figure 5.7 for the Top 20%?",
+    "answer": "The Top 20% holds more high-return equity and FDI assets (Figure 5.6), which corresponds to their consistently higher returns on foreign assets shown in Figure 5.7.",
+    "evidence_hint": "Synthesizes the visual data from both figures with the explanatory text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the liability composition in Figure 5.6 and the liability costs in Figure 5.7 for the Bottom 80%?",
+    "answer": "The Bottom 80% have liabilities skewed toward FDI (Figure 5.6), which is associated with lower net returns, reflecting the higher liability costs they pay in Figure 5.7.",
+    "evidence_hint": "Synthesizes the visual data from both figures with the explanatory text."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which asset component is unique to the asset side and does not appear on the liability side for any income group?",
+    "answer": "Reserves (yellow).",
+    "evidence_hint": "Structurally analyzes all bars to find a color present only in 'A' bars."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the income groups from highest to lowest based on their share of Reserves in assets during 2000–2025 (Figure 5.6).",
+    "answer": "Bottom 20%, 20−40%, 40−60%, 60−80%, Top 20%.",
+    "evidence_hint": "Visually estimates and ranks the size of the yellow segments in the 'A' bars."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the income groups from highest to lowest based on their share of Debt in liabilities during 2000–2025 (Figure 5.6).",
+    "answer": "Top 20%, 60−80%, 40−60%, 20−40%, Bottom 20%.",
+    "evidence_hint": "Visually estimates and ranks the size of the blue segments in the 'L' bars."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7's 'Returns on foreign assets' chart, how does the World average compare to the Top 20% over time?",
+    "answer": "The World average (black line) is consistently lower than the Top 20% (red line).",
+    "evidence_hint": "Compares the relative positions of the black and red lines in the left chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7's 'Returns on foreign liabilities' chart, how does the World average compare to the Top 20% over time?",
+    "answer": "The World average (black line) is consistently higher than the Top 20% (red line).",
+    "evidence_hint": "Compares the relative positions of the black and red lines in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate difference in return on foreign liabilities between the Bottom 20% and Top 20% in 2020 (Figure 5.7).",
+    "answer": "The Bottom 20% is at roughly 4.5-5%, and the Top 20% is at roughly 1.5-2%, making a difference of about 3 percentage points.",
+    "evidence_hint": "Extracts values from the y-axis for the purple and red lines at the year 2020 and subtracts them."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the net macroeconomic effect of the Top 20% having higher asset returns and lower liability costs?",
+    "answer": "It creates a positive return differential that structurally transfers income from poor to rich countries.",
+    "evidence_hint": "Synthesizes the concluding logic of the Figure 5.7 interpretation."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, how did the share of Equity in assets for the Top 20% change between the two time periods?",
+    "answer": "It visibly increased from the 1970–1999 period to the 2000–2025 period.",
+    "evidence_hint": "Compares the size of the red segment in the Top 20% 'A' bar across the two charts."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, how did the share of FDI in liabilities for the Bottom 20% change between the two time periods?",
+    "answer": "It increased significantly, taking up a much larger portion of the bar in 2000–2025 compared to 1970–1999.",
+    "evidence_hint": "Compares the size of the green segment in the Bottom 20% 'L' bar across the two charts."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart in Figure 5.7 shows a general downward trend for all income groups from 1980 to 2020?",
+    "answer": "Both charts (Returns on foreign assets and Returns on foreign liabilities) show a general downward trend.",
+    "evidence_hint": "Analyzes the overall slope of the lines in both panels."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, during the 1980s, were the returns on foreign assets generally higher or lower than in the 2010s?",
+    "answer": "They were generally higher in the 1980s.",
+    "evidence_hint": "Compares the y-axis values of the lines in the 1980-1990 range versus the 2010-2020 range."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 5.6, do the poorest countries (Bottom 20%) rely more on Debt or FDI for their liabilities in 2000–2025 compared to 1970–1999?",
+    "answer": "They rely more on FDI in 2000–2025, whereas Debt was the vast majority in 1970–1999.",
+    "evidence_hint": "Analyzes the structural shift between blue and green segments in the Bottom 20% 'L' bars."
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence in Figure 5.6 supports the text's claim that rich countries 'issue fewer foreign direct investment (FDI) liabilities'?",
+    "answer": "The green segment (FDI) in the 'L' bar for the Top 20% is very small compared to the other income groups.",
+    "evidence_hint": "Connects the text claim to the relative size of the green segment in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What visual evidence in Figure 5.6 supports the claim that poorer countries have portfolios skewed toward reserves as assets?",
+    "answer": "The yellow segment (Reserves) in the 'A' bars is largest for the Bottom 20% and decreases as income group increases.",
+    "evidence_hint": "Connects the text claim to the relative size of the yellow segment across the groups."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, which income group experiences the highest volatility (sharpest peaks and valleys) in returns on foreign liabilities prior to 2000?",
+    "answer": "The Bottom 20% (purple line) shows very sharp peaks, notably around the late 1980s and late 1990s.",
+    "evidence_hint": "Analyzes the variance and slope changes of the lines in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Top 20%'s return on foreign assets compare to its return on foreign liabilities in 2020 (Figure 5.7)?",
+    "answer": "The return on assets (around 3-4%) is higher than the return on liabilities (around 1-2%), creating a positive differential.",
+    "evidence_hint": "Cross-references the red line's value in both charts at the year 2020."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Bottom 20%'s return on foreign assets compare to its return on foreign liabilities in 2020 (Figure 5.7)?",
+    "answer": "The return on assets (around 2%) is lower than the return on liabilities (around 4-5%), creating a negative differential.",
+    "evidence_hint": "Cross-references the purple line's value in both charts at the year 2020."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which asset class forms the foundation (bottom-most segment) of all the stacked bar charts?",
+    "answer": "Debt (blue).",
+    "evidence_hint": "Observes the structural ordering of the stacked bars."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which asset class is placed at the very top of the asset (A) stacked bar charts?",
+    "answer": "Reserves (yellow).",
+    "evidence_hint": "Observes the structural ordering of the stacked bars."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 5.6, if a country is in the 40−60% income group, what is its largest liability component in 2000–2025?",
+    "answer": "Debt (blue), though FDI (green) is also substantial.",
+    "evidence_hint": "Evaluates the relative sizes of the segments in the 40-60% 'L' bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, is there any period where the Top 20% pays a higher return on liabilities than the Bottom 20%?",
+    "answer": "No, the red line (Top 20%) is consistently below the purple line (Bottom 20%) throughout the entire timeline.",
+    "evidence_hint": "Analyzes the relative positions of the two lines across the entire x-axis in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, is there any period where the Bottom 20% earns a higher return on assets than the Top 20%?",
+    "answer": "No, the purple line (Bottom 20%) is consistently below the red line (Top 20%).",
+    "evidence_hint": "Analyzes the relative positions of the two lines across the entire x-axis in the left chart."
+  },
+  {
+    "level": "L3",
+    "question": "What does the convergence of the lines in the 'Returns on foreign assets' chart around 2008 suggest?",
+    "answer": "It suggests that during the 2008 global financial crisis, asset returns dropped and equalized somewhat across all income groups.",
+    "evidence_hint": "Interprets the visual pinch-point where all lines meet around the 2008 mark."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, compare the Equity share in liabilities across all income groups in 2000–2025.",
+    "answer": "The Equity share is relatively small across all groups, but appears slightly larger in the Top 20% and 60−80% groups compared to the poorest groups.",
+    "evidence_hint": "Visually compares the red segments in all 'L' bars in the second chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, why do poorer countries have lower net returns on their portfolios?",
+    "answer": "Because their assets are skewed toward low-return reserves, and their liabilities are skewed toward FDI, which costs them more.",
+    "evidence_hint": "Synthesizes the logical explanation provided in the Figure 5.6 interpretation."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, which line closely tracks the Top 20% (red line) in the 'Returns on foreign assets' chart?",
+    "answer": "The World (black line) closely tracks the Top 20%.",
+    "evidence_hint": "Observes the correlation and proximity of the black and red lines."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, what is the most significant structural change in the assets of the 60−80% group from 1970–1999 to 2000–2025?",
+    "answer": "A significant increase in the share of Reserves (yellow) and a decrease in the share of Debt (blue).",
+    "evidence_hint": "Compares the 'A' bar for the 60-80% group across the two charts."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 5.6, which income group's asset composition changed the least between the two time periods?",
+    "answer": "The Top 20% changed the least, maintaining a high share of Debt and Equity, with only a slight increase in Equity and FDI.",
+    "evidence_hint": "Evaluates the visual variance between the two time periods for all groups."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, what is the approximate peak value of returns on foreign liabilities for the Bottom 20% in the late 1990s?",
+    "answer": "Approximately 9%.",
+    "evidence_hint": "Locates the spike on the purple line just before 2000 and reads the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, what is the approximate lowest value of returns on foreign liabilities for the Top 20% in the 2010s?",
+    "answer": "Approximately 1%.",
+    "evidence_hint": "Locates the trough on the red line between 2010 and 2020 and reads the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 5.6, how does the proportion of Debt in assets correlate with income level in 2000–2025?",
+    "answer": "The proportion of Debt in assets generally increases as the income level increases.",
+    "evidence_hint": "Observes the trend of the blue segment size in the 'A' bars from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 5.6, how does the proportion of Reserves in assets correlate with income level in 2000–2025?",
+    "answer": "The proportion of Reserves in assets decreases as the income level increases.",
+    "evidence_hint": "Observes the trend of the yellow segment size in the 'A' bars from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, how does the spread (variance) between the highest and lowest returns on liabilities compare to the spread of returns on assets in 2020?",
+    "answer": "The spread for liabilities (approx 1.5% to 5%) is wider than the spread for assets (approx 2% to 4%).",
+    "evidence_hint": "Compares the vertical distance between the top and bottom lines in both charts at the year 2020."
+  },
+  {
+    "level": "L3",
+    "question": "What economic concept is illustrated by the combination of Figures 5.6 and 5.7?",
+    "answer": "The 'Exorbitant Privilege', where rich countries earn more on assets and pay less on liabilities, structurally transferring wealth from poor to rich.",
+    "evidence_hint": "Synthesizes the chapter title, figure titles, and interpretation texts."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, which components of the Top 20%'s assets grew to replace a portion of Debt between the two periods?",
+    "answer": "Equity (red) and FDI (green) grew to replace a portion of Debt.",
+    "evidence_hint": "Analyzes the structural substitution within the Top 20% 'A' bar across time."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, for the 20−40% income group, what are the two largest components of liabilities in 2000–2025?",
+    "answer": "Debt (blue) and FDI (green).",
+    "evidence_hint": "Ranks the visual sizes of the segments in the 20-40% 'L' bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, which income group generally has the second-highest return on foreign assets?",
+    "answer": "The 60−80% group (brown/orange line) generally tracks just below the Top 20%.",
+    "evidence_hint": "Ranks the lines in the left chart to find the one consistently second from the top."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.7, which income group generally pays the second-highest return on foreign liabilities?",
+    "answer": "The 20−40% group (light blue line) or 40−60% group (pink line) often track just below the Bottom 20%.",
+    "evidence_hint": "Ranks the lines in the right chart to find the ones consistently second from the top."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the interpretation text, what is the cause of the Top 20%'s 'strong credit ratings'?",
+    "answer": "The text links their strong credit ratings and reserve currency status to their ability to rely on safer, lower-cost debt issuance.",
+    "evidence_hint": "Extracts the logical relationship from the Figure 5.6 text."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, how does the FDI share of assets compare to the FDI share of liabilities for the Bottom 20% in 2000–2025?",
+    "answer": "The FDI share is almost non-existent in their assets, but makes up a very large portion of their liabilities.",
+    "evidence_hint": "Compares the green segment between the 'A' and 'L' bars for the Bottom 20%."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, how does the Equity share of assets compare to the Equity share of liabilities for the Top 20% in 2000–2025?",
+    "answer": "The Equity share is significantly larger in their assets than in their liabilities.",
+    "evidence_hint": "Compares the red segment between the 'A' and 'L' bars for the Top 20%."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature in Figure 5.7 indicates that the 'World' average is heavily weighted toward the richest countries?",
+    "answer": "The black 'World' line closely hugs the red 'Top 20%' line in both charts, rather than sitting in the middle of all the income groups.",
+    "evidence_hint": "Infers statistical weighting based on the proximity of the average line to the top group's line."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 5.6, what is the only income group where Debt makes up more than 75% of liabilities in 2000–2025?",
+    "answer": "The Top 20%.",
+    "evidence_hint": "Estimates the percentage threshold of the blue segment in all 'L' bars."
+  },
+  {
+    "level": "L3",
+    "question": "Based on both figures, if a country transitions from the Bottom 20% to the Top 20%, what two major shifts would occur in its financial flows?",
+    "answer": "Its portfolio would shift from holding reserves to holding equity/FDI (increasing asset returns), and its liabilities would shift from FDI to debt (decreasing liability costs).",
+    "evidence_hint": "Synthesizes the structural differences and return outcomes between the two extreme groups across both figures."
+  }
+]

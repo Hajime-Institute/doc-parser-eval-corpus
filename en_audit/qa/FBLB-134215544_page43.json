@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "The title of the document is \"Property Section Rates and Factors\".",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for Fire Department Service Charge Coverage?",
+    "answer": "The rate is $0.22.",
+    "evidence_hint": "Fire Department Service Charge Coverage table, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate per $100 for Layer 1 in Property Loss Assessment Coverage?",
+    "answer": "The Base Rate per $100 for Layer 1 is $0.32.",
+    "evidence_hint": "Property Loss Assessment Coverage table, Layer 1 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate per $100 for Layer 2?",
+    "answer": "The Base Rate per $100 for Layer 2 is $0.34.",
+    "evidence_hint": "Property Loss Assessment Coverage table, Layer 2 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate per $100 for Layer 3?",
+    "answer": "The Base Rate per $100 for Layer 3 is $0.38.",
+    "evidence_hint": "Property Loss Assessment Coverage table, Layer 3 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate per $100 for Layer 4?",
+    "answer": "The Base Rate per $100 for Layer 4 is $0.45.",
+    "evidence_hint": "Property Loss Assessment Coverage table, Layer 4 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Factor for Individual Risk Premium Modification?",
+    "answer": "The Base Factor is 1.00.",
+    "evidence_hint": "Individual Risk Premium Modification table header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Minimum Factor for IRPM?",
+    "answer": "The Minimum Factor is 0.75.",
+    "evidence_hint": "Individual Risk Premium Modification table, Minimum row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Maximum Factor for IRPM?",
+    "answer": "The Maximum Factor is 1.25.",
+    "evidence_hint": "Individual Risk Premium Modification table, Maximum row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Premium for Identity Services & Fraud Expense Coverage?",
+    "answer": "The Premium is $25.00.",
+    "evidence_hint": "Identity Services & Fraud Expense Coverage table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rate for a Dairy operation under Farm Ranch Equipment Breakdown Coverage?",
+    "answer": "The Rate for a Dairy operation is $0.43.",
+    "evidence_hint": "Farm Ranch Equipment Breakdown Coverage table, Dairy row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Minimum Premium for a Dairy operation?",
+    "answer": "The Minimum Premium for a Dairy operation is $30.00.",
+    "evidence_hint": "Farm Ranch Equipment Breakdown Coverage table, Dairy row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rate for an \"Other\" operation?",
+    "answer": "The Rate for an \"Other\" operation is $0.195.",
+    "evidence_hint": "Farm Ranch Equipment Breakdown Coverage table, Other row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Minimum Premium for an \"Other\" operation?",
+    "answer": "The Minimum Premium for an \"Other\" operation is $30.00.",
+    "evidence_hint": "Farm Ranch Equipment Breakdown Coverage table, Other row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed in the footer?",
+    "answer": "The company is Farm Bureau Property & Casualty Insurance Company (Utah).",
+    "evidence_hint": "Footer text, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What policy is referenced in the footer?",
+    "answer": "The policy is FARM BUREAU MEMBER'S CHOICE POLICY - PROPERTY SECTION.",
+    "evidence_hint": "Footer text, second line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date listed in the footer?",
+    "answer": "The date is 01/23/2025.",
+    "evidence_hint": "Footer text, second line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document number or code at the bottom center of the page?",
+    "answer": "The document number is 3431.",
+    "evidence_hint": "Footer text, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What text appears at the bottom right corner of the page?",
+    "answer": "The text is \"Rates and Factors\".",
+    "evidence_hint": "Bottom right corner footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main gray header text under the title?",
+    "answer": "The header text is \"Coverages & Endorsements that Only Apply Once Per Policy\".",
+    "evidence_hint": "Gray banner below the title."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a rate of $0.22 and which has a premium of $25.00?",
+    "answer": "Fire Department Service Charge Coverage has a rate of $0.22, and Identity Services & Fraud Expense Coverage has a premium of $25.00.",
+    "evidence_hint": "Cross-referencing the Fire Department Service Charge Coverage and Identity Services & Fraud Expense Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two types of operations listed under Farm Ranch Equipment Breakdown Coverage, and what is their shared minimum premium?",
+    "answer": "The two types of operations are Dairy and Other. Their shared minimum premium is $30.00.",
+    "evidence_hint": "Farm Ranch Equipment Breakdown Coverage table, Type of Operation and Minimum Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "In the Property Loss Assessment Coverage table, what are the Base Rates per $100 for the lowest and highest layers?",
+    "answer": "The Base Rate per $100 for Layer 1 is $0.32, and for Layer 4 it is $0.45.",
+    "evidence_hint": "Property Loss Assessment Coverage table, Layer 1 and Layer 4 rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the column headers between the Property Loss Assessment Coverage table and the Farm Ranch Equipment Breakdown Coverage table?",
+    "answer": "Property Loss Assessment uses \"Layer\" and \"Base Rate per $100\", while Farm Ranch uses \"Type of Operation\", \"Rate\", and \"Minimum Premium\".",
+    "evidence_hint": "Comparing the headers of the two specified tables."
+  },
+  {
+    "level": "L2",
+    "question": "Which table includes a \"Base Factor of 1.00\" and what are its IRPM minimum and maximum factors?",
+    "answer": "The Individual Risk Premium Modification table includes the Base Factor of 1.00. Its Minimum factor is 0.75 and Maximum is 1.25.",
+    "evidence_hint": "Individual Risk Premium Modification table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Layer 3 Property Loss Assessment Coverage compared to the rate for a Dairy operation?",
+    "answer": "The rate for Layer 3 is $0.38, while the rate for a Dairy operation is $0.43.",
+    "evidence_hint": "Cross-referencing Property Loss Assessment Coverage and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the coverage that applies a $25.00 premium and the coverage that applies a $30.00 minimum premium.",
+    "answer": "Identity Services & Fraud Expense Coverage applies a $25.00 premium, and Farm Ranch Equipment Breakdown Coverage applies a $30.00 minimum premium.",
+    "evidence_hint": "Cross-referencing Identity Services & Fraud Expense Coverage and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Fire Department Service Charge Coverage, and what is the rate for \"Other\" Farm Ranch Equipment Breakdown Coverage?",
+    "answer": "The rate for Fire Department Service Charge Coverage is $0.22, and the rate for \"Other\" Farm Ranch Equipment Breakdown Coverage is $0.195.",
+    "evidence_hint": "Cross-referencing Fire Department Service Charge Coverage and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage table has exactly four rows of data, and what is the rate for the second row?",
+    "answer": "The Property Loss Assessment Coverage table has four rows of data. The rate for the second row (Layer 2) is $0.34.",
+    "evidence_hint": "Property Loss Assessment Coverage table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the company providing the policy, and what is the specific policy name?",
+    "answer": "The company is Farm Bureau Property & Casualty Insurance Company (Utah), and the policy is FARM BUREAU MEMBER'S CHOICE POLICY - PROPERTY SECTION.",
+    "evidence_hint": "Footer text, lines 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "Under Farm Ranch Equipment Breakdown Coverage, what are the rates for Dairy and Other operations?",
+    "answer": "The rate for Dairy is $0.43, and the rate for Other is $0.195.",
+    "evidence_hint": "Farm Ranch Equipment Breakdown Coverage table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the IRPM Minimum Factor, and what is the Base Rate per $100 for Layer 4?",
+    "answer": "The IRPM Minimum Factor is 0.75, and the Base Rate per $100 for Layer 4 is $0.45.",
+    "evidence_hint": "Cross-referencing Individual Risk Premium Modification and Property Loss Assessment Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a single premium listed as $25.00, and which has a single rate listed as $0.22?",
+    "answer": "Identity Services & Fraud Expense Coverage has a premium of $25.00, and Fire Department Service Charge Coverage has a rate of $0.22.",
+    "evidence_hint": "Cross-referencing Identity Services & Fraud Expense Coverage and Fire Department Service Charge Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Base Rates per $100 for Layer 1 and Layer 2?",
+    "answer": "The Base Rate per $100 for Layer 1 is $0.32, and for Layer 2 it is $0.34.",
+    "evidence_hint": "Property Loss Assessment Coverage table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Base Rates per $100 for Layer 3 and Layer 4?",
+    "answer": "The Base Rate per $100 for Layer 3 is $0.38, and for Layer 4 it is $0.45.",
+    "evidence_hint": "Property Loss Assessment Coverage table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the IRPM Maximum Factor, and what is the Base Factor?",
+    "answer": "The IRPM Maximum Factor is 1.25, and the Base Factor is 1.00.",
+    "evidence_hint": "Individual Risk Premium Modification table."
+  },
+  {
+    "level": "L2",
+    "question": "How many layers are listed under Property Loss Assessment Coverage, and what is the rate for the final layer?",
+    "answer": "There are four layers listed. The rate for the final layer (Layer 4) is $0.45.",
+    "evidence_hint": "Property Loss Assessment Coverage table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date of the policy section, and what is the document code?",
+    "answer": "The date is 01/23/2025, and the document code is 3431.",
+    "evidence_hint": "Footer text."
+  },
+  {
+    "level": "L2",
+    "question": "Which two coverages mention \"Premium\" or \"Minimum Premium\" in their tables?",
+    "answer": "Identity Services & Fraud Expense Coverage mentions \"Premium\", and Farm Ranch Equipment Breakdown Coverage mentions \"Minimum Premium\".",
+    "evidence_hint": "Scanning table headers for the word 'Premium'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Layer 2, and what is the rate for Layer 3?",
+    "answer": "The rate for Layer 2 is $0.34, and the rate for Layer 3 is $0.38.",
+    "evidence_hint": "Property Loss Assessment Coverage table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for a Dairy operation, and what is the rate for Layer 4?",
+    "answer": "The rate for a Dairy operation is $0.43, and the rate for Layer 4 is $0.45.",
+    "evidence_hint": "Cross-referencing Farm Ranch Equipment Breakdown Coverage and Property Loss Assessment Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Fire Department Service Charge Coverage, and what is the Base Rate per $100 for Layer 1?",
+    "answer": "The rate for Fire Department Service Charge Coverage is $0.22, and the Base Rate per $100 for Layer 1 is $0.32.",
+    "evidence_hint": "Cross-referencing Fire Department Service Charge Coverage and Property Loss Assessment Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the IRPM Minimum Factor, and what is the rate for an \"Other\" operation?",
+    "answer": "The IRPM Minimum Factor is 0.75, and the rate for an \"Other\" operation is $0.195.",
+    "evidence_hint": "Cross-referencing Individual Risk Premium Modification and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Identity Services & Fraud Expense Coverage, and what is the minimum premium for a Dairy operation?",
+    "answer": "The premium for Identity Services & Fraud Expense Coverage is $25.00, and the minimum premium for a Dairy operation is $30.00.",
+    "evidence_hint": "Cross-referencing Identity Services & Fraud Expense Coverage and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the IRPM Maximum Factor, and what is the minimum premium for an \"Other\" operation?",
+    "answer": "The IRPM Maximum Factor is 1.25, and the minimum premium for an \"Other\" operation is $30.00.",
+    "evidence_hint": "Cross-referencing Individual Risk Premium Modification and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Base Factor for Individual Risk Premium Modification, and what is the IRPM Minimum Factor?",
+    "answer": "The Base Factor is 1.00, and the IRPM Minimum Factor is 0.75.",
+    "evidence_hint": "Individual Risk Premium Modification table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Layer 1, and what is the rate for an \"Other\" operation?",
+    "answer": "The rate for Layer 1 is $0.32, and the rate for an \"Other\" operation is $0.195.",
+    "evidence_hint": "Cross-referencing Property Loss Assessment Coverage and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Layer 3, and what is the rate for Fire Department Service Charge Coverage?",
+    "answer": "The rate for Layer 3 is $0.38, and the rate for Fire Department Service Charge Coverage is $0.22.",
+    "evidence_hint": "Cross-referencing Property Loss Assessment Coverage and Fire Department Service Charge Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Layer 2, and what is the rate for a Dairy operation?",
+    "answer": "The rate for Layer 2 is $0.34, and the rate for a Dairy operation is $0.43.",
+    "evidence_hint": "Cross-referencing Property Loss Assessment Coverage and Farm Ranch Equipment Breakdown Coverage tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the policy date, and what state is mentioned in the company name?",
+    "answer": "The policy date is 01/23/2025, and the state mentioned is Utah.",
+    "evidence_hint": "Footer text."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Base Rate per $100 for Layer 4 than for Layer 1 in the Property Loss Assessment Coverage?",
+    "answer": "It is $0.13 higher. Layer 4 is $0.45 and Layer 1 is $0.32.",
+    "evidence_hint": "Calculation: $0.45 - $0.32 = $0.13."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all Base Rates per $100 across the four layers of Property Loss Assessment Coverage?",
+    "answer": "The total sum is $1.49.",
+    "evidence_hint": "Calculation: $0.32 + $0.34 + $0.38 + $0.45 = $1.49."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Maximum and Minimum IRPM Factors?",
+    "answer": "The difference is 0.50.",
+    "evidence_hint": "Calculation: 1.25 - 0.75 = 0.50."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has a Dairy operation and an \"Other\" operation, what is the combined minimum premium for both under Farm Ranch Equipment Breakdown Coverage?",
+    "answer": "The combined minimum premium is $60.00.",
+    "evidence_hint": "Calculation: $30.00 + $30.00 = $60.00."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the rate for a Dairy operation compared to an \"Other\" operation under Farm Ranch Equipment Breakdown Coverage?",
+    "answer": "The rate for a Dairy operation is $0.235 more.",
+    "evidence_hint": "Calculation: $0.43 - $0.195 = $0.235."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific rate on the page is the lowest monetary value listed?",
+    "answer": "The lowest rate is $0.195 for an \"Other\" Type of Operation.",
+    "evidence_hint": "Comparing all rates: $0.22, $0.32, $0.34, $0.38, $0.45, $0.43, $0.195."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific rate on the page is the highest monetary value listed (excluding premiums)?",
+    "answer": "The highest rate is $0.45 for Layer 4 Property Loss Assessment.",
+    "evidence_hint": "Comparing all rates: $0.22, $0.32, $0.34, $0.38, $0.45, $0.43, $0.195."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the four layers of Property Loss Assessment Coverage from highest to lowest Base Rate per $100.",
+    "answer": "Layer 4 ($0.45), Layer 3 ($0.38), Layer 2 ($0.34), Layer 1 ($0.32).",
+    "evidence_hint": "Sorting the values in the Property Loss Assessment Coverage table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Base Rate per $100 across the four layers of Property Loss Assessment Coverage?",
+    "answer": "The average is $0.3725.",
+    "evidence_hint": "Calculation: ($0.32 + $0.34 + $0.38 + $0.45) / 4 = $0.3725."
+  },
+  {
+    "level": "L3",
+    "question": "How many tables on the page contain exactly two columns?",
+    "answer": "Four tables contain exactly two columns.",
+    "evidence_hint": "Counting tables: Fire Department Service Charge, Property Loss Assessment, Individual Risk Premium Modification, Identity Services & Fraud Expense."
+  },
+  {
+    "level": "L3",
+    "question": "Which table contains three columns, and what are the headers?",
+    "answer": "The Farm Ranch Equipment Breakdown Coverage table contains three columns. The headers are Type of Operation, Rate, and Minimum Premium.",
+    "evidence_hint": "Analyzing table structures."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate for Fire Department Service Charge Coverage higher or lower than the Base Rate per $100 for Layer 1 Property Loss Assessment?",
+    "answer": "It is lower. $0.22 is less than $0.32.",
+    "evidence_hint": "Comparison: $0.22 vs $0.32."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the IRPM Maximum Factor to the Base Factor?",
+    "answer": "The ratio is 1.25 to 1.00, or simply 1.25.",
+    "evidence_hint": "Calculation: 1.25 / 1.00 = 1.25."
+  },
+  {
+    "level": "L3",
+    "question": "How much less is the IRPM Minimum Factor than the Base Factor?",
+    "answer": "It is 0.25 less.",
+    "evidence_hint": "Calculation: 1.00 - 0.75 = 0.25."
+  },
+  {
+    "level": "L3",
+    "question": "If the Base Rate per $100 for Layer 1 is applied to a $500 assessment, what is the calculated cost?",
+    "answer": "The calculated cost is $1.60.",
+    "evidence_hint": "Calculation: 5 * $0.32 = $1.60."
+  },
+  {
+    "level": "L3",
+    "question": "If the Base Rate per $100 for Layer 4 is applied to a $1,000 assessment, what is the calculated cost?",
+    "answer": "The calculated cost is $4.50.",
+    "evidence_hint": "Calculation: 10 * $0.45 = $4.50."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the Base Rate per $100 from Layer 1 to Layer 2?",
+    "answer": "The percentage increase is 6.25%.",
+    "evidence_hint": "Calculation: ($0.34 - $0.32) / $0.32 = 0.0625."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the Base Rate per $100 from Layer 3 to Layer 4?",
+    "answer": "The percentage increase is approximately 18.42%.",
+    "evidence_hint": "Calculation: ($0.45 - $0.38) / $0.38 = 0.1842."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a rate that is exactly half of $0.44?",
+    "answer": "Fire Department Service Charge Coverage, which has a rate of $0.22.",
+    "evidence_hint": "Calculation: $0.44 / 2 = $0.22."
+  },
+  {
+    "level": "L3",
+    "question": "Which operation under Farm Ranch Equipment Breakdown Coverage has a rate that is less than half of the Dairy rate?",
+    "answer": "The \"Other\" operation has a rate of $0.195, which is less than half of the Dairy rate ($0.43).",
+    "evidence_hint": "Calculation: $0.43 / 2 = $0.215; $0.195 < $0.215."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the premium for Identity Services & Fraud Expense Coverage and the minimum premium for a Dairy operation?",
+    "answer": "The difference is $5.00.",
+    "evidence_hint": "Calculation: $30.00 - $25.00 = $5.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct coverages or modifications are listed in separate tables on this page?",
+    "answer": "There are five distinct coverages or modifications listed in separate tables.",
+    "evidence_hint": "Counting the tables: Fire Department, Property Loss, IRPM, Identity Services, Farm Ranch."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage explicitly states that its rates are \"per $100\"?",
+    "answer": "Property Loss Assessment Coverage.",
+    "evidence_hint": "Table header: \"Base Rate per $100\"."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the rates for Dairy and Other operations under Farm Ranch Equipment Breakdown Coverage?",
+    "answer": "The sum is $0.625.",
+    "evidence_hint": "Calculation: $0.43 + $0.195 = $0.625."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy includes Fire Department Service Charge Coverage and Identity Services & Fraud Expense Coverage, what is the sum of their listed rate and premium?",
+    "answer": "The sum is $25.22.",
+    "evidence_hint": "Calculation: $0.22 + $25.00 = $25.22."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Individual Risk Premium Modification table use dollar amounts for its values?",
+    "answer": "No, it uses numerical factors (1.00, 0.75, 1.25) without currency symbols.",
+    "evidence_hint": "Observing the values in the IRPM table."
+  },
+  {
+    "level": "L3",
+    "question": "Which table is positioned immediately below the Property Loss Assessment Coverage table?",
+    "answer": "The Identity Services & Fraud Expense Coverage table.",
+    "evidence_hint": "Visual layout of the document."
+  },
+  {
+    "level": "L3",
+    "question": "Which table is positioned to the right of the Property Loss Assessment Coverage table?",
+    "answer": "The Individual Risk Premium Modification table.",
+    "evidence_hint": "Visual layout of the document."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for Layer 2 and Layer 1?",
+    "answer": "The difference is $0.02.",
+    "evidence_hint": "Calculation: $0.34 - $0.32 = $0.02."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for Layer 3 and Layer 2?",
+    "answer": "The difference is $0.04.",
+    "evidence_hint": "Calculation: $0.38 - $0.34 = $0.04."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for Layer 4 and Layer 3?",
+    "answer": "The difference is $0.07.",
+    "evidence_hint": "Calculation: $0.45 - $0.38 = $0.07."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the differences between layers, does the rate increase by a constant amount for each subsequent layer?",
+    "answer": "No, the increases are progressive ($0.02, $0.04, and $0.07).",
+    "evidence_hint": "Analyzing the calculated differences between layers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all rates listed in the Farm Ranch Equipment Breakdown Coverage table?",
+    "answer": "The total sum is $0.625.",
+    "evidence_hint": "Calculation: $0.43 + $0.195 = $0.625."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all minimum premiums listed in the Farm Ranch Equipment Breakdown Coverage table?",
+    "answer": "The total sum is $60.00.",
+    "evidence_hint": "Calculation: $30.00 + $30.00 = $60.00."
+  },
+  {
+    "level": "L3",
+    "question": "If the IRPM Minimum Factor is applied to a $100 base premium, what is the modified premium?",
+    "answer": "The modified premium is $75.00.",
+    "evidence_hint": "Calculation: 100 * 0.75 = 75."
+  },
+  {
+    "level": "L3",
+    "question": "If the IRPM Maximum Factor is applied to a $100 base premium, what is the modified premium?",
+    "answer": "The modified premium is $125.00.",
+    "evidence_hint": "Calculation: 100 * 1.25 = 125."
+  },
+  {
+    "level": "L3",
+    "question": "Which rate is closer to $0.40: the rate for Layer 3 or the rate for a Dairy operation?",
+    "answer": "The rate for Layer 3 ($0.38) is closer to $0.40 than the rate for a Dairy operation ($0.43).",
+    "evidence_hint": "Calculation: |0.40 - 0.38| = 0.02; |0.40 - 0.43| = 0.03."
+  },
+  {
+    "level": "L3",
+    "question": "Which rate is closer to $0.20: the rate for Fire Department Service Charge or the rate for an \"Other\" operation?",
+    "answer": "The rate for an \"Other\" operation ($0.195) is closer to $0.20 than the rate for Fire Department Service Charge ($0.22).",
+    "evidence_hint": "Calculation: |0.20 - 0.195| = 0.005; |0.20 - 0.22| = 0.02."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value \"$30.00\" appear on the page?",
+    "answer": "It appears twice, both as Minimum Premiums in the Farm Ranch Equipment Breakdown Coverage table.",
+    "evidence_hint": "Scanning the document for '$30.00'."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any coverages listed that apply more than once per policy?",
+    "answer": "No, the header explicitly states \"Coverages & Endorsements that Only Apply Once Per Policy\".",
+    "evidence_hint": "Reading the main gray header."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the lowest rate in the Property Loss Assessment table and the lowest rate in the Farm Ranch Equipment Breakdown table?",
+    "answer": "The sum is $0.515.",
+    "evidence_hint": "Calculation: $0.32 (Layer 1) + $0.195 (Other) = $0.515."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the highest rate in the Property Loss Assessment table and the highest rate in the Farm Ranch Equipment Breakdown table?",
+    "answer": "The sum is $0.88.",
+    "evidence_hint": "Calculation: $0.45 (Layer 4) + $0.43 (Dairy) = $0.88."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the rate of Fire Department Service Charge Coverage from the rate of Layer 1 Property Loss Assessment, what is the result?",
+    "answer": "The result is $0.10.",
+    "evidence_hint": "Calculation: $0.32 - $0.22 = $0.10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the IRPM Maximum Factor and the IRPM Minimum Factor?",
+    "answer": "The product is 0.9375.",
+    "evidence_hint": "Calculation: 1.25 * 0.75 = 0.9375."
+  },
+  {
+    "level": "L3",
+    "question": "Which table has the most rows of data (excluding headers)?",
+    "answer": "The Property Loss Assessment Coverage table, with 4 rows.",
+    "evidence_hint": "Counting data rows in each table."
+  },
+  {
+    "level": "L3",
+    "question": "Which table has the fewest rows of data (excluding headers)?",
+    "answer": "Fire Department Service Charge Coverage and Identity Services & Fraud Expense Coverage tie, each with 1 row.",
+    "evidence_hint": "Counting data rows in each table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for Layer 4 and the rate for a Dairy operation?",
+    "answer": "The difference is $0.02.",
+    "evidence_hint": "Calculation: $0.45 - $0.43 = $0.02."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for Layer 1 and the rate for an \"Other\" operation?",
+    "answer": "The difference is $0.125.",
+    "evidence_hint": "Calculation: $0.32 - $0.195 = $0.125."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has Layer 2 Property Loss Assessment Coverage and a Dairy operation, what is the sum of their respective rates?",
+    "answer": "The sum is $0.77.",
+    "evidence_hint": "Calculation: $0.34 + $0.43 = $0.77."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has Layer 3 Property Loss Assessment Coverage and an \"Other\" operation, what is the sum of their respective rates?",
+    "answer": "The sum is $0.575.",
+    "evidence_hint": "Calculation: $0.38 + $0.195 = $0.575."
+  }
+]

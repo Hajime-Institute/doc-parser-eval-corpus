@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the capacity for Model S / Model X in California?",
+    "answer": "The capacity for Model S / Model X in California is 100,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', California row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the status of the Roadster?",
+    "answer": "The status of the Roadster is 'In development'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', TBD row."
+  },
+  {
+    "level": "L1",
+    "question": "Which region produces the Tesla Semi?",
+    "answer": "The Nevada region produces the Tesla Semi.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Nevada row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the capacity for Model 3 / Model Y in Shanghai?",
+    "answer": "The capacity for Model 3 / Model Y in Shanghai is >950,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Shanghai row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the status of the Cybercab?",
+    "answer": "The status of the Cybercab is 'In development'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas row for Cybercab."
+  },
+  {
+    "level": "L1",
+    "question": "What is the capacity for the Cybertruck in Texas?",
+    "answer": "The capacity for the Cybertruck in Texas is >125,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas row for Cybertruck."
+  },
+  {
+    "level": "L1",
+    "question": "What does TTM stand for in the market share chart?",
+    "answer": "TTM stands for Trailing twelve months.",
+    "evidence_hint": "Footnote below the market share chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data for the market share chart?",
+    "answer": "The source is Tesla estimates based on latest available data from ACEA; Autonews.com; CAAM.",
+    "evidence_hint": "Footnote below the market share chart."
+  },
+  {
+    "level": "L1",
+    "question": "In which quarter did Semi Factory construction complete its roof and wall enclosure?",
+    "answer": "The roof and wall enclosure was completed in Q4.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L1",
+    "question": "When are the first truck builds for the Semi scheduled to start?",
+    "answer": "First truck builds are scheduled to start by end of 2025.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L1",
+    "question": "When is volume production planned for the Cybercab?",
+    "answer": "Volume production for the Cybercab is planned for 2026.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L1",
+    "question": "Where was a fleet of Cybertrucks equipped with Starlink deployed?",
+    "answer": "The fleet was deployed in the Los Angeles area.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L1",
+    "question": "Which vehicle became the best-selling vehicle for the full year in China?",
+    "answer": "Model Y became the best-selling vehicle for the full year in China.",
+    "evidence_hint": "Text section 'APAC: Shanghai'."
+  },
+  {
+    "level": "L1",
+    "question": "In which new country did Tesla launch vehicle sales according to the APAC section?",
+    "answer": "Tesla launched vehicle sales in the Philippines.",
+    "evidence_hint": "Text section 'APAC: Shanghai'."
+  },
+  {
+    "level": "L1",
+    "question": "In which country was Tesla the most sold brand for the fourth year in a row?",
+    "answer": "Tesla was the most sold brand in Norway for the fourth year in a row.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the capacity for Model Y in Berlin?",
+    "answer": "The capacity for Model Y in Berlin is >375,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Berlin row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the status of the Tesla Semi?",
+    "answer": "The status of the Tesla Semi is 'Pilot production'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Nevada row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the capacity for Model Y in Texas?",
+    "answer": "The capacity for Model Y in Texas is >250,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas row for Model Y."
+  },
+  {
+    "level": "L1",
+    "question": "What color line represents US/Canada in the market share chart?",
+    "answer": "The blue line represents US/Canada.",
+    "evidence_hint": "Legend of the 'Market share of Tesla vehicles by region' chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum percentage shown on the y-axis of the market share chart?",
+    "answer": "The maximum percentage shown on the y-axis is 4%.",
+    "evidence_hint": "Y-axis of the 'Market share of Tesla vehicles by region' chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which models are currently in production in California, and what are their capacities?",
+    "answer": "Model S / Model X are in production with a capacity of 100,000, and Model 3 / Model Y are in production with a capacity of >550,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', California rows."
+  },
+  {
+    "level": "L2",
+    "question": "What are the statuses of the vehicles listed for the Texas region?",
+    "answer": "Model Y and Cybertruck are in 'Production', while Cybercab is 'In development'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which regions are listed as producing the Model Y?",
+    "answer": "Model Y is produced in California, Shanghai, Berlin, and Texas.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Model column."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the status of the Cybercab and the Tesla Semi.",
+    "answer": "The Cybercab is 'In development', while the Tesla Semi is in 'Pilot production'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status column."
+  },
+  {
+    "level": "L2",
+    "question": "Which models have a capacity greater than 500,000?",
+    "answer": "Model 3 / Model Y in California (>550,000) and Model 3 / Model Y in Shanghai (>950,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three regions tracked in the 'Market share of Tesla vehicles by region' chart?",
+    "answer": "The three regions are US/Canada, Europe, and China.",
+    "evidence_hint": "Legend of the market share chart."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the chart, which region had the highest market share in Q4 2024?",
+    "answer": "US/Canada had the highest market share in Q4 2024.",
+    "evidence_hint": "Market share chart, end of the blue line."
+  },
+  {
+    "level": "L2",
+    "question": "Which region's market share line starts the lowest in Q1 2019?",
+    "answer": "China's market share line starts the lowest in Q1 2019.",
+    "evidence_hint": "Market share chart, beginning of the green line."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two vehicles listed as 'In development' and what are their regions?",
+    "answer": "The Cybercab is in Texas, and the Roadster is in TBD.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status column."
+  },
+  {
+    "level": "L2",
+    "question": "What features of the Cybertruck are mentioned as unique functionality?",
+    "answer": "Unique features include Powershare, stainless steel exterior, enhanced durability and bioweapon defense mode.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L2",
+    "question": "In which European countries was the Model Y the best-selling vehicle of any type in 2024?",
+    "answer": "It was the best-selling vehicle in Denmark, Norway, Sweden, Switzerland and the Netherlands.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L2",
+    "question": "What were the best- and second-best selling cars of any type in Norway in 2024?",
+    "answer": "Model Y was the best-selling, and Model 3 was the second-best selling car.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two models are produced in Shanghai and what is their combined capacity?",
+    "answer": "Model 3 and Model Y are produced in Shanghai with a combined capacity of >950,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Shanghai row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in status between the Cybertruck and the Cybercab in Texas?",
+    "answer": "The Cybertruck is in 'Production', while the Cybercab is 'In development'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has the highest listed numerical capacity for a single row in the table?",
+    "answer": "Shanghai has the highest listed numerical capacity at >950,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the capacity of the only model produced in Berlin?",
+    "answer": "The capacity for Model Y in Berlin is >375,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Berlin row."
+  },
+  {
+    "level": "L2",
+    "question": "Which vehicle is expected to be eligible for the IRA consumer tax credit?",
+    "answer": "The Cybertruck is expected to be eligible for the IRA consumer tax credit.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L2",
+    "question": "In which country did Tesla become the fastest growing brand?",
+    "answer": "Tesla became the fastest growing brand in South Korea.",
+    "evidence_hint": "Text section 'APAC: Shanghai'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the expected rank of Model Y among best-selling vehicles in Europe in 2024?",
+    "answer": "Model Y is expected to be the second best-selling vehicle of any type in Europe.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between installed capacity and current production rate according to the footnote?",
+    "answer": "Installed capacity ≠ current production rate.",
+    "evidence_hint": "Footnote below the capacity table."
+  },
+  {
+    "level": "L2",
+    "question": "What factors do production rates depend on?",
+    "answer": "Production rates depend on equipment uptime, component supply, downtime related to factory upgrades, regulatory considerations and other factors.",
+    "evidence_hint": "Footnote below the capacity table."
+  },
+  {
+    "level": "L2",
+    "question": "When will the production ramp and deliveries for the New Model Y begin?",
+    "answer": "Production ramp and deliveries will begin later in Q1.",
+    "evidence_hint": "Introductory text section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the timeline for the Semi truck builds and ramp?",
+    "answer": "First truck builds start by end of 2025, with the ramp beginning in early 2026.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L2",
+    "question": "Where are the Cybercab lines being prepared?",
+    "answer": "Preparation is underway for Cybercab lines at Gigafactory Texas.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L2",
+    "question": "Which region's market share crossed the 2% mark first according to the chart?",
+    "answer": "US/Canada crossed the 2% mark first.",
+    "evidence_hint": "Market share chart, blue line."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which two regions have nearly identical market share at the end of Q4 2024?",
+    "answer": "Europe and China have nearly identical market share at the end of Q4 2024.",
+    "evidence_hint": "Market share chart, red and green lines converging."
+  },
+  {
+    "level": "L2",
+    "question": "What models are produced in Texas that are currently in 'Production' status?",
+    "answer": "Model Y and Cybertruck are in 'Production' in Texas.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which region produces the Model S / Model X?",
+    "answer": "California produces the Model S / Model X.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', California row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the capacity of the Tesla Semi in Nevada?",
+    "answer": "The capacity is listed as '-' (not specified).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Nevada row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the vehicle whose region is listed as TBD?",
+    "answer": "The status of the Roadster in the TBD region is 'In development'.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', TBD row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total numerical installed capacity explicitly listed for California.",
+    "answer": "The total numerical installed capacity for California is >650,000, combining 100,000 for Model S / Model X and >550,000 for Model 3 / Model Y.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', California rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total numerical installed capacity explicitly listed for Texas.",
+    "answer": "The total numerical installed capacity for Texas is >375,000, combining >250,000 for Model Y and >125,000 for Cybertruck.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total numerical installed capacity explicitly listed across all regions in the table?",
+    "answer": "The total explicitly listed numerical capacity is >2,350,000 across all regions.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', sum of all Capacity column numbers."
+  },
+  {
+    "level": "L3",
+    "question": "How many models are listed as being in 'Production' across all regions?",
+    "answer": "There are 6 rows listed as 'Production' across all regions.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status column."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the most models listed in the capacity table?",
+    "answer": "Texas has the most models listed, with 3 models: Model Y, Cybertruck, and Cybercab.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Region column."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by their highest single-row numerical capacity, from highest to lowest.",
+    "answer": "Shanghai (>950,000), California (>550,000), Berlin (>375,000), Texas (>250,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, approximately how much did the US/Canada market share increase from Q1 2019 to its peak?",
+    "answer": "It increased from roughly 1% to nearly 4%, an increase of about 3 percentage points.",
+    "evidence_hint": "Market share chart, blue line."
+  },
+  {
+    "level": "L3",
+    "question": "In the market share chart, did Europe or China experience a faster growth rate between Q1 2021 and Q4 2024?",
+    "answer": "China experienced a faster growth rate, starting lower than Europe in Q1 2021 but catching up to Europe by Q4 2024.",
+    "evidence_hint": "Market share chart, comparing slopes of red and green lines."
+  },
+  {
+    "level": "L3",
+    "question": "How many total unique vehicles are explicitly named in the 'Current Installed Annual Vehicle Capacity' table?",
+    "answer": "There are 7 unique vehicles named: Model S, Model X, Model 3, Model Y, Cybertruck, Cybercab, and Tesla Semi (excluding Roadster which is TBD).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Model column."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the models listed in Texas are currently in production?",
+    "answer": "Two out of three models (Model Y and Cybertruck) are in production, which is roughly 66.7%.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Texas rows."
+  },
+  {
+    "level": "L3",
+    "question": "If the Shanghai capacity is >950,000 and the California capacity for the same models is >550,000, how much larger is Shanghai's capacity for Model 3 / Model Y?",
+    "answer": "Shanghai's capacity for Model 3 / Model Y is at least 400,000 units larger than California's capacity for the same models.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', comparing Shanghai and California rows."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the sales ranking of Model Y and Model 3 in Norway in 2024.",
+    "answer": "Model Y was the best-selling car of any type, while Model 3 was the second-best selling car.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined capacity of all vehicles currently 'In development' or in 'Pilot production'?",
+    "answer": "The capacity for all these vehicles is listed as '-', meaning no numerical capacity is provided.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status and Capacity columns."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more models in 'In development' or 'Pilot production' status?",
+    "answer": "There are more models 'In development' (2 models) compared to 'Pilot production' (1 model).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the Cybercab currently being produced in high volumes?",
+    "answer": "No, volume production is planned for 2026, and it is currently 'In development'.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas' and Capacity table."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show any region's market share exceeding 4% at any point?",
+    "answer": "No, the highest line (US/Canada) peaks just below the 4% mark.",
+    "evidence_hint": "Market share chart, y-axis and blue line peak."
+  },
+  {
+    "level": "L3",
+    "question": "Which region's market share line is the most volatile between Q1 2023 and Q4 2024?",
+    "answer": "US/Canada is the most volatile, showing a distinct peak and slight decline, while Europe and China are relatively smoother.",
+    "evidence_hint": "Market share chart, comparing line shapes."
+  },
+  {
+    "level": "L3",
+    "question": "How many European countries are explicitly mentioned where Model Y was the best-selling vehicle of any type in 2024?",
+    "answer": "Five countries are mentioned: Denmark, Norway, Sweden, Switzerland, and the Netherlands.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of models in 'Production' to models 'In development' in the capacity table?",
+    "answer": "There are 6 models in 'Production' and 2 'In development', resulting in a 3:1 ratio.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status column."
+  },
+  {
+    "level": "L3",
+    "question": "Which factory is preparing for Cybercab lines, and what other models are produced there?",
+    "answer": "Gigafactory Texas is preparing for Cybercab lines; it also produces Model Y and Cybertruck.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas' and Capacity table."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which year did the US/Canada market share cross the 3% threshold?",
+    "answer": "The US/Canada market share crossed 3% around Q4 2022 to Q1 2023.",
+    "evidence_hint": "Market share chart, blue line crossing 3%."
+  },
+  {
+    "level": "L3",
+    "question": "How does the total capacity of Model Y in Berlin and Texas compare to the capacity of Model 3/Y in California?",
+    "answer": "The combined capacity of Model Y in Berlin and Texas (>625,000) is greater than the capacity of Model 3/Y in California (>550,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only model listed in the table that does not have a specific region assigned?",
+    "answer": "The Roadster is the only model without a specific region, listed as TBD.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Region column."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest numerical capacity listed for a production vehicle?",
+    "answer": "California has the lowest numerical capacity for a production vehicle, with 100,000 for Model S / Model X.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what sequence of events is planned for the Semi Factory?",
+    "answer": "Roof/wall enclosure was completed in Q4, first truck builds will start by end of 2025, and the ramp begins in early 2026.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct statuses are present in the capacity table?",
+    "answer": "There are three distinct statuses: Production, In development, and Pilot production.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Status column."
+  },
+  {
+    "level": "L3",
+    "question": "Which region's market share was consistently the lowest from Q1 2019 to Q1 2021?",
+    "answer": "China's market share was consistently the lowest during that period.",
+    "evidence_hint": "Market share chart, green line."
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, do the market shares of Europe and China ever intersect?",
+    "answer": "Yes, they intersect multiple times, notably around Q1 2021 and converging again in Q4 2024.",
+    "evidence_hint": "Market share chart, red and green lines."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in capacity between the highest and lowest numerical values in the table?",
+    "answer": "The difference is >850,000, calculated by subtracting the lowest capacity (100,000) from the highest (>950,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "How many models share the exact same capacity value in the table?",
+    "answer": "None, all numerical capacity values listed in the table are unique.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, how does the timeline for the Semi Factory's first truck builds compare to the Cybercab's volume production?",
+    "answer": "Both are planned for the 2025-2026 timeframe, with Semi first builds by end of 2025 and ramp in early 2026, while Cybercab volume production is planned for 2026.",
+    "evidence_hint": "Text section 'US: California, Nevada and Texas'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total capacity of all models produced in the US regions listed in the table?",
+    "answer": "The total capacity for US regions is >1,025,000, calculated from California (>650,000) and Texas (>375,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', California and Texas rows."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text indicate that Model Y was the best-selling vehicle in Europe overall in 2024?",
+    "answer": "No, it is expected to be the second best-selling vehicle of any type in Europe overall, though it was best-selling in specific countries.",
+    "evidence_hint": "Text section 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined capacity of all factories producing the Model 3 / Model Y combination?",
+    "answer": "The combined capacity is >1,500,000, from California (>550,000) and Shanghai (>950,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Model 3 / Model Y rows."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the starting market share of US/Canada in Q1 2019 to its ending market share in Q4 2024.",
+    "answer": "It started around 1% and ended slightly below 4%, nearly quadrupling over the period.",
+    "evidence_hint": "Market share chart, blue line."
+  },
+  {
+    "level": "L3",
+    "question": "Which region experienced the largest absolute percentage point increase in market share from Q1 2019 to Q4 2024?",
+    "answer": "US/Canada experienced the largest increase, growing from ~1% to ~3.8%, an increase of ~2.8 percentage points.",
+    "evidence_hint": "Market share chart, comparing start and end points of all lines."
+  },
+  {
+    "level": "L3",
+    "question": "Which region saw its market share roughly quadruple from Q1 2019 to its peak?",
+    "answer": "US/Canada saw its market share roughly quadruple, going from ~1% to nearly 4%.",
+    "evidence_hint": "Market share chart, blue line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of models produced in California to models produced in Shanghai according to the table?",
+    "answer": "California produces 4 models (Model S, X, 3, Y) while Shanghai produces 2 models (Model 3, Y), resulting in a 2:1 ratio.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', California and Shanghai rows."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, what percentage of the total explicitly listed numerical capacity is located in Shanghai?",
+    "answer": "Shanghai's capacity of >950,000 represents approximately 40.4% of the total explicitly listed numerical capacity of >2,350,000.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "Which two regions produce only one model according to the table?",
+    "answer": "Berlin produces only the Model Y, and Nevada produces only the Tesla Semi.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Region and Model columns."
+  },
+  {
+    "level": "L3",
+    "question": "If the 'Other factors' mentioned in the footnote cause a 10% downtime, what would be the maximum effective production rate for the Berlin factory?",
+    "answer": "Assuming a direct correlation, a 10% downtime on Berlin's >375,000 capacity would result in a maximum effective production rate of >337,500.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Berlin row and footnote."
+  },
+  {
+    "level": "L3",
+    "question": "How does the combined capacity of all factories outside the US compare to the combined capacity of all factories inside the US?",
+    "answer": "The combined capacity outside the US (>1,325,000) is greater than the combined capacity inside the US (>1,025,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', summing US vs non-US regions."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which year did the combined market share of all three regions reach its highest point?",
+    "answer": "The combined market share reached its highest point around Q4 2023 to Q1 2024, where all three lines are near their peaks.",
+    "evidence_hint": "Market share chart, aggregating all three lines."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the Model Y's performance in China and Norway in 2024?",
+    "answer": "It was the best-selling vehicle for the full year in China, and the best-selling car of any type in Norway.",
+    "evidence_hint": "Text sections 'APAC: Shanghai' and 'Europe: Berlin-Brandenburg'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which quarter did China's market share first surpass 1%?",
+    "answer": "China's market share crossed 1% around Q4 2021 to Q1 2022.",
+    "evidence_hint": "Market share chart, green line crossing 1%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, how does Europe's market share trend compare to China's from Q1 2023 to Q4 2024?",
+    "answer": "Both regions show a similar, relatively flat trend hovering between 2% and 3%, ending at nearly the same point in Q4 2024.",
+    "evidence_hint": "Market share chart, comparing red and green lines."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, did Europe's market share ever exceed 3%?",
+    "answer": "No, Europe's market share peaked around 2.5% and never exceeded 3%.",
+    "evidence_hint": "Market share chart, red line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total capacity of all models that are NOT Model 3 or Model Y?",
+    "answer": "The total capacity for other models is >225,000, combining Model S / Model X (100,000) and Cybertruck (>125,000).",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "How many models have a capacity listed as '-' in the table?",
+    "answer": "Three models have a capacity listed as '-': Cybercab, Tesla Semi, and Roadster.",
+    "evidence_hint": "Table 'Current Installed Annual Vehicle Capacity', Capacity column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnote, does reaching installed capacity guarantee the current production rate?",
+    "answer": "No, installed capacity ≠ current production rate, and there may be limitations discovered as production rates approach capacity.",
+    "evidence_hint": "Footnote below the capacity table."
+  }
+]

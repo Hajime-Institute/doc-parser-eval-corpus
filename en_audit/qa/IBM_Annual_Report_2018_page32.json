@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What was the Total backlog at December 31, 2018?",
+    "answer": "$116.1 billion.",
+    "evidence_hint": "Table 'Services Backlog and Signings', row 'Total backlog', column '2018'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total backlog at December 31, 2017?",
+    "answer": "$121.0 billion.",
+    "evidence_hint": "Table 'Services Backlog and Signings', row 'Total backlog', column '2017'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the Total backlog table?",
+    "answer": "($ in billions).",
+    "evidence_hint": "Top left of the first table."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total signings for the year ended December 31, 2018?",
+    "answer": "$44,700 million.",
+    "evidence_hint": "Table 'Services Backlog and Signings' (second table), row 'Total signings', column '2018'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total signings for the year ended December 31, 2017?",
+    "answer": "$42,869 million.",
+    "evidence_hint": "Table 'Services Backlog and Signings' (second table), row 'Total signings', column '2017'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the Total signings table?",
+    "answer": "($ in millions).",
+    "evidence_hint": "Top left of the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Systems external revenue in 2018?",
+    "answer": "$8,034 million.",
+    "evidence_hint": "Table 'Systems', row 'Systems external revenue', column '2018'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Systems external revenue in 2017?",
+    "answer": "$8,194 million.",
+    "evidence_hint": "Table 'Systems', row 'Systems external revenue', column '2017'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Systems Hardware revenue in 2018?",
+    "answer": "$6,363 million.",
+    "evidence_hint": "Table 'Systems', row 'Systems Hardware', column '2018'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Systems Hardware revenue in 2017?",
+    "answer": "$6,494 million.",
+    "evidence_hint": "Table 'Systems', row 'Systems Hardware', column '2017'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating Systems Software revenue in 2018?",
+    "answer": "1,671 million.",
+    "evidence_hint": "Table 'Systems', row 'Operating Systems Software', column '2018'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating Systems Software revenue in 2017?",
+    "answer": "1,701 million.",
+    "evidence_hint": "Table 'Systems', row 'Operating Systems Software', column '2017'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change for Total backlog?",
+    "answer": "(4.1)%.",
+    "evidence_hint": "Table 'Services Backlog and Signings', row 'Total backlog', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change Adjusted for Currency for Total backlog?",
+    "answer": "(0.6)%.",
+    "evidence_hint": "Table 'Services Backlog and Signings', row 'Total backlog', column 'Yr.-to-Yr. Percent Change Adjusted for Currency'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change for Total signings?",
+    "answer": "4.3%.",
+    "evidence_hint": "Table 'Services Backlog and Signings' (second table), row 'Total signings', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change Adjusted for Currency for Total signings?",
+    "answer": "4.9%.",
+    "evidence_hint": "Table 'Services Backlog and Signings' (second table), row 'Total signings', column 'Yr.-to-Yr. Percent Change Adjusted for Currency'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change for IBM Z?",
+    "answer": "(5.4).",
+    "evidence_hint": "Table 'Systems', row 'IBM Z', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change Adjusted for Currency for Power Systems?",
+    "answer": "8.7.",
+    "evidence_hint": "Table 'Systems', row 'Power Systems', column 'Yr.-to-Yr. Percent Change Adjusted for Currency'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Yr.-to-Yr. Percent Change for Storage Systems?",
+    "answer": "(5.5).",
+    "evidence_hint": "Table 'Systems', row 'Storage Systems', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the top right of the document?",
+    "answer": "31.",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Which category of Systems had a positive Yr.-to-Yr. Percent Change?",
+    "answer": "Power Systems.",
+    "evidence_hint": "Table 'Systems', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the reported Yr.-to-Yr. Percent Change between Total backlog and Total signings?",
+    "answer": "Total backlog is (4.1)%, while Total signings is 4.3%.",
+    "evidence_hint": "Compare 'Yr.-to-Yr. Percent Change' for 'Total backlog' and 'Total signings'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two Systems Hardware categories experienced a negative Yr.-to-Yr. Percent Change?",
+    "answer": "IBM Z and Storage Systems.",
+    "evidence_hint": "Table 'Systems', rows under 'Systems Hardware', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the components of Systems Hardware listed in the Systems table?",
+    "answer": "IBM Z, Power Systems, and Storage Systems.",
+    "evidence_hint": "Table 'Systems', indented rows under 'Systems Hardware'."
+  },
+  {
+    "level": "L2",
+    "question": "Does the Total backlog include as-a-Service arrangements that allow for termination under contractual commitment terms?",
+    "answer": "No, it does not include them.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "What services are included in the Total services backlog according to the text?",
+    "answer": "Infrastructure Services, Consulting, Global Process Services, Application Management and Technical Support Services (TSS).",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "Which service is generally not included in signings because its maintenance contracts tend to be more steady state?",
+    "answer": "Technical Support Services (TSS).",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "What factors affect backlog estimates according to the text?",
+    "answer": "Terminations, changes in the scope of contracts, periodic revalidations, adjustments for revenue not materialized and adjustments for currency.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "What factors are involved in management's calculation of signings?",
+    "answer": "Estimates and judgments to gauge the extent of a client's commitment, including the type and duration of the agreement, and the presence of termination charges or wind-down costs.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "How are contract extensions and increases in scope treated in terms of signings?",
+    "answer": "They are treated as signings only to the extent of the incremental new value.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "How are contract portfolios purchased in an acquisition treated?",
+    "answer": "As positive backlog adjustments provided those contracts meet the company's requirements for initial signings.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "What drove the 2.0 percent decrease in Systems revenue year to year?",
+    "answer": "Strong IBM Z performance in the prior year and continuing price pressures impacting Storage Systems.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What partially offset the decline in Systems revenue?",
+    "answer": "Strong growth in Power Systems.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Yr.-to-Yr. Percent Change Adjusted for Currency for Systems external revenue?",
+    "answer": "(2.3)%.",
+    "evidence_hint": "Table 'Systems', row 'Systems external revenue', column 'Yr.-to-Yr. Percent Change Adjusted for Currency'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Yr.-to-Yr. Percent Change Adjusted for Currency for Systems Hardware?",
+    "answer": "(2.3)%.",
+    "evidence_hint": "Table 'Systems', row 'Systems Hardware', column 'Yr.-to-Yr. Percent Change Adjusted for Currency'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Yr.-to-Yr. Percent Change Adjusted for Currency for Operating Systems Software?",
+    "answer": "(2.4).",
+    "evidence_hint": "Table 'Systems', row 'Operating Systems Software', column 'Yr.-to-Yr. Percent Change Adjusted for Currency'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the company name listed at the top of the page?",
+    "answer": "International Business Machines Corporation and Subsidiary Companies.",
+    "evidence_hint": "Top of the page under 'Management Discussion'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the section title for the first table?",
+    "answer": "Services Backlog and Signings.",
+    "evidence_hint": "Title above the first table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the section title for the third table?",
+    "answer": "Systems.",
+    "evidence_hint": "Title above the third table."
+  },
+  {
+    "level": "L2",
+    "question": "In the Systems table, what is the Yr.-to-Yr. Percent Change for Operating Systems Software?",
+    "answer": "(1.7).",
+    "evidence_hint": "Table 'Systems', row 'Operating Systems Software', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reported decrease percentage for the estimated total services backlog at December 31, 2018 in the text?",
+    "answer": "4.1 percent.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the currency-adjusted decrease percentage for the estimated total services backlog at December 31, 2018 in the text?",
+    "answer": "1 percent.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reported decrease percentage for Systems revenue of $8,034 million year to year in the text?",
+    "answer": "2.0 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the currency-adjusted decrease percentage for Systems revenue of $8,034 million year to year in the text?",
+    "answer": "2 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reported decline percentage for Systems Hardware revenue of $6,363 million in the text?",
+    "answer": "2.0 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the currency-adjusted decline percentage for Systems Hardware revenue of $6,363 million in the text?",
+    "answer": "2 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the reported decrease percentage for Operating Systems Software revenue of $1,671 million in the text?",
+    "answer": "1.7 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the currency-adjusted decrease percentage for Operating Systems Software revenue of $1,671 million in the text?",
+    "answer": "2 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any third-party standards governing the calculation of signings?",
+    "answer": "No, there are no third-party standards or requirements governing the calculation of signings.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L2",
+    "question": "When is a new signing recognized in the context of an acquisition or divestiture?",
+    "answer": "If a new services agreement is signed incidental or coincidental to an acquisition or divestiture.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in Total backlog between 2017 and 2018 in billions.",
+    "answer": "$4.9 billion.",
+    "evidence_hint": "$121.0 - $116.1 = $4.9 billion."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in Total signings between 2017 and 2018 in millions.",
+    "answer": "$1,831 million.",
+    "evidence_hint": "$44,700 - $42,869 = $1,831 million."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in Systems external revenue between 2017 and 2018 in millions.",
+    "answer": "$160 million.",
+    "evidence_hint": "$8,194 - $8,034 = $160 million."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in Systems Hardware revenue between 2017 and 2018 in millions.",
+    "answer": "$131 million.",
+    "evidence_hint": "$6,494 - $6,363 = $131 million."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in Operating Systems Software revenue between 2017 and 2018 in millions.",
+    "answer": "$30 million.",
+    "evidence_hint": "$1,701 - $1,671 = $30 million."
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of Systems Hardware revenue and Operating Systems Software revenue equal the Systems external revenue in 2018?",
+    "answer": "Yes, it equals $8,034 million.",
+    "evidence_hint": "$6,363 + 1,671 = $8,034."
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of Systems Hardware revenue and Operating Systems Software revenue equal the Systems external revenue in 2017?",
+    "answer": "No, it equals $8,195 million, which is $1 million off from $8,194 million.",
+    "evidence_hint": "$6,494 + 1,701 = $8,195."
+  },
+  {
+    "level": "L3",
+    "question": "Which category in the Systems table had the most negative Yr.-to-Yr. Percent Change?",
+    "answer": "Storage Systems at (5.5).",
+    "evidence_hint": "Compare values in 'Yr.-to-Yr. Percent Change' column."
+  },
+  {
+    "level": "L3",
+    "question": "Which category in the Systems table had the most negative Yr.-to-Yr. Percent Change Adjusted for Currency?",
+    "answer": "Storage Systems at (5.9).",
+    "evidence_hint": "Compare values in 'Yr.-to-Yr. Percent Change Adjusted for Currency' column."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Yr.-to-Yr. Percent Change of IBM Z and Storage Systems. Which one had a larger decline?",
+    "answer": "Storage Systems had a larger decline at (5.5) compared to IBM Z at (5.4).",
+    "evidence_hint": "Compare (5.4) and (5.5)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Yr.-to-Yr. Percent Change Adjusted for Currency of IBM Z and Storage Systems. Which one had a larger decline?",
+    "answer": "Storage Systems had a larger decline at (5.9) compared to IBM Z at (5.6).",
+    "evidence_hint": "Compare (5.6) and (5.9)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Systems Hardware revenue to Operating Systems Software revenue in 2018?",
+    "answer": "Approximately 3.8 to 1.",
+    "evidence_hint": "$6,363 / 1,671 = 3.807."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Systems Hardware revenue to Operating Systems Software revenue in 2017?",
+    "answer": "Approximately 3.8 to 1.",
+    "evidence_hint": "$6,494 / 1,701 = 3.817."
+  },
+  {
+    "level": "L3",
+    "question": "Did Total backlog increase or decrease from 2017 to 2018, and by what percentage?",
+    "answer": "It decreased by (4.1)%.",
+    "evidence_hint": "Table 'Services Backlog and Signings', row 'Total backlog'."
+  },
+  {
+    "level": "L3",
+    "question": "Did Total signings increase or decrease from 2017 to 2018, and by what percentage?",
+    "answer": "It increased by 4.3%.",
+    "evidence_hint": "Table 'Services Backlog and Signings' (second table), row 'Total signings'."
+  },
+  {
+    "level": "L3",
+    "question": "Which metric performed better year-over-year in terms of percentage change: Total backlog or Total signings?",
+    "answer": "Total signings performed better, with a positive 4.3% change compared to a negative (4.1)% change for Total backlog.",
+    "evidence_hint": "Compare 4.3% and (4.1)%."
+  },
+  {
+    "level": "L3",
+    "question": "In the Systems table, which sub-category of Systems Hardware is the only one to show positive growth?",
+    "answer": "Power Systems.",
+    "evidence_hint": "Table 'Systems', column 'Yr.-to-Yr. Percent Change'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percentage points between the reported Yr.-to-Yr. Percent Change and the Adjusted for Currency change for Total backlog?",
+    "answer": "The difference is 3.5 percentage points.",
+    "evidence_hint": "(4.1)% vs (0.6)%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percentage points between the reported Yr.-to-Yr. Percent Change and the Adjusted for Currency change for Total signings?",
+    "answer": "The difference is 0.6 percentage points.",
+    "evidence_hint": "4.3% vs 4.9%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary reason TSS is excluded from signings?",
+    "answer": "Because maintenance contracts tend to be more steady state, where revenues equal renewals.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "Under what condition is TSS included in signings?",
+    "answer": "Certain longer-term TSS contracts that have characteristics similar to outsourcing contracts are included.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text explain the definition of Total backlog?",
+    "answer": "It is intended to be a statement of overall work under contract which is either noncancellable, or which historically has very low likelihood of termination.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "Why does the company exclude certain as-a-Service arrangements from Total backlog?",
+    "answer": "Because they allow for termination under contractual commitment terms.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'Systems external revenue' row and the 'Systems Hardware' and 'Operating Systems Software' rows?",
+    "answer": "Systems external revenue is the sum of Systems Hardware and Operating Systems Software revenues.",
+    "evidence_hint": "Table 'Systems' structure and values."
+  },
+  {
+    "level": "L3",
+    "question": "Are the revenue figures for IBM Z, Power Systems, and Storage Systems provided in the Systems table?",
+    "answer": "No, only their year-to-year percent changes are provided; the revenue columns are blank.",
+    "evidence_hint": "Table 'Systems', rows for IBM Z, Power Systems, Storage Systems."
+  },
+  {
+    "level": "L3",
+    "question": "Which Systems Hardware platform was impacted by continuing price pressures?",
+    "answer": "Storage Systems.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L3",
+    "question": "Which Systems Hardware platform had strong performance in the prior year that drove the year-to-year decrease?",
+    "answer": "IBM Z.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Yr.-to-Yr. Percent Change Adjusted for Currency between Power Systems and IBM Z?",
+    "answer": "14.3 percentage points.",
+    "evidence_hint": "8.7 - (-5.6) = 14.3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Yr.-to-Yr. Percent Change Adjusted for Currency between Power Systems and Storage Systems?",
+    "answer": "14.6 percentage points.",
+    "evidence_hint": "8.7 - (-5.9) = 14.6."
+  },
+  {
+    "level": "L3",
+    "question": "If Total signings in 2018 was $44,700 million, what is this value in billions?",
+    "answer": "$44.7 billion.",
+    "evidence_hint": "Convert $44,700 million to billions."
+  },
+  {
+    "level": "L3",
+    "question": "If Total signings in 2017 was $42,869 million, what is this value in billions?",
+    "answer": "$42.869 billion.",
+    "evidence_hint": "Convert $42,869 million to billions."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Total backlog in 2018 to the Total signings in 2018. Which is larger and by how much (in billions)?",
+    "answer": "Total backlog is larger by $71.4 billion.",
+    "evidence_hint": "$116.1 billion - $44.7 billion = $71.4 billion."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Total backlog in 2017 to the Total signings in 2017. Which is larger and by how much (in billions)?",
+    "answer": "Total backlog is larger by $78.131 billion.",
+    "evidence_hint": "$121.0 billion - $42.869 billion = $78.131 billion."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 2018 Systems external revenue comes from Systems Hardware?",
+    "answer": "Approximately 79.2%.",
+    "evidence_hint": "$6,363 / $8,034 = 79.2%."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 2018 Systems external revenue comes from Operating Systems Software?",
+    "answer": "Approximately 20.8%.",
+    "evidence_hint": "1,671 / $8,034 = 20.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 2017 Systems external revenue comes from Systems Hardware?",
+    "answer": "Approximately 79.2%.",
+    "evidence_hint": "$6,494 / $8,194 = 79.2%."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 2017 Systems external revenue comes from Operating Systems Software?",
+    "answer": "Approximately 20.8%.",
+    "evidence_hint": "1,701 / $8,194 = 20.8%."
+  },
+  {
+    "level": "L3",
+    "question": "Did the proportion of Systems Hardware to total Systems external revenue change significantly from 2017 to 2018?",
+    "answer": "No, it remained approximately 79.2% in both years.",
+    "evidence_hint": "Compare 79.2% in 2017 and 2018."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what was the currency-adjusted percentage decrease for Systems Hardware revenue?",
+    "answer": "2 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text's stated currency-adjusted percentage decrease for Systems Hardware match the table's 'Yr.-to-Yr. Percent Change Adjusted for Currency' for Systems Hardware?",
+    "answer": "No, the text states a 2 percent decrease, while the table shows (2.3)%.",
+    "evidence_hint": "Compare text '2 percent' with table '(2.3)%'."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what was the currency-adjusted percentage decrease for Operating Systems Software revenue?",
+    "answer": "2 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text's stated currency-adjusted percentage decrease for Operating Systems Software match the table's 'Yr.-to-Yr. Percent Change Adjusted for Currency'?",
+    "answer": "No, the text states a 2 percent decrease, while the table shows (2.4)%.",
+    "evidence_hint": "Compare text '2 percent' with table '(2.4)'."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what was the currency-adjusted percentage decrease for Systems external revenue?",
+    "answer": "2 percent.",
+    "evidence_hint": "Text under Systems table."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text's stated currency-adjusted percentage decrease for Systems external revenue match the table's 'Yr.-to-Yr. Percent Change Adjusted for Currency'?",
+    "answer": "No, the text states a 2 percent decrease, while the table shows (2.3)%.",
+    "evidence_hint": "Compare text '2 percent' with table '(2.3)%'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the reported Yr.-to-Yr. Percent Change for Operating Systems Software in the table and the text?",
+    "answer": "The table shows (1.7), and the text states a 1.7 percent decrease, so they match in magnitude.",
+    "evidence_hint": "Compare table '(1.7)' with text '1.7 percent'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, which service categories are included in both Total services backlog and Signings?",
+    "answer": "Infrastructure Services, Consulting, Global Process Services (GPS), and Application Management.",
+    "evidence_hint": "Compare lists in text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "Is Technical Support Services (TSS) included in both Total services backlog and Signings?",
+    "answer": "It is included in Total services backlog, but generally not included in signings unless they are certain longer-term contracts.",
+    "evidence_hint": "Text under Total backlog table."
+  },
+  {
+    "level": "L3",
+    "question": "How does the currency adjustment affect the year-to-year percent change of Total backlog compared to the reported change?",
+    "answer": "The currency-adjusted change is a smaller decrease ((0.6)%) than the reported change ((4.1)%), indicating currency negatively impacted the reported backlog.",
+    "evidence_hint": "Compare (4.1)% and (0.6)%."
+  },
+  {
+    "level": "L3",
+    "question": "How does the currency adjustment affect the year-to-year percent change of Total signings compared to the reported change?",
+    "answer": "The currency-adjusted change is a larger increase (4.9%) than the reported change (4.3%), indicating currency negatively impacted the reported signings growth.",
+    "evidence_hint": "Compare 4.3% and 4.9%."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the Systems Hardware platforms from highest to lowest based on their Yr.-to-Yr. Percent Change.",
+    "answer": "Power Systems (8.8), IBM Z ((5.4)), Storage Systems ((5.5)).",
+    "evidence_hint": "Compare 8.8, (5.4), and (5.5)."
+  }
+]

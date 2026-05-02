@@ -1,0 +1,5 @@
+Figure 5.8. Poorer countries can spend less on public services, exacerbating inequality
+
+<!-- image -->
+
+Interpretation. This figure illustrates the costofthe global'privilege' system forthe bottom 80% oftheincome distribution in2022. The blue bars representthe share ofGDP thateach group effectively transfers tothe top 20% richest countries through net income outflows(what can be seen as the costoffinancing the privilege of the globaltop 20%). Inmany cases, these outflowsare comparable tooreven exceed the publicinvestment these groups can make inhealthor education.For example, the 20%-40% group losesmore inprivilege outflowsthan it can allocate tohealth, a key driver ofinequality reduction. This underscores how the bottom 80% bear a significant burden insustaining globalfinancial hierarchies, oftenattheexpense ofinvestmentsin their own human capital and exacerbatinginequalities. Sources and series: Nievas and Sodano (2025).

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the SERFF Tracking # listed on the document?",
+    "answer": "The SERFF Tracking # is IASL-132741063.",
+    "evidence_hint": "Header section, 'SERFF Tracking #: IASL-132741063'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the Texas Objection?",
+    "answer": "The Texas Objection is dated 4/1/2020.",
+    "evidence_hint": "Header section, 'Texas Objection Dated 4/1/2020'"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the letter addressed to?",
+    "answer": "The letter is addressed to Kevin Lopez.",
+    "evidence_hint": "Salutation, 'Dear Kevin Lopez,'"
+  },
+  {
+    "level": "L1",
+    "question": "What insurance company is named at the top of the document?",
+    "answer": "Americo Financial Life and Annuity Insurance Company.",
+    "evidence_hint": "Header section, first line"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the product or plan standard mentioned in the header?",
+    "answer": "MS08I Individual Medicare Supplement - Standard Plans 2010.",
+    "evidence_hint": "Header section, second line"
+  },
+  {
+    "level": "L1",
+    "question": "What rate increase did the state say they will approve for plan A (aged)?",
+    "answer": "The state will approve up to a 10% rate increase for plan A (aged).",
+    "evidence_hint": "Objection 1 text, 'approve up to a 10% rate increase for plan A (aged)'"
+  },
+  {
+    "level": "L1",
+    "question": "What rate increase did the state say they will approve for plan A (disabled)?",
+    "answer": "The state will approve a 14% rate increase for plan A (disabled).",
+    "evidence_hint": "Objection 1 text, 'a 14% rate increase for plan A (disabled)'"
+  },
+  {
+    "level": "L1",
+    "question": "What rate increase did the state offer for plan F?",
+    "answer": "The state offered a 9.3% rate increase for plan F.",
+    "evidence_hint": "Objection 1 text, 'a 9.3% rate increase for plan F'"
+  },
+  {
+    "level": "L1",
+    "question": "What rate increase did the state offer for plan G?",
+    "answer": "The state offered a 10.1% rate increase for plan G.",
+    "evidence_hint": "Objection 1 text, 'a 10.1% rate increase for plan G'"
+  },
+  {
+    "level": "L1",
+    "question": "What rate increase did the state offer for plan N?",
+    "answer": "The state offered an 8.1% rate increase for plan N.",
+    "evidence_hint": "Objection 1 text, 'an 8.1% rate increase for plan N'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the requested amount is Plan F currently approved at?",
+    "answer": "Plan F is currently approved at 100.7% of requested.",
+    "evidence_hint": "Response text, 'Plan F is currently approved at 100.7% of requested'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the requested amount is Plan G currently approved at?",
+    "answer": "Plan G is currently approved at 98.7% of requested.",
+    "evidence_hint": "Response text, 'Plan G is currently approved at 98.7% of requested'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the requested amount is Plan N currently approved at?",
+    "answer": "Plan N is currently approved at 95.3% of requested.",
+    "evidence_hint": "Response text, 'Plan N is currently approved at 95.3% of requested'"
+  },
+  {
+    "level": "L1",
+    "question": "What exhibit is referenced for the updated calculation?",
+    "answer": "Exhibit 5 is referenced for the updated calculation.",
+    "evidence_hint": "Response text, 'Please see the updated Exhibit 5 for this calculation.'"
+  },
+  {
+    "level": "L1",
+    "question": "Who signed the letter?",
+    "answer": "Jared Strock FSA, MAAA signed the letter.",
+    "evidence_hint": "Sign-off section, 'Jared Strock FSA, MAAA'"
+  },
+  {
+    "level": "L1",
+    "question": "What is Jared Strock's title?",
+    "answer": "His title is Consulting Actuary.",
+    "evidence_hint": "Sign-off section, 'Consulting Actuary'"
+  },
+  {
+    "level": "L1",
+    "question": "What company does Jared Strock work for?",
+    "answer": "He works for CSG Consulting, LLC.",
+    "evidence_hint": "Sign-off section, 'CSG Consulting, LLC'"
+  },
+  {
+    "level": "L1",
+    "question": "What email address is provided for further questions?",
+    "answer": "The email address provided is jstrock@csgactuarial.com.",
+    "evidence_hint": "Footer text, 'contacted at jstrock@csgactuarial.com'"
+  },
+  {
+    "level": "L1",
+    "question": "What phone number and extension are provided for further questions?",
+    "answer": "The phone number is 855-861-8776 x1016.",
+    "evidence_hint": "Footer text, 'or at 855-861-8776 x1016.'"
+  },
+  {
+    "level": "L1",
+    "question": "What tab needs to be updated with Company Rate Information?",
+    "answer": "The Rate/Rule Schedule tab needs to be updated.",
+    "evidence_hint": "Objection 1 text, 'Company Rate Information on the Rate/Rule Schedule tab.'"
+  },
+  {
+    "level": "L2",
+    "question": "According to the table, what is the proposed rate for Plan F and how is it labeled?",
+    "answer": "The proposed rate for Plan F is 12.0%, and it is labeled '(as proposed)'.",
+    "evidence_hint": "Table, Plan F column"
+  },
+  {
+    "level": "L2",
+    "question": "According to the table, what are the rates for Plan A and how are they labeled?",
+    "answer": "The rates for Plan A are 10%/14%, and they are labeled '(as offered)'.",
+    "evidence_hint": "Table, Plan A column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate shown in the table for Plan G?",
+    "answer": "The rate shown in the table for Plan G is 11.3%.",
+    "evidence_hint": "Table, Plan G column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate shown in the table for Plan N?",
+    "answer": "The rate shown in the table for Plan N is 8.8%.",
+    "evidence_hint": "Table, Plan N column"
+  },
+  {
+    "level": "L2",
+    "question": "How does the Department calculate approvable amounts according to the company's understanding?",
+    "answer": "By taking a weighted average of the amounts already approved and trend for states which are pending.",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "How did the Company weight pending states instead of using trend?",
+    "answer": "Pending states were weighted using the average of the expected increases in pending states weighted by annualized premium.",
+    "evidence_hint": "Response text, third paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "Which plan justifies a little more than 12.0% by the company's calculation, but is being kept at 12.0%?",
+    "answer": "Plan F justifies a little more than 12.0%, but the Company would like to keep the proposed increase at 12.0%.",
+    "evidence_hint": "Response text, third paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What two specific documents or tabs does Objection 1 ask to be updated?",
+    "answer": "The Percent Rate Change Request and any applicable Company Rate Information on the Rate/Rule Schedule tab.",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L2",
+    "question": "Does the company agree to the state's offered increase for Plan A?",
+    "answer": "Yes, the response states the Company is willing to amend the Plan A increases as offered by the state.",
+    "evidence_hint": "Response text, first paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between Kevin Lopez and Jared Strock based on the letter?",
+    "answer": "Jared Strock is writing to Kevin Lopez to respond to a Texas Objection regarding a rate filing.",
+    "evidence_hint": "Salutation and Sign-off sections"
+  },
+  {
+    "level": "L2",
+    "question": "Which plan has different rate increases for 'aged' and 'disabled' categories in Objection 1?",
+    "answer": "Plan A has different rate increases for 'aged' and 'disabled'.",
+    "evidence_hint": "Objection 1 text, 'plan A (aged)' and 'plan A (disabled)'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the specific rate increases for the 'aged' and 'disabled' categories of Plan A in Objection 1?",
+    "answer": "The rate increase is 10% for aged and 14% for disabled.",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L2",
+    "question": "In the table, which plans have text in red font below their percentages?",
+    "answer": "Plan A and Plan F have text in red font below their percentages.",
+    "evidence_hint": "Table, Plan A and Plan F columns"
+  },
+  {
+    "level": "L2",
+    "question": "What text appears in red below the percentages for Plan A and Plan F in the table?",
+    "answer": "'(as offered)' appears for Plan A and '(as proposed)' appears for Plan F.",
+    "evidence_hint": "Table, Plan A and Plan F columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which plans in the table do not have any parenthetical labels below their percentages?",
+    "answer": "Plan G and Plan N do not have parenthetical labels.",
+    "evidence_hint": "Table, Plan G and Plan N columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the state's offered rate increase between Plan G and Plan N?",
+    "answer": "Plan G is offered at 10.1% and Plan N is offered at 8.1%.",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the state's offered rate increase between Plan F and Plan N?",
+    "answer": "Plan F is offered at 9.3% and Plan N is offered at 8.1%.",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L2",
+    "question": "Which plan is currently approved at the highest percentage of its requested amount?",
+    "answer": "Plan F is approved at the highest percentage, which is 100.7%.",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "Which plan is currently approved at the lowest percentage of its requested amount?",
+    "answer": "Plan N is approved at the lowest percentage, which is 95.3%.",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What are the credentials listed after Jared Strock's name?",
+    "answer": "The credentials listed are FSA, MAAA.",
+    "evidence_hint": "Sign-off section"
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the insurance company associated with SERFF Tracking #: IASL-132741063?",
+    "answer": "Americo Financial Life and Annuity Insurance Company.",
+    "evidence_hint": "Header section"
+  },
+  {
+    "level": "L2",
+    "question": "What is the tracking number for the MS08I Individual Medicare Supplement filing?",
+    "answer": "The tracking number is IASL-132741063.",
+    "evidence_hint": "Header section"
+  },
+  {
+    "level": "L2",
+    "question": "What date is associated with the Texas Objection for the Americo Financial Life filing?",
+    "answer": "The Texas Objection is dated 4/1/2020.",
+    "evidence_hint": "Header section"
+  },
+  {
+    "level": "L2",
+    "question": "What materials are included with the response to Kevin Lopez?",
+    "answer": "Updated actuarial materials and updated Exhibit 5 are included.",
+    "evidence_hint": "Response text, third paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What is the email domain for the Consulting Actuary?",
+    "answer": "The email domain is @csgactuarial.com.",
+    "evidence_hint": "Footer text, email address"
+  },
+  {
+    "level": "L2",
+    "question": "What is the extension for the phone number 855-861-8776?",
+    "answer": "The extension is x1016.",
+    "evidence_hint": "Footer text, phone number"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state's offered rate for Plan F, and what is the company's proposed rate in the table?",
+    "answer": "The state offered 9.3%, and the company proposed 12.0%.",
+    "evidence_hint": "Objection 1 text and Table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state's offered rate for Plan G, and what is the company's proposed rate in the table?",
+    "answer": "The state offered 10.1%, and the company proposed 11.3%.",
+    "evidence_hint": "Objection 1 text and Table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state's offered rate for Plan N, and what is the company's proposed rate in the table?",
+    "answer": "The state offered 8.1%, and the company proposed 8.8%.",
+    "evidence_hint": "Objection 1 text and Table"
+  },
+  {
+    "level": "L2",
+    "question": "What does the company anticipate receiving in pending states?",
+    "answer": "The company anticipates receiving the full amount of requested increase in pending states.",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the company's proposed rate for Plan F in the table and the state's offered rate for Plan F.",
+    "answer": "The difference is 2.7 percentage points (12.0% - 9.3%).",
+    "evidence_hint": "Table (12.0%) and Objection 1 text (9.3%)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the company's proposed rate for Plan G in the table and the state's offered rate for Plan G.",
+    "answer": "The difference is 1.2 percentage points (11.3% - 10.1%).",
+    "evidence_hint": "Table (11.3%) and Objection 1 text (10.1%)"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the company's proposed rate for Plan N in the table and the state's offered rate for Plan N.",
+    "answer": "The difference is 0.7 percentage points (8.8% - 8.1%).",
+    "evidence_hint": "Table (8.8%) and Objection 1 text (8.1%)"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the plans (F, G, N) from highest to lowest based on the state's offered rate increase.",
+    "answer": "Plan G (10.1%), Plan F (9.3%), Plan N (8.1%).",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the plans (F, G, N) from highest to lowest based on the company's proposed rate increase in the table.",
+    "answer": "Plan F (12.0%), Plan G (11.3%), Plan N (8.8%).",
+    "evidence_hint": "Table"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the plans (F, G, N) from highest to lowest based on their currently approved percentage of requested amounts.",
+    "answer": "Plan F (100.7%), Plan G (98.7%), Plan N (95.3%).",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has the largest percentage point difference between the company's proposed rate and the state's offered rate?",
+    "answer": "Plan F has the largest difference, at 2.7 percentage points.",
+    "evidence_hint": "Calculated from Table and Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has the smallest percentage point difference between the company's proposed rate and the state's offered rate (excluding Plan A)?",
+    "answer": "Plan N has the smallest difference, at 0.7 percentage points.",
+    "evidence_hint": "Calculated from Table and Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Is the company's proposed rate for Plan G higher or lower than the state's offered rate, and by how much?",
+    "answer": "It is higher by 1.2 percentage points.",
+    "evidence_hint": "Table (11.3%) vs Objection 1 text (10.1%)"
+  },
+  {
+    "level": "L3",
+    "question": "Is the company's proposed rate for Plan N higher or lower than the state's offered rate, and by how much?",
+    "answer": "It is higher by 0.7 percentage points.",
+    "evidence_hint": "Table (8.8%) vs Objection 1 text (8.1%)"
+  },
+  {
+    "level": "L3",
+    "question": "How many total plans are mentioned in the Objection 1 text?",
+    "answer": "Four plans are mentioned: Plan A, Plan F, Plan G, and Plan N.",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the table provided in the response?",
+    "answer": "There are four columns, one for each plan.",
+    "evidence_hint": "Table structure"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the state's offered rate increases for Plans F, G, and N?",
+    "answer": "The average is 9.16% ((9.3 + 10.1 + 8.1) / 3).",
+    "evidence_hint": "Calculated from Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the company's proposed rate increases for Plans F, G, and N as shown in the table?",
+    "answer": "The average is 10.7% ((12.0 + 11.3 + 8.8) / 3).",
+    "evidence_hint": "Calculated from Table"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the average proposed rate for Plans F, G, and N compared to the average offered rate for those same plans?",
+    "answer": "It is 1.54 percentage points higher (10.7% - 9.16%).",
+    "evidence_hint": "Calculated from Table and Objection 1 text averages"
+  },
+  {
+    "level": "L3",
+    "question": "If Plan A (aged) and Plan A (disabled) were averaged equally, what would be the combined offered rate increase?",
+    "answer": "The combined average would be 12% ((10% + 14%) / 2).",
+    "evidence_hint": "Calculated from Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Does the table show separate columns for Plan A (aged) and Plan A (disabled)?",
+    "answer": "No, it combines them into one cell showing '10%/14%'.",
+    "evidence_hint": "Table, Plan A column"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan's currently approved percentage of requested is exactly 1.3% below 100%?",
+    "answer": "Plan G, which is at 98.7%.",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan's currently approved percentage of requested is exactly 0.7% above 100%?",
+    "answer": "Plan F, which is at 100.7%.",
+    "evidence_hint": "Response text, second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What is the spread (difference) between the highest and lowest currently approved percentages of requested amounts among Plans F, G, and N?",
+    "answer": "The spread is 5.4 percentage points (100.7% - 95.3%).",
+    "evidence_hint": "Calculated from Response text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the spread between the highest and lowest state offered rate increases among Plans F, G, and N?",
+    "answer": "The spread is 2.0 percentage points (10.1% - 8.1%).",
+    "evidence_hint": "Calculated from Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the spread between the highest and lowest company proposed rate increases among Plans F, G, and N in the table?",
+    "answer": "The spread is 3.2 percentage points (12.0% - 8.8%).",
+    "evidence_hint": "Calculated from Table"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan's proposed rate in the table exactly matches the state's offered rate for Plan A (disabled)?",
+    "answer": "None of the plans have a proposed rate of 14%.",
+    "evidence_hint": "Comparison of Table and Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan's proposed rate in the table is exactly 2% higher than the state's offered rate for Plan A (aged)?",
+    "answer": "Plan F, which is proposed at 12.0% compared to the 10% offered for Plan A (aged).",
+    "evidence_hint": "Comparison of Table and Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, does the company believe Plan F justifies an increase higher than 12.0%?",
+    "answer": "Yes, the text states 'Plan F actually justifies a little more than 12.0%'.",
+    "evidence_hint": "Response text, third paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "If the company had requested a 10% increase for Plan G originally, what percentage would be currently approved based on the 98.7% figure?",
+    "answer": "It would be 9.87%.",
+    "evidence_hint": "Calculated from Response text (98.7% of 10%)"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'weighted' or 'weighting' appear in the paragraph starting with 'Instead of weighting...'?",
+    "answer": "It appears three times: 'weighting', 'weighted', and 'weighted'.",
+    "evidence_hint": "Response text, third paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the state's offered rate for Plan A (disabled) to Plan A (aged)?",
+    "answer": "The ratio is 1.4 (14% to 10%).",
+    "evidence_hint": "Calculated from Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has a state offered rate that is exactly 1.2% lower than the state offered rate for Plan F?",
+    "answer": "Plan N, at 8.1% compared to 9.3%.",
+    "evidence_hint": "Calculated from Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has a company proposed rate that is exactly 2.5% higher than the company proposed rate for Plan N?",
+    "answer": "Plan G, at 11.3% compared to 8.8%.",
+    "evidence_hint": "Calculated from Table"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the order of plans in the Objection 1 text to the order of columns in the table. Are they the same?",
+    "answer": "Yes, both follow the order: Plan A, Plan F, Plan G, Plan N.",
+    "evidence_hint": "Comparison of Objection 1 text and Table headers"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan is the only one where the company explicitly accepted the state's offered rate increase?",
+    "answer": "Plan A is the only one accepted as offered.",
+    "evidence_hint": "Response text, 'willing to amend the Plan A increases as offered' and Table '(as offered)'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the state's offered rate increases for all single-percentage plans (F, G, N)?",
+    "answer": "The sum is 27.5% (9.3% + 10.1% + 8.1%).",
+    "evidence_hint": "Calculated from Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the company's proposed rate increases for Plans F, G, and N in the table?",
+    "answer": "The sum is 32.1% (12.0% + 11.3% + 8.8%).",
+    "evidence_hint": "Calculated from Table"
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the sum of the proposed rates for Plans F, G, and N than the sum of the offered rates for those plans?",
+    "answer": "It is 4.6 percentage points greater (32.1% - 27.5%).",
+    "evidence_hint": "Calculated from Table and Objection 1 text sums"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan's currently approved percentage of requested is closest to 100%?",
+    "answer": "Plan F is closest, at 100.7% (0.7% away).",
+    "evidence_hint": "Comparison of Response text values (100.7%, 98.7%, 95.3%)"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan's currently approved percentage of requested is furthest from 100%?",
+    "answer": "Plan N is furthest, at 95.3% (4.7% away).",
+    "evidence_hint": "Comparison of Response text values (100.7%, 98.7%, 95.3%)"
+  },
+  {
+    "level": "L3",
+    "question": "If the state approves the company's proposed rate for Plan N, how much more will it be than the state's initial offer?",
+    "answer": "It will be 0.7 percentage points more.",
+    "evidence_hint": "Calculated from Table (8.8%) and Objection 1 text (8.1%)"
+  },
+  {
+    "level": "L3",
+    "question": "If the state approves the company's proposed rate for Plan G, how much more will it be than the state's initial offer?",
+    "answer": "It will be 1.2 percentage points more.",
+    "evidence_hint": "Calculated from Table (11.3%) and Objection 1 text (10.1%)"
+  },
+  {
+    "level": "L3",
+    "question": "If the state approves the company's proposed rate for Plan F, how much more will it be than the state's initial offer?",
+    "answer": "It will be 2.7 percentage points more.",
+    "evidence_hint": "Calculated from Table (12.0%) and Objection 1 text (9.3%)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest rate mentioned for Plan A (14%) and the lowest rate proposed in the table (8.8% for Plan N)?",
+    "answer": "The difference is 5.2 percentage points.",
+    "evidence_hint": "Calculated from Objection 1 text and Table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the lowest rate offered by the state (8.1% for Plan N) and the highest rate proposed by the company in the table (12.0% for Plan F)?",
+    "answer": "The difference is 3.9 percentage points.",
+    "evidence_hint": "Calculated from Objection 1 text and Table"
+  },
+  {
+    "level": "L3",
+    "question": "Does the company's proposed rate for Plan G exceed the state's offered rate for Plan A (aged)?",
+    "answer": "Yes, 11.3% exceeds 10%.",
+    "evidence_hint": "Comparison of Table and Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "Does the company's proposed rate for Plan N exceed the state's offered rate for Plan F?",
+    "answer": "No, 8.8% is less than 9.3%.",
+    "evidence_hint": "Comparison of Table and Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans have a single proposed rate in the table that is strictly greater than 10%?",
+    "answer": "Two plans: Plan F at 12.0% and Plan G at 11.3%.",
+    "evidence_hint": "Table values"
+  },
+  {
+    "level": "L3",
+    "question": "How many plans have a state offered rate that is strictly less than 10%?",
+    "answer": "Two plans: Plan F at 9.3% and Plan N at 8.1%.",
+    "evidence_hint": "Objection 1 text values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of percentage values explicitly written in the Objection 1 paragraph?",
+    "answer": "There are five percentage values: 10%, 14%, 9.3%, 10.1%, and 8.1%.",
+    "evidence_hint": "Objection 1 text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of percentage values explicitly written in the table?",
+    "answer": "There are five percentage values: 10%, 14%, 12.0%, 11.3%, and 8.8%.",
+    "evidence_hint": "Table"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has the largest difference between its currently approved percentage of requested and 100%?",
+    "answer": "Plan N has the largest difference, at 4.7% (95.3% vs 100%).",
+    "evidence_hint": "Calculated from Response text"
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the annualized premium weighting method results in the table's proposed rates, which plan saw the largest upward adjustment from the state's offer?",
+    "answer": "Plan F saw the largest upward adjustment, increasing by 2.7 percentage points.",
+    "evidence_hint": "Comparison of Table proposed rates and Objection 1 offered rates"
+  }
+]

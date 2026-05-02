@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Name of Company listed at the top of the exhibit?",
+    "answer": "Western Agricultural Insurance Company",
+    "evidence_hint": "Top left header: 'Name of Company: Western Agricultural Insurance Company'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Line of Business for this exhibit?",
+    "answer": "Homeowners",
+    "evidence_hint": "Top left header: 'Line of Business: Homeowners'"
+  },
+  {
+    "level": "L1",
+    "question": "What year is the Experience Current As Of?",
+    "answer": "20 23",
+    "evidence_hint": "Top center header: 'Experience Current As Of 20 23'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Amount for Utah Direct Premiums Earned in 2019?",
+    "answer": "3,544,873",
+    "evidence_hint": "UTAH table, Row 1, Year 2019, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the % for Utah Direct Losses Incurred in 2020?",
+    "answer": "136",
+    "evidence_hint": "UTAH table, Row 2, Year 2020, % column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Amount for Utah Loss Adjustment Expense Incurred in 2021?",
+    "answer": "180,949",
+    "evidence_hint": "UTAH table, Row 3, Year 2021, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Amount for Utah Direct Premiums Written in 2022?",
+    "answer": "5,019,695",
+    "evidence_hint": "UTAH table, Row 5, Year 2022, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the % for Utah Commission and Brokerage Paid in 2023?",
+    "answer": "15",
+    "evidence_hint": "UTAH table, Row 6, Year 2023, % column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the TOTAL Amount for Utah Total Expenses Paid?",
+    "answer": "6,280,550",
+    "evidence_hint": "UTAH table, Row 10, TOTAL, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Amount for Countrywide Direct Premiums Earned in 2019?",
+    "answer": "37,788,000",
+    "evidence_hint": "COUNTRYWIDE table, Row 1, Year 2019, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the % for Countrywide Direct Losses Incurred in 2020?",
+    "answer": "90",
+    "evidence_hint": "COUNTRYWIDE table, Row 2, Year 2020, % column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Amount for Countrywide Loss Adjustment Expense Incurred in 2021?",
+    "answer": "1,798,000",
+    "evidence_hint": "COUNTRYWIDE table, Row 3, Year 2021, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Amount for Countrywide Direct Premiums Written in 2022?",
+    "answer": "53,919,000",
+    "evidence_hint": "COUNTRYWIDE table, Row 5, Year 2022, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the % for Countrywide Commission and Brokerage Paid in 2023?",
+    "answer": "15",
+    "evidence_hint": "COUNTRYWIDE table, Row 6, Year 2023, % column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the TOTAL Amount for Countrywide Total Expenses Paid?",
+    "answer": "67,421,000",
+    "evidence_hint": "COUNTRYWIDE table, Row 10, TOTAL, Amount column"
+  },
+  {
+    "level": "L1",
+    "question": "According to the Company Notes, on what basis are Countrywide items 6, 7, 8, and 9 reported?",
+    "answer": "On an incurred basis (not paid).",
+    "evidence_hint": "Company Notes: 'Countrywide items 6, 7, 8, and 9, as in the IEE, and are on an incurred basis (not paid).'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the Company Notes, what page is used for Utah data?",
+    "answer": "Annual Statement Statutory Page 14",
+    "evidence_hint": "Company Notes: 'Used Annual Statement Statutory Page 14 for Utah data'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the Company Notes, what exhibit is used for Countrywide data?",
+    "answer": "Part III of the IEE Exhibit",
+    "evidence_hint": "Company Notes: 'and Part III of the IEE Exhibit for Countrywide data'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the 'X' indicate in the header regarding Premiums and Losses Reported?",
+    "answer": "Total Limits",
+    "evidence_hint": "Top right header: 'Premiums and Losses Reported Are: Basic Limits: [ ] Total Limits: [ X ]'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula shown for Total Expenses Paid?",
+    "answer": "(6+7+8+9)",
+    "evidence_hint": "Row 10 label: '10. Total Expenses Paid (6+7+8+9)'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Amounts for Utah Direct Premiums Earned in 2019 and 2020?",
+    "answer": "3,544,873 in 2019 and 3,820,470 in 2020.",
+    "evidence_hint": "UTAH table, Row 1, Years 2019 and 2020, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Amounts for Countrywide Direct Losses Incurred in 2021 and 2022?",
+    "answer": "27,577,000 in 2021 and 46,340,000 in 2022.",
+    "evidence_hint": "COUNTRYWIDE table, Row 2, Years 2021 and 2022, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Utah Total Expenses Paid % in 2023 compared to the Countrywide Total Expenses Paid % in 2023?",
+    "answer": "Both are 28%.",
+    "evidence_hint": "UTAH table Row 10 Year 2023 % column and COUNTRYWIDE table Row 10 Year 2023 % column"
+  },
+  {
+    "level": "L2",
+    "question": "Which year has the highest % for Utah Direct Losses Incurred?",
+    "answer": "2020, with 136%.",
+    "evidence_hint": "UTAH table, Row 2, % columns across all years"
+  },
+  {
+    "level": "L2",
+    "question": "Which year has the lowest % for Countrywide Loss Adjustment Expense Incurred?",
+    "answer": "2021, with 4%.",
+    "evidence_hint": "COUNTRYWIDE table, Row 3, % columns across all years"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Amounts for Utah Direct Premiums Written and Earned in 2023?",
+    "answer": "Written is 5,979,384 and Earned is 5,452,743.",
+    "evidence_hint": "UTAH table, Rows 1 and 5, Year 2023, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Amounts for Countrywide Direct Premiums Written and Earned in 2023?",
+    "answer": "Written is 67,745,000 and Earned is 59,721,000.",
+    "evidence_hint": "COUNTRYWIDE table, Rows 1 and 5, Year 2023, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which expense category (Rows 6-9) has the highest amount in Utah for 2023?",
+    "answer": "Commission and Brokerage Paid, with 896,242.",
+    "evidence_hint": "UTAH table, Rows 6-9, Year 2023, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which expense category (Rows 6-9) has the lowest amount in Countrywide for 2019?",
+    "answer": "Taxes, Licenses & Fees Paid, with 714,000.",
+    "evidence_hint": "COUNTRYWIDE table, Rows 6-9, Year 2019, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "In 2022, what was the Utah Amount for the item calculated as (2+3)?",
+    "answer": "2,610,673",
+    "evidence_hint": "UTAH table, Row 4 (Loss & Loss Adjustment Expenses Incurred), Year 2022, Amount column"
+  },
+  {
+    "level": "L2",
+    "question": "In 2020, what was the Countrywide Amount for the item calculated as (6+7+8+9)?",
+    "answer": "11,153,000",
+    "evidence_hint": "COUNTRYWIDE table, Row 10 (Total Expenses Paid), Year 2020, Amount column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the % for Utah Loss & Loss Adjustment Expenses Incurred in 2021?",
+    "answer": "91",
+    "evidence_hint": "UTAH table, Row 4, Year 2021, % column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the % for Countrywide Total Expenses Paid in 2023?",
+    "answer": "28",
+    "evidence_hint": "COUNTRYWIDE table, Row 10, Year 2023, % column"
+  },
+  {
+    "level": "L2",
+    "question": "According to the Company Notes, what are the two premium weights used to allocate Utah items 3, 7, and 8?",
+    "answer": "Earned premium for item 3, and written premium for items 7 and 8.",
+    "evidence_hint": "Company Notes: 'allocated to Utah using premium weights (earned premium for item 3, written premium for items 7 and 8).'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Utah Amount for Taxes, Licenses & Fees Paid in the year where Direct Premiums Earned was 4,064,437?",
+    "answer": "97,425 (Year 2021).",
+    "evidence_hint": "UTAH table, Row 1 shows 4,064,437 in 2021. Row 9 for 2021 shows 97,425."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Countrywide Amount for General Expenses Paid in the year where Direct Premiums Written was 53,919,000?",
+    "answer": "1,915,000 (Year 2022).",
+    "evidence_hint": "COUNTRYWIDE table, Row 5 shows 53,919,000 in 2022. Row 8 for 2022 shows 1,915,000."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Utah TOTAL Amount for Commission and Brokerage Paid?",
+    "answer": "3,179,530",
+    "evidence_hint": "UTAH table, Row 6, TOTAL, Amount column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the % for Utah Direct Losses Incurred in 2019, and what is the corresponding % for Countrywide?",
+    "answer": "132% for Utah and 95% for Countrywide.",
+    "evidence_hint": "UTAH table Row 2 Year 2019 % column and COUNTRYWIDE table Row 2 Year 2019 % column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the % for Utah Direct Losses Incurred in 2020, and what is the corresponding % for Countrywide?",
+    "answer": "136% for Utah and 90% for Countrywide.",
+    "evidence_hint": "UTAH table Row 2 Year 2020 % column and COUNTRYWIDE table Row 2 Year 2020 % column"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Utah Amount for Other Acquisition, Field Supervision & Collection Expenses Pd. in 2022 and the Countrywide Amount for the same in 2022.",
+    "answer": "372,481 for Utah and 4,001,000 for Countrywide.",
+    "evidence_hint": "UTAH table Row 7 Year 2022 Amount column and COUNTRYWIDE table Row 7 Year 2022 Amount column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Utah TOTAL Amount for Direct Premiums Earned and Direct Premiums Written?",
+    "answer": "21,518,768 for Earned and 22,843,103 for Written.",
+    "evidence_hint": "UTAH table, Rows 1 and 5, TOTAL, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Countrywide TOTAL Amount for Direct Premiums Earned and Direct Premiums Written?",
+    "answer": "232,635,000 for Earned and 249,632,000 for Written.",
+    "evidence_hint": "COUNTRYWIDE table, Rows 1 and 5, TOTAL, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "In the Utah table, which year had exactly 1,343,317 in Total Expenses Paid?",
+    "answer": "2022",
+    "evidence_hint": "UTAH table, Row 10, Year 2022, Amount column"
+  },
+  {
+    "level": "L2",
+    "question": "In the Countrywide table, which year had exactly 12,432,000 in Total Expenses Paid?",
+    "answer": "2021",
+    "evidence_hint": "COUNTRYWIDE table, Row 10, Year 2021, Amount column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Utah Amount for Loss Adjustment Expense Incurred in 2019 and 2020?",
+    "answer": "275,406 in 2019 and 245,540 in 2020.",
+    "evidence_hint": "UTAH table, Row 3, Years 2019 and 2020, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Countrywide Amount for Loss Adjustment Expense Incurred in 2019 and 2020?",
+    "answer": "2,305,000 in 2019 and 2,458,000 in 2020.",
+    "evidence_hint": "COUNTRYWIDE table, Row 3, Years 2019 and 2020, Amount columns"
+  },
+  {
+    "level": "L2",
+    "question": "According to the Company Notes, which items are calculated using written premium for allocation?",
+    "answer": "Items 7 and 8.",
+    "evidence_hint": "Company Notes: 'written premium for items 7 and 8'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Company Notes, which item is calculated using earned premium for allocation?",
+    "answer": "Item 3.",
+    "evidence_hint": "Company Notes: 'earned premium for item 3'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Utah % for Commission and Brokerage Paid in 2021 and 2022?",
+    "answer": "14% in both 2021 and 2022.",
+    "evidence_hint": "UTAH table, Row 6, Years 2021 and 2022, % columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Countrywide % for Commission and Brokerage Paid in 2021 and 2022?",
+    "answer": "13% in 2021 and 14% in 2022.",
+    "evidence_hint": "COUNTRYWIDE table, Row 6, Years 2021 and 2022, % columns"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between Utah Direct Premiums Earned and Direct Losses Incurred in 2019.",
+    "answer": "-1,134,412",
+    "evidence_hint": "3,544,873 (Earned) - 4,679,285 (Losses) = -1,134,412"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between Countrywide Direct Premiums Earned and Direct Losses Incurred in 2019.",
+    "answer": "1,770,000",
+    "evidence_hint": "37,788,000 (Earned) - 36,018,000 (Losses) = 1,770,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of Utah Direct Premiums Written from 2019 to 2021?",
+    "answer": "11,844,024",
+    "evidence_hint": "3,649,317 (2019) + 3,945,502 (2020) + 4,249,205 (2021) = 11,844,024"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of Countrywide Direct Premiums Written from 2019 to 2021?",
+    "answer": "127,968,000",
+    "evidence_hint": "39,333,000 (2019) + 42,214,000 (2020) + 46,421,000 (2021) = 127,968,000"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years 2019-2023 by Utah Direct Premiums Earned Amount in descending order.",
+    "answer": "2023, 2022, 2021, 2020, 2019",
+    "evidence_hint": "5,452,743 > 4,636,245 > 4,064,437 > 3,820,470 > 3,544,873"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the years 2019-2023 by Countrywide Direct Premiums Earned Amount in descending order.",
+    "answer": "2023, 2022, 2021, 2020, 2019",
+    "evidence_hint": "59,721,000 > 50,088,000 > 44,073,000 > 40,965,000 > 37,788,000"
+  },
+  {
+    "level": "L3",
+    "question": "In Utah, did Direct Losses Incurred increase or decrease from 2020 to 2021, and by how much?",
+    "answer": "Decreased by 1,680,715.",
+    "evidence_hint": "5,181,870 (2020) - 3,501,155 (2021) = 1,680,715"
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, did Direct Losses Incurred increase or decrease from 2020 to 2021, and by how much?",
+    "answer": "Decreased by 9,307,000.",
+    "evidence_hint": "36,884,000 (2020) - 27,577,000 (2021) = 9,307,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Countrywide TOTAL Direct Premiums Earned and Utah TOTAL Direct Premiums Earned?",
+    "answer": "211,116,232",
+    "evidence_hint": "232,635,000 - 21,518,768 = 211,116,232"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Countrywide TOTAL Direct Losses Incurred and Utah TOTAL Direct Losses Incurred?",
+    "answer": "175,331,820",
+    "evidence_hint": "194,468,000 - 19,136,180 = 175,331,820"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the calculation for Utah 2019 Loss & Loss Adjustment Expenses Incurred (2+3).",
+    "answer": "4,679,285 + 275,406 = 4,954,691",
+    "evidence_hint": "Row 2 (4,679,285) + Row 3 (275,406) = Row 4 (4,954,691)"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the calculation for Countrywide 2019 Loss & Loss Adjustment Expenses Incurred (2+3).",
+    "answer": "36,018,000 + 2,305,000 = 38,323,000",
+    "evidence_hint": "Row 2 (36,018,000) + Row 3 (2,305,000) = Row 4 (38,323,000)"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the calculation for Utah 2023 Total Expenses Paid (6+7+8+9).",
+    "answer": "896,242 + 434,343 + 193,208 + 132,951 = 1,656,744",
+    "evidence_hint": "Row 6 (896,242) + Row 7 (434,343) + Row 8 (193,208) + Row 9 (132,951) = Row 10 (1,656,744)"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the calculation for Countrywide 2023 Total Expenses Paid (6+7+8+9).",
+    "answer": "10,250,000 + 4,921,000 + 2,189,000 + 1,274,000 = 18,634,000",
+    "evidence_hint": "Row 6 (10,250,000) + Row 7 (4,921,000) + Row 8 (2,189,000) + Row 9 (1,274,000) = Row 10 (18,634,000)"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest % for Utah Direct Losses Incurred, and what was the %?",
+    "answer": "2020, with 136%.",
+    "evidence_hint": "Comparing Row 2 % values: 132, 136, 86, 50, 63. Max is 136 in 2020."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest % for Countrywide Direct Losses Incurred, and what was the %?",
+    "answer": "2019, with 95%.",
+    "evidence_hint": "Comparing Row 2 % values: 95, 90, 63, 93, 80. Max is 95 in 2019."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest % for Utah Direct Losses Incurred, and what was the %?",
+    "answer": "2022, with 50%.",
+    "evidence_hint": "Comparing Row 2 % values: 132, 136, 86, 50, 63. Min is 50 in 2022."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest % for Countrywide Direct Losses Incurred, and what was the %?",
+    "answer": "2021, with 63%.",
+    "evidence_hint": "Comparing Row 2 % values: 95, 90, 63, 93, 80. Min is 63 in 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average Utah Direct Premiums Earned per year (2019-2023).",
+    "answer": "4,303,753.6",
+    "evidence_hint": "TOTAL 21,518,768 / 5 years = 4,303,753.6"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average Countrywide Direct Premiums Earned per year (2019-2023).",
+    "answer": "46,527,000",
+    "evidence_hint": "TOTAL 232,635,000 / 5 years = 46,527,000"
+  },
+  {
+    "level": "L3",
+    "question": "In Utah, what percentage of the TOTAL Direct Premiums Earned was earned in 2023?",
+    "answer": "25.34%",
+    "evidence_hint": "5,452,743 / 21,518,768 = 0.25339..."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, what percentage of the TOTAL Direct Premiums Earned was earned in 2023?",
+    "answer": "25.67%",
+    "evidence_hint": "59,721,000 / 232,635,000 = 0.25671..."
+  },
+  {
+    "level": "L3",
+    "question": "For Utah 2022, what is the sum of Direct Losses Incurred and Total Expenses Paid?",
+    "answer": "3,671,525",
+    "evidence_hint": "2,328,208 (Row 2) + 1,343,317 (Row 10) = 3,671,525"
+  },
+  {
+    "level": "L3",
+    "question": "For Countrywide 2022, what is the sum of Direct Losses Incurred and Total Expenses Paid?",
+    "answer": "60,797,000",
+    "evidence_hint": "46,340,000 (Row 2) + 14,457,000 (Row 10) = 60,797,000"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher were Utah Direct Premiums Written in 2023 compared to 2019?",
+    "answer": "2,330,067",
+    "evidence_hint": "5,979,384 (2023) - 3,649,317 (2019) = 2,330,067"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher were Countrywide Direct Premiums Written in 2023 compared to 2019?",
+    "answer": "28,412,000",
+    "evidence_hint": "67,745,000 (2023) - 39,333,000 (2019) = 28,412,000"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the trend of Utah Direct Losses Incurred from 2019 to 2020 with the trend from 2020 to 2021.",
+    "answer": "It increased from 4,679,285 to 5,181,870, then decreased to 3,501,155.",
+    "evidence_hint": "Row 2: 2019 (4,679,285), 2020 (5,181,870), 2021 (3,501,155)"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the trend of Countrywide Direct Losses Incurred from 2019 to 2020 with the trend from 2020 to 2021.",
+    "answer": "It increased from 36,018,000 to 36,884,000, then decreased to 27,577,000.",
+    "evidence_hint": "Row 2: 2019 (36,018,000), 2020 (36,884,000), 2021 (27,577,000)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of Taxes, Licenses & Fees Paid in Utah across all 5 years?",
+    "answer": "520,185",
+    "evidence_hint": "UTAH table, Row 9, TOTAL column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of Taxes, Licenses & Fees Paid Countrywide across all 5 years?",
+    "answer": "4,786,000",
+    "evidence_hint": "COUNTRYWIDE table, Row 9, TOTAL column"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between Utah Commission and Brokerage Paid and General Expenses Paid in 2023.",
+    "answer": "703,034",
+    "evidence_hint": "896,242 (Row 6) - 193,208 (Row 8) = 703,034"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between Countrywide Commission and Brokerage Paid and General Expenses Paid in 2023.",
+    "answer": "8,061,000",
+    "evidence_hint": "10,250,000 (Row 6) - 2,189,000 (Row 8) = 8,061,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has a higher % for Total Expenses Paid in 2023, Utah or Countrywide?",
+    "answer": "They are equal; both are 28%.",
+    "evidence_hint": "UTAH Row 10 2023 % is 28. COUNTRYWIDE Row 10 2023 % is 28."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has a higher % for Direct Losses Incurred in 2019, Utah or Countrywide?",
+    "answer": "Utah is higher at 132%, compared to Countrywide at 95%.",
+    "evidence_hint": "UTAH Row 2 2019 % is 132. COUNTRYWIDE Row 2 2019 % is 95."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Utah Loss Adjustment Expense Incurred for 2022 and 2023?",
+    "answer": "575,950",
+    "evidence_hint": "282,465 (2022) + 293,485 (2023) = 575,950"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Countrywide Loss Adjustment Expense Incurred for 2022 and 2023?",
+    "answer": "5,692,000",
+    "evidence_hint": "2,861,000 (2022) + 2,831,000 (2023) = 5,692,000"
+  },
+  {
+    "level": "L3",
+    "question": "Does the % column for Utah Total Expenses Paid in 2023 represent a percentage of Direct Premiums Earned or Written?",
+    "answer": "Written, as indicated by the note '**% of Line 5'.",
+    "evidence_hint": "Notes section: '**% of Line 5 (Same for each year and total)'. Line 5 is Direct Premiums Written."
+  },
+  {
+    "level": "L3",
+    "question": "Does the % column for Utah Direct Losses Incurred in 2023 represent a percentage of Direct Premiums Earned or Written?",
+    "answer": "Earned, as indicated by the note '*% of Line 1'.",
+    "evidence_hint": "Notes section: '*% of Line 1 (Same for each year and total)'. Line 1 is Direct Premiums Earned."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Utah expenses (Rows 6-9) for 2019.",
+    "answer": "1,041,580",
+    "evidence_hint": "496,541 + 319,998 + 137,222 + 87,819 = 1,041,580"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Countrywide expenses (Rows 6-9) for 2019.",
+    "answer": "10,745,000",
+    "evidence_hint": "5,103,000 + 3,449,000 + 1,479,000 + 714,000 = 10,745,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Utah Direct Premiums Earned amounts over the 5 years?",
+    "answer": "1,907,870",
+    "evidence_hint": "5,452,743 (2023) - 3,544,873 (2019) = 1,907,870"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Countrywide Direct Premiums Earned amounts over the 5 years?",
+    "answer": "21,933,000",
+    "evidence_hint": "59,721,000 (2023) - 37,788,000 (2019) = 21,933,000"
+  },
+  {
+    "level": "L3",
+    "question": "If Utah Direct Premiums Written grew at the same absolute amount from 2023 to 2024 as it did from 2022 to 2023, what would the 2024 amount be?",
+    "answer": "6,939,073",
+    "evidence_hint": "Growth was 959,689 (5,979,384 - 5,019,695). 2024 would be 5,979,384 + 959,689 = 6,939,073."
+  },
+  {
+    "level": "L3",
+    "question": "If Countrywide Direct Premiums Written grew at the same absolute amount from 2023 to 2024 as it did from 2022 to 2023, what would the 2024 amount be?",
+    "answer": "81,571,000",
+    "evidence_hint": "Growth was 13,826,000 (67,745,000 - 53,919,000). 2024 would be 67,745,000 + 13,826,000 = 81,571,000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined Loss & Loss Adjustment Expenses Incurred (Utah + Countrywide) for 2021?",
+    "answer": "33,057,104",
+    "evidence_hint": "3,682,104 (Utah) + 29,375,000 (Countrywide) = 33,057,104"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined Commission and Brokerage Paid (Utah + Countrywide) for 2021?",
+    "answer": "6,775,456",
+    "evidence_hint": "582,456 (Utah) + 6,193,000 (Countrywide) = 6,775,456"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the Company Notes, why might the Countrywide items 6, 7, 8, and 9 differ from a strictly 'paid' basis?",
+    "answer": "Because they are on an incurred basis (not paid).",
+    "evidence_hint": "Company Notes: 'Countrywide items 6, 7, 8, and 9... are on an incurred basis (not paid).'"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Countrywide TOTAL Direct Losses Incurred compared to the Utah TOTAL Direct Losses Incurred? (Round to 1 decimal place).",
+    "answer": "10.2 times.",
+    "evidence_hint": "194,468,000 / 19,136,180 = 10.162..."
+  },
+  {
+    "level": "L3",
+    "question": "In the Utah table, what is the difference between the TOTAL Amount of Direct Premiums Written and TOTAL Amount of Direct Premiums Earned?",
+    "answer": "1,324,335",
+    "evidence_hint": "22,843,103 (Written) - 21,518,768 (Earned) = 1,324,335"
+  },
+  {
+    "level": "L3",
+    "question": "In the Countrywide table, what is the difference between the TOTAL Amount of Direct Premiums Written and TOTAL Amount of Direct Premiums Earned?",
+    "answer": "16,997,000",
+    "evidence_hint": "249,632,000 (Written) - 232,635,000 (Earned) = 16,997,000"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 2.3?",
+    "answer": "Global and regional EGDI averages, 2022 and 2024",
+    "evidence_hint": "Figure 2.3 title text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 2.1?",
+    "answer": "Average global and regional values for the EGDI and its component indices, 2022 and 2024",
+    "evidence_hint": "Table 2.1 title text"
+  },
+  {
+    "level": "L1",
+    "question": "What does the dotted line in Figure 2.3 represent?",
+    "answer": "Linear (global EGDI average 2024)",
+    "evidence_hint": "Figure 2.3 legend"
+  },
+  {
+    "level": "L1",
+    "question": "What is the global EGDI average for 2024 for 193 UN Member States according to Table 2.1?",
+    "answer": "0.6382",
+    "evidence_hint": "Table 2.1, 193 UN Member States row, 2024 EGDI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2022 EGDI value for Africa in Figure 2.3?",
+    "answer": "0.4054",
+    "evidence_hint": "Figure 2.3, Africa bar for 2022"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EGDI value for Europe in Figure 2.3?",
+    "answer": "0.8493",
+    "evidence_hint": "Figure 2.3, Europe bar for 2024"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage increase in TII globally over the past two years mentioned in the text?",
+    "answer": "19.9 per cent",
+    "evidence_hint": "Text paragraph mentioning global TII increase"
+  },
+  {
+    "level": "L1",
+    "question": "Which component index is the highest contributing to average EGDI values globally and regionally?",
+    "answer": "TII",
+    "evidence_hint": "First sentence of the text paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 OSI value for the Americas in Table 2.1?",
+    "answer": "0.5797",
+    "evidence_hint": "Table 2.1, Americas row, 2024 OSI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2022 HCI value for Asia in Table 2.1?",
+    "answer": "0.7175",
+    "evidence_hint": "Table 2.1, Asia row, 2022 HCI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage change for HCI for Oceania in Table 2.1?",
+    "answer": "-9.5%",
+    "evidence_hint": "Table 2.1, Oceania row, HCI percentage change column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 TII value for Africa in Table 2.1?",
+    "answer": "0.4534",
+    "evidence_hint": "Table 2.1, Africa row, 2024 TII column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2022 OSI value for Europe in Table 2.1?",
+    "answer": "0.7699",
+    "evidence_hint": "Table 2.1, Europe row, 2022 OSI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage change for EGDI for 193 UN Member States in Table 2.1?",
+    "answer": "4.59%",
+    "evidence_hint": "Table 2.1, 193 UN Member States row, EGDI percentage change column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EGDI value for Oceania in Figure 2.3?",
+    "answer": "0.5289",
+    "evidence_hint": "Figure 2.3, Oceania bar for 2024"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage increase in EGDI for Asia shown in Figure 2.3?",
+    "answer": "7.7%",
+    "evidence_hint": "Figure 2.3, Asia percentage label"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2022 EGDI value for the Americas in Figure 2.3?",
+    "answer": "0.6438",
+    "evidence_hint": "Figure 2.3, Americas bar for 2022"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source listed under Table 2.1?",
+    "answer": "Sources: 2022 and 2024 United Nations E-Government Surveys.",
+    "evidence_hint": "Source text below Table 2.1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage change for OSI for Africa in Table 2.1?",
+    "answer": "5.2%",
+    "evidence_hint": "Table 2.1, Africa row, OSI percentage change column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 HCI value for 193 UN Member States in Table 2.1?",
+    "answer": "0.6494",
+    "evidence_hint": "Table 2.1, 193 UN Member States row, 2024 HCI column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2.1, what are the 2022 and 2024 TII values for Europe?",
+    "answer": "The 2022 TII value is 0.8392, and the 2024 TII value is 0.9227.",
+    "evidence_hint": "Table 2.1, Europe rows, TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "Based on Figure 2.3, what are the 2022 and 2024 EGDI values for Asia?",
+    "answer": "The 2022 EGDI value is 0.6493, and the 2024 EGDI value is 0.6990.",
+    "evidence_hint": "Figure 2.3, Asia bars"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage change in HCI for the Americas, and what was its 2022 value?",
+    "answer": "The percentage change is -8.3%, and its 2022 value was 0.7590.",
+    "evidence_hint": "Table 2.1, Americas rows, HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region had a 29.4% increase in TII, and what was its 2024 TII value?",
+    "answer": "Oceania had a 29.4% increase, and its 2024 TII value was 0.4885.",
+    "evidence_hint": "Table 2.1, Oceania row, TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 OSI value for the region that has a 2024 EGDI of 0.8493?",
+    "answer": "The region is Europe, and its 2024 OSI value is 0.7836.",
+    "evidence_hint": "Table 2.1, Europe row, EGDI and OSI columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2.1, what is the percentage change in EGDI for Africa, and what is its 2024 EGDI value?",
+    "answer": "The percentage change is 4.8%, and its 2024 EGDI value is 0.4247.",
+    "evidence_hint": "Table 2.1, Africa row, EGDI columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2024 values for OSI and HCI for 193 UN Member States?",
+    "answer": "The 2024 OSI value is 0.5754, and the 2024 HCI value is 0.6494.",
+    "evidence_hint": "Table 2.1, 193 UN Member States row, OSI and HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 2022 EGDI of 0.6438, and what is its 2024 TII value?",
+    "answer": "The region is the Americas, and its 2024 TII value is 0.7345.",
+    "evidence_hint": "Table 2.1, Americas rows, EGDI and TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage change in OSI and TII for Asia in Table 2.1?",
+    "answer": "The percentage change for OSI is 4.3%, and for TII it is 25.5%.",
+    "evidence_hint": "Table 2.1, Asia row, OSI and TII percentage change columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 2.3, what is the percentage increase for the region with a 2022 EGDI of 0.5081?",
+    "answer": "The region is Oceania, and its percentage increase is 4.1%.",
+    "evidence_hint": "Figure 2.3, Oceania bars and percentage label"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2022 and 2024 HCI values for Africa?",
+    "answer": "The 2022 HCI value is 0.4945, and the 2024 HCI value is 0.4346.",
+    "evidence_hint": "Table 2.1, Africa rows, HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 2024 EGDI of 0.6990, and what is its percentage change in EGDI?",
+    "answer": "The region is Asia, and its percentage change in EGDI is 7.7%.",
+    "evidence_hint": "Table 2.1, Asia row, EGDI columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 TII value for the region that experienced a 9.9% increase in TII?",
+    "answer": "The region is Europe, and its 2024 TII value is 0.9227.",
+    "evidence_hint": "Table 2.1, Europe row, TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2.1, what are the percentage changes for OSI and HCI for Europe?",
+    "answer": "The percentage change for OSI is 1.8%, and for HCI it is -4.6%.",
+    "evidence_hint": "Table 2.1, Europe row, OSI and HCI percentage change columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2022 OSI value for the region with a 2024 EGDI of 0.5289?",
+    "answer": "The region is Oceania, and its 2022 OSI value is 0.4201.",
+    "evidence_hint": "Table 2.1, Oceania rows, EGDI and OSI columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2024 EGDI and TII values for the Americas?",
+    "answer": "The 2024 EGDI value is 0.6701, and the 2024 TII value is 0.7345.",
+    "evidence_hint": "Table 2.1, Americas row, EGDI and TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 2022 HCI of 0.7175, and what is its 2024 HCI value?",
+    "answer": "The region is Asia, and its 2024 HCI value is 0.6828.",
+    "evidence_hint": "Table 2.1, Asia rows, HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage change in EGDI for 193 UN Member States, and what is its 2022 EGDI value?",
+    "answer": "The percentage change is 4.59%, and its 2022 EGDI value is 0.6102.",
+    "evidence_hint": "Table 2.1, 193 UN Member States rows, EGDI columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 2.3, what is the 2024 EGDI value for the region with a 4.1% increase and a 2022 EGDI of 0.6438?",
+    "answer": "The region is the Americas, and its 2024 EGDI value is 0.6701.",
+    "evidence_hint": "Figure 2.3, Americas bars and percentage label"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2022 and 2024 OSI values for Oceania?",
+    "answer": "The 2022 OSI value is 0.4201, and the 2024 OSI value is 0.4378.",
+    "evidence_hint": "Table 2.1, Oceania rows, OSI columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 2024 TII of 0.4534, and what is its percentage change in TII?",
+    "answer": "The region is Africa, and its percentage change in TII is 27.8%.",
+    "evidence_hint": "Table 2.1, Africa row, TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 HCI value for the region that has a 2024 OSI of 0.7836?",
+    "answer": "The region is Europe, and its 2024 HCI value is 0.8418.",
+    "evidence_hint": "Table 2.1, Europe row, OSI and HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2.1, what are the 2022 values for EGDI, OSI, TII, and HCI for Africa?",
+    "answer": "The 2022 values for Africa are EGDI: 0.4054, OSI: 0.3670, TII: 0.3548, and HCI: 0.4945.",
+    "evidence_hint": "Table 2.1, Africa 2022 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage change in HCI for Asia, and what was its 2024 value?",
+    "answer": "The percentage change is -4.8%, and its 2024 value was 0.6828.",
+    "evidence_hint": "Table 2.1, Asia row, HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 2024 EGDI of 0.6701, and what is its 2022 OSI value?",
+    "answer": "The region is the Americas, and its 2022 OSI value is 0.5585.",
+    "evidence_hint": "Table 2.1, Americas rows, EGDI and OSI columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2024 values for OSI and TII for Europe?",
+    "answer": "The 2024 OSI value is 0.7836, and the 2024 TII value is 0.9227.",
+    "evidence_hint": "Table 2.1, Europe row, OSI and TII columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage change in EGDI for Oceania, and what is its 2024 EGDI value?",
+    "answer": "The percentage change is 4.1%, and its 2024 EGDI value is 0.5289.",
+    "evidence_hint": "Table 2.1, Oceania row, EGDI columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 2.3, what is the 2022 EGDI value for the region with a 2.3% increase?",
+    "answer": "The region is Europe, and its 2022 EGDI value is 0.8305.",
+    "evidence_hint": "Figure 2.3, Europe bars and percentage label"
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2022 and 2024 HCI values for the Americas?",
+    "answer": "The 2022 HCI value is 0.7590, and the 2024 HCI value is 0.6962.",
+    "evidence_hint": "Table 2.1, Americas rows, HCI columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 2024 OSI of 0.6401, and what is its 2024 TII value?",
+    "answer": "The region is Asia, and its 2024 TII value is 0.7740.",
+    "evidence_hint": "Table 2.1, Asia row, OSI and TII columns"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the highest 2024 EGDI value in Figure 2.3?",
+    "answer": "Europe, with a value of 0.8493.",
+    "evidence_hint": "Figure 2.3, comparing 2024 EGDI bars across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest 2022 EGDI value in Figure 2.3?",
+    "answer": "Africa, with a value of 0.4054.",
+    "evidence_hint": "Figure 2.3, comparing 2022 EGDI bars across regions"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2.1, which region experienced the largest percentage decrease in HCI?",
+    "answer": "Africa, with a decrease of -12.1%.",
+    "evidence_hint": "Table 2.1, comparing HCI percentage change column across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the smallest percentage increase in EGDI according to Table 2.1?",
+    "answer": "Europe, with an increase of 2.3%.",
+    "evidence_hint": "Table 2.1, comparing EGDI percentage change column across regions"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the 2022 and 2024 EGDI values for Africa?",
+    "answer": "0.0193.",
+    "evidence_hint": "Table 2.1, Africa EGDI: 0.4247 - 0.4054"
+  },
+  {
+    "level": "L3",
+    "question": "How many of the five regions have a 2024 EGDI value strictly greater than the 193 UN Member States average of 0.6382?",
+    "answer": "Three regions (Americas, Asia, and Europe).",
+    "evidence_hint": "Table 2.1, comparing regional 2024 EGDI values to 0.6382"
+  },
+  {
+    "level": "L3",
+    "question": "Which component index experienced a negative percentage change across all regions and the global average?",
+    "answer": "HCI.",
+    "evidence_hint": "Table 2.1, observing the percentage change columns for OSI, TII, and HCI"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions (Africa, Americas, Asia, Europe, Oceania) by their 2024 TII values from highest to lowest.",
+    "answer": "Europe, Asia, Americas, Oceania, Africa.",
+    "evidence_hint": "Table 2.1, comparing 2024 TII values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in the 2024 OSI values between Europe and Africa?",
+    "answer": "0.3974.",
+    "evidence_hint": "Table 2.1, Europe 2024 OSI (0.7836) - Africa 2024 OSI (0.3862)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has a higher 2024 HCI value: Americas or Asia?",
+    "answer": "Americas (0.6962 vs 0.6828).",
+    "evidence_hint": "Table 2.1, comparing 2024 HCI values for Americas and Asia"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2.1, which region has the highest percentage increase in TII?",
+    "answer": "Oceania, with 29.4%.",
+    "evidence_hint": "Table 2.1, comparing TII percentage change column across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in the 2022 EGDI values between Europe and Oceania.",
+    "answer": "0.3224.",
+    "evidence_hint": "Table 2.1, Europe 2022 EGDI (0.8305) - Oceania 2022 EGDI (0.5081)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region's 2024 EGDI value is closest to the 193 UN Member States 2024 EGDI value?",
+    "answer": "Americas (0.6701 is closest to 0.6382).",
+    "evidence_hint": "Table 2.1, comparing absolute differences of regional 2024 EGDI values to 0.6382"
+  },
+  {
+    "level": "L3",
+    "question": "Did any region experience a decrease in their OSI value from 2022 to 2024?",
+    "answer": "No, all regions experienced an increase.",
+    "evidence_hint": "Table 2.1, observing OSI percentage change column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest 2024 EGDI values among the five regions?",
+    "answer": "0.4246.",
+    "evidence_hint": "Table 2.1, Europe (0.8493) - Africa (0.4247)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the largest absolute increase in TII from 2022 to 2024?",
+    "answer": "Asia, with an absolute increase of 0.1574.",
+    "evidence_hint": "Table 2.1, calculating 2024 TII - 2022 TII for all regions"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 2.1, which region had the second highest percentage change in EGDI?",
+    "answer": "Africa, with 4.8%.",
+    "evidence_hint": "Table 2.1, ranking EGDI percentage changes: Asia (7.7%), Africa (4.8%)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest 2024 OSI value?",
+    "answer": "Africa, with 0.3862.",
+    "evidence_hint": "Table 2.1, comparing 2024 OSI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2024 HCI between Europe and Africa.",
+    "answer": "0.4072.",
+    "evidence_hint": "Table 2.1, Europe 2024 HCI (0.8418) - Africa 2024 HCI (0.4346)"
+  },
+  {
+    "level": "L3",
+    "question": "Which component index (OSI, TII, HCI) has the highest 2024 value for Europe?",
+    "answer": "TII, with a value of 0.9227.",
+    "evidence_hint": "Table 2.1, comparing Europe's 2024 OSI, TII, and HCI values"
+  },
+  {
+    "level": "L3",
+    "question": "Is the percentage increase in TII for Asia greater than the percentage increase in TII for the Americas?",
+    "answer": "Yes, Asia's increase (25.5%) is greater than the Americas' (19.6%).",
+    "evidence_hint": "Table 2.1, comparing TII percentage changes for Asia and Americas"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the highest 2022 HCI value?",
+    "answer": "Europe, with 0.8825.",
+    "evidence_hint": "Table 2.1, comparing 2022 HCI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2024 TII between the Americas and Asia.",
+    "answer": "0.0395.",
+    "evidence_hint": "Table 2.1, Asia 2024 TII (0.7740) - Americas 2024 TII (0.7345)"
+  },
+  {
+    "level": "L3",
+    "question": "How many regions have a 2024 HCI value greater than 0.7000?",
+    "answer": "Only one region (Europe).",
+    "evidence_hint": "Table 2.1, checking 2024 HCI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the smallest percentage increase in OSI?",
+    "answer": "Europe, with 1.8%.",
+    "evidence_hint": "Table 2.1, comparing OSI percentage change column across regions"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in percentage points between the HCI percentage changes of Africa and Europe?",
+    "answer": "7.5 percentage points.",
+    "evidence_hint": "Table 2.1, |-12.1% - (-4.6%)|"
+  },
+  {
+    "level": "L3",
+    "question": "Which region's 2024 EGDI value is exactly 0.0319 higher than the 193 UN Member States 2024 EGDI value?",
+    "answer": "The Americas (0.6701).",
+    "evidence_hint": "Table 2.1, 0.6382 + 0.0319 = 0.6701"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by their 2022 OSI values from lowest to highest.",
+    "answer": "Africa, Oceania, Americas, Asia, Europe.",
+    "evidence_hint": "Table 2.1, comparing 2022 OSI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2022 TII between Oceania and Africa.",
+    "answer": "0.0227.",
+    "evidence_hint": "Table 2.1, Oceania 2022 TII (0.3775) - Africa 2022 TII (0.3548)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the largest percentage increase in EGDI in Figure 2.3?",
+    "answer": "Asia, with 7.7%.",
+    "evidence_hint": "Figure 2.3, comparing percentage labels across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Does Africa have a higher 2024 OSI or 2024 TII value?",
+    "answer": "It has a higher 2024 TII value (0.4534 vs 0.3862).",
+    "evidence_hint": "Table 2.1, comparing Africa's 2024 OSI and TII values"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest 2024 HCI value?",
+    "answer": "Africa, with 0.4346.",
+    "evidence_hint": "Table 2.1, comparing 2024 HCI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2024 EGDI between Asia and the Americas.",
+    "answer": "0.0289.",
+    "evidence_hint": "Table 2.1, Asia 2024 EGDI (0.6990) - Americas 2024 EGDI (0.6701)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had a larger percentage decrease in HCI: Oceania or the Americas?",
+    "answer": "Oceania (-9.5% vs -8.3%).",
+    "evidence_hint": "Table 2.1, comparing HCI percentage changes for Oceania and Americas"
+  },
+  {
+    "level": "L3",
+    "question": "How many regions have a 2024 TII value below the 193 UN Member States 2024 TII value?",
+    "answer": "Two regions (Africa and Oceania).",
+    "evidence_hint": "Table 2.1, comparing regional 2024 TII values to 0.6896"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 2024 OSI value for 193 UN Member States and the 2024 OSI value for Asia?",
+    "answer": "0.0647.",
+    "evidence_hint": "Table 2.1, Asia 2024 OSI (0.6401) - 193 UN Member States 2024 OSI (0.5754)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the highest 2024 OSI value?",
+    "answer": "Europe, with 0.7836.",
+    "evidence_hint": "Table 2.1, comparing 2024 OSI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2022 HCI between the Americas and Asia.",
+    "answer": "0.0415.",
+    "evidence_hint": "Table 2.1, Americas 2022 HCI (0.7590) - Asia 2022 HCI (0.7175)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region's 2024 TII value is closest to 0.5000?",
+    "answer": "Oceania, with 0.4885.",
+    "evidence_hint": "Table 2.1, comparing absolute differences of regional 2024 TII values to 0.5000"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by their percentage change in OSI from highest to lowest.",
+    "answer": "Africa, Asia, Oceania, Americas, Europe.",
+    "evidence_hint": "Table 2.1, comparing OSI percentage change column across regions"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in percentage points between the TII percentage changes of Oceania and Africa?",
+    "answer": "1.6 percentage points.",
+    "evidence_hint": "Table 2.1, Oceania (29.4%) - Africa (27.8%)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between Europe's 2024 EGDI value and exactly twice Africa's 2024 EGDI value?",
+    "answer": "0.0001.",
+    "evidence_hint": "Table 2.1, Europe 2024 EGDI (0.8493) - 2 * Africa 2024 EGDI (0.4247)"
+  },
+  {
+    "level": "L3",
+    "question": "How many regions have a 2022 EGDI value greater than 0.6000?",
+    "answer": "Three regions (Americas, Asia, Europe).",
+    "evidence_hint": "Table 2.1, checking 2022 EGDI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2024 HCI between 193 UN Member States and Oceania.",
+    "answer": "0.0109.",
+    "evidence_hint": "Table 2.1, Oceania 2024 HCI (0.6603) - 193 UN Member States 2024 HCI (0.6494)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the smallest absolute difference between its 2024 OSI and 2024 TII values?",
+    "answer": "Oceania, with a difference of 0.0507.",
+    "evidence_hint": "Table 2.1, calculating |2024 OSI - 2024 TII| for all regions"
+  },
+  {
+    "level": "L3",
+    "question": "Is the 2024 EGDI value for the Americas higher or lower than the 193 UN Member States 2024 EGDI value?",
+    "answer": "Higher (0.6701 vs 0.6382).",
+    "evidence_hint": "Table 2.1, comparing Americas 2024 EGDI to 193 UN Member States 2024 EGDI"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in 2022 OSI between Europe and the Americas.",
+    "answer": "0.2114.",
+    "evidence_hint": "Table 2.1, Europe 2022 OSI (0.7699) - Americas 2022 OSI (0.5585)"
+  },
+  {
+    "level": "L3",
+    "question": "Which region had the largest absolute decrease in HCI from 2022 to 2024?",
+    "answer": "Oceania, with an absolute decrease of 0.0695.",
+    "evidence_hint": "Table 2.1, calculating 2022 HCI - 2024 HCI for all regions"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by their 2024 HCI values from highest to lowest.",
+    "answer": "Europe, Americas, Asia, Oceania, Africa.",
+    "evidence_hint": "Table 2.1, comparing 2024 HCI values across regions"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in percentage points between the highest and lowest regional percentage changes in EGDI?",
+    "answer": "5.4 percentage points.",
+    "evidence_hint": "Table 2.1, Asia (7.7%) - Europe (2.3%)"
+  }
+]

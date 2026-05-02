@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Golden Rule Insurance Company.",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rider Form Number?",
+    "answer": "SA-S-1884-GRI.",
+    "evidence_hint": "Top center of the page under the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the exhibit?",
+    "answer": "Outline of Vision Benefits Exhibit.",
+    "evidence_hint": "Top center of the page under EXHIBIT A."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two plans listed?",
+    "answer": "Plan A and Plan B.",
+    "evidence_hint": "Table headers for the two main sections."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum frequency for a Comprehensive Eye Exam in Plan A?",
+    "answer": "12 months.",
+    "evidence_hint": "Plan A table, Comprehensive Eye Exam row, Maximum Frequency column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cost-share for Lenses in Plan A?",
+    "answer": "$10 copay.",
+    "evidence_hint": "Plan A table, Lenses row, Cost-Share column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for Frames in Plan A?",
+    "answer": "$75 allowance.",
+    "evidence_hint": "Plan A table, Frames row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Network Provider benefit amount for Medically Necessary contacts in Plan A?",
+    "answer": "$500 allowance.",
+    "evidence_hint": "Plan A table, Medically Necessary row, Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for a Comprehensive Eye Exam in Plan B?",
+    "answer": "$50 allowance.",
+    "evidence_hint": "Plan B table, Comprehensive Eye Exam row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cost-share for Frames in Plan B?",
+    "answer": "None.",
+    "evidence_hint": "Plan B table, Frames row, Cost-Share column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for Medically Necessary contacts in Plan B?",
+    "answer": "$210 allowance.",
+    "evidence_hint": "Plan B table, Medically Necessary row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum frequency for Frames in Plan B?",
+    "answer": "12 months.",
+    "evidence_hint": "Plan B table, Frames row, Maximum Frequency column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Network Provider benefit amount for Elective contacts if not from select product group in Plan A?",
+    "answer": "$150 allowance.",
+    "evidence_hint": "Plan A table, Elective -if not from select product group row, Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for Elective contacts if from select product group in Plan B?",
+    "answer": "$105 allowance.",
+    "evidence_hint": "Plan B table, Elective -if from select product group row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cost-share for a Comprehensive Eye Exam in Plan B?",
+    "answer": "$10 copay.",
+    "evidence_hint": "Plan B table, Comprehensive Eye Exam row, Cost-Share column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for Single lenses in Plan A?",
+    "answer": "$40.",
+    "evidence_hint": "Plan A table, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for Bifocal lenses in Plan B?",
+    "answer": "$60.",
+    "evidence_hint": "Plan B table, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Network Provider benefit amount for Trifocal lenses in Plan A?",
+    "answer": "$80.",
+    "evidence_hint": "Plan A table, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Network Provider benefit amount for Frames in Plan A?",
+    "answer": "$150 allowance.",
+    "evidence_hint": "Plan A table, Frames row, Network Provider Benefit amount column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum frequency for Contacts in Plan A?",
+    "answer": "12 months.",
+    "evidence_hint": "Plan A table, Contacts row, Maximum Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what is the Network Provider benefit amount for a Comprehensive Eye Exam and what is the cost-share?",
+    "answer": "Covered in full after copay, with a $10 copay.",
+    "evidence_hint": "Plan A table, Comprehensive Eye Exam row, Cost-Share and Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan B, what are the Non-Network Provider benefit amounts for the three types of lenses?",
+    "answer": "Single-$40, Bifocal-$60, Trifocal-$80.",
+    "evidence_hint": "Plan B table, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, how does the Network Provider benefit amount differ between Elective contacts from a select product group versus not from a select product group?",
+    "answer": "From a select product group is Covered in full, while not from a select product group is a $150 allowance.",
+    "evidence_hint": "Plan A table, Elective contacts sub-rows, Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the description of Contacts between Plan A and Plan B?",
+    "answer": "Plan A specifies 'Contacts (in lieu of glasses)', while Plan B specifies 'Contacts (in addition to glasses)'.",
+    "evidence_hint": "Category of Benefit column for Contacts in both Plan A and Plan B tables."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan B, what is the Non-Network Provider benefit amount for Elective contacts regardless of whether they are from a select product group?",
+    "answer": "$105 allowance.",
+    "evidence_hint": "Plan B table, Elective contacts sub-rows, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "For a Non-Network Provider in Plan A, what is the allowance for Frames compared to Medically Necessary contacts?",
+    "answer": "Frames have a $75 allowance, and Medically Necessary contacts have a $210 allowance.",
+    "evidence_hint": "Plan A table, Frames and Medically Necessary rows, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, which Categories of Benefit have a $10 copay?",
+    "answer": "Comprehensive Eye Exam and Lenses.",
+    "evidence_hint": "Plan A table, Cost-Share column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan B, which Categories of Benefit have 'None' listed under Cost-Share?",
+    "answer": "Frames and Contacts (in addition to glasses).",
+    "evidence_hint": "Plan B table, Cost-Share column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Cost-Share and Network Provider benefit amount for Lenses?",
+    "answer": "The Cost-Share is a $10 copay, and the Network Provider benefit amount is Covered in full after copay.",
+    "evidence_hint": "Plan A table, Lenses row, Cost-Share and Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan B, what is the Maximum Frequency for all listed Categories of Benefit?",
+    "answer": "12 months.",
+    "evidence_hint": "Plan B table, Maximum Frequency column for all rows."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Non-Network Provider benefit amounts for a Comprehensive Eye Exam and Frames?",
+    "answer": "$50 allowance for a Comprehensive Eye Exam and $75 allowance for Frames.",
+    "evidence_hint": "Plan A table, Comprehensive Eye Exam and Frames rows, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two sub-categories under Elective Contacts in Plan A?",
+    "answer": "'-if from select product group' and '-if not from select product group'.",
+    "evidence_hint": "Plan A table, Category of Benefit column under Elective Contacts."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan B, what is the Cost-Share and Network Provider benefit amount for Frames?",
+    "answer": "The Cost-Share is None, and the Network Provider benefit amount is a $150 allowance.",
+    "evidence_hint": "Plan B table, Frames row, Cost-Share and Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan A, what are the Non-Network Provider benefit amounts for Medically Necessary contacts and Elective contacts (if from select product group)?",
+    "answer": "$210 allowance for Medically Necessary and $105 allowance for Elective (if from select product group).",
+    "evidence_hint": "Plan A table, Medically Necessary and Elective (-if from select product group) rows, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan B, what are the Network Provider and Non-Network Provider benefit amounts for Elective contacts if from select product group?",
+    "answer": "Covered in full for Network Provider and $105 allowance for Non-Network Provider.",
+    "evidence_hint": "Plan B table, Elective (-if from select product group) row, Network and Non-Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Non-Network Provider benefit amounts for Trifocal lenses in Plan A and Plan B?",
+    "answer": "$80 in both Plan A and Plan B.",
+    "evidence_hint": "Plan A and Plan B tables, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what is the Cost-Share for Contacts and Frames?",
+    "answer": "None for both Contacts and Frames.",
+    "evidence_hint": "Plan A table, Contacts and Frames rows, Cost-Share column."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan B, what are the Network Provider and Non-Network Provider benefit amounts for Medically Necessary contacts?",
+    "answer": "$500 allowance for Network Provider and $210 allowance for Non-Network Provider.",
+    "evidence_hint": "Plan B table, Medically Necessary row, Network and Non-Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Non-Network Provider benefit amounts for Single and Bifocal lenses?",
+    "answer": "Single-$40 and Bifocal-$60.",
+    "evidence_hint": "Plan A table, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Network Provider benefit amounts for Elective contacts if not from select product group in Plan A and Plan B?",
+    "answer": "$150 allowance in both Plan A and Plan B.",
+    "evidence_hint": "Plan A and Plan B tables, Elective (-if not from select product group) row, Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Non-Network Provider benefit amounts for Elective contacts if not from select product group and Medically Necessary contacts?",
+    "answer": "$105 allowance for Elective (if not from select product group) and $210 allowance for Medically Necessary.",
+    "evidence_hint": "Plan A table, Elective (-if not from select product group) and Medically Necessary rows, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan B, what is the Cost-Share for Lenses and Comprehensive Eye Exam?",
+    "answer": "$10 copay for both Lenses and Comprehensive Eye Exam.",
+    "evidence_hint": "Plan B table, Lenses and Comprehensive Eye Exam rows, Cost-Share column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Network Provider and Non-Network Provider benefit amounts for Frames?",
+    "answer": "$150 allowance for Network Provider and $75 allowance for Non-Network Provider.",
+    "evidence_hint": "Plan A table, Frames row, Network and Non-Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Non-Network Provider benefit amounts for Single lenses in Plan A and Plan B?",
+    "answer": "$40 in both Plan A and Plan B.",
+    "evidence_hint": "Plan A and Plan B tables, Lenses row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what is the Maximum Frequency for Lenses and Frames?",
+    "answer": "12 months for both Lenses and Frames.",
+    "evidence_hint": "Plan A table, Lenses and Frames rows, Maximum Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan B, what are the Network Provider and Non-Network Provider benefit amounts for a Comprehensive Eye Exam?",
+    "answer": "Covered in full after copay for Network Provider and $50 allowance for Non-Network Provider.",
+    "evidence_hint": "Plan B table, Comprehensive Eye Exam row, Network and Non-Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Network Provider and Non-Network Provider benefit amounts for Medically Necessary contacts?",
+    "answer": "$500 allowance for Network Provider and $210 allowance for Non-Network Provider.",
+    "evidence_hint": "Plan A table, Medically Necessary row, Network and Non-Network Provider Benefit amount columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Non-Network Provider benefit amounts for Frames in Plan A and Plan B?",
+    "answer": "$75 allowance in both Plan A and Plan B.",
+    "evidence_hint": "Plan A and Plan B tables, Frames row, Non-Network Provider Benefit amount column."
+  },
+  {
+    "level": "L2",
+    "question": "In Plan A, what are the Cost-Share and Maximum Frequency for a Comprehensive Eye Exam?",
+    "answer": "$10 copay and 12 months.",
+    "evidence_hint": "Plan A table, Comprehensive Eye Exam row, Cost-Share and Maximum Frequency columns."
+  },
+  {
+    "level": "L2",
+    "question": "For Plan B, what are the Cost-Share and Maximum Frequency for Lenses?",
+    "answer": "$10 copay and 12 months.",
+    "evidence_hint": "Plan B table, Lenses row, Cost-Share and Maximum Frequency columns."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Non-Network Provider allowance for Medically Necessary contacts than for Elective contacts (if from select product group) in Plan A?",
+    "answer": "$105.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Medically Necessary ($210) - Elective from select product group ($105)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the total Non-Network Provider allowance if a member gets a Comprehensive Eye Exam and Frames?",
+    "answer": "$125.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Comprehensive Eye Exam ($50) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the difference in the Network Provider allowance between Medically Necessary contacts and Elective contacts (if not from select product group)?",
+    "answer": "$350.",
+    "evidence_hint": "Plan A table, Network Provider Benefit amount column: Medically Necessary ($500) - Elective not from select product group ($150)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much higher is the Non-Network Provider allowance for Trifocal lenses compared to Single lenses?",
+    "answer": "$40.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Trifocal ($80) - Single ($40)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Cost-Share if a member gets both a Comprehensive Eye Exam and Lenses from a Network Provider?",
+    "answer": "$20.",
+    "evidence_hint": "Plan A table, Cost-Share column: Comprehensive Eye Exam ($10) + Lenses ($10)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the ratio of the Non-Network Provider allowance for Frames to the allowance for a Comprehensive Eye Exam?",
+    "answer": "1.5.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Frames ($75) / Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, how much more is the Network Provider allowance for Frames compared to the Non-Network Provider allowance for Frames?",
+    "answer": "$75.",
+    "evidence_hint": "Plan A table, Frames row: Network Provider ($150) - Non-Network Provider ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the total Non-Network Provider allowance for Bifocal lenses and a Comprehensive Eye Exam?",
+    "answer": "$110.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Bifocal ($60) + Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the difference in Non-Network Provider allowance between Trifocal lenses and Bifocal lenses?",
+    "answer": "$20.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Trifocal ($80) - Bifocal ($60)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Network Provider allowance for Medically Necessary contacts compared to the Non-Network Provider allowance for the same?",
+    "answer": "$290.",
+    "evidence_hint": "Plan B table, Medically Necessary row: Network Provider ($500) - Non-Network Provider ($210)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Single lenses and Frames?",
+    "answer": "$115.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Single ($40) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Network Provider allowance between Elective contacts (if not from select product group) and Frames?",
+    "answer": "$0.",
+    "evidence_hint": "Plan B table, Network Provider Benefit amount column: Elective not from select product group ($150) - Frames ($150)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Trifocal lenses and Frames?",
+    "answer": "$155.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Trifocal ($80) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Non-Network Provider allowance for Medically Necessary contacts compared to Frames?",
+    "answer": "$135.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Medically Necessary ($210) - Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Cost-Share for a Comprehensive Eye Exam, Lenses, and Frames?",
+    "answer": "$20.",
+    "evidence_hint": "Plan A table, Cost-Share column: Comprehensive Eye Exam ($10) + Lenses ($10) + Frames ($0)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Elective contacts (if not from select product group) and a Comprehensive Eye Exam?",
+    "answer": "$55.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Elective not from select product group ($105) - Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Bifocal lenses and Frames?",
+    "answer": "$135.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Bifocal ($60) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Network Provider allowance for Medically Necessary contacts compared to Elective contacts (if not from select product group)?",
+    "answer": "$350.",
+    "evidence_hint": "Plan B table, Network Provider Benefit amount column: Medically Necessary ($500) - Elective not from select product group ($150)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for a Comprehensive Eye Exam, Single lenses, and Frames?",
+    "answer": "$165.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Comprehensive Eye Exam ($50) + Single ($40) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Trifocal lenses and a Comprehensive Eye Exam?",
+    "answer": "$30.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Trifocal ($80) - Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Medically Necessary contacts and a Comprehensive Eye Exam?",
+    "answer": "$260.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Medically Necessary ($210) + Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Non-Network Provider allowance for Elective contacts (if from select product group) compared to Single lenses?",
+    "answer": "$65.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Elective from select product group ($105) - Single ($40)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Elective contacts (if not from select product group) and Frames?",
+    "answer": "$180.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Elective not from select product group ($105) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Bifocal lenses and Single lenses?",
+    "answer": "$20.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Bifocal ($60) - Single ($40)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Trifocal lenses and a Comprehensive Eye Exam?",
+    "answer": "$130.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Trifocal ($80) + Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Network Provider allowance for Frames compared to the Non-Network Provider allowance for a Comprehensive Eye Exam?",
+    "answer": "$100.",
+    "evidence_hint": "Plan B table: Network Provider Frames ($150) - Non-Network Provider Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Medically Necessary contacts and Frames?",
+    "answer": "$285.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Medically Necessary ($210) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Elective contacts (if from select product group) and Frames?",
+    "answer": "$30.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Elective from select product group ($105) - Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Elective contacts (if from select product group) and a Comprehensive Eye Exam?",
+    "answer": "$155.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Elective from select product group ($105) + Comprehensive Eye Exam ($50)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Non-Network Provider allowance for Trifocal lenses compared to Frames?",
+    "answer": "$5.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Trifocal ($80) - Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Bifocal lenses and Medically Necessary contacts?",
+    "answer": "$270.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Bifocal ($60) + Medically Necessary ($210)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Medically Necessary contacts and Trifocal lenses?",
+    "answer": "$130.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Medically Necessary ($210) - Trifocal ($80)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Single lenses and Medically Necessary contacts?",
+    "answer": "$250.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Single ($40) + Medically Necessary ($210)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Network Provider allowance for Elective contacts (if not from select product group) compared to the Non-Network Provider allowance for the same?",
+    "answer": "$45.",
+    "evidence_hint": "Plan B table, Elective not from select product group row: Network Provider ($150) - Non-Network Provider ($105)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Trifocal lenses and Medically Necessary contacts?",
+    "answer": "$290.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Trifocal ($80) + Medically Necessary ($210)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Medically Necessary contacts and Bifocal lenses?",
+    "answer": "$150.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Medically Necessary ($210) - Bifocal ($60)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for a Comprehensive Eye Exam, Bifocal lenses, and Frames?",
+    "answer": "$185.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Comprehensive Eye Exam ($50) + Bifocal ($60) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Non-Network Provider allowance for Medically Necessary contacts compared to Single lenses?",
+    "answer": "$170.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Medically Necessary ($210) - Single ($40)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for a Comprehensive Eye Exam, Trifocal lenses, and Frames?",
+    "answer": "$205.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Comprehensive Eye Exam ($50) + Trifocal ($80) + Frames ($75)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Elective contacts (if not from select product group) and Bifocal lenses?",
+    "answer": "$45.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Elective not from select product group ($105) - Bifocal ($60)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Elective contacts (if not from select product group) and Single lenses?",
+    "answer": "$145.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Elective not from select product group ($105) + Single ($40)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Non-Network Provider allowance for Elective contacts (if from select product group) compared to Trifocal lenses?",
+    "answer": "$25.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Elective from select product group ($105) - Trifocal ($80)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Elective contacts (if from select product group) and Bifocal lenses?",
+    "answer": "$165.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Elective from select product group ($105) + Bifocal ($60)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Frames and Single lenses?",
+    "answer": "$35.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Frames ($75) - Single ($40)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Elective contacts (if not from select product group) and Trifocal lenses?",
+    "answer": "$185.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Elective not from select product group ($105) + Trifocal ($80)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Non-Network Provider allowance for Frames compared to Bifocal lenses?",
+    "answer": "$15.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Frames ($75) - Bifocal ($60)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for Medically Necessary contacts and Elective contacts (if not from select product group)?",
+    "answer": "$315.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Medically Necessary ($210) + Elective not from select product group ($105)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, what is the difference in Non-Network Provider allowance between Elective contacts (if not from select product group) and Trifocal lenses?",
+    "answer": "$25.",
+    "evidence_hint": "Plan B table, Non-Network Provider Benefit amount column: Elective not from select product group ($105) - Trifocal ($80)."
+  },
+  {
+    "level": "L3",
+    "question": "For Plan A, what is the total Non-Network Provider allowance for a Comprehensive Eye Exam, Single lenses, Frames, and Medically Necessary contacts?",
+    "answer": "$375.",
+    "evidence_hint": "Plan A table, Non-Network Provider Benefit amount column: Comprehensive Eye Exam ($50) + Single ($40) + Frames ($75) + Medically Necessary ($210)."
+  },
+  {
+    "level": "L3",
+    "question": "In Plan B, how much more is the Network Provider allowance for Medically Necessary contacts compared to the Non-Network Provider allowance for a Comprehensive Eye Exam?",
+    "answer": "$450.",
+    "evidence_hint": "Plan B table: Network Provider Medically Necessary ($500) - Non-Network Provider Comprehensive Eye Exam ($50)."
+  }
+]

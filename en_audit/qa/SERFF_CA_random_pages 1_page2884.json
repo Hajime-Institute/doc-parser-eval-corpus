@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Group Name listed on the document?",
+    "answer": "Zurich North America",
+    "evidence_hint": "Top left of the page under 'Group Name:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the NAIC Group Code?",
+    "answer": "212",
+    "evidence_hint": "Top right area next to 'NAIC Group Code:'"
+  },
+  {
+    "level": "L1",
+    "question": "Name the first company listed under Company Name(s).",
+    "answer": "Maryland Casualty Company",
+    "evidence_hint": "First row under 'Company Name (s):'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the NAIC Company Code for Assurance Company of America?",
+    "answer": "19305",
+    "evidence_hint": "Row corresponding to Assurance Company of America under 'NAIC Company Code:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the NAIC Company Code for Northern Insurance Company of New York?",
+    "answer": "19372",
+    "evidence_hint": "Row corresponding to Northern Insurance Company of New York under 'NAIC Company Code:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the NAIC Company Code for American Zurich Insurance Company?",
+    "answer": "40142",
+    "evidence_hint": "Row corresponding to American Zurich Insurance Company under 'NAIC Company Code:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Countrywide Direct Earned Premium for Prop 103 Lines of Business for the Group in 2003?",
+    "answer": "$ 9,764,427,245",
+    "evidence_hint": "Cell intersecting 'Countrywide Direct Earned Premium...' and '2003'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Countrywide Direct Earned Premium for Prop 103 Lines of Business for the Group in 2004?",
+    "answer": "$ 9,294,483,975",
+    "evidence_hint": "Cell intersecting 'Countrywide Direct Earned Premium...' and '2004'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Countrywide Direct Earned Premium for Prop 103 Lines of Business for the Group in 2005?",
+    "answer": "$ 9,323,190,850",
+    "evidence_hint": "Cell intersecting 'Countrywide Direct Earned Premium...' and '2005'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Cash & Salary for the 1st Highest Paid in 2003?",
+    "answer": "$ 1,249,072",
+    "evidence_hint": "Cell intersecting '1st Highest Paid' and '2003 Cash & Salary'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Bonus for the 2nd Highest Paid in 2003?",
+    "answer": "$ 108,945",
+    "evidence_hint": "Cell intersecting '2nd Highest Paid' and '2003 Bonus'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total compensation for the 3rd Highest Paid in 2003?",
+    "answer": "$ 851,385",
+    "evidence_hint": "Cell intersecting '3rd Highest Paid' and '2003 Total'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Cash & Salary for the 4th Highest Paid in 2004?",
+    "answer": "$ 571,819",
+    "evidence_hint": "Cell intersecting '4th Highest Paid' and '2004 Cash & Salary'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Bonus for the 5th Highest Paid in 2004?",
+    "answer": "$ 466,290",
+    "evidence_hint": "Cell intersecting '5th Highest Paid' and '2004 Bonus'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total compensation for the 1st Highest Paid in 2005?",
+    "answer": "$ 2,944,670",
+    "evidence_hint": "Cell intersecting '1st Highest Paid' and '2005 Total'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Cash & Salary for the 2nd Highest Paid in 2005?",
+    "answer": "$ 782,716",
+    "evidence_hint": "Cell intersecting '2nd Highest Paid' and '2005 Cash & Salary'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Bonus for the 3rd Highest Paid in 2005?",
+    "answer": "$ 925,222",
+    "evidence_hint": "Cell intersecting '3rd Highest Paid' and '2005 Bonus'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total compensation for the 4th Highest Paid in 2005?",
+    "answer": "$ 1,821,472",
+    "evidence_hint": "Cell intersecting '4th Highest Paid' and '2005 Total'"
+  },
+  {
+    "level": "L1",
+    "question": "What sections of the California Code of Regulations are referenced in the header?",
+    "answer": "Section 2644.10 and 2646.3",
+    "evidence_hint": "Text below the main title 'EXECUTIVE COMPENSATION EXHIBIT'"
+  },
+  {
+    "level": "L1",
+    "question": "What branch of the CDI is listed in the footer?",
+    "answer": "RATE REGULATION BRANCH",
+    "evidence_hint": "Bottom left footer text"
+  },
+  {
+    "level": "L2",
+    "question": "Which company corresponds to NAIC Company Code 19356?",
+    "answer": "Maryland Casualty Company",
+    "evidence_hint": "Match NAIC Company Code 19356 to the adjacent Company Name"
+  },
+  {
+    "level": "L2",
+    "question": "What is the NAIC Company Code for the company listed immediately after Assurance Company of America?",
+    "answer": "19372",
+    "evidence_hint": "Find Assurance Company of America, look at the next row (Northern Insurance Company of New York), and find its code"
+  },
+  {
+    "level": "L2",
+    "question": "In 2003, what was the total compensation for the executive who received a $600,000 bonus?",
+    "answer": "$ 1,849,072",
+    "evidence_hint": "Find $600,000 in 2003 Bonus column, then look at the Total column in the same row"
+  },
+  {
+    "level": "L2",
+    "question": "What was the bonus in 2004 for the executive whose Cash & Salary was $448,720?",
+    "answer": "$ 863,739",
+    "evidence_hint": "Find $448,720 in 2004 Cash & Salary column, then look at the Bonus column in the same row"
+  },
+  {
+    "level": "L2",
+    "question": "For the 5th Highest Paid executive in 2005, what were the Cash & Salary and Bonus amounts?",
+    "answer": "Cash & Salary: $ 494,725, Bonus: $ 1,125,545",
+    "evidence_hint": "Locate 5th Highest Paid row, then read the 2005 Cash & Salary and Bonus columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which year had a Countrywide Direct Earned Premium of $ 9,294,483,975?",
+    "answer": "2004",
+    "evidence_hint": "Find $ 9,294,483,975 in the Premium row and look at the year column header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the total compensation for the 2nd Highest Paid executive in the year with a Countrywide Direct Earned Premium of $ 9,323,190,850?",
+    "answer": "$ 2,767,172",
+    "evidence_hint": "Identify the year as 2005, then find the Total for 2nd Highest Paid in 2005"
+  },
+  {
+    "level": "L2",
+    "question": "In the year 2004, what was the Cash & Salary for the executive who had a total compensation of $ 1,080,216?",
+    "answer": "$ 427,600",
+    "evidence_hint": "Find $ 1,080,216 in 2004 Total column, then look at the Cash & Salary column in the same row"
+  },
+  {
+    "level": "L2",
+    "question": "What was the bonus for the 1st Highest Paid executive in the year 2005?",
+    "answer": "$ 1,922,958",
+    "evidence_hint": "Locate 1st Highest Paid row and 2005 Bonus column"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the NAIC Company Code for the company listed last under 'Company Name (s)'.",
+    "answer": "40142",
+    "evidence_hint": "Find the last company (American Zurich Insurance Company) and read its NAIC Company Code"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cash & Salary for the 3rd Highest Paid executive in 2003?",
+    "answer": "$ 479,085",
+    "evidence_hint": "Locate 3rd Highest Paid row and 2003 Cash & Salary column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total compensation for the 4th Highest Paid executive in 2004?",
+    "answer": "$ 1,034,090",
+    "evidence_hint": "Locate 4th Highest Paid row and 2004 Total column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Bonus for the 2nd Highest Paid executive in 2005?",
+    "answer": "$ 1,984,456",
+    "evidence_hint": "Locate 2nd Highest Paid row and 2005 Bonus column"
+  },
+  {
+    "level": "L2",
+    "question": "In 2003, which executive group received a bonus of $179,339?",
+    "answer": "4th Highest Paid",
+    "evidence_hint": "Find $179,339 in 2003 Bonus column and read the Group name"
+  },
+  {
+    "level": "L2",
+    "question": "In 2004, which executive group received a total compensation of $ 972,595?",
+    "answer": "5th Highest Paid",
+    "evidence_hint": "Find $ 972,595 in 2004 Total column and read the Group name"
+  },
+  {
+    "level": "L2",
+    "question": "In 2005, which executive group received a Cash & Salary of $ 1,019,148?",
+    "answer": "3rd Highest Paid",
+    "evidence_hint": "Find $ 1,019,148 in 2005 Cash & Salary column and read the Group name"
+  },
+  {
+    "level": "L2",
+    "question": "What is the total compensation for the 1st Highest Paid executive in the year 2003?",
+    "answer": "$ 1,849,072",
+    "evidence_hint": "Locate 1st Highest Paid row and 2003 Total column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Bonus for the 5th Highest Paid executive in 2003?",
+    "answer": "$ 74,085",
+    "evidence_hint": "Locate 5th Highest Paid row and 2003 Bonus column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cash & Salary for the 1st Highest Paid executive in 2004?",
+    "answer": "$ 1,283,755",
+    "evidence_hint": "Locate 1st Highest Paid row and 2004 Cash & Salary column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total compensation for the 2nd Highest Paid executive in 2004?",
+    "answer": "$ 1,312,459",
+    "evidence_hint": "Locate 2nd Highest Paid row and 2004 Total column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Bonus for the 3rd Highest Paid executive in 2004?",
+    "answer": "$ 652,616",
+    "evidence_hint": "Locate 3rd Highest Paid row and 2004 Bonus column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cash & Salary for the 4th Highest Paid executive in 2005?",
+    "answer": "$ 846,472",
+    "evidence_hint": "Locate 4th Highest Paid row and 2005 Cash & Salary column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total compensation for the 5th Highest Paid executive in 2005?",
+    "answer": "$ 1,620,270",
+    "evidence_hint": "Locate 5th Highest Paid row and 2005 Total column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Bonus for the 4th Highest Paid executive in 2005?",
+    "answer": "$ 975,000",
+    "evidence_hint": "Locate 4th Highest Paid row and 2005 Bonus column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cash & Salary for the 2nd Highest Paid executive in 2003?",
+    "answer": "$ 881,260",
+    "evidence_hint": "Locate 2nd Highest Paid row and 2003 Cash & Salary column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total compensation for the 3rd Highest Paid executive in 2005?",
+    "answer": "$ 1,944,370",
+    "evidence_hint": "Locate 3rd Highest Paid row and 2005 Total column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Bonus for the 1st Highest Paid executive in 2004?",
+    "answer": "$ 2,286,825",
+    "evidence_hint": "Locate 1st Highest Paid row and 2004 Bonus column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cash & Salary for the 5th Highest Paid executive in 2004?",
+    "answer": "$ 506,305",
+    "evidence_hint": "Locate 5th Highest Paid row and 2004 Cash & Salary column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total compensation for the 4th Highest Paid executive in 2003?",
+    "answer": "$ 723,696",
+    "evidence_hint": "Locate 4th Highest Paid row and 2003 Total column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Bonus for the 3rd Highest Paid executive in 2003?",
+    "answer": "$ 372,300",
+    "evidence_hint": "Locate 3rd Highest Paid row and 2003 Bonus column"
+  },
+  {
+    "level": "L3",
+    "question": "Did the Countrywide Direct Earned Premium increase or decrease from 2003 to 2004?",
+    "answer": "It decreased from $ 9,764,427,245 to $ 9,294,483,975.",
+    "evidence_hint": "Compare 2003 Premium ($ 9,764,427,245) to 2004 Premium ($ 9,294,483,975)"
+  },
+  {
+    "level": "L3",
+    "question": "Did the Countrywide Direct Earned Premium increase or decrease from 2004 to 2005?",
+    "answer": "It increased from $ 9,294,483,975 to $ 9,323,190,850.",
+    "evidence_hint": "Compare 2004 Premium ($ 9,294,483,975) to 2005 Premium ($ 9,323,190,850)"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Countrywide Direct Earned Premium?",
+    "answer": "2003, with $ 9,764,427,245.",
+    "evidence_hint": "Compare premiums across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Countrywide Direct Earned Premium?",
+    "answer": "2004, with $ 9,294,483,975.",
+    "evidence_hint": "Compare premiums across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Countrywide Direct Earned Premium between 2003 and 2004?",
+    "answer": "$ 469,943,270",
+    "evidence_hint": "Calculate $ 9,764,427,245 - $ 9,294,483,975"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Countrywide Direct Earned Premium between 2004 and 2005?",
+    "answer": "$ 28,706,875",
+    "evidence_hint": "Calculate $ 9,323,190,850 - $ 9,294,483,975"
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, what is the sum of the Total compensation for the 1st and 2nd Highest Paid executives?",
+    "answer": "$ 2,839,277",
+    "evidence_hint": "Calculate $ 1,849,072 + $ 990,205"
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, what is the sum of the Total compensation for the 1st and 2nd Highest Paid executives?",
+    "answer": "$ 4,883,039",
+    "evidence_hint": "Calculate $ 3,570,580 + $ 1,312,459"
+  },
+  {
+    "level": "L3",
+    "question": "In 2005, what is the sum of the Total compensation for the 1st and 2nd Highest Paid executives?",
+    "answer": "$ 5,711,842",
+    "evidence_hint": "Calculate $ 2,944,670 + $ 2,767,172"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Total compensation for the 1st Highest Paid executive?",
+    "answer": "2004, with $ 3,570,580.",
+    "evidence_hint": "Compare 1st Highest Paid Total across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Total compensation for the 1st Highest Paid executive?",
+    "answer": "2003, with $ 1,849,072.",
+    "evidence_hint": "Compare 1st Highest Paid Total across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, did the 4th Highest Paid executive have a higher Cash & Salary than the 5th Highest Paid executive?",
+    "answer": "No, the 4th Highest Paid had $ 544,357, while the 5th Highest Paid had $ 555,521.",
+    "evidence_hint": "Compare 2003 Cash & Salary for 4th and 5th Highest Paid"
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, did the 4th Highest Paid executive have a higher Cash & Salary than the 5th Highest Paid executive?",
+    "answer": "Yes, the 4th Highest Paid had $ 571,819, while the 5th Highest Paid had $ 506,305.",
+    "evidence_hint": "Compare 2004 Cash & Salary for 4th and 5th Highest Paid"
+  },
+  {
+    "level": "L3",
+    "question": "In 2005, did the 4th Highest Paid executive have a higher Cash & Salary than the 5th Highest Paid executive?",
+    "answer": "Yes, the 4th Highest Paid had $ 846,472, while the 5th Highest Paid had $ 494,725.",
+    "evidence_hint": "Compare 2005 Cash & Salary for 4th and 5th Highest Paid"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Bonus paid to the top 3 highest paid executives in 2003?",
+    "answer": "$ 1,081,245",
+    "evidence_hint": "Calculate $ 600,000 + $ 108,945 + $ 372,300"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Bonus paid to the top 3 highest paid executives in 2004?",
+    "answer": "$ 3,803,180",
+    "evidence_hint": "Calculate $ 2,286,825 + $ 863,739 + $ 652,616"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Bonus paid to the top 3 highest paid executives in 2005?",
+    "answer": "$ 4,832,636",
+    "evidence_hint": "Calculate $ 1,922,958 + $ 1,984,456 + $ 925,222"
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, was the Bonus for the 1st Highest Paid executive greater than or less than their Cash & Salary?",
+    "answer": "Less than. Bonus was $ 600,000 and Cash & Salary was $ 1,249,072.",
+    "evidence_hint": "Compare 2003 Bonus and Cash & Salary for 1st Highest Paid"
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, was the Bonus for the 1st Highest Paid executive greater than or less than their Cash & Salary?",
+    "answer": "Greater than. Bonus was $ 2,286,825 and Cash & Salary was $ 1,283,755.",
+    "evidence_hint": "Compare 2004 Bonus and Cash & Salary for 1st Highest Paid"
+  },
+  {
+    "level": "L3",
+    "question": "In 2005, was the Bonus for the 1st Highest Paid executive greater than or less than their Cash & Salary?",
+    "answer": "Greater than. Bonus was $ 1,922,958 and Cash & Salary was $ 1,021,712.",
+    "evidence_hint": "Compare 2005 Bonus and Cash & Salary for 1st Highest Paid"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total compensation for the 1st Highest Paid executive increase from 2003 to 2004?",
+    "answer": "$ 1,721,508",
+    "evidence_hint": "Calculate $ 3,570,580 - $ 1,849,072"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total compensation for the 1st Highest Paid executive decrease from 2004 to 2005?",
+    "answer": "$ 625,910",
+    "evidence_hint": "Calculate $ 3,570,580 - $ 2,944,670"
+  },
+  {
+    "level": "L3",
+    "question": "Which executive rank in 2005 received the highest Bonus?",
+    "answer": "The 2nd Highest Paid, with $ 1,984,456.",
+    "evidence_hint": "Compare all values in the 2005 Bonus column"
+  },
+  {
+    "level": "L3",
+    "question": "Which executive rank in 2004 received the highest Bonus?",
+    "answer": "The 1st Highest Paid, with $ 2,286,825.",
+    "evidence_hint": "Compare all values in the 2004 Bonus column"
+  },
+  {
+    "level": "L3",
+    "question": "Which executive rank in 2003 received the lowest Bonus?",
+    "answer": "The 5th Highest Paid, with $ 74,085.",
+    "evidence_hint": "Compare all values in the 2003 Bonus column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Cash & Salary between the 1st and 2nd Highest Paid executives in 2003?",
+    "answer": "$ 367,812",
+    "evidence_hint": "Calculate $ 1,249,072 - $ 881,260"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Cash & Salary between the 1st and 2nd Highest Paid executives in 2004?",
+    "answer": "$ 835,035",
+    "evidence_hint": "Calculate $ 1,283,755 - $ 448,720"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Cash & Salary between the 1st and 2nd Highest Paid executives in 2005?",
+    "answer": "$ 238,996",
+    "evidence_hint": "Calculate $ 1,021,712 - $ 782,716"
+  },
+  {
+    "level": "L3",
+    "question": "In 2005, what is the sum of the Total compensation for all five highest paid executives?",
+    "answer": "$ 11,097,954",
+    "evidence_hint": "Calculate $ 2,944,670 + $ 2,767,172 + $ 1,944,370 + $ 1,821,472 + $ 1,620,270"
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, what is the sum of the Total compensation for all five highest paid executives?",
+    "answer": "$ 7,969,940",
+    "evidence_hint": "Calculate $ 3,570,580 + $ 1,312,459 + $ 1,080,216 + $ 1,034,090 + $ 972,595"
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, what is the sum of the Total compensation for all five highest paid executives?",
+    "answer": "$ 5,043,964",
+    "evidence_hint": "Calculate $ 1,849,072 + $ 990,205 + $ 851,385 + $ 723,696 + $ 629,606"
+  },
+  {
+    "level": "L3",
+    "question": "Between 2003 and 2005, which year had the highest Total compensation for the 5th Highest Paid executive?",
+    "answer": "2005, with $ 1,620,270.",
+    "evidence_hint": "Compare 5th Highest Paid Total across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "Between 2003 and 2005, which year had the lowest Total compensation for the 5th Highest Paid executive?",
+    "answer": "2003, with $ 629,606.",
+    "evidence_hint": "Compare 5th Highest Paid Total across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "How many companies are listed under 'Company Name (s)' for NAIC Group Code 212?",
+    "answer": "Four companies are listed.",
+    "evidence_hint": "Count the rows under 'Company Name (s):'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Total compensation for the 1st Highest Paid executive across the three years (2003, 2004, 2005)?",
+    "answer": "$ 2,788,107.33",
+    "evidence_hint": "Calculate ($ 1,849,072 + $ 3,570,580 + $ 2,944,670) / 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Bonus paid to the 1st Highest Paid executive across all three years?",
+    "answer": "$ 4,809,783",
+    "evidence_hint": "Calculate $ 600,000 + $ 2,286,825 + $ 1,922,958"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Cash & Salary paid to the 1st Highest Paid executive across all three years?",
+    "answer": "$ 3,554,539",
+    "evidence_hint": "Calculate $ 1,249,072 + $ 1,283,755 + $ 1,021,712"
+  },
+  {
+    "level": "L3",
+    "question": "In 2005, how much more was the Bonus of the 2nd Highest Paid executive compared to the 1st Highest Paid executive?",
+    "answer": "$ 61,498",
+    "evidence_hint": "Calculate $ 1,984,456 - $ 1,922,958"
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, how much more was the Total compensation of the 1st Highest Paid executive compared to the 2nd Highest Paid executive?",
+    "answer": "$ 2,258,121",
+    "evidence_hint": "Calculate $ 3,570,580 - $ 1,312,459"
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, how much more was the Total compensation of the 1st Highest Paid executive compared to the 2nd Highest Paid executive?",
+    "answer": "$ 858,867",
+    "evidence_hint": "Calculate $ 1,849,072 - $ 990,205"
+  },
+  {
+    "level": "L3",
+    "question": "Which year shows the smallest gap in Total compensation between the 1st and 2nd Highest Paid executives?",
+    "answer": "2005, with a gap of $ 177,498.",
+    "evidence_hint": "Compare the differences: 2003 ($ 858,867), 2004 ($ 2,258,121), 2005 ($ 177,498)"
+  },
+  {
+    "level": "L3",
+    "question": "Which year shows the largest gap in Total compensation between the 1st and 2nd Highest Paid executives?",
+    "answer": "2004, with a gap of $ 2,258,121.",
+    "evidence_hint": "Compare the differences: 2003 ($ 858,867), 2004 ($ 2,258,121), 2005 ($ 177,498)"
+  },
+  {
+    "level": "L3",
+    "question": "In 2005, what is the combined Bonus for the 4th and 5th Highest Paid executives?",
+    "answer": "$ 2,100,545",
+    "evidence_hint": "Calculate $ 975,000 + $ 1,125,545"
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, what is the combined Bonus for the 4th and 5th Highest Paid executives?",
+    "answer": "$ 928,561",
+    "evidence_hint": "Calculate $ 462,271 + $ 466,290"
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, what is the combined Bonus for the 4th and 5th Highest Paid executives?",
+    "answer": "$ 253,424",
+    "evidence_hint": "Calculate $ 179,339 + $ 74,085"
+  },
+  {
+    "level": "L3",
+    "question": "Did the 3rd Highest Paid executive's Total compensation increase every year from 2003 to 2005?",
+    "answer": "Yes, it went from $ 851,385 in 2003 to $ 1,080,216 in 2004 to $ 1,944,370 in 2005.",
+    "evidence_hint": "Compare 3rd Highest Paid Total across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "Did the 2nd Highest Paid executive's Cash & Salary increase every year from 2003 to 2005?",
+    "answer": "No, it decreased from $ 881,260 in 2003 to $ 448,720 in 2004, then increased to $ 782,716 in 2005.",
+    "evidence_hint": "Compare 2nd Highest Paid Cash & Salary across 2003, 2004, and 2005"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Countrywide Direct Earned Premium across the three years?",
+    "answer": "$ 469,943,270",
+    "evidence_hint": "Calculate $ 9,764,427,245 (2003) - $ 9,294,483,975 (2004)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total compensation between the 1st and 5th Highest Paid executives in 2005?",
+    "answer": "$ 1,324,400",
+    "evidence_hint": "Calculate $ 2,944,670 - $ 1,620,270"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total compensation between the 1st and 5th Highest Paid executives in 2003?",
+    "answer": "$ 1,219,466",
+    "evidence_hint": "Calculate $ 1,849,072 - $ 629,606"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the product manual name?",
+    "answer": "Epack3 Product Manual.",
+    "evidence_hint": "Top right text 'Epack3 Product Manual'"
+  },
+  {
+    "level": "L1",
+    "question": "What state is this page for?",
+    "answer": "California (04).",
+    "evidence_hint": "Top right text 'California (04) State Pages'"
+  },
+  {
+    "level": "L1",
+    "question": "What liability section is covered?",
+    "answer": "Employment Practices Liability.",
+    "evidence_hint": "Section header 'Employment Practices Liability'"
+  },
+  {
+    "level": "L1",
+    "question": "Which table is deleted and replaced?",
+    "answer": "Table EPL.1.",
+    "evidence_hint": "Text below section header 'Table EPL.1 is deleted and replaced by the following:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 1?",
+    "answer": "505.",
+    "evidence_hint": "Table EPL.1, row 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 10?",
+    "answer": "952.",
+    "evidence_hint": "Table EPL.1, row 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 100?",
+    "answer": "5,624.",
+    "evidence_hint": "Table EPL.1, row 6"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 1,000?",
+    "answer": "36,794.",
+    "evidence_hint": "Table EPL.1, row 11"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 10,000?",
+    "answer": "155,176.",
+    "evidence_hint": "Table EPL.1, row 15"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 100,000?",
+    "answer": "464,015.",
+    "evidence_hint": "Table EPL.1, row 19"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base premium for a headcount of 500,000?",
+    "answer": "983,046.",
+    "evidence_hint": "Table EPL.1, row 23"
+  },
+  {
+    "level": "L1",
+    "question": "Which table is introduced below Table EPL.1?",
+    "answer": "Table EPL.20.",
+    "evidence_hint": "Text below Table EPL.1 'Table EPL.20 is introduced below.'"
+  },
+  {
+    "level": "L1",
+    "question": "What factor applies to Los Angeles County, CA?",
+    "answer": "1.152.",
+    "evidence_hint": "Table EPL.20, row 3"
+  },
+  {
+    "level": "L1",
+    "question": "What factor applies to Orange County, CA?",
+    "answer": "1.152.",
+    "evidence_hint": "Table EPL.20, row 4"
+  },
+  {
+    "level": "L1",
+    "question": "What factor applies to 'All Other' domicile locations?",
+    "answer": "1.000.",
+    "evidence_hint": "Table EPL.20, last row"
+  },
+  {
+    "level": "L1",
+    "question": "Between which steps of the rating algorithm is Table EPL.20 used?",
+    "answer": "Between steps (e) and (f).",
+    "evidence_hint": "Text above Table EPL.20 'falls between steps (e) and (f)'"
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical operation is applied to the result of step (e)?",
+    "answer": "Multiply by the factor.",
+    "evidence_hint": "Text above Table EPL.20 'Multiply the result of step (e) by this factor'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Ventura County, CA?",
+    "answer": "1.152.",
+    "evidence_hint": "Table EPL.20, row 10"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for San Diego County, CA?",
+    "answer": "1.152.",
+    "evidence_hint": "Table EPL.20, row 7"
+  },
+  {
+    "level": "L1",
+    "question": "What company logo appears at the top left?",
+    "answer": "CNA.",
+    "evidence_hint": "Top left logo"
+  },
+  {
+    "level": "L2",
+    "question": "What is the base premium for a headcount of 50, and what is it for 500?",
+    "answer": "3,052 and 18,921 respectively.",
+    "evidence_hint": "Table EPL.1, rows 5 and 9"
+  },
+  {
+    "level": "L2",
+    "question": "If an account is in Kern County, CA, what factor is used, and what table provides this?",
+    "answer": "1.152, provided by Table EPL.20.",
+    "evidence_hint": "Table EPL.20 and text above it"
+  },
+  {
+    "level": "L2",
+    "question": "What are the base premiums for headcounts of 25 and 250?",
+    "answer": "1,944 and 11,142 respectively.",
+    "evidence_hint": "Table EPL.1, rows 4 and 7"
+  },
+  {
+    "level": "L2",
+    "question": "Which two counties are listed immediately before and after Orange County, CA in Table EPL.20?",
+    "answer": "Los Angeles County, CA and Riverside County, CA.",
+    "evidence_hint": "Table EPL.20, rows 3, 4, 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the base premium for the highest headcount listed in Table EPL.1?",
+    "answer": "983,046 for a headcount of 500,000.",
+    "evidence_hint": "Table EPL.1, last row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the base premium for the lowest headcount listed in Table EPL.1?",
+    "answer": "505 for a headcount of 1.",
+    "evidence_hint": "Table EPL.1, first row"
+  },
+  {
+    "level": "L2",
+    "question": "How many counties are explicitly listed in Table EPL.20 before 'All Other'?",
+    "answer": "10 counties.",
+    "evidence_hint": "Table EPL.20, counting rows 1-10"
+  },
+  {
+    "level": "L2",
+    "question": "What is the base premium for 15,000 headcount compared to 150,000 headcount?",
+    "answer": "172,408 and 779,763 respectively.",
+    "evidence_hint": "Table EPL.1, rows 16 and 20"
+  },
+  {
+    "level": "L2",
+    "question": "What factor applies to San Luis Obispo, CA, and what step follows its application?",
+    "answer": "1.152, followed by step (f).",
+    "evidence_hint": "Table EPL.20 row 8 and text above it"
+  },
+  {
+    "level": "L2",
+    "question": "What is the base premium for 3,000 headcount, and what is it for 5,000 headcount?",
+    "answer": "102,634 and 125,850 respectively.",
+    "evidence_hint": "Table EPL.1, rows 13 and 14"
+  },
+  {
+    "level": "L2",
+    "question": "Which table provides the base premium for a headcount of 2,000, and what is the amount?",
+    "answer": "Table EPL.1 provides the amount of 41,580.",
+    "evidence_hint": "Table EPL.1, row 12 and text above it"
+  },
+  {
+    "level": "L2",
+    "question": "For headcounts of 25,000 and 250,000, what are the respective base premiums listed?",
+    "answer": "222,649 and 945,642.",
+    "evidence_hint": "Table EPL.1, rows 17 and 22"
+  },
+  {
+    "level": "L2",
+    "question": "What factor applies to Imperial County, CA, and what factor applies to locations not listed?",
+    "answer": "1.152 for Imperial County, and 1.000 for locations not listed (All Other).",
+    "evidence_hint": "Table EPL.20, rows 1 and 11"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the base premiums corresponding to headcounts of 350 and 750.",
+    "answer": "14,169 and 21,919 respectively.",
+    "evidence_hint": "Table EPL.1, rows 8 and 10"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the base premiums for 200,000 and 500,000 headcounts; what are they?",
+    "answer": "913,108 and 983,046 respectively.",
+    "evidence_hint": "Table EPL.1, rows 21 and 23"
+  },
+  {
+    "level": "L2",
+    "question": "What factor applies to Santa Barbara County, CA, and what table is it in?",
+    "answer": "1.152, located in Table EPL.20.",
+    "evidence_hint": "Table EPL.20, row 9 and text above it"
+  },
+  {
+    "level": "L2",
+    "question": "Find the base premiums for the second and third lowest headcounts in Table EPL.1.",
+    "answer": "609 for 5 headcount, and 952 for 10 headcount.",
+    "evidence_hint": "Table EPL.1, rows 2 and 3"
+  },
+  {
+    "level": "L2",
+    "question": "What base premiums are assigned to headcounts of 50,000 and 100,000?",
+    "answer": "284,801 and 464,015 respectively.",
+    "evidence_hint": "Table EPL.1, rows 18 and 19"
+  },
+  {
+    "level": "L2",
+    "question": "Give the base premiums for headcounts of 100 and 1,000.",
+    "answer": "5,624 and 36,794 respectively.",
+    "evidence_hint": "Table EPL.1, rows 6 and 11"
+  },
+  {
+    "level": "L2",
+    "question": "What factor applies to San Bernardino County, CA, and what step precedes its application?",
+    "answer": "1.152, preceded by step (e).",
+    "evidence_hint": "Table EPL.20, row 6 and text above it"
+  },
+  {
+    "level": "L2",
+    "question": "What are the base premium values for 150,000 and 200,000 headcounts?",
+    "answer": "779,763 and 913,108 respectively.",
+    "evidence_hint": "Table EPL.1, rows 20 and 21"
+  },
+  {
+    "level": "L2",
+    "question": "State the base premiums for headcounts of 250 and 350.",
+    "answer": "11,142 and 14,169 respectively.",
+    "evidence_hint": "Table EPL.1, rows 7 and 8"
+  },
+  {
+    "level": "L2",
+    "question": "For headcounts of 10,000 and 15,000, what base premiums apply?",
+    "answer": "155,176 and 172,408 respectively.",
+    "evidence_hint": "Table EPL.1, rows 15 and 16"
+  },
+  {
+    "level": "L2",
+    "question": "What base premiums correspond to 1,000 and 2,000 headcounts?",
+    "answer": "36,794 and 41,580 respectively.",
+    "evidence_hint": "Table EPL.1, rows 11 and 12"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the base premiums for 2,000 and 3,000 headcounts.",
+    "answer": "41,580 and 102,634 respectively.",
+    "evidence_hint": "Table EPL.1, rows 12 and 13"
+  },
+  {
+    "level": "L2",
+    "question": "Find the base premiums for 5,000 and 10,000 headcounts.",
+    "answer": "125,850 and 155,176 respectively.",
+    "evidence_hint": "Table EPL.1, rows 14 and 15"
+  },
+  {
+    "level": "L2",
+    "question": "What are the base premiums for 25,000 and 50,000 headcounts?",
+    "answer": "222,649 and 284,801 respectively.",
+    "evidence_hint": "Table EPL.1, rows 17 and 18"
+  },
+  {
+    "level": "L2",
+    "question": "Give the base premiums for 100,000 and 150,000 headcounts.",
+    "answer": "464,015 and 779,763 respectively.",
+    "evidence_hint": "Table EPL.1, rows 19 and 20"
+  },
+  {
+    "level": "L2",
+    "question": "State the base premiums for 200,000 and 250,000 headcounts.",
+    "answer": "913,108 and 945,642 respectively.",
+    "evidence_hint": "Table EPL.1, rows 21 and 22"
+  },
+  {
+    "level": "L2",
+    "question": "What base premiums are listed for 250,000 and 500,000 headcounts?",
+    "answer": "945,642 and 983,046 respectively.",
+    "evidence_hint": "Table EPL.1, rows 22 and 23"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in base premium when the headcount grows from 1 to 5.",
+    "answer": "104.",
+    "evidence_hint": "Table EPL.1: 609 - 505"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the difference in base premium between a headcount of 10 and 5.",
+    "answer": "343.",
+    "evidence_hint": "Table EPL.1: 952 - 609"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the base premium for a headcount of 25 compared to 10?",
+    "answer": "992.",
+    "evidence_hint": "Table EPL.1: 1,944 - 952"
+  },
+  {
+    "level": "L3",
+    "question": "Find the premium increase when headcount goes from 25 to 50.",
+    "answer": "1,108.",
+    "evidence_hint": "Table EPL.1: 3,052 - 1,944"
+  },
+  {
+    "level": "L3",
+    "question": "What is the premium difference between 100 and 50 headcounts?",
+    "answer": "2,572.",
+    "evidence_hint": "Table EPL.1: 5,624 - 3,052"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the jump in base premium from 100 to 250 headcount.",
+    "answer": "5,518.",
+    "evidence_hint": "Table EPL.1: 11,142 - 5,624"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the base premium rise when headcount increases from 250 to 350?",
+    "answer": "3,027.",
+    "evidence_hint": "Table EPL.1: 14,169 - 11,142"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the premium increase for a headcount change from 350 to 500.",
+    "answer": "4,752.",
+    "evidence_hint": "Table EPL.1: 18,921 - 14,169"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base premium for headcounts of 750 and 500?",
+    "answer": "2,998.",
+    "evidence_hint": "Table EPL.1: 21,919 - 18,921"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in base premium from 750 to 1,000 headcount.",
+    "answer": "14,875.",
+    "evidence_hint": "Table EPL.1: 36,794 - 21,919"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the base premium for 2,000 headcount than for 1,000?",
+    "answer": "4,786.",
+    "evidence_hint": "Table EPL.1: 41,580 - 36,794"
+  },
+  {
+    "level": "L3",
+    "question": "Find the premium difference between 3,000 and 2,000 headcounts.",
+    "answer": "61,054.",
+    "evidence_hint": "Table EPL.1: 102,634 - 41,580"
+  },
+  {
+    "level": "L3",
+    "question": "What is the increase in base premium when headcount goes from 3,000 to 5,000?",
+    "answer": "23,216.",
+    "evidence_hint": "Table EPL.1: 125,850 - 102,634"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the premium jump from 5,000 to 10,000 headcount.",
+    "answer": "29,326.",
+    "evidence_hint": "Table EPL.1: 155,176 - 125,850"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the base premium rise from 10,000 to 15,000 headcount?",
+    "answer": "17,232.",
+    "evidence_hint": "Table EPL.1: 172,408 - 155,176"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the premium increase for a headcount change from 15,000 to 25,000.",
+    "answer": "50,241.",
+    "evidence_hint": "Table EPL.1: 222,649 - 172,408"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base premium for headcounts of 50,000 and 25,000?",
+    "answer": "62,152.",
+    "evidence_hint": "Table EPL.1: 284,801 - 222,649"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in base premium from 50,000 to 100,000 headcount.",
+    "answer": "179,214.",
+    "evidence_hint": "Table EPL.1: 464,015 - 284,801"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the base premium for 150,000 headcount than for 100,000?",
+    "answer": "315,748.",
+    "evidence_hint": "Table EPL.1: 779,763 - 464,015"
+  },
+  {
+    "level": "L3",
+    "question": "Find the premium difference between 200,000 and 150,000 headcounts.",
+    "answer": "133,345.",
+    "evidence_hint": "Table EPL.1: 913,108 - 779,763"
+  },
+  {
+    "level": "L3",
+    "question": "What is the increase in base premium when headcount goes from 200,000 to 250,000?",
+    "answer": "32,534.",
+    "evidence_hint": "Table EPL.1: 945,642 - 913,108"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the premium jump from 250,000 to 500,000 headcount.",
+    "answer": "37,404.",
+    "evidence_hint": "Table EPL.1: 983,046 - 945,642"
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined base premium for two accounts with headcounts of 10 and 25?",
+    "answer": "2,896.",
+    "evidence_hint": "Table EPL.1: 952 + 1,944"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total base premium for accounts with 50 and 100 headcounts.",
+    "answer": "8,676.",
+    "evidence_hint": "Table EPL.1: 3,052 + 5,624"
+  },
+  {
+    "level": "L3",
+    "question": "Find the sum of the base premiums for 1,000 and 2,000 headcounts.",
+    "answer": "78,374.",
+    "evidence_hint": "Table EPL.1: 36,794 + 41,580"
+  },
+  {
+    "level": "L3",
+    "question": "What is the aggregate base premium for headcounts of 10,000 and 15,000?",
+    "answer": "327,584.",
+    "evidence_hint": "Table EPL.1: 155,176 + 172,408"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the total base premium for accounts with 100,000 and 200,000 headcounts.",
+    "answer": "1,377,123.",
+    "evidence_hint": "Table EPL.1: 464,015 + 913,108"
+  },
+  {
+    "level": "L3",
+    "question": "Compute the adjusted premium for a 100 headcount account in Orange County, CA by applying the location factor.",
+    "answer": "6,478.848.",
+    "evidence_hint": "Table EPL.1: 5,624 * Table EPL.20: 1.152"
+  },
+  {
+    "level": "L3",
+    "question": "What is the factored premium for a 1,000 headcount account in San Diego County, CA?",
+    "answer": "42,386.688.",
+    "evidence_hint": "Table EPL.1: 36,794 * Table EPL.20: 1.152"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the final premium before step (f) for a 10,000 headcount account in Ventura County, CA.",
+    "answer": "178,762.752.",
+    "evidence_hint": "Table EPL.1: 155,176 * Table EPL.20: 1.152"
+  },
+  {
+    "level": "L3",
+    "question": "What is the factored premium for a 50,000 headcount account in a location categorized as 'All Other'?",
+    "answer": "284,801.",
+    "evidence_hint": "Table EPL.1: 284,801 * Table EPL.20: 1.000"
+  },
+  {
+    "level": "L3",
+    "question": "Compute the adjusted premium for a 250 headcount account in Kern County, CA.",
+    "answer": "12,835.584.",
+    "evidence_hint": "Table EPL.1: 11,142 * Table EPL.20: 1.152"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base premium between accounts with 100,000 and 10,000 headcounts?",
+    "answer": "308,839.",
+    "evidence_hint": "Table EPL.1: 464,015 - 155,176"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the premium difference between 500,000 and 50,000 headcounts.",
+    "answer": "698,245.",
+    "evidence_hint": "Table EPL.1: 983,046 - 284,801"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the base premium for 25,000 headcount compared to 2,000 headcount?",
+    "answer": "181,069.",
+    "evidence_hint": "Table EPL.1: 222,649 - 41,580"
+  },
+  {
+    "level": "L3",
+    "question": "Find the difference in base premium between 150,000 and 15,000 headcounts.",
+    "answer": "607,355.",
+    "evidence_hint": "Table EPL.1: 779,763 - 172,408"
+  },
+  {
+    "level": "L3",
+    "question": "What is the premium difference between 5,000 and 500 headcounts?",
+    "answer": "106,929.",
+    "evidence_hint": "Table EPL.1: 125,850 - 18,921"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in base premium between 1,000 and 100 headcounts.",
+    "answer": "31,170.",
+    "evidence_hint": "Table EPL.1: 36,794 - 5,624"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the base premium for 250 headcount compared to 25 headcount?",
+    "answer": "9,198.",
+    "evidence_hint": "Table EPL.1: 11,142 - 1,944"
+  },
+  {
+    "level": "L3",
+    "question": "Find the difference in base premium between 50 and 5 headcounts.",
+    "answer": "2,443.",
+    "evidence_hint": "Table EPL.1: 3,052 - 609"
+  },
+  {
+    "level": "L3",
+    "question": "What is the premium difference between 10 and 1 headcounts?",
+    "answer": "447.",
+    "evidence_hint": "Table EPL.1: 952 - 505"
+  },
+  {
+    "level": "L3",
+    "question": "Approximately how many times larger is the base premium for 100,000 headcount than for 10,000 headcount (rounded to one decimal place)?",
+    "answer": "3.0 times larger.",
+    "evidence_hint": "Table EPL.1: 464,015 / 155,176"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the base premium for 10,000 headcount to 1,000 headcount, rounded to one decimal place.",
+    "answer": "4.2.",
+    "evidence_hint": "Table EPL.1: 155,176 / 36,794"
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the base premium for 1,000 headcount compared to 100 headcount (to one decimal place)?",
+    "answer": "6.5 times greater.",
+    "evidence_hint": "Table EPL.1: 36,794 / 5,624"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the ratio of the base premium for 100 headcount to 10 headcount, rounded to one decimal place.",
+    "answer": "5.9.",
+    "evidence_hint": "Table EPL.1: 5,624 / 952"
+  },
+  {
+    "level": "L3",
+    "question": "Approximately how many times larger is the base premium for 500,000 headcount than for 50,000 headcount (rounded to one decimal place)?",
+    "answer": "3.5 times larger.",
+    "evidence_hint": "Table EPL.1: 983,046 / 284,801"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the base premium for 50,000 headcount to 5,000 headcount, rounded to one decimal place.",
+    "answer": "2.3.",
+    "evidence_hint": "Table EPL.1: 284,801 / 125,850"
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the base premium for 5,000 headcount compared to 500 headcount (to one decimal place)?",
+    "answer": "6.7 times greater.",
+    "evidence_hint": "Table EPL.1: 125,850 / 18,921"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the ratio of the base premium for 500 headcount to 50 headcount, rounded to one decimal place.",
+    "answer": "6.2.",
+    "evidence_hint": "Table EPL.1: 18,921 / 3,052"
+  },
+  {
+    "level": "L3",
+    "question": "If the base premium for 100,000 headcount is adjusted by the factor for Imperial County, CA, what is the resulting value?",
+    "answer": "534,545.28.",
+    "evidence_hint": "Table EPL.1: 464,015 * Table EPL.20: 1.152"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Exhibit number shown at the top right of the document?",
+    "answer": "Exhibit 10.",
+    "evidence_hint": "Top right corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What state is listed at the top of the document?",
+    "answer": "CALIFORNIA.",
+    "evidence_hint": "Top center text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the line of business specified below the state?",
+    "answer": "Cyber Liability.",
+    "evidence_hint": "Text below 'CALIFORNIA'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Pennsylvania Lumbermens Mutual Insurance Company.",
+    "evidence_hint": "Text below 'Cyber Liability'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Loss Trend Full Credibility Standard?",
+    "answer": "1,082.",
+    "evidence_hint": "Value next to 'Loss Trend Full Credibility Standard'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Experience Full Credibility Standard?",
+    "answer": "1,082.",
+    "evidence_hint": "Value next to 'Experience Full Credibility Standard'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Loss Trend Period?",
+    "answer": "12pt.",
+    "evidence_hint": "Value next to 'Selected Loss Trend Period'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Experience Period?",
+    "answer": "3 Year.",
+    "evidence_hint": "Value next to 'Selected Experience Period'."
+  },
+  {
+    "level": "L1",
+    "question": "How many claims are listed for the Loss Trend Period under 'Claims for YYYYQ'?",
+    "answer": "79.",
+    "evidence_hint": "Value next to 'Loss Trend Period' under 'Claims for YYYYQ'."
+  },
+  {
+    "level": "L1",
+    "question": "How many claims are listed for the Experience Period under 'Claims for YYYYQ'?",
+    "answer": "53.",
+    "evidence_hint": "Value next to 'Experience Period' under 'Claims for YYYYQ'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Formula Credibility for Loss Trend?",
+    "answer": "27.0%.",
+    "evidence_hint": "Value next to 'Loss Trend' under 'Formula Credibility'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Formula Credibility for Experience?",
+    "answer": "22.1%.",
+    "evidence_hint": "Value next to 'Experience' under 'Formula Credibility'."
+  },
+  {
+    "level": "L1",
+    "question": "How many Exhibit 7 Incurred Claims are there for AY ending 20201?",
+    "answer": "14.",
+    "evidence_hint": "Value in 'Exhibit 7 Incurred Claims' column for '20201'."
+  },
+  {
+    "level": "L1",
+    "question": "How many Exhibit 7 Reported Claims are there for AY ending 20221?",
+    "answer": "20.",
+    "evidence_hint": "Value in 'Exhibit 7 Reported Claims' column for '20221'."
+  },
+  {
+    "level": "L1",
+    "question": "How many Exhibit 7 Claims Closed w/o payment are there for AY ending 20181?",
+    "answer": "3.",
+    "evidence_hint": "Value in 'Exhibit 7 Claims Closed w/o payment' column for '20181'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Experience Calculated Credibility for the 4 Year period?",
+    "answer": "24.9%.",
+    "evidence_hint": "Value next to '4 Year' under 'Experience Calculated Credibility'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Loss Trend Calculated Credibility for the 16pt period?",
+    "answer": "28.5%.",
+    "evidence_hint": "Value next to '16pt' under 'Loss Trend Calculated Credibility'."
+  },
+  {
+    "level": "L1",
+    "question": "How many Exhibit 8 Reported Claims are there for CY Qtrs 20193 - 20202?",
+    "answer": "19.",
+    "evidence_hint": "Value in 'Exhibit 8 Reported Claims' column for '20193 - 20202'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula used to determine credibility?",
+    "answer": "SQRT(Claims÷Credibility Standard).",
+    "evidence_hint": "Text under 'Formula Credibility:'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Experience Calculated Credibility for the 1 Year period?",
+    "answer": "12.5%.",
+    "evidence_hint": "Value next to '1 Year' under 'Experience Calculated Credibility'."
+  },
+  {
+    "level": "L2",
+    "question": "Which AY ending has 20 Exhibit 7 Incurred Claims, and what is its corresponding period?",
+    "answer": "AY ending 20211, corresponding to the 3 Year period.",
+    "evidence_hint": "Lookup 20 in 'Exhibit 7 Incurred Claims', find '20211' and '3 Year'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Experience Calculated Credibility for the period corresponding to AY ending 20191?",
+    "answer": "26.5%.",
+    "evidence_hint": "AY 20191 corresponds to '5 Year', which has an Experience Calculated Credibility of 26.5%."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Claims Closed w/o payment are there for the AY ending that has 18 Exhibit 7 Reported Claims?",
+    "answer": "5.",
+    "evidence_hint": "18 Reported Claims corresponds to AY 20201, which has 5 Claims Closed w/o payment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Trend Calculated Credibility for the period corresponding to CY Qtrs 20173 - 20182?",
+    "answer": "29.9%.",
+    "evidence_hint": "CY Qtrs 20173 - 20182 corresponds to '20pt', which has a Loss Trend Calculated Credibility of 29.9%."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Formula Credibility for Loss Trend with the Loss Trend Calculated Credibility for 12pt. Are they the same?",
+    "answer": "Yes, both are 27.0%.",
+    "evidence_hint": "Formula Credibility Loss Trend is 27.0%, and Loss Trend Calculated Credibility for 12pt is 27.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Experience Calculated Credibility for the Selected Experience Period?",
+    "answer": "22.1%.",
+    "evidence_hint": "Selected Experience Period is '3 Year', which has an Experience Calculated Credibility of 22.1%."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 8 Reported Claims are associated with the 8pt period?",
+    "answer": "22.",
+    "evidence_hint": "The '8pt' period corresponds to CY Qtrs 20203 - 20212, which has 22 Exhibit 8 Reported Claims."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AY ending for the 6 Year period, and how many Exhibit 7 Incurred Claims did it have?",
+    "answer": "AY ending 20181, which had 6 Exhibit 7 Incurred Claims.",
+    "evidence_hint": "Lookup '6 Year' to find AY '20181' and 6 Incurred Claims."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Trend Calculated Credibility for the period associated with 9 Exhibit 8 Reported Claims in CY Qtrs 20183 - 20192?",
+    "answer": "28.5%.",
+    "evidence_hint": "CY Qtrs 20183 - 20192 corresponds to '16pt', which has a Loss Trend Calculated Credibility of 28.5%."
+  },
+  {
+    "level": "L2",
+    "question": "Which CY Qtrs correspond to the 24pt period, and what is its Loss Trend Calculated Credibility?",
+    "answer": "CY Qtrs 20163 - 20172, with a Loss Trend Calculated Credibility of 30.2%.",
+    "evidence_hint": "Lookup '24pt' to find CY Qtrs '20163 - 20172' and 30.2% credibility."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Reported Claims are there for the 2 Year period?",
+    "answer": "20.",
+    "evidence_hint": "The '2 Year' period corresponds to AY ending 20221, which has 20 Exhibit 7 Reported Claims."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Claims Closed w/o payment are there for the 5 Year period?",
+    "answer": "2.",
+    "evidence_hint": "The '5 Year' period corresponds to AY ending 20191, which has 2 Exhibit 7 Claims Closed w/o payment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Experience Calculated Credibility for the AY ending with 14 Exhibit 7 Incurred Claims?",
+    "answer": "24.9%.",
+    "evidence_hint": "14 Incurred Claims is AY 20201 (4 Year), which has an Experience Calculated Credibility of 24.9%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Trend Calculated Credibility for the CY Qtrs with 2 Exhibit 8 Reported Claims?",
+    "answer": "30.2%.",
+    "evidence_hint": "2 Reported Claims is CY Qtrs 20163 - 20172 (24pt), which has a Loss Trend Calculated Credibility of 30.2%."
+  },
+  {
+    "level": "L2",
+    "question": "Which AY ending has the same number of Exhibit 7 Reported Claims as the CY Qtrs 20223 - 20231?",
+    "answer": "AY endings 20201 and 20231 both have 18 claims.",
+    "evidence_hint": "CY Qtrs 20223 - 20231 has 18 claims. AY 20201 and 20231 also have 18 Exhibit 7 Reported Claims."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Formula Credibility for the period that has 53 claims?",
+    "answer": "22.1%.",
+    "evidence_hint": "53 claims is the Experience Period, which has a Formula Credibility of 22.1%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Formula Credibility for the period that has 79 claims?",
+    "answer": "27.0%.",
+    "evidence_hint": "79 claims is the Loss Trend Period, which has a Formula Credibility of 27.0%."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Incurred Claims are there for the AY ending that has 4 Exhibit 7 Claims Closed w/o payment?",
+    "answer": "20.",
+    "evidence_hint": "4 Claims Closed w/o payment is AY 20211, which has 20 Exhibit 7 Incurred Claims."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Experience Calculated Credibility for the AY ending 20221?",
+    "answer": "17.5%.",
+    "evidence_hint": "AY 20221 corresponds to '2 Year', which has an Experience Calculated Credibility of 17.5%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Trend Calculated Credibility for CY Qtrs 20193 - 20202?",
+    "answer": "27.0%.",
+    "evidence_hint": "CY Qtrs 20193 - 20202 corresponds to '12pt', which has a Loss Trend Calculated Credibility of 27.0%."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 8 Reported Claims are there for the CY Qtrs corresponding to the 20pt period?",
+    "answer": "9.",
+    "evidence_hint": "The '20pt' period corresponds to CY Qtrs 20173 - 20182, which has 9 Exhibit 8 Reported Claims."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AY ending for the 1 Year period, and how many Exhibit 7 Claims Closed w/o payment did it have?",
+    "answer": "AY ending 20231, which had 2 Exhibit 7 Claims Closed w/o payment.",
+    "evidence_hint": "Lookup '1 Year' to find AY '20231' and 2 Claims Closed w/o payment."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected Loss Trend Period, and what is its Loss Trend Calculated Credibility?",
+    "answer": "12pt, with a Loss Trend Calculated Credibility of 27.0%.",
+    "evidence_hint": "Selected Loss Trend Period is '12pt', which has a Loss Trend Calculated Credibility of 27.0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected Experience Period, and what is its Experience Calculated Credibility?",
+    "answer": "3 Year, with an Experience Calculated Credibility of 22.1%.",
+    "evidence_hint": "Selected Experience Period is '3 Year', which has an Experience Calculated Credibility of 22.1%."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Reported Claims are there for the AY ending with 16 Exhibit 7 Incurred Claims?",
+    "answer": "20.",
+    "evidence_hint": "16 Incurred Claims is AY 20221, which has 20 Exhibit 7 Reported Claims."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Incurred Claims are there for the AY ending with 13 Exhibit 7 Reported Claims?",
+    "answer": "9.",
+    "evidence_hint": "13 Reported Claims is AY 20191, which has 9 Exhibit 7 Incurred Claims."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Loss Trend Calculated Credibility for the CY Qtrs 20203 - 20212?",
+    "answer": "23.5%.",
+    "evidence_hint": "CY Qtrs 20203 - 20212 corresponds to '8pt', which has a Loss Trend Calculated Credibility of 23.5%."
+  },
+  {
+    "level": "L2",
+    "question": "Which CY Qtrs period has 19 Exhibit 8 Reported Claims, and what is its corresponding pt period?",
+    "answer": "CY Qtrs 20193 - 20202, corresponding to the 12pt period.",
+    "evidence_hint": "Lookup 19 in 'Exhibit 8 Reported Claims', find '20193 - 20202' and '12pt'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Experience Calculated Credibility for the AY ending with 8 Exhibit 7 Reported Claims?",
+    "answer": "27.5%.",
+    "evidence_hint": "8 Reported Claims is AY 20181 (6 Year), which has an Experience Calculated Credibility of 27.5%."
+  },
+  {
+    "level": "L2",
+    "question": "How many Exhibit 7 Claims Closed w/o payment are there for the AY ending with 17 Exhibit 7 Incurred Claims?",
+    "answer": "2.",
+    "evidence_hint": "17 Incurred Claims is AY 20231, which has 2 Exhibit 7 Claims Closed w/o payment."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Exhibit 7 Incurred Claims across all listed AY endings?",
+    "answer": "82.",
+    "evidence_hint": "Sum of 6 + 9 + 14 + 20 + 16 + 17 = 82."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Exhibit 7 Reported Claims across all listed AY endings?",
+    "answer": "96.",
+    "evidence_hint": "Sum of 8 + 13 + 18 + 19 + 20 + 18 = 96."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Exhibit 7 Claims Closed w/o payment across all listed AY endings?",
+    "answer": "19.",
+    "evidence_hint": "Sum of 3 + 2 + 5 + 4 + 3 + 2 = 19."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Exhibit 8 Reported Claims across all listed CY Qtrs?",
+    "answer": "99.",
+    "evidence_hint": "Sum of 2 + 9 + 9 + 19 + 22 + 20 + 18 = 99."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the highest number of Exhibit 7 Incurred Claims?",
+    "answer": "20211.",
+    "evidence_hint": "20 is the highest value in the Exhibit 7 Incurred Claims column, corresponding to AY 20211."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the lowest number of Exhibit 7 Incurred Claims?",
+    "answer": "20181.",
+    "evidence_hint": "6 is the lowest value in the Exhibit 7 Incurred Claims column, corresponding to AY 20181."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the highest number of Exhibit 7 Reported Claims?",
+    "answer": "20221.",
+    "evidence_hint": "20 is the highest value in the Exhibit 7 Reported Claims column, corresponding to AY 20221."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the lowest number of Exhibit 7 Reported Claims?",
+    "answer": "20181.",
+    "evidence_hint": "8 is the lowest value in the Exhibit 7 Reported Claims column, corresponding to AY 20181."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the highest number of Exhibit 7 Claims Closed w/o payment?",
+    "answer": "20201.",
+    "evidence_hint": "5 is the highest value in the Exhibit 7 Claims Closed w/o payment column, corresponding to AY 20201."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the lowest number of Exhibit 7 Claims Closed w/o payment?",
+    "answer": "20191 and 20231.",
+    "evidence_hint": "2 is the lowest value, corresponding to both AY 20191 and 20231."
+  },
+  {
+    "level": "L3",
+    "question": "Which CY Qtrs period has the highest number of Exhibit 8 Reported Claims?",
+    "answer": "20203 - 20212.",
+    "evidence_hint": "22 is the highest value in the Exhibit 8 Reported Claims column, corresponding to CY Qtrs 20203 - 20212."
+  },
+  {
+    "level": "L3",
+    "question": "Which CY Qtrs period has the lowest number of Exhibit 8 Reported Claims?",
+    "answer": "20163 - 20172.",
+    "evidence_hint": "2 is the lowest value in the Exhibit 8 Reported Claims column, corresponding to CY Qtrs 20163 - 20172."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average number of Exhibit 7 Incurred Claims per AY ending (rounded to nearest whole number)?",
+    "answer": "14.",
+    "evidence_hint": "Total is 82 across 6 periods. 82 / 6 = 13.67, which rounds to 14."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average number of Exhibit 7 Reported Claims per AY ending?",
+    "answer": "16.",
+    "evidence_hint": "Total is 96 across 6 periods. 96 / 6 = 16."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Experience Calculated Credibility percentages?",
+    "answer": "15.0%.",
+    "evidence_hint": "Highest is 27.5%, lowest is 12.5%. 27.5% - 12.5% = 15.0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Loss Trend Calculated Credibility percentages?",
+    "answer": "6.7%.",
+    "evidence_hint": "Highest is 30.2%, lowest is 23.5%. 30.2% - 23.5% = 6.7%."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Formula Credibility for Loss Trend higher or lower than the Formula Credibility for Experience?",
+    "answer": "Higher.",
+    "evidence_hint": "Loss Trend is 27.0%, Experience is 22.1%. 27.0% > 22.1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Loss Trend Full Credibility Standard to the Experience Full Credibility Standard?",
+    "answer": "1:1.",
+    "evidence_hint": "Both standards are 1,082, so the ratio is 1:1."
+  },
+  {
+    "level": "L3",
+    "question": "How many more Exhibit 7 Reported Claims were there in AY ending 20211 compared to AY ending 20181?",
+    "answer": "11.",
+    "evidence_hint": "AY 20211 has 19, AY 20181 has 8. 19 - 8 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "How many fewer Exhibit 7 Incurred Claims were there in AY ending 20181 compared to AY ending 20231?",
+    "answer": "11.",
+    "evidence_hint": "AY 20231 has 17, AY 20181 has 6. 17 - 6 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Exhibit 7 Incurred Claims for the 1 Year and 2 Year periods?",
+    "answer": "33.",
+    "evidence_hint": "1 Year (AY 20231) has 17, 2 Year (AY 20221) has 16. 17 + 16 = 33."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Exhibit 7 Reported Claims for the 3 Year and 4 Year periods?",
+    "answer": "37.",
+    "evidence_hint": "3 Year (AY 20211) has 19, 4 Year (AY 20201) has 18. 19 + 18 = 37."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Exhibit 8 Reported Claims for the 12pt and 8pt periods?",
+    "answer": "41.",
+    "evidence_hint": "12pt has 19, 8pt has 22. 19 + 22 = 41."
+  },
+  {
+    "level": "L3",
+    "question": "Which period has a higher Experience Calculated Credibility: 4 Year or 5 Year?",
+    "answer": "5 Year.",
+    "evidence_hint": "5 Year is 26.5%, 4 Year is 24.9%. 26.5% > 24.9%."
+  },
+  {
+    "level": "L3",
+    "question": "Which period has a lower Loss Trend Calculated Credibility: 16pt or 20pt?",
+    "answer": "16pt.",
+    "evidence_hint": "16pt is 28.5%, 20pt is 29.9%. 28.5% < 29.9%."
+  },
+  {
+    "level": "L3",
+    "question": "Does the number of Exhibit 7 Incurred Claims strictly increase each year from AY ending 20181 to 20231?",
+    "answer": "No.",
+    "evidence_hint": "It increases from 6 to 20, but then decreases to 16 in AY 20221."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Experience Calculated Credibility strictly decrease as the period used decreases from 6 Year to 1 Year?",
+    "answer": "Yes.",
+    "evidence_hint": "Values are 27.5%, 26.5%, 24.9%, 22.1%, 17.5%, 12.5%, which is strictly decreasing."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Loss Trend Calculated Credibility strictly decrease as the period used decreases from 24pt to 8pt?",
+    "answer": "Yes.",
+    "evidence_hint": "Values are 30.2%, 29.9%, 28.5%, 27.0%, 23.5%, which is strictly decreasing."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of claims for YYYYQ (Loss Trend Period + Experience Period)?",
+    "answer": "132.",
+    "evidence_hint": "Loss Trend Period is 79, Experience Period is 53. 79 + 53 = 132."
+  },
+  {
+    "level": "L3",
+    "question": "If the credibility formula is SQRT(Claims÷Credibility Standard), what is the calculated value for Experience using the provided claims and standard?",
+    "answer": "22.1%.",
+    "evidence_hint": "SQRT(53 / 1082) = SQRT(0.04898) = 0.2213, or 22.1%."
+  },
+  {
+    "level": "L3",
+    "question": "If the credibility formula is SQRT(Claims÷Credibility Standard), what is the calculated value for Loss Trend using the provided claims and standard?",
+    "answer": "27.0%.",
+    "evidence_hint": "SQRT(79 / 1082) = SQRT(0.07301) = 0.2702, or 27.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the largest difference between Exhibit 7 Reported Claims and Exhibit 7 Incurred Claims?",
+    "answer": "AY endings 20191, 20201, and 20221 all have a difference of 4.",
+    "evidence_hint": "20191 (13-9=4), 20201 (18-14=4), 20221 (20-16=4). Other differences are smaller."
+  },
+  {
+    "level": "L3",
+    "question": "Which AY ending has the smallest difference between Exhibit 7 Reported Claims and Exhibit 7 Incurred Claims?",
+    "answer": "AY endings 20211 and 20231.",
+    "evidence_hint": "20211 (|19-20|=1), 20231 (18-17=1). Both have an absolute difference of 1."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total Exhibit 7 Incurred Claims occurred in AY ending 20211?",
+    "answer": "Approximately 24.4%.",
+    "evidence_hint": "20 claims in AY 20211 out of 82 total claims. 20 / 82 = 24.39%."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total Exhibit 8 Reported Claims occurred in CY Qtrs 20203 - 20212?",
+    "answer": "Approximately 22.2%.",
+    "evidence_hint": "22 claims in CY Qtrs 20203 - 20212 out of 99 total claims. 22 / 99 = 22.22%."
+  },
+  {
+    "level": "L3",
+    "question": "How many AY endings had more than 15 Exhibit 7 Incurred Claims?",
+    "answer": "3.",
+    "evidence_hint": "AY 20211 (20), 20221 (16), and 20231 (17) all have more than 15."
+  },
+  {
+    "level": "L3",
+    "question": "How many AY endings had fewer than 15 Exhibit 7 Reported Claims?",
+    "answer": "2.",
+    "evidence_hint": "AY 20181 (8) and 20191 (13) have fewer than 15."
+  },
+  {
+    "level": "L3",
+    "question": "How many CY Qtrs periods had exactly 9 Exhibit 8 Reported Claims?",
+    "answer": "2.",
+    "evidence_hint": "CY Qtrs 20173 - 20182 and 20183 - 20192 both have exactly 9 claims."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median number of Exhibit 7 Claims Closed w/o payment across the 6 AY endings?",
+    "answer": "3.",
+    "evidence_hint": "Values are 2, 2, 3, 3, 4, 5. The median is 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median number of Exhibit 7 Incurred Claims across the 6 AY endings?",
+    "answer": "15.",
+    "evidence_hint": "Values are 6, 9, 14, 16, 17, 20. The median is the average of 14 and 16, which is 15."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median number of Exhibit 8 Reported Claims across the 7 CY Qtrs periods?",
+    "answer": "18.",
+    "evidence_hint": "Values are 2, 9, 9, 18, 19, 20, 22. The median is 18."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of Exhibit 8 Reported Claims in the most recent listed CY Qtrs (20223 - 20231) and the oldest listed CY Qtrs (20163 - 20172)?",
+    "answer": "16.",
+    "evidence_hint": "Most recent (20223 - 20231) has 18. Oldest (20163 - 20172) has 2. 18 - 2 = 16."
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater: the total number of Exhibit 7 Incurred Claims or the total number of Exhibit 7 Reported Claims?",
+    "answer": "The total number of Exhibit 7 Reported Claims.",
+    "evidence_hint": "Reported Claims total 96, Incurred Claims total 82. 96 > 82."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Formula Credibility percentages for Loss Trend and Experience?",
+    "answer": "49.1%.",
+    "evidence_hint": "Loss Trend is 27.0%, Experience is 22.1%. 27.0% + 22.1% = 49.1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Selected Loss Trend Period (in pt) and the Selected Experience Period (in Years)?",
+    "answer": "15.",
+    "evidence_hint": "Selected Loss Trend Period is 12, Selected Experience Period is 3. 12 + 3 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "How many more Exhibit 8 Reported Claims were there in the 8pt period compared to the 12pt period?",
+    "answer": "3.",
+    "evidence_hint": "8pt has 22 claims, 12pt has 19 claims. 22 - 19 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many fewer Exhibit 7 Claims Closed w/o payment were there in the 1 Year period compared to the 6 Year period?",
+    "answer": "1.",
+    "evidence_hint": "1 Year has 2 claims, 6 Year has 3 claims. 3 - 2 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the number of Exhibit 7 Claims Closed w/o payment for AY ending 20181 and AY ending 20191?",
+    "answer": "6.",
+    "evidence_hint": "AY 20181 has 3, AY 20191 has 2. 3 * 2 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the Experience Full Credibility Standard from the Loss Trend Full Credibility Standard, what is the result?",
+    "answer": "0.",
+    "evidence_hint": "Both are 1,082. 1,082 - 1,082 = 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Exhibit 7 Claims Closed w/o payment to Exhibit 7 Incurred Claims for AY ending 20181?",
+    "answer": "1:2.",
+    "evidence_hint": "Claims Closed w/o payment is 3, Incurred Claims is 6. 3 to 6 simplifies to 1:2."
+  }
+]

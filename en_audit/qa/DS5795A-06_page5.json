@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the document number listed at the bottom left of the page?",
+    "answer": "DS5795A-06",
+    "evidence_hint": "Footer text: DS5795A-06 November 2019"
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication month and year of this document?",
+    "answer": "November 2019",
+    "evidence_hint": "Footer text: DS5795A-06 November 2019"
+  },
+  {
+    "level": "L1",
+    "question": "What is the product name displayed in the top right corner?",
+    "answer": "RT5795A",
+    "evidence_hint": "Header text: RT5795A"
+  },
+  {
+    "level": "L1",
+    "question": "What company is the registered trademark owner mentioned in the copyright notice?",
+    "answer": "Richtek Technology Corporation",
+    "evidence_hint": "Copyright notice: RICHTEK is a registered trademark of Richtek Technology Corporation."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Typ value for the Switching Frequency?",
+    "answer": "2.7",
+    "evidence_hint": "Table row 5, Typ column: 2.7"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the Switching Frequency?",
+    "answer": "MHz",
+    "evidence_hint": "Table row 5, Unit column: MHz"
+  },
+  {
+    "level": "L1",
+    "question": "What is the symbol for the High-Side Switch On-Resistance?",
+    "answer": "RP-MOSFET",
+    "evidence_hint": "Table row 1, Symbol column: RP-MOSFET"
+  },
+  {
+    "level": "L1",
+    "question": "What is the symbol for the Low-Side Switch On-Resistance?",
+    "answer": "RN-MOSFET",
+    "evidence_hint": "Table row 2, Symbol column: RN-MOSFET"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Typ value for the Thermal Shutdown Temperature?",
+    "answer": "150",
+    "evidence_hint": "Table row 3, Typ column: 150"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the Thermal Shutdown Temperature?",
+    "answer": "°C",
+    "evidence_hint": "Table row 3, Unit column: °C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Typ value for the Thermal Shutdown Hysteresis?",
+    "answer": "20",
+    "evidence_hint": "Table row 4, Typ column: 20"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Typ value for the Output Discharge Resistor?",
+    "answer": "1",
+    "evidence_hint": "Table row 6, Typ column: 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the Output Discharge Resistor?",
+    "answer": "kΩ",
+    "evidence_hint": "Table row 6, Unit column: kΩ"
+  },
+  {
+    "level": "L1",
+    "question": "What is the symbol for the Switching Frequency?",
+    "answer": "fOSC",
+    "evidence_hint": "Table row 5, Symbol column: fOSC"
+  },
+  {
+    "level": "L1",
+    "question": "What is the copper area connected with the IC exposed pad according to Note 2?",
+    "answer": "70mm2",
+    "evidence_hint": "Note 2: The copper area is 70mm2 connected with IC exposed pad."
+  },
+  {
+    "level": "L1",
+    "question": "At what temperature (TA) is θJA measured?",
+    "answer": "25°C",
+    "evidence_hint": "Note 2: θJA is measured at TA = 25°C"
+  },
+  {
+    "level": "L1",
+    "question": "What standard is used for the four-layer test board mentioned in Note 2?",
+    "answer": "JEDEC 51-7",
+    "evidence_hint": "Note 2: on a high effective thermal conductivity four-layer test board per JEDEC 51-7."
+  },
+  {
+    "level": "L1",
+    "question": "What type of damage can stresses beyond \"Absolute Maximum Ratings\" cause?",
+    "answer": "Permanent damage.",
+    "evidence_hint": "Note 1: Stresses beyond those listed under \"Absolute Maximum Ratings\" may cause permanent damage to the device."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "5",
+    "evidence_hint": "Bottom right corner: 5"
+  },
+  {
+    "level": "L1",
+    "question": "What website is listed at the bottom right of the page?",
+    "answer": "www.richtek.com",
+    "evidence_hint": "Footer text: www.richtek.com"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical High-Side Switch On-Resistance including its unit?",
+    "answer": "100 mΩ",
+    "evidence_hint": "Table row 1: Parameter 'High-Side', Typ '100', Unit 'mΩ'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical Low-Side Switch On-Resistance including its unit?",
+    "answer": "80 mΩ",
+    "evidence_hint": "Table row 2: Parameter 'Low-Side', Typ '80', Unit 'mΩ'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical Thermal Shutdown Temperature including its unit?",
+    "answer": "150 °C",
+    "evidence_hint": "Table row 3: Parameter 'Thermal Shutdown Temperature', Typ '150', Unit '°C'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical Thermal Shutdown Hysteresis including its unit?",
+    "answer": "20 °C",
+    "evidence_hint": "Table row 4: Parameter 'Thermal Shutdown Hysteresis', Typ '20', Unit '°C'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical Switching Frequency including its unit?",
+    "answer": "2.7 MHz",
+    "evidence_hint": "Table row 5: Parameter 'Switching Frequency', Typ '2.7', Unit 'MHz'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical Output Discharge Resistor including its unit?",
+    "answer": "1 kΩ",
+    "evidence_hint": "Table row 6: Parameter 'Output Discharge Resistor', Typ '1', Unit 'kΩ'"
+  },
+  {
+    "level": "L2",
+    "question": "Which parameter has the symbol RP-MOSFET and what is its typical value?",
+    "answer": "High-Side Switch On-Resistance, with a typical value of 100.",
+    "evidence_hint": "Table row 1: Symbol 'RP-MOSFET', Parameter 'High-Side Switch On-Resistance', Typ '100'"
+  },
+  {
+    "level": "L2",
+    "question": "Which parameter has the symbol RN-MOSFET and what is its typical value?",
+    "answer": "Low-Side Switch On-Resistance, with a typical value of 80.",
+    "evidence_hint": "Table row 2: Symbol 'RN-MOSFET', Parameter 'Low-Side Switch On-Resistance', Typ '80'"
+  },
+  {
+    "level": "L2",
+    "question": "Which parameter has the symbol fOSC and what is its typical value?",
+    "answer": "Switching Frequency, with a typical value of 2.7.",
+    "evidence_hint": "Table row 5: Symbol 'fOSC', Parameter 'Switching Frequency', Typ '2.7'"
+  },
+  {
+    "level": "L2",
+    "question": "Are there any Min or Max values specified for the Output Discharge Resistor?",
+    "answer": "No, both the Min and Max columns contain \"--\".",
+    "evidence_hint": "Table row 6: Min '--', Max '--'"
+  },
+  {
+    "level": "L2",
+    "question": "Are there any Min or Max values specified for the Switching Frequency?",
+    "answer": "No, both the Min and Max columns contain \"--\".",
+    "evidence_hint": "Table row 5: Min '--', Max '--'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Test Conditions for the Switch On-Resistance?",
+    "answer": "There are no specific test conditions listed; the column is blank.",
+    "evidence_hint": "Table rows 1 and 2: Test Conditions column is empty."
+  },
+  {
+    "level": "L2",
+    "question": "Where is θJC measured according to Note 2?",
+    "answer": "It is measured at the exposed pad of the package.",
+    "evidence_hint": "Note 2: θJC is measured at the exposed pad of the package."
+  },
+  {
+    "level": "L2",
+    "question": "What kind of test board is used to measure θJA?",
+    "answer": "A high effective thermal conductivity four-layer test board per JEDEC 51-7.",
+    "evidence_hint": "Note 2: θJA is measured... on a high effective thermal conductivity four-layer test board per JEDEC 51-7."
+  },
+  {
+    "level": "L2",
+    "question": "What does Note 3 recommend due to the devices being ESD sensitive?",
+    "answer": "Handling precaution is recommended.",
+    "evidence_hint": "Note 3: Devices are ESD sensitive. Handling precaution is recommended."
+  },
+  {
+    "level": "L2",
+    "question": "According to Note 4, what happens if the device is outside its operating conditions?",
+    "answer": "The device is not guaranteed to function.",
+    "evidence_hint": "Note 4: The device is not guaranteed to function outside its operating conditions."
+  },
+  {
+    "level": "L2",
+    "question": "What does Note 1 say about exposure to absolute maximum rating conditions?",
+    "answer": "It may affect device reliability.",
+    "evidence_hint": "Note 1: Exposure to absolute maximum rating conditions may affect device reliability."
+  },
+  {
+    "level": "L2",
+    "question": "What is the copyright year and the company holding it?",
+    "answer": "2019, Richtek Technology Corporation.",
+    "evidence_hint": "Footer: Copyright ©2019 Richtek Technology Corporation."
+  },
+  {
+    "level": "L2",
+    "question": "Which parameter is measured in kΩ and what is its typical value?",
+    "answer": "Output Discharge Resistor, with a typical value of 1.",
+    "evidence_hint": "Table row 6: Unit 'kΩ', Parameter 'Output Discharge Resistor', Typ '1'"
+  },
+  {
+    "level": "L2",
+    "question": "Which parameter is measured in MHz and what is its symbol?",
+    "answer": "Switching Frequency, with the symbol fOSC.",
+    "evidence_hint": "Table row 5: Unit 'MHz', Parameter 'Switching Frequency', Symbol 'fOSC'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two parameters are measured in °C?",
+    "answer": "Thermal Shutdown Temperature and Thermal Shutdown Hysteresis.",
+    "evidence_hint": "Table rows 3 and 4: Unit '°C' for both parameters."
+  },
+  {
+    "level": "L2",
+    "question": "Which two parameters are measured in mΩ?",
+    "answer": "High-Side and Low-Side Switch On-Resistance.",
+    "evidence_hint": "Table rows 1 and 2: Unit 'mΩ' for both parameters."
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical value for the parameter with the symbol fOSC?",
+    "answer": "2.7",
+    "evidence_hint": "Table row 5: Symbol 'fOSC', Typ '2.7'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical value for the parameter with the symbol RP-MOSFET?",
+    "answer": "100",
+    "evidence_hint": "Table row 1: Symbol 'RP-MOSFET', Typ '100'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical value for the parameter with the symbol RN-MOSFET?",
+    "answer": "80",
+    "evidence_hint": "Table row 2: Symbol 'RN-MOSFET', Typ '80'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for the parameter whose typical value is 150?",
+    "answer": "°C",
+    "evidence_hint": "Table row 3: Typ '150', Unit '°C'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for the parameter whose typical value is 20?",
+    "answer": "°C",
+    "evidence_hint": "Table row 4: Typ '20', Unit '°C'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for the parameter whose typical value is 2.7?",
+    "answer": "MHz",
+    "evidence_hint": "Table row 5: Typ '2.7', Unit 'MHz'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for the parameter whose typical value is 1?",
+    "answer": "kΩ",
+    "evidence_hint": "Table row 6: Typ '1', Unit 'kΩ'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for the parameters whose typical values are 100 and 80?",
+    "answer": "mΩ",
+    "evidence_hint": "Table rows 1 and 2: Typ '100' and '80', Unit 'mΩ'"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the typical High-Side Switch On-Resistance compared to the Low-Side?",
+    "answer": "20 mΩ",
+    "evidence_hint": "100 mΩ (High-Side) - 80 mΩ (Low-Side) = 20 mΩ"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the typical High-Side Switch On-Resistance to the Low-Side Switch On-Resistance?",
+    "answer": "1.25",
+    "evidence_hint": "100 / 80 = 1.25"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the typical High-Side and Low-Side Switch On-Resistances?",
+    "answer": "180 mΩ",
+    "evidence_hint": "100 mΩ + 80 mΩ = 180 mΩ"
+  },
+  {
+    "level": "L3",
+    "question": "If the Thermal Shutdown Temperature is reached and then drops by the typical hysteresis amount, what is the new temperature?",
+    "answer": "130 °C",
+    "evidence_hint": "150 °C (Shutdown Temp) - 20 °C (Hysteresis) = 130 °C"
+  },
+  {
+    "level": "L3",
+    "question": "What is the numerical difference between the typical Thermal Shutdown Temperature and its Hysteresis?",
+    "answer": "130",
+    "evidence_hint": "150 - 20 = 130"
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters in the table have a specified symbol?",
+    "answer": "Three.",
+    "evidence_hint": "RP-MOSFET, RN-MOSFET, and fOSC are the only symbols listed."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters in the table do NOT have a specified symbol?",
+    "answer": "Three.",
+    "evidence_hint": "Thermal Shutdown Temperature, Thermal Shutdown Hysteresis, and Output Discharge Resistor have blank symbol columns."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters have a typical value greater than 50?",
+    "answer": "Three.",
+    "evidence_hint": "High-Side (100), Low-Side (80), and Thermal Shutdown Temperature (150) are > 50."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters have a typical value less than 10?",
+    "answer": "Two.",
+    "evidence_hint": "Switching Frequency (2.7) and Output Discharge Resistor (1) are < 10."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter has the highest typical numerical value in the table?",
+    "answer": "Thermal Shutdown Temperature.",
+    "evidence_hint": "Its typical value is 150, which is the highest number in the Typ column."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter has the lowest typical numerical value in the table?",
+    "answer": "Output Discharge Resistor.",
+    "evidence_hint": "Its typical value is 1, which is the lowest number in the Typ column."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any parameters in the table that have a specified Min or Max value?",
+    "answer": "No, all Min and Max columns contain \"--\".",
+    "evidence_hint": "Scanning the Min and Max columns reveals only '--' for all rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many numbered notes are provided below the table?",
+    "answer": "Four.",
+    "evidence_hint": "The notes are numbered Note 1 through Note 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which note discusses thermal resistance measurements?",
+    "answer": "Note 2.",
+    "evidence_hint": "Note 2 details how θJA and θJC are measured."
+  },
+  {
+    "level": "L3",
+    "question": "Which note discusses electrostatic discharge?",
+    "answer": "Note 3.",
+    "evidence_hint": "Note 3 states 'Devices are ESD sensitive.'"
+  },
+  {
+    "level": "L3",
+    "question": "Which note warns about exceeding Absolute Maximum Ratings?",
+    "answer": "Note 1.",
+    "evidence_hint": "Note 1 begins 'Stresses beyond those listed under \"Absolute Maximum Ratings\"...'"
+  },
+  {
+    "level": "L3",
+    "question": "Which note states the device is not guaranteed to function outside operating conditions?",
+    "answer": "Note 4.",
+    "evidence_hint": "Note 4: 'The device is not guaranteed to function outside its operating conditions.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns in the electrical characteristics table?",
+    "answer": "Seven.",
+    "evidence_hint": "Columns: Parameter, Symbol, Test Conditions, Min, Typ, Max, Unit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows with data in the electrical characteristics table (excluding the header)?",
+    "answer": "Six.",
+    "evidence_hint": "There are 6 distinct parameter rows listed."
+  },
+  {
+    "level": "L3",
+    "question": "How many different units of measurement are used in the table?",
+    "answer": "Four.",
+    "evidence_hint": "The units are mΩ, °C, MHz, and kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "Which units are used most frequently in the table?",
+    "answer": "mΩ and °C.",
+    "evidence_hint": "Both mΩ and °C are used twice, while MHz and kΩ are used once."
+  },
+  {
+    "level": "L3",
+    "question": "Is the typical Switching Frequency higher or lower than 3 MHz?",
+    "answer": "Lower.",
+    "evidence_hint": "The typical value is 2.7 MHz, which is less than 3 MHz."
+  },
+  {
+    "level": "L3",
+    "question": "Is the typical Output Discharge Resistor higher or lower than 5 kΩ?",
+    "answer": "Lower.",
+    "evidence_hint": "The typical value is 1 kΩ, which is less than 5 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the typical Switching Frequency and the typical Output Discharge Resistor (ignoring units)?",
+    "answer": "2.7",
+    "evidence_hint": "2.7 * 1 = 2.7"
+  },
+  {
+    "level": "L3",
+    "question": "If the copper area connected with the IC exposed pad were doubled, what would the area be?",
+    "answer": "140 mm2",
+    "evidence_hint": "Note 2 states the area is 70mm2. 70 * 2 = 140."
+  },
+  {
+    "level": "L3",
+    "question": "If the TA for measuring θJA were increased by 10°C, what would the new temperature be?",
+    "answer": "35°C",
+    "evidence_hint": "Note 2 states TA = 25°C. 25 + 10 = 35."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table provide any Test Conditions for any of the listed parameters?",
+    "answer": "No, the Test Conditions column is blank for all rows.",
+    "evidence_hint": "The Test Conditions column contains no text or values."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter is listed immediately after Thermal Shutdown Hysteresis?",
+    "answer": "Switching Frequency.",
+    "evidence_hint": "Row 4 is Thermal Shutdown Hysteresis, Row 5 is Switching Frequency."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter is listed immediately before Thermal Shutdown Temperature?",
+    "answer": "Switch On-Resistance Low-Side.",
+    "evidence_hint": "Row 2 is Low-Side Switch On-Resistance, Row 3 is Thermal Shutdown Temperature."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in typical values between the two parameters measured in °C?",
+    "answer": "130",
+    "evidence_hint": "150 (Shutdown Temp) - 20 (Hysteresis) = 130."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in typical values between the two parameters measured in mΩ?",
+    "answer": "20",
+    "evidence_hint": "100 (High-Side) - 80 (Low-Side) = 20."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters are related to temperature?",
+    "answer": "Two.",
+    "evidence_hint": "Thermal Shutdown Temperature and Thermal Shutdown Hysteresis."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters are related to resistance?",
+    "answer": "Three.",
+    "evidence_hint": "High-Side Switch On-Resistance, Low-Side Switch On-Resistance, and Output Discharge Resistor."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters are related to frequency?",
+    "answer": "One.",
+    "evidence_hint": "Switching Frequency is the only one."
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol is associated with the highest typical value among the parameters that have symbols?",
+    "answer": "RP-MOSFET",
+    "evidence_hint": "RP-MOSFET has a typ value of 100, RN-MOSFET is 80, fOSC is 2.7."
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol is associated with the lowest typical value among the parameters that have symbols?",
+    "answer": "fOSC",
+    "evidence_hint": "fOSC has a typ value of 2.7, which is lower than 80 and 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the typical High-Side and Low-Side Switch On-Resistances?",
+    "answer": "90 mΩ",
+    "evidence_hint": "(100 + 80) / 2 = 90."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the typical values for the parameters that have symbols?",
+    "answer": "182.7",
+    "evidence_hint": "100 (RP-MOSFET) + 80 (RN-MOSFET) + 2.7 (fOSC) = 182.7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the typical values for the parameters that do NOT have symbols?",
+    "answer": "171",
+    "evidence_hint": "150 (Temp) + 20 (Hysteresis) + 1 (Resistor) = 171."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter has a typical value exactly 4 times the typical value of Thermal Shutdown Hysteresis?",
+    "answer": "Switch On-Resistance Low-Side.",
+    "evidence_hint": "Hysteresis is 20. 20 * 4 = 80, which is the Low-Side value."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter has a typical value exactly 5 times the typical value of Thermal Shutdown Hysteresis?",
+    "answer": "Switch On-Resistance High-Side.",
+    "evidence_hint": "Hysteresis is 20. 20 * 5 = 100, which is the High-Side value."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Note 1, does functional operation at \"Absolute Maximum Ratings\" guarantee reliability?",
+    "answer": "No, functional operation is not implied and exposure may affect reliability.",
+    "evidence_hint": "Note 1: 'functional operation... is not implied. Exposure to absolute maximum rating conditions may affect device reliability.'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Note 2, are θJA and θJC measured at the same location?",
+    "answer": "No, θJA is measured on a test board, while θJC is measured at the exposed pad of the package.",
+    "evidence_hint": "Note 2 specifies different measurement locations for θJA (test board) and θJC (exposed pad)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the typical Thermal Shutdown Temperature to the typical Thermal Shutdown Hysteresis?",
+    "answer": "7.5",
+    "evidence_hint": "150 / 20 = 7.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the typical High-Side Switch On-Resistance compared to the typical Thermal Shutdown Hysteresis (ignoring units)?",
+    "answer": "5 times.",
+    "evidence_hint": "100 / 20 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the typical Low-Side Switch On-Resistance compared to the typical Thermal Shutdown Hysteresis (ignoring units)?",
+    "answer": "4 times.",
+    "evidence_hint": "80 / 20 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all the typical values listed in the table?",
+    "answer": "353.7",
+    "evidence_hint": "100 + 80 + 150 + 20 + 2.7 + 1 = 353.7."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter's typical value is exactly one-fifth of the typical High-Side Switch On-Resistance (ignoring units)?",
+    "answer": "Thermal Shutdown Hysteresis.",
+    "evidence_hint": "100 / 5 = 20, which is the Hysteresis value."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter's typical value is exactly one-fourth of the typical Low-Side Switch On-Resistance (ignoring units)?",
+    "answer": "Thermal Shutdown Hysteresis.",
+    "evidence_hint": "80 / 4 = 20, which is the Hysteresis value."
+  },
+  {
+    "level": "L3",
+    "question": "Is the typical value for the Output Discharge Resistor an integer or a decimal?",
+    "answer": "An integer.",
+    "evidence_hint": "The value is 1, which is a whole number."
+  }
+]

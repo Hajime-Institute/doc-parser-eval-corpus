@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the value in the first column for the 85-89 row?",
+    "answer": "1.6%",
+    "evidence_hint": "Row 85-89, first column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for the 85-89 row?",
+    "answer": "2.4%",
+    "evidence_hint": "Row 85-89, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the third column for the 85-89 row?",
+    "answer": "4.0%",
+    "evidence_hint": "Row 85-89, third column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the first column for the Total row?",
+    "answer": "40.0%",
+    "evidence_hint": "Row Total, first column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for the Total row?",
+    "answer": "60.0%",
+    "evidence_hint": "Row Total, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the third column for the Total row?",
+    "answer": "100.0%",
+    "evidence_hint": "Row Total, third column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for Standard?",
+    "answer": "20%",
+    "evidence_hint": "Row Standard"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage for Preferred?",
+    "answer": "80%",
+    "evidence_hint": "Row Preferred"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom?",
+    "answer": "5",
+    "evidence_hint": "Bottom right corner"
+  },
+  {
+    "level": "L1",
+    "question": "What is the row label above 'Total'?",
+    "answer": "85-89",
+    "evidence_hint": "First table, row labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the row label below '85-89'?",
+    "answer": "Total",
+    "evidence_hint": "First table, row labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the row label above 'Preferred'?",
+    "answer": "Standard",
+    "evidence_hint": "Second table, row labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the row label below 'Standard'?",
+    "answer": "Preferred",
+    "evidence_hint": "Second table, row labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the last percentage listed in the Total row?",
+    "answer": "100.0%",
+    "evidence_hint": "Row Total, last column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first percentage listed in the 85-89 row?",
+    "answer": "1.6%",
+    "evidence_hint": "Row 85-89, first column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the middle percentage listed in the 85-89 row?",
+    "answer": "2.4%",
+    "evidence_hint": "Row 85-89, middle column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the middle percentage listed in the Total row?",
+    "answer": "60.0%",
+    "evidence_hint": "Row Total, middle column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the last percentage listed in the 85-89 row?",
+    "answer": "4.0%",
+    "evidence_hint": "Row 85-89, last column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first percentage listed in the Total row?",
+    "answer": "40.0%",
+    "evidence_hint": "Row Total, first column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the first row label in the second table?",
+    "answer": "Standard",
+    "evidence_hint": "Second table, first row label"
+  },
+  {
+    "level": "L2",
+    "question": "What are all the percentages associated with the 85-89 category?",
+    "answer": "1.6%, 2.4%, and 4.0%",
+    "evidence_hint": "Row 85-89, all columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are all the percentages associated with the Total category?",
+    "answer": "40.0%, 60.0%, and 100.0%",
+    "evidence_hint": "Row Total, all columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which category has a value of 20%?",
+    "answer": "Standard",
+    "evidence_hint": "Second table, value 20%"
+  },
+  {
+    "level": "L2",
+    "question": "Which category has a value of 80%?",
+    "answer": "Preferred",
+    "evidence_hint": "Second table, value 80%"
+  },
+  {
+    "level": "L2",
+    "question": "Which row contains the values 1.6%, 2.4%, and 4.0%?",
+    "answer": "85-89",
+    "evidence_hint": "First table, values 1.6%, 2.4%, 4.0%"
+  },
+  {
+    "level": "L2",
+    "question": "Which row contains the values 40.0%, 60.0%, and 100.0%?",
+    "answer": "Total",
+    "evidence_hint": "First table, values 40.0%, 60.0%, 100.0%"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the same column as 1.6% but in the Total row?",
+    "answer": "40.0%",
+    "evidence_hint": "First column, Total row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the same column as 2.4% but in the Total row?",
+    "answer": "60.0%",
+    "evidence_hint": "Second column, Total row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the same column as 4.0% but in the Total row?",
+    "answer": "100.0%",
+    "evidence_hint": "Third column, Total row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the same column as 40.0% but in the 85-89 row?",
+    "answer": "1.6%",
+    "evidence_hint": "First column, 85-89 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the same column as 60.0% but in the 85-89 row?",
+    "answer": "2.4%",
+    "evidence_hint": "Second column, 85-89 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the same column as 100.0% but in the 85-89 row?",
+    "answer": "4.0%",
+    "evidence_hint": "Third column, 85-89 row"
+  },
+  {
+    "level": "L2",
+    "question": "In the second table, what is the value for the row immediately following Standard?",
+    "answer": "80%",
+    "evidence_hint": "Second table, row below Standard"
+  },
+  {
+    "level": "L2",
+    "question": "In the second table, what is the value for the row immediately preceding Preferred?",
+    "answer": "20%",
+    "evidence_hint": "Second table, row above Preferred"
+  },
+  {
+    "level": "L2",
+    "question": "In the first table, what is the value in the last column of the row preceding Total?",
+    "answer": "4.0%",
+    "evidence_hint": "First table, row above Total, last column"
+  },
+  {
+    "level": "L2",
+    "question": "In the first table, what is the value in the first column of the row following 85-89?",
+    "answer": "40.0%",
+    "evidence_hint": "First table, row below 85-89, first column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the second column of the row preceding Total?",
+    "answer": "2.4%",
+    "evidence_hint": "First table, row above Total, second column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the third column of the row following 85-89?",
+    "answer": "100.0%",
+    "evidence_hint": "First table, row below 85-89, third column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the second table for the category that appears first?",
+    "answer": "20%",
+    "evidence_hint": "Second table, first row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the second table for the category that appears second?",
+    "answer": "80%",
+    "evidence_hint": "Second table, second row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two categories listed in the second table?",
+    "answer": "Standard and Preferred",
+    "evidence_hint": "Second table, row labels"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two row labels listed in the first table?",
+    "answer": "85-89 and Total",
+    "evidence_hint": "First table, row labels"
+  },
+  {
+    "level": "L2",
+    "question": "How many columns of percentages are there in the first table?",
+    "answer": "Three",
+    "evidence_hint": "First table, columns"
+  },
+  {
+    "level": "L2",
+    "question": "How many columns of percentages are there in the second table?",
+    "answer": "One",
+    "evidence_hint": "Second table, columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the first column of the first table for the 85-89 row, and what is the value for Standard?",
+    "answer": "1.6% and 20%",
+    "evidence_hint": "First table 85-89 first col, Second table Standard"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the second column of the first table for the Total row, and what is the value for Preferred?",
+    "answer": "60.0% and 80%",
+    "evidence_hint": "First table Total second col, Second table Preferred"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the first table that is located in the second column of the row immediately above 'Total'?",
+    "answer": "2.4%",
+    "evidence_hint": "First table, row above Total, second column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the first table that is located in the third column of the row immediately below '85-89'?",
+    "answer": "100.0%",
+    "evidence_hint": "First table, row below 85-89, third column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the last column of the Total row, and what page number is shown?",
+    "answer": "100.0% and 5",
+    "evidence_hint": "First table Total last col, page number"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the first column of the 85-89 row, and what page number is shown?",
+    "answer": "1.6% and 5",
+    "evidence_hint": "First table 85-89 first col, page number"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the first two percentages in the 85-89 row?",
+    "answer": "4.0%",
+    "evidence_hint": "Row 85-89, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the first two percentages in the Total row?",
+    "answer": "100.0%",
+    "evidence_hint": "Row Total, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the second and first percentages in the 85-89 row?",
+    "answer": "0.8%",
+    "evidence_hint": "Row 85-89, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the second and first percentages in the Total row?",
+    "answer": "20.0%",
+    "evidence_hint": "Row Total, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the third and second percentages in the 85-89 row?",
+    "answer": "1.6%",
+    "evidence_hint": "Row 85-89, second and third columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the third and second percentages in the Total row?",
+    "answer": "40.0%",
+    "evidence_hint": "Row Total, second and third columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the second percentage to the first percentage in the 85-89 row?",
+    "answer": "1.5",
+    "evidence_hint": "Row 85-89, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the second percentage to the first percentage in the Total row?",
+    "answer": "1.5",
+    "evidence_hint": "Row Total, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percentages for Standard and Preferred?",
+    "answer": "100%",
+    "evidence_hint": "Second table, Standard and Preferred values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the percentages for Preferred and Standard?",
+    "answer": "60%",
+    "evidence_hint": "Second table, Standard and Preferred values"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Preferred percentage compared to the Standard percentage?",
+    "answer": "4 times",
+    "evidence_hint": "Second table, Standard and Preferred values"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Total value in the first column compared to the 85-89 value in the first column?",
+    "answer": "25 times",
+    "evidence_hint": "First table, first column, Total and 85-89 rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Total value in the second column compared to the 85-89 value in the second column?",
+    "answer": "25 times",
+    "evidence_hint": "First table, second column, Total and 85-89 rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Total value in the third column compared to the 85-89 value in the third column?",
+    "answer": "25 times",
+    "evidence_hint": "First table, third column, Total and 85-89 rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages in the first column of the first table?",
+    "answer": "41.6%",
+    "evidence_hint": "First table, first column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages in the second column of the first table?",
+    "answer": "62.4%",
+    "evidence_hint": "First table, second column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages in the third column of the first table?",
+    "answer": "104.0%",
+    "evidence_hint": "First table, third column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the first two percentages in the 85-89 row?",
+    "answer": "2.0%",
+    "evidence_hint": "Row 85-89, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the first two percentages in the Total row?",
+    "answer": "50.0%",
+    "evidence_hint": "Row Total, first and second columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Total value and the 85-89 value in the first column?",
+    "answer": "38.4%",
+    "evidence_hint": "First table, first column, Total and 85-89 rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Total value and the 85-89 value in the second column?",
+    "answer": "57.6%",
+    "evidence_hint": "First table, second column, Total and 85-89 rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Total value and the 85-89 value in the third column?",
+    "answer": "96.0%",
+    "evidence_hint": "First table, third column, Total and 85-89 rows"
+  },
+  {
+    "level": "L3",
+    "question": "If the third column represents the sum of the first two columns, does the 85-89 row add up correctly?",
+    "answer": "Yes, 1.6% + 2.4% = 4.0%",
+    "evidence_hint": "Row 85-89, all columns"
+  },
+  {
+    "level": "L3",
+    "question": "If the third column represents the sum of the first two columns, does the Total row add up correctly?",
+    "answer": "Yes, 40.0% + 60.0% = 100.0%",
+    "evidence_hint": "Row Total, all columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the page number and the Standard percentage?",
+    "answer": "100%",
+    "evidence_hint": "Page number and Standard value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the page number and the Preferred percentage?",
+    "answer": "400%",
+    "evidence_hint": "Page number and Preferred value"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the percentages in the 85-89 row from lowest to highest.",
+    "answer": "1.6%, 2.4%, 4.0%",
+    "evidence_hint": "Row 85-89, all columns"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the percentages in the Total row from highest to lowest.",
+    "answer": "100.0%, 60.0%, 40.0%",
+    "evidence_hint": "Row Total, all columns"
+  },
+  {
+    "level": "L3",
+    "question": "Rank all the percentages in the first table from lowest to highest.",
+    "answer": "1.6%, 2.4%, 4.0%, 40.0%, 60.0%, 100.0%",
+    "evidence_hint": "First table, all values"
+  },
+  {
+    "level": "L3",
+    "question": "Rank all the percentages in the second table from highest to lowest.",
+    "answer": "80%, 20%",
+    "evidence_hint": "Second table, all values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the highest percentage in the first table and the highest percentage in the second table?",
+    "answer": "180.0%",
+    "evidence_hint": "First table highest value, Second table highest value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the lowest percentage in the first table and the lowest percentage in the second table?",
+    "answer": "21.6%",
+    "evidence_hint": "First table lowest value, Second table lowest value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest percentage in the first table and the highest percentage in the second table?",
+    "answer": "20.0%",
+    "evidence_hint": "First table highest value, Second table highest value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the lowest percentage in the second table and the lowest percentage in the first table?",
+    "answer": "18.4%",
+    "evidence_hint": "First table lowest value, Second table lowest value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Total value in the third column to the Preferred percentage?",
+    "answer": "1.25",
+    "evidence_hint": "First table Total third column, Second table Preferred"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Total value in the first column to the Standard percentage?",
+    "answer": "2.0",
+    "evidence_hint": "First table Total first column, Second table Standard"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages shown on the page?",
+    "answer": "308.0%",
+    "evidence_hint": "All values on page"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all values in the third column of the first table plus the value for Preferred?",
+    "answer": "184.0%",
+    "evidence_hint": "First table third column, Second table Preferred"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all values in the first column of the first table plus the value for Standard?",
+    "answer": "61.6%",
+    "evidence_hint": "First table first column, Second table Standard"
+  },
+  {
+    "level": "L3",
+    "question": "How many percentages on the page are greater than 50%?",
+    "answer": "Three: 60.0%, 100.0%, 80%",
+    "evidence_hint": "All values on page"
+  },
+  {
+    "level": "L3",
+    "question": "How many percentages on the page are less than 10%?",
+    "answer": "Three: 1.6%, 2.4%, 4.0%",
+    "evidence_hint": "All values on page"
+  },
+  {
+    "level": "L3",
+    "question": "How many percentages on the page are exactly 100.0%?",
+    "answer": "One",
+    "evidence_hint": "All values on page"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median of the percentages in the 85-89 row?",
+    "answer": "2.4%",
+    "evidence_hint": "Row 85-89, all columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median of the percentages in the Total row?",
+    "answer": "60.0%",
+    "evidence_hint": "Row Total, all columns"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median of all the percentages in the first table?",
+    "answer": "22.0%",
+    "evidence_hint": "First table, all values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the percentages in the second table?",
+    "answer": "50%",
+    "evidence_hint": "Second table, all values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the average of the percentages in the second table and the Total value in the first column?",
+    "answer": "10.0%",
+    "evidence_hint": "Second table average, First table Total first column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the average of the percentages in the second table and the Total value in the second column?",
+    "answer": "10.0%",
+    "evidence_hint": "Second table average, First table Total second column"
+  },
+  {
+    "level": "L3",
+    "question": "If the Standard percentage is increased by the 85-89 value in the first column, what is the new value?",
+    "answer": "21.6%",
+    "evidence_hint": "Second table Standard, First table 85-89 first column"
+  },
+  {
+    "level": "L3",
+    "question": "If the Preferred percentage is decreased by the 85-89 value in the third column, what is the new value?",
+    "answer": "76.0%",
+    "evidence_hint": "Second table Preferred, First table 85-89 third column"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the first skill listed for UAT in the table?",
+    "answer": "C++",
+    "evidence_hint": "Found in the first row, second column of the table at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second skill listed for UAT in the table?",
+    "answer": "Finance",
+    "evidence_hint": "Found in the second row, second column of the table at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "How many points is the 'SQL Query' section worth in total?",
+    "answer": "20 points",
+    "evidence_hint": "Found in the section header '2. SQL Query (20 points, 5 points each)'."
+  },
+  {
+    "level": "L1",
+    "question": "How many points is each question worth in the 'SQL Query' section?",
+    "answer": "5 points each",
+    "evidence_hint": "Found in the section header '2. SQL Query (20 points, 5 points each)'."
+  },
+  {
+    "level": "L1",
+    "question": "How many points is the 'Embedded SQL' section worth?",
+    "answer": "10 points",
+    "evidence_hint": "Found in the section header '3. Embedded SQL (10 points)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'an employee fits a job'?",
+    "answer": "if and only if the employee has all skills that are needed by the job.",
+    "evidence_hint": "Found in the text immediately below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What job is mentioned in the first relational algebra query?",
+    "answer": "“DEV” job",
+    "evidence_hint": "Found in item 1 under the relational algebra expressions section."
+  },
+  {
+    "level": "L1",
+    "question": "What specific gender of employees is requested in the first relational algebra query?",
+    "answer": "female",
+    "evidence_hint": "Found in item 1 under the relational algebra expressions section."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two skills mentioned in the second SQL query request?",
+    "answer": "“Java” and “C++”",
+    "evidence_hint": "Found in item 2 under the '2. SQL Query' section."
+  },
+  {
+    "level": "L1",
+    "question": "What database name is used in the CONNECT statement?",
+    "answer": "skill_db",
+    "evidence_hint": "Found in the code block: 'EXEC SQL CONNECT TO skill_db USER use1 USING password1;'."
+  },
+  {
+    "level": "L1",
+    "question": "What user is used in the CONNECT statement?",
+    "answer": "use1",
+    "evidence_hint": "Found in the code block: 'EXEC SQL CONNECT TO skill_db USER use1 USING password1;'."
+  },
+  {
+    "level": "L1",
+    "question": "What password is used in the CONNECT statement?",
+    "answer": "password1",
+    "evidence_hint": "Found in the code block: 'EXEC SQL CONNECT TO skill_db USER use1 USING password1;'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the cursor declared in the embedded SQL program?",
+    "answer": "skill_cursor",
+    "evidence_hint": "Found in the code block: 'EXEC SQL DECLARE skill_cursor CURSOR for ________①________;'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the size of the 'id' character array?",
+    "answer": "10",
+    "evidence_hint": "Found in the code block: 'char id[10];'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the size of the 'skill' character array?",
+    "answer": "20",
+    "evidence_hint": "Found in the code block: 'char skill [20];'."
+  },
+  {
+    "level": "L1",
+    "question": "What function is used to prompt the user for input?",
+    "answer": "printf",
+    "evidence_hint": "Found in the code block: 'printf(“please input employee id :”);'."
+  },
+  {
+    "level": "L1",
+    "question": "What string is printed to prompt the user for input?",
+    "answer": "“please input employee id :”",
+    "evidence_hint": "Found in the code block inside the printf function."
+  },
+  {
+    "level": "L1",
+    "question": "What function is used to read the employee id?",
+    "answer": "scanf",
+    "evidence_hint": "Found in the code block: 'scanf (“%s”, id);'."
+  },
+  {
+    "level": "L1",
+    "question": "What format specifier is used in the scanf function?",
+    "answer": "“%s”",
+    "evidence_hint": "Found in the code block inside the scanf function."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the main function in the code?",
+    "answer": "main( )",
+    "evidence_hint": "Found at the beginning of the code block."
+  },
+  {
+    "level": "L2",
+    "question": "Which section asks to find employees who fit both 'DEV' and 'UAT' jobs?",
+    "answer": "Section 2. SQL Query, question 4.",
+    "evidence_hint": "Found by cross-referencing the job names with the numbered list under '2. SQL Query'."
+  },
+  {
+    "level": "L2",
+    "question": "In which problem were the relational schemas defined, according to the SQL Query section?",
+    "answer": "problem 1",
+    "evidence_hint": "Found in the introductory text of '2. SQL Query'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two variables declared in the BEGIN DECLARE SECTION?",
+    "answer": "id and skill",
+    "evidence_hint": "Found by looking between 'EXEC SQL BEGIN DECLARE SECTION;' and 'EXEC SQL END DECLARE SECTION;'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two jobs are explicitly named in the queries across the entire page?",
+    "answer": "“DEV” and “UAT”",
+    "evidence_hint": "Found by scanning the relational algebra queries and SQL queries for job titles."
+  },
+  {
+    "level": "L2",
+    "question": "How many blanks (numbered placeholders) need to be filled in the embedded SQL program?",
+    "answer": "Four (①, ②, ③, ④)",
+    "evidence_hint": "Found by counting the circled numbers in the code block."
+  },
+  {
+    "level": "L2",
+    "question": "What statement immediately follows the declaration of the 'skill' array?",
+    "answer": "EXEC SQL END DECLARE SECTION;",
+    "evidence_hint": "Found by looking at the line directly below 'char id[10]; char skill [20];'."
+  },
+  {
+    "level": "L2",
+    "question": "What statement precedes the printf prompt for the employee id?",
+    "answer": "EXEC SQL DECLARE skill_cursor CURSOR for ________①________;",
+    "evidence_hint": "Found by looking at the line directly above 'printf(“please input employee id :”);'."
+  },
+  {
+    "level": "L2",
+    "question": "Which SQL Query question asks for a maximum value?",
+    "answer": "Question 3",
+    "evidence_hint": "Found by scanning the list under '2. SQL Query' for the word 'maximum'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the input and output of the embedded SQL program?",
+    "answer": "Input: id of an employee. Output: all skills of the employee.",
+    "evidence_hint": "Found in the introductory text of '3. Embedded SQL'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two sections explicitly reference the schemas defined in problem 1?",
+    "answer": "2. SQL Query and 3. Embedded SQL",
+    "evidence_hint": "Found in the introductory text of both sections 2 and 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the requirement between relational algebra query 1 and 2 regarding the 'DEV' job?",
+    "answer": "Query 1 asks for female employees with at least one skill needed by 'DEV', while query 2 asks for employees who fit the 'DEV' job entirely.",
+    "evidence_hint": "Found by comparing items 1 and 2 under the relational algebra section."
+  },
+  {
+    "level": "L2",
+    "question": "What loop structure is used in the embedded SQL program?",
+    "answer": "An infinite for (; ;) loop.",
+    "evidence_hint": "Found in the code block below blank ②."
+  },
+  {
+    "level": "L2",
+    "question": "What condition causes the loop to break in the embedded SQL program?",
+    "answer": "The condition in the if (________④________) break; statement.",
+    "evidence_hint": "Found inside the for loop in the code block."
+  },
+  {
+    "level": "L2",
+    "question": "What is printed inside the for loop?",
+    "answer": "The id variable, using printf( “%s\\ n”, id);.",
+    "evidence_hint": "Found inside the braces of the for loop in the code block."
+  },
+  {
+    "level": "L2",
+    "question": "Which SQL Query question asks for employees with no skills?",
+    "answer": "Question 1",
+    "evidence_hint": "Found by reading item 1 under '2. SQL Query': 'Find the employees who have not any skills.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the table at the top and the text below it?",
+    "answer": "The table lists skills 'C++' and 'Finance' for the job 'UAT', which is later referenced in SQL Query 4.",
+    "evidence_hint": "Found by connecting the table contents to the job 'UAT' mentioned in section 2, item 4."
+  },
+  {
+    "level": "L2",
+    "question": "How many relational algebra queries are requested?",
+    "answer": "Two",
+    "evidence_hint": "Found by counting the numbered items under 'Please write relational algebra expressions...'."
+  },
+  {
+    "level": "L2",
+    "question": "How many SQL Query requests are listed?",
+    "answer": "Four",
+    "evidence_hint": "Found by counting the numbered items under '2. SQL Query'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total point value explicitly stated on the page?",
+    "answer": "30 points (20 for SQL Query, 10 for Embedded SQL)",
+    "evidence_hint": "Found by adding the points in the headers of sections 2 and 3."
+  },
+  {
+    "level": "L2",
+    "question": "Which section requires writing relational algebra expressions?",
+    "answer": "The unnumbered section immediately following the definition of 'an employee fits a job'.",
+    "evidence_hint": "Found by locating the text 'Please write relational algebra expressions for the following queries.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text of the printf statement inside the for loop?",
+    "answer": "printf( “%s\\ n”, id);",
+    "evidence_hint": "Found inside the for loop in the code block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text of the scanf statement?",
+    "answer": "scanf (“%s”, id);",
+    "evidence_hint": "Found in the code block after the first printf statement."
+  },
+  {
+    "level": "L2",
+    "question": "Which blank is associated with the cursor declaration?",
+    "answer": "Blank ①",
+    "evidence_hint": "Found in the line 'EXEC SQL DECLARE skill_cursor CURSOR for ________①________;'."
+  },
+  {
+    "level": "L2",
+    "question": "Which blank is located immediately after the scanf statement?",
+    "answer": "Blank ②",
+    "evidence_hint": "Found by looking at the line directly below 'scanf (“%s”, id);'."
+  },
+  {
+    "level": "L2",
+    "question": "Which blank is located inside the for loop before the if statement?",
+    "answer": "Blank ③",
+    "evidence_hint": "Found inside the braces of the for loop, above the if statement."
+  },
+  {
+    "level": "L2",
+    "question": "Which blank represents the condition for the if statement?",
+    "answer": "Blank ④",
+    "evidence_hint": "Found inside the parentheses of the if statement."
+  },
+  {
+    "level": "L2",
+    "question": "What file is included at the beginning of the embedded SQL program?",
+    "answer": "SQLCA",
+    "evidence_hint": "Found in the line 'EXEC SQL INCLUDE SQLCA;'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the data types of the variables declared in the embedded SQL program?",
+    "answer": "char arrays",
+    "evidence_hint": "Found in the line 'char id[10]; char skill [20];'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact syntax used to connect to the database?",
+    "answer": "EXEC SQL CONNECT TO skill_db USER use1 USING password1;",
+    "evidence_hint": "Found in the code block."
+  },
+  {
+    "level": "L2",
+    "question": "Which query asks for jobs rather than employees?",
+    "answer": "SQL Query 2",
+    "evidence_hint": "Found by reading item 2 under '2. SQL Query': 'Find the jobs that need...'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, if an employee only has the 'C++' skill, do they fit the 'UAT' job?",
+    "answer": "No, because fitting a job requires all skills needed, and the table shows UAT also needs 'Finance'.",
+    "evidence_hint": "Deduced by combining the table contents with the definition of 'fits a job'."
+  },
+  {
+    "level": "L3",
+    "question": "If an employee has 'C++', 'Finance', and 'Java', do they fit the 'UAT' job according to the table?",
+    "answer": "Yes, they have all skills needed by UAT.",
+    "evidence_hint": "Deduced by combining the table contents with the definition of 'fits a job'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of points per question in the SQL Query section to the total points of the Embedded SQL section?",
+    "answer": "1:2 (or 0.5)",
+    "evidence_hint": "Calculated by dividing 5 points (per SQL query) by 10 points (total for Embedded SQL)."
+  },
+  {
+    "level": "L3",
+    "question": "How many more SQL Query requests are there than Relational Algebra queries?",
+    "answer": "2",
+    "evidence_hint": "Calculated by subtracting 2 (Relational Algebra queries) from 4 (SQL queries)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the output requirements of SQL Query 1 and SQL Query 3.",
+    "answer": "Query 1 asks for 'the employees', while Query 3 specifically asks for 'the names of employees'.",
+    "evidence_hint": "Deduced by comparing the exact wording of items 1 and 3 under '2. SQL Query'."
+  },
+  {
+    "level": "L3",
+    "question": "Which query is the only one that filters based on gender?",
+    "answer": "Relational algebra query 1",
+    "evidence_hint": "Deduced by scanning all queries; only the first relational algebra query specifies 'female employees'."
+  },
+  {
+    "level": "L3",
+    "question": "In the embedded SQL program, how many times does the keyword 'EXEC SQL' appear?",
+    "answer": "7",
+    "evidence_hint": "Counted by scanning the code block for 'EXEC SQL'."
+  },
+  {
+    "level": "L3",
+    "question": "How many semicolons are present in the provided C/Embedded SQL code block?",
+    "answer": "15",
+    "evidence_hint": "Counted by scanning the code block for semicolons, including the two inside the for(;;) loop."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical difference between 'having at least one skill needed by' a job and 'fitting' a job?",
+    "answer": "'At least one' means a partial match, while 'fitting' requires a complete match of all needed skills.",
+    "evidence_hint": "Deduced by comparing the wording in relational algebra query 1 with the definition of 'fits a job'."
+  },
+  {
+    "level": "L3",
+    "question": "Which SQL Query requires an intersection or conjunction of two job roles?",
+    "answer": "SQL Query 4",
+    "evidence_hint": "Deduced by reading item 4 under '2. SQL Query', which asks for employees who fit 'both the “DEV” and “UAT” jobs'."
+  },
+  {
+    "level": "L3",
+    "question": "Which SQL Query requires an intersection or conjunction of two specific skills?",
+    "answer": "SQL Query 2",
+    "evidence_hint": "Deduced by reading item 2 under '2. SQL Query', which asks for jobs needing 'at least “Java” and “C++” skills'."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the table at the top defines the skills for UAT, what skills must an employee have to satisfy SQL Query 4?",
+    "answer": "They must have 'C++', 'Finance', and whatever skills are defined for 'DEV'.",
+    "evidence_hint": "Deduced by combining the table contents with the requirement of SQL Query 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural difference between the declaration of 'id' and 'skill' in the code?",
+    "answer": "'id' is an array of size 10, while 'skill' is an array of size 20. They are declared on the same line separated by a semicolon.",
+    "evidence_hint": "Deduced by analyzing the line 'char id[10]; char skill [20];'."
+  },
+  {
+    "level": "L3",
+    "question": "How many opening braces '{' are in the code block?",
+    "answer": "2",
+    "evidence_hint": "Counted by scanning the code block for '{'."
+  },
+  {
+    "level": "L3",
+    "question": "How many closing braces '}' are in the code block?",
+    "answer": "2",
+    "evidence_hint": "Counted by scanning the code block for '}'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the nesting depth of the if statement in the code block?",
+    "answer": "Depth 2",
+    "evidence_hint": "Deduced by observing that the if statement is inside the for loop, which is inside the main function."
+  },
+  {
+    "level": "L3",
+    "question": "Describe the structural location of blank ③ within the program's control flow.",
+    "answer": "It is located inside the infinite for loop, immediately before the if statement that contains blank ④.",
+    "evidence_hint": "Deduced by analyzing the structure of the code block."
+  },
+  {
+    "level": "L3",
+    "question": "Which blank is the only one located within a SQL declaration statement?",
+    "answer": "Blank ①",
+    "evidence_hint": "Deduced by observing that blank ① is part of the 'DECLARE skill_cursor CURSOR' statement."
+  },
+  {
+    "level": "L3",
+    "question": "How many blanks are executed sequentially after the user input but before the loop terminates?",
+    "answer": "Three blanks (②, ③, and ④)",
+    "evidence_hint": "Deduced by tracing the execution flow from scanf through the loop."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the scanf function and blank ②?",
+    "answer": "Blank ② is an EXEC SQL statement that immediately follows the scanf function which reads the employee id.",
+    "evidence_hint": "Deduced by analyzing the sequence of statements in the code block."
+  },
+  {
+    "level": "L3",
+    "question": "Is there a CLOSE cursor statement visible in the provided code?",
+    "answer": "No, the code ends with the closing brace of the main function after the loop.",
+    "evidence_hint": "Deduced by scanning the entire code block for the word 'CLOSE'."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters are passed to the printf function inside the loop?",
+    "answer": "2",
+    "evidence_hint": "Counted by looking at the arguments in 'printf( “%s\\ n”, id);'."
+  },
+  {
+    "level": "L3",
+    "question": "How many parameters are passed to the printf function before the scanf?",
+    "answer": "1",
+    "evidence_hint": "Counted by looking at the arguments in 'printf(“please input employee id :”);'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of numbered blanks in the document?",
+    "answer": "4",
+    "evidence_hint": "Counted by scanning the document for circled numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Which section title has the highest point value associated with it?",
+    "answer": "Section 2. SQL Query",
+    "evidence_hint": "Deduced by comparing the 20 points for section 2 with the 10 points for section 3."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any queries that ask for an aggregate function?",
+    "answer": "Yes, SQL Query 3 asks for the 'maximum number of skills'.",
+    "evidence_hint": "Deduced by analyzing the wording of SQL Query 3."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any queries that ask for a negation?",
+    "answer": "Yes, SQL Query 1 asks for employees who have 'not any skills'.",
+    "evidence_hint": "Deduced by analyzing the wording of SQL Query 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of execution for the embedded SQL setup before the loop?",
+    "answer": "Include SQLCA, declare variables, connect to DB, declare cursor, prompt input, read input, execute blank ②.",
+    "evidence_hint": "Deduced by reading the code block sequentially from top to bottom before the for loop."
+  },
+  {
+    "level": "L3",
+    "question": "How many quotation marks (double quotes) are used in the C code block?",
+    "answer": "6",
+    "evidence_hint": "Counted by scanning the printf and scanf statements in the code block."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the formatting of the section headers for section 2 and section 3?",
+    "answer": "Section 2 includes a per-item point breakdown ('20 points, 5 points each'), while Section 3 only lists the total ('10 points').",
+    "evidence_hint": "Deduced by comparing the text of the two section headers."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown in the table at the top?",
+    "answer": "2",
+    "evidence_hint": "Counted by looking at the table at the top of the page."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the table at the top?",
+    "answer": "2",
+    "evidence_hint": "Counted by looking at the table at the top of the page."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table have a header row?",
+    "answer": "No, it just lists UAT | C++ and UAT | Finance.",
+    "evidence_hint": "Deduced by observing the lack of bolding or descriptive titles in the first row of the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'id' variable and the scanf function?",
+    "answer": "The 'id' variable is used as the destination buffer for the string read by scanf.",
+    "evidence_hint": "Deduced by analyzing the statement 'scanf (“%s”, id);'."
+  },
+  {
+    "level": "L3",
+    "question": "What discrepancy exists between the program's stated goal and its print statement?",
+    "answer": "The text states the program should 'output all skills of the employee', but the printf statement inside the loop prints the 'id' variable.",
+    "evidence_hint": "Deduced by comparing the introductory text of section 3 with the 'printf( “%s\\ n”, id);' statement."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the problem description, what should the embedded SQL program output?",
+    "answer": "all skills of the employee",
+    "evidence_hint": "Found in the introductory text of '3. Embedded SQL'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the actual code provided, what variable is being printed in the loop?",
+    "answer": "The 'id' variable.",
+    "evidence_hint": "Found in the statement 'printf( “%s\\ n”, id);'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'employee' or 'employees' appear in the SQL Query section?",
+    "answer": "4",
+    "evidence_hint": "Counted by scanning the numbered items under '2. SQL Query'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'skill' or 'skills' appear in the SQL Query section?",
+    "answer": "3",
+    "evidence_hint": "Counted by scanning the numbered items under '2. SQL Query'."
+  },
+  {
+    "level": "L3",
+    "question": "Which query asks for a subset of employees based on another subset's property?",
+    "answer": "SQL Query 3",
+    "evidence_hint": "Deduced by analyzing the wording 'maximum number of skills among all employees'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the visual alignment of the numbered lists in the document?",
+    "answer": "They are indented with a closing parenthesis, e.g., '1)', '2)'.",
+    "evidence_hint": "Deduced by observing the formatting of the lists under the relational algebra and SQL Query sections."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct job titles are explicitly mentioned in the text and table combined?",
+    "answer": "2 (“UAT” and “DEV”)",
+    "evidence_hint": "Counted by scanning the entire document for job titles."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct skill names are explicitly mentioned in the text and table combined?",
+    "answer": "3 (“C++”, “Finance”, “Java”)",
+    "evidence_hint": "Counted by scanning the entire document for skill names."
+  },
+  {
+    "level": "L3",
+    "question": "What is the character length of the password used in the database connection?",
+    "answer": "9 characters",
+    "evidence_hint": "Counted by measuring the length of the string 'password1'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the character length of the username used in the database connection?",
+    "answer": "4 characters",
+    "evidence_hint": "Counted by measuring the length of the string 'use1'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the character length of the database name used in the connection?",
+    "answer": "8 characters",
+    "evidence_hint": "Counted by measuring the length of the string 'skill_db'."
+  },
+  {
+    "level": "L3",
+    "question": "In the definition of fitting a job, what is the logical operator connecting the condition?",
+    "answer": "if and only if",
+    "evidence_hint": "Found in the text defining 'an employee fits a job'."
+  },
+  {
+    "level": "L3",
+    "question": "Which SQL query is the longest in terms of word count?",
+    "answer": "Query 3",
+    "evidence_hint": "Deduced by counting the words in each of the four SQL queries."
+  },
+  {
+    "level": "L3",
+    "question": "Which SQL query is the shortest in terms of word count?",
+    "answer": "Query 1",
+    "evidence_hint": "Deduced by counting the words in each of the four SQL queries."
+  },
+  {
+    "level": "L3",
+    "question": "What is the order of the variables declared in the BEGIN DECLARE SECTION?",
+    "answer": "'id' is declared first, then 'skill'.",
+    "evidence_hint": "Deduced by reading the line 'char id[10]; char skill [20];' from left to right."
+  }
+]

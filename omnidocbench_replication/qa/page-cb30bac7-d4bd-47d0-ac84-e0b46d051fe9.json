@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the table number presented in the document?",
+    "answer": "TABLE 4",
+    "evidence_hint": "Caption starts with 'TABLE 4.'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation 'N/C' stand for according to the table caption?",
+    "answer": "not calculated",
+    "evidence_hint": "Caption states 'N/C = not calculated'"
+  },
+  {
+    "level": "L1",
+    "question": "Why are some distances marked as 'N/C'?",
+    "answer": "Because there was only one individual.",
+    "evidence_hint": "Caption states 'because there was only one individual.'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation 'Lin' stand for?",
+    "answer": "Lineage",
+    "evidence_hint": "Caption states 'Lin = Lineage.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the approximate size of the mitochondrial H1 fragment analyzed?",
+    "answer": "ca. 2400 bp",
+    "evidence_hint": "Caption states 'mitochondrial H1 fragment (ca. 2400 bp)'"
+  },
+  {
+    "level": "L1",
+    "question": "What genus of species and lineages is being compared in the table?",
+    "answer": "Paratelmatobius",
+    "evidence_hint": "Caption states 'among species and lineages of Paratelmatobius.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the journal listed in the footer?",
+    "answer": "Zootaxa",
+    "evidence_hint": "Footer text 'Zootaxa 4648 (3)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication year shown in the footer?",
+    "answer": "2019",
+    "evidence_hint": "Footer text '© 2019 Magnolia Press'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the volume and issue number of the journal?",
+    "answer": "4648 (3)",
+    "evidence_hint": "Footer text 'Zootaxa 4648 (3)'"
+  },
+  {
+    "level": "L1",
+    "question": "Who are the authors listed in the bottom right corner?",
+    "answer": "SANTOS ET AL.",
+    "evidence_hint": "Footer text 'SANTOS ET AL.'"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is printed at the bottom left?",
+    "answer": "488",
+    "evidence_hint": "Footer text '488 · Zootaxa'"
+  },
+  {
+    "level": "L1",
+    "question": "What publisher holds the copyright for this document?",
+    "answer": "Magnolia Press",
+    "evidence_hint": "Footer text '© 2019 Magnolia Press'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the gray diagonal cell for P. cardosoi?",
+    "answer": "0.0 (n = 3)",
+    "evidence_hint": "Intersection of P. cardosoi row and column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the gray diagonal cell for P. segallai?",
+    "answer": "0.0 (n = 9)",
+    "evidence_hint": "Intersection of P. segallai row and column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the gray diagonal cell for P. cf. cardosoi?",
+    "answer": "0.0 (n = 3)",
+    "evidence_hint": "Intersection of P. cf. cardosoi row and column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the gray diagonal cell for P. gaigeae?",
+    "answer": "N/C",
+    "evidence_hint": "Intersection of P. gaigeae row and column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the gray diagonal cell for P. poecilogaster Lin B?",
+    "answer": "N/C",
+    "evidence_hint": "Intersection of P. poecilogaster Lin B row and column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the uncorrected p-distance between P. cf. cardosoi and P. cardosoi?",
+    "answer": "2.5",
+    "evidence_hint": "Intersection of P. cf. cardosoi row and P. cardosoi column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the uncorrected p-distance between P. gaigeae and P. cardosoi?",
+    "answer": "10.7",
+    "evidence_hint": "Intersection of P. gaigeae row and P. cardosoi column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the uncorrected p-distance between P. segallai and P. cardosoi?",
+    "answer": "7.5",
+    "evidence_hint": "Intersection of P. segallai row and P. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. gaigeae and P. cf. cardosoi?",
+    "answer": "11.1",
+    "evidence_hint": "Intersection of P. gaigeae row and P. cf. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin A and P. gaigeae?",
+    "answer": "6.4",
+    "evidence_hint": "Intersection of P. poecilogaster Lin A row and P. gaigeae column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin B and P. poecilogaster Lin A?",
+    "answer": "4.0",
+    "evidence_hint": "Intersection of P. poecilogaster Lin B row and P. poecilogaster Lin A column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. cf. segallai and P. poecilogaster Lin B?",
+    "answer": "11.5–11.9 (11.6)",
+    "evidence_hint": "Intersection of P. cf. segallai row and P. poecilogaster Lin B column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. segallai and P. cf. segallai?",
+    "answer": "2.9–3.1 (3.0)",
+    "evidence_hint": "Intersection of P. segallai row and P. cf. segallai column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin A and P. cardosoi?",
+    "answer": "11.2–11.3 (11.3)",
+    "evidence_hint": "Intersection of P. poecilogaster Lin A row and P. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin B and P. cardosoi?",
+    "answer": "11.0",
+    "evidence_hint": "Intersection of P. poecilogaster Lin B row and P. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. cf. segallai and P. cardosoi?",
+    "answer": "7.8–8.0 (7.9)",
+    "evidence_hint": "Intersection of P. cf. segallai row and P. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin A and P. cf. cardosoi?",
+    "answer": "11.5–11.7 (11.6)",
+    "evidence_hint": "Intersection of P. poecilogaster Lin A row and P. cf. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin B and P. cf. cardosoi?",
+    "answer": "11.3",
+    "evidence_hint": "Intersection of P. poecilogaster Lin B row and P. cf. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. cf. segallai and P. cf. cardosoi?",
+    "answer": "7.7–7.9 (7.8)",
+    "evidence_hint": "Intersection of P. cf. segallai row and P. cf. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. segallai and P. cf. cardosoi?",
+    "answer": "7.5–7.6 (7.6)",
+    "evidence_hint": "Intersection of P. segallai row and P. cf. cardosoi column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. poecilogaster Lin B and P. gaigeae?",
+    "answer": "6.7",
+    "evidence_hint": "Intersection of P. poecilogaster Lin B row and P. gaigeae column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. cf. segallai and P. gaigeae?",
+    "answer": "11.5–11.8 (11.6)",
+    "evidence_hint": "Intersection of P. cf. segallai row and P. gaigeae column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. segallai and P. gaigeae?",
+    "answer": "11.2",
+    "evidence_hint": "Intersection of P. segallai row and P. gaigeae column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. cf. segallai and P. poecilogaster Lin A?",
+    "answer": "12.0–12.4 (12.2)",
+    "evidence_hint": "Intersection of P. cf. segallai row and P. poecilogaster Lin A column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. segallai and P. poecilogaster Lin A?",
+    "answer": "11.7–11.9 (11.8)",
+    "evidence_hint": "Intersection of P. segallai row and P. poecilogaster Lin A column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uncorrected p-distance between P. segallai and P. poecilogaster Lin B?",
+    "answer": "11.7–11.8 (11.8)",
+    "evidence_hint": "Intersection of P. segallai row and P. poecilogaster Lin B column"
+  },
+  {
+    "level": "L2",
+    "question": "Which species/lineage has an intraspecific distance of '0.0–1.3 (0.6, n = 7)'?",
+    "answer": "P. cf. segallai",
+    "evidence_hint": "Diagonal gray cell for P. cf. segallai"
+  },
+  {
+    "level": "L2",
+    "question": "Which species/lineage has an intraspecific distance of '0.0–0.1 (0.1, n = 3)'?",
+    "answer": "P. poecilogaster Lin A",
+    "evidence_hint": "Diagonal gray cell for P. poecilogaster Lin A"
+  },
+  {
+    "level": "L2",
+    "question": "How many individuals (n) were used to calculate the intraspecific distance for P. segallai?",
+    "answer": "9",
+    "evidence_hint": "Diagonal gray cell for P. segallai shows '(n = 9)'"
+  },
+  {
+    "level": "L2",
+    "question": "How many individuals (n) were used to calculate the intraspecific distance for P. cardosoi?",
+    "answer": "3",
+    "evidence_hint": "Diagonal gray cell for P. cardosoi shows '(n = 3)'"
+  },
+  {
+    "level": "L2",
+    "question": "How many individuals (n) were used to calculate the intraspecific distance for P. cf. cardosoi?",
+    "answer": "3",
+    "evidence_hint": "Diagonal gray cell for P. cf. cardosoi shows '(n = 3)'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. cf. segallai and P. cardosoi?",
+    "answer": "7.9",
+    "evidence_hint": "Cell value is '7.8–8.0 (7.9)', mean is in parentheses"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. poecilogaster Lin A and P. cf. cardosoi?",
+    "answer": "11.6",
+    "evidence_hint": "Cell value is '11.5–11.7 (11.6)', mean is in parentheses"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. cf. segallai and P. poecilogaster Lin A?",
+    "answer": "12.2",
+    "evidence_hint": "Cell value is '12.0–12.4 (12.2)', mean is in parentheses"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. segallai and P. poecilogaster Lin A?",
+    "answer": "11.8",
+    "evidence_hint": "Cell value is '11.7–11.9 (11.8)', mean is in parentheses"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. segallai and P. poecilogaster Lin B?",
+    "answer": "11.8",
+    "evidence_hint": "Cell value is '11.7–11.8 (11.8)', mean is in parentheses"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. cf. segallai and P. poecilogaster Lin B?",
+    "answer": "11.6",
+    "evidence_hint": "Cell value is '11.5–11.9 (11.6)', mean is in parentheses"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean distance between P. segallai and P. cf. segallai?",
+    "answer": "3.0",
+    "evidence_hint": "Cell value is '2.9–3.1 (3.0)', mean is in parentheses"
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. cardosoi?",
+    "answer": "P. poecilogaster Lin A",
+    "evidence_hint": "Comparing values in P. cardosoi column: 2.5, 10.7, 11.3 (mean), 11.0, 7.9 (mean), 7.5. Highest is 11.3."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. cardosoi?",
+    "answer": "P. cf. cardosoi",
+    "evidence_hint": "Comparing values in P. cardosoi column: lowest is 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. cf. cardosoi?",
+    "answer": "P. poecilogaster Lin A",
+    "evidence_hint": "Comparing values in P. cf. cardosoi column: 11.1, 11.6 (mean), 11.3, 7.8 (mean), 7.6 (mean). Highest is 11.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. cf. cardosoi?",
+    "answer": "P. cardosoi",
+    "evidence_hint": "Comparing values for P. cf. cardosoi: lowest is 2.5 (in P. cardosoi column)."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. gaigeae?",
+    "answer": "P. cf. segallai",
+    "evidence_hint": "Comparing values in P. gaigeae column: 6.4, 6.7, 11.6 (mean), 11.2. Highest is 11.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. gaigeae?",
+    "answer": "P. poecilogaster Lin A",
+    "evidence_hint": "Comparing values in P. gaigeae column: lowest is 6.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. poecilogaster Lin A?",
+    "answer": "P. cf. segallai",
+    "evidence_hint": "Comparing values in P. poecilogaster Lin A column: 4.0, 12.2 (mean), 11.8 (mean). Highest is 12.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. poecilogaster Lin A?",
+    "answer": "P. poecilogaster Lin B",
+    "evidence_hint": "Comparing values in P. poecilogaster Lin A column: lowest is 4.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. poecilogaster Lin B?",
+    "answer": "P. segallai",
+    "evidence_hint": "Comparing values in P. poecilogaster Lin B column: 11.6 (mean), 11.8 (mean). Highest is 11.8."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. poecilogaster Lin B?",
+    "answer": "P. poecilogaster Lin A",
+    "evidence_hint": "Comparing values for P. poecilogaster Lin B: lowest is 4.0 (in P. poecilogaster Lin A column)."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. cf. segallai?",
+    "answer": "P. poecilogaster Lin A",
+    "evidence_hint": "Comparing values for P. cf. segallai across its row: 7.9, 7.8, 11.6, 12.2, 11.6. Highest is 12.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. cf. segallai?",
+    "answer": "P. segallai",
+    "evidence_hint": "Comparing values for P. cf. segallai: lowest is 3.0 (mean) in P. cf. segallai column."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the highest uncorrected p-distance from P. segallai?",
+    "answer": "P. poecilogaster Lin A and P. poecilogaster Lin B",
+    "evidence_hint": "Comparing values in P. segallai row: 7.5, 7.6, 11.2, 11.8, 11.8, 3.0. Highest is 11.8 for both Lin A and Lin B."
+  },
+  {
+    "level": "L3",
+    "question": "Which species has the lowest uncorrected p-distance from P. segallai?",
+    "answer": "P. cf. segallai",
+    "evidence_hint": "Comparing values in P. segallai row: lowest is 3.0 (mean)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the distance of P. gaigeae to P. cardosoi and P. gaigeae to P. cf. cardosoi?",
+    "answer": "0.4",
+    "evidence_hint": "11.1 (P. gaigeae to P. cf. cardosoi) - 10.7 (P. gaigeae to P. cardosoi) = 0.4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the distance of P. poecilogaster Lin B to P. cardosoi and P. poecilogaster Lin B to P. cf. cardosoi?",
+    "answer": "0.3",
+    "evidence_hint": "11.3 (Lin B to P. cf. cardosoi) - 11.0 (Lin B to P. cardosoi) = 0.3"
+  },
+  {
+    "level": "L3",
+    "question": "Is the distance between P. segallai and P. cardosoi greater or less than the mean distance between P. segallai and P. cf. cardosoi?",
+    "answer": "Less",
+    "evidence_hint": "7.5 is less than 7.6 (mean)."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a single value (not a range) in the P. cardosoi column?",
+    "answer": "4",
+    "evidence_hint": "Values are 2.5, 10.7, 11.0, 7.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a range in the P. cardosoi column?",
+    "answer": "2",
+    "evidence_hint": "Values are 11.2–11.3 and 7.8–8.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a single value in the P. cf. cardosoi column?",
+    "answer": "2",
+    "evidence_hint": "Values are 11.1 and 11.3."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a range in the P. cf. cardosoi column?",
+    "answer": "3",
+    "evidence_hint": "Values are 11.5–11.7, 7.7–7.9, 7.5–7.6."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a single value in the P. gaigeae column?",
+    "answer": "3",
+    "evidence_hint": "Values are 6.4, 6.7, 11.2."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a range in the P. gaigeae column?",
+    "answer": "1",
+    "evidence_hint": "Value is 11.5–11.8."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a single value in the P. poecilogaster Lin A column?",
+    "answer": "1",
+    "evidence_hint": "Value is 4.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a range in the P. poecilogaster Lin A column?",
+    "answer": "2",
+    "evidence_hint": "Values are 12.0–12.4 and 11.7–11.9."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a range in the P. poecilogaster Lin B column?",
+    "answer": "2",
+    "evidence_hint": "Values are 11.5–11.9 and 11.7–11.8."
+  },
+  {
+    "level": "L3",
+    "question": "How many interspecific distances are reported as a range in the P. cf. segallai column?",
+    "answer": "1",
+    "evidence_hint": "Value is 2.9–3.1."
+  },
+  {
+    "level": "L3",
+    "question": "Which two species/lineages have an N/C value in their diagonal cell?",
+    "answer": "P. gaigeae and P. poecilogaster Lin B",
+    "evidence_hint": "Diagonal cells for these two show 'N/C'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of individuals (n) sampled for P. segallai and P. cf. segallai combined, based on the diagonal cells?",
+    "answer": "16",
+    "evidence_hint": "P. segallai (n=9) + P. cf. segallai (n=7) = 16."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of individuals (n) sampled for P. cardosoi and P. cf. cardosoi combined, based on the diagonal cells?",
+    "answer": "6",
+    "evidence_hint": "P. cardosoi (n=3) + P. cf. cardosoi (n=3) = 6."
+  },
+  {
+    "level": "L3",
+    "question": "Which species/lineage has the highest number of individuals (n) sampled according to the diagonal cells?",
+    "answer": "P. segallai",
+    "evidence_hint": "n = 9 is the highest value in the diagonal cells."
+  },
+  {
+    "level": "L3",
+    "question": "Which species/lineages have exactly 3 individuals (n) sampled according to the diagonal cells?",
+    "answer": "P. cardosoi, P. cf. cardosoi, and P. poecilogaster Lin A",
+    "evidence_hint": "Diagonal cells for these three show '(n = 3)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest mean interspecific distance reported in the entire table?",
+    "answer": "12.2",
+    "evidence_hint": "12.2 is the mean for P. cf. segallai vs P. poecilogaster Lin A, the highest in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest mean interspecific distance reported in the entire table?",
+    "answer": "2.5",
+    "evidence_hint": "2.5 is the distance between P. cf. cardosoi and P. cardosoi, the lowest non-diagonal value."
+  },
+  {
+    "level": "L3",
+    "question": "Are the distances between P. poecilogaster Lin A and P. poecilogaster Lin B smaller or larger than the mean distances between P. cf. segallai and P. segallai?",
+    "answer": "Larger",
+    "evidence_hint": "4.0 is larger than 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "Are the distances between P. cf. cardosoi and P. cardosoi smaller or larger than the mean distances between P. cf. segallai and P. segallai?",
+    "answer": "Smaller",
+    "evidence_hint": "2.5 is smaller than 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. cf. segallai and P. poecilogaster Lin A?",
+    "answer": "12.0–12.4",
+    "evidence_hint": "Cell value is '12.0–12.4 (12.2)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. segallai and P. poecilogaster Lin A?",
+    "answer": "11.7–11.9",
+    "evidence_hint": "Cell value is '11.7–11.9 (11.8)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. segallai and P. poecilogaster Lin B?",
+    "answer": "11.7–11.8",
+    "evidence_hint": "Cell value is '11.7–11.8 (11.8)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. cf. segallai and P. poecilogaster Lin B?",
+    "answer": "11.5–11.9",
+    "evidence_hint": "Cell value is '11.5–11.9 (11.6)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. cf. segallai and P. gaigeae?",
+    "answer": "11.5–11.8",
+    "evidence_hint": "Cell value is '11.5–11.8 (11.6)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. poecilogaster Lin A and P. cf. cardosoi?",
+    "answer": "11.5–11.7",
+    "evidence_hint": "Cell value is '11.5–11.7 (11.6)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. cf. segallai and P. cf. cardosoi?",
+    "answer": "7.7–7.9",
+    "evidence_hint": "Cell value is '7.7–7.9 (7.8)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. segallai and P. cf. cardosoi?",
+    "answer": "7.5–7.6",
+    "evidence_hint": "Cell value is '7.5–7.6 (7.6)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. poecilogaster Lin A and P. cardosoi?",
+    "answer": "11.2–11.3",
+    "evidence_hint": "Cell value is '11.2–11.3 (11.3)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the distance between P. cf. segallai and P. cardosoi?",
+    "answer": "7.8–8.0",
+    "evidence_hint": "Cell value is '7.8–8.0 (7.9)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the upper and lower bounds of the distance range for P. segallai and P. cf. segallai?",
+    "answer": "0.2",
+    "evidence_hint": "Range is 2.9–3.1. 3.1 - 2.9 = 0.2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the upper and lower bounds of the distance range for P. cf. segallai and P. poecilogaster Lin A?",
+    "answer": "0.4",
+    "evidence_hint": "Range is 12.0–12.4. 12.4 - 12.0 = 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the upper and lower bounds of the distance range for P. cf. segallai and P. poecilogaster Lin B?",
+    "answer": "0.4",
+    "evidence_hint": "Range is 11.5–11.9. 11.9 - 11.5 = 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the upper and lower bounds of the distance range for P. cf. segallai and P. gaigeae?",
+    "answer": "0.3",
+    "evidence_hint": "Range is 11.5–11.8. 11.8 - 11.5 = 0.3."
+  }
+]

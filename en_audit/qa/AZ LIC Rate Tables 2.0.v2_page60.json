@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Lemonade Insurance Company.",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What program is this document for?",
+    "answer": "Homeowners Program.",
+    "evidence_hint": "Top left corner, under the company name."
+  },
+  {
+    "level": "L1",
+    "question": "Which state does this document apply to?",
+    "answer": "Arizona.",
+    "evidence_hint": "Top left corner, under the program name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date of the document?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Top left corner, under the state name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "60.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Form LEM 04 under Optional Lower Deductibles?",
+    "answer": "1.090.",
+    "evidence_hint": "Section A, Optional Lower Deductibles table."
+  },
+  {
+    "level": "L1",
+    "question": "What deductible amount is listed under Optional Lower Deductibles?",
+    "answer": "$250.",
+    "evidence_hint": "Section A, Optional Lower Deductibles table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first Coverage A Limit listed for Form LEM 03?",
+    "answer": "Up to $99,999.",
+    "evidence_hint": "Section B, Form LEM 03 table, first row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest Deductible Amount listed for Form LEM 03?",
+    "answer": "$10,000.",
+    "evidence_hint": "Section B, Form LEM 03 table, last column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section A?",
+    "answer": "Optional Lower Deductibles.",
+    "evidence_hint": "Header for section A."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section B?",
+    "answer": "Optional Higher Deductibles.",
+    "evidence_hint": "Header for section B."
+  },
+  {
+    "level": "L1",
+    "question": "What is the column header next to Form in section A?",
+    "answer": "Deductible.",
+    "evidence_hint": "Section A table headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the column header above the deductible amounts in section B?",
+    "answer": "Deductible Amount.",
+    "evidence_hint": "Section B table headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the row header for the limits in Form LEM 03?",
+    "answer": "Coverage A Limit.",
+    "evidence_hint": "Section B, Form LEM 03 table, first column header."
+  },
+  {
+    "level": "L1",
+    "question": "What section letter corresponds to Optional Higher Deductibles?",
+    "answer": "B.",
+    "evidence_hint": "Header for section B."
+  },
+  {
+    "level": "L1",
+    "question": "What section letter corresponds to Optional Lower Deductibles?",
+    "answer": "A.",
+    "evidence_hint": "Header for section A."
+  },
+  {
+    "level": "L1",
+    "question": "What is the row header for the limits in Form LEM 04 under section B?",
+    "answer": "Coverage C Limit.",
+    "evidence_hint": "Section B, Form LEM 04 table, first column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the row header for the limits in Form LEM 06?",
+    "answer": "Coverage C Limit.",
+    "evidence_hint": "Section B, Form LEM 06 table, first column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last Coverage A Limit listed for Form LEM 03?",
+    "answer": "$300,000 and Over.",
+    "evidence_hint": "Section B, Form LEM 03 table, last row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last Coverage C Limit listed for Form LEM 06?",
+    "answer": "$40,001 and Over.",
+    "evidence_hint": "Section B, Form LEM 06 table, last row."
+  },
+  {
+    "level": "L2",
+    "question": "For Form LEM 03, what is the value when the Coverage A Limit is $200,000 to $299,999 and the Deductible Amount is $7,500?",
+    "answer": "0.650.",
+    "evidence_hint": "Intersection of Coverage A Limit '$200,000 to $299,999' and Deductible Amount '$7,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "For Form LEM 04 under Optional Higher Deductibles, what is the value for a Coverage C Limit of Up to $25,000 with a $2,500 Deductible Amount?",
+    "answer": "0.690.",
+    "evidence_hint": "Intersection of Coverage C Limit 'Up to $25,000' and Deductible Amount '$2,500' in Form LEM 04."
+  },
+  {
+    "level": "L2",
+    "question": "In Form LEM 06, what is the value for a Coverage C Limit of $40,001 and Over with a $2,500 Deductible Amount?",
+    "answer": "0.750.",
+    "evidence_hint": "Intersection of Coverage C Limit '$40,001 and Over' and Deductible Amount '$2,500' in Form LEM 06."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of Up to $99,999 and a Deductible Amount of $5,000?",
+    "answer": "0.700.",
+    "evidence_hint": "Intersection of Coverage A Limit 'Up to $99,999' and Deductible Amount '$5,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $300,000 and Over and a Deductible Amount of $2,500?",
+    "answer": "0.860.",
+    "evidence_hint": "Intersection of Coverage A Limit '$300,000 and Over' and Deductible Amount '$2,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "For Form LEM 04, what is the value for a Coverage C Limit of $25,001 and Over with a $1,000 Deductible Amount?",
+    "answer": "0.910.",
+    "evidence_hint": "Intersection of Coverage C Limit '$25,001 and Over' and Deductible Amount '$1,000' in Form LEM 04."
+  },
+  {
+    "level": "L2",
+    "question": "In Form LEM 06, what is the value for a Coverage C Limit of Up to $40,000 with a $1,000 Deductible Amount?",
+    "answer": "0.890.",
+    "evidence_hint": "Intersection of Coverage C Limit 'Up to $40,000' and Deductible Amount '$1,000' in Form LEM 06."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $100,000 to $199,999 and a Deductible Amount of $2,500?",
+    "answer": "0.810.",
+    "evidence_hint": "Intersection of Coverage A Limit '$100,000 to $199,999' and Deductible Amount '$2,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $200,000 to $299,999 and a Deductible Amount of $10,000?",
+    "answer": "0.610.",
+    "evidence_hint": "Intersection of Coverage A Limit '$200,000 to $299,999' and Deductible Amount '$10,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $300,000 and Over and a Deductible Amount of $7,500?",
+    "answer": "0.710.",
+    "evidence_hint": "Intersection of Coverage A Limit '$300,000 and Over' and Deductible Amount '$7,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "For Form LEM 03, what is the value for a Coverage A Limit of Up to $99,999 with a $7,500 Deductible Amount?",
+    "answer": "0.630.",
+    "evidence_hint": "Intersection of Coverage A Limit 'Up to $99,999' and Deductible Amount '$7,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $100,000 to $199,999 and a Deductible Amount of $1,000?",
+    "answer": "0.930.",
+    "evidence_hint": "Intersection of Coverage A Limit '$100,000 to $199,999' and Deductible Amount '$1,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $200,000 to $299,999 and a Deductible Amount of $5,000?",
+    "answer": "0.720.",
+    "evidence_hint": "Intersection of Coverage A Limit '$200,000 to $299,999' and Deductible Amount '$5,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $300,000 and Over and a Deductible Amount of $1,000?",
+    "answer": "0.960.",
+    "evidence_hint": "Intersection of Coverage A Limit '$300,000 and Over' and Deductible Amount '$1,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of Up to $99,999 and a Deductible Amount of $2,500?",
+    "answer": "0.800.",
+    "evidence_hint": "Intersection of Coverage A Limit 'Up to $99,999' and Deductible Amount '$2,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $100,000 to $199,999 and a Deductible Amount of $10,000?",
+    "answer": "0.600.",
+    "evidence_hint": "Intersection of Coverage A Limit '$100,000 to $199,999' and Deductible Amount '$10,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $200,000 to $299,999 and a Deductible Amount of $1,000?",
+    "answer": "0.940.",
+    "evidence_hint": "Intersection of Coverage A Limit '$200,000 to $299,999' and Deductible Amount '$1,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $300,000 and Over and a Deductible Amount of $5,000?",
+    "answer": "0.770.",
+    "evidence_hint": "Intersection of Coverage A Limit '$300,000 and Over' and Deductible Amount '$5,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of Up to $99,999 and a Deductible Amount of $10,000?",
+    "answer": "0.590.",
+    "evidence_hint": "Intersection of Coverage A Limit 'Up to $99,999' and Deductible Amount '$10,000' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $100,000 to $199,999 and a Deductible Amount of $7,500?",
+    "answer": "0.640.",
+    "evidence_hint": "Intersection of Coverage A Limit '$100,000 to $199,999' and Deductible Amount '$7,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Form LEM 03 with a Coverage A Limit of $200,000 to $299,999 and a Deductible Amount of $2,500?",
+    "answer": "0.820.",
+    "evidence_hint": "Intersection of Coverage A Limit '$200,000 to $299,999' and Deductible Amount '$2,500' in Form LEM 03."
+  },
+  {
+    "level": "L2",
+    "question": "Which forms are listed under Optional Higher Deductibles?",
+    "answer": "Form LEM 03, Form LEM 04, and Form LEM 06.",
+    "evidence_hint": "Section B headers."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Deductible Amounts available for Form LEM 03?",
+    "answer": "$1,000, $2,500, $5,000, $7,500, and $10,000.",
+    "evidence_hint": "Column headers in Form LEM 03 table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Deductible Amounts available for Form LEM 04 under Optional Higher Deductibles?",
+    "answer": "$1,000, $2,500, $5,000, $7,500, and $10,000.",
+    "evidence_hint": "Column headers in Form LEM 04 table under Section B."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Deductible Amounts available for Form LEM 06?",
+    "answer": "$1,000, $2,500, $5,000, $7,500, and $10,000.",
+    "evidence_hint": "Column headers in Form LEM 06 table."
+  },
+  {
+    "level": "L2",
+    "question": "Which Coverage Limit type is used for Form LEM 03?",
+    "answer": "Coverage A Limit.",
+    "evidence_hint": "First column header in Form LEM 03 table."
+  },
+  {
+    "level": "L2",
+    "question": "Which Coverage Limit type is used for Form LEM 04 under Optional Higher Deductibles?",
+    "answer": "Coverage C Limit.",
+    "evidence_hint": "First column header in Form LEM 04 table under Section B."
+  },
+  {
+    "level": "L2",
+    "question": "Which Coverage Limit type is used for Form LEM 06?",
+    "answer": "Coverage C Limit.",
+    "evidence_hint": "First column header in Form LEM 06 table."
+  },
+  {
+    "level": "L2",
+    "question": "For Form LEM 04 (Higher Deductibles), what is the value for Coverage C Limit Up to $25,000 and Deductible $1,000?",
+    "answer": "0.880.",
+    "evidence_hint": "Intersection of Coverage C Limit 'Up to $25,000' and Deductible Amount '$1,000' in Form LEM 04."
+  },
+  {
+    "level": "L2",
+    "question": "For Form LEM 06, what is the value for Coverage C Limit $40,001 and Over and Deductible $1,000?",
+    "answer": "0.910.",
+    "evidence_hint": "Intersection of Coverage C Limit '$40,001 and Over' and Deductible Amount '$1,000' in Form LEM 06."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms are listed in total on this page?",
+    "answer": "3 forms (LEM 03, LEM 04, LEM 06).",
+    "evidence_hint": "Count of unique form names across sections A and B."
+  },
+  {
+    "level": "L3",
+    "question": "Which form appears in both Optional Lower Deductibles and Optional Higher Deductibles?",
+    "answer": "Form LEM 04.",
+    "evidence_hint": "Compare form names in Section A and Section B."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 03, how does the value change as the Deductible Amount increases from $1,000 to $10,000 for the 'Up to $99,999' limit?",
+    "answer": "It decreases from 0.920 to 0.590.",
+    "evidence_hint": "Observe the trend in the first row of Form LEM 03."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 03, how does the value change as the Coverage A Limit increases for a $1,000 Deductible Amount?",
+    "answer": "It increases from 0.920 to 0.960.",
+    "evidence_hint": "Observe the trend in the first column of Form LEM 03."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between Form LEM 03 Coverage A Limit 'Up to $99,999' and '$300,000 and Over' for a $1,000 Deductible Amount?",
+    "answer": "0.040.",
+    "evidence_hint": "0.960 - 0.920 = 0.040."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between Form LEM 03 Coverage A Limit 'Up to $99,999' and '$300,000 and Over' for a $10,000 Deductible Amount?",
+    "answer": "0.080.",
+    "evidence_hint": "0.670 - 0.590 = 0.080."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 04 (Higher Deductibles), what is the difference in value between the two Coverage C Limits for a $1,000 Deductible Amount?",
+    "answer": "0.030.",
+    "evidence_hint": "0.910 - 0.880 = 0.030."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 06, what is the difference in value between the two Coverage C Limits for a $2,500 Deductible Amount?",
+    "answer": "0.050.",
+    "evidence_hint": "0.750 - 0.700 = 0.050."
+  },
+  {
+    "level": "L3",
+    "question": "Which form and limit combination has the lowest value on the entire page?",
+    "answer": "Form LEM 03, Coverage A Limit Up to $99,999, Deductible $10,000, with a value of 0.590.",
+    "evidence_hint": "Scan all tables for the minimum numerical value."
+  },
+  {
+    "level": "L3",
+    "question": "Which form and limit combination has the highest value on the entire page?",
+    "answer": "Form LEM 04 under Optional Lower Deductibles, with a value of 1.090.",
+    "evidence_hint": "Scan all tables for the maximum numerical value."
+  },
+  {
+    "level": "L3",
+    "question": "Under Optional Higher Deductibles, which form and limit combination has the highest value?",
+    "answer": "Form LEM 03, Coverage A Limit $300,000 and Over, Deductible $1,000, with a value of 0.960.",
+    "evidence_hint": "Scan Section B tables for the maximum numerical value."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 04 (Higher Deductibles), are there values provided for Deductible Amounts of $5,000, $7,500, and $10,000?",
+    "answer": "No, they are marked with dashes.",
+    "evidence_hint": "Observe the empty cells in the Form LEM 04 table."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 06, are there values provided for Deductible Amounts of $5,000, $7,500, and $10,000?",
+    "answer": "No, they are marked with dashes.",
+    "evidence_hint": "Observe the empty cells in the Form LEM 06 table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the values for Form LEM 03, Coverage A Limit 'Up to $99,999' across all deductible amounts?",
+    "answer": "0.728.",
+    "evidence_hint": "(0.920 + 0.800 + 0.700 + 0.630 + 0.590) / 5 = 0.728."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the values for Form LEM 04 (Higher Deductibles), Coverage C Limit 'Up to $25,000' across the available deductible amounts?",
+    "answer": "0.785.",
+    "evidence_hint": "(0.880 + 0.690) / 2 = 0.785."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the values for Form LEM 06, Coverage C Limit 'Up to $40,000' across the available deductible amounts?",
+    "answer": "0.795.",
+    "evidence_hint": "(0.890 + 0.700) / 2 = 0.795."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 03, which Deductible Amount has the largest absolute difference between the 'Up to $99,999' and '$300,000 and Over' Coverage A Limits?",
+    "answer": "$10,000 Deductible Amount, with a difference of 0.080.",
+    "evidence_hint": "Compare differences: $1k(0.040), $2.5k(0.060), $5k(0.070), $7.5k(0.080), $10k(0.080). Both $7,500 and $10,000 have 0.080 difference."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 03, which Deductible Amount has the smallest absolute difference between the 'Up to $99,999' and '$300,000 and Over' Coverage A Limits?",
+    "answer": "$1,000 Deductible Amount, with a difference of 0.040.",
+    "evidence_hint": "Compare differences across columns: 0.960-0.920 = 0.040 is the smallest."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the values for Form LEM 04 and Form LEM 06 for their respective lowest Coverage C Limits at a $1,000 Deductible Amount. Which is higher?",
+    "answer": "Form LEM 06 is higher at 0.890 compared to Form LEM 04 at 0.880.",
+    "evidence_hint": "Compare 0.880 (LEM 04) and 0.890 (LEM 06)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the values for Form LEM 04 and Form LEM 06 for their respective highest Coverage C Limits at a $1,000 Deductible Amount. Which is higher?",
+    "answer": "They are equal, both are 0.910.",
+    "evidence_hint": "Compare 0.910 (LEM 04) and 0.910 (LEM 06)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the values for Form LEM 04 and Form LEM 06 for their respective lowest Coverage C Limits at a $2,500 Deductible Amount. Which is higher?",
+    "answer": "Form LEM 06 is higher at 0.700 compared to Form LEM 04 at 0.690.",
+    "evidence_hint": "Compare 0.690 (LEM 04) and 0.700 (LEM 06)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the values for Form LEM 04 and Form LEM 06 for their respective highest Coverage C Limits at a $2,500 Deductible Amount. Which is higher?",
+    "answer": "Form LEM 04 is higher at 0.780 compared to Form LEM 06 at 0.750.",
+    "evidence_hint": "Compare 0.780 (LEM 04) and 0.750 (LEM 06)."
+  },
+  {
+    "level": "L3",
+    "question": "How many empty or dashed cells are there in the Form LEM 04 Higher Deductibles table?",
+    "answer": "6 cells.",
+    "evidence_hint": "Count the dashes in the Form LEM 04 table."
+  },
+  {
+    "level": "L3",
+    "question": "How many empty or dashed cells are there in the Form LEM 06 table?",
+    "answer": "6 cells.",
+    "evidence_hint": "Count the dashes in the Form LEM 06 table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of numerical values provided in the Form LEM 03 table?",
+    "answer": "20 values.",
+    "evidence_hint": "4 rows * 5 columns = 20 values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of numerical values provided in the Form LEM 04 Higher Deductibles table?",
+    "answer": "4 values.",
+    "evidence_hint": "2 rows * 2 columns with numbers = 4 values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of numerical values provided in the Form LEM 06 table?",
+    "answer": "4 values.",
+    "evidence_hint": "2 rows * 2 columns with numbers = 4 values."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has Form LEM 03 with a Coverage A Limit of $150,000 and wants to decrease their deductible from $5,000 to $2,500, how much does the value increase?",
+    "answer": "It increases by 0.100, from 0.710 to 0.810.",
+    "evidence_hint": "0.810 - 0.710 = 0.100."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has Form LEM 03 with a Coverage A Limit of $250,000 and wants to increase their deductible from $1,000 to $10,000, how much does the value decrease?",
+    "answer": "It decreases by 0.330, from 0.940 to 0.610.",
+    "evidence_hint": "0.940 - 0.610 = 0.330."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 03, what is the sum of the values for the $1,000 Deductible Amount across all Coverage A Limits?",
+    "answer": "3.750.",
+    "evidence_hint": "0.920 + 0.930 + 0.940 + 0.960 = 3.750."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 03, what is the sum of the values for the $10,000 Deductible Amount across all Coverage A Limits?",
+    "answer": "2.470.",
+    "evidence_hint": "0.590 + 0.600 + 0.610 + 0.670 = 2.470."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 04 (Higher Deductibles), what is the sum of all available values?",
+    "answer": "3.260.",
+    "evidence_hint": "0.880 + 0.690 + 0.910 + 0.780 = 3.260."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 06, what is the sum of all available values?",
+    "answer": "3.250.",
+    "evidence_hint": "0.890 + 0.700 + 0.910 + 0.750 = 3.250."
+  },
+  {
+    "level": "L3",
+    "question": "Which Coverage Limit category in Form LEM 03 has a value of exactly 0.710 for a $5,000 Deductible Amount?",
+    "answer": "$100,000 to $199,999.",
+    "evidence_hint": "Reverse lookup 0.710 in the $5,000 column of Form LEM 03."
+  },
+  {
+    "level": "L3",
+    "question": "Which Coverage Limit category in Form LEM 03 has a value of exactly 0.710 for a $7,500 Deductible Amount?",
+    "answer": "$300,000 and Over.",
+    "evidence_hint": "Reverse lookup 0.710 in the $7,500 column of Form LEM 03."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any duplicate values within the Form LEM 03 table?",
+    "answer": "Yes, 0.710 appears twice.",
+    "evidence_hint": "Scan Form LEM 03 for duplicates."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any duplicate values between the Form LEM 04 (Higher Deductibles) and Form LEM 06 tables?",
+    "answer": "Yes, 0.910 appears in both tables.",
+    "evidence_hint": "Compare values in Form LEM 04 and Form LEM 06."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the value for Form LEM 04 Lower Deductibles and the highest value in Form LEM 04 Higher Deductibles?",
+    "answer": "0.180.",
+    "evidence_hint": "1.090 - 0.910 = 0.180."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 03, for the $2,500 Deductible Amount, what is the percentage increase in value from the lowest Coverage A Limit to the highest Coverage A Limit?",
+    "answer": "7.5%.",
+    "evidence_hint": "(0.860 - 0.800) / 0.800 = 0.075 or 7.5%."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 03, for the $5,000 Deductible Amount, what is the percentage increase in value from the lowest Coverage A Limit to the highest Coverage A Limit?",
+    "answer": "10%.",
+    "evidence_hint": "(0.770 - 0.700) / 0.700 = 0.10 or 10%."
+  },
+  {
+    "level": "L3",
+    "question": "Which table has more rows of Coverage Limits: Form LEM 03 or Form LEM 04 (Higher Deductibles)?",
+    "answer": "Form LEM 03 has 4 rows, while Form LEM 04 has 2 rows.",
+    "evidence_hint": "Count the rows in both tables."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest values in the Form LEM 04 (Higher Deductibles) table?",
+    "answer": "0.220.",
+    "evidence_hint": "0.910 - 0.690 = 0.220."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest values in the Form LEM 06 table?",
+    "answer": "0.210.",
+    "evidence_hint": "0.910 - 0.700 = 0.210."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 03, what is the median value for the 'Up to $99,999' Coverage A Limit?",
+    "answer": "0.700.",
+    "evidence_hint": "Values are 0.590, 0.630, 0.700, 0.800, 0.920. Median is 0.700."
+  },
+  {
+    "level": "L3",
+    "question": "For Form LEM 03, what is the median value for the '$300,000 and Over' Coverage A Limit?",
+    "answer": "0.770.",
+    "evidence_hint": "Values are 0.670, 0.710, 0.770, 0.860, 0.960. Median is 0.770."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 03, does the value decrease more when moving from $1,000 to $2,500 deductible, or from $2,500 to $5,000 deductible for the 'Up to $99,999' limit?",
+    "answer": "It decreases more from $1,000 to $2,500 (0.120) than from $2,500 to $5,000 (0.100).",
+    "evidence_hint": "0.920 - 0.800 = 0.120; 0.800 - 0.700 = 0.100."
+  },
+  {
+    "level": "L3",
+    "question": "In Form LEM 03, does the value decrease more when moving from $1,000 to $2,500 deductible, or from $2,500 to $5,000 deductible for the '$300,000 and Over' limit?",
+    "answer": "It decreases more from $1,000 to $2,500 (0.100) than from $2,500 to $5,000 (0.090).",
+    "evidence_hint": "0.960 - 0.860 = 0.100; 0.860 - 0.770 = 0.090."
+  },
+  {
+    "level": "L3",
+    "question": "Which Form under Optional Higher Deductibles uses Coverage A Limit instead of Coverage C Limit?",
+    "answer": "Form LEM 03.",
+    "evidence_hint": "Compare the row headers of the three tables in Section B."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the value of Form LEM 04 Lower Deductibles and the value of Form LEM 03, Coverage A Limit $300,000 and Over, Deductible $1,000?",
+    "answer": "0.130.",
+    "evidence_hint": "1.090 - 0.960 = 0.130."
+  },
+  {
+    "level": "L3",
+    "question": "If you sum the values of the $1,000 Deductible Amount for the highest coverage limits across all three Optional Higher Deductibles forms, what is the total?",
+    "answer": "2.780.",
+    "evidence_hint": "0.960 (LEM 03) + 0.910 (LEM 04) + 0.910 (LEM 06) = 2.780."
+  }
+]

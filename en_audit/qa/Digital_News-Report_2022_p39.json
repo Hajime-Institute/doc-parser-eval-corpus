@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the report mentioned in the top right corner?",
+    "answer": "Digital News Report 2022",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed at the top right of the document?",
+    "answer": "39",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "Which organization published this report?",
+    "answer": "Reuters Institute for the Study of Journalism",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for Germany?",
+    "answer": "2002",
+    "evidence_hint": "Footnote text: 'Base: Germany = 2002'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for Norway?",
+    "answer": "2010",
+    "evidence_hint": "Footnote text: 'Norway = 2010'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for the UK?",
+    "answer": "2410",
+    "evidence_hint": "Footnote text: 'UK = 2410'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for the USA?",
+    "answer": "2036",
+    "evidence_hint": "Footnote text: 'USA = 2036'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact polarisation score for the USA shown in the bar chart?",
+    "answer": "34",
+    "evidence_hint": "Bar chart 'EXTENT OF CROSS-PLATFORM NEWS AUDIENCE POLARISATION' shows USA bar at 34."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact polarisation score for the UK shown in the bar chart?",
+    "answer": "25",
+    "evidence_hint": "Bar chart shows UK bar at 25."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact polarisation score for Norway shown in the bar chart?",
+    "answer": "15",
+    "evidence_hint": "Bar chart shows Norway bar at 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact polarisation score for Germany shown in the bar chart?",
+    "answer": "10",
+    "evidence_hint": "Bar chart shows Germany bar at 10."
+  },
+  {
+    "level": "L1",
+    "question": "Name one of the partisan/alternative brands in Norway mentioned in the text.",
+    "answer": "Document.no or HRS",
+    "evidence_hint": "Text states: 'joined by several partisan/alternative brands – like Document.no and HRS'."
+  },
+  {
+    "level": "L1",
+    "question": "What year is used as the baseline for comparing if news audience polarisation is on the rise?",
+    "answer": "2016",
+    "evidence_hint": "Text states: 'compare the most recent data with those from 2016'."
+  },
+  {
+    "level": "L1",
+    "question": "By what maximum amount has news audience polarisation changed since 2016 across all four countries?",
+    "answer": "3pp or less",
+    "evidence_hint": "Text states: 'news audience polarisation has changed by 3pp or less since 2016'."
+  },
+  {
+    "level": "L1",
+    "question": "What label is used for the center point of the political leaning axis in the bubble charts?",
+    "answer": "Average political leaning of population",
+    "evidence_hint": "Center label on all four bubble charts."
+  },
+  {
+    "level": "L1",
+    "question": "What label is used for the far left of the political leaning axis in the bubble charts?",
+    "answer": "Very left-leaning audience",
+    "evidence_hint": "Leftmost label on all four bubble charts."
+  },
+  {
+    "level": "L1",
+    "question": "What label is used for the far right of the political leaning axis in the bubble charts?",
+    "answer": "Very right-leaning audience",
+    "evidence_hint": "Rightmost label on all four bubble charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading of the first text section?",
+    "answer": "NEWS AUDIENCE POLARISATION VARIES BY COUNTRY",
+    "evidence_hint": "First major text heading on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading of the second text section?",
+    "answer": "IS NEWS AUDIENCE POLARISATION ON THE RISE?",
+    "evidence_hint": "Second major text heading on the right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the bar chart?",
+    "answer": "EXTENT OF CROSS-PLATFORM NEWS AUDIENCE POLARISATION – SELECTED COUNTRIES",
+    "evidence_hint": "Title above the bar chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a base sample size of 2036 and a polarisation score of 34?",
+    "answer": "USA",
+    "evidence_hint": "Footnote shows USA base = 2036; Bar chart shows USA score = 34."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a base sample size of 2410 and a polarisation score of 25?",
+    "answer": "UK",
+    "evidence_hint": "Footnote shows UK base = 2410; Bar chart shows UK score = 25."
+  },
+  {
+    "level": "L2",
+    "question": "In the bubble chart for the country with a polarisation score of 10, which three news brands are labeled?",
+    "answer": "ZEIT, ARD News, Bild",
+    "evidence_hint": "Bar chart shows Germany has score 10. Germany bubble chart labels these three brands."
+  },
+  {
+    "level": "L2",
+    "question": "In the bubble chart for the country with a polarisation score of 15, which three news brands are labeled?",
+    "answer": "Dagsavisen, NRK, Document.no",
+    "evidence_hint": "Bar chart shows Norway has score 15. Norway bubble chart labels these three brands."
+  },
+  {
+    "level": "L2",
+    "question": "Which labeled news brand in the USA is closest to the 'Average political leaning of population'?",
+    "answer": "CNN",
+    "evidence_hint": "USA bubble chart shows CNN closest to the center line."
+  },
+  {
+    "level": "L2",
+    "question": "Which labeled news brand in the UK is closest to the 'Average political leaning of population'?",
+    "answer": "BBC News",
+    "evidence_hint": "UK bubble chart shows BBC News intersecting the center line."
+  },
+  {
+    "level": "L2",
+    "question": "Which labeled news brand in Germany is closest to the 'Average political leaning of population'?",
+    "answer": "ARD News",
+    "evidence_hint": "Germany bubble chart shows ARD News intersecting the center line."
+  },
+  {
+    "level": "L2",
+    "question": "Which labeled news brand in Norway is closest to the 'Average political leaning of population'?",
+    "answer": "NRK",
+    "evidence_hint": "Norway bubble chart shows NRK intersecting the center line."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions 'Document.no'. In which country's bubble chart does this brand appear?",
+    "answer": "Norway",
+    "evidence_hint": "Text mentions it as a Norwegian brand; it is plotted in the Norway bubble chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which two labeled USA brands sit on the left side of the average political leaning?",
+    "answer": "New York Times, CNN",
+    "evidence_hint": "USA bubble chart shows these two brands to the left of the center line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base sample size for the country whose bar chart color is dark blue?",
+    "answer": "2002",
+    "evidence_hint": "Dark blue bar is Germany. Footnote shows Germany base = 2002."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base sample size for the country whose bar chart color is orange?",
+    "answer": "2410",
+    "evidence_hint": "Orange bar is UK. Footnote shows UK base = 2410."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the lowest base sample size and what is its polarisation score?",
+    "answer": "Germany, 10",
+    "evidence_hint": "Footnote shows lowest base is Germany (2002). Bar chart shows Germany score is 10."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the highest base sample size and what is its polarisation score?",
+    "answer": "UK, 25",
+    "evidence_hint": "Footnote shows highest base is UK (2410). Bar chart shows UK score is 25."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a polarisation score of 34 and is described as having 'no large outlet in the middle'?",
+    "answer": "USA",
+    "evidence_hint": "Bar chart shows USA score is 34. Text states USA has 'no large outlet in the middle'."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bar is colored dark blue and has a polarisation score of 10?",
+    "answer": "Germany",
+    "evidence_hint": "Bar chart shows the dark blue bar belongs to Germany with a score of 10."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a base size of 2010 and features the brand 'NRK'?",
+    "answer": "Norway",
+    "evidence_hint": "Footnote shows Norway base = 2010. Norway bubble chart features NRK."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a base size of 2410 and features the brand 'Guardian'?",
+    "answer": "UK",
+    "evidence_hint": "Footnote shows UK base = 2410. UK bubble chart features Guardian."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has a base size of 2002 and features the brand 'Bild'?",
+    "answer": "Germany",
+    "evidence_hint": "Footnote shows Germany base = 2002. Germany bubble chart features Bild."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bubble chart shows 'Dagsavisen' and what is that country's base sample size?",
+    "answer": "Norway, 2010",
+    "evidence_hint": "Dagsavisen is in the Norway chart. Footnote shows Norway base = 2010."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bubble chart shows 'ZEIT' and what is that country's base sample size?",
+    "answer": "Germany, 2002",
+    "evidence_hint": "ZEIT is in the Germany chart. Footnote shows Germany base = 2002."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bubble chart shows 'Daily Mail' and what is that country's base sample size?",
+    "answer": "UK, 2410",
+    "evidence_hint": "Daily Mail is in the UK chart. Footnote shows UK base = 2410."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bubble chart shows 'New York Times' and what is that country's base sample size?",
+    "answer": "USA, 2036",
+    "evidence_hint": "New York Times is in the USA chart. Footnote shows USA base = 2036."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the highest polarisation score in the bar chart and features 'Fox News' in its bubble chart?",
+    "answer": "USA",
+    "evidence_hint": "Bar chart shows USA has highest score (34). USA bubble chart features Fox News."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have polarisation scores below 20 and base sample sizes below 2020?",
+    "answer": "Norway and Germany",
+    "evidence_hint": "Bar chart scores: Norway (15), Germany (10). Footnote bases: Norway (2010), Germany (2002)."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have polarisation scores above 20 and base sample sizes above 2020?",
+    "answer": "UK and USA",
+    "evidence_hint": "Bar chart scores: UK (25), USA (34). Footnote bases: UK (2410), USA (2036)."
+  },
+  {
+    "level": "L2",
+    "question": "In the USA bubble chart, which brand is on the right side of the 'Average political leaning of population'?",
+    "answer": "Fox News",
+    "evidence_hint": "USA bubble chart shows Fox News to the right of the center line."
+  },
+  {
+    "level": "L2",
+    "question": "In the UK bubble chart, which brand is on the right side of the 'Average political leaning of population'?",
+    "answer": "Daily Mail",
+    "evidence_hint": "UK bubble chart shows Daily Mail to the right of the center line."
+  },
+  {
+    "level": "L2",
+    "question": "In the Norway bubble chart, which brand is on the right side of the 'Average political leaning of population'?",
+    "answer": "Document.no",
+    "evidence_hint": "Norway bubble chart shows Document.no to the right of the center line."
+  },
+  {
+    "level": "L2",
+    "question": "In the Germany bubble chart, which brand is on the right side of the 'Average political leaning of population'?",
+    "answer": "Bild",
+    "evidence_hint": "Germany bubble chart shows Bild to the right of the center line."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the four countries from highest to lowest based on their news audience polarisation scores.",
+    "answer": "USA, UK, Norway, Germany",
+    "evidence_hint": "Bar chart scores: USA (34), UK (25), Norway (15), Germany (10)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the polarisation score between the USA and the UK?",
+    "answer": "9",
+    "evidence_hint": "USA score (34) - UK score (25) = 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the polarisation score between the UK and Norway?",
+    "answer": "10",
+    "evidence_hint": "UK score (25) - Norway score (15) = 10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the polarisation score between Norway and Germany?",
+    "answer": "5",
+    "evidence_hint": "Norway score (15) - Germany score (10) = 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the polarisation score between the highest and lowest ranked countries?",
+    "answer": "24",
+    "evidence_hint": "Highest (USA, 34) - Lowest (Germany, 10) = 24."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the polarisation scores for all four countries shown in the bar chart?",
+    "answer": "84",
+    "evidence_hint": "34 + 25 + 15 + 10 = 84."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average polarisation score of the four countries shown in the bar chart?",
+    "answer": "21",
+    "evidence_hint": "Sum of scores (84) / 4 = 21."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's polarisation score is exactly 2.5 times that of Germany?",
+    "answer": "UK",
+    "evidence_hint": "Germany score is 10. 10 * 2.5 = 25. UK score is 25."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the USA's polarisation score compared to Germany's?",
+    "answer": "3.4 times",
+    "evidence_hint": "USA score (34) / Germany score (10) = 3.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined base sample size for all four countries?",
+    "answer": "8458",
+    "evidence_hint": "2002 (Germany) + 2010 (Norway) + 2410 (UK) + 2036 (USA) = 8458."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base sample size between the UK and the USA?",
+    "answer": "374",
+    "evidence_hint": "UK base (2410) - USA base (2036) = 374."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base sample size between Norway and Germany?",
+    "answer": "8",
+    "evidence_hint": "Norway base (2010) - Germany base (2002) = 8."
+  },
+  {
+    "level": "L3",
+    "question": "Which two countries have a base sample size difference of exactly 8?",
+    "answer": "Norway and Germany",
+    "evidence_hint": "Norway (2010) - Germany (2002) = 8."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the bar chart, which country's score is exactly 10 points higher than Norway's?",
+    "answer": "UK",
+    "evidence_hint": "Norway score is 15. 15 + 10 = 25. UK score is 25."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the bar chart, which country's score is exactly 15 points lower than the UK's?",
+    "answer": "Germany",
+    "evidence_hint": "UK score is 25. 25 - 15 = 10. Germany score is 10."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the bar chart, which country's score is exactly 19 points lower than the USA's?",
+    "answer": "Norway",
+    "evidence_hint": "USA score is 34. 34 - 19 = 15. Norway score is 15."
+  },
+  {
+    "level": "L3",
+    "question": "In the bubble charts, how many total news brands are explicitly labeled across all four countries?",
+    "answer": "12",
+    "evidence_hint": "Germany (3) + Norway (3) + UK (3) + USA (3) = 12."
+  },
+  {
+    "level": "L3",
+    "question": "How many labeled news brands are positioned to the left of the 'Average political leaning of population' across all four countries?",
+    "answer": "5",
+    "evidence_hint": "ZEIT, Dagsavisen, Guardian, New York Times, CNN."
+  },
+  {
+    "level": "L3",
+    "question": "How many labeled news brands are positioned to the right of the 'Average political leaning of population' across all four countries?",
+    "answer": "4",
+    "evidence_hint": "Bild, Document.no, Daily Mail, Fox News."
+  },
+  {
+    "level": "L3",
+    "question": "How many labeled news brands are positioned exactly on or intersecting the 'Average political leaning of population' line?",
+    "answer": "3",
+    "evidence_hint": "ARD News, NRK, BBC News."
+  },
+  {
+    "level": "L3",
+    "question": "Which country is the only one without a labeled news brand intersecting the 'Average political leaning of population' line?",
+    "answer": "USA",
+    "evidence_hint": "USA chart has a gap in the middle; CNN and NYT are left, Fox News is right."
+  },
+  {
+    "level": "L3",
+    "question": "The text states that the USA has no large outlet in the middle of the map. Which visual feature in the USA bubble chart supports this?",
+    "answer": "There is a large gap with no bubbles around the center line.",
+    "evidence_hint": "USA bubble chart shows empty space around 'Average political leaning of population'."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what type of media acts as a central anchor in much of Europe but is missing in the USA plot?",
+    "answer": "Public service media",
+    "evidence_hint": "Text states: 'highlighting the importance of public service media as a central anchor in much of Europe'."
+  },
+  {
+    "level": "L3",
+    "question": "What type of media does the text suggest might partly fulfill the central anchor role in the USA, even though it is not plotted?",
+    "answer": "Local news media",
+    "evidence_hint": "Text states: '(though local news media, which we do not plot here, may partly fulfil this role in the USA)'."
+  },
+  {
+    "level": "L3",
+    "question": "If the theoretical maximum polarisation is 100%, what is the sum of the percentage points the UK and USA are away from this maximum?",
+    "answer": "141",
+    "evidence_hint": "UK is 100 - 25 = 75 away. USA is 100 - 34 = 66 away. 75 + 66 = 141."
+  },
+  {
+    "level": "L3",
+    "question": "If the maximum theoretical polarisation is 100%, how many percentage points away from this maximum is the USA?",
+    "answer": "66",
+    "evidence_hint": "100 - 34 = 66."
+  },
+  {
+    "level": "L3",
+    "question": "If the maximum theoretical polarisation is 100%, how many percentage points away from this maximum is Germany?",
+    "answer": "90",
+    "evidence_hint": "100 - 10 = 90."
+  },
+  {
+    "level": "L3",
+    "question": "If the maximum theoretical polarisation is 100%, how many percentage points away from this maximum is the UK?",
+    "answer": "75",
+    "evidence_hint": "100 - 25 = 75."
+  },
+  {
+    "level": "L3",
+    "question": "If the maximum theoretical polarisation is 100%, how many percentage points away from this maximum is Norway?",
+    "answer": "85",
+    "evidence_hint": "100 - 15 = 85."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the highest ratio of polarisation score to base sample size?",
+    "answer": "USA",
+    "evidence_hint": "USA: 34/2036 = ~0.0167. UK: 25/2410 = ~0.0103. Norway: 15/2010 = ~0.0074. Germany: 10/2002 = ~0.0049."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the lowest ratio of polarisation score to base sample size?",
+    "answer": "Germany",
+    "evidence_hint": "Germany: 10/2002 = ~0.0049, which is the lowest of the four."
+  },
+  {
+    "level": "L3",
+    "question": "The text mentions 'Document.no and HRS' as partisan/alternative brands in Norway. Which of these two is actually plotted and labeled in the bubble chart?",
+    "answer": "Document.no",
+    "evidence_hint": "Norway bubble chart labels Document.no, but not HRS."
+  },
+  {
+    "level": "L3",
+    "question": "In the Germany bubble chart, which labeled brand has the leftmost audience?",
+    "answer": "ZEIT",
+    "evidence_hint": "ZEIT is positioned furthest to the left in the Germany chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the Norway bubble chart, which labeled brand has the leftmost audience?",
+    "answer": "Dagsavisen",
+    "evidence_hint": "Dagsavisen is positioned furthest to the left in the Norway chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the USA bubble chart, which labeled brand has the leftmost audience?",
+    "answer": "New York Times",
+    "evidence_hint": "New York Times is positioned furthest to the left in the USA chart."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the UK and USA bubble charts, which brand appears to be furthest to the right overall?",
+    "answer": "Fox News",
+    "evidence_hint": "Fox News in the USA chart is positioned further right than Daily Mail in the UK chart."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the Germany and Norway bubble charts, which brand appears to be furthest to the right overall?",
+    "answer": "Document.no",
+    "evidence_hint": "Document.no in the Norway chart is positioned further right than Bild in the Germany chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in polarisation score between the country with the largest base sample size and the country with the smallest base sample size?",
+    "answer": "15",
+    "evidence_hint": "Largest base is UK (2410) with score 25. Smallest base is Germany (2002) with score 10. 25 - 10 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base sample size between the country with the highest polarisation score and the country with the lowest polarisation score?",
+    "answer": "34",
+    "evidence_hint": "Highest score is USA (34) with base 2036. Lowest score is Germany (10) with base 2002. 2036 - 2002 = 34."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's polarisation score represents exactly one-quarter of a theoretical maximum of 100%?",
+    "answer": "UK",
+    "evidence_hint": "UK score is 25, which is 25% or one-quarter of 100."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's polarisation score represents exactly one-tenth of a theoretical maximum of 100%?",
+    "answer": "Germany",
+    "evidence_hint": "Germany score is 10, which is 10% or one-tenth of 100."
+  },
+  {
+    "level": "L3",
+    "question": "If all four countries had their polarisation scores increase by exactly 3pp, what would be the new average score?",
+    "answer": "24",
+    "evidence_hint": "Current average is 21. If all increase by 3, the new average is 21 + 3 = 24."
+  },
+  {
+    "level": "L3",
+    "question": "The text states that news audience polarisation has changed by 3pp or less since 2016. If the USA's score increased by the maximum amount (3pp) since 2016, what would its 2016 score have been?",
+    "answer": "31",
+    "evidence_hint": "Current USA score is 34. 34 - 3 = 31."
+  },
+  {
+    "level": "L3",
+    "question": "If Germany's score decreased by the maximum amount (3pp) since 2016, what would its 2016 score have been?",
+    "answer": "13",
+    "evidence_hint": "Current Germany score is 10. 10 + 3 = 13."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the UK's polarisation score to Germany's polarisation score?",
+    "answer": "2.5 to 1",
+    "evidence_hint": "UK score (25) / Germany score (10) = 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the base sample sizes for the two countries with the highest polarisation scores?",
+    "answer": "4446",
+    "evidence_hint": "Highest scores are USA (34) and UK (25). Bases are 2036 + 2410 = 4446."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the base sample sizes for the two countries with the lowest polarisation scores?",
+    "answer": "4012",
+    "evidence_hint": "Lowest scores are Germany (10) and Norway (15). Bases are 2002 + 2010 = 4012."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries have a base sample size greater than 2020?",
+    "answer": "2",
+    "evidence_hint": "UK (2410) and USA (2036) are greater than 2020. Germany (2002) and Norway (2010) are not."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median polarisation score of the four countries shown in the bar chart?",
+    "answer": "20",
+    "evidence_hint": "Scores are 10, 15, 25, 34. Median is (15 + 25) / 2 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'EXTENT OF CROSS-PLATFORM NEWS AUDIENCE POLARISATION' chart, the y-axis has major gridlines at what percentage intervals?",
+    "answer": "25%",
+    "evidence_hint": "Y-axis labels are 0%, 25%, 50%, 75%, 100%. The interval is 25%."
+  }
+]

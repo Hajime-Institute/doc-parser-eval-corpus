@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document at the bottom of the page?",
+    "answer": "2024 Long-Term Reliability Assessment.",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "15.",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is driving unprecedented demand growth in New England?",
+    "answer": "Electrification of heating and transportation.",
+    "evidence_hint": "First sentence under NPCC-New England."
+  },
+  {
+    "level": "L1",
+    "question": "How much is New England's winter demand forecast rising over the 10-year period?",
+    "answer": "Over 7 GW.",
+    "evidence_hint": "First paragraph under NPCC-New England."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the current peak demand forecast does the 7 GW rise represent?",
+    "answer": "35%.",
+    "evidence_hint": "First paragraph under NPCC-New England."
+  },
+  {
+    "level": "L1",
+    "question": "What does the asterisk in Table 5 indicate?",
+    "answer": "Year 2026 Results from the 2022 ProbA provided for trending.",
+    "evidence_hint": "Footnote below Table 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the EUE (MWh) for 2028 in Table 5?",
+    "answer": "67.40.",
+    "evidence_hint": "Table 5, EUE (MWh) row, 2028 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LOLH (hours per year) for 2026* in Table 5?",
+    "answer": "0.00.",
+    "evidence_hint": "Table 5, LOLH (hours per year) row, 2026* column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Operable On-Peak Margin for 2026 in Table 5?",
+    "answer": "12.4%.",
+    "evidence_hint": "Table 5, Operable On-Peak Margin row, 2026 column."
+  },
+  {
+    "level": "L1",
+    "question": "What organization manages lengthy refurbishment outages at nuclear generators in Ontario?",
+    "answer": "The Independent Electricity System Operator (IESO).",
+    "evidence_hint": "First sentence under NPCC-Ontario."
+  },
+  {
+    "level": "L1",
+    "question": "What is driving demand growth in NPCC-Ontario?",
+    "answer": "Agriculture and electrification.",
+    "evidence_hint": "First sentence under NPCC-Ontario."
+  },
+  {
+    "level": "L1",
+    "question": "In what year do projected shortfalls begin in Ontario due to expiring contracts?",
+    "answer": "2027.",
+    "evidence_hint": "Second sentence under NPCC-Ontario."
+  },
+  {
+    "level": "L1",
+    "question": "How many MW of new-build battery storage facilities did the IESO finalize commitments for in May 2024?",
+    "answer": "1,784 MW.",
+    "evidence_hint": "Middle of the NPCC-Ontario section."
+  },
+  {
+    "level": "L1",
+    "question": "How many MW of new-build natural gas and biogas facilities were committed in May 2024?",
+    "answer": "411 MW.",
+    "evidence_hint": "Middle of the NPCC-Ontario section."
+  },
+  {
+    "level": "L1",
+    "question": "Who did the IESO finalize a capacity sharing agreement with in November 2024?",
+    "answer": "Hydro-Québec.",
+    "evidence_hint": "End of the NPCC-Ontario section."
+  },
+  {
+    "level": "L1",
+    "question": "How many MW of firm imports will the Hydro-Québec agreement provide?",
+    "answer": "600 MW.",
+    "evidence_hint": "End of the NPCC-Ontario section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 6?",
+    "answer": "Figure 6: NPCC-Ontario Five-Year Planning Reserve Margin–Summer.",
+    "evidence_hint": "Caption below Figure 6."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three metrics shown in the legend of Figure 6?",
+    "answer": "Anticipated Reserve Margin (%), Prospective Reserve Margin (%), and Reference Margin Level (%).",
+    "evidence_hint": "Legend below Figure 6 chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the EUE (PPM) for 2026 in Table 5?",
+    "answer": "0.09.",
+    "evidence_hint": "Table 5, EUE (PPM) row, 2026 column."
+  },
+  {
+    "level": "L1",
+    "question": "What months is the supply shortfall risk limited to in the ProbA modeling for New England?",
+    "answer": "The summer months.",
+    "evidence_hint": "Second paragraph under NPCC-New England."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment area has demand growth driven by agriculture and electrification, and which by heating and transportation?",
+    "answer": "Ontario's demand growth is driven by agriculture and electrification, while New England's is driven by heating and transportation.",
+    "evidence_hint": "First paragraphs of both NPCC-New England and NPCC-Ontario sections."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the EUE (MWh) for 2026* and 2026 in Table 5.",
+    "answer": "The EUE (MWh) for 2026* is 0.55, while for 2026 it is 10.69.",
+    "evidence_hint": "Table 5, EUE (MWh) row, columns 2026* and 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the Operable On-Peak Margin between the 2022 ProbA results for 2026 and the 2024 ProbA results for 2026?",
+    "answer": "The 2022 ProbA result (2026*) is 27.8%, and the 2024 ProbA result (2026) is 12.4%.",
+    "evidence_hint": "Table 5, Operable On-Peak Margin row, columns 2026* and 2026."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, which year shows the lowest Anticipated Reserve Margin (%)?",
+    "answer": "2029.",
+    "evidence_hint": "Figure 6 bar chart, dark blue bars."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, which year shows the highest Anticipated Reserve Margin (%)?",
+    "answer": "2026.",
+    "evidence_hint": "Figure 6 bar chart, dark blue bars."
+  },
+  {
+    "level": "L2",
+    "question": "What two types of new-build facilities did the IESO finalize commitments for in May 2024, and what are their respective MW capacities?",
+    "answer": "Battery storage facilities at 1,784 MW, and natural gas and biogas facilities at 411 MW.",
+    "evidence_hint": "Middle of the NPCC-Ontario section."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what two factors help alleviate the shortfalls indicated in 2027 for Ontario?",
+    "answer": "Early operation incentives for new-build facilities and the 600 MW capacity sharing agreement with Hydro-Québec.",
+    "evidence_hint": "End of the NPCC-Ontario section."
+  },
+  {
+    "level": "L2",
+    "question": "Based on Table 5, what are the LOLH values for the years 2026 and 2028?",
+    "answer": "0.07 and 0.03 hours per year, respectively.",
+    "evidence_hint": "Table 5, LOLH row, columns 2026 and 2028."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total MW of firm imports provided by the Hydro-Québec agreement, and what is the duration of this agreement?",
+    "answer": "600 MW, starting Summer 2025 through Summer 2031.",
+    "evidence_hint": "End of the NPCC-Ontario section."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, how does the Prospective Reserve Margin compare to the Anticipated Reserve Margin across all years?",
+    "answer": "The Prospective Reserve Margin is consistently higher than the Anticipated Reserve Margin.",
+    "evidence_hint": "Figure 6 bar chart, comparing light blue to dark blue bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two main reasons given for the increasing risk of load loss and unserved energy in New England's 2024 ProbA compared to the 2022 ProbA?",
+    "answer": "Higher-demand forecast and replacement of dispatchable resources with more VERs.",
+    "evidence_hint": "Second paragraph under NPCC-New England."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 5, which metrics have a value of 0.00 for the 2026* column but non-zero values for 2026 and 2028?",
+    "answer": "EUE (PPM) and LOLH (hours per year).",
+    "evidence_hint": "Table 5, rows EUE (PPM) and LOLH."
+  },
+  {
+    "level": "L2",
+    "question": "What specific weather conditions present a reliability risk in New England that were not within the scope of the 2024 ProbA?",
+    "answer": "Scenarios of extended and extreme cold weather that affect the availability of natural gas and oil replenishments.",
+    "evidence_hint": "Last sentence of the NPCC-New England section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reference Margin Level (%) trend from 2025 to 2026 in Figure 6?",
+    "answer": "It decreases.",
+    "evidence_hint": "Figure 6, black dash marks for 2025 and 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reference Margin Level (%) trend from 2026 to 2027 in Figure 6?",
+    "answer": "It increases significantly.",
+    "evidence_hint": "Figure 6, black dash marks for 2026 and 2027."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, which year has the highest Reference Margin Level (%)?",
+    "answer": "2027.",
+    "evidence_hint": "Figure 6, black dash marks across all years."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, which year has the lowest Reference Margin Level (%)?",
+    "answer": "2026.",
+    "evidence_hint": "Figure 6, black dash marks across all years."
+  },
+  {
+    "level": "L2",
+    "question": "What are the projected resource additions in New England?",
+    "answer": "Wind, solar, and batteries, along with growth in distributed energy resources.",
+    "evidence_hint": "First paragraph under NPCC-New England."
+  },
+  {
+    "level": "L2",
+    "question": "What is the EUE (MWh) for 2028, and how does it compare to 2026?",
+    "answer": "67.40 MWh, which is higher than the 10.69 MWh in 2026.",
+    "evidence_hint": "Table 5, EUE (MWh) row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Operable On-Peak Margin for 2028 in Table 5?",
+    "answer": "13.7%.",
+    "evidence_hint": "Table 5, Operable On-Peak Margin row, 2028 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the duration of the re-committed terms for resources with expiring contracts in Ontario?",
+    "answer": "Five-year terms.",
+    "evidence_hint": "NPCC-Ontario section, discussing the IESO's second medium-term procurement."
+  },
+  {
+    "level": "L2",
+    "question": "What procurement process is underway to re-commit resources with expiring contracts in Ontario?",
+    "answer": "The IESO’s second medium-term procurement.",
+    "evidence_hint": "NPCC-Ontario section."
+  },
+  {
+    "level": "L2",
+    "question": "Why are Ontario's Anticipated and Prospective Reserve Margins in Figure 6 considered conservative?",
+    "answer": "Because they do not include the set of expiring resources between 2026 and 2029 that are anticipated to be re-committed.",
+    "evidence_hint": "NPCC-Ontario section, discussing Figure 6."
+  },
+  {
+    "level": "L2",
+    "question": "What fuel can many natural-gas-fired generators in New England operate with during extreme winter conditions?",
+    "answer": "Stored oil.",
+    "evidence_hint": "Third paragraph under NPCC-New England."
+  },
+  {
+    "level": "L2",
+    "question": "Why can natural-gas-fired generators in New England be subject to supply curtailment during peak conditions?",
+    "answer": "Most do not have firm natural gas transportation service and face transportation constraints when demand for space heating peaks.",
+    "evidence_hint": "Third paragraph under NPCC-New England."
+  },
+  {
+    "level": "L2",
+    "question": "What is the EUE (PPM) for 2028 in Table 5?",
+    "answer": "0.06.",
+    "evidence_hint": "Table 5, EUE (PPM) row, 2028 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the LOLH for 2028 in Table 5?",
+    "answer": "0.03.",
+    "evidence_hint": "Table 5, LOLH row, 2028 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, is the Anticipated Reserve Margin above or below the Reference Margin Level in 2025?",
+    "answer": "Above.",
+    "evidence_hint": "Figure 6, comparing the dark blue bar to the black dash in 2025."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 6, is the Anticipated Reserve Margin above or below the Reference Margin Level in 2029?",
+    "answer": "Below.",
+    "evidence_hint": "Figure 6, comparing the dark blue bar to the black dash in 2029."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the scope of the 2024 ProbA regarding extreme cold weather scenarios in New England?",
+    "answer": "They present a reliability risk but were not within the scope of the 2024 ProbA.",
+    "evidence_hint": "Last sentence of the NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total MW of new-build facilities (battery storage, natural gas, and biogas) finalized by the IESO in May 2024.",
+    "answer": "2,195 MW.",
+    "evidence_hint": "1,784 MW (battery) + 411 MW (natural gas and biogas)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, how many times greater is the EUE (MWh) in 2028 compared to 2026?",
+    "answer": "Approximately 6.3 times greater.",
+    "evidence_hint": "67.40 / 10.69 = 6.304."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, what is the percentage point drop in the Operable On-Peak Margin from the 2022 ProbA (2026*) to the 2024 ProbA (2026)?",
+    "answer": "15.4 percentage points.",
+    "evidence_hint": "27.8% - 12.4% = 15.4%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 6, rank the years 2025, 2026, and 2027 from highest to lowest Anticipated Reserve Margin.",
+    "answer": "2026, 2025, 2027.",
+    "evidence_hint": "Visual comparison of dark blue bars in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 6, rank the years 2027, 2028, and 2029 from highest to lowest Reference Margin Level.",
+    "answer": "2027, 2028, 2029.",
+    "evidence_hint": "Visual comparison of black dashes in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, which years show the Anticipated Reserve Margin falling below the Reference Margin Level?",
+    "answer": "2027 and 2029.",
+    "evidence_hint": "Visual comparison of dark blue bars vs black dashes in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, in which year is the Prospective Reserve Margin clearly below the Reference Margin Level?",
+    "answer": "2029.",
+    "evidence_hint": "Visual comparison of light blue bars vs black dashes in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, in which year is the gap between the Anticipated Reserve Margin and the Reference Margin Level the largest in the positive direction (margin exceeds reference)?",
+    "answer": "2026.",
+    "evidence_hint": "Visual comparison of the distance between the dark blue bar and the black dash in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total capacity of firm imports from Hydro-Québec over a single summer, based on the November 2024 agreement?",
+    "answer": "600 MW.",
+    "evidence_hint": "Text states 'providing 600 MW of firm imports to Ontario starting in Summer 2025 through Summer 2031'."
+  },
+  {
+    "level": "L3",
+    "question": "If New England's winter demand forecast rises by 35%, which equals over 7 GW, what is the approximate current peak demand forecast?",
+    "answer": "Approximately 20 GW.",
+    "evidence_hint": "7 GW / 0.35 = 20 GW."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, does the LOLH increase or decrease from 2026 to 2028, and by how much?",
+    "answer": "It decreases by 0.04 hours per year.",
+    "evidence_hint": "0.07 in 2026 to 0.03 in 2028."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, does the EUE (PPM) increase or decrease from 2026 to 2028, and by how much?",
+    "answer": "It decreases by 0.03.",
+    "evidence_hint": "0.09 in 2026 to 0.06 in 2028."
+  },
+  {
+    "level": "L3",
+    "question": "How does the trend of EUE (MWh) from 2026 to 2028 compare to the trend of LOLH over the same period in Table 5?",
+    "answer": "EUE (MWh) increases significantly, while LOLH decreases.",
+    "evidence_hint": "EUE (MWh) goes from 10.69 to 67.40; LOLH goes from 0.07 to 0.03."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary reason the reserve margins in Figure 6 for 2029 might actually be higher than depicted?",
+    "answer": "Recommitment of resources with expiring contracts is expected to raise margins above the reference level in 2029.",
+    "evidence_hint": "Text explicitly states this recommitment is expected to raise margins above the reference level in 2029."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of new-build battery storage capacity to new-build natural gas and biogas capacity finalized in May 2024?",
+    "answer": "Approximately 4.34 to 1.",
+    "evidence_hint": "1,784 MW / 411 MW = 4.34."
+  },
+  {
+    "level": "L3",
+    "question": "Which region, NPCC-New England or NPCC-Ontario, explicitly mentions nuclear generator refurbishment as a resource adequacy challenge?",
+    "answer": "NPCC-Ontario.",
+    "evidence_hint": "First sentence of NPCC-Ontario section."
+  },
+  {
+    "level": "L3",
+    "question": "Which region explicitly mentions wind, solar, and batteries as projected resource additions?",
+    "answer": "NPCC-New England.",
+    "evidence_hint": "First paragraph of NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, what is the sum of the EUE (MWh) for the years 2026 and 2028?",
+    "answer": "78.09 MWh.",
+    "evidence_hint": "10.69 + 67.40 = 78.09."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, what is the average Operable On-Peak Margin for the three columns provided?",
+    "answer": "Approximately 17.97%.",
+    "evidence_hint": "(27.8 + 12.4 + 13.7) / 3 = 17.966%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 6, how many years have an Anticipated Reserve Margin strictly greater than 20%?",
+    "answer": "Three years (2025, 2026, and 2028).",
+    "evidence_hint": "Visual analysis of dark blue bars exceeding the 20.0% line."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 6, how many years have a Prospective Reserve Margin strictly less than 15%?",
+    "answer": "One year (2029).",
+    "evidence_hint": "Visual analysis of light blue bars falling below the 15.0% mark."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total duration in years of the capacity sharing agreement with Hydro-Québec?",
+    "answer": "7 years (covering Summer 2025 through Summer 2031).",
+    "evidence_hint": "2025, 2026, 2027, 2028, 2029, 2030, 2031 inclusive."
+  },
+  {
+    "level": "L3",
+    "question": "If the 600 MW of firm imports were added to the 2,195 MW of new-build facilities, what would be the total new capacity secured by the IESO?",
+    "answer": "2,795 MW.",
+    "evidence_hint": "600 + 2195 = 2795."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, which metric shows a value of 0.00 for the 2022 ProbA trending column but increases to 0.09 in the 2024 ProbA for the same year?",
+    "answer": "EUE (PPM).",
+    "evidence_hint": "Comparing 2026* and 2026 columns for EUE (PPM)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, which metric shows a value of 0.00 for the 2022 ProbA trending column but increases to 0.07 in the 2024 ProbA for the same year?",
+    "answer": "LOLH (hours per year).",
+    "evidence_hint": "Comparing 2026* and 2026 columns for LOLH."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in EUE (MWh) from the 2022 ProbA (2026*) to the 2024 ProbA (2026)?",
+    "answer": "Approximately 1843.6%.",
+    "evidence_hint": "(10.69 - 0.55) / 0.55 * 100 = 1843.6%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between natural gas demand for space heating and electrical supply during extreme cold temperatures in New England?",
+    "answer": "High natural gas demand for space heating causes transportation constraints, which can lead to supply curtailment for natural-gas-fired generators.",
+    "evidence_hint": "Third paragraph of NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text describe the peak demand forecast for New England since the 2023 LTRA?",
+    "answer": "Relatively unchanged.",
+    "evidence_hint": "First paragraph of NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Operable On-Peak Margin in 2028 and 2026 in Table 5?",
+    "answer": "1.3 percentage points.",
+    "evidence_hint": "13.7% - 12.4% = 1.3%."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, does the Prospective Reserve Margin ever equal the Anticipated Reserve Margin?",
+    "answer": "No, the Prospective Reserve Margin is consistently higher than the Anticipated Reserve Margin across all years shown.",
+    "evidence_hint": "Visual comparison of light blue vs dark blue bars in Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what is the approximate value of the Reference Margin Level in 2026?",
+    "answer": "Approximately 9% (just below the 10.0% line).",
+    "evidence_hint": "Visual estimation of the black dash in 2026."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what is the approximate value of the Reference Margin Level in 2027?",
+    "answer": "Approximately 20% (aligned with the 20.0% line).",
+    "evidence_hint": "Visual estimation of the black dash in 2027."
+  },
+  {
+    "level": "L3",
+    "question": "Based on visual estimation of Figure 6, what is the approximate percentage point increase in the Reference Margin Level from 2026 to 2027?",
+    "answer": "Approximately 11 percentage points (from roughly 9% to 20%).",
+    "evidence_hint": "20% - 9% = 11%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what two factors contribute to the increasing risk of load loss in New England?",
+    "answer": "Higher-demand forecast and replacement of dispatchable resources with more VERs.",
+    "evidence_hint": "Second paragraph of NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary difference between the resources included in the ARM/PRM in Figure 6 and the actual expected resources in Ontario?",
+    "answer": "The margins in Figure 6 exclude resources with expiring contracts between 2026 and 2029 that are anticipated to be re-committed.",
+    "evidence_hint": "NPCC-Ontario section text explaining Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, which year has the highest EUE (MWh)?",
+    "answer": "2028.",
+    "evidence_hint": "Comparing 0.55, 10.69, and 67.40."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, which year has the highest LOLH (hours per year)?",
+    "answer": "2026.",
+    "evidence_hint": "Comparing 0.00, 0.07, and 0.03."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 5, which year has the lowest Operable On-Peak Margin?",
+    "answer": "2026.",
+    "evidence_hint": "Comparing 27.8%, 12.4%, and 13.7%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total capacity of the new-build battery storage facilities compared to the firm imports from Hydro-Québec?",
+    "answer": "The battery storage is 1,784 MW, which is nearly three times the 600 MW of firm imports.",
+    "evidence_hint": "Comparing 1,784 MW to 600 MW."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the expected impact of the early operation incentives for new-build facilities in Ontario?",
+    "answer": "To bring a portion of the resources online as early as 2027 to help alleviate the reserve margin gap.",
+    "evidence_hint": "NPCC-Ontario section text."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, which years have a Reference Margin Level that is higher than the Anticipated Reserve Margin?",
+    "answer": "2027 and 2029.",
+    "evidence_hint": "Visual comparison of black dashes above dark blue bars."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, which years have a Reference Margin Level that is lower than the Anticipated Reserve Margin?",
+    "answer": "2025, 2026, and 2028.",
+    "evidence_hint": "Visual comparison of black dashes below dark blue bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the EUE (PPM) between 2026 and 2028 in Table 5?",
+    "answer": "0.03.",
+    "evidence_hint": "0.09 - 0.06 = 0.03."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the LOLH (hours per year) between 2026 and 2028 in Table 5?",
+    "answer": "0.04 hours per year.",
+    "evidence_hint": "0.07 - 0.03 = 0.04."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary risk during summer months in New England?",
+    "answer": "Supply shortfall risk associated with periods of above-normal demand and low resource output.",
+    "evidence_hint": "Second paragraph of NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary risk during winter months in New England?",
+    "answer": "Insufficient fuel available to satisfy electrical energy and operating reserve demands during extended cold spells.",
+    "evidence_hint": "Third paragraph of NPCC-New England section."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what is the highest percentage value shown on the y-axis?",
+    "answer": "30.0%.",
+    "evidence_hint": "Top value on the y-axis of Figure 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 6, what is the increment between the percentage values on the y-axis?",
+    "answer": "5.0%.",
+    "evidence_hint": "Y-axis values are 0.0%, 5.0%, 10.0%, etc."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the expected outcome of the recommitment of resources in Ontario by 2029?",
+    "answer": "It is expected to raise margins above the reference level and help maintain reliability through the end of the decade.",
+    "evidence_hint": "NPCC-Ontario section text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of years covered by the x-axis in Figure 6?",
+    "answer": "Five years (2025 to 2029).",
+    "evidence_hint": "Counting the labels on the x-axis of Figure 6."
+  }
+]

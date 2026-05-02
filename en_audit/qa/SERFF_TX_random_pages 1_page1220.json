@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "The insurance company is RESERVE NATIONAL INSURANCE COMPANY.",
+    "evidence_hint": "Top of the page, company name header."
+  },
+  {
+    "level": "L1",
+    "question": "What type of policy is this?",
+    "answer": "This is a Medicare Supplement Policy.",
+    "evidence_hint": "Header text below the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the form number for these rates?",
+    "answer": "The form number is Form MCS-10-F.",
+    "evidence_hint": "Header text indicating the form number."
+  },
+  {
+    "level": "L1",
+    "question": "What state is this policy for?",
+    "answer": "This policy is for Texas.",
+    "evidence_hint": "Header text indicating the state."
+  },
+  {
+    "level": "L1",
+    "question": "What is the proposed increase percentage?",
+    "answer": "The proposed increase is 4.4%.",
+    "evidence_hint": "Red text stating 'With Proposed 4.4% Increase'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate class regarding tobacco use?",
+    "answer": "The rate class is Tobacco.",
+    "evidence_hint": "Text above the table indicating 'Tobacco'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the regular monthly premium for age 65?",
+    "answer": "The regular monthly premium for age 65 is $207.35.",
+    "evidence_hint": "Row for age 65, Regular Monthly column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the annual premium for someone under 65?",
+    "answer": "The annual premium for someone under 65 is $4,390.05.",
+    "evidence_hint": "Row for 'Under 65', Annual column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the bank draft monthly premium for age 70?",
+    "answer": "The bank draft monthly premium for age 70 is $226.60.",
+    "evidence_hint": "Row for age 70, Bank Draft Monthly column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the quarterly premium for age 80?",
+    "answer": "The quarterly premium for age 80 is $987.40.",
+    "evidence_hint": "Row for age 80, Quarterly column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the semi-annual premium for age 90?",
+    "answer": "The semi-annual premium for age 90 is $2,212.45.",
+    "evidence_hint": "Row for age 90, Semi-Annual column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the regular monthly premium for age 99+?",
+    "answer": "The regular monthly premium for age 99+ is $397.65.",
+    "evidence_hint": "Row for age 99+, Regular Monthly column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the multiplier for the Monthly Bank Draft rate?",
+    "answer": "The multiplier for the Monthly Bank Draft rate is .92.",
+    "evidence_hint": "Formula at the bottom: Monthly Bank Draft = Monthly Rate X .92."
+  },
+  {
+    "level": "L1",
+    "question": "What is the multiplier for the Quarterly Rate?",
+    "answer": "The multiplier for the Quarterly Rate is 2.94.",
+    "evidence_hint": "Formula at the bottom: Quarterly Rate = Monthly Rate X 2.94."
+  },
+  {
+    "level": "L1",
+    "question": "What is the multiplier for the Semi-Annual Rate?",
+    "answer": "The multiplier for the Semi-Annual Rate is 5.82.",
+    "evidence_hint": "Formula at the bottom: Semi-Annual Rate = Monthly Rate X 5.82."
+  },
+  {
+    "level": "L1",
+    "question": "What is the multiplier for the Annual Rate?",
+    "answer": "The multiplier for the Annual Rate is 11.04.",
+    "evidence_hint": "Formula at the bottom: Annual Rate = Monthly Rate X 11.04."
+  },
+  {
+    "level": "L1",
+    "question": "What is the attained age listed right after 98?",
+    "answer": "The attained age listed right after 98 is 99+.",
+    "evidence_hint": "Attained Age column, last row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the regular monthly premium for age 75?",
+    "answer": "The regular monthly premium for age 75 is $289.65.",
+    "evidence_hint": "Row for age 75, Regular Monthly column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the annual premium for age 85?",
+    "answer": "The annual premium for age 85 is $4,094.20.",
+    "evidence_hint": "Row for age 85, Annual column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the bank draft monthly premium for age 66?",
+    "answer": "The bank draft monthly premium for age 66 is $197.50.",
+    "evidence_hint": "Row for age 66, Bank Draft Monthly column."
+  },
+  {
+    "level": "L2",
+    "question": "For age 67, what are the regular monthly and bank draft monthly premiums?",
+    "answer": "For age 67, the regular monthly premium is $222.10 and the bank draft monthly premium is $204.35.",
+    "evidence_hint": "Row for age 67, Regular Monthly and Bank Draft Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the regular monthly premiums for ages 65 and 66?",
+    "answer": "The regular monthly premium is $207.35 for age 65 and $214.65 for age 66.",
+    "evidence_hint": "Rows for ages 65 and 66, Regular Monthly column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the quarterly premium for age 72, and what is it for age 73?",
+    "answer": "The quarterly premium is $772.80 for age 72 and $798.20 for age 73.",
+    "evidence_hint": "Rows for ages 72 and 73, Quarterly column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the semi-annual and annual premiums for age 78?",
+    "answer": "For age 78, the semi-annual premium is $1,842.60 and the annual premium is $3,495.25.",
+    "evidence_hint": "Row for age 78, Semi-Annual and Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 82, what is the bank draft monthly premium and the quarterly premium?",
+    "answer": "For age 82, the bank draft monthly premium is $321.50 and the quarterly premium is $1,027.40.",
+    "evidence_hint": "Row for age 82, Bank Draft Monthly and Quarterly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the regular monthly premium for age 88, and what is the annual premium for the same age?",
+    "answer": "For age 88, the regular monthly premium is $376.40 and the annual premium is $4,155.45.",
+    "evidence_hint": "Row for age 88, Regular Monthly and Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the attained age that has a regular monthly premium of $342.60 and state its annual premium.",
+    "answer": "Age 81 has a regular monthly premium of $342.60, and its annual premium is $3,782.30.",
+    "evidence_hint": "Scan Regular Monthly column for $342.60 to find age 81, then check its Annual column."
+  },
+  {
+    "level": "L2",
+    "question": "Which age has a quarterly premium of $1,095.75, and what is its semi-annual premium?",
+    "answer": "Age 86 has a quarterly premium of $1,095.75, and its semi-annual premium is $2,169.10.",
+    "evidence_hint": "Scan Quarterly column for $1,095.75 to find age 86, then check its Semi-Annual column."
+  },
+  {
+    "level": "L2",
+    "question": "For age 95, list the bank draft monthly and semi-annual premiums.",
+    "answer": "For age 95, the bank draft monthly premium is $358.65 and the semi-annual premium is $2,268.95.",
+    "evidence_hint": "Row for age 95, Bank Draft Monthly and Semi-Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the regular monthly premium for age 69, and what is the multiplier used to calculate its annual rate?",
+    "answer": "The regular monthly premium for age 69 is $238.00, and the multiplier for the annual rate is 11.04.",
+    "evidence_hint": "Row for age 69 Regular Monthly column, and formula at the bottom for Annual Rate."
+  },
+  {
+    "level": "L2",
+    "question": "What is the annual premium for age 74, and what state does this apply to?",
+    "answer": "The annual premium for age 74 is $3,096.15, and this applies to Texas.",
+    "evidence_hint": "Row for age 74 Annual column, and header text for state."
+  },
+  {
+    "level": "L2",
+    "question": "For age 77, what is the quarterly premium and the regular monthly premium?",
+    "answer": "For age 77, the quarterly premium is $903.75 and the regular monthly premium is $307.40.",
+    "evidence_hint": "Row for age 77, Quarterly and Regular Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the semi-annual premium for age 84, and what is the proposed increase for these rates?",
+    "answer": "The semi-annual premium for age 84 is $2,115.55, and the proposed increase is 4.4%.",
+    "evidence_hint": "Row for age 84 Semi-Annual column, and red header text for proposed increase."
+  },
+  {
+    "level": "L2",
+    "question": "For age 91, what are the regular monthly and bank draft monthly premiums?",
+    "answer": "For age 91, the regular monthly premium is $382.10 and the bank draft monthly premium is $351.55.",
+    "evidence_hint": "Row for age 91, Regular Monthly and Bank Draft Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the annual premium for age 96, and what form number is this for?",
+    "answer": "The annual premium for age 96 is $4,324.90, and this is for Form MCS-10-F.",
+    "evidence_hint": "Row for age 96 Annual column, and header text for form number."
+  },
+  {
+    "level": "L2",
+    "question": "For age 68, what is the bank draft monthly premium and the annual premium?",
+    "answer": "For age 68, the bank draft monthly premium is $211.55 and the annual premium is $2,538.65.",
+    "evidence_hint": "Row for age 68, Bank Draft Monthly and Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the quarterly premium for age 76, and what is the semi-annual premium for age 76?",
+    "answer": "For age 76, the quarterly premium is $877.30 and the semi-annual premium is $1,736.70.",
+    "evidence_hint": "Row for age 76, Quarterly and Semi-Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 81, what is the regular monthly premium and the quarterly premium?",
+    "answer": "For age 81, the regular monthly premium is $342.60 and the quarterly premium is $1,007.25.",
+    "evidence_hint": "Row for age 81, Regular Monthly and Quarterly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the bank draft monthly premium for age 86, and what is the annual premium for age 86?",
+    "answer": "For age 86, the bank draft monthly premium is $342.90 and the annual premium is $4,114.60.",
+    "evidence_hint": "Row for age 86, Bank Draft Monthly and Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 89, what is the semi-annual premium and the regular monthly premium?",
+    "answer": "For age 89, the semi-annual premium is $2,201.70 and the regular monthly premium is $378.30.",
+    "evidence_hint": "Row for age 89, Semi-Annual and Regular Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the annual premium for age 93, and what is the bank draft monthly premium for age 93?",
+    "answer": "For age 93, the annual premium is $4,260.35 and the bank draft monthly premium is $355.05.",
+    "evidence_hint": "Row for age 93, Annual and Bank Draft Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 97, what is the quarterly premium and the annual premium?",
+    "answer": "For age 97, the quarterly premium is $1,157.65 and the annual premium is $4,347.00.",
+    "evidence_hint": "Row for age 97, Quarterly and Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the regular monthly premium for age 71, and what is the semi-annual premium for age 71?",
+    "answer": "For age 71, the regular monthly premium is $254.40 and the semi-annual premium is $1,480.60.",
+    "evidence_hint": "Row for age 71, Regular Monthly and Semi-Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 79, what is the bank draft monthly premium and the quarterly premium?",
+    "answer": "For age 79, the bank draft monthly premium is $299.95 and the quarterly premium is $958.60.",
+    "evidence_hint": "Row for age 79, Bank Draft Monthly and Quarterly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the annual premium for age 83, and what is the regular monthly premium for age 83?",
+    "answer": "For age 83, the annual premium is $3,934.65 and the regular monthly premium is $356.40.",
+    "evidence_hint": "Row for age 83, Annual and Regular Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 87, what is the semi-annual premium and the bank draft monthly premium?",
+    "answer": "For age 87, the semi-annual premium is $2,179.90 and the bank draft monthly premium is $344.60.",
+    "evidence_hint": "Row for age 87, Semi-Annual and Bank Draft Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the quarterly premium for age 92, and what is the regular monthly premium for age 92?",
+    "answer": "For age 92, the quarterly premium is $1,128.95 and the regular monthly premium is $384.00.",
+    "evidence_hint": "Row for age 92, Quarterly and Regular Monthly columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 94, what is the annual premium and the semi-annual premium?",
+    "answer": "For age 94, the annual premium is $4,282.40 and the semi-annual premium is $2,257.60.",
+    "evidence_hint": "Row for age 94, Annual and Semi-Annual columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the bank draft monthly premium for age 98, and what is the quarterly premium for age 98?",
+    "answer": "For age 98, the bank draft monthly premium is $364.05 and the quarterly premium is $1,163.35.",
+    "evidence_hint": "Row for age 98, Bank Draft Monthly and Quarterly columns."
+  },
+  {
+    "level": "L2",
+    "question": "For age 65, what is the semi-annual premium and the annual premium?",
+    "answer": "For age 65, the semi-annual premium is $1,206.80 and the annual premium is $2,289.15.",
+    "evidence_hint": "Row for age 65, Semi-Annual and Annual columns."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the annual premium for age 70 compared to age 65?",
+    "answer": "The annual premium for age 70 is $2,719.15, and for age 65 it is $2,289.15. The difference is $430.00.",
+    "evidence_hint": "Subtract age 65 Annual ($2,289.15) from age 70 Annual ($2,719.15)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the exact difference between the regular monthly premium for age 99+ and age 65.",
+    "answer": "The regular monthly premium for age 99+ is $397.65, and for age 65 it is $207.35. The exact difference is $190.30.",
+    "evidence_hint": "Subtract age 65 Regular Monthly ($207.35) from age 99+ Regular Monthly ($397.65)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder pays the regular monthly premium for a year at age 80, how much more do they pay compared to the annual premium rate?",
+    "answer": "Paying $335.85 monthly for 12 months totals $4,030.20. This is $322.40 more than the listed annual premium of $3,707.80.",
+    "evidence_hint": "Multiply age 80 Regular Monthly ($335.85) by 12, then subtract age 80 Annual ($3,707.80)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the regular monthly premium increase by a constant amount each year from age 65 to 70?",
+    "answer": "No, the increase is not constant. For example, it increases by $7.30 from age 65 to 66, but by $7.45 from age 66 to 67.",
+    "evidence_hint": "Compare the differences between consecutive Regular Monthly premiums from age 65 to 70."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of paying the quarterly premium for a full year at age 75, and how does it compare to the listed annual premium?",
+    "answer": "Paying $851.55 quarterly for 4 quarters totals $3,406.20. This is $208.45 more than the listed annual premium of $3,197.75.",
+    "evidence_hint": "Multiply age 75 Quarterly ($851.55) by 4, then subtract age 75 Annual ($3,197.75)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the semi-annual premium multiplied by 2 and the annual premium for age 85.",
+    "answer": "The semi-annual premium of $2,158.35 multiplied by 2 is $4,316.70. Subtracting the annual premium of $4,094.20 leaves a difference of $222.50.",
+    "evidence_hint": "Multiply age 85 Semi-Annual ($2,158.35) by 2, then subtract age 85 Annual ($4,094.20)."
+  },
+  {
+    "level": "L3",
+    "question": "Which age group has the highest premiums across all payment modes?",
+    "answer": "The 'Under 65' and '99+' age groups have the highest premiums, which are identical across all payment modes.",
+    "evidence_hint": "Compare the rows for 'Under 65' and '99+' with the rest of the table."
+  },
+  {
+    "level": "L3",
+    "question": "How much do you save per month by choosing the bank draft monthly premium instead of the regular monthly premium at age 66?",
+    "answer": "The regular monthly premium is $214.65 and the bank draft is $197.50. You save $17.15 per month.",
+    "evidence_hint": "Subtract age 66 Bank Draft Monthly ($197.50) from age 66 Regular Monthly ($214.65)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total annual cost if paying the regular monthly premium at age 65, and compare it to the listed annual premium.",
+    "answer": "The total annual cost of paying the regular monthly premium is $2,488.20. This is $199.05 more than the listed annual premium of $2,289.15.",
+    "evidence_hint": "Multiply age 65 Regular Monthly ($207.35) by 12, then subtract age 65 Annual ($2,289.15)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the annual premium between age 98 and age 99+.",
+    "answer": "The annual premium for age 99+ is $4,390.05, and for age 98 it is $4,368.55. The difference is $21.50.",
+    "evidence_hint": "Subtract age 98 Annual ($4,368.55) from age 99+ Annual ($4,390.05)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the annual premium for 'Under 65' higher or lower than the annual premium for age 99+?",
+    "answer": "They are exactly the same. Both have an annual premium of $4,390.05.",
+    "evidence_hint": "Compare the Annual column for 'Under 65' and '99+'."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the quarterly premium for age 90 compared to age 89?",
+    "answer": "The quarterly premium for age 90 is $1,117.65, and for age 89 it is $1,112.20. The difference is $5.45.",
+    "evidence_hint": "Subtract age 89 Quarterly ($1,112.20) from age 90 Quarterly ($1,117.65)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total annual cost if paying via bank draft monthly for age 72, and how does it compare to the listed annual premium?",
+    "answer": "The total annual cost via bank draft is $2,901.60. This is $0.25 less than the listed annual premium of $2,901.85.",
+    "evidence_hint": "Multiply age 72 Bank Draft Monthly ($241.80) by 12, then compare to age 72 Annual ($2,901.85)."
+  },
+  {
+    "level": "L3",
+    "question": "Find the average of the regular monthly premiums for ages 65, 66, and 67.",
+    "answer": "The premiums are $207.35, $214.65, and $222.10. Their sum is $644.10, making the average $214.70.",
+    "evidence_hint": "Add Regular Monthly premiums for ages 65, 66, and 67, then divide by 3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the semi-annual premium between age 80 and age 81.",
+    "answer": "The semi-annual premium for age 81 is $1,993.95, and for age 80 it is $1,954.65. The difference is $39.30.",
+    "evidence_hint": "Subtract age 80 Semi-Annual ($1,954.65) from age 81 Semi-Annual ($1,993.95)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the regular monthly premium increase from age 85 to age 86?",
+    "answer": "The regular monthly premium increases from $370.85 at age 85 to $372.70 at age 86, an increase of $1.85.",
+    "evidence_hint": "Subtract age 85 Regular Monthly ($370.85) from age 86 Regular Monthly ($372.70)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the increase in regular monthly premium from age 84 to 85 versus age 85 to 86.",
+    "answer": "The increase from 84 to 85 is $7.35, while the increase from 85 to 86 is only $1.85. The first increase is $5.50 more than the second.",
+    "evidence_hint": "Calculate ($370.85 - $363.50) and ($372.70 - $370.85), then compare."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the annual premium for age 75 and age 65?",
+    "answer": "The annual premium for age 75 is $3,197.75, and for age 65 it is $2,289.15. The difference is $908.60.",
+    "evidence_hint": "Subtract age 65 Annual ($2,289.15) from age 75 Annual ($3,197.75)."
+  },
+  {
+    "level": "L3",
+    "question": "If someone switches from regular monthly to bank draft monthly at age 77, what is their annual savings?",
+    "answer": "They save $24.60 per month ($307.40 - $282.80), which results in an annual savings of $295.20.",
+    "evidence_hint": "Subtract age 77 Bank Draft Monthly from Regular Monthly, then multiply by 12."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the annual premium to the regular monthly premium for age 68, and verify if it matches the stated multiplier.",
+    "answer": "The ratio is $2,538.65 divided by $229.95, which equals 11.04. This exactly matches the stated Annual Rate multiplier of 11.04.",
+    "evidence_hint": "Divide age 68 Annual ($2,538.65) by age 68 Regular Monthly ($229.95) and compare to the formula."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the semi-annual premium for age 95 compared to age 94?",
+    "answer": "The semi-annual premium for age 95 is $2,268.95, and for age 94 it is $2,257.60. The difference is $11.35.",
+    "evidence_hint": "Subtract age 94 Semi-Annual ($2,257.60) from age 95 Semi-Annual ($2,268.95)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of paying quarterly for a year at age 82, minus the listed annual premium?",
+    "answer": "Paying $1,027.40 quarterly for a year costs $4,109.60. Subtracting the listed annual premium of $3,857.95 leaves a difference of $251.65.",
+    "evidence_hint": "Multiply age 82 Quarterly ($1,027.40) by 4, then subtract age 82 Annual ($3,857.95)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the bank draft monthly premium between age 99+ and age 98.",
+    "answer": "The bank draft monthly premium for age 99+ is $365.85, and for age 98 it is $364.05. The difference is $1.80.",
+    "evidence_hint": "Subtract age 98 Bank Draft Monthly ($364.05) from age 99+ Bank Draft Monthly ($365.85)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the annual premium for age 88 exceed $4,150?",
+    "answer": "Yes, the annual premium for age 88 is $4,155.45, which exceeds $4,150.",
+    "evidence_hint": "Check the Annual column for age 88."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the regular monthly premium increase from age 90 to age 91?",
+    "answer": "The regular monthly premium increases from $380.15 at age 90 to $382.10 at age 91, an increase of $1.95.",
+    "evidence_hint": "Subtract age 90 Regular Monthly ($380.15) from age 91 Regular Monthly ($382.10)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the quarterly premium between age 65 and 'Under 65'?",
+    "answer": "The quarterly premium for 'Under 65' is $1,169.10, and for age 65 it is $609.60. The difference is $559.50.",
+    "evidence_hint": "Subtract age 65 Quarterly ($609.60) from 'Under 65' Quarterly ($1,169.10)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total cost of paying semi-annually for a year at age 73, and compare it to the annual premium.",
+    "answer": "Paying semi-annually for a year costs $3,160.30. This is $162.95 more than the listed annual premium of $2,997.35.",
+    "evidence_hint": "Multiply age 73 Semi-Annual ($1,580.15) by 2, then subtract age 73 Annual ($2,997.35)."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the annual premium for age 84 compared to age 83?",
+    "answer": "The annual premium for age 84 is $4,013.05, and for age 83 it is $3,934.65. The difference is $78.40.",
+    "evidence_hint": "Subtract age 83 Annual ($3,934.65) from age 84 Annual ($4,013.05)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the regular monthly premium for age 97 and age 96?",
+    "answer": "The regular monthly premium for age 97 is $393.75, and for age 96 it is $391.75. The difference is $2.00.",
+    "evidence_hint": "Subtract age 96 Regular Monthly ($391.75) from age 97 Regular Monthly ($393.75)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder at age 69 pays the bank draft monthly premium for 12 months, how much do they save compared to paying the regular monthly premium for 12 months?",
+    "answer": "They save $19.05 per month, which amounts to a total annual savings of $228.60.",
+    "evidence_hint": "Subtract age 69 Bank Draft Monthly ($218.95) from Regular Monthly ($238.00), then multiply by 12."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the semi-annual premium between age 87 and age 86.",
+    "answer": "The semi-annual premium for age 87 is $2,179.90, and for age 86 it is $2,169.10. The difference is $10.80.",
+    "evidence_hint": "Subtract age 86 Semi-Annual ($2,169.10) from age 87 Semi-Annual ($2,179.90)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the quarterly premium increase from age 78 to age 79?",
+    "answer": "The quarterly premium increases from $930.80 at age 78 to $958.60 at age 79, an increase of $27.80.",
+    "evidence_hint": "Subtract age 78 Quarterly ($930.80) from age 79 Quarterly ($958.60)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the annual premium between age 92 and age 91?",
+    "answer": "The annual premium for age 92 is $4,239.35, and for age 91 it is $4,218.40. The difference is $20.95.",
+    "evidence_hint": "Subtract age 91 Annual ($4,218.40) from age 92 Annual ($4,239.35)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total cost of paying the regular monthly premium for a year at age 74, and subtract the listed annual premium.",
+    "answer": "The total cost of regular monthly payments for a year is $3,365.40. Subtracting the listed annual premium of $3,096.15 leaves a difference of $269.25.",
+    "evidence_hint": "Multiply age 74 Regular Monthly ($280.45) by 12, then subtract age 74 Annual ($3,096.15)."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the bank draft monthly premium for age 81 compared to age 80?",
+    "answer": "The bank draft monthly premium for age 81 is $315.20, and for age 80 it is $309.00. The difference is $6.20.",
+    "evidence_hint": "Subtract age 80 Bank Draft Monthly ($309.00) from age 81 Bank Draft Monthly ($315.20)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the semi-annual premium between age 93 and age 92?",
+    "answer": "The semi-annual premium for age 93 is $2,245.95, and for age 92 it is $2,234.90. The difference is $11.05.",
+    "evidence_hint": "Subtract age 92 Semi-Annual ($2,234.90) from age 93 Semi-Annual ($2,245.95)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the quarterly premium between age 85 and age 84.",
+    "answer": "The quarterly premium for age 85 is $1,090.30, and for age 84 it is $1,068.70. The difference is $21.60.",
+    "evidence_hint": "Subtract age 84 Quarterly ($1,068.70) from age 85 Quarterly ($1,090.30)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the annual premium increase from age 76 to age 77?",
+    "answer": "The annual premium increases from $3,294.35 at age 76 to $3,393.70 at age 77, an increase of $99.35.",
+    "evidence_hint": "Subtract age 76 Annual ($3,294.35) from age 77 Annual ($3,393.70)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the regular monthly premium for age 89 and age 88?",
+    "answer": "The regular monthly premium for age 89 is $378.30, and for age 88 it is $376.40. The difference is $1.90.",
+    "evidence_hint": "Subtract age 88 Regular Monthly ($376.40) from age 89 Regular Monthly ($378.30)."
+  },
+  {
+    "level": "L3",
+    "question": "If someone at age 71 pays the quarterly premium for a year, what is their total cost, and how does it compare to the annual premium?",
+    "answer": "The total cost of paying quarterly for a year is $2,991.80. This is $183.20 more than the listed annual premium of $2,808.60.",
+    "evidence_hint": "Multiply age 71 Quarterly ($747.95) by 4, then subtract age 71 Annual ($2,808.60)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the bank draft monthly premium between age 95 and age 94.",
+    "answer": "The bank draft monthly premium for age 95 is $358.65, and for age 94 it is $356.85. The difference is $1.80.",
+    "evidence_hint": "Subtract age 94 Bank Draft Monthly ($356.85) from age 95 Bank Draft Monthly ($358.65)."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the semi-annual premium for age 98 compared to age 97?",
+    "answer": "The semi-annual premium for age 98 is $2,302.95, and for age 97 it is $2,291.65. The difference is $11.30.",
+    "evidence_hint": "Subtract age 97 Semi-Annual ($2,291.65) from age 98 Semi-Annual ($2,302.95)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the quarterly premium between age 96 and age 95?",
+    "answer": "The quarterly premium for age 96 is $1,151.75, and for age 95 it is $1,146.15. The difference is $5.60.",
+    "evidence_hint": "Subtract age 95 Quarterly ($1,146.15) from age 96 Quarterly ($1,151.75)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the annual premium between age 82 and age 81.",
+    "answer": "The annual premium for age 82 is $3,857.95, and for age 81 it is $3,782.30. The difference is $75.65.",
+    "evidence_hint": "Subtract age 81 Annual ($3,782.30) from age 82 Annual ($3,857.95)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the regular monthly premium increase from age 93 to age 94?",
+    "answer": "The regular monthly premium increases from $385.90 at age 93 to $387.90 at age 94, an increase of $2.00.",
+    "evidence_hint": "Subtract age 93 Regular Monthly ($385.90) from age 94 Regular Monthly ($387.90)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the bank draft monthly premium for age 83 and age 82?",
+    "answer": "The bank draft monthly premium for age 83 is $327.90, and for age 82 it is $321.50. The difference is $6.40.",
+    "evidence_hint": "Subtract age 82 Bank Draft Monthly ($321.50) from age 83 Bank Draft Monthly ($327.90)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder at age 79 pays semi-annually for a year, how much more do they pay compared to the listed annual premium?",
+    "answer": "Paying semi-annually for a year costs $3,795.20. This is $195.60 more than the listed annual premium of $3,599.60.",
+    "evidence_hint": "Multiply age 79 Semi-Annual ($1,897.60) by 2, then subtract age 79 Annual ($3,599.60)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the quarterly premium between age 88 and age 87.",
+    "answer": "The quarterly premium for age 88 is $1,106.60, and for age 87 it is $1,101.20. The difference is $5.40.",
+    "evidence_hint": "Subtract age 87 Quarterly ($1,101.20) from age 88 Quarterly ($1,106.60)."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the annual premium for age 97 compared to age 96?",
+    "answer": "The annual premium for age 97 is $4,347.00, and for age 96 it is $4,324.90. The difference is $22.10.",
+    "evidence_hint": "Subtract age 96 Annual ($4,324.90) from age 97 Annual ($4,347.00)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the regular monthly premium between age 72 and age 71?",
+    "answer": "The regular monthly premium for age 72 is $262.85, and for age 71 it is $254.40. The difference is $8.45.",
+    "evidence_hint": "Subtract age 71 Regular Monthly ($254.40) from age 72 Regular Monthly ($262.85)."
+  }
+]

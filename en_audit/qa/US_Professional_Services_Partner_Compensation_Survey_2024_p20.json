@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the survey mentioned at the top of the page?",
+    "answer": "The title is 2024 US PROFESSIONAL SERVICES PARTNER COMPENSATION SURVEY.",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed at the bottom of the document?",
+    "answer": "The page number is 20.",
+    "evidence_hint": "Bottom left corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample size (n) for the survey data provided in the charts?",
+    "answer": "The sample size is n=142.",
+    "evidence_hint": "Source note below the charts."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents from Technology/IT consulting are optimistic?",
+    "answer": "28% of respondents from Technology/IT consulting are optimistic.",
+    "evidence_hint": "First chart, Technology/IT consulting row, cyan bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents from Strategy consulting are pessimistic?",
+    "answer": "23% of respondents from Strategy consulting are pessimistic.",
+    "evidence_hint": "First chart, Strategy consulting row, orange bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents from Management/advisory consulting are neutral?",
+    "answer": "20% of respondents from Management/advisory consulting are neutral.",
+    "evidence_hint": "First chart, Management/advisory consulting row, grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents from the 'Other' firm type category are optimistic?",
+    "answer": "69% of respondents from the 'Other' category are optimistic.",
+    "evidence_hint": "First chart, Other row, cyan bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents at firms with Less than $1.00bn in revenue are pessimistic?",
+    "answer": "18% of respondents at firms with Less than $1.00bn in revenue are pessimistic.",
+    "evidence_hint": "Second chart, Less than $1.00bn row, orange bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents at firms with $1.00bn–$5.00bn in revenue are neutral?",
+    "answer": "9% of respondents at firms with $1.00bn–$5.00bn in revenue are neutral.",
+    "evidence_hint": "Second chart, $1.00bn–$5.00bn row, grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents at firms with $5.01bn–$20.00bn in revenue are optimistic?",
+    "answer": "35% of respondents at firms with $5.01bn–$20.00bn in revenue are optimistic.",
+    "evidence_hint": "Second chart, $5.01bn–$20.00bn row, cyan bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of respondents at firms with More than $20.00bn in revenue are pessimistic?",
+    "answer": "36% of respondents at firms with More than $20.00bn in revenue are pessimistic.",
+    "evidence_hint": "Second chart, More than $20.00bn row, orange bar."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what percentage of respondents at technology and IT firms were optimistic?",
+    "answer": "Only 28% were optimistic.",
+    "evidence_hint": "First paragraph of text."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what percentage of respondents at firms with between $1 billion and $5 billion in revenue reported feeling optimistic?",
+    "answer": "83% reported feeling optimistic.",
+    "evidence_hint": "Second paragraph of text."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three outlook categories shown in the legends for the charts?",
+    "answer": "The three categories are Pessimistic, Neutral, and Optimistic.",
+    "evidence_hint": "Chart legends."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data presented in the charts?",
+    "answer": "The source is the Heidrick & Struggles US professional services partner compensation survey, 2024.",
+    "evidence_hint": "Source note below the charts."
+  },
+  {
+    "level": "L1",
+    "question": "Why might the numbers in the charts not sum to 100%?",
+    "answer": "Because of rounding.",
+    "evidence_hint": "Note below the charts."
+  },
+  {
+    "level": "L1",
+    "question": "Which firm type had 52% of respondents feeling neutral?",
+    "answer": "Technology/IT consulting had 52% feeling neutral.",
+    "evidence_hint": "First chart, grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "Which firm revenue category had 83% of respondents feeling optimistic?",
+    "answer": "The $1.00bn–$5.00bn category had 83% feeling optimistic.",
+    "evidence_hint": "Second chart, cyan bar."
+  },
+  {
+    "level": "L1",
+    "question": "Which firm revenue category had 38% of respondents feeling neutral?",
+    "answer": "The More than $20.00bn category had 38% feeling neutral.",
+    "evidence_hint": "Second chart, grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading for the charts on this page?",
+    "answer": "The main heading is 'Key external factors influencing outlook (%)'.",
+    "evidence_hint": "Top right bold heading."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'by firm type' chart, what is the neutral percentage for the firm type that has 41% optimistic respondents?",
+    "answer": "The neutral percentage is 36%.",
+    "evidence_hint": "Locate 41% optimistic (Strategy consulting), then find its neutral value."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'by firm revenue' chart, what is the pessimistic percentage for the group that has 61% optimistic respondents?",
+    "answer": "The pessimistic percentage is 18%.",
+    "evidence_hint": "Locate 61% optimistic (Less than $1.00bn), then find its pessimistic value."
+  },
+  {
+    "level": "L2",
+    "question": "Which firm type has a higher percentage of pessimistic respondents: Strategy consulting or Technology/IT consulting?",
+    "answer": "Strategy consulting has a higher percentage (23%) compared to Technology/IT consulting (20%).",
+    "evidence_hint": "Compare orange bars for Strategy and Tech/IT."
+  },
+  {
+    "level": "L2",
+    "question": "Which firm revenue group has a lower percentage of neutral respondents: Less than $1.00bn or $1.00bn–$5.00bn?",
+    "answer": "The $1.00bn–$5.00bn group has a lower percentage (9%) compared to Less than $1.00bn (21%).",
+    "evidence_hint": "Compare grey bars for the two revenue groups."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text and chart, which firm type has the highest share of pessimists at 34%?",
+    "answer": "Management/advisory consulting has the highest share of pessimists at 34%.",
+    "evidence_hint": "Match text 'one-third said they are pessimistic' with chart value 34%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the optimistic percentage for the firm revenue group described in the text as the 'largest firms'?",
+    "answer": "The optimistic percentage is 26%.",
+    "evidence_hint": "Text identifies 'largest firms' as $20 billion or more; chart shows 26% optimistic for More than $20.00bn."
+  },
+  {
+    "level": "L2",
+    "question": "What is the neutral percentage for the firm type described in the text as being 'least often optimistic'?",
+    "answer": "The neutral percentage is 52%.",
+    "evidence_hint": "Text identifies Tech/IT as least optimistic; chart shows 52% neutral for Tech/IT."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the pessimistic outlooks of the $5.01bn–$20.00bn and More than $20.00bn revenue groups; which is higher?",
+    "answer": "The More than $20.00bn group is higher at 36%, compared to 31% for the $5.01bn–$20.00bn group.",
+    "evidence_hint": "Compare orange bars for the two revenue groups."
+  },
+  {
+    "level": "L2",
+    "question": "What are the pessimistic and neutral percentages for the 'Other' firm type category?",
+    "answer": "The pessimistic percentage is 19% and the neutral percentage is 13%.",
+    "evidence_hint": "Locate 'Other' row in first chart, read orange and grey bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the pessimistic and neutral percentages for the $1.00bn–$5.00bn revenue category?",
+    "answer": "The pessimistic percentage is 9% and the neutral percentage is 9%.",
+    "evidence_hint": "Locate '$1.00bn–$5.00bn' row in second chart, read orange and grey bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which firm revenue category has exactly equal percentages for two of the outlook categories?",
+    "answer": "The $1.00bn–$5.00bn category has 9% for both Pessimistic and Neutral, and the $5.01bn–$20.00bn category has 35% for both Neutral and Optimistic.",
+    "evidence_hint": "Scan second chart for identical numbers within the same row."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'by firm type' chart, what is the optimistic percentage for the firm type with the lowest neutral percentage?",
+    "answer": "The optimistic percentage is 69%, belonging to the 'Other' category which has the lowest neutral percentage (13%).",
+    "evidence_hint": "Find lowest grey bar in first chart (13%), then read its cyan bar."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'by firm revenue' chart, what is the pessimistic percentage for the group with the highest neutral percentage?",
+    "answer": "The pessimistic percentage is 36%, belonging to the More than $20.00bn group which has the highest neutral percentage (38%).",
+    "evidence_hint": "Find highest grey bar in second chart (38%), then read its orange bar."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, respondents at firms with $1 billion to $5 billion in revenue are 22 percentage points more optimistic than which group?",
+    "answer": "They are 22 percentage points more optimistic than the smallest firms (Less than $1.00bn).",
+    "evidence_hint": "Read second paragraph of text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the pessimistic percentage for the firm type that the text says is 'by far the most often neutral'?",
+    "answer": "The pessimistic percentage is 20%, belonging to Technology/IT consulting.",
+    "evidence_hint": "Text identifies Tech/IT as most neutral; chart shows 20% pessimistic for Tech/IT."
+  },
+  {
+    "level": "L2",
+    "question": "Which two firm revenue categories have a pessimistic percentage in the 30s?",
+    "answer": "The $5.01bn–$20.00bn category (31%) and the More than $20.00bn category (36%).",
+    "evidence_hint": "Scan orange bars in second chart for values between 30 and 39."
+  },
+  {
+    "level": "L2",
+    "question": "Which two firm types have an optimistic percentage in the 40s?",
+    "answer": "Strategy consulting (41%) and Management/advisory consulting (46%).",
+    "evidence_hint": "Scan cyan bars in first chart for values between 40 and 49."
+  },
+  {
+    "level": "L2",
+    "question": "What is the neutral percentage for the firm revenue group that has the lowest pessimistic percentage?",
+    "answer": "The neutral percentage is 9%, belonging to the $1.00bn–$5.00bn group.",
+    "evidence_hint": "Find lowest orange bar in second chart (9%), then read its grey bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the optimistic percentage for the firm type that has the highest pessimistic percentage?",
+    "answer": "The optimistic percentage is 46%, belonging to Management/advisory consulting.",
+    "evidence_hint": "Find highest orange bar in first chart (34%), then read its cyan bar."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the 'by firm type' chart, what is the pessimistic percentage for the category that has 69% optimistic respondents?",
+    "answer": "The pessimistic percentage is 19%.",
+    "evidence_hint": "Locate 69% optimistic (Other), then read its orange bar."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the 'by firm revenue' chart, what is the neutral percentage for the category that has 26% optimistic respondents?",
+    "answer": "The neutral percentage is 38%.",
+    "evidence_hint": "Locate 26% optimistic (More than $20.00bn), then read its grey bar."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions that one-third of respondents from Management/advisory consulting are pessimistic; what exact percentage does the chart show for this?",
+    "answer": "The chart shows exactly 34%.",
+    "evidence_hint": "Cross-reference text 'one-third' with chart value for Management/advisory pessimistic."
+  },
+  {
+    "level": "L2",
+    "question": "The text states that the smallest firms are the 'next closest group' in optimism to the $1bn-$5bn firms. What is the optimistic percentage for these smallest firms?",
+    "answer": "The optimistic percentage for the smallest firms (Less than $1.00bn) is 61%.",
+    "evidence_hint": "Cross-reference text 'smallest firms' with chart value for Less than $1.00bn optimistic."
+  },
+  {
+    "level": "L2",
+    "question": "Which firm type has a neutral percentage of 36% and what is its pessimistic percentage?",
+    "answer": "Strategy consulting has a neutral percentage of 36%, and its pessimistic percentage is 23%.",
+    "evidence_hint": "Locate 36% neutral in first chart, identify row, read orange bar."
+  },
+  {
+    "level": "L2",
+    "question": "Which firm revenue group has an optimistic percentage of 35% and what is its pessimistic percentage?",
+    "answer": "The $5.01bn–$20.00bn group has an optimistic percentage of 35%, and its pessimistic percentage is 31%.",
+    "evidence_hint": "Locate 35% optimistic in second chart, identify row, read orange bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the optimistic percentage for the firm type whose pessimistic percentage is 20%?",
+    "answer": "The optimistic percentage is 28%, belonging to Technology/IT consulting.",
+    "evidence_hint": "Locate 20% pessimistic in first chart, read its cyan bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the neutral percentage for the firm revenue group whose pessimistic percentage is 18%?",
+    "answer": "The neutral percentage is 21%, belonging to the Less than $1.00bn group.",
+    "evidence_hint": "Locate 18% pessimistic in second chart, read its grey bar."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which firm revenue group is 'least often optimistic, and most often neutral'?",
+    "answer": "Respondents at the largest firms, those with $20 billion or more in revenue.",
+    "evidence_hint": "Third paragraph of text."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which firm type is 'most split'?",
+    "answer": "Management and advisory consulting firms are the most split.",
+    "evidence_hint": "First paragraph of text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the pessimistic percentage for the firm type that the text notes has a higher share of optimistic respondents than both strategy and technology/IT firms?",
+    "answer": "The pessimistic percentage is 34%, belonging to Management/advisory consulting.",
+    "evidence_hint": "Text identifies Management/advisory; chart shows 34% pessimistic."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the percentages shown for Strategy consulting, and does it equal exactly 100%?",
+    "answer": "The sum is 100% (23 + 36 + 41). Yes, it equals exactly 100%.",
+    "evidence_hint": "Add the three values in the Strategy consulting row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the percentages shown for Management/advisory consulting, and does it equal exactly 100%?",
+    "answer": "The sum is 100% (34 + 20 + 46). Yes, it equals exactly 100%.",
+    "evidence_hint": "Add the three values in the Management/advisory consulting row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the percentages shown for the 'Other' firm type, and does it equal exactly 100%?",
+    "answer": "The sum is 101% (19 + 13 + 69). No, it does not equal exactly 100% due to rounding.",
+    "evidence_hint": "Add the three values in the Other row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the percentages shown for the $1.00bn–$5.00bn revenue group, and does it equal exactly 100%?",
+    "answer": "The sum is 101% (9 + 9 + 83). No, it does not equal exactly 100% due to rounding.",
+    "evidence_hint": "Add the three values in the $1.00bn–$5.00bn row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the percentages shown for the $5.01bn–$20.00bn revenue group, and does it equal exactly 100%?",
+    "answer": "The sum is 101% (31 + 35 + 35). No, it does not equal exactly 100% due to rounding.",
+    "evidence_hint": "Add the three values in the $5.01bn–$20.00bn row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the optimistic percentage between the most optimistic and least optimistic firm types?",
+    "answer": "The difference is 41 percentage points (69% for Other minus 28% for Technology/IT).",
+    "evidence_hint": "Find highest and lowest cyan bars in first chart and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the pessimistic percentage between the most pessimistic and least pessimistic firm revenue groups?",
+    "answer": "The difference is 27 percentage points (36% for More than $20.00bn minus 9% for $1.00bn–$5.00bn).",
+    "evidence_hint": "Find highest and lowest orange bars in second chart and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the firm types from highest to lowest based on their percentage of neutral respondents.",
+    "answer": "Technology/IT consulting (52%), Strategy consulting (36%), Management/advisory consulting (20%), Other (13%).",
+    "evidence_hint": "Sort the grey bars in the first chart descending."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the firm revenue groups from highest to lowest based on their percentage of optimistic respondents.",
+    "answer": "$1.00bn–$5.00bn (83%), Less than $1.00bn (61%), $5.01bn–$20.00bn (35%), More than $20.00bn (26%).",
+    "evidence_hint": "Sort the cyan bars in the second chart descending."
+  },
+  {
+    "level": "L3",
+    "question": "The text states that the share of pessimists in Management/advisory consulting is '11 percentage points or more higher than respondents at any other firm type.' Verify this by calculating the difference between Management/advisory consulting and the next highest pessimistic firm type.",
+    "answer": "Management/advisory is 34% and the next highest is Strategy at 23%. The difference is exactly 11 percentage points, verifying the statement.",
+    "evidence_hint": "Subtract 23 from 34."
+  },
+  {
+    "level": "L3",
+    "question": "The text states that the 83% optimistic share for $1bn-$5bn firms is 'more than double the share of respondents at firms with $5 billion to $20 billion in revenue.' Verify this mathematically.",
+    "answer": "The share for $5bn-$20bn is 35%. Double 35% is 70%. Since 83% is greater than 70%, the statement is correct.",
+    "evidence_hint": "Multiply 35 by 2 and compare to 83."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average percentage of optimistic respondents across the four firm types.",
+    "answer": "The average is 46% ((41 + 46 + 28 + 69) / 4).",
+    "evidence_hint": "Sum the cyan bars in the first chart and divide by 4."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average percentage of pessimistic respondents across the four firm revenue groups.",
+    "answer": "The average is 23.5% ((18 + 9 + 31 + 36) / 4).",
+    "evidence_hint": "Sum the orange bars in the second chart and divide by 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which firm type has a higher percentage of optimistic respondents than neutral respondents, but a lower percentage of optimistic respondents than the 'Other' category?",
+    "answer": "Both Strategy consulting (41% > 36%) and Management/advisory consulting (46% > 20%) fit this criteria, as both are lower than Other's 69%.",
+    "evidence_hint": "Compare cyan and grey bars, then compare cyan bars to 69%."
+  },
+  {
+    "level": "L3",
+    "question": "Which firm revenue group has more pessimistic respondents than optimistic respondents?",
+    "answer": "The More than $20.00bn group, with 36% pessimistic and 26% optimistic.",
+    "evidence_hint": "Find the row in the second chart where the orange bar is larger than the cyan bar."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'by firm type' chart, what is the ratio of pessimistic to optimistic respondents for Technology/IT consulting?",
+    "answer": "The ratio is 20 to 28, which simplifies to 5:7.",
+    "evidence_hint": "Extract 20 and 28, then simplify the fraction."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'by firm revenue' chart, what is the ratio of neutral to pessimistic respondents for the $1.00bn–$5.00bn group?",
+    "answer": "The ratio is 9 to 9, which simplifies to 1:1.",
+    "evidence_hint": "Extract 9 and 9, then simplify."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points higher is the neutral outlook in Technology/IT consulting compared to Strategy consulting?",
+    "answer": "It is 16 percentage points higher (52% minus 36%).",
+    "evidence_hint": "Subtract 36 from 52."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points lower is the optimistic outlook in the More than $20.00bn group compared to the Less than $1.00bn group?",
+    "answer": "It is 35 percentage points lower (61% minus 26%).",
+    "evidence_hint": "Subtract 26 from 61."
+  },
+  {
+    "level": "L3",
+    "question": "If you combine the pessimistic and neutral percentages for Management/advisory consulting, how does it compare to its optimistic percentage?",
+    "answer": "The combined percentage is 54% (34 + 20), which is greater than its optimistic percentage of 46%.",
+    "evidence_hint": "Add 34 and 20, compare to 46."
+  },
+  {
+    "level": "L3",
+    "question": "If you combine the pessimistic and neutral percentages for the $1.00bn–$5.00bn revenue group, how does it compare to its optimistic percentage?",
+    "answer": "The combined percentage is 18% (9 + 9), which is much less than its optimistic percentage of 83%.",
+    "evidence_hint": "Add 9 and 9, compare to 83."
+  },
+  {
+    "level": "L3",
+    "question": "Which firm type shows the smallest difference between its pessimistic and neutral percentages?",
+    "answer": "The 'Other' category shows the smallest difference, at 6 percentage points (19% minus 13%).",
+    "evidence_hint": "Calculate absolute difference between orange and grey bars for all firm types."
+  },
+  {
+    "level": "L3",
+    "question": "Which firm revenue group shows the smallest difference between its neutral and optimistic percentages?",
+    "answer": "The $5.01bn–$20.00bn group shows the smallest difference, as both are exactly 35% (a difference of 0).",
+    "evidence_hint": "Calculate absolute difference between grey and cyan bars for all revenue groups."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the optimistic percentages for the two smallest firm revenue groups?",
+    "answer": "The sum is 144% (61% for Less than $1.00bn + 83% for $1.00bn–$5.00bn).",
+    "evidence_hint": "Add 61 and 83."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the pessimistic percentages for the two largest firm revenue groups?",
+    "answer": "The sum is 67% (31% for $5.01bn–$20.00bn + 36% for More than $20.00bn).",
+    "evidence_hint": "Add 31 and 36."
+  },
+  {
+    "level": "L3",
+    "question": "Among all eight categories across both charts, which specific group has the absolute highest percentage of neutral respondents?",
+    "answer": "Technology/IT consulting has the highest percentage of neutral respondents at 52%.",
+    "evidence_hint": "Scan all grey bars in both charts for the maximum value."
+  },
+  {
+    "level": "L3",
+    "question": "Among all eight categories across both charts, which specific group has the absolute lowest percentage of pessimistic respondents?",
+    "answer": "The $1.00bn–$5.00bn revenue group has the lowest percentage of pessimistic respondents at 9%.",
+    "evidence_hint": "Scan all orange bars in both charts for the minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Is the percentage of optimistic respondents in Strategy consulting higher or lower than the average optimistic percentage across all four firm types?",
+    "answer": "It is lower. Strategy consulting is 41%, while the average across the four firm types is 46%.",
+    "evidence_hint": "Calculate average of 41, 46, 28, 69, then compare 41 to it."
+  },
+  {
+    "level": "L3",
+    "question": "Is the percentage of pessimistic respondents in the Less than $1.00bn group higher or lower than the average pessimistic percentage across all four revenue groups?",
+    "answer": "It is lower. The Less than $1.00bn group is 18%, while the average across the four revenue groups is 23.5%.",
+    "evidence_hint": "Calculate average of 18, 9, 31, 36, then compare 18 to it."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest and lowest neutral percentages in the 'by firm type' chart.",
+    "answer": "The difference is 39 percentage points (52% for Tech/IT minus 13% for Other).",
+    "evidence_hint": "Subtract 13 from 52."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest and lowest neutral percentages in the 'by firm revenue' chart.",
+    "answer": "The difference is 29 percentage points (38% for More than $20.00bn minus 9% for $1.00bn–$5.00bn).",
+    "evidence_hint": "Subtract 9 from 38."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'by firm type' chart, how many firm types have an optimistic percentage greater than 40%?",
+    "answer": "Three firm types: Strategy consulting (41%), Management/advisory consulting (46%), and Other (69%).",
+    "evidence_hint": "Count cyan bars > 40 in the first chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'by firm revenue' chart, how many groups have a pessimistic percentage greater than 30%?",
+    "answer": "Two groups: $5.01bn–$20.00bn (31%) and More than $20.00bn (36%).",
+    "evidence_hint": "Count orange bars > 30 in the second chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined percentage of non-optimistic (pessimistic + neutral) respondents for Technology/IT consulting?",
+    "answer": "The combined percentage is 72% (20% pessimistic + 52% neutral).",
+    "evidence_hint": "Add 20 and 52."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined percentage of non-pessimistic (neutral + optimistic) respondents for the Less than $1.00bn revenue group?",
+    "answer": "The combined percentage is 82% (21% neutral + 61% optimistic).",
+    "evidence_hint": "Add 21 and 61."
+  },
+  {
+    "level": "L3",
+    "question": "If a firm is in the More than $20.00bn revenue group, is it more likely to be pessimistic or optimistic compared to the $5.01bn–$20.00bn group?",
+    "answer": "It is more likely to be pessimistic (36% vs 31%) and less likely to be optimistic (26% vs 35%).",
+    "evidence_hint": "Compare orange and cyan bars between the two groups."
+  },
+  {
+    "level": "L3",
+    "question": "How does the optimistic outlook of Management/advisory consulting compare to the optimistic outlook of Strategy consulting?",
+    "answer": "It is 5 percentage points higher (46% compared to 41%).",
+    "evidence_hint": "Subtract 41 from 46."
+  },
+  {
+    "level": "L3",
+    "question": "How does the neutral outlook of the $5.01bn–$20.00bn revenue group compare to the neutral outlook of the More than $20.00bn group?",
+    "answer": "It is 3 percentage points lower (35% compared to 38%).",
+    "evidence_hint": "Subtract 35 from 38."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart category (across both charts) has the largest gap between its optimistic and pessimistic percentages?",
+    "answer": "The $1.00bn–$5.00bn revenue group has the largest gap, at 74 percentage points (83% optimistic minus 9% pessimistic).",
+    "evidence_hint": "Calculate absolute difference between cyan and orange bars for all 8 rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart category (across both charts) has the smallest gap between its optimistic and pessimistic percentages?",
+    "answer": "The $5.01bn–$20.00bn revenue group has the smallest gap, at 4 percentage points (35% optimistic minus 31% pessimistic).",
+    "evidence_hint": "Calculate absolute difference between cyan and orange bars for all 8 rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of respondents who are either pessimistic or optimistic (excluding neutral) in Strategy consulting?",
+    "answer": "The total is 64% (23% pessimistic + 41% optimistic).",
+    "evidence_hint": "Add 23 and 41."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of respondents who are either pessimistic or optimistic (excluding neutral) in the More than $20.00bn revenue group?",
+    "answer": "The total is 62% (36% pessimistic + 26% optimistic).",
+    "evidence_hint": "Add 36 and 26."
+  },
+  {
+    "level": "L3",
+    "question": "Does any firm type have a neutral percentage that is higher than both its pessimistic and optimistic percentages?",
+    "answer": "Yes, Technology/IT consulting has a neutral percentage (52%) that is higher than both its pessimistic (20%) and optimistic (28%) percentages.",
+    "evidence_hint": "Check if grey bar > orange bar AND grey bar > cyan bar in first chart."
+  },
+  {
+    "level": "L3",
+    "question": "Does any firm revenue group have a neutral percentage that is higher than both its pessimistic and optimistic percentages?",
+    "answer": "Yes, the More than $20.00bn group has a neutral percentage (38%) that is higher than both its pessimistic (36%) and optimistic (26%) percentages.",
+    "evidence_hint": "Check if grey bar > orange bar AND grey bar > cyan bar in second chart."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of optimistic respondents in the $1.00bn–$5.00bn group to those in the More than $20.00bn group.",
+    "answer": "The ratio is 83 to 26 (or approximately 3.19 to 1).",
+    "evidence_hint": "Extract 83 and 26, format as ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of pessimistic respondents in Management/advisory consulting to those in the 'Other' firm type.",
+    "answer": "The ratio is 34 to 19 (or approximately 1.79 to 1).",
+    "evidence_hint": "Extract 34 and 19, format as ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Which firm type's optimistic percentage is closest to the overall average optimistic percentage of the four firm types (46%)?",
+    "answer": "Management/advisory consulting is exactly equal to the average at 46%.",
+    "evidence_hint": "Calculate average (46%), find closest cyan bar in first chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which firm revenue group's pessimistic percentage is closest to the overall average pessimistic percentage of the four revenue groups (23.5%)?",
+    "answer": "The Less than $1.00bn group (18%) is closest, being 5.5 percentage points away from the average.",
+    "evidence_hint": "Calculate average (23.5%), find closest orange bar in second chart."
+  },
+  {
+    "level": "L3",
+    "question": "If the 52% neutral share for Technology/IT consulting applied to the entire survey sample of 142, approximately how many respondents would that be?",
+    "answer": "It would be approximately 74 respondents (0.52 * 142 = 73.84).",
+    "evidence_hint": "Multiply 142 by 0.52."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the mathematical relationship between the optimistic share of the $1bn-$5bn firms and the $5bn-$20bn firms?",
+    "answer": "The optimistic share of the $1bn-$5bn firms (83%) is more than double the share of the $5bn-$20bn firms (35%).",
+    "evidence_hint": "Read text 'more than double the share' and verify 83 > (35 * 2)."
+  }
+]

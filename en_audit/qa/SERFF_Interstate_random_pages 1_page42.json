@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "LIFE UNIFORM STANDARDS AND FORMS TO WHICH THE STANDARDS APPLY",
+    "evidence_hint": "Top of the page, centered text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the first column in the table?",
+    "answer": "STANDARD",
+    "evidence_hint": "First column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the second column in the table?",
+    "answer": "FORM(S)",
+    "evidence_hint": "Second column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the third column in the table?",
+    "answer": "FORM(S) NUMBER",
+    "evidence_hint": "Third column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first standard listed in the table?",
+    "answer": "Life Insurance Policy Uniform Standards",
+    "evidence_hint": "First row, STANDARD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second standard listed in the table?",
+    "answer": "Uniform Standards for Filing Revisions to Life Insurance Rate Filings",
+    "evidence_hint": "Second row, STANDARD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Form(s) Number for the Life Insurance Policy Uniform Standards?",
+    "answer": "N/A",
+    "evidence_hint": "First row, FORM(S) NUMBER column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Form(s) Number for the Uniform Standards for Filing Revisions to Life Insurance Rate Filings?",
+    "answer": "N/A",
+    "evidence_hint": "Second row, FORM(S) NUMBER column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first form listed under the Life Insurance Policy Uniform Standards?",
+    "answer": "Compact A64000 Series Whole Life SOV",
+    "evidence_hint": "First row, FORM(S) column, first item."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second form listed under the Life Insurance Policy Uniform Standards?",
+    "answer": "Compact A68000 Series Whole Life SOV",
+    "evidence_hint": "First row, FORM(S) column, second item."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first form listed under the Uniform Standards for Filing Revisions to Life Insurance Rate Filings?",
+    "answer": "30YT (ICC0964500) Revised Actuarial Memo",
+    "evidence_hint": "Second row, FORM(S) column, first item."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second form listed under the Uniform Standards for Filing Revisions to Life Insurance Rate Filings?",
+    "answer": "10YT (ICC0964200) Revised Actuarial Memo",
+    "evidence_hint": "Second row, FORM(S) column, second item."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the Juvenile Term Life form?",
+    "answer": "(ICC18B61JTO)",
+    "evidence_hint": "Second row, FORM(S) column, look for Juvenile Term Life."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the Juvenile Whole Life form?",
+    "answer": "(ICC18B61JWO)",
+    "evidence_hint": "Second row, FORM(S) column, look for Juvenile Whole Life."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the first Child Rider form listed?",
+    "answer": "(ICC0964053)",
+    "evidence_hint": "Second row, FORM(S) column, look for the first Child Rider."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the first Whole Life form listed in the second standard?",
+    "answer": "(ICC0964100)",
+    "evidence_hint": "Second row, FORM(S) column, look for the first Whole Life."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the first 10YT form listed?",
+    "answer": "(ICC0964200)",
+    "evidence_hint": "Second row, FORM(S) column, look for the first 10YT."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the first 20YT form listed?",
+    "answer": "(ICC0964300)",
+    "evidence_hint": "Second row, FORM(S) column, look for the first 20YT."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact ICC code in parentheses for the first 30YT form listed?",
+    "answer": "(ICC0964500)",
+    "evidence_hint": "Second row, FORM(S) column, look for the first 30YT."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last form listed under the Life Insurance Policy Uniform Standards?",
+    "answer": "ICC18B61JWO SOV",
+    "evidence_hint": "First row, FORM(S) column, last item."
+  },
+  {
+    "level": "L2",
+    "question": "Which standard applies to the 'Compact A64000 Series Whole Life SOV'?",
+    "answer": "Life Insurance Policy Uniform Standards",
+    "evidence_hint": "Match the form in the FORM(S) column to its corresponding STANDARD."
+  },
+  {
+    "level": "L2",
+    "question": "Which standard applies to the '30YT (ICC0964500) Revised Actuarial Memo'?",
+    "answer": "Uniform Standards for Filing Revisions to Life Insurance Rate Filings",
+    "evidence_hint": "Match the form in the FORM(S) column to its corresponding STANDARD."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form(s) Number for the standard that covers the 'ICC18B60100 SOV'?",
+    "answer": "N/A",
+    "evidence_hint": "Find the form, identify its standard, and check the FORM(S) NUMBER column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Form(s) Number for the standard that covers the 'Child Rider (ICC0964053) Revised Actuarial Memo'?",
+    "answer": "N/A",
+    "evidence_hint": "Find the form, identify its standard, and check the FORM(S) NUMBER column."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the form under the first standard that contains the code 'ICC18B60C10'.",
+    "answer": "ICC18B60C10 SOV",
+    "evidence_hint": "Scan the first row's FORM(S) column for the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the form under the second standard that contains the code 'ICC1368C10'.",
+    "answer": "Whole Life (ICC1368C10) Revised Actuarial Memo",
+    "evidence_hint": "Scan the second row's FORM(S) column for the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the form containing '(ICC18B61JTO)'?",
+    "answer": "Juvenile Term Life (ICC18B61JTO) Revised Actuarial Memo",
+    "evidence_hint": "Locate the code in the FORM(S) column and provide the full line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the form containing '(ICC18B61JWO)' under the rate filings standard?",
+    "answer": "Juvenile Whole Life (ICC18B61JWO) Revised Actuarial Memo",
+    "evidence_hint": "Locate the code in the second row's FORM(S) column and provide the full line."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Spouse Rider form that has the code '(ICC1368050)'.",
+    "answer": "10YT Spouse Rider (ICC1368050) Revised Actuarial Memo",
+    "evidence_hint": "Find the Spouse Rider with the matching ICC code."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Spouse Rider form that has the code '(ICC0964051)'.",
+    "answer": "20YT Spouse Rider (ICC0964051) Revised Actuarial Memo",
+    "evidence_hint": "Find the Spouse Rider with the matching ICC code."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Spouse Rider form that has the code '(ICC0964052)'.",
+    "answer": "30YT Spouse Rider (ICC0964052) Revised Actuarial Memo",
+    "evidence_hint": "Find the Spouse Rider with the matching ICC code."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Spouse Rider form that has the code '(ICC1368051)'.",
+    "answer": "20YT Spouse Rider (ICC1368051) Revised Actuarial Memo",
+    "evidence_hint": "Find the Spouse Rider with the matching ICC code."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Spouse Rider form that has the code '(ICC0964050)'.",
+    "answer": "10YT Spouse Rider (ICC0964050) Revised Actuarial Memo",
+    "evidence_hint": "Find the Spouse Rider with the matching ICC code."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Spouse Rider form that has the code '(ICC1368052)'.",
+    "answer": "30YT Spouse Rider (ICC1368052) Revised Actuarial Memo",
+    "evidence_hint": "Find the Spouse Rider with the matching ICC code."
+  },
+  {
+    "level": "L2",
+    "question": "Which standard includes the 'Whole Life (ICC18B60100GB) Revised Actuarial Memo'?",
+    "answer": "Uniform Standards for Filing Revisions to Life Insurance Rate Filings",
+    "evidence_hint": "Match the specific form to its standard in the first column."
+  },
+  {
+    "level": "L2",
+    "question": "Which standard includes the 'ICC18B60100NA SOV'?",
+    "answer": "Life Insurance Policy Uniform Standards",
+    "evidence_hint": "Match the specific form to its standard in the first column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 10YT form with code '(ICC18B60200)'?",
+    "answer": "10YT (ICC18B60200) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 10YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 10YT form with code '(ICC18B60200A)'?",
+    "answer": "10YT (ICC18B60200A) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 10YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 20YT form with code '(ICC18B60300)'?",
+    "answer": "20YT (ICC18B60300) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 20YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 20YT form with code '(ICC18B60300A)'?",
+    "answer": "20YT (ICC18B60300A) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 20YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 30YT form with code '(ICC18B60400)'?",
+    "answer": "30YT (ICC18B60400) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 30YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 30YT form with code '(ICC18B60400A)'?",
+    "answer": "30YT (ICC18B60400A) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 30YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 10YT form with code '(ICC18Q60200C)'?",
+    "answer": "10YT (ICC18Q60200C) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 10YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 20YT form with code '(ICC18Q60300C)'?",
+    "answer": "20YT (ICC18Q60300C) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 20YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the 30YT form with code '(ICC18Q60400C)'?",
+    "answer": "30YT (ICC18Q60400C) Revised Actuarial Memo",
+    "evidence_hint": "Locate the 30YT form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the Spouse 10YT form?",
+    "answer": "Spouse 10YT (ICC18Q60050) Revised Actuarial Memo",
+    "evidence_hint": "Locate the form starting with 'Spouse 10YT'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the Spouse 20YT form?",
+    "answer": "Spouse 20YT (ICC18Q60051) Revised Actuarial Memo",
+    "evidence_hint": "Locate the form starting with 'Spouse 20YT'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact name of the Spouse 30YT form?",
+    "answer": "Spouse 30YT (ICC18Q60052) Revised Actuarial Memo",
+    "evidence_hint": "Locate the form starting with 'Spouse 30YT'."
+  },
+  {
+    "level": "L2",
+    "question": "Which Child Rider form has the code '(ICC1368400)'?",
+    "answer": "Child Rider (ICC1368400) Revised Actuarial Memo",
+    "evidence_hint": "Locate the Child Rider form with the specific code."
+  },
+  {
+    "level": "L2",
+    "question": "Which Child Rider form has the code '(ICC18B60053)'?",
+    "answer": "Child Rider (ICC18B60053) Revised Actuarial Memo",
+    "evidence_hint": "Locate the Child Rider form with the specific code."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are present in the table?",
+    "answer": "There are 3 columns.",
+    "evidence_hint": "Count the headers: STANDARD, FORM(S), FORM(S) NUMBER."
+  },
+  {
+    "level": "L3",
+    "question": "How many data rows (excluding headers) are in the table?",
+    "answer": "There are 2 data rows.",
+    "evidence_hint": "Count the distinct standards listed in the first column."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms are listed under the 'Life Insurance Policy Uniform Standards'?",
+    "answer": "There are 8 forms listed.",
+    "evidence_hint": "Count the individual lines in the FORM(S) column for the first row."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms are listed under the 'Uniform Standards for Filing Revisions to Life Insurance Rate Filings'?",
+    "answer": "There are 35 forms listed.",
+    "evidence_hint": "Count the individual lines in the FORM(S) column for the second row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of forms listed across both standards in the table?",
+    "answer": "There are 43 forms in total.",
+    "evidence_hint": "Add the 8 forms from the first standard and the 35 forms from the second standard."
+  },
+  {
+    "level": "L3",
+    "question": "What specific word do all forms under the first standard end with?",
+    "answer": "They all end with 'SOV'.",
+    "evidence_hint": "Observe the suffix of every item in the first row's FORM(S) cell."
+  },
+  {
+    "level": "L3",
+    "question": "What three-word phrase do all forms under the second standard end with?",
+    "answer": "They all end with 'Revised Actuarial Memo'.",
+    "evidence_hint": "Observe the suffix of every item in the second row's FORM(S) cell."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'Compact' series forms are listed in the first standard?",
+    "answer": "There are 2 'Compact' series forms.",
+    "evidence_hint": "Count the forms starting with 'Compact' in the first row."
+  },
+  {
+    "level": "L3",
+    "question": "What are the series numbers for the two 'Compact' Whole Life SOV forms?",
+    "answer": "The series numbers are A64000 and A68000.",
+    "evidence_hint": "Extract the numbers following 'Compact' and preceding 'Series'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with '10YT'?",
+    "answer": "There are 7 forms that begin exactly with '10YT'.",
+    "evidence_hint": "Count all lines in the second row starting with '10YT' (including Spouse Riders)."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with '20YT'?",
+    "answer": "There are 7 forms that begin exactly with '20YT'.",
+    "evidence_hint": "Count all lines in the second row starting with '20YT' (including Spouse Riders)."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with '30YT'?",
+    "answer": "There are 7 forms that begin exactly with '30YT'.",
+    "evidence_hint": "Count all lines in the second row starting with '30YT' (including Spouse Riders)."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with 'Spouse'?",
+    "answer": "There are 3 forms that begin exactly with 'Spouse'.",
+    "evidence_hint": "Count all lines in the second row starting with 'Spouse'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with 'Child Rider'?",
+    "answer": "There are 3 forms that begin exactly with 'Child Rider'.",
+    "evidence_hint": "Count all lines in the second row starting with 'Child Rider'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with 'Whole Life'?",
+    "answer": "There are 6 forms that begin exactly with 'Whole Life'.",
+    "evidence_hint": "Count all lines in the second row starting with 'Whole Life'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard begin exactly with 'Juvenile'?",
+    "answer": "There are 2 forms that begin exactly with 'Juvenile'.",
+    "evidence_hint": "Count all lines in the second row starting with 'Juvenile'."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the sum of forms starting with 10YT, 20YT, 30YT, Spouse, Child Rider, Whole Life, and Juvenile in the second standard.",
+    "answer": "The sum is 35 forms (7+7+7+3+3+6+2).",
+    "evidence_hint": "Add the counts of all the distinct starting phrases in the second standard."
+  },
+  {
+    "level": "L3",
+    "question": "Which ICC code appears in both the first standard (as an SOV) and the second standard (as a Juvenile Whole Life Revised Actuarial Memo)?",
+    "answer": "ICC18B61JWO",
+    "evidence_hint": "Cross-reference the ICC codes between the first and second rows."
+  },
+  {
+    "level": "L3",
+    "question": "List the two ICC codes that appear as both an SOV in the first standard and a Whole Life Revised Actuarial Memo in the second standard.",
+    "answer": "ICC18B60C10 and ICC18B60100",
+    "evidence_hint": "Find the ICC codes shared by the first row and the 'Whole Life' entries in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Form(s) Number between the two standards?",
+    "answer": "There is no difference; both are listed as 'N/A'.",
+    "evidence_hint": "Compare the values in the FORM(S) NUMBER column for both rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard contain the exact string 'Spouse Rider'?",
+    "answer": "There are 6 forms containing 'Spouse Rider'.",
+    "evidence_hint": "Count occurrences of 'Spouse Rider' in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard contain the exact string 'Spouse' (including Spouse Rider and Spouse [Term])?",
+    "answer": "There are 9 forms containing 'Spouse'.",
+    "evidence_hint": "Count all occurrences of the word 'Spouse' in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "Which ICC code is shared by a '30YT' form and a 'Child Rider' form in the second standard?",
+    "answer": "ICC1368400",
+    "evidence_hint": "Find the matching code between the 30YT and Child Rider entries."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only ICC code prefix (the part before the numbers) used in the parentheses for the forms in the second standard?",
+    "answer": "ICC",
+    "evidence_hint": "Observe the letters at the start of every code inside the parentheses."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the first standard have 'GBA' or 'GBNA' in their name?",
+    "answer": "There are 2 forms.",
+    "evidence_hint": "Count ICC18B60100GBA SOV and ICC18B60100GBNA SOV."
+  },
+  {
+    "level": "L3",
+    "question": "Sort the three 'Spouse [Term]' forms by their term length in ascending order.",
+    "answer": "Spouse 10YT (ICC18Q60050), Spouse 20YT (ICC18Q60051), Spouse 30YT (ICC18Q60052).",
+    "evidence_hint": "Find the forms starting with 'Spouse' and order them by 10, 20, and 30."
+  },
+  {
+    "level": "L3",
+    "question": "What are the last two digits of the ICC codes for the Spouse 10YT, Spouse 20YT, and Spouse 30YT forms, respectively?",
+    "answer": "50, 51, and 52.",
+    "evidence_hint": "Extract the last two digits before the closing parenthesis for these three forms."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the ICC codes for '10YT (ICC0964200)', '20YT (ICC0964300)', and '30YT (ICC0964500)'. Which term length breaks the sequential pattern of the hundreds digit?",
+    "answer": "The 30YT form breaks the pattern, as its code jumps to 500 instead of 400.",
+    "evidence_hint": "Analyze the numerical progression: 200, 300, 500."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard have an ICC code ending in 'A' (excluding those ending in other letters)?",
+    "answer": "There are 3 forms.",
+    "evidence_hint": "Count the codes ending in 'A' before the closing parenthesis."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard have an ICC code ending in 'C'?",
+    "answer": "There are 3 forms.",
+    "evidence_hint": "Count the codes ending in 'C' before the closing parenthesis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common prefix for the ICC codes of the forms ending in 'C'?",
+    "answer": "ICC18Q",
+    "evidence_hint": "Look at the start of the codes for the forms ending in 'C'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common prefix for the ICC codes of the forms ending in 'A'?",
+    "answer": "ICC18B",
+    "evidence_hint": "Look at the start of the codes for the forms ending in 'A'."
+  },
+  {
+    "level": "L3",
+    "question": "List the three forms in the first standard that have the shortest name (15 characters).",
+    "answer": "ICC18B60C10 SOV, ICC18B60100 SOV, and ICC18B61JWO SOV.",
+    "evidence_hint": "Count the characters of the forms in the first row to find the shortest ones."
+  },
+  {
+    "level": "L3",
+    "question": "Which form in the second standard has the longest name (by character count)?",
+    "answer": "Juvenile Whole Life (ICC18B61JWO) Revised Actuarial Memo",
+    "evidence_hint": "Compare the lengths of the longest strings in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard contain the number '18' in their ICC code?",
+    "answer": "There are 18 forms.",
+    "evidence_hint": "Count all codes containing '18' in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard contain the number '09' in their ICC code?",
+    "answer": "There are 8 forms.",
+    "evidence_hint": "Count all codes containing '09' in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard contain the number '13' in their ICC code?",
+    "answer": "There are 9 forms.",
+    "evidence_hint": "Count all codes containing '13' in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 'Compact' forms to non-Compact forms in the first standard?",
+    "answer": "The ratio is 2:6 (or 1:3).",
+    "evidence_hint": "Count the 2 Compact forms and the 6 ICC forms in the first row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the ICC code between the 'Juvenile Whole Life' and 'Juvenile Term Life' forms?",
+    "answer": "The Juvenile Whole Life form ends in 'JWO', while the Juvenile Term Life form ends in 'JTO'.",
+    "evidence_hint": "Compare the codes (ICC18B61JWO) and (ICC18B61JTO)."
+  },
+  {
+    "level": "L3",
+    "question": "In the first standard, how many forms have an ICC code containing 'GB'?",
+    "answer": "There are 2 forms.",
+    "evidence_hint": "Count ICC18B60100GBA SOV and ICC18B60100GBNA SOV."
+  },
+  {
+    "level": "L3",
+    "question": "In the second standard, how many forms have an ICC code containing 'GB'?",
+    "answer": "There is 1 form.",
+    "evidence_hint": "Count Whole Life (ICC18B60100GB) Revised Actuarial Memo."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact sequence of the three 'Child Rider' forms listed in the second standard?",
+    "answer": "Child Rider (ICC0964053), Child Rider (ICC1368400), Child Rider (ICC18B60053).",
+    "evidence_hint": "List the Child Rider forms in the order they appear top-to-bottom."
+  },
+  {
+    "level": "L3",
+    "question": "Are the forms in the first standard listed in alphabetical order?",
+    "answer": "Yes, 'Compact' comes before 'ICC', and the ICC codes are in alphanumeric order.",
+    "evidence_hint": "Check the alphabetical sorting of the 8 items in the first row."
+  },
+  {
+    "level": "L3",
+    "question": "Which form in the second standard appears immediately after 'Juvenile Term Life (ICC18B61JTO) Revised Actuarial Memo'?",
+    "answer": "Whole Life (ICC1368100) Revised Actuarial Memo",
+    "evidence_hint": "Find the Juvenile Term Life form and look at the next line."
+  },
+  {
+    "level": "L3",
+    "question": "Which form in the second standard appears immediately before 'Child Rider (ICC0964053) Revised Actuarial Memo'?",
+    "answer": "10YT Spouse Rider (ICC0964050) Revised Actuarial Memo",
+    "evidence_hint": "Find the first Child Rider form and look at the preceding line."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard have an ICC code that ends with a letter?",
+    "answer": "There are 9 forms.",
+    "evidence_hint": "Count all codes ending in C, A, O, or B before the closing parenthesis."
+  },
+  {
+    "level": "L3",
+    "question": "List the two forms in the second standard that have 'C10' at the end of their ICC code.",
+    "answer": "Whole Life (ICC1368C10) Revised Actuarial Memo and Whole Life (ICC18B60C10) Revised Actuarial Memo.",
+    "evidence_hint": "Scan the codes in the second row for the suffix 'C10'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard have an ICC code ending in '00'?",
+    "answer": "There are 13 forms.",
+    "evidence_hint": "Count all codes ending in '00' before the closing parenthesis."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms in the second standard have an ICC code ending in '50', '51', '52', or '53'?",
+    "answer": "There are 11 forms.",
+    "evidence_hint": "Count all codes ending in 50, 51, 52, or 53 before the closing parenthesis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only column in the table that contains the exact same value for every data row?",
+    "answer": "The FORM(S) NUMBER column.",
+    "evidence_hint": "Observe that both rows have 'N/A' in the third column."
+  }
+]

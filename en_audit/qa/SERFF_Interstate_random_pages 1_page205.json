@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "The title is WP Rider Premium Schedule.",
+    "evidence_hint": "Top center of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Policy Number?",
+    "answer": "The Policy Number is [00 000 000].",
+    "evidence_hint": "Below the title"
+  },
+  {
+    "level": "L1",
+    "question": "Who are the Named Insured(s)?",
+    "answer": "The Named Insured(s) are [John Doe] and [Jane Doe].",
+    "evidence_hint": "Below the Policy Number"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for Base Policy in Policy Year 2?",
+    "answer": "The premium is $76.70.",
+    "evidence_hint": "Row for Policy Year 2, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for LFD Rider in Policy Year 3?",
+    "answer": "The premium is $52.61.",
+    "evidence_hint": "Row for Policy Year 3, third column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for SLTR Rider in Policy Year 4?",
+    "answer": "The premium is $2.00.",
+    "evidence_hint": "Row for Policy Year 4, fourth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for DOT Rider in Policy Year 5?",
+    "answer": "The premium is $28.90.",
+    "evidence_hint": "Row for Policy Year 5, fifth column"
+  },
+  {
+    "level": "L1",
+    "question": "What happens to the SLTR Rider in Policy Year 11?",
+    "answer": "The table indicates [SLTR RIDER ENDS].",
+    "evidence_hint": "Row for Policy Year 11, fourth column"
+  },
+  {
+    "level": "L1",
+    "question": "What happens to the WP Rider for Base Policy in Policy Year 31?",
+    "answer": "The table indicates [WP RIDER ENDS].",
+    "evidence_hint": "Row for Policy Year 31, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for LFD Rider in Policy Year 30?",
+    "answer": "The premium is $1,007.76.",
+    "evidence_hint": "Row for Policy Year 30, third column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for DOT Rider in Policy Year 30?",
+    "answer": "The premium is $154.38.",
+    "evidence_hint": "Row for Policy Year 30, fifth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the constant DOT Target Face Amount assumed?",
+    "answer": "The assumed amount is [$100,000.00].",
+    "evidence_hint": "Last footnote at the bottom"
+  },
+  {
+    "level": "L1",
+    "question": "What document code is at the bottom left?",
+    "answer": "The code is ICC21221-100DP-CSWL.",
+    "evidence_hint": "Bottom left corner"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is indicated at the bottom right?",
+    "answer": "The page number is [3.5].",
+    "evidence_hint": "Bottom right corner"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for Base Policy in Policy Year 15?",
+    "answer": "The premium is $67.34.",
+    "evidence_hint": "Row for Policy Year 15, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for LFD Rider in Policy Year 20?",
+    "answer": "The premium is $394.21.",
+    "evidence_hint": "Row for Policy Year 20, third column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for DOT Rider in Policy Year 25?",
+    "answer": "The premium is $63.73.",
+    "evidence_hint": "Row for Policy Year 25, fifth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for SLTR Rider in Policy Year 10?",
+    "answer": "The premium is $0.30.",
+    "evidence_hint": "Row for Policy Year 10, fourth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for Base Policy in Policy Year 29?",
+    "answer": "The premium is $67.34.",
+    "evidence_hint": "Row for Policy Year 29, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the WP Rider Premium for LFD Rider in Policy Year 12?",
+    "answer": "The premium is $142.03.",
+    "evidence_hint": "Row for Policy Year 12, third column"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 6, what are the premiums for the Base Policy and the LFD Rider?",
+    "answer": "The premiums are $67.34 for the Base Policy and $69.65 for the LFD Rider.",
+    "evidence_hint": "Row for Policy Year 6, columns 2 and 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which policy years have a WP Rider Premium for SLTR Rider of $2.00?",
+    "answer": "Policy Years 4 and 5 have a premium of $2.00.",
+    "evidence_hint": "Rows for Policy Years 4 and 5, fourth column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the SLTR Rider ends?",
+    "answer": "The premium is $5.93 in Policy Year 11.",
+    "evidence_hint": "Row for Policy Year 11, columns 4 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for all four riders in Policy Year 2?",
+    "answer": "The premiums are $76.70, $52.61, $3.70, and $53.60.",
+    "evidence_hint": "Row for Policy Year 2, all premium columns"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 31, which riders have the status \"[WP RIDER ENDS]\"?",
+    "answer": "The Base Policy, LFD Rider, and DOT Rider all have this status.",
+    "evidence_hint": "Row for Policy Year 31, columns 2, 3, and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the last year the SLTR Rider has a premium?",
+    "answer": "The premium is $108.43 in Policy Year 10.",
+    "evidence_hint": "Row for Policy Year 10, columns 3 and 4"
+  },
+  {
+    "level": "L2",
+    "question": "How much is the WP Rider Premium for Base Policy when the DOT Rider premium is $16.80?",
+    "answer": "The premium is $67.34 in Policy Year 19.",
+    "evidence_hint": "Row for Policy Year 19, columns 2 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider when the LFD Rider premium is $310.97?",
+    "answer": "The premium is $13.34 in Policy Year 18.",
+    "evidence_hint": "Row for Policy Year 18, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 8, what are the premiums for the SLTR Rider and DOT Rider?",
+    "answer": "The premiums are $0.30 and $4.94.",
+    "evidence_hint": "Row for Policy Year 8, columns 4 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $110.90?",
+    "answer": "The premium is $861.54 in Policy Year 28.",
+    "evidence_hint": "Row for Policy Year 28, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $538.71?",
+    "answer": "The premium is $41.50 in Policy Year 23.",
+    "evidence_hint": "Row for Policy Year 23, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for the Base Policy and SLTR Rider in Policy Year 3?",
+    "answer": "The premiums are $76.70 and $3.70.",
+    "evidence_hint": "Row for Policy Year 3, columns 2 and 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 26, what are the premiums for the Base Policy and DOT Rider?",
+    "answer": "The premiums are $67.34 and $78.55.",
+    "evidence_hint": "Row for Policy Year 26, columns 2 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $93.86?",
+    "answer": "The premium is $802.75 in Policy Year 27.",
+    "evidence_hint": "Row for Policy Year 27, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $187.97?",
+    "answer": "The premium is $8.15 in Policy Year 14.",
+    "evidence_hint": "Row for Policy Year 14, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 16, what are the premiums for the LFD Rider and DOT Rider?",
+    "answer": "The premiums are $243.54 and $11.12.",
+    "evidence_hint": "Row for Policy Year 16, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $33.35?",
+    "answer": "The premium is $482.14 in Policy Year 22.",
+    "evidence_hint": "Row for Policy Year 22, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $666.41?",
+    "answer": "The premium is $63.73 in Policy Year 25.",
+    "evidence_hint": "Row for Policy Year 25, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 21, what are the premiums for the Base Policy and LFD Rider?",
+    "answer": "The premiums are $67.34 and $435.71.",
+    "evidence_hint": "Row for Policy Year 21, columns 2 and 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $130.66?",
+    "answer": "The premium is $927.49 in Policy Year 29.",
+    "evidence_hint": "Row for Policy Year 29, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $597.00?",
+    "answer": "The premium is $51.38 in Policy Year 24.",
+    "evidence_hint": "Row for Policy Year 24, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 13, what are the premiums for the Base Policy and DOT Rider?",
+    "answer": "The premiums are $67.34 and $6.92.",
+    "evidence_hint": "Row for Policy Year 13, columns 2 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $21.49?",
+    "answer": "The premium is $394.21 in Policy Year 20.",
+    "evidence_hint": "Row for Policy Year 20, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $271.45?",
+    "answer": "The premium is $13.34 in Policy Year 17.",
+    "evidence_hint": "Row for Policy Year 17, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 9, what are the premiums for the SLTR Rider and LFD Rider?",
+    "answer": "The premiums are $0.30 and $97.81.",
+    "evidence_hint": "Row for Policy Year 9, columns 3 and 4"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $26.68?",
+    "answer": "The premium is $435.71 in Policy Year 21.",
+    "evidence_hint": "Row for Policy Year 21, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $165.49?",
+    "answer": "The premium is $6.92 in Policy Year 13.",
+    "evidence_hint": "Row for Policy Year 13, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "In Policy Year 15, what are the premiums for the Base Policy and LFD Rider?",
+    "answer": "The premiums are $67.34 and $209.21.",
+    "evidence_hint": "Row for Policy Year 15, columns 2 and 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for LFD Rider in the year the DOT Rider premium is $5.68?",
+    "answer": "The premium is $108.43 in Policy Year 10.",
+    "evidence_hint": "Row for Policy Year 10, columns 3 and 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the WP Rider Premium for DOT Rider in the year the LFD Rider premium is $82.00?",
+    "answer": "The premium is $4.69 in Policy Year 7.",
+    "evidence_hint": "Row for Policy Year 7, columns 3 and 5"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the WP Rider Premium for Base Policy decrease from Policy Year 3 to Policy Year 4?",
+    "answer": "It decreases by $4.68.",
+    "evidence_hint": "Calculated as $76.70 - $72.02"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the WP Rider Premium for Base Policy decrease from Policy Year 5 to Policy Year 6?",
+    "answer": "It decreases by $4.68.",
+    "evidence_hint": "Calculated as $72.02 - $67.34"
+  },
+  {
+    "level": "L3",
+    "question": "Does the WP Rider Premium for Base Policy change between Policy Year 6 and Policy Year 30?",
+    "answer": "No, it remains constant at $67.34.",
+    "evidence_hint": "Observation of column 2 from Year 6 to 30"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the WP Rider Premium for SLTR Rider decrease from Policy Year 3 to Policy Year 4?",
+    "answer": "It decreases by $1.70.",
+    "evidence_hint": "Calculated as $3.70 - $2.00"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the WP Rider Premium for SLTR Rider decrease from Policy Year 5 to Policy Year 6?",
+    "answer": "It decreases by $1.70.",
+    "evidence_hint": "Calculated as $2.00 - $0.30"
+  },
+  {
+    "level": "L3",
+    "question": "Does the WP Rider Premium for SLTR Rider change between Policy Year 6 and Policy Year 10?",
+    "answer": "No, it remains constant at $0.30.",
+    "evidence_hint": "Observation of column 4 from Year 6 to 10"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the WP Rider Premium for DOT Rider decrease from Policy Year 3 to Policy Year 4?",
+    "answer": "It decreases by $24.70.",
+    "evidence_hint": "Calculated as $53.60 - $28.90"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the WP Rider Premium for DOT Rider decrease from Policy Year 5 to Policy Year 6?",
+    "answer": "It decreases by $24.45.",
+    "evidence_hint": "Calculated as $28.90 - $4.45"
+  },
+  {
+    "level": "L3",
+    "question": "Does the WP Rider Premium for LFD Rider ever decrease from one year to the next?",
+    "answer": "No, it either stays the same or increases.",
+    "evidence_hint": "Observation of column 3 values"
+  },
+  {
+    "level": "L3",
+    "question": "In which policy years is the WP Rider Premium for LFD Rider constant?",
+    "answer": "It is constant in Policy Years 2, 3, 4, and 5 at $52.61.",
+    "evidence_hint": "Observation of column 3 for Years 2-5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total WP Rider Premium for SLTR Rider paid from Policy Year 2 to Policy Year 10?",
+    "answer": "The total is $12.90.",
+    "evidence_hint": "Calculated as $3.70*2 + $2.00*2 + $0.30*5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the WP Rider Premium for LFD Rider between Policy Year 30 and Policy Year 2?",
+    "answer": "The difference is $955.15.",
+    "evidence_hint": "Calculated as $1,007.76 - $52.61"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the WP Rider Premium for DOT Rider between Policy Year 30 and Policy Year 6?",
+    "answer": "The difference is $149.93.",
+    "evidence_hint": "Calculated as $154.38 - $4.45"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 6, which rider has the lowest premium?",
+    "answer": "The SLTR Rider has the lowest premium at $0.30.",
+    "evidence_hint": "Comparison of $67.34, $69.65, $0.30, and $4.45 in Year 6"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 30, which rider has the highest premium?",
+    "answer": "The LFD Rider has the highest premium at $1,007.76.",
+    "evidence_hint": "Comparison of $67.34, $1,007.76, and $154.38 in Year 30"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a WP Rider Premium for Base Policy of $76.70?",
+    "answer": "Two years: Policy Years 2 and 3.",
+    "evidence_hint": "Counting occurrences in column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a WP Rider Premium for Base Policy of $72.02?",
+    "answer": "Two years: Policy Years 4 and 5.",
+    "evidence_hint": "Counting occurrences in column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a WP Rider Premium for SLTR Rider of $3.70?",
+    "answer": "Two years: Policy Years 2 and 3.",
+    "evidence_hint": "Counting occurrences in column 4"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a WP Rider Premium for DOT Rider of $53.60?",
+    "answer": "Two years: Policy Years 2 and 3.",
+    "evidence_hint": "Counting occurrences in column 5"
+  },
+  {
+    "level": "L3",
+    "question": "How many policy years have a WP Rider Premium for DOT Rider of $28.90?",
+    "answer": "Two years: Policy Years 4 and 5.",
+    "evidence_hint": "Counting occurrences in column 5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for all four riders in Policy Year 4?",
+    "answer": "The total is $155.53.",
+    "evidence_hint": "Calculated as $72.02 + $52.61 + $2.00 + $28.90"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for all four riders in Policy Year 6?",
+    "answer": "The total is $141.74.",
+    "evidence_hint": "Calculated as $67.34 + $69.65 + $0.30 + $4.45"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for all four riders in Policy Year 10?",
+    "answer": "The total is $181.75.",
+    "evidence_hint": "Calculated as $67.34 + $108.43 + $0.30 + $5.68"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for the three active riders in Policy Year 11?",
+    "answer": "The total is $194.05.",
+    "evidence_hint": "Calculated as $67.34 + $120.78 + $5.93"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for the three active riders in Policy Year 30?",
+    "answer": "The total is $1,229.48.",
+    "evidence_hint": "Calculated as $67.34 + $1,007.76 + $154.38"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 15, is the WP Rider Premium for LFD Rider more than three times the WP Rider Premium for Base Policy?",
+    "answer": "Yes, $209.21 is more than 3 times $67.34, which is $202.02.",
+    "evidence_hint": "Calculation: 3 * $67.34 = $202.02; $209.21 > $202.02"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 20, is the WP Rider Premium for LFD Rider more than five times the WP Rider Premium for Base Policy?",
+    "answer": "Yes, $394.21 is more than 5 times $67.34, which is $336.70.",
+    "evidence_hint": "Calculation: 5 * $67.34 = $336.70; $394.21 > $336.70"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 25, is the WP Rider Premium for LFD Rider more than nine times the WP Rider Premium for Base Policy?",
+    "answer": "Yes, $666.41 is more than 9 times $67.34, which is $606.06.",
+    "evidence_hint": "Calculation: 9 * $67.34 = $606.06; $666.41 > $606.06"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 30, is the WP Rider Premium for LFD Rider more than fourteen times the WP Rider Premium for Base Policy?",
+    "answer": "Yes, $1,007.76 is more than 14 times $67.34, which is $942.76.",
+    "evidence_hint": "Calculation: 14 * $67.34 = $942.76; $1,007.76 > $942.76"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 10, is the WP Rider Premium for DOT Rider more than eighteen times the WP Rider Premium for SLTR Rider?",
+    "answer": "Yes, $5.68 is more than 18 times $0.30, which is $5.40.",
+    "evidence_hint": "Calculation: 18 * $0.30 = $5.40; $5.68 > $5.40"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 6, is the WP Rider Premium for DOT Rider more than fourteen times the WP Rider Premium for SLTR Rider?",
+    "answer": "Yes, $4.45 is more than 14 times $0.30, which is $4.20.",
+    "evidence_hint": "Calculation: 14 * $0.30 = $4.20; $4.45 > $4.20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average WP Rider Premium for Base Policy over Policy Years 2 through 5?",
+    "answer": "The average is $74.36.",
+    "evidence_hint": "Calculated as ($76.70*2 + $72.02*2) / 4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average WP Rider Premium for SLTR Rider over Policy Years 2 through 5?",
+    "answer": "The average is $2.85.",
+    "evidence_hint": "Calculated as ($3.70*2 + $2.00*2) / 4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average WP Rider Premium for DOT Rider over Policy Years 2 through 5?",
+    "answer": "The average is $41.25.",
+    "evidence_hint": "Calculated as ($53.60*2 + $28.90*2) / 4"
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the WP Rider Premium for LFD Rider increase from Policy Year 29 to Policy Year 30?",
+    "answer": "It increases by $80.27.",
+    "evidence_hint": "Calculated as $1,007.76 - $927.49"
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the WP Rider Premium for DOT Rider increase from Policy Year 29 to Policy Year 30?",
+    "answer": "It increases by $23.72.",
+    "evidence_hint": "Calculated as $154.38 - $130.66"
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the WP Rider Premium for LFD Rider increase from Policy Year 10 to Policy Year 11?",
+    "answer": "It increases by $12.35.",
+    "evidence_hint": "Calculated as $120.78 - $108.43"
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the WP Rider Premium for DOT Rider increase from Policy Year 10 to Policy Year 11?",
+    "answer": "It increases by $0.25.",
+    "evidence_hint": "Calculated as $5.93 - $5.68"
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the WP Rider Premium for LFD Rider increase from Policy Year 20 to Policy Year 21?",
+    "answer": "It increases by $41.50.",
+    "evidence_hint": "Calculated as $435.71 - $394.21"
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the WP Rider Premium for DOT Rider increase from Policy Year 20 to Policy Year 21?",
+    "answer": "It increases by $5.19.",
+    "evidence_hint": "Calculated as $26.68 - $21.49"
+  },
+  {
+    "level": "L3",
+    "question": "Which policy year has the same WP Rider Premium for DOT Rider as Policy Year 17?",
+    "answer": "Policy Year 18, both are $13.34.",
+    "evidence_hint": "Comparison of column 5 values"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any policy years where the WP Rider Premium for LFD Rider is identical to the previous year?",
+    "answer": "Yes, Policy Years 3, 4, and 5 all have $52.61.",
+    "evidence_hint": "Comparison of sequential values in column 3"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any policy years where the WP Rider Premium for Base Policy is identical to the previous year?",
+    "answer": "Yes, Policy Year 3, Policy Year 5, and Policy Years 7 through 30.",
+    "evidence_hint": "Comparison of sequential values in column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the WP Rider Premium for Base Policy than the WP Rider Premium for SLTR Rider in Policy Year 10?",
+    "answer": "It is approximately 224.47 times larger.",
+    "evidence_hint": "Calculated as $67.34 / $0.30"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the WP Rider Premium for LFD Rider than the WP Rider Premium for DOT Rider in Policy Year 6?",
+    "answer": "It is approximately 15.65 times larger.",
+    "evidence_hint": "Calculated as $69.65 / $4.45"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total WP Rider Premium for LFD Rider paid from Policy Year 2 to Policy Year 6?",
+    "answer": "The total is $280.09.",
+    "evidence_hint": "Calculated as $52.61*4 + $69.65"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total WP Rider Premium for DOT Rider paid from Policy Year 2 to Policy Year 6?",
+    "answer": "The total is $169.45.",
+    "evidence_hint": "Calculated as $53.60*2 + $28.90*2 + $4.45"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 25, what is the difference between the WP Rider Premium for LFD Rider and the WP Rider Premium for Base Policy?",
+    "answer": "The difference is $599.07.",
+    "evidence_hint": "Calculated as $666.41 - $67.34"
+  },
+  {
+    "level": "L3",
+    "question": "In Policy Year 30, what is the difference between the WP Rider Premium for LFD Rider and the WP Rider Premium for DOT Rider?",
+    "answer": "The difference is $853.38.",
+    "evidence_hint": "Calculated as $1,007.76 - $154.38"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total WP Rider Premium for Base Policy paid from Policy Year 2 to Policy Year 6?",
+    "answer": "The total is $364.78.",
+    "evidence_hint": "Calculated as $76.70*2 + $72.02*2 + $67.34"
+  }
+]

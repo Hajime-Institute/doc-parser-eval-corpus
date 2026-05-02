@@ -1,0 +1,4 @@
+![](images/6f4b563ee3d337f6c9ee4fc5e0d17da44f1a00f5870cab1cd7abc67507222bc7.jpg)  
+Figure 8.3. The reversal of educational divides in Western democracies
+
+Interpretation. In these countries, higher−educated voters used to be significantly more likely to vote for conservative parties and have gradually become less likely to vote for these parties. Estimates control for income, age, gender, religion, church attendance, rural / urban, region, race / ethnicity, employment status, and marital status (in country−years for which these variables are available). Sources and series: Gethin et al. (2021) and World Political Cleavages and Inequality Database (wpid.world).

@@ -1,0 +1,596 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the journal printed at the top of the page?",
+    "answer": "Materials Science and Engineering B",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the volume number of the journal?",
+    "answer": "169",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication year of the article?",
+    "answer": "2010",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What are the page numbers listed in the header?",
+    "answer": "49-54",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact y-axis label of Fig. 1?",
+    "answer": "Surface Pressure (SP), mN/m",
+    "evidence_hint": "Y-axis label of the line chart in Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact x-axis label of Fig. 1?",
+    "answer": "Area per Molecule (MA), nm²",
+    "evidence_hint": "X-axis label of the line chart in Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the molecular weight (Mw) of P2VP?",
+    "answer": "200 kDa",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the molecular weight (Mw) of PS?",
+    "answer": "280 kDa",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What company supplied the P2VP?",
+    "answer": "Polysciences, Inc.",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What company supplied the PS?",
+    "answer": "Scientific Polymer Products, Inc.",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the constant total polymer concentration used in the experiment?",
+    "answer": "0.5 g/L",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What solvent were the polymers dissolved in?",
+    "answer": "chloroform",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the compression rate of the floating film in mm/s?",
+    "answer": "0.5 mm/s",
+    "evidence_hint": "Section 2. Experimental, second paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the compression rate of the floating film in cm²/s?",
+    "answer": "0.75 cm²/s",
+    "evidence_hint": "Section 2. Experimental, second paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What model of computer-controlled trough was used?",
+    "answer": "LT-102",
+    "evidence_hint": "Section 2. Experimental, second paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the color scale of Fig. 2(a)?",
+    "answer": "40 nm",
+    "evidence_hint": "Color scale bar to the right of Fig. 2(a)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the color scale of Fig. 2(b)?",
+    "answer": "60 nm",
+    "evidence_hint": "Color scale bar to the right of Fig. 2(b)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the color scale of Fig. 2(c)?",
+    "answer": "80 nm",
+    "evidence_hint": "Color scale bar to the right of Fig. 2(c)."
+  },
+  {
+    "level": "L1",
+    "question": "What gas flux was used to dry the Si substrates?",
+    "answer": "N2 flux",
+    "evidence_hint": "Last paragraph of the right column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the applied pressure range for the LB films transferred on cleaned silicon?",
+    "answer": "11-14 mN/m",
+    "evidence_hint": "Section 2. Experimental, third paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Fig. 1 legend, what color represents the P2VP/PS=1/15 ratio?",
+    "answer": "Black",
+    "evidence_hint": "Fig. 1 legend matches P2VP/PS=1/15 to the black line."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Fig. 1 legend, what color represents the P2VP/PS=1/1 ratio?",
+    "answer": "Red",
+    "evidence_hint": "Fig. 1 legend matches P2VP/PS=1/1 to the red line."
+  },
+  {
+    "level": "L2",
+    "question": "What surface pressure deposition is indicated by the arrows for the 1/15 film in Fig. 1?",
+    "answer": "15 mN/m",
+    "evidence_hint": "Fig. 1 caption states '15 mN/m for 1/15 film'."
+  },
+  {
+    "level": "L2",
+    "question": "What surface pressure deposition is indicated by the arrows for the 1/1, 1/5, and 1/10 films in Fig. 1?",
+    "answer": "12 mN/m",
+    "evidence_hint": "Fig. 1 caption states '12 mN/m for 1/1, 1/5, 1/10 films'."
+  },
+  {
+    "level": "L2",
+    "question": "Which AFM image corresponds to the P2VP/PS=1/10 ratio?",
+    "answer": "Fig. 2(b)",
+    "evidence_hint": "Fig. 2 caption and inset label '1/10' on image (b)."
+  },
+  {
+    "level": "L2",
+    "question": "Which AFM image corresponds to the P2VP/PS=1/5 ratio?",
+    "answer": "Fig. 2(a)",
+    "evidence_hint": "Fig. 2 caption and inset label '1/5' on image (a)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum x-axis value on the scale bar for the AFM image of the 1/15 ratio?",
+    "answer": "10 µm",
+    "evidence_hint": "Fig. 2(c) is the 1/15 ratio, and its scale bar ends at 10 µm."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum x-axis value on the scale bar for the AFM image of the 1/10 ratio?",
+    "answer": "20 µm",
+    "evidence_hint": "Fig. 2(b) is the 1/10 ratio, and its scale bar ends at 20 µm."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the polymer abbreviated as P2VP?",
+    "answer": "poly(2-vinylpyridine)",
+    "evidence_hint": "First paragraph of the left column defines P2VP."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the polymer abbreviated as PS?",
+    "answer": "poly(styrene)",
+    "evidence_hint": "First paragraph of the left column defines PS."
+  },
+  {
+    "level": "L2",
+    "question": "What substrates were the LB films transferred onto using the HP-LB method?",
+    "answer": "Cleaned silicon (1 0 0) or freshly cleaved mica substrates.",
+    "evidence_hint": "Section 2. Experimental, third paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What two methods were used to clean the Si substrates before rinsing?",
+    "answer": "H2SO4/H2O2 mixture or UV-O3 treatment.",
+    "evidence_hint": "Last paragraph of the right column."
+  },
+  {
+    "level": "L2",
+    "question": "What type of water was used to rinse the Si substrates?",
+    "answer": "Ultra pure (MQ®) water.",
+    "evidence_hint": "Last paragraph of the right column."
+  },
+  {
+    "level": "L2",
+    "question": "What does HP-LB stand for in the context of film deposition?",
+    "answer": "Horizontal precipitation Langmuir-Blodgett method.",
+    "evidence_hint": "First paragraph of the left column defines HP-LB."
+  },
+  {
+    "level": "L2",
+    "question": "What manufacturer provided the LT-102 trough?",
+    "answer": "MicrotestMachines, Belarus",
+    "evidence_hint": "Section 2. Experimental, second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What technique is used for chemical mapping in the paper?",
+    "answer": "ToF-SIMS",
+    "evidence_hint": "Third paragraph of the left column mentions 'ToF-SIMS chemical mapping'."
+  },
+  {
+    "level": "L2",
+    "question": "What technique is used to observe the different polymer phases?",
+    "answer": "Scanning probe microscopies (SPM)",
+    "evidence_hint": "Third paragraph of the left column mentions 'scanning probe microscopies (SPM) techniques'."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, which ratio's isotherm extends furthest to the right on the Area per Molecule axis?",
+    "answer": "P2VP/PS=1/1",
+    "evidence_hint": "Visual inspection of Fig. 1 shows the red line (1/1) extending past 60 nm²."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, which ratio's isotherm is closest to the y-axis?",
+    "answer": "P2VP/PS=1/15",
+    "evidence_hint": "Visual inspection of Fig. 1 shows the black line (1/15) is furthest to the left."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the isotherm line for the ratio shown in Fig. 2(a)?",
+    "answer": "Blue",
+    "evidence_hint": "Fig. 2(a) is 1/5. Fig. 1 legend shows 1/5 is the blue line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the isotherm line for the ratio shown in Fig. 2(b)?",
+    "answer": "Green",
+    "evidence_hint": "Fig. 2(b) is 1/10. Fig. 1 legend shows 1/10 is the green line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the isotherm line for the ratio shown in Fig. 2(c)?",
+    "answer": "Black",
+    "evidence_hint": "Fig. 2(c) is 1/15. Fig. 1 legend shows 1/15 is the black line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum height in nm for the AFM image labeled (a)?",
+    "answer": "40 nm",
+    "evidence_hint": "Color scale next to Fig. 2(a)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum height in nm for the AFM image labeled (c)?",
+    "answer": "80 nm",
+    "evidence_hint": "Color scale next to Fig. 2(c)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of the film shown in the AFM image with a 20 µm scale bar?",
+    "answer": "1/10",
+    "evidence_hint": "Fig. 2(b) has a 20 µm scale bar and is labeled 1/10."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of the film shown in the AFM image with a 40 nm maximum height scale?",
+    "answer": "1/5",
+    "evidence_hint": "Fig. 2(a) has a 40 nm color scale and is labeled 1/5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of the film shown in the AFM image with an 80 nm maximum height scale?",
+    "answer": "1/15",
+    "evidence_hint": "Fig. 2(c) has an 80 nm color scale and is labeled 1/15."
+  },
+  {
+    "level": "L2",
+    "question": "How is the transfer ratio defined for vertical deposition?",
+    "answer": "The decrease of the area occupied by the monolayer on the water surface divided by the coated area of the solid substrate.",
+    "evidence_hint": "First paragraph of the right column."
+  },
+  {
+    "level": "L2",
+    "question": "Why is it not significant to define the transfer ratio for the HP method?",
+    "answer": "Because the film is held at constant pressure during the deposition.",
+    "evidence_hint": "First paragraph of the right column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the four different relative weight ratios of P2VP/PS used?",
+    "answer": "1/1, 1/5, 1/10, 1/15",
+    "evidence_hint": "Section 2. Experimental, first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the AFM images (a, b, c) in ascending order of their maximum height scale.",
+    "answer": "a (40 nm), b (60 nm), c (80 nm)",
+    "evidence_hint": "Compare the top values of the color scales for Fig. 2(a), 2(b), and 2(c)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the AFM images (a, b, c) in ascending order of their maximum scale bar length.",
+    "answer": "a and c (10 µm), then b (20 µm)",
+    "evidence_hint": "Compare the x-axis scale bars: (a) is 10 µm, (c) is 10 µm, (b) is 20 µm."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in molecular weight (Mw) between PS and P2VP?",
+    "answer": "80 kDa",
+    "evidence_hint": "PS is 280 kDa and P2VP is 200 kDa. 280 - 200 = 80."
+  },
+  {
+    "level": "L3",
+    "question": "Which polymer has a higher molecular weight, P2VP or PS?",
+    "answer": "PS",
+    "evidence_hint": "PS is 280 kDa, P2VP is 200 kDa."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 1, at a surface pressure of 10 mN/m, which ratio has the lowest Area per Molecule?",
+    "answer": "P2VP/PS=1/15",
+    "evidence_hint": "At y=10 on Fig. 1, the black line (1/15) is furthest to the left (lowest x-value)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 1, at a surface pressure of 5 mN/m, which ratio has the highest Area per Molecule?",
+    "answer": "P2VP/PS=1/1",
+    "evidence_hint": "At y=5 on Fig. 1, the red line (1/1) is furthest to the right (highest x-value)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the maximum height scale of Fig. 2(c) to Fig. 2(a).",
+    "answer": "2",
+    "evidence_hint": "Fig. 2(c) max is 80 nm, Fig. 2(a) max is 40 nm. 80 / 40 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the maximum height scale of Fig. 2(b) to Fig. 2(a).",
+    "answer": "1.5",
+    "evidence_hint": "Fig. 2(b) max is 60 nm, Fig. 2(a) max is 40 nm. 60 / 40 = 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the maximum height scale between the 1/15 ratio image and the 1/10 ratio image?",
+    "answer": "20 nm",
+    "evidence_hint": "1/15 (Fig 2c) is 80 nm. 1/10 (Fig 2b) is 60 nm. 80 - 60 = 20 nm."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the maximum height scale between the 1/10 ratio image and the 1/5 ratio image?",
+    "answer": "20 nm",
+    "evidence_hint": "1/10 (Fig 2b) is 60 nm. 1/5 (Fig 2a) is 40 nm. 60 - 40 = 20 nm."
+  },
+  {
+    "level": "L3",
+    "question": "Which AFM image shows a scale bar that is twice as long as the others?",
+    "answer": "Fig. 2(b)",
+    "evidence_hint": "Fig. 2(b) has a 20 µm scale bar, while (a) and (c) have 10 µm scale bars."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 1, how many arrows are pointing to the isotherms?",
+    "answer": "Four",
+    "evidence_hint": "Visual count of the arrows pointing to the four lines in Fig. 1."
+  },
+  {
+    "level": "L3",
+    "question": "Do all the isotherms in Fig. 1 start at an Area per Molecule greater than 20 nm²?",
+    "answer": "Yes, they all intersect the x-axis at values greater than 20 nm².",
+    "evidence_hint": "Visual inspection of the x-axis intercepts in Fig. 1."
+  },
+  {
+    "level": "L3",
+    "question": "Does any isotherm in Fig. 1 exceed a surface pressure of 20 mN/m?",
+    "answer": "No.",
+    "evidence_hint": "Visual inspection of Fig. 1 shows all lines terminate below the 20 mN/m mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Which isotherm in Fig. 1 has the steepest initial slope from the x-axis?",
+    "answer": "P2VP/PS=1/15",
+    "evidence_hint": "The black line (1/15) rises most vertically compared to the others."
+  },
+  {
+    "level": "L3",
+    "question": "Which isotherm in Fig. 1 has the most gradual initial slope from the x-axis?",
+    "answer": "P2VP/PS=1/1",
+    "evidence_hint": "The red line (1/1) has the widest curve and lowest slope."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the surface pressure deposition for the 1/15 film and the 1/5 film.",
+    "answer": "The 1/15 film is deposited at 15 mN/m, which is 3 mN/m higher than the 1/5 film deposited at 12 mN/m.",
+    "evidence_hint": "Fig. 1 caption states 15 mN/m for 1/15 and 12 mN/m for 1/5."
+  },
+  {
+    "level": "L3",
+    "question": "Is the surface pressure deposition the same for the 1/1 and 1/10 films?",
+    "answer": "Yes, both are 12 mN/m.",
+    "evidence_hint": "Fig. 1 caption groups 1/1, 1/5, and 1/10 together at 12 mN/m."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total molecular weight of one molecule of P2VP and one molecule of PS combined?",
+    "answer": "480 kDa",
+    "evidence_hint": "P2VP is 200 kDa, PS is 280 kDa. 200 + 280 = 480."
+  },
+  {
+    "level": "L3",
+    "question": "If the compression rate is 0.5 mm/s, how far does the barrier move in 10 seconds?",
+    "answer": "5 mm",
+    "evidence_hint": "0.5 mm/s * 10 s = 5 mm."
+  },
+  {
+    "level": "L3",
+    "question": "If the compression rate is 0.75 cm²/s, what area is compressed in 4 seconds?",
+    "answer": "3 cm²",
+    "evidence_hint": "0.75 cm²/s * 4 s = 3 cm²."
+  },
+  {
+    "level": "L3",
+    "question": "Which AFM image corresponds to the isotherm with the red line in Fig. 1?",
+    "answer": "None, the red line is for the 1/1 ratio, which is not shown in Fig. 2.",
+    "evidence_hint": "Cross-reference Fig. 1 legend (red=1/1) with Fig. 2 labels (1/5, 1/10, 1/15)."
+  },
+  {
+    "level": "L3",
+    "question": "Which AFM image corresponds to the isotherm with the black line in Fig. 1?",
+    "answer": "Fig. 2(c)",
+    "evidence_hint": "Cross-reference Fig. 1 legend (black=1/15) with Fig. 2(c) label (1/15)."
+  },
+  {
+    "level": "L3",
+    "question": "Which AFM image corresponds to the isotherm with the green line in Fig. 1?",
+    "answer": "Fig. 2(b)",
+    "evidence_hint": "Cross-reference Fig. 1 legend (green=1/10) with Fig. 2(b) label (1/10)."
+  },
+  {
+    "level": "L3",
+    "question": "Which AFM image corresponds to the isotherm with the blue line in Fig. 1?",
+    "answer": "Fig. 2(a)",
+    "evidence_hint": "Cross-reference Fig. 1 legend (blue=1/5) with Fig. 2(a) label (1/5)."
+  },
+  {
+    "level": "L3",
+    "question": "Are the scale bars in Fig. 2(a) and Fig. 2(c) identical in length and units?",
+    "answer": "Yes, both range from 0 to 10 µm.",
+    "evidence_hint": "Visual comparison of the x-axis scale bars for Fig. 2(a) and 2(c)."
+  },
+  {
+    "level": "L3",
+    "question": "How many different polymer ratios are plotted in Fig. 1?",
+    "answer": "Four",
+    "evidence_hint": "Count the lines/legend entries in Fig. 1 (1/1, 1/5, 1/10, 1/15)."
+  },
+  {
+    "level": "L3",
+    "question": "How many different polymer ratios are shown as AFM images in Fig. 2?",
+    "answer": "Three",
+    "evidence_hint": "Count the images in Fig. 2 (a, b, c)."
+  },
+  {
+    "level": "L3",
+    "question": "Which polymer ratio plotted in Fig. 1 is missing from the AFM images in Fig. 2?",
+    "answer": "1/1",
+    "evidence_hint": "Fig. 1 has 1/1, 1/5, 1/10, 1/15. Fig. 2 only has 1/5, 1/10, 1/15."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the applied pressure range for LB films (11-14 mN/m) and the surface pressure deposition of the 1/15 film (15 mN/m)?",
+    "answer": "The 1/15 film deposition pressure of 15 mN/m is 1 mN/m higher than the upper limit of the general applied pressure range.",
+    "evidence_hint": "Compare '11-14 mN/m' from text to '15 mN/m' from Fig. 1 caption."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the transfer ratio measurable for the HP-LB method?",
+    "answer": "No, the text states 'for HP-LB method we cannot define a transfer ratio'.",
+    "evidence_hint": "Section 2. Experimental, fourth paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What condition makes defining the transfer ratio insignificant in the HP method?",
+    "answer": "The film is held at constant pressure during the deposition.",
+    "evidence_hint": "First paragraph of the right column."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, which image shows the most distinct, isolated circular or dot-like structures?",
+    "answer": "Fig. 2(a)",
+    "evidence_hint": "Visual analysis of the morphology in Fig. 2(a) compared to the networks in (b) and (c)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, which image shows an interconnected, worm-like or network structure?",
+    "answer": "Fig. 2(c)",
+    "evidence_hint": "Visual analysis of the morphology in Fig. 2(c)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, which image shows a mix of elongated strands and some isolated dots?",
+    "answer": "Fig. 2(b)",
+    "evidence_hint": "Visual analysis of the morphology in Fig. 2(b)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum x-axis value of Fig. 1 (70) to the maximum y-axis value (20)?",
+    "answer": "3.5",
+    "evidence_hint": "70 / 20 = 3.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are labeled with numbers on the y-axis of Fig. 1?",
+    "answer": "Five (0, 5, 10, 15, 20)",
+    "evidence_hint": "Count the numbered labels on the y-axis of Fig. 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are labeled with numbers on the x-axis of Fig. 1?",
+    "answer": "Six (20, 30, 40, 50, 60, 70)",
+    "evidence_hint": "Count the numbered labels on the x-axis of Fig. 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the y-axis of Fig. 1?",
+    "answer": "5 mN/m",
+    "evidence_hint": "The labels are 0, 5, 10, 15, 20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the x-axis of Fig. 1?",
+    "answer": "10 nm²",
+    "evidence_hint": "The labels are 20, 30, 40, 50, 60, 70."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the scale bar of Fig. 2(a)?",
+    "answer": "2 µm",
+    "evidence_hint": "The labels are 0, 2, 4, 6, 8, 10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the scale bar of Fig. 2(b)?",
+    "answer": "4 µm",
+    "evidence_hint": "The labels are 0, 4, 8, 12, 16, 20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the scale bar of Fig. 2(c)?",
+    "answer": "2 µm",
+    "evidence_hint": "The labels are 0, 2, 4, 6, 8, 10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the color scale of Fig. 2(a)?",
+    "answer": "20 nm",
+    "evidence_hint": "The labels are 0, 20, 40."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the color scale of Fig. 2(b)?",
+    "answer": "20 nm",
+    "evidence_hint": "The labels are 0, 20, 40, 60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between numbered tick marks on the color scale of Fig. 2(c)?",
+    "answer": "20 nm",
+    "evidence_hint": "The labels are 0, 20, 40, 60, 80."
+  },
+  {
+    "level": "L3",
+    "question": "Which figure contains a legend with colored lines?",
+    "answer": "Fig. 1",
+    "evidence_hint": "Visual inspection of the document shows Fig. 1 has a line legend."
+  },
+  {
+    "level": "L3",
+    "question": "Which figure contains inset labels with fractions?",
+    "answer": "Fig. 2",
+    "evidence_hint": "Visual inspection shows Fig. 2 has white boxes with '1/5', '1/10', '1/15'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between the morphological features and the chemical structure?",
+    "answer": "The morphological features substantially coincide with a specific chemical structure.",
+    "evidence_hint": "Third paragraph of the left column."
+  }
+]

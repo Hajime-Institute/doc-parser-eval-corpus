@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date printed at the top left of the Consolidated Schedule of Investments?",
+    "answer": "July 31, 2025",
+    "evidence_hint": "Top left corner under the title."
+  },
+  {
+    "level": "L1",
+    "question": "Which fund's investments are detailed on this page?",
+    "answer": "BlackRock Global Allocation Fund, Inc.",
+    "evidence_hint": "Top right corner."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of Asahi Kasei Corp. are held?",
+    "answer": "471,800",
+    "evidence_hint": "First entry under Japan (continued)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the listed value of Bridgestone Corp. shares?",
+    "answer": "$ 635,068",
+    "evidence_hint": "Second entry under Japan (continued)."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of Net Assets is allocated to Kazakhstan?",
+    "answer": "0.0%(c)",
+    "evidence_hint": "Header for Kazakhstan."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of Wynn Macau Ltd. are reported?",
+    "answer": "5,034,601",
+    "evidence_hint": "Entry under Macau."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of the investment in ASML Holding NV?",
+    "answer": "92,035,330",
+    "evidence_hint": "Entry under Netherlands."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total value of investments listed for Norway?",
+    "answer": "12,067,485",
+    "evidence_hint": "Total line under Norway."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of Nintendo Co. Ltd. are held?",
+    "answer": "900",
+    "evidence_hint": "Entry under Japan (continued)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of the investment in Credicorp Ltd.?",
+    "answer": "2,164,047",
+    "evidence_hint": "Entry under Peru."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total value of investments listed for Poland?",
+    "answer": "9,265,082",
+    "evidence_hint": "Total line under Poland."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of Jeronimo Martins SGPS SA are held?",
+    "answer": "41,646",
+    "evidence_hint": "Entry under Portugal."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of the investment in Akbank TAS?",
+    "answer": "1,560,091",
+    "evidence_hint": "Entry under Republic of Turkiye."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of Net Assets is allocated to the Netherlands?",
+    "answer": "0.9%",
+    "evidence_hint": "Header for Netherlands."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of LPP SA are reported?",
+    "answer": "343",
+    "evidence_hint": "Entry under Poland."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of the investment in Telenor ASA?",
+    "answer": "3,843,019",
+    "evidence_hint": "Entry under Norway."
+  },
+  {
+    "level": "L1",
+    "question": "What is the acquisition date for Teya Services Ltd., Series C?",
+    "answer": "06/03/24",
+    "evidence_hint": "Parenthetical note under Teya Services Ltd."
+  },
+  {
+    "level": "L1",
+    "question": "What was the cost of acquiring Teya Services Ltd., Series C?",
+    "answer": "$10,172,087",
+    "evidence_hint": "Parenthetical note under Teya Services Ltd."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total value of investments listed under Japan (continued)?",
+    "answer": "283,955,434",
+    "evidence_hint": "Total line at the bottom of the Japan section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document identifier printed at the bottom right corner?",
+    "answer": "BNM0925U-4843537-15261173",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Kazakhstan has a listed value of 1,040,928?",
+    "answer": "Kaspi.KZ JSC, ADR",
+    "evidence_hint": "Match value 1,040,928 to security name in Kazakhstan."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the single security listed under Macau?",
+    "answer": "4,172,732",
+    "evidence_hint": "Find Macau, then read the value for Wynn Macau Ltd."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares correspond to the security with a value of 898,569 in Malaysia?",
+    "answer": "949,200",
+    "evidence_hint": "Match value 898,569 to Frontken Corp. Bhd., then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the security in Mexico that has 269,206 shares?",
+    "answer": "Fresnillo plc",
+    "evidence_hint": "Match shares 269,206 to security name in Mexico."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in the Netherlands that has 132,793 shares?",
+    "answer": "92,035,330",
+    "evidence_hint": "Match shares 132,793 to ASML Holding NV, then read value."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Norway has 212,366 shares?",
+    "answer": "Kongsberg Gruppen ASA",
+    "evidence_hint": "Match shares 212,366 to security name in Norway."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in the Philippines with 2,810,000 shares?",
+    "answer": "195,579",
+    "evidence_hint": "Match shares 2,810,000 to Bloomberry Resorts Corp., then read value."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Poland has a listed value of 7,079,019?",
+    "answer": "Powszechny Zaklad Ubezpieczen SA",
+    "evidence_hint": "Match value 7,079,019 to security name in Poland."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in the Republic of Turkiye with 75,012 shares?",
+    "answer": "1,537,746",
+    "evidence_hint": "Match shares 75,012 to Eldorado Gold Corp.(f), then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security with a value of 14,830,990 in Japan have?",
+    "answer": "41,000",
+    "evidence_hint": "Match value 14,830,990 to Keyence Corp., then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in Japan with 1,377,400 shares?",
+    "answer": "15,373,569",
+    "evidence_hint": "Match shares 1,377,400 to Japan Post Bank Co. Ltd., then read value."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Japan has exactly 79 shares?",
+    "answer": "Mitsubishi Electric Corp.",
+    "evidence_hint": "Match shares 79 to security name in Japan."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in Japan with 900 shares?",
+    "answer": "75,221",
+    "evidence_hint": "Match shares 900 to Nintendo Co. Ltd., then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security with a value of 12,547,130 in Japan have?",
+    "answer": "910,349",
+    "evidence_hint": "Match value 12,547,130 to Mitsubishi UFJ Financial Group, Inc., then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in the Netherlands has a footnote (f) and 10,061 shares?",
+    "answer": "Argenx SE(f)",
+    "evidence_hint": "Match shares 10,061 and footnote to security name in Netherlands."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in the Netherlands with a footnote (f) and 4,190 shares?",
+    "answer": "2,808,682",
+    "evidence_hint": "Match shares 4,190 and footnote to Argenx SE, ADR(f), then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security in Mexico with a value of 8,066,329 have?",
+    "answer": "905,135",
+    "evidence_hint": "Match value 8,066,329 to Grupo Financiero Banorte SAB de CV, Class O, then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in the Philippines has a listed value of 536,761?",
+    "answer": "Ayala Land, Inc.",
+    "evidence_hint": "Match value 536,761 to security name in Philippines."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in Poland with 30,264 shares?",
+    "answer": "662,676",
+    "evidence_hint": "Match shares 30,264 to Powszechna Kasa Oszczednosci Bank Polski SA, then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security in the Republic of Turkiye with a value of 1,560,091 have?",
+    "answer": "940,971",
+    "evidence_hint": "Match value 1,560,091 to Akbank TAS, then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Japan has a listed value of 1,777?",
+    "answer": "Mitsubishi Electric Corp.",
+    "evidence_hint": "Match value 1,777 to security name in Japan."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in Japan with 1,839,000 shares?",
+    "answer": "6,721,850",
+    "evidence_hint": "Match shares 1,839,000 to LY Corp., then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security in Japan with a value of 14,665,289 have?",
+    "answer": "985,300",
+    "evidence_hint": "Match value 14,665,289 to Murata Manufacturing Co. Ltd., then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Japan has a listed value of 13,620,088?",
+    "answer": "Japan Tobacco, Inc.",
+    "evidence_hint": "Match value 13,620,088 to security name in Japan."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in Japan with 624,600 shares?",
+    "answer": "7,462,130",
+    "evidence_hint": "Match shares 624,600 to Olympus Corp., then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security in Japan with a value of 9,729,921 have?",
+    "answer": "1,853,800",
+    "evidence_hint": "Match value 9,729,921 to ENEOS Holdings, Inc., then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Japan has a listed value of 7,890,254?",
+    "answer": "Canon, Inc.",
+    "evidence_hint": "Match value 7,890,254 to security name in Japan."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the security in Japan with 1,340,300 shares?",
+    "answer": "10,604,698",
+    "evidence_hint": "Match shares 1,340,300 to Dai-ichi Life Holdings, Inc., then read value."
+  },
+  {
+    "level": "L2",
+    "question": "How many shares does the security in Japan with a value of 7,063,405 have?",
+    "answer": "287,927",
+    "evidence_hint": "Match value 7,063,405 to Daiichi Sankyo Co. Ltd., then read shares."
+  },
+  {
+    "level": "L2",
+    "question": "Which security in Japan has a listed value of 6,527,718?",
+    "answer": "Suzuki Motor Corp.",
+    "evidence_hint": "Match value 6,527,718 to security name in Japan."
+  },
+  {
+    "level": "L3",
+    "question": "Which country listed on this page has the highest total investment value?",
+    "answer": "Japan (continued)",
+    "evidence_hint": "Compare total values of all countries; Japan is 283,955,434."
+  },
+  {
+    "level": "L3",
+    "question": "Which country listed on this page has the lowest total investment value?",
+    "answer": "Malaysia",
+    "evidence_hint": "Compare total values of all countries; Malaysia is 1,280,570."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries listed on this page have a Net Assets percentage of exactly 0.0%?",
+    "answer": "7",
+    "evidence_hint": "Count countries with 0.0% in header: Kazakhstan, Macau, Malaysia, Peru, Philippines, Portugal, Republic of Turkiye."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values of the two securities listed under Malaysia?",
+    "answer": "1,280,570",
+    "evidence_hint": "Add 382,001 and 898,569."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values of the two securities listed under Kazakhstan?",
+    "answer": "1,738,260",
+    "evidence_hint": "Add 697,332 and 1,040,928."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values of the six securities listed under Mexico?",
+    "answer": "17,526,557",
+    "evidence_hint": "Add all six values under Mexico."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values of the nine securities listed under the Netherlands?",
+    "answer": "147,639,722",
+    "evidence_hint": "Add all nine values under Netherlands."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values of the five securities listed under the Philippines?",
+    "answer": "1,951,825",
+    "evidence_hint": "Add all five values under Philippines."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Netherlands has the highest listed value?",
+    "answer": "ASML Holding NV",
+    "evidence_hint": "Compare values in Netherlands; ASML is 92,035,330."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Japan has the highest listed value?",
+    "answer": "Japan Post Bank Co. Ltd.",
+    "evidence_hint": "Compare values in Japan; Japan Post Bank is 15,373,569."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Japan has the lowest listed value?",
+    "answer": "Mitsubishi Electric Corp.",
+    "evidence_hint": "Compare values in Japan; Mitsubishi Electric is 1,777."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Mexico has the highest listed value?",
+    "answer": "Grupo Financiero Banorte SAB de CV, Class O",
+    "evidence_hint": "Compare values in Mexico; Banorte is 8,066,329."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Norway has the highest listed value?",
+    "answer": "Kongsberg Gruppen ASA",
+    "evidence_hint": "Compare values in Norway; Kongsberg is 6,346,162."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Philippines has the highest listed value?",
+    "answer": "Ayala Land, Inc.",
+    "evidence_hint": "Compare values in Philippines; Ayala is 536,761."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Poland has the highest listed value?",
+    "answer": "Powszechny Zaklad Ubezpieczen SA",
+    "evidence_hint": "Compare values in Poland; Powszechny Zaklad is 7,079,019."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Republic of Turkiye has the highest listed value?",
+    "answer": "Akbank TAS",
+    "evidence_hint": "Compare values in Turkiye; Akbank is 1,560,091."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under Kazakhstan?",
+    "answer": "2",
+    "evidence_hint": "Count rows under Kazakhstan."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under Malaysia?",
+    "answer": "2",
+    "evidence_hint": "Count rows under Malaysia."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under Mexico?",
+    "answer": "6",
+    "evidence_hint": "Count rows under Mexico."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under the Netherlands?",
+    "answer": "9",
+    "evidence_hint": "Count rows under Netherlands."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under Norway?",
+    "answer": "3",
+    "evidence_hint": "Count rows under Norway."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under the Philippines?",
+    "answer": "5",
+    "evidence_hint": "Count rows under Philippines."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under Poland?",
+    "answer": "3",
+    "evidence_hint": "Count rows under Poland."
+  },
+  {
+    "level": "L3",
+    "question": "How many individual securities are listed under the Republic of Turkiye?",
+    "answer": "2",
+    "evidence_hint": "Count rows under Republic of Turkiye."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between the two securities listed under Kazakhstan?",
+    "answer": "343,596",
+    "evidence_hint": "Subtract 697,332 from 1,040,928."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between the two securities listed under Malaysia?",
+    "answer": "516,568",
+    "evidence_hint": "Subtract 382,001 from 898,569."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between the highest and lowest valued securities in Norway?",
+    "answer": "4,467,858",
+    "evidence_hint": "Subtract 1,878,304 from 6,346,162."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between the highest and lowest valued securities in the Philippines?",
+    "answer": "341,182",
+    "evidence_hint": "Subtract 195,579 from 536,761."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between the highest and lowest valued securities in Poland?",
+    "answer": "6,416,343",
+    "evidence_hint": "Subtract 662,676 from 7,079,019."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in value between the two securities listed under the Republic of Turkiye?",
+    "answer": "22,345",
+    "evidence_hint": "Subtract 1,537,746 from 1,560,091."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Japan has more shares: ENEOS Holdings, Inc. or LY Corp.?",
+    "answer": "ENEOS Holdings, Inc.",
+    "evidence_hint": "Compare 1,853,800 to 1,839,000."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Japan has a higher value: Keyence Corp. or Murata Manufacturing Co. Ltd.?",
+    "answer": "Keyence Corp.",
+    "evidence_hint": "Compare 14,830,990 to 14,665,289."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Netherlands has more shares: ING Groep NV or Koninklijke KPN NV?",
+    "answer": "ING Groep NV",
+    "evidence_hint": "Compare 536,737 to 351,895."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Mexico has a higher value: Fresnillo plc or Cemex SAB de CV?",
+    "answer": "Fresnillo plc",
+    "evidence_hint": "Compare 4,963,804 to 1,865,682."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Norway has more shares: Telenor ASA or Kongsberg Gruppen ASA?",
+    "answer": "Telenor ASA",
+    "evidence_hint": "Compare 250,508 to 212,366."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Philippines has more shares: Bloomberry Resorts Corp. or Ayala Land, Inc.?",
+    "answer": "Bloomberry Resorts Corp.",
+    "evidence_hint": "Compare 2,810,000 to 1,256,300."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Poland has more shares: Powszechny Zaklad Ubezpieczen SA or Powszechna Kasa Oszczednosci Bank Polski SA?",
+    "answer": "Powszechny Zaklad Ubezpieczen SA",
+    "evidence_hint": "Compare 422,351 to 30,264."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Republic of Turkiye has more shares: Akbank TAS or Eldorado Gold Corp.(f)?",
+    "answer": "Akbank TAS",
+    "evidence_hint": "Compare 940,971 to 75,012."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of shares for the two securities in Kazakhstan?",
+    "answer": "41,271",
+    "evidence_hint": "Add 28,078 and 13,193."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of shares for the two securities in Malaysia?",
+    "answer": "1,199,100",
+    "evidence_hint": "Add 249,900 and 949,200."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of shares for the two securities in the Republic of Turkiye?",
+    "answer": "1,015,983",
+    "evidence_hint": "Add 940,971 and 75,012."
+  },
+  {
+    "level": "L3",
+    "question": "Does the total value of investments in Norway exceed the total value of investments in Poland?",
+    "answer": "Yes",
+    "evidence_hint": "Compare 12,067,485 to 9,265,082."
+  },
+  {
+    "level": "L3",
+    "question": "Does the total value of investments in Mexico exceed the total value of investments in the Netherlands?",
+    "answer": "No",
+    "evidence_hint": "Compare 17,526,557 to 147,639,722."
+  },
+  {
+    "level": "L3",
+    "question": "Does the total value of investments in the Philippines exceed the total value of investments in Peru?",
+    "answer": "No",
+    "evidence_hint": "Compare 1,951,825 to 2,164,047."
+  },
+  {
+    "level": "L3",
+    "question": "Does the total value of investments in Macau exceed the total value of investments in Kazakhstan?",
+    "answer": "Yes",
+    "evidence_hint": "Compare 4,172,732 to 1,738,260."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more individual securities listed under Mexico or the Philippines?",
+    "answer": "Mexico",
+    "evidence_hint": "Compare 6 to 5."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more individual securities listed under the Netherlands or Norway?",
+    "answer": "Netherlands",
+    "evidence_hint": "Compare 9 to 3."
+  },
+  {
+    "level": "L3",
+    "question": "Does the value of ASML Holding NV make up more than half of the total investment value in the Netherlands?",
+    "answer": "Yes",
+    "evidence_hint": "92,035,330 is greater than half of 147,639,722."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in Japan has the second highest listed value?",
+    "answer": "Keyence Corp.",
+    "evidence_hint": "Rank values in Japan; Keyence is 14,830,990, behind Japan Post Bank."
+  },
+  {
+    "level": "L3",
+    "question": "Which security in the Netherlands has the second highest listed value?",
+    "answer": "NXP Semiconductors NV",
+    "evidence_hint": "Rank values in Netherlands; NXP is 22,928,757, behind ASML."
+  }
+]

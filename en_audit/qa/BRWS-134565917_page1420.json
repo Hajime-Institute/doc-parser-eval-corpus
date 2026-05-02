@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Mean Bad Debt value?",
+    "answer": "The Mean Bad Debt value is 0.0424.",
+    "evidence_hint": "Located in the Mean Bad Debt table at the top left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the note next to the Mean Bad Debt value?",
+    "answer": "The note is **MEAN BAD DEBT FACTOR NEEDS UPDATED IN BOB**.",
+    "evidence_hint": "Located next to the Mean Bad Debt value of 0.0424."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Credit Tier A?",
+    "answer": "The factor for Credit Tier A is 0.3848.",
+    "evidence_hint": "Located in the Credit Tier table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Credit Tier Y?",
+    "answer": "The factor for Credit Tier Y is 2.1535.",
+    "evidence_hint": "Located in the Credit Tier table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Additional Driver Count Group 0?",
+    "answer": "The factor for Additional Driver Count Group 0 is 0.9124.",
+    "evidence_hint": "Located in the Additional Driver Count Group table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Additional Driver Count Group 1+?",
+    "answer": "The factor for Additional Driver Count Group 1+ is 1.5689.",
+    "evidence_hint": "Located in the Additional Driver Count Group table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for ISI 1_BEST?",
+    "answer": "The factor for ISI 1_BEST is 0.5732.",
+    "evidence_hint": "Located in the ISI table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for ISI 5_POOR?",
+    "answer": "The factor for ISI 5_POOR is 1.2803.",
+    "evidence_hint": "Located in the ISI table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for UW Tier 1?",
+    "answer": "The factor for UW Tier 1 is 0.3435.",
+    "evidence_hint": "Located in the UW Tier table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for UW Tier 7?",
+    "answer": "The factor for UW Tier 7 is 1.5962.",
+    "evidence_hint": "Located in the UW Tier table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor when FDL is N and Full Coverage is N?",
+    "answer": "The factor is 1.0216.",
+    "evidence_hint": "Located in the FDL and Full Coverage table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor when FDL is I and Full Coverage is Y?",
+    "answer": "The factor is 0.6702.",
+    "evidence_hint": "Located in the FDL and Full Coverage table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor when PAID IN FULL is N and EFT Installment Type is Y?",
+    "answer": "The factor is 0.6830.",
+    "evidence_hint": "Located in the PAID IN FULL and EFT Installment Type table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor when PAID IN FULL is Y and EFT Installment Type is C?",
+    "answer": "The factor is 2.3364.",
+    "evidence_hint": "Located in the PAID IN FULL and EFT Installment Type table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Pay Plan Code D0?",
+    "answer": "The factor for Pay Plan Code D0 is 0.0408.",
+    "evidence_hint": "Located in the Pay Plan Code table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Pay Plan Code D4?",
+    "answer": "The factor for Pay Plan Code D4 is 0.7152.",
+    "evidence_hint": "Located in the Pay Plan Code table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Pay Plan Code O1?",
+    "answer": "The factor for Pay Plan Code O1 is 0.0408.",
+    "evidence_hint": "Located in the Pay Plan Code table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Pay Plan Code OZ?",
+    "answer": "The factor for Pay Plan Code OZ is 1.1974.",
+    "evidence_hint": "Located in the Pay Plan Code table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for 'Addition of Unity' in the Calculation of Bad Debt Factor table?",
+    "answer": "The value is 1.",
+    "evidence_hint": "Located in the Calculation of Bad Debt Factor summary table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for ISI G_GRANDFATHERED?",
+    "answer": "The factor for ISI G_GRANDFATHERED is 1.0000.",
+    "evidence_hint": "Located in the ISI table."
+  },
+  {
+    "level": "L2",
+    "question": "Which Credit Tier corresponds to a factor of 0.4995?",
+    "answer": "Credit Tier D corresponds to a factor of 0.4995.",
+    "evidence_hint": "Lookup 0.4995 in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "Which UW Tier corresponds to a factor of 0.4146?",
+    "answer": "UW Tier 3 corresponds to a factor of 0.4146.",
+    "evidence_hint": "Lookup 0.4146 in the UW Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Pay Plan Code D1?",
+    "answer": "The factor for Pay Plan Code D1 is 1.1492.",
+    "evidence_hint": "Lookup D1 in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Pay Plan Code O2?",
+    "answer": "The factor for Pay Plan Code O2 is 0.2752.",
+    "evidence_hint": "Lookup O2 in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "Which ISI tier corresponds to a factor of 0.9370?",
+    "answer": "ISI tier 3_AVER corresponds to a factor of 0.9370.",
+    "evidence_hint": "Lookup 0.9370 in the ISI table."
+  },
+  {
+    "level": "L2",
+    "question": "Which ISI tier corresponds to a factor of 1.0382?",
+    "answer": "ISI tier 4_MEDI corresponds to a factor of 1.0382.",
+    "evidence_hint": "Lookup 1.0382 in the ISI table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier ZD?",
+    "answer": "The factor for Credit Tier ZD is 1.1996.",
+    "evidence_hint": "Lookup ZD in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier ZH?",
+    "answer": "The factor for Credit Tier ZH is 2.1535.",
+    "evidence_hint": "Lookup ZH in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier ZL?",
+    "answer": "The factor for Credit Tier ZL is 1.3073.",
+    "evidence_hint": "Lookup ZL in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor when FDL is I and Full Coverage is N?",
+    "answer": "The factor is 0.5464.",
+    "evidence_hint": "Cross-reference FDL 'I' and Full Coverage 'N'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor when PAID IN FULL is N and EFT Installment Type is C?",
+    "answer": "The factor is 1.0797.",
+    "evidence_hint": "Cross-reference PAID IN FULL 'N' and EFT Installment Type 'C'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor when PAID IN FULL is Y and EFT Installment Type is N?",
+    "answer": "The factor is 2.3364.",
+    "evidence_hint": "Cross-reference PAID IN FULL 'Y' and EFT Installment Type 'N'."
+  },
+  {
+    "level": "L2",
+    "question": "Which Pay Plan Code corresponds to a factor of 0.4830?",
+    "answer": "Pay Plan Code D3 corresponds to a factor of 0.4830.",
+    "evidence_hint": "Lookup 0.4830 in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "Which Pay Plan Code corresponds to a factor of 0.483?",
+    "answer": "Pay Plan Code DN corresponds to a factor of 0.483.",
+    "evidence_hint": "Lookup 0.483 in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Pay Plan Code DL?",
+    "answer": "The factor for Pay Plan Code DL is 0.8534.",
+    "evidence_hint": "Lookup DL in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Pay Plan Code OM?",
+    "answer": "The factor for Pay Plan Code OM is 0.8534.",
+    "evidence_hint": "Lookup OM in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Pay Plan Code OO?",
+    "answer": "The factor for Pay Plan Code OO is 1.1492.",
+    "evidence_hint": "Lookup OO in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Pay Plan Code OX?",
+    "answer": "The factor for Pay Plan Code OX is 1.1974.",
+    "evidence_hint": "Lookup OX in the Pay Plan Code table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for UW Tier 2?",
+    "answer": "The factor for UW Tier 2 is 0.9169.",
+    "evidence_hint": "Lookup UW Tier 2 in the UW Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for UW Tier 4?",
+    "answer": "The factor for UW Tier 4 is 0.9169.",
+    "evidence_hint": "Lookup UW Tier 4 in the UW Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for UW Tier 6?",
+    "answer": "The factor for UW Tier 6 is 0.9169.",
+    "evidence_hint": "Lookup UW Tier 6 in the UW Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for ISI 6_NHTF?",
+    "answer": "The factor for ISI 6_NHTF is 1.0747.",
+    "evidence_hint": "Lookup 6_NHTF in the ISI table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for ISI 7_NO?",
+    "answer": "The factor for ISI 7_NO is 1.0747.",
+    "evidence_hint": "Lookup 7_NO in the ISI table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier M?",
+    "answer": "The factor for Credit Tier M is 0.8759.",
+    "evidence_hint": "Lookup M in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier N?",
+    "answer": "The factor for Credit Tier N is 0.9143.",
+    "evidence_hint": "Lookup N in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier O?",
+    "answer": "The factor for Credit Tier O is 0.9886.",
+    "evidence_hint": "Lookup O in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier P?",
+    "answer": "The factor for Credit Tier P is 0.9972.",
+    "evidence_hint": "Lookup P in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier Q?",
+    "answer": "The factor for Credit Tier Q is 1.0433.",
+    "evidence_hint": "Lookup Q in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier R?",
+    "answer": "The factor for Credit Tier R is 1.1212.",
+    "evidence_hint": "Lookup R in the Credit Tier table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for Credit Tier S?",
+    "answer": "The factor for Credit Tier S is 1.1955.",
+    "evidence_hint": "Lookup S in the Credit Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "How many UW Tiers share the factor of 0.9169?",
+    "answer": "Three UW Tiers share the factor of 0.9169 (Tiers 2, 4, and 6).",
+    "evidence_hint": "Count occurrences of 0.9169 in the UW Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier has the highest factor, and what is it?",
+    "answer": "UW Tier 7 has the highest factor, which is 1.5962.",
+    "evidence_hint": "Compare all factors in the UW Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier has the lowest factor, and what is it?",
+    "answer": "UW Tier 1 has the lowest factor, which is 0.3435.",
+    "evidence_hint": "Compare all factors in the UW Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between UW Tier 7 and UW Tier 1?",
+    "answer": "The difference is 1.2527.",
+    "evidence_hint": "Calculate 1.5962 (Tier 7) - 0.3435 (Tier 1)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ISI tier has the highest factor?",
+    "answer": "ISI tier 5_POOR has the highest factor of 1.2803.",
+    "evidence_hint": "Compare all factors in the ISI table."
+  },
+  {
+    "level": "L3",
+    "question": "Which ISI tier has the lowest factor?",
+    "answer": "ISI tier 1_BEST has the lowest factor of 0.5732.",
+    "evidence_hint": "Compare all factors in the ISI table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between ISI 5_POOR and ISI 1_BEST?",
+    "answer": "The difference is 0.7071.",
+    "evidence_hint": "Calculate 1.2803 (5_POOR) - 0.5732 (1_BEST)."
+  },
+  {
+    "level": "L3",
+    "question": "Are the factors for ISI 6_NHTF and 7_NO identical?",
+    "answer": "Yes, both have a factor of 1.0747.",
+    "evidence_hint": "Compare the factors for 6_NHTF and 7_NO in the ISI table."
+  },
+  {
+    "level": "L3",
+    "question": "Which Credit Tiers have the highest factor of 2.1535?",
+    "answer": "Credit Tiers Y and ZH both have the highest factor of 2.1535.",
+    "evidence_hint": "Find the maximum value in the Credit Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "Which Credit Tier has the lowest factor?",
+    "answer": "Credit Tier A has the lowest factor of 0.3848.",
+    "evidence_hint": "Find the minimum value in the Credit Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between Credit Tier Y and Credit Tier A?",
+    "answer": "The difference is 1.7687.",
+    "evidence_hint": "Calculate 2.1535 (Tier Y) - 0.3848 (Tier A)."
+  },
+  {
+    "level": "L3",
+    "question": "How many Credit Tiers share the factor of 1.1996?",
+    "answer": "Four Credit Tiers share this factor: ZD, ZE, ZF, and ZG.",
+    "evidence_hint": "Count occurrences of 1.1996 in the Credit Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "How many Credit Tiers share the factor of 1.3073?",
+    "answer": "Three Credit Tiers share this factor: ZJ, ZK, and ZL.",
+    "evidence_hint": "Count occurrences of 1.3073 in the Credit Tier table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between Additional Driver Count Group 1+ and 0?",
+    "answer": "The difference is 0.6565.",
+    "evidence_hint": "Calculate 1.5689 (Group 1+) - 0.9124 (Group 0)."
+  },
+  {
+    "level": "L3",
+    "question": "Does FDL 'N' or 'I' have a higher factor when Full Coverage is 'N'?",
+    "answer": "FDL 'N' has a higher factor (1.0216) compared to FDL 'I' (0.5464).",
+    "evidence_hint": "Compare factors for FDL 'N' and 'I' where Full Coverage is 'N'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between FDL 'N' with Full Coverage 'N' and FDL 'I' with Full Coverage 'N'?",
+    "answer": "The difference is 0.4752.",
+    "evidence_hint": "Calculate 1.0216 - 0.5464."
+  },
+  {
+    "level": "L3",
+    "question": "Does PAID IN FULL 'Y' or 'N' generally have higher factors?",
+    "answer": "PAID IN FULL 'Y' has higher factors, all being 2.3364.",
+    "evidence_hint": "Compare factors for PAID IN FULL 'Y' vs 'N'."
+  },
+  {
+    "level": "L3",
+    "question": "Are all factors for PAID IN FULL 'Y' identical regardless of EFT Installment Type?",
+    "answer": "Yes, they are all 2.3364.",
+    "evidence_hint": "Check all rows where PAID IN FULL is 'Y'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between PAID IN FULL 'N' with EFT Installment Type 'C' and 'Y'?",
+    "answer": "The difference is 0.3967.",
+    "evidence_hint": "Calculate 1.0797 (Type C) - 0.6830 (Type Y)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Pay Plan Codes share the lowest factor of 0.0408?",
+    "answer": "The codes are D0, D2, DQ, O1, and OA.",
+    "evidence_hint": "Find all Pay Plan Codes with a factor of 0.0408."
+  },
+  {
+    "level": "L3",
+    "question": "How many Pay Plan Codes share the highest factor of 1.1974?",
+    "answer": "31 Pay Plan Codes share the highest factor of 1.1974.",
+    "evidence_hint": "Count occurrences of 1.1974 in the Pay Plan Code table."
+  },
+  {
+    "level": "L3",
+    "question": "How many Pay Plan Codes share the factor of 0.0408?",
+    "answer": "Five Pay Plan Codes share the factor of 0.0408.",
+    "evidence_hint": "Count occurrences of 0.0408 in the Pay Plan Code table."
+  },
+  {
+    "level": "L3",
+    "question": "How many Pay Plan Codes share the factor of 0.2752?",
+    "answer": "Three Pay Plan Codes share the factor of 0.2752 (DA, O2, OB).",
+    "evidence_hint": "Count occurrences of 0.2752 in the Pay Plan Code table."
+  },
+  {
+    "level": "L3",
+    "question": "How many Pay Plan Codes share the factor of 0.7152?",
+    "answer": "Two Pay Plan Codes share the factor of 0.7152 (D4, D5).",
+    "evidence_hint": "Count occurrences of 0.7152 in the Pay Plan Code table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between Pay Plan Code D1 and D0?",
+    "answer": "The difference is 1.1084.",
+    "evidence_hint": "Calculate 1.1492 (D1) - 0.0408 (D0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between Pay Plan Code O3 and O2?",
+    "answer": "The difference is 0.8740.",
+    "evidence_hint": "Calculate 1.1492 (O3) - 0.2752 (O2)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the factor for Pay Plan Code D6 identical to D1?",
+    "answer": "Yes, both have a factor of 1.1492.",
+    "evidence_hint": "Compare factors for D6 and D1."
+  },
+  {
+    "level": "L3",
+    "question": "Is the factor for Pay Plan Code O3 identical to OC?",
+    "answer": "Yes, both have a factor of 1.1492.",
+    "evidence_hint": "Compare factors for O3 and OC."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for UW Tier 1 and UW Tier 3?",
+    "answer": "The sum is 0.7581.",
+    "evidence_hint": "Calculate 0.3435 + 0.4146."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for ISI 1_BEST and 2_GOOD?",
+    "answer": "The sum is 1.3192.",
+    "evidence_hint": "Calculate 0.5732 + 0.7460."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for Credit Tier A and B?",
+    "answer": "The sum is 0.7865.",
+    "evidence_hint": "Calculate 0.3848 + 0.4017."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the factors for Additional Driver Count Group 0 and 1+?",
+    "answer": "The average is 1.24065.",
+    "evidence_hint": "Calculate (0.9124 + 1.5689) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier X and W?",
+    "answer": "The difference is 0.1936.",
+    "evidence_hint": "Calculate 1.7819 (X) - 1.5883 (W)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier V and U?",
+    "answer": "The difference is 0.0919.",
+    "evidence_hint": "Calculate 1.4362 (V) - 1.3443 (U)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier T and S?",
+    "answer": "The difference is 0.0436.",
+    "evidence_hint": "Calculate 1.2391 (T) - 1.1955 (S)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier R and Q?",
+    "answer": "The difference is 0.0779.",
+    "evidence_hint": "Calculate 1.1212 (R) - 1.0433 (Q)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier P and O?",
+    "answer": "The difference is 0.0086.",
+    "evidence_hint": "Calculate 0.9972 (P) - 0.9886 (O)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier N and M?",
+    "answer": "The difference is 0.0384.",
+    "evidence_hint": "Calculate 0.9143 (N) - 0.8759 (M)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier L and K?",
+    "answer": "The difference is 0.0548.",
+    "evidence_hint": "Calculate 0.8421 (L) - 0.7873 (K)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier J and I?",
+    "answer": "The difference is 0.0542.",
+    "evidence_hint": "Calculate 0.7333 (J) - 0.6791 (I)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier H and G?",
+    "answer": "The difference is 0.0425.",
+    "evidence_hint": "Calculate 0.6568 (H) - 0.6143 (G)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier F and E?",
+    "answer": "The difference is 0.0365.",
+    "evidence_hint": "Calculate 0.5840 (F) - 0.5475 (E)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the factor for Credit Tier D and C?",
+    "answer": "The difference is 0.0630.",
+    "evidence_hint": "Calculate 0.4995 (D) - 0.4365 (C)."
+  },
+  {
+    "level": "L3",
+    "question": "How many Credit Tiers have a factor strictly less than 1.0?",
+    "answer": "16 Credit Tiers have a factor less than 1.0 (Tiers A through P).",
+    "evidence_hint": "Count all Credit Tiers with a factor < 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many Credit Tiers have a factor strictly greater than 2.0?",
+    "answer": "Two Credit Tiers have a factor greater than 2.0 (Tiers Y and ZH).",
+    "evidence_hint": "Count all Credit Tiers with a factor > 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in factor between Pay Plan Code DN and D3?",
+    "answer": "The difference is 0.",
+    "evidence_hint": "Calculate 0.483 (DN) - 0.4830 (D3)."
+  },
+  {
+    "level": "L3",
+    "question": "Are the factors for Pay Plan Code D3 and DN mathematically equal?",
+    "answer": "Yes, 0.4830 and 0.483 are mathematically equal.",
+    "evidence_hint": "Compare the numerical values for D3 and DN."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the factor for UW Tier 6 to UW Tier 2?",
+    "answer": "The ratio is 1.",
+    "evidence_hint": "Calculate 0.9169 / 0.9169."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the factor for ISI 6_NHTF to 7_NO?",
+    "answer": "The ratio is 1.",
+    "evidence_hint": "Calculate 1.0747 / 1.0747."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for FDL 'I' with Full Coverage 'N' and 'Y'?",
+    "answer": "The sum is 1.2166.",
+    "evidence_hint": "Calculate 0.5464 + 0.6702."
+  }
+]

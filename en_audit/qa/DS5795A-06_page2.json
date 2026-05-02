@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the document number at the bottom right of the page?",
+    "answer": "DS5795A-06",
+    "evidence_hint": "Bottom right corner text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication month and year of the document?",
+    "answer": "November 2019",
+    "evidence_hint": "Bottom right corner text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the company name shown in the header?",
+    "answer": "RICHTEK",
+    "evidence_hint": "Top right header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the part number shown in the header?",
+    "answer": "RT5795A",
+    "evidence_hint": "Top left header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pin Name for Pin No. 1?",
+    "answer": "EN",
+    "evidence_hint": "Functional Pin Description table, row 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pin Name for Pin No. 4?",
+    "answer": "FB",
+    "evidence_hint": "Functional Pin Description table, row 4"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pin Name for Pin No. 8?",
+    "answer": "VIN",
+    "evidence_hint": "Functional Pin Description table, row 8"
+  },
+  {
+    "level": "L1",
+    "question": "What is the voltage range for VIN?",
+    "answer": "2.5V to 5.5V",
+    "evidence_hint": "Functional Pin Description table, row 8, Pin Function column"
+  },
+  {
+    "level": "L1",
+    "question": "What pin number is assigned to VOS?",
+    "answer": "5",
+    "evidence_hint": "Functional Pin Description table, row 5"
+  },
+  {
+    "level": "L1",
+    "question": "What pin number is assigned to PGOOD?",
+    "answer": "6",
+    "evidence_hint": "Functional Pin Description table, row 6"
+  },
+  {
+    "level": "L1",
+    "question": "What pin number is assigned to LX?",
+    "answer": "7",
+    "evidence_hint": "Functional Pin Description table, row 7"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pin Function of Pin 3?",
+    "answer": "Analog ground. Should be electrically connected to GND close to the device.",
+    "evidence_hint": "Functional Pin Description table, row 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pin Function of Pin 4?",
+    "answer": "Feedback voltage input.",
+    "evidence_hint": "Functional Pin Description table, row 4"
+  },
+  {
+    "level": "L1",
+    "question": "Which pin number is designated as the Exposed Pad?",
+    "answer": "9",
+    "evidence_hint": "Functional Pin Description table, row 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the website listed at the bottom of the page?",
+    "answer": "www.richtek.com",
+    "evidence_hint": "Bottom left footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom left?",
+    "answer": "2",
+    "evidence_hint": "Bottom left corner text"
+  },
+  {
+    "level": "L1",
+    "question": "What block is directly connected to the EN pin in the Functional Block Diagram?",
+    "answer": "Shutdown Control",
+    "evidence_hint": "Functional Block Diagram, top center"
+  },
+  {
+    "level": "L1",
+    "question": "What block is directly connected to the VOS pin in the Functional Block Diagram?",
+    "answer": "TON",
+    "evidence_hint": "Functional Block Diagram, top center"
+  },
+  {
+    "level": "L1",
+    "question": "What block generates the reference voltage in the diagram?",
+    "answer": "VREF",
+    "evidence_hint": "Functional Block Diagram, left side"
+  },
+  {
+    "level": "L1",
+    "question": "What is the copyright year listed in the footer?",
+    "answer": "2019",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin number corresponds to the 'Enable control input'?",
+    "answer": "1",
+    "evidence_hint": "Cross-reference 'Enable control input' in Pin Function to Pin No. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the pin that has a voltage range of 2.5V to 5.5V?",
+    "answer": "VIN",
+    "evidence_hint": "Cross-reference '2.5V to 5.5V' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin numbers are associated with PGND?",
+    "answer": "2, 9",
+    "evidence_hint": "Cross-reference PGND in Pin Name to Pin No. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the function of the pin connected to the TON block in the diagram?",
+    "answer": "Output voltage sense pin for the internal control loop. Must be connected to output.",
+    "evidence_hint": "Diagram shows VOS connected to TON; Table shows VOS function"
+  },
+  {
+    "level": "L2",
+    "question": "What is the function of the pin connected to the Error Amplifier's negative input?",
+    "answer": "Feedback voltage input.",
+    "evidence_hint": "Diagram shows FB connected to Error Amp negative input; Table shows FB function"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is described as an 'open-drain output' and what is its pin number?",
+    "answer": "PGOOD, Pin 6",
+    "evidence_hint": "Cross-reference 'open-drain output' in Pin Function to Pin Name and Pin No. columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the pin that acts as the 'Switch node'?",
+    "answer": "LX",
+    "evidence_hint": "Cross-reference 'Switch node' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin must be soldered to a large PCB for maximum power dissipation?",
+    "answer": "PGND",
+    "evidence_hint": "Cross-reference 'soldered to a large PCB' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin name for the Analog ground?",
+    "answer": "AGND",
+    "evidence_hint": "Cross-reference 'Analog ground' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is pulled to low if the output voltage is below regulation limits?",
+    "answer": "PGOOD",
+    "evidence_hint": "Cross-reference 'pulled to low' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "In the block diagram, what two blocks feed directly into the Comparator?",
+    "answer": "Error Amplifier and Ramp Generator",
+    "evidence_hint": "Diagram shows Error Amp and Ramp Generator connected to Comparator inputs"
+  },
+  {
+    "level": "L2",
+    "question": "What block receives input from both the Comparator and TON?",
+    "answer": "Logic Control",
+    "evidence_hint": "Diagram shows Comparator and TON outputs connected to Logic Control"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is connected to the Drain of the internal low-side rectifier MOSFET?",
+    "answer": "LX",
+    "evidence_hint": "Cross-reference 'Drain of the internal low-side' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is connected to the Source of the internal high-side power MOSFET?",
+    "answer": "LX",
+    "evidence_hint": "Cross-reference 'Source of the internal high-side' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What block drives the MOSFETs connected to LX?",
+    "answer": "Driver",
+    "evidence_hint": "Diagram shows Driver connected to the gates of the MOSFETs connected to LX"
+  },
+  {
+    "level": "L2",
+    "question": "What two blocks receive LX as an input besides the MOSFETs?",
+    "answer": "Current Limit Detector and AZC",
+    "evidence_hint": "Diagram shows LX connected to Current Limit Detector and AZC"
+  },
+  {
+    "level": "L2",
+    "question": "What is the function of the pin that connects to the Shutdown Control block?",
+    "answer": "Enable control input. Pull High to Enable.",
+    "evidence_hint": "Diagram shows EN connected to Shutdown Control; Table shows EN function"
+  },
+  {
+    "level": "L2",
+    "question": "What is the function of the pin that connects to the TON block?",
+    "answer": "Output voltage sense pin for the internal control loop. Must be connected to output.",
+    "evidence_hint": "Diagram shows VOS connected to TON; Table shows VOS function"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin can be left floating if not used?",
+    "answer": "PGOOD",
+    "evidence_hint": "Cross-reference 'left floating' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What pin must be connected to output according to the table?",
+    "answer": "VOS",
+    "evidence_hint": "Cross-reference 'Must be connected to output' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What pin should be electrically connected to GND close to the device?",
+    "answer": "AGND",
+    "evidence_hint": "Cross-reference 'electrically connected to GND' in Pin Function to Pin Name column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin provides the input to the block that feeds into the positive terminal of the Comparator?",
+    "answer": "FB",
+    "evidence_hint": "Diagram shows FB feeds Error Amp, which feeds positive terminal of Comparator"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin provides the signal that passes through the TON block to reach the Logic Control?",
+    "answer": "VOS",
+    "evidence_hint": "Diagram shows VOS feeds TON, which feeds Logic Control"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin connected to the Shutdown Control block?",
+    "answer": "1",
+    "evidence_hint": "Diagram shows EN connected to Shutdown Control; Table shows EN is Pin 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin connected to the TON block?",
+    "answer": "5",
+    "evidence_hint": "Diagram shows VOS connected to TON; Table shows VOS is Pin 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin connected to the negative input of the Error Amplifier?",
+    "answer": "4",
+    "evidence_hint": "Diagram shows FB connected to Error Amp negative input; Table shows FB is Pin 4"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin connected to the open-drain MOSFET in the diagram?",
+    "answer": "6",
+    "evidence_hint": "Diagram shows PGOOD connected to open-drain MOSFET; Table shows PGOOD is Pin 6"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin that connects to the Current Limit Detector?",
+    "answer": "7",
+    "evidence_hint": "Diagram shows LX connected to Current Limit Detector; Table shows LX is Pin 7"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin that provides the power input supply voltage to the internal MOSFETs?",
+    "answer": "8",
+    "evidence_hint": "Diagram shows VIN connected to top MOSFET; Table shows VIN is Pin 8"
+  },
+  {
+    "level": "L2",
+    "question": "What is the pin number of the pin that serves as the Analog ground in the diagram?",
+    "answer": "3",
+    "evidence_hint": "Diagram shows AGND; Table shows AGND is Pin 3"
+  },
+  {
+    "level": "L3",
+    "question": "How many unique pin names are listed in the Functional Pin Description table?",
+    "answer": "8 unique pin names.",
+    "evidence_hint": "Count unique entries in Pin Name column: EN, PGND, AGND, FB, VOS, PGOOD, LX, VIN."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of pins on the device including the exposed pad.",
+    "answer": "9 pins.",
+    "evidence_hint": "Pin No. column lists numbers 1 through 8, plus 9 for the Exposed Pad."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin name is assigned to multiple pin numbers, and what are those numbers?",
+    "answer": "PGND is assigned to pin numbers 2 and 9.",
+    "evidence_hint": "Row 2 of the table lists '2, 9 (Exposed Pad)' for PGND."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the grounding requirements for PGND and AGND as described in the table.",
+    "answer": "PGND requires soldering to a large PCB for power dissipation, while AGND requires an electrical connection to GND close to the device.",
+    "evidence_hint": "Compare Pin Function descriptions for PGND and AGND."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the block diagram, list all the blocks that provide direct input to the Logic Control block.",
+    "answer": "Comparator, TON, Current Limit Detector, and AZC.",
+    "evidence_hint": "Trace all incoming arrows to the Logic Control block in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "In the block diagram, how many transistors are directly controlled by the Driver block?",
+    "answer": "Two transistors (MOSFETs).",
+    "evidence_hint": "The Driver block has two output lines connecting to the gates of the high-side and low-side MOSFETs."
+  },
+  {
+    "level": "L3",
+    "question": "Explain the structural relationship between the VREF block and the PGOOD output.",
+    "answer": "VREF feeds into the positive terminal of a comparator, which controls the gate of an open-drain MOSFET connected to PGOOD.",
+    "evidence_hint": "Trace the path from VREF to the comparator controlling the PGOOD MOSFET."
+  },
+  {
+    "level": "L3",
+    "question": "Identify all blocks in the diagram that receive the LX signal as an input.",
+    "answer": "Current Limit Detector and AZC.",
+    "evidence_hint": "Trace the lines originating from the LX node to internal blocks."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin acts as the junction between the high-side and low-side power MOSFETs in the block diagram?",
+    "answer": "LX.",
+    "evidence_hint": "The diagram shows the LX pin connected between the source of the top MOSFET and the drain of the bottom MOSFET."
+  },
+  {
+    "level": "L3",
+    "question": "Trace the signal path from the FB pin to the Logic Control block.",
+    "answer": "FB -> Error Amplifier -> Comparator -> Logic Control.",
+    "evidence_hint": "Follow the arrows from FB through the Error Amplifier and Comparator to Logic Control."
+  },
+  {
+    "level": "L3",
+    "question": "How many amplifier or comparator symbols (triangles with + and - inputs) are depicted in the Functional Block Diagram?",
+    "answer": "Three.",
+    "evidence_hint": "Count the triangle symbols: Error Amplifier, Comparator, and the comparator for PGOOD."
+  },
+  {
+    "level": "L3",
+    "question": "Describe the connections of the high-side power MOSFET shown in the block diagram.",
+    "answer": "Its drain is connected to VIN, its source is connected to LX, and its gate is connected to the Driver.",
+    "evidence_hint": "Analyze the top MOSFET symbol in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Describe the connections of the low-side power MOSFET shown in the block diagram.",
+    "answer": "Its drain is connected to LX, its source is connected to PGND, and its gate is connected to the Driver.",
+    "evidence_hint": "Analyze the bottom MOSFET symbol in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What condition causes the PGOOD pin to be pulled low, and what component executes this action?",
+    "answer": "The output voltage falling below regulation limits causes it, executed by an internal open-drain MOSFET.",
+    "evidence_hint": "Combine the PGOOD Pin Function description with the diagram showing the open-drain MOSFET."
+  },
+  {
+    "level": "L3",
+    "question": "Categorize the pins based on whether their descriptions explicitly mention 'voltage'.",
+    "answer": "FB, VOS, PGOOD, and VIN explicitly mention 'voltage'.",
+    "evidence_hint": "Scan the Pin Function column for the word 'voltage'."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is explicitly described as an output in the Functional Pin Description table?",
+    "answer": "PGOOD.",
+    "evidence_hint": "The Pin Function for PGOOD states 'Power good open-drain output'."
+  },
+  {
+    "level": "L3",
+    "question": "Which pins are explicitly described as inputs in the Functional Pin Description table?",
+    "answer": "EN, FB, and VIN.",
+    "evidence_hint": "The Pin Functions for EN, FB, and VIN explicitly use the word 'input'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the Ramp Generator and the Error Amplifier?",
+    "answer": "Both feed into the Comparator; the Error Amplifier to the positive input and the Ramp Generator to the negative input.",
+    "evidence_hint": "Trace the outputs of both blocks to the Comparator in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "How do the UVLO and OTP blocks interact with the rest of the circuit?",
+    "answer": "They feed into the Shutdown Control block.",
+    "evidence_hint": "The diagram shows UVLO and OTP inside a box that outputs to Shutdown Control."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of pins whose names begin with the letter 'P'.",
+    "answer": "Two: PGND and PGOOD.",
+    "evidence_hint": "Scan the Pin Name column for names starting with 'P'."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of pins whose names begin with the letter 'V'.",
+    "answer": "Two: VOS and VIN.",
+    "evidence_hint": "Scan the Pin Name column for names starting with 'V'."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin's function description contains the most words?",
+    "answer": "PGND, with its description spanning two sentences about soldering to a large PCB for maximum power dissipation.",
+    "evidence_hint": "Compare the length of text in the Pin Function column for all pins."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin's function description contains the fewest words?",
+    "answer": "FB, with the description 'Feedback voltage input.'",
+    "evidence_hint": "Compare the length of text in the Pin Function column for all pins."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of ground pins to total unique pins listed in the table?",
+    "answer": "2:8 or 1:4, as there are 2 ground pins (PGND, AGND) and 8 unique pin names.",
+    "evidence_hint": "Count ground pins (PGND, AGND) and divide by total unique pin names (8)."
+  },
+  {
+    "level": "L3",
+    "question": "If the output voltage is above regulation limits, what is the expected state of the PGOOD pin based on the diagram and table?",
+    "answer": "The comparator will output low, turning off the open-drain MOSFET, allowing the pin to float or be pulled high externally.",
+    "evidence_hint": "Infer from 'pulled to low if... below regulation limits' and the open-drain architecture."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin acts as the primary feedback mechanism for the Error Amplifier?",
+    "answer": "The FB pin, which connects to the negative input of the Error Amplifier.",
+    "evidence_hint": "Trace the FB pin to the Error Amplifier in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "How does the diagram visually distinguish the high-side and low-side MOSFETs?",
+    "answer": "The high-side MOSFET is connected between VIN and LX, while the low-side MOSFET is connected between LX and PGND.",
+    "evidence_hint": "Observe the positions and connections of the two MOSFET symbols in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Count the total number of external connection points (circles) on the perimeter of the Functional Block Diagram.",
+    "answer": "Eight.",
+    "evidence_hint": "Count the small circles on the boundary of the diagram block."
+  },
+  {
+    "level": "L3",
+    "question": "Verify if the number of external connection points in the diagram matches the number of unique pin names in the table.",
+    "answer": "Yes, both have 8.",
+    "evidence_hint": "Compare the count of external circles (8) with the count of unique pin names (8)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of pins that have a single-digit pin number.",
+    "answer": "All 9 pins have single-digit numbers (1 through 9).",
+    "evidence_hint": "Review the Pin No. column values."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin provides the reference voltage for the PGOOD comparator, and what block generates it?",
+    "answer": "The VREF block generates the reference voltage for the PGOOD comparator.",
+    "evidence_hint": "Trace the connection from the VREF block to the PGOOD comparator."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the Current Limit Detector and the power MOSFETs?",
+    "answer": "The Current Limit Detector monitors the LX node, which is the junction between the high-side and low-side power MOSFETs.",
+    "evidence_hint": "Observe the LX connection feeding into the Current Limit Detector."
+  },
+  {
+    "level": "L3",
+    "question": "Explain the logic of the PGOOD comparator based on the diagram.",
+    "answer": "It compares VFB to VREF; if VFB is lower, the comparator outputs high to turn on the MOSFET and pull PGOOD low.",
+    "evidence_hint": "Analyze the inputs (+ for VFB, - for VREF) and output of the PGOOD comparator."
+  },
+  {
+    "level": "L3",
+    "question": "How many blocks are shown to receive input directly from the Shutdown Control block?",
+    "answer": "One: Logic Control.",
+    "evidence_hint": "Trace the output arrow from Shutdown Control."
+  },
+  {
+    "level": "L3",
+    "question": "Trace the complete path from the VOS pin to the Driver block.",
+    "answer": "VOS -> TON -> Logic Control -> Driver.",
+    "evidence_hint": "Follow the arrows from VOS through TON and Logic Control to the Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Trace the complete path from the EN pin to the Driver block.",
+    "answer": "EN -> Shutdown Control -> Logic Control -> Driver.",
+    "evidence_hint": "Follow the arrows from EN through Shutdown Control and Logic Control to the Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Which blocks provide feedback from the LX node back to the Logic Control?",
+    "answer": "Current Limit Detector and AZC.",
+    "evidence_hint": "Trace the paths from LX through these blocks to Logic Control."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagram, what is the common connection point for the AGND and PGND pins?",
+    "answer": "They are shown connected to separate ground symbols in the diagram, implying they are internally separate but both serve as ground references.",
+    "evidence_hint": "Observe the distinct ground symbols for AGND and PGND in the diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the voltage range span (difference between maximum and minimum) for the VIN pin?",
+    "answer": "3.0V, calculated from 5.5V - 2.5V.",
+    "evidence_hint": "Subtract the minimum voltage (2.5V) from the maximum voltage (5.5V) listed for VIN."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct signal paths feed into the Logic Control block, and where do they originate?",
+    "answer": "Four paths: from Comparator, TON, Current Limit Detector, and AZC.",
+    "evidence_hint": "Count and trace the incoming arrows to the Logic Control block."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagram, which pin is connected to the top of the current source feeding the UVLO/OTP block?",
+    "answer": "VIN.",
+    "evidence_hint": "Trace the line from the top of the current source symbol to the VIN line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the UVLO/OTP blocks and the VIN pin in the diagram?",
+    "answer": "The UVLO and OTP blocks are powered or referenced by a current source connected to the VIN pin.",
+    "evidence_hint": "Observe the current source connected between VIN and the UVLO/OTP block."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the inputs of the Error Amplifier and the PGOOD comparator.",
+    "answer": "Both receive a feedback voltage signal and a reference voltage from VREF, but with opposite polarities: the Error Amplifier has VREF on the positive input and FB on the negative, while the PGOOD comparator has VREF on the negative input and VFB on the positive.",
+    "evidence_hint": "Analyze the + and - input connections for both comparator symbols."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of components a signal passes through from the Ramp Generator to the Driver?",
+    "answer": "Ramp Generator -> Comparator -> Logic Control -> Driver.",
+    "evidence_hint": "Trace the path from Ramp Generator through the intermediate blocks to the Driver."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the AGND pin and the internal components in the diagram?",
+    "answer": "AGND is connected to the ground reference of the internal logic/analog blocks, separate from PGND.",
+    "evidence_hint": "Observe the AGND connection to the internal ground symbol near the top right."
+  },
+  {
+    "level": "L3",
+    "question": "How many blocks are contained within the main rectangular boundary of the Functional Block Diagram?",
+    "answer": "12 blocks: UVLO, OTP, Shutdown Control, Error Amplifier, Comparator, Logic Control, Driver, TON, Current Limit Detector, AZC, Ramp Generator, and VREF.",
+    "evidence_hint": "Count the distinct named rectangular or triangular blocks inside the main diagram boundary."
+  },
+  {
+    "level": "L3",
+    "question": "Which block is positioned directly between the VOS pin and the Logic Control block?",
+    "answer": "TON.",
+    "evidence_hint": "Observe the block located on the path between VOS and Logic Control."
+  },
+  {
+    "level": "L3",
+    "question": "Which block is positioned directly between the EN pin and the Logic Control block?",
+    "answer": "Shutdown Control.",
+    "evidence_hint": "Observe the block located on the path between EN and Logic Control."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the VFB signal and the FB pin in the diagram?",
+    "answer": "The FB pin provides the VFB signal to the negative input of the Error Amplifier and the positive input of the PGOOD comparator.",
+    "evidence_hint": "Trace the FB pin connection to the VFB node and its subsequent connections."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagram, what is the connection between the ground of the PGOOD MOSFET and the PGND pin?",
+    "answer": "The source of the PGOOD open-drain MOSFET is connected to the common internal ground line that leads to the PGND pin.",
+    "evidence_hint": "Trace the ground connection from the PGOOD MOSFET to the PGND terminal."
+  }
+]

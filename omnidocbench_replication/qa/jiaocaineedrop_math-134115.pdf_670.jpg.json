@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the section number and title at the top of the page?",
+    "answer": "3.7: Exponential and Logarithmic Equations",
+    "evidence_hint": "Top header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who released the rabbits in Australia according to the text?",
+    "answer": "An Australian landowner named Thomas Austin.",
+    "evidence_hint": "First sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "In what year were the rabbits released?",
+    "answer": "1859",
+    "evidence_hint": "First sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How many rabbits were initially released into the wild?",
+    "answer": "24 rabbits",
+    "evidence_hint": "First sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the figure number for the image of wild rabbits?",
+    "answer": "Figure 3.7.1",
+    "evidence_hint": "Caption below the image."
+  },
+  {
+    "level": "L1",
+    "question": "Who is credited for the photo in Figure 3.7.1?",
+    "answer": "Richard Taylor, Flickr",
+    "evidence_hint": "End of the caption below the image."
+  },
+  {
+    "level": "L1",
+    "question": "What term is used in the caption to describe the rapid rabbit population growth?",
+    "answer": "\"rabbit plague\"",
+    "evidence_hint": "Caption below the image."
+  },
+  {
+    "level": "L1",
+    "question": "What type of functions can model uncontrolled population growth?",
+    "answer": "Exponential functions",
+    "evidence_hint": "First sentence of the paragraph below the image."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first technique mentioned for solving exponential equations?",
+    "answer": "Using functions with like bases.",
+    "evidence_hint": "First sentence under the heading 'Using Like Bases to Solve Exponential Equations'."
+  },
+  {
+    "level": "L1",
+    "question": "What property states that b^S = b^T if and only if S = T?",
+    "answer": "The one-to-one property of exponential functions.",
+    "evidence_hint": "Second sentence under the heading 'Using Like Bases to Solve Exponential Equations'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the common base used in the example equation?",
+    "answer": "3",
+    "evidence_hint": "Text introducing the example equation: 'so that both sides have the common base, 3.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the final value of x in the example problem?",
+    "answer": "x = 3",
+    "evidence_hint": "The last line of the math block."
+  },
+  {
+    "level": "L1",
+    "question": "What URL is provided in the footer?",
+    "answer": "https://math.libretexts.org/@go/page/134166",
+    "evidence_hint": "Bottom right corner of the footer."
+  },
+  {
+    "level": "L1",
+    "question": "What platform is mentioned in the footer for free access?",
+    "answer": "OpenStax",
+    "evidence_hint": "Bottom center of the footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first learning objective listed?",
+    "answer": "Use like bases to solve exponential equations.",
+    "evidence_hint": "First bullet point in the Learning Objectives box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last learning objective listed?",
+    "answer": "Solve applied problems involving exponential and logarithmic equations.",
+    "evidence_hint": "Fifth bullet point in the Learning Objectives box."
+  },
+  {
+    "level": "L1",
+    "question": "What property is used to rewrite the right side of the example equation?",
+    "answer": "The division property of exponents.",
+    "evidence_hint": "Text preceding the math block and the note next to the third equation."
+  },
+  {
+    "level": "L1",
+    "question": "What is the denominator on the right side of the initial example equation?",
+    "answer": "3",
+    "evidence_hint": "The first equation in the math block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exponent on the left side of the initial example equation?",
+    "answer": "4x - 7",
+    "evidence_hint": "The first equation in the math block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the platform at the very top left of the page?",
+    "answer": "LibreTexts™",
+    "evidence_hint": "Top left logo/text."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what two factors caused the rabbit population to explode?",
+    "answer": "Few predators and ample food.",
+    "evidence_hint": "Second sentence of the introductory paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "How long did it take for the rabbit population to reach the millions after Thomas Austin released them?",
+    "answer": "In fewer than ten years.",
+    "evidence_hint": "Third sentence of the introductory paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which learning objective directly relates to the section 'Using Like Bases to Solve Exponential Equations'?",
+    "answer": "The first objective: 'Use like bases to solve exponential equations.'",
+    "evidence_hint": "Matches the section heading exactly."
+  },
+  {
+    "level": "L2",
+    "question": "In the one-to-one property definition, what are the constraints on the base b?",
+    "answer": "b > 0 and b ≠ 1.",
+    "evidence_hint": "Definition in the first paragraph under the 'Using Like Bases...' heading."
+  },
+  {
+    "level": "L2",
+    "question": "What variables are defined as real numbers in the one-to-one property?",
+    "answer": "b, S, and T.",
+    "evidence_hint": "Definition in the first paragraph under the 'Using Like Bases...' heading."
+  },
+  {
+    "level": "L2",
+    "question": "To apply the one-to-one property to the equation 3^{4x-7} = \\frac{3^{2x}}{3}, what must first be done to the right side?",
+    "answer": "Rewrite it so both sides have the common base, 3, using the division property of exponents.",
+    "evidence_hint": "Text immediately following the example equation."
+  },
+  {
+    "level": "L2",
+    "question": "In the math example, what algebraic step corresponds to the text 'Rewrite 3 as 3^1'?",
+    "answer": "Changing the denominator on the right side from 3 to 3^1.",
+    "evidence_hint": "Second line of the math block and its corresponding note."
+  },
+  {
+    "level": "L2",
+    "question": "What equation results immediately after applying the division property of exponents in the example?",
+    "answer": "3^{4x-7} = 3^{2x-1}",
+    "evidence_hint": "Third line of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "What equation results from applying the one-to-one property of exponents in the example?",
+    "answer": "4x - 7 = 2x - 1",
+    "evidence_hint": "Fourth line of the math block and its corresponding note."
+  },
+  {
+    "level": "L2",
+    "question": "What two arithmetic operations are performed to get from 4x - 7 = 2x - 1 to 2x = 6?",
+    "answer": "Subtract 2x and add 7 to both sides.",
+    "evidence_hint": "Fifth line of the math block and its corresponding note."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the 'rabbit plague' mentioned in the caption and the text in the first paragraph?",
+    "answer": "The text explains the origin of the plague: Thomas Austin releasing 24 rabbits in 1859, which grew to millions in under ten years.",
+    "evidence_hint": "Cross-referencing the caption with the introductory paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "How many learning objectives specifically mention 'logarithmic equations'?",
+    "answer": "Three.",
+    "evidence_hint": "Bullet points 3, 4, and 5 in the Learning Objectives box."
+  },
+  {
+    "level": "L2",
+    "question": "How many learning objectives specifically mention 'exponential equations'?",
+    "answer": "Three.",
+    "evidence_hint": "Bullet points 1, 2, and 5 in the Learning Objectives box."
+  },
+  {
+    "level": "L2",
+    "question": "Which property is mentioned in both the learning objectives and the section text for solving equations?",
+    "answer": "The one-to-one property.",
+    "evidence_hint": "Bullet point 4 and the text under 'Using Like Bases...'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the numerator's exponent and the denominator's implied exponent in the fraction \\frac{3^{2x}}{3}?",
+    "answer": "The numerator exponent is 2x and the denominator exponent is 1, leading to the combined exponent 2x - 1.",
+    "evidence_hint": "Lines 1, 2, and 3 of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the page number or identifier shown in the footer next to OpenStax?",
+    "answer": "3.7.1",
+    "evidence_hint": "Footer, center-right."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text state that the one-to-one property applies to algebraic expressions?",
+    "answer": "Yes, it explicitly states 'This also applies when the exponents are algebraic expressions.'",
+    "evidence_hint": "Second paragraph under 'Using Like Bases...'."
+  },
+  {
+    "level": "L2",
+    "question": "What must be true about the bases on each side of an exponential equation to set the exponents equal?",
+    "answer": "They must be the same base.",
+    "evidence_hint": "Second paragraph under 'Using Like Bases...': 'If an exponential equation has the same base on each side, the exponents must be equal.'"
+  },
+  {
+    "level": "L2",
+    "question": "In the example, why is the division property of exponents used?",
+    "answer": "To rewrite the right side so that both sides have the common base, 3.",
+    "evidence_hint": "Text immediately following the example equation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the final step described in the text notes to solve the equation 2x = 6?",
+    "answer": "Divide by 3.",
+    "evidence_hint": "Last line of the math block notes."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the subsection that follows the introductory rabbit example?",
+    "answer": "Using Like Bases to Solve Exponential Equations",
+    "evidence_hint": "Heading below the paragraph about uncontrolled population growth."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text below the image, what can be done with equations resulting from exponential functions?",
+    "answer": "They can be solved to analyze and make predictions about exponential growth.",
+    "evidence_hint": "Paragraph immediately below Figure 3.7.1."
+  },
+  {
+    "level": "L2",
+    "question": "What specific animal is used to illustrate uncontrolled population growth?",
+    "answer": "Wild rabbits in Australia.",
+    "evidence_hint": "Introductory paragraph and Figure 3.7.1 caption."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base of the exponent on the left side of the equation 3^{4x-7} = \\frac{3^{2x}}{3}?",
+    "answer": "3",
+    "evidence_hint": "First line of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exponent of the denominator in the expression \\frac{3^{2x}}{3^1}?",
+    "answer": "1",
+    "evidence_hint": "Second line of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "In the step 4x - 7 = 2x - 1, what happened to the base 3?",
+    "answer": "It was removed by applying the one-to-one property of exponents, setting the exponents equal to one another.",
+    "evidence_hint": "Transition from line 3 to line 4 in the math block, and the corresponding note."
+  },
+  {
+    "level": "L2",
+    "question": "What is the right side of the equation before and after applying the division property of exponents?",
+    "answer": "Before: \\frac{3^{2x}}{3^1}, After: 3^{2x-1}",
+    "evidence_hint": "Lines 2 and 3 of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the left side of the equation throughout the first three steps of the math block?",
+    "answer": "3^{4x-7}",
+    "evidence_hint": "Lines 1, 2, and 3 of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "How many steps in the math block involve an equation with an exponent?",
+    "answer": "Three steps.",
+    "evidence_hint": "Lines 1, 2, and 3 of the math block."
+  },
+  {
+    "level": "L2",
+    "question": "How many steps in the math block involve a linear equation without exponents?",
+    "answer": "Three steps.",
+    "evidence_hint": "Lines 4, 5, and 6 of the math block."
+  },
+  {
+    "level": "L3",
+    "question": "How many bullet points are in the 'Learning Objectives' box?",
+    "answer": "Five.",
+    "evidence_hint": "Counting the bullet points in the blue box at the top."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the first and second learning objectives; what is the difference in the method used to solve exponential equations?",
+    "answer": "The first uses 'like bases' and the second uses 'logarithms'.",
+    "evidence_hint": "Comparing bullet points 1 and 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which learning objective is the only one that mentions both exponential and logarithmic equations?",
+    "answer": "The fifth one: 'Solve applied problems involving exponential and logarithmic equations.'",
+    "evidence_hint": "Scanning all five bullet points for both terms."
+  },
+  {
+    "level": "L3",
+    "question": "In the one-to-one property b^S = b^T, if b were equal to 1, would the property hold according to the text?",
+    "answer": "No, the text specifies the condition b ≠ 1.",
+    "evidence_hint": "Analyzing the mathematical constraints in the definition."
+  },
+  {
+    "level": "L3",
+    "question": "In the one-to-one property b^S = b^T, if b were equal to -2, would the property hold according to the text?",
+    "answer": "No, the text specifies the condition b > 0.",
+    "evidence_hint": "Analyzing the mathematical constraints in the definition."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the number of rabbits released to the maximum number of years it took to reach millions?",
+    "answer": "24 to 10.",
+    "evidence_hint": "Extracting '24 rabbits' and 'fewer than ten years' from the text."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Australia' appear in the first paragraph and the figure caption combined?",
+    "answer": "Three times (twice in the paragraph, once in the caption).",
+    "evidence_hint": "Counting occurrences of 'Australia' in the specified sections."
+  },
+  {
+    "level": "L3",
+    "question": "In the math block, how many equal signs are present in total?",
+    "answer": "Six.",
+    "evidence_hint": "Counting the equal signs in the six lines of equations."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of mathematical properties applied in the example block notes, from top to bottom?",
+    "answer": "Rewrite as 3^1, division property of exponents, one-to-one property of exponents, subtraction/addition, division.",
+    "evidence_hint": "Reading the notes aligned to the right of the equations sequentially."
+  },
+  {
+    "level": "L3",
+    "question": "If you count the equations in the example block, what is the ratio of exponential equations to linear equations?",
+    "answer": "1:1 (3 exponential equations and 3 linear equations).",
+    "evidence_hint": "Classifying and counting the 6 equations in the block."
+  },
+  {
+    "level": "L3",
+    "question": "Which side of the equation 3^{4x-7} = \\frac{3^{2x}}{3} requires simplification before applying the one-to-one property?",
+    "answer": "The right side.",
+    "evidence_hint": "Observing that the left side remains unchanged while the right side is simplified over two steps."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net change to the x coefficient on the left side between the equation 4x - 7 = 2x - 1 and 2x = 6?",
+    "answer": "It decreases by 2 (from 4 to 2).",
+    "evidence_hint": "Calculating the difference in the x coefficient between step 4 and step 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net change to the constant on the left side between the equation 4x - 7 = 2x - 1 and 2x = 6?",
+    "answer": "It changes from -7 to 0.",
+    "evidence_hint": "Observing the disappearance of the constant on the left side between step 4 and step 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct variables are used in the definition of the one-to-one property of exponential functions?",
+    "answer": "Three: b, S, and T.",
+    "evidence_hint": "Identifying the variables in the phrase 'for any real numbers b, S, and T'."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct variables are used in the example equation block?",
+    "answer": "One: x.",
+    "evidence_hint": "Scanning the math block for alphabetical variables."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the 'rabbit plague' an example of controlled or uncontrolled population growth?",
+    "answer": "Uncontrolled population growth.",
+    "evidence_hint": "Linking the caption 'rabbit plague' to the subsequent paragraph starting 'Uncontrolled population growth...'."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text provide the exact population of rabbits after ten years?",
+    "answer": "No, it only states the population 'numbered in the millions'.",
+    "evidence_hint": "Analyzing the precision of the data in the introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element separates the 'Learning Objectives' from the introductory text?",
+    "answer": "A light blue shaded box.",
+    "evidence_hint": "Observing the formatting of the Learning Objectives section."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element separates the math example block from the footer?",
+    "answer": "A thick gray horizontal bar.",
+    "evidence_hint": "Observing the formatting at the bottom of the page."
+  },
+  {
+    "level": "L3",
+    "question": "How many lines of text are used to explain the step 'Subtract 2x and add 7 to both sides'?",
+    "answer": "One line.",
+    "evidence_hint": "Looking at the note next to the fifth equation."
+  },
+  {
+    "level": "L3",
+    "question": "In the equation 3^{4x-7} = 3^{2x-1}, what expression corresponds to S in the one-to-one property definition?",
+    "answer": "4x - 7",
+    "evidence_hint": "Mapping the left exponent to the variable S in b^S = b^T."
+  },
+  {
+    "level": "L3",
+    "question": "In the equation 3^{4x-7} = 3^{2x-1}, what expression corresponds to T in the one-to-one property definition?",
+    "answer": "2x - 1",
+    "evidence_hint": "Mapping the right exponent to the variable T in b^S = b^T."
+  },
+  {
+    "level": "L3",
+    "question": "In the equation 3^{4x-7} = 3^{2x-1}, what number corresponds to b in the one-to-one property definition?",
+    "answer": "3",
+    "evidence_hint": "Mapping the base to the variable b in b^S = b^T."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical connector used between b^S = b^T and S = T in the property definition?",
+    "answer": "if and only if",
+    "evidence_hint": "Extracting the exact logical phrase from the definition."
+  },
+  {
+    "level": "L3",
+    "question": "How many times is the word 'exponential' used in the 'Learning Objectives' box?",
+    "answer": "Three times.",
+    "evidence_hint": "Counting occurrences in bullet points 1, 2, and 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many times is the word 'logarithmic' used in the 'Learning Objectives' box?",
+    "answer": "Three times.",
+    "evidence_hint": "Counting occurrences in bullet points 3, 4, and 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many times is the word 'logarithm' or 'logarithms' used in the 'Learning Objectives' box?",
+    "answer": "Three times.",
+    "evidence_hint": "Counting occurrences in bullet points 2, 3, and 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which step in the math block is the first to not feature the base 3?",
+    "answer": "The fourth step: 4x - 7 = 2x - 1.",
+    "evidence_hint": "Scanning the equations top to bottom for the number 3 as a base."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the exponent of the denominator between the first and second lines of the math block?",
+    "answer": "It changes from an implied 1 in '3' to an explicit 1 in '3^1'.",
+    "evidence_hint": "Comparing the denominators of the right side in lines 1 and 2."
+  },
+  {
+    "level": "L3",
+    "question": "Is the division property of exponents applied to the left side or the right side of the equation in the example?",
+    "answer": "The right side.",
+    "evidence_hint": "Observing that the left side remains 3^{4x-7} while the right side changes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only learning objective that mentions a specific mathematical property by name?",
+    "answer": "The fourth one: 'Use the one-to-one property of logarithms...'",
+    "evidence_hint": "Scanning the bullet points for named properties."
+  },
+  {
+    "level": "L3",
+    "question": "Does the section 'Using Like Bases to Solve Exponential Equations' cover all the learning objectives listed?",
+    "answer": "No, it only covers the first one regarding like bases; others involve logarithms and applied problems not shown in this section.",
+    "evidence_hint": "Comparing the section content to the list of objectives."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the page structure, what indicates that 'Using Like Bases to Solve Exponential Equations' is a subsection of '3.7: Exponential and Logarithmic Equations'?",
+    "answer": "It is a secondary heading below the main title and introductory text.",
+    "evidence_hint": "Analyzing the heading hierarchy and font sizes."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct mathematical properties are explicitly named in the text explaining the example?",
+    "answer": "Two: division property of exponents, and one-to-one property of exponents.",
+    "evidence_hint": "Scanning the paragraph and notes for the word 'property'."
+  },
+  {
+    "level": "L3",
+    "question": "What are the two proper nouns in the image credit for Figure 3.7.1?",
+    "answer": "Richard Taylor, Flickr",
+    "evidence_hint": "Extracting capitalized names from the parenthetical credit."
+  },
+  {
+    "level": "L3",
+    "question": "In the step 'Divide by 3', what is being divided by 3?",
+    "answer": "Both sides of the equation 2x = 6.",
+    "evidence_hint": "Inferring the mathematical operation applied to the fifth equation to get the sixth."
+  },
+  {
+    "level": "L3",
+    "question": "In the final step of the math block, what operation is stated in the text to solve 2x = 6?",
+    "answer": "Divide by 3",
+    "evidence_hint": "Reading the exact text note next to the final equation x = 3."
+  },
+  {
+    "level": "L3",
+    "question": "Does the stated operation 'Divide by 3' mathematically yield x = 3 from the equation 2x = 6?",
+    "answer": "No, dividing by 2 yields x = 3. The text contains a mathematical error in its description.",
+    "evidence_hint": "Evaluating the mathematical logic of dividing 2x = 6 by 3 versus the stated result x = 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many sentences make up the introductory paragraph about Thomas Austin?",
+    "answer": "Three sentences.",
+    "evidence_hint": "Counting the periods in the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark encloses the phrase 'rabbit plague'?",
+    "answer": "Quotation marks.",
+    "evidence_hint": "Observing the punctuation in the figure caption."
+  },
+  {
+    "level": "L3",
+    "question": "In the math block, how are the explanatory notes formatted relative to the equations?",
+    "answer": "They are aligned to the right of the equations.",
+    "evidence_hint": "Observing the spatial layout of the math block."
+  },
+  {
+    "level": "L3",
+    "question": "Which equation serves as the starting point for the example problem?",
+    "answer": "3^{4x-7} = \\frac{3^{2x}}{3}",
+    "evidence_hint": "Identifying the first equation in the sequence."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the digit '3' appear in the first equation of the math block?",
+    "answer": "Three times (base on left, base on right, denominator).",
+    "evidence_hint": "Counting the occurrences of the digit '3' in 3^{4x-7} = \\frac{3^{2x}}{3}."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the number of predators and the rabbit population growth according to the text?",
+    "answer": "Few predators contributed to the population exploding.",
+    "evidence_hint": "Connecting 'few predators' to 'rabbit population exploded' in the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the food supply and the rabbit population growth according to the text?",
+    "answer": "Ample food contributed to the population exploding.",
+    "evidence_hint": "Connecting 'ample food' to 'rabbit population exploded' in the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "In the phrase 'Because Australia had few predators and ample food', what is the cause and what is the effect described in the following clause?",
+    "answer": "Cause: few predators and ample food; Effect: the rabbit population exploded.",
+    "evidence_hint": "Analyzing the cause-and-effect structure of the sentence."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text transition from the historical rabbit example to the mathematical topic?",
+    "answer": "By stating that uncontrolled population growth, like the wild rabbits, can be modeled with exponential functions.",
+    "evidence_hint": "Reading the first sentence of the paragraph below the image."
+  },
+  {
+    "level": "L3",
+    "question": "What is the purpose of solving the equations resulting from exponential functions, according to the text?",
+    "answer": "To analyze and make predictions about exponential growth.",
+    "evidence_hint": "Reading the second sentence of the paragraph below the image."
+  },
+  {
+    "level": "L3",
+    "question": "In the definition of the one-to-one property, what mathematical symbol is used to denote 'not equal to'?",
+    "answer": "≠",
+    "evidence_hint": "Locating the symbol in the expression b ≠ 1."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the left side of the equation in step 1 and step 3 of the math block; what has changed?",
+    "answer": "Nothing, it remains 3^{4x-7} in both steps.",
+    "evidence_hint": "Visually comparing the left side of lines 1 and 3."
+  }
+]

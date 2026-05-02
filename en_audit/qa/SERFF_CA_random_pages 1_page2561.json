@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company listed at the top right of the document?",
+    "answer": "Travelers Casualty and",
+    "evidence_hint": "Top right header under 'Company:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Line specified in the header?",
+    "answer": "Other Liability",
+    "evidence_hint": "Top right header under 'Line:'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "FORMS",
+    "evidence_hint": "Center title of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What does CDI stand for in the top left header?",
+    "answer": "Department of Insurance",
+    "evidence_hint": "Top left header 'Department of Insurance (CDI)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is Type Code (1)?",
+    "answer": "Application",
+    "evidence_hint": "Legend of Response Codes, Type Code column"
+  },
+  {
+    "level": "L1",
+    "question": "What is Source Code (1)?",
+    "answer": "Insurance Services Office (ISO)",
+    "evidence_hint": "Legend of Response Codes, Source Code column"
+  },
+  {
+    "level": "L1",
+    "question": "What is Category Code (7)?",
+    "answer": "Withdrawn, mandatory",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Mandatory' provided in the legend?",
+    "answer": "Mandatory - refers to forms that the insurer attaches to all policies.",
+    "evidence_hint": "Definitions section below the Category Code list"
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Optional (elective)' provided in the legend?",
+    "answer": "Optional (elective) - refers to forms that the insured requests be added to their policy.",
+    "evidence_hint": "Definitions section below the Category Code list"
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date listed in the footer?",
+    "answer": "6/5/2023 Edition",
+    "evidence_hint": "Bottom left footer"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom right?",
+    "answer": "Page 9.1",
+    "evidence_hint": "Bottom right footer"
+  },
+  {
+    "level": "L1",
+    "question": "What is the document type listed in the bottom center?",
+    "answer": "Prior Approval Rate Application",
+    "evidence_hint": "Bottom center footer"
+  },
+  {
+    "level": "L1",
+    "question": "What are the two sub-columns under 'Applicable Form'?",
+    "answer": "# and Title",
+    "evidence_hint": "Main table headers"
+  },
+  {
+    "level": "L1",
+    "question": "What are the two sub-columns under 'Coverage Change Reflects'?",
+    "answer": "Restriction?2 and Broadening?",
+    "evidence_hint": "Main table headers"
+  },
+  {
+    "level": "L1",
+    "question": "What are the two sub-columns under 'Coverage Change Includes'?",
+    "answer": "Rate Impact? and % Impact",
+    "evidence_hint": "Main table headers"
+  },
+  {
+    "level": "L1",
+    "question": "What is Category Code (4)?",
+    "answer": "Replacement, mandatory",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L1",
+    "question": "What is Source Code (3)?",
+    "answer": "Company",
+    "evidence_hint": "Legend of Response Codes, Source Code column"
+  },
+  {
+    "level": "L1",
+    "question": "What is Type Code (2)?",
+    "answer": "Endorsement",
+    "evidence_hint": "Legend of Response Codes, Type Code column"
+  },
+  {
+    "level": "L1",
+    "question": "What text is written under the 'Rate Impact' section heading?",
+    "answer": "Explain why there is or isn't a rate impact.",
+    "evidence_hint": "Text box below the main table rows"
+  },
+  {
+    "level": "L1",
+    "question": "What text is written under the 'Rule' section heading?",
+    "answer": "If applicable, specify the applicable rule(s) and manual page number(s).",
+    "evidence_hint": "Text box below the main table rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which Category Code corresponds to 'New, optional (elective)' and which corresponds to 'Withdrawn, optional (elective)'?",
+    "answer": "Category Code (3) is 'New, optional (elective)' and Category Code (9) is 'Withdrawn, optional (elective)'.",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L2",
+    "question": "Under the 'Source of Form' header, what are the four sub-columns?",
+    "answer": "Type, Source, CDI File #1, and Category3.",
+    "evidence_hint": "Main table headers under 'Source of Form'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two row labels under the first numbered item (1) in the main table?",
+    "answer": "Proposed and Current.",
+    "evidence_hint": "Main table rows under column '#'"
+  },
+  {
+    "level": "L2",
+    "question": "In the Legend of Response Codes, what do Type Code (4), Source Code (4), and Category Code (10) have in common?",
+    "answer": "They all state 'Other (Describe in box below)'.",
+    "evidence_hint": "Legend of Response Codes across all three columns"
+  },
+  {
+    "level": "L2",
+    "question": "If an insurer attaches a form to all policies, which definition applies and what is the corresponding 'New' Category Code?",
+    "answer": "The 'Mandatory' definition applies, and the corresponding code is (1) New, mandatory.",
+    "evidence_hint": "Definitions section and Category Code list"
+  },
+  {
+    "level": "L2",
+    "question": "What specific information must be provided under the 'Explain Revision/New Form' section?",
+    "answer": "Provide a summary - when does it attach, how does it broaden or restrict coverage, and why are you seeking to revise or adopt it.",
+    "evidence_hint": "Text box for 'Explain Revision/New Form'"
+  },
+  {
+    "level": "L2",
+    "question": "What must be justified and supported under the 'Premium Determination' section?",
+    "answer": "Any changes or introduction of rates/premium charge must be justified and supported.",
+    "evidence_hint": "Text box for 'Premium Determination'"
+  },
+  {
+    "level": "L2",
+    "question": "If additional space is needed for Premium Determination, what should be submitted?",
+    "answer": "A supplemental exhibit should be submitted.",
+    "evidence_hint": "Text box for 'Premium Determination'"
+  },
+  {
+    "level": "L2",
+    "question": "Which Category Codes are associated with 'Replacement'?",
+    "answer": "(4) Replacement, mandatory, (5) Replacement, optional (required), and (6) Replacement, optional (elective).",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L2",
+    "question": "Which Category Codes are associated with 'Withdrawn'?",
+    "answer": "(7) Withdrawn, mandatory, (8) Withdrawn, optional (required), and (9) Withdrawn, optional (elective).",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between 'Optional (required)' and 'Optional (elective)' based on the definitions?",
+    "answer": "'Optional (required)' refers to forms the insurer requires for some policies, while 'Optional (elective)' refers to forms the insured requests.",
+    "evidence_hint": "Definitions section below the Category Code list"
+  },
+  {
+    "level": "L2",
+    "question": "How many total Category Codes are listed in the Legend?",
+    "answer": "There are 10 Category Codes listed.",
+    "evidence_hint": "Legend of Response Codes, Category Code column numbered 1 through 10"
+  },
+  {
+    "level": "L2",
+    "question": "How many total Type Codes are listed in the Legend?",
+    "answer": "There are 4 Type Codes listed.",
+    "evidence_hint": "Legend of Response Codes, Type Code column numbered 1 through 4"
+  },
+  {
+    "level": "L2",
+    "question": "How many total Source Codes are listed in the Legend?",
+    "answer": "There are 4 Source Codes listed.",
+    "evidence_hint": "Legend of Response Codes, Source Code column numbered 1 through 4"
+  },
+  {
+    "level": "L2",
+    "question": "What are the four main column headers in the table below the Legend?",
+    "answer": "Applicable Form, Source of Form, Coverage Change Reflects, and Coverage Change Includes.",
+    "evidence_hint": "Main table top-level headers"
+  },
+  {
+    "level": "L2",
+    "question": "Which main column contains the sub-column 'CDI File #1'?",
+    "answer": "Source of Form.",
+    "evidence_hint": "Main table headers"
+  },
+  {
+    "level": "L2",
+    "question": "Which main column contains the sub-column '% Impact'?",
+    "answer": "Coverage Change Includes.",
+    "evidence_hint": "Main table headers"
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the prompt for 'Premium Determination'?",
+    "answer": "(Factor or Charge - $, %, or description) - Any changes or introduction of rates/premium charge must be justified and supported. If additional space is needed submit a supplemental exhibit.",
+    "evidence_hint": "Text box for 'Premium Determination'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three types of 'New' forms listed under Category Code?",
+    "answer": "(1) New, mandatory, (2) New, optional (required), and (3) New, optional (elective).",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three types of 'Replacement' forms listed under Category Code?",
+    "answer": "(4) Replacement, mandatory, (5) Replacement, optional (required), and (6) Replacement, optional (elective).",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three types of 'Withdrawn' forms listed under Category Code?",
+    "answer": "(7) Withdrawn, mandatory, (8) Withdrawn, optional (required), and (9) Withdrawn, optional (elective).",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L2",
+    "question": "Which Source Code refers to an advisory organization other than ISO?",
+    "answer": "(2) Other Advisory Organization.",
+    "evidence_hint": "Legend of Response Codes, Source Code column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the specific name of the advisory organization listed for Source Code (1)?",
+    "answer": "Insurance Services Office (ISO).",
+    "evidence_hint": "Legend of Response Codes, Source Code column"
+  },
+  {
+    "level": "L2",
+    "question": "In the main table, what superscript number is attached to 'CDI File #'?",
+    "answer": "1",
+    "evidence_hint": "Main table headers under 'Source of Form'"
+  },
+  {
+    "level": "L2",
+    "question": "In the main table, what superscript number is attached to 'Restriction?'?",
+    "answer": "2",
+    "evidence_hint": "Main table headers under 'Coverage Change Reflects'"
+  },
+  {
+    "level": "L2",
+    "question": "In the main table, what superscript number is attached to 'Category'?",
+    "answer": "3",
+    "evidence_hint": "Main table headers under 'Source of Form'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state and department listed at the top left of the page?",
+    "answer": "State of California, Department of Insurance (CDI).",
+    "evidence_hint": "Top left header"
+  },
+  {
+    "level": "L2",
+    "question": "What is the company and line listed at the top right of the page?",
+    "answer": "Company: Travelers Casualty and, Line: Other Liability.",
+    "evidence_hint": "Top right header"
+  },
+  {
+    "level": "L2",
+    "question": "Which section asks the user to 'Explain why there is or isn't a rate impact'?",
+    "answer": "Rate Impact.",
+    "evidence_hint": "Text box below the main table rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which section asks the user to 'specify the applicable rule(s) and manual page number(s)'?",
+    "answer": "Rule.",
+    "evidence_hint": "Text box below the main table rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns in total are there in the second row of the main table (the sub-columns row)?",
+    "answer": "There are 10 columns: #, Title, Type, Source, CDI File #1, Category3, Restriction?2, Broadening?, Rate Impact?, and % Impact.",
+    "evidence_hint": "Counting the sub-columns across the main table"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the definitions of 'Mandatory' and 'Optional (required)'. Who dictates the attachment of the form in both cases?",
+    "answer": "The insurer dictates the attachment in both cases.",
+    "evidence_hint": "Definitions section: 'insurer attaches' vs 'insurer requires'"
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the definitions of 'Optional (required)' and 'Optional (elective)'. Who initiates or requires the form attachment?",
+    "answer": "The insurer requires 'Optional (required)', whereas the insured requests 'Optional (elective)'.",
+    "evidence_hint": "Definitions section: 'insurer requires' vs 'insured requests'"
+  },
+  {
+    "level": "L3",
+    "question": "How many Category Codes involve an 'optional' status (either required or elective)?",
+    "answer": "There are 6 codes: (2), (3), (5), (6), (8), and (9).",
+    "evidence_hint": "Counting 'optional' entries in the Category Code list"
+  },
+  {
+    "level": "L3",
+    "question": "How many Category Codes involve a 'mandatory' status?",
+    "answer": "There are 3 codes: (1), (4), and (7).",
+    "evidence_hint": "Counting 'mandatory' entries in the Category Code list"
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the 'Legend of Response Codes' and the 'Source of Form' columns?",
+    "answer": "The 'Source of Form' sub-columns 'Type', 'Source', and 'Category3' correspond directly to the 'Type Code', 'Source Code', and 'Category Code' lists in the Legend.",
+    "evidence_hint": "Mapping table headers to legend headers"
+  },
+  {
+    "level": "L3",
+    "question": "If a form is a replacement that the insured requests, what is its Category Code?",
+    "answer": "(6) Replacement, optional (elective).",
+    "evidence_hint": "Combining 'Replacement' with the definition of 'insured requests' (Optional elective)"
+  },
+  {
+    "level": "L3",
+    "question": "If a form is a new endorsement from ISO that is attached to all policies, what would be its Type, Source, and Category codes?",
+    "answer": "Type: (2), Source: (1), Category: (1).",
+    "evidence_hint": "Mapping 'endorsement', 'ISO', and 'new, attached to all policies' (mandatory) to the legend"
+  },
+  {
+    "level": "L3",
+    "question": "If a company withdraws a policy form that was required on some policies, what would be its Type, Source, and Category codes?",
+    "answer": "Type: (3), Source: (3), Category: (8).",
+    "evidence_hint": "Mapping 'policy', 'company', and 'withdrawn, required on some policies' (optional required) to the legend"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 'New' Category Codes to 'Withdrawn' Category Codes?",
+    "answer": "The ratio is 3 to 3, or 1:1.",
+    "evidence_hint": "Counting 3 'New' codes and 3 'Withdrawn' codes in the Category Code list"
+  },
+  {
+    "level": "L3",
+    "question": "Are there more Category Codes for 'Replacement' or 'Withdrawn'?",
+    "answer": "They are equal; there are 3 codes for each.",
+    "evidence_hint": "Counting 'Replacement' and 'Withdrawn' codes in the Category Code list"
+  },
+  {
+    "level": "L3",
+    "question": "Which section of the form requires a monetary or percentage value to be discussed?",
+    "answer": "Premium Determination, which asks for 'Factor or Charge - $, %, or description'.",
+    "evidence_hint": "Text box for 'Premium Determination'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table structure, does the 'Proposed' row or the 'Current' row have a number assigned to it in the leftmost column?",
+    "answer": "The 'Proposed' row is aligned with the number (1) in the leftmost column.",
+    "evidence_hint": "Main table rows under column '#'"
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct text box sections are provided below the 'Current' row for explanations?",
+    "answer": "There are four sections: Explain Revision/New Form, Premium Determination, Rate Impact, and Rule.",
+    "evidence_hint": "Counting the text boxes below the main table rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which explanation box specifically asks for a 'summary'?",
+    "answer": "Explain Revision/New Form.",
+    "evidence_hint": "Text box for 'Explain Revision/New Form'"
+  },
+  {
+    "level": "L3",
+    "question": "Which explanation box specifically mentions 'manual page number(s)'?",
+    "answer": "Rule.",
+    "evidence_hint": "Text box for 'Rule'"
+  },
+  {
+    "level": "L3",
+    "question": "If a user selects Category Code (10), what action must they take according to the legend?",
+    "answer": "They must 'Describe in box below'.",
+    "evidence_hint": "Legend of Response Codes, Category Code (10)"
+  },
+  {
+    "level": "L3",
+    "question": "How many total response codes (Type, Source, and Category combined) require the user to 'Describe in box below'?",
+    "answer": "Three: Type Code (4), Source Code (4), and Category Code (10).",
+    "evidence_hint": "Scanning all three columns in the Legend for 'Describe in box below'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only Source Code that explicitly names a specific organization?",
+    "answer": "(1) Insurance Services Office (ISO).",
+    "evidence_hint": "Legend of Response Codes, Source Code column"
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'CDI File #1' column grouped under 'Applicable Form' or 'Source of Form'?",
+    "answer": "Source of Form.",
+    "evidence_hint": "Hierarchical structure of main table headers"
+  },
+  {
+    "level": "L3",
+    "question": "Is the '% Impact' column grouped under 'Coverage Change Reflects' or 'Coverage Change Includes'?",
+    "answer": "Coverage Change Includes.",
+    "evidence_hint": "Hierarchical structure of main table headers"
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark is used at the end of the sub-column headers under 'Coverage Change Reflects' and 'Coverage Change Includes'?",
+    "answer": "A question mark '?'.",
+    "evidence_hint": "Main table headers: Restriction?2, Broadening?, Rate Impact?, % Impact"
+  },
+  {
+    "level": "L3",
+    "question": "How many sub-columns end with a question mark '?' in the main table?",
+    "answer": "Four: Restriction?2, Broadening?, Rate Impact?, and % Impact.",
+    "evidence_hint": "Scanning sub-column headers in the main table"
+  },
+  {
+    "level": "L3",
+    "question": "Which sub-column header contains a superscript '3'?",
+    "answer": "Category3.",
+    "evidence_hint": "Main table headers under 'Source of Form'"
+  },
+  {
+    "level": "L3",
+    "question": "Which sub-column header contains a superscript '2'?",
+    "answer": "Restriction?2.",
+    "evidence_hint": "Main table headers under 'Coverage Change Reflects'"
+  },
+  {
+    "level": "L3",
+    "question": "Which sub-column header contains a superscript '1'?",
+    "answer": "CDI File #1.",
+    "evidence_hint": "Main table headers under 'Source of Form'"
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Premium Determination' section, what three formats are suggested for 'Factor or Charge'?",
+    "answer": "$, %, or description.",
+    "evidence_hint": "Text box for 'Premium Determination'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical connection between the 'Rate Impact?' column and the text boxes below?",
+    "answer": "The 'Rate Impact' text box requires the user to 'Explain why there is or isn't a rate impact,' directly addressing the 'Rate Impact?' column.",
+    "evidence_hint": "Mapping table column 'Rate Impact?' to the 'Rate Impact' text box"
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical connection between the 'Coverage Change Reflects' columns and the text boxes below?",
+    "answer": "The 'Explain Revision/New Form' text box asks 'how does it broaden or restrict coverage,' directly addressing the 'Restriction?2' and 'Broadening?' columns.",
+    "evidence_hint": "Mapping table columns 'Restriction?2' and 'Broadening?' to the 'Explain Revision/New Form' text box"
+  },
+  {
+    "level": "L3",
+    "question": "If a form is an application created by the company that is new and mandatory, what are the three corresponding codes?",
+    "answer": "Type: (1), Source: (3), Category: (1).",
+    "evidence_hint": "Mapping 'application', 'company', and 'new, mandatory' to the legend"
+  },
+  {
+    "level": "L3",
+    "question": "If a form is an endorsement from an advisory organization (not ISO) that replaces an elective form, what are the three corresponding codes?",
+    "answer": "Type: (2), Source: (2), Category: (6).",
+    "evidence_hint": "Mapping 'endorsement', 'Other Advisory Organization', and 'Replacement, optional (elective)' to the legend"
+  },
+  {
+    "level": "L3",
+    "question": "How many definitions are provided at the bottom of the Legend of Response Codes?",
+    "answer": "Three: Mandatory, Optional (required), and Optional (elective).",
+    "evidence_hint": "Counting the definitions below the Category Code list"
+  },
+  {
+    "level": "L3",
+    "question": "Which definition is the only one that involves the 'insured' rather than the 'insurer'?",
+    "answer": "Optional (elective).",
+    "evidence_hint": "Definitions section: 'insured requests' vs 'insurer attaches/requires'"
+  },
+  {
+    "level": "L3",
+    "question": "What word is used in the definitions to distinguish between 'Mandatory' and 'Optional (required)' regarding the number of policies affected?",
+    "answer": "'all' policies for Mandatory vs. 'some' policies for Optional (required).",
+    "evidence_hint": "Definitions section comparing 'all policies' and 'some policies'"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide a Category Code for a 'Replacement' form that is 'mandatory'?",
+    "answer": "Yes, (4) Replacement, mandatory.",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide a Source Code for a form originating from the insured?",
+    "answer": "No, the Source Codes are ISO, Other Advisory Organization, Company, or Other.",
+    "evidence_hint": "Legend of Response Codes, Source Code column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns under the 'Applicable Form' header?",
+    "answer": "Two: # and Title.",
+    "evidence_hint": "Counting sub-columns under 'Applicable Form'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns under the 'Source of Form' header?",
+    "answer": "Four: Type, Source, CDI File #1, and Category3.",
+    "evidence_hint": "Counting sub-columns under 'Source of Form'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns under the 'Coverage Change Reflects' header?",
+    "answer": "Two: Restriction?2 and Broadening?.",
+    "evidence_hint": "Counting sub-columns under 'Coverage Change Reflects'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns under the 'Coverage Change Includes' header?",
+    "answer": "Two: Rate Impact? and % Impact.",
+    "evidence_hint": "Counting sub-columns under 'Coverage Change Includes'"
+  },
+  {
+    "level": "L3",
+    "question": "If you sum the number of sub-columns across all four main headers, what is the total?",
+    "answer": "10 sub-columns.",
+    "evidence_hint": "Adding 2 + 4 + 2 + 2 sub-columns"
+  },
+  {
+    "level": "L3",
+    "question": "Which text box requires justification and support?",
+    "answer": "Premium Determination.",
+    "evidence_hint": "Text box for 'Premium Determination' states 'must be justified and supported'"
+  },
+  {
+    "level": "L3",
+    "question": "Which text box asks 'when does it attach'?",
+    "answer": "Explain Revision/New Form.",
+    "evidence_hint": "Text box for 'Explain Revision/New Form'"
+  },
+  {
+    "level": "L3",
+    "question": "Which text box asks 'why are you seeking to revise or adopt it'?",
+    "answer": "Explain Revision/New Form.",
+    "evidence_hint": "Text box for 'Explain Revision/New Form'"
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'Current' row positioned above or below the 'Proposed' row?",
+    "answer": "Below.",
+    "evidence_hint": "Main table rows under column '#'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest number used as a Category Code?",
+    "answer": "10.",
+    "evidence_hint": "Legend of Response Codes, Category Code column ends at (10)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest number used as a Type Code?",
+    "answer": "4.",
+    "evidence_hint": "Legend of Response Codes, Type Code column ends at (4)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest number used as a Source Code?",
+    "answer": "4.",
+    "evidence_hint": "Legend of Response Codes, Source Code column ends at (4)"
+  },
+  {
+    "level": "L3",
+    "question": "If a form is withdrawn and it was mandatory, what is the Category Code?",
+    "answer": "(7) Withdrawn, mandatory.",
+    "evidence_hint": "Legend of Response Codes, Category Code column"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the layout, are the text boxes meant to be filled out for each form listed in the table above them?",
+    "answer": "Yes, they are positioned directly under the row for form '(1)' to provide detailed explanations for that specific proposed/current form.",
+    "evidence_hint": "Structural layout showing text boxes nested under row (1)"
+  }
+]

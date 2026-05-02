@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Swiss Re Institute sigma No 1/2025 Key takeaways",
+    "evidence_hint": "Top header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source for the first chart?",
+    "answer": "Swiss Re Institute",
+    "evidence_hint": "Source line below the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source for the second chart?",
+    "answer": "FIO Data, Swiss Re Institute",
+    "evidence_hint": "Source line below the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the time period covered by the first chart?",
+    "answer": "1995-2024",
+    "evidence_hint": "Title of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the geographical focus of the second chart?",
+    "answer": "Florida",
+    "evidence_hint": "Title of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What year is the data from in the second chart?",
+    "answer": "2022",
+    "evidence_hint": "Title of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of Florida's zip codes had premiums per policy above USD 10 000?",
+    "answer": "11%",
+    "evidence_hint": "Text in the second section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact spelling of the X-axis label for the first chart?",
+    "answer": "Deviations from tend",
+    "evidence_hint": "X-axis label of the first chart (contains a typo)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Y-axis label for the first chart?",
+    "answer": "Number of years",
+    "evidence_hint": "Y-axis label of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the X-axis label for the second chart?",
+    "answer": "Premium per policy in USD",
+    "evidence_hint": "X-axis label of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Y-axis label for the second chart?",
+    "answer": "Number of zip codes in Florida",
+    "evidence_hint": "Y-axis label of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 'Primary perils' in the first chart?",
+    "answer": "Light green",
+    "evidence_hint": "Legend of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 'Secondary perils' in the first chart?",
+    "answer": "Dark green",
+    "evidence_hint": "Legend of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "How many years in the past 30 years had primary peril losses more than double the trend, according to the text?",
+    "answer": "Five",
+    "evidence_hint": "Text in the first section."
+  },
+  {
+    "level": "L1",
+    "question": "What type of zip codes typically have the highest risk of storm surge and/or wind damage?",
+    "answer": "Coastal zip codes",
+    "evidence_hint": "Text in the second section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest value on the Y-axis of the second chart?",
+    "answer": "140",
+    "evidence_hint": "Y-axis of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest percentage deviation labeled on the X-axis of the first chart?",
+    "answer": "700%",
+    "evidence_hint": "X-axis of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage deviation labeled on the X-axis of the first chart?",
+    "answer": "-150%",
+    "evidence_hint": "X-axis of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication number of the Swiss Re Institute sigma report?",
+    "answer": "No 1/2025",
+    "evidence_hint": "Top header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of currency used in the second chart?",
+    "answer": "USD",
+    "evidence_hint": "Title and X-axis of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific years are labeled as having primary peril deviations from trend above 200%?",
+    "answer": "2011, 2017, 2004, 2005",
+    "evidence_hint": "Labels above the bars on the right side of the first chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the deviation from trend for the year 2005?",
+    "answer": "675%",
+    "evidence_hint": "Label '2005' above the bar at 675%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the deviation from trend for the year 1999?",
+    "answer": "175%",
+    "evidence_hint": "Label '1999' above the bar at 175%."
+  },
+  {
+    "level": "L2",
+    "question": "Which year is labeled at the 275% deviation mark?",
+    "answer": "2004",
+    "evidence_hint": "Label '2004' above the bar at 275%."
+  },
+  {
+    "level": "L2",
+    "question": "Which two years are labeled at the 225% deviation mark?",
+    "answer": "2011, 2017",
+    "evidence_hint": "Label '2011, 2017' above the bar at 225%."
+  },
+  {
+    "level": "L2",
+    "question": "Which year is labeled at the 125% deviation mark?",
+    "answer": "2011",
+    "evidence_hint": "Label '2011' above the bar at 125%."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the legend, which peril type has a bar at the -75% deviation mark?",
+    "answer": "Primary perils",
+    "evidence_hint": "Light green bar at -75% matches the 'Primary perils' legend."
+  },
+  {
+    "level": "L2",
+    "question": "Does the secondary perils category have any years with a deviation from trend of 100% or more?",
+    "answer": "No",
+    "evidence_hint": "No dark green bars exist at or above 100% on the X-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium per policy bracket with the highest number of zip codes in Florida?",
+    "answer": "2500",
+    "evidence_hint": "The tallest bar in the second chart is above the '2500' label."
+  },
+  {
+    "level": "L2",
+    "question": "Which premium bracket between 1500 and 9500 has the lowest number of zip codes?",
+    "answer": "9500",
+    "evidence_hint": "Looking at the bars from 1500 to 9500, the shortest is at 9500."
+  },
+  {
+    "level": "L2",
+    "question": "How does the number of zip codes in the >15000 bracket compare to the 14500 bracket?",
+    "answer": "There are more zip codes in the >15000 bracket than in the 14500 bracket.",
+    "evidence_hint": "The bar for >15000 is visibly taller than the bar for 14500."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between catastrophe losses per policy and homeowner insurance prices at the state level?",
+    "answer": "There is a strong correlation.",
+    "evidence_hint": "First sentence of the second text section."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, where are extremely high premium levels localised?",
+    "answer": "In states with higher average premiums, typically coastal zip codes with highest risk of storm surge and/or wind damage.",
+    "evidence_hint": "Text in the second section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the deviation from trend bracket where secondary perils have the highest number of years?",
+    "answer": "0%",
+    "evidence_hint": "The tallest dark green bar is at 0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the deviation from trend bracket where primary perils have the highest number of years?",
+    "answer": "0%",
+    "evidence_hint": "The tallest light green bar is at 0%."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any years where secondary perils deviated by -100%?",
+    "answer": "No",
+    "evidence_hint": "There is no dark green bar at -100%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum number of years recorded for any single deviation bracket for primary perils?",
+    "answer": "Approximately 11 years",
+    "evidence_hint": "The tallest light green bar (at 0%) reaches just above the 10 line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum number of years recorded for any single deviation bracket for secondary perils?",
+    "answer": "Approximately 11 years",
+    "evidence_hint": "The tallest dark green bar (at 0%) reaches just above the 10 line."
+  },
+  {
+    "level": "L2",
+    "question": "Which peril type shows a wider range of deviations from the trend?",
+    "answer": "Primary perils",
+    "evidence_hint": "Light green bars span from -100% to 675%, while dark green bars only span from -50% to 50%."
+  },
+  {
+    "level": "L2",
+    "question": "In the first chart, what is the increment between the percentage labels on the X-axis?",
+    "answer": "25%",
+    "evidence_hint": "Labels go 0%, 25%, 50%, 75%, etc."
+  },
+  {
+    "level": "L2",
+    "question": "In the second chart, what is the increment between the premium labels on the X-axis?",
+    "answer": "1000 USD",
+    "evidence_hint": "Labels go 1500, 2500, 3500, etc."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest premium per policy bracket shown on the X-axis of the second chart?",
+    "answer": "1500",
+    "evidence_hint": "First label on the X-axis of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest premium per policy bracket shown on the X-axis of the second chart?",
+    "answer": ">15000",
+    "evidence_hint": "Last label on the X-axis of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "How many data sources are cited in total across both charts?",
+    "answer": "Two (Swiss Re Institute and FIO Data)",
+    "evidence_hint": "Source lines below both charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which peril types have a bar at the 50% deviation mark?",
+    "answer": "Both primary and secondary perils",
+    "evidence_hint": "There are both light green and dark green bars at 50%."
+  },
+  {
+    "level": "L2",
+    "question": "Which peril type is responsible for the peak loss years mentioned in the text?",
+    "answer": "Primary perils",
+    "evidence_hint": "Text mentions 'peak loss years' in relation to primary perils being more than double the trend."
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of the Y-axis in the first chart?",
+    "answer": "0 to 12",
+    "evidence_hint": "Y-axis labels of the first chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of the Y-axis in the second chart?",
+    "answer": "0 to 140",
+    "evidence_hint": "Y-axis labels of the second chart."
+  },
+  {
+    "level": "L2",
+    "question": "How many bars represent secondary perils in the first chart?",
+    "answer": "5 bars",
+    "evidence_hint": "Count of dark green bars (-50%, -25%, 0%, 25%, 50%)."
+  },
+  {
+    "level": "L2",
+    "question": "How many bars represent primary perils in the first chart?",
+    "answer": "13 bars",
+    "evidence_hint": "Count of light green bars across the X-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How many total years are represented by the labeled peak loss years (>100% deviation) in the first chart?",
+    "answer": "6 years",
+    "evidence_hint": "Labels are 2011, 1999, 2011, 2017, 2004, 2005. Counting them gives 6."
+  },
+  {
+    "level": "L3",
+    "question": "The text states there are five years where primary perils were more than double the trend, but how many years are actually labeled above 100% in the chart?",
+    "answer": "Six years",
+    "evidence_hint": "Text says 'five such years', but labels show 2011 (twice), 1999, 2017, 2004, 2005."
+  },
+  {
+    "level": "L3",
+    "question": "Which year is anomalously labeled twice in the primary perils chart for deviations >100%?",
+    "answer": "2011",
+    "evidence_hint": "2011 is labeled at 125% and again at 225%."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in deviation from trend between the highest labeled peak year and the lowest labeled peak year.",
+    "answer": "550%",
+    "evidence_hint": "Highest is 675% (2005), lowest is 125% (2011). 675 - 125 = 550."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the highest Y-axis value in the second chart to the highest Y-axis value in the first chart?",
+    "answer": "Approximately 11.67",
+    "evidence_hint": "140 / 12 = 11.666..."
+  },
+  {
+    "level": "L3",
+    "question": "In the second chart, approximately how many more zip codes are in the 2500 bracket compared to the 3500 bracket?",
+    "answer": "Approximately 47 zip codes",
+    "evidence_hint": "2500 bar is ~125, 3500 bar is ~78. 125 - 78 = 47."
+  },
+  {
+    "level": "L3",
+    "question": "Is the distribution of premium per policy in Florida right-skewed or left-skewed?",
+    "answer": "Right-skewed",
+    "evidence_hint": "The bulk of the data is on the left (lower premiums) with a long tail extending to the right (>15000)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the distribution of annual losses from primary perils right-skewed or left-skewed?",
+    "answer": "Right-skewed",
+    "evidence_hint": "The bulk of the data is around 0%, with a long tail extending to the right up to 675%."
+  },
+  {
+    "level": "L3",
+    "question": "Which deviation bracket contains the median number of years for secondary perils?",
+    "answer": "0%",
+    "evidence_hint": "The distribution is symmetric around 0% (-50% to 50%), making 0% the median."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of years where primary perils deviated by -25% versus 25%. Which is higher?",
+    "answer": "-25% is higher",
+    "evidence_hint": "Light green bar at -25% is ~8, at 25% is ~4."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of years where secondary perils deviated by -25% versus 25%. How do they compare?",
+    "answer": "They are approximately equal",
+    "evidence_hint": "Dark green bars at -25% and 25% are both at a height of ~4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of years where secondary perils deviated from the trend by a negative percentage?",
+    "answer": "Approximately 5 years",
+    "evidence_hint": "Sum of dark green bars at -50% (~1) and -25% (~4)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of years where secondary perils deviated from the trend by a positive percentage?",
+    "answer": "Approximately 5 years",
+    "evidence_hint": "Sum of dark green bars at 25% (~4) and 50% (~1)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the symmetry of the secondary perils distribution, what can be inferred about its mean deviation?",
+    "answer": "It is likely close to 0%",
+    "evidence_hint": "The bars are symmetrically distributed around 0% (-50% to 50%)."
+  },
+  {
+    "level": "L3",
+    "question": "How many premium brackets in the second chart have fewer than 20 zip codes?",
+    "answer": "7 brackets",
+    "evidence_hint": "Brackets 8500, 9500, 10500, 11500, 12500, 13500, 14500 all have bars below the 20 line."
+  },
+  {
+    "level": "L3",
+    "question": "Which premium bracket has exactly 40 zip codes?",
+    "answer": "5500",
+    "evidence_hint": "The bar for 5500 aligns perfectly with the 40 line on the Y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the labels of the years at the 225% deviation mark?",
+    "answer": "4028",
+    "evidence_hint": "Labels are 2011 and 2017. 2011 + 2017 = 4028."
+  },
+  {
+    "level": "L3",
+    "question": "If the trend is considered 100%, what does a deviation of 100% mean in terms of the trend?",
+    "answer": "It means the losses were double the trend.",
+    "evidence_hint": "Text states 'more than double the trend (>100% on X-axis)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in USD between the highest and lowest specific premium brackets labeled on the X-axis of the second chart?",
+    "answer": "13000 USD",
+    "evidence_hint": "14500 (highest specific) - 1500 (lowest) = 13000."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the number of zip codes in the >15000 bracket compared to the 14500 bracket?",
+    "answer": "Approximately 4.4 times greater",
+    "evidence_hint": ">15000 is ~22, 14500 is ~5. 22 / 5 = 4.4."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top 3 premium brackets by the number of zip codes in descending order.",
+    "answer": "2500, 3500, 4500",
+    "evidence_hint": "Tallest bars are at 2500 (~125), 3500 (~78), and 4500 (~58)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top 3 deviation brackets for primary perils by the number of years in descending order.",
+    "answer": "0%, -25%, -75%",
+    "evidence_hint": "Tallest light green bars are at 0% (~11), -25% (~8), and -75% (~6)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate sum of the heights of the primary peril bars, and how does it compare to the 30-year period mentioned in the text?",
+    "answer": "The sum is approximately 48, which is greater than the 30-year period.",
+    "evidence_hint": "Summing the light green bars gives ~48, indicating a discrepancy with the 'past 30 years' text."
+  },
+  {
+    "level": "L3",
+    "question": "If the primary and secondary peril bars at 0% deviation were stacked, what would be their approximate combined height?",
+    "answer": "22 years",
+    "evidence_hint": "Primary is ~11, secondary is ~11. 11 + 11 = 22."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate sum of the heights of the secondary peril bars?",
+    "answer": "21 years",
+    "evidence_hint": "Summing dark green bars: 1 + 4 + 11 + 4 + 1 = 21."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any deviation brackets where the number of years for secondary perils exceeds primary perils?",
+    "answer": "No",
+    "evidence_hint": "In every bracket where secondary perils exist, the primary peril bar is equal or taller."
+  },
+  {
+    "level": "L3",
+    "question": "In which deviation bracket are the number of years for primary and secondary perils exactly equal?",
+    "answer": "0%",
+    "evidence_hint": "Both light and dark green bars at 0% are at the same height (~11)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the X-axis labels from 1500 to 2500 in the second chart?",
+    "answer": "66.67%",
+    "evidence_hint": "(2500 - 1500) / 1500 = 0.6667."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the X-axis labels from 2500 to 3500 in the second chart?",
+    "answer": "40%",
+    "evidence_hint": "(3500 - 2500) / 2500 = 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "How many premium brackets have a number of zip codes strictly between 40 and 70?",
+    "answer": "2 brackets",
+    "evidence_hint": "1500 is ~45, 4500 is ~58. (3500 is ~78, 5500 is 40)."
+  },
+  {
+    "level": "L3",
+    "question": "How many deviation brackets have exactly 1 year recorded for primary perils?",
+    "answer": "5 brackets",
+    "evidence_hint": "Bars with height 1 are at 75%, 125%, 175%, 275%, 675%."
+  },
+  {
+    "level": "L3",
+    "question": "Which peril type has a higher variance in its deviation from the trend?",
+    "answer": "Primary perils",
+    "evidence_hint": "Primary perils spread from -100% to 675%, while secondary perils only spread from -50% to 50%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average increment of the Y-axis gridlines in the first chart?",
+    "answer": "2",
+    "evidence_hint": "Gridlines are 0, 2, 4, 6, 8, 10, 12."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average increment of the Y-axis gridlines in the second chart?",
+    "answer": "20",
+    "evidence_hint": "Gridlines are 0, 20, 40, 60, etc."
+  },
+  {
+    "level": "L3",
+    "question": "If a zip code has a premium of USD 10 500, is it in the top 11% of Florida's zip codes?",
+    "answer": "Yes",
+    "evidence_hint": "Text states that 11% of zip codes have premiums above USD 10 000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the number of zip codes in the 2500 bracket to the 5500 bracket?",
+    "answer": "Approximately 3.125",
+    "evidence_hint": "125 / 40 = 3.125."
+  },
+  {
+    "level": "L3",
+    "question": "How many bars in the first chart represent a deviation of 300% or more?",
+    "answer": "1 bar",
+    "evidence_hint": "Only the bar at 675% is above 300%."
+  },
+  {
+    "level": "L3",
+    "question": "How many bars in the first chart represent a deviation of exactly 0%?",
+    "answer": "2 bars",
+    "evidence_hint": "There is one light green and one dark green bar at 0%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of years between the highest peak loss year (2005) and the year 2004?",
+    "answer": "0",
+    "evidence_hint": "Both 2005 and 2004 have a bar height of 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the lowest and highest specific premium brackets labeled on the X-axis (excluding >15000)?",
+    "answer": "8000",
+    "evidence_hint": "(1500 + 14500) / 2 = 8000."
+  },
+  {
+    "level": "L3",
+    "question": "If the premium brackets were perfectly normally distributed, where would the median lie compared to the actual right-skewed distribution?",
+    "answer": "The median would be in the center (around 8000), but the actual median is much lower (around 3500) due to the right skew.",
+    "evidence_hint": "Visual analysis of the right-skewed distribution in the second chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total number of zip codes with premiums of 1500 or 2500?",
+    "answer": "170",
+    "evidence_hint": "1500 is ~45, 2500 is ~125. 45 + 125 = 170."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total number of zip codes with premiums of 13500, 14500, or >15000?",
+    "answer": "37",
+    "evidence_hint": "13500 is ~10, 14500 is ~5, >15000 is ~22. 10 + 5 + 22 = 37."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the number of zip codes in the 2500 bracket compared to the >15000 bracket?",
+    "answer": "Approximately 5.68 times",
+    "evidence_hint": "125 / 22 = 5.68."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of primary peril years at -25% and secondary peril years at -25%?",
+    "answer": "Approximately 4 years",
+    "evidence_hint": "Primary is ~8, secondary is ~4. 8 - 4 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of primary peril years at 25% and secondary peril years at 25%?",
+    "answer": "0 years",
+    "evidence_hint": "Both primary and secondary are ~4. 4 - 4 = 0."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if a state has high exposure to natural catastrophe risks, what can be expected of its homeowner premiums?",
+    "answer": "They are generally highest.",
+    "evidence_hint": "Text states 'States with highest exposures... are also where, in general, homeowner premiums are highest.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the peak loss years and global losses from all natural catastrophe events?",
+    "answer": "The peak loss years for primary perils happen to be the years where global losses from all natural catastrophe events were highest.",
+    "evidence_hint": "Text in the first section."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text describe the trajectory of losses from both primary and secondary perils?",
+    "answer": "They are on an upward trajectory.",
+    "evidence_hint": "First sentence of the first text section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the visual evidence in the first chart that primary perils drive most deviations from the trend?",
+    "answer": "Primary perils have a long right tail with extreme positive deviations up to 675%, while secondary perils are concentrated around 0%.",
+    "evidence_hint": "Comparison of the spread of light green vs dark green bars."
+  }
+]

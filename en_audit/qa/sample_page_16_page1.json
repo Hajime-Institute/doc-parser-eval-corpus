@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the state mentioned at the top of the document?",
+    "answer": "State of Arkansas.",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Allmerica Financial Benefit Insurance Company.",
+    "evidence_hint": "Top center of the page under the state name."
+  },
+  {
+    "level": "L1",
+    "question": "What type of automobile is this document for?",
+    "answer": "Private Passenger Automobile.",
+    "evidence_hint": "Top center of the page under the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "Annual Mileage.",
+    "evidence_hint": "Top center of the page above the table headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exhibit number?",
+    "answer": "Exhibit 47.",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom?",
+    "answer": "Page 2 of 5.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for UW Tier Group 002, Vehicle Type Group AO, Minimum Vehicle Miles 1000?",
+    "answer": "1.000.",
+    "evidence_hint": "First row of the table, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD factor for UW Tier Group 002, Vehicle Type Group PP, Minimum Vehicle Miles 0?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, PP, Min Miles 0, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the CSL factor for UW Tier Group 003, Vehicle Type Group AO, Minimum Vehicle Miles 1000?",
+    "answer": "1.000.",
+    "evidence_hint": "Last row of the table, CSL column."
+  },
+  {
+    "level": "L1",
+    "question": "Name one of the columns related to 'Loan /Lease'.",
+    "answer": "Comp Auto Loan /Lease (or Coll Auto Loan /Lease).",
+    "evidence_hint": "Table headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum vehicle miles for the row with minimum vehicle miles 50000?",
+    "answer": "999998.",
+    "evidence_hint": "Row with Min Miles 50000, Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum vehicle miles for the row with minimum vehicle miles 999999?",
+    "answer": "999999.",
+    "evidence_hint": "Row with Min Miles 999999, Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PIP factor for UW Tier Group 002, Vehicle Type Group AO, Minimum Vehicle Miles 12000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, AO, Min Miles 12000, PIP column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UM BI factor for UW Tier Group 002, Vehicle Type Group PP, Minimum Vehicle Miles 15000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, PP, Min Miles 15000, UM BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UM PD factor for UW Tier Group 002, Vehicle Type Group AO, Minimum Vehicle Miles 20000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, AO, Min Miles 20000, UM PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UM CSL factor for UW Tier Group 002, Vehicle Type Group PP, Minimum Vehicle Miles 25000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, PP, Min Miles 25000, UM CSL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIMBI factor for UW Tier Group 002, Vehicle Type Group AO, Minimum Vehicle Miles 30000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, AO, Min Miles 30000, UIMBI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIMCSL factor for UW Tier Group 002, Vehicle Type Group PP, Minimum Vehicle Miles 35000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, PP, Min Miles 35000, UIMCSL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COMPO factor for UW Tier Group 002, Vehicle Type Group AO, Minimum Vehicle Miles 40000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, AO, Min Miles 40000, COMPO column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COMPA factor for UW Tier Group 002, Vehicle Type Group PP, Minimum Vehicle Miles 45000?",
+    "answer": "1.000.",
+    "evidence_hint": "Row for 002, PP, Min Miles 45000, COMPA column."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier Group 002 and Vehicle Type Group AO, what is the maximum vehicle miles when the minimum is 10000?",
+    "answer": "10999.",
+    "evidence_hint": "Locate 002, AO, Min 10000, read Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier Group 002 and Vehicle Type Group PP, what is the maximum vehicle miles when the minimum is 11000?",
+    "answer": "11999.",
+    "evidence_hint": "Locate 002, PP, Min 11000, read Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier Group 003 and Vehicle Type Group AO, what is the maximum vehicle miles when the minimum is 0?",
+    "answer": "999.",
+    "evidence_hint": "Locate 003, AO, Min 0, read Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMPG factor for UW Tier Group 002, Vehicle Type Group AO, with minimum vehicle miles 13000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Min 13000, read COMPG column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMPC factor for UW Tier Group 002, Vehicle Type Group PP, with minimum vehicle miles 14000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Min 14000, read COMPC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COLL factor for UW Tier Group 002, Vehicle Type Group AO, with minimum vehicle miles 16000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Min 16000, read COLL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Comp Auto Loan /Lease factor for UW Tier Group 002, Vehicle Type Group PP, with minimum vehicle miles 17000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Min 17000, read Comp Auto Loan /Lease column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Coll Auto Loan /Lease factor for UW Tier Group 002, Vehicle Type Group AO, with minimum vehicle miles 18000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Min 18000, read Coll Auto Loan /Lease column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the OLTE factor for UW Tier Group 002, Vehicle Type Group PP, with minimum vehicle miles 19000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Min 19000, read OLTE column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Excess Custom Equipment factor for UW Tier Group 002, Vehicle Type Group AO, with minimum vehicle miles 21000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Min 21000, read Excess Custom Equipment column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Excess Electronic Equipment factor for UW Tier Group 002, Vehicle Type Group PP, with minimum vehicle miles 22000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Min 22000, read Excess Electronic Equipment column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Roadside Assistance factor for UW Tier Group 002, Vehicle Type Group AO, with minimum vehicle miles 23000?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Min 23000, read Roadside Assistance column."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier Group 002, Vehicle Type Group PP, what are the minimum vehicle miles for the row with maximum vehicle miles 24999?",
+    "answer": "24000.",
+    "evidence_hint": "Locate 002, PP, Max 24999, read Minimum Vehicle Miles column."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier Group 002, Vehicle Type Group AO, what are the minimum vehicle miles for the row with maximum vehicle miles 26999?",
+    "answer": "26000.",
+    "evidence_hint": "Locate 002, AO, Max 26999, read Minimum Vehicle Miles column."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier Group 002, Vehicle Type Group PP, what are the minimum vehicle miles for the row with maximum vehicle miles 28999?",
+    "answer": "28000.",
+    "evidence_hint": "Locate 002, PP, Max 28999, read Minimum Vehicle Miles column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 30999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 30999, read BI column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 32999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 32999, read PD column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CSL factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 34999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 34999, read CSL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PIP factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 36999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 36999, read PIP column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UM BI factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 38999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 38999, read UM BI column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UM PD factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 40999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 40999, read UM PD column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UM CSL factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 42999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 42999, read UM CSL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIMBI factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 44999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 44999, read UIMBI column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIMCSL factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 46999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 46999, read UIMCSL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMPO factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 48999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 48999, read COMPO column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMPA factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 5999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 5999, read COMPA column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMPG factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 6999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 6999, read COMPG column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMPC factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 7999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 7999, read COMPC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COLL factor for the row with UW Tier Group 002, Vehicle Type Group PP, and maximum vehicle miles 8999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, PP, Max 8999, read COLL column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Comp Auto Loan /Lease factor for the row with UW Tier Group 002, Vehicle Type Group AO, and maximum vehicle miles 9999?",
+    "answer": "1.000.",
+    "evidence_hint": "Locate 002, AO, Max 9999, read Comp Auto Loan /Lease column."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows are shown for UW Tier Group 003?",
+    "answer": "2 rows.",
+    "evidence_hint": "Count the rows at the bottom of the table where UW Tier Group is 003."
+  },
+  {
+    "level": "L3",
+    "question": "Which Vehicle Type Group has a row for Minimum Vehicle Miles 0 in UW Tier Group 002?",
+    "answer": "PP.",
+    "evidence_hint": "Scan the Minimum Vehicle Miles column for 0 within UW Tier Group 002."
+  },
+  {
+    "level": "L3",
+    "question": "Does UW Tier Group 002, Vehicle Type Group AO have a row for Minimum Vehicle Miles 0?",
+    "answer": "No.",
+    "evidence_hint": "Check the Minimum Vehicle Miles for 002 AO; the lowest is 1000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum and minimum vehicle miles for the row with Minimum Vehicle Miles 10000?",
+    "answer": "999 miles.",
+    "evidence_hint": "10999 - 10000 = 999."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum and minimum vehicle miles for the row with Minimum Vehicle Miles 50000?",
+    "answer": "949998 miles.",
+    "evidence_hint": "999998 - 50000 = 949998."
+  },
+  {
+    "level": "L3",
+    "question": "Are all the factors in the BI column identical across all rows on this page?",
+    "answer": "Yes, they are all 1.000.",
+    "evidence_hint": "Scan the entire BI column."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain the word 'Excess' in their header?",
+    "answer": "2 columns (Excess Custom Equipment and Excess Electronic Equipment).",
+    "evidence_hint": "Count headers with 'Excess'."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain the word 'Auto' in their header?",
+    "answer": "2 columns (Comp Auto Loan /Lease and Coll Auto Loan /Lease).",
+    "evidence_hint": "Count headers with 'Auto'."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier Group appears first in the table?",
+    "answer": "002.",
+    "evidence_hint": "Look at the first row's UW Tier Group."
+  },
+  {
+    "level": "L3",
+    "question": "Which Vehicle Type Group appears first for UW Tier Group 002?",
+    "answer": "AO.",
+    "evidence_hint": "Look at the first row's Vehicle Type Group."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest maximum vehicle miles value listed in the table?",
+    "answer": "999999.",
+    "evidence_hint": "Scan the Maximum Vehicle Miles column for the largest number."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest minimum vehicle miles value listed in the table?",
+    "answer": "0.",
+    "evidence_hint": "Scan the Minimum Vehicle Miles column for the smallest number."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a minimum vehicle miles value of 999999?",
+    "answer": "2 rows.",
+    "evidence_hint": "Count rows where Minimum Vehicle Miles is 999999 (one for AO, one for PP)."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a maximum vehicle miles value of 999998?",
+    "answer": "2 rows.",
+    "evidence_hint": "Count rows where Maximum Vehicle Miles is 999998 (one for AO, one for PP)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns in the table?",
+    "answer": "23 columns.",
+    "evidence_hint": "Count the headers from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns represent coverage factors (excluding Tier, Vehicle Type, and Miles columns)?",
+    "answer": "19 columns.",
+    "evidence_hint": "Total columns (23) minus the 4 identifier/range columns."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Roadside Assistance factor higher for UW Tier Group 002 or 003?",
+    "answer": "They are the same, both are 1.000.",
+    "evidence_hint": "Compare the Roadside Assistance column for both tier groups."
+  },
+  {
+    "level": "L3",
+    "question": "For UW Tier Group 002, Vehicle Type Group AO, how many rows have a minimum vehicle miles value less than 10000?",
+    "answer": "9 rows.",
+    "evidence_hint": "Count rows with min miles 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000."
+  },
+  {
+    "level": "L3",
+    "question": "For UW Tier Group 002, Vehicle Type Group PP, how many rows have a minimum vehicle miles value less than 10000?",
+    "answer": "10 rows.",
+    "evidence_hint": "Count rows with min miles 0, 1000, 2000, 3000, 4000, 5000, 6000, 7000, 8000, 9000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of rows between Vehicle Type Group PP and AO for UW Tier Group 002?",
+    "answer": "PP has 1 more row than AO.",
+    "evidence_hint": "PP has a row for 0 miles, AO does not; otherwise they are identical."
+  },
+  {
+    "level": "L3",
+    "question": "Which minimum vehicle miles value is present for PP but missing for AO in UW Tier Group 002?",
+    "answer": "0.",
+    "evidence_hint": "Compare the minimum miles lists for both groups."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 19000 for UW Tier Group 002 AO?",
+    "answer": "2999.",
+    "evidence_hint": "The row after 19000 is 2000, which has a max of 2999 due to lexicographical sorting."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 29000 for UW Tier Group 002 AO?",
+    "answer": "3999.",
+    "evidence_hint": "The row after 29000 is 3000, which has a max of 3999."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 39000 for UW Tier Group 002 AO?",
+    "answer": "4999.",
+    "evidence_hint": "The row after 39000 is 4000, which has a max of 4999."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 49000 for UW Tier Group 002 AO?",
+    "answer": "5999.",
+    "evidence_hint": "The row after 49000 is 5000, which has a max of 5999."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 5000 for UW Tier Group 002 AO?",
+    "answer": "999998.",
+    "evidence_hint": "The row after 5000 is 50000, which has a max of 999998."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 50000 for UW Tier Group 002 AO?",
+    "answer": "6999.",
+    "evidence_hint": "The row after 50000 is 6000, which has a max of 6999."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum vehicle miles for the row immediately following the row with minimum vehicle miles 9000 for UW Tier Group 002 AO?",
+    "answer": "999999.",
+    "evidence_hint": "The row after 9000 is 999999, which has a max of 999999."
+  },
+  {
+    "level": "L3",
+    "question": "In UW Tier Group 002 AO, what is the sequence of minimum vehicle miles from 10000 to 19000?",
+    "answer": "It increments by 1000 for each row.",
+    "evidence_hint": "Observe the pattern: 10000, 11000, 12000... 19000."
+  },
+  {
+    "level": "L3",
+    "question": "In UW Tier Group 002 AO, what is the sequence of minimum vehicle miles from 20000 to 29000?",
+    "answer": "It increments by 1000 for each row.",
+    "evidence_hint": "Observe the pattern: 20000, 21000, 22000... 29000."
+  },
+  {
+    "level": "L3",
+    "question": "In UW Tier Group 002 AO, what is the sequence of minimum vehicle miles from 30000 to 39000?",
+    "answer": "It increments by 1000 for each row.",
+    "evidence_hint": "Observe the pattern: 30000, 31000, 32000... 39000."
+  },
+  {
+    "level": "L3",
+    "question": "In UW Tier Group 002 AO, what is the sequence of minimum vehicle miles from 40000 to 49000?",
+    "answer": "It increments by 1000 for each row.",
+    "evidence_hint": "Observe the pattern: 40000, 41000, 42000... 49000."
+  },
+  {
+    "level": "L3",
+    "question": "In UW Tier Group 002 AO, what is the only maximum vehicle miles value that does not end in the digit '9'?",
+    "answer": "999998.",
+    "evidence_hint": "Scan the Maximum Vehicle Miles column for 002 AO; all end in 9 except 999998."
+  },
+  {
+    "level": "L3",
+    "question": "In UW Tier Group 002 PP, what is the only maximum vehicle miles value that does not end in the digit '9'?",
+    "answer": "999998.",
+    "evidence_hint": "Scan the Maximum Vehicle Miles column for 002 PP; all end in 9 except 999998."
+  },
+  {
+    "level": "L3",
+    "question": "How many total rows across the entire page have a maximum vehicle miles value of 999998?",
+    "answer": "2 rows.",
+    "evidence_hint": "Count occurrences of 999998 in the Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI and PD factors for any given row?",
+    "answer": "2.000.",
+    "evidence_hint": "1.000 + 1.000 = 2.000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the CSL and PIP factors for any given row?",
+    "answer": "1.000.",
+    "evidence_hint": "1.000 * 1.000 = 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder drives 15500 miles, which minimum vehicle miles row applies to them in UW Tier Group 002 AO?",
+    "answer": "15000.",
+    "evidence_hint": "15500 falls between 15000 and 15999."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder drives 2500 miles, which minimum vehicle miles row applies to them in UW Tier Group 002 PP?",
+    "answer": "2000.",
+    "evidence_hint": "2500 falls between 2000 and 2999."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder drives 55000 miles, which minimum vehicle miles row applies to them in UW Tier Group 002 AO?",
+    "answer": "50000.",
+    "evidence_hint": "55000 falls between 50000 and 999998."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder drives 1000000 miles, is there a specific row that covers this exact value as a maximum?",
+    "answer": "No, the highest maximum is 999999.",
+    "evidence_hint": "Check the highest value in the Maximum Vehicle Miles column."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage column appears between UM CSL and UIMCSL?",
+    "answer": "UIMBI.",
+    "evidence_hint": "Read the table headers from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage column appears between COMPG and COLL?",
+    "answer": "COMPC.",
+    "evidence_hint": "Read the table headers from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage column appears between OLTE and Excess Electronic Equipment?",
+    "answer": "Excess Custom Equipment.",
+    "evidence_hint": "Read the table headers from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Are the coverage factors for UW Tier Group 003 AO different from UW Tier Group 002 AO?",
+    "answer": "No, they are all 1.000.",
+    "evidence_hint": "Compare the factor columns for both groups."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows are there for UW Tier Group 003 Vehicle Type Group PP?",
+    "answer": "0 rows.",
+    "evidence_hint": "Scan the bottom of the table; only AO is listed for 003."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of rows for UW Tier Group 003 to UW Tier Group 002?",
+    "answer": "2 to 103.",
+    "evidence_hint": "003 has 2 rows. 002 has 51 (AO) + 52 (PP) = 103 rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which Vehicle Type Group has the most rows overall on this page?",
+    "answer": "PP, with 52 rows.",
+    "evidence_hint": "AO has 51 rows in 002 and 2 rows in 003 (53 total). PP has 52 rows in 002."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maximum vehicle miles between the first and second row of UW Tier Group 003 AO?",
+    "answer": "1000 miles.",
+    "evidence_hint": "1999 - 999 = 1000."
+  },
+  {
+    "level": "L3",
+    "question": "If you add the minimum vehicle miles of the first row of UW Tier Group 002 AO and the first row of UW Tier Group 002 PP, what is the result?",
+    "answer": "1000.",
+    "evidence_hint": "1000 (AO) + 0 (PP) = 1000."
+  }
+]

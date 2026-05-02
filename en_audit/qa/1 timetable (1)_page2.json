@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the schedule?",
+    "answer": "Weekdays to The Bronx",
+    "evidence_hint": "Top left header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "Page 2 of 28",
+    "evidence_hint": "Bottom right footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first station listed after the 'Notes' column?",
+    "answer": "South Ferry",
+    "evidence_hint": "First station column header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the last station listed in the column headers?",
+    "answer": "Van Cortlandt Park 242 St",
+    "evidence_hint": "Last station column header"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the first listed train depart South Ferry?",
+    "answer": "12:00",
+    "evidence_hint": "First row, South Ferry column"
+  },
+  {
+    "level": "L1",
+    "question": "What note is attached to the first train run listed?",
+    "answer": "Mon",
+    "evidence_hint": "First row, Notes column"
+  },
+  {
+    "level": "L1",
+    "question": "What note is attached to the second train run listed?",
+    "answer": "xMon",
+    "evidence_hint": "Second row, Notes column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the full name of the 66 St station as listed in the header?",
+    "answer": "66 St Lincoln Center",
+    "evidence_hint": "Column header for 66 St"
+  },
+  {
+    "level": "L1",
+    "question": "What is the full name of the 137 St station as listed in the header?",
+    "answer": "137 St City College",
+    "evidence_hint": "Column header for 137 St"
+  },
+  {
+    "level": "L1",
+    "question": "What is the full name of the 168 St station as listed in the header?",
+    "answer": "168 St Washington Hts",
+    "evidence_hint": "Column header for 168 St"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the first 'xMon' train arrive at Times Sq 42 St?",
+    "answer": "12:26",
+    "evidence_hint": "Second row (xMon), Times Sq 42 St column"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the 1:00 Mon train arrive at 96 St?",
+    "answer": "1:28",
+    "evidence_hint": "Row starting with 1:00 Mon, 96 St column"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the last listed train depart South Ferry?",
+    "answer": "8:33",
+    "evidence_hint": "Last row, South Ferry column"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the 8:33 train arrive at 137 St City College?",
+    "answer": "9:10",
+    "evidence_hint": "Last row, 137 St City College column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the arrival time at 215 St for the train leaving South Ferry at 12:00?",
+    "answer": "12:49",
+    "evidence_hint": "First row, 215 St column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the arrival time at Dyckman St for the train leaving South Ferry at 12:09?",
+    "answer": "12:54",
+    "evidence_hint": "Second row, Dyckman St column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the arrival time at 238 St for the train leaving South Ferry at 12:14?",
+    "answer": "1:10",
+    "evidence_hint": "Third row, 238 St column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the arrival time at Van Cortlandt Park 242 St for the train leaving South Ferry at 12:19?",
+    "answer": "1:17",
+    "evidence_hint": "Fourth row, Van Cortlandt Park 242 St column"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the train leaving South Ferry at 12:28 arrive at Chambers St?",
+    "answer": "12:32",
+    "evidence_hint": "Fifth row, Chambers St column"
+  },
+  {
+    "level": "L1",
+    "question": "What time does the train leaving South Ferry at 12:32 arrive at 103 St?",
+    "answer": "1:01",
+    "evidence_hint": "Sixth row, 103 St column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train departing South Ferry at 1:00, what time does it reach 168 St Washington Hts?",
+    "answer": "1:42",
+    "evidence_hint": "Find row with South Ferry 1:00, look at 168 St Washington Hts column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at Van Cortlandt Park 242 St at 1:07. What time did it leave South Ferry?",
+    "answer": "12:09",
+    "evidence_hint": "Find 1:07 in Van Cortlandt Park 242 St column, look at South Ferry column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train departs Chambers St at 1:18, what time does it arrive at Dyckman St?",
+    "answer": "1:59",
+    "evidence_hint": "Find 1:18 in Chambers St column, look at Dyckman St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 137 St City College at 2:09. What time did it depart Times Sq 42 St?",
+    "answer": "1:51",
+    "evidence_hint": "Find 2:09 in 137 St City College column, look at Times Sq 42 St column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train that leaves 96 St at 2:22, what time does it reach 215 St?",
+    "answer": "2:42",
+    "evidence_hint": "Find 2:22 in 96 St column, look at 215 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 238 St at 3:10. What time did it leave 66 St Lincoln Center?",
+    "answer": "2:36",
+    "evidence_hint": "Find 3:10 in 238 St column, look at 66 St Lincoln Center column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train departs South Ferry at 3:34, what time does it arrive at Van Cortlandt Park 242 St?",
+    "answer": "4:32",
+    "evidence_hint": "Find 3:34 in South Ferry column, look at Van Cortlandt Park 242 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 103 St at 4:23. What time did it leave Chambers St?",
+    "answer": "3:58",
+    "evidence_hint": "Find 4:23 in 103 St column, look at Chambers St column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train departing Times Sq 42 St at 4:31, what time does it reach 168 St Washington Hts?",
+    "answer": "4:54",
+    "evidence_hint": "Find 4:31 in Times Sq 42 St column, look at 168 St Washington Hts column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at Dyckman St at 5:19. What time did it depart 96 St?",
+    "answer": "5:02",
+    "evidence_hint": "Find 5:19 in Dyckman St column, look at 96 St column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train leaves 66 St Lincoln Center at 5:16, what time does it arrive at 215 St?",
+    "answer": "5:42",
+    "evidence_hint": "Find 5:16 in 66 St Lincoln Center column, look at 215 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at Van Cortlandt Park 242 St at 6:09. What time did it leave 137 St City College?",
+    "answer": "5:49",
+    "evidence_hint": "Find 6:09 in Van Cortlandt Park 242 St column, look at 137 St City College column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train departing South Ferry at 5:48, what time does it reach 238 St?",
+    "answer": "6:41",
+    "evidence_hint": "Find 5:48 in South Ferry column, look at 238 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 168 St Washington Hts at 6:41. What time did it leave Chambers St?",
+    "answer": "6:05",
+    "evidence_hint": "Find 6:41 in 168 St Washington Hts column, look at Chambers St column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train departs Times Sq 42 St at 6:28, what time does it arrive at Dyckman St?",
+    "answer": "6:56",
+    "evidence_hint": "Find 6:28 in Times Sq 42 St column, look at Dyckman St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 103 St at 6:50. What time did it depart 66 St Lincoln Center?",
+    "answer": "6:43",
+    "evidence_hint": "Find 6:50 in 103 St column, look at 66 St Lincoln Center column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train leaving 96 St at 6:58, what time does it reach Van Cortlandt Park 242 St?",
+    "answer": "7:27",
+    "evidence_hint": "Find 6:58 in 96 St column, look at Van Cortlandt Park 242 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 215 St at 7:27. What time did it leave South Ferry?",
+    "answer": "6:39",
+    "evidence_hint": "Find 7:27 in 215 St column, look at South Ferry column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train departs 137 St City College at 7:22, what time does it arrive at 238 St?",
+    "answer": "7:40",
+    "evidence_hint": "Find 7:22 in 137 St City College column, look at 238 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 168 St Washington Hts at 7:36. What time did it leave Times Sq 42 St?",
+    "answer": "7:12",
+    "evidence_hint": "Find 7:36 in 168 St Washington Hts column, look at Times Sq 42 St column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train departing Chambers St at 7:07, what time does it reach Dyckman St?",
+    "answer": "7:49",
+    "evidence_hint": "Find 7:07 in Chambers St column, look at Dyckman St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at Van Cortlandt Park 242 St at 8:08. What time did it leave 66 St Lincoln Center?",
+    "answer": "7:33",
+    "evidence_hint": "Find 8:08 in Van Cortlandt Park 242 St column, look at 66 St Lincoln Center column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train leaves South Ferry at 7:19, what time does it arrive at 103 St?",
+    "answer": "7:49",
+    "evidence_hint": "Find 7:19 in South Ferry column, look at 103 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 215 St at 8:16. What time did it depart 96 St?",
+    "answer": "7:54",
+    "evidence_hint": "Find 8:16 in 215 St column, look at 96 St column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train departing Times Sq 42 St at 7:49, what time does it reach 238 St?",
+    "answer": "8:26",
+    "evidence_hint": "Find 7:49 in Times Sq 42 St column, look at 238 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 137 St City College at 8:14. What time did it leave Chambers St?",
+    "answer": "7:42",
+    "evidence_hint": "Find 8:14 in 137 St City College column, look at Chambers St column"
+  },
+  {
+    "level": "L2",
+    "question": "If a train departs 66 St Lincoln Center at 8:06, what time does it arrive at 168 St Washington Hts?",
+    "answer": "8:26",
+    "evidence_hint": "Find 8:06 in 66 St Lincoln Center column, look at 168 St Washington Hts column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at Dyckman St at 8:42. What time did it leave South Ferry?",
+    "answer": "7:55",
+    "evidence_hint": "Find 8:42 in Dyckman St column, look at South Ferry column"
+  },
+  {
+    "level": "L2",
+    "question": "For the train leaving 103 St at 8:30, what time does it reach Van Cortlandt Park 242 St?",
+    "answer": "8:56",
+    "evidence_hint": "Find 8:30 in 103 St column, look at Van Cortlandt Park 242 St column"
+  },
+  {
+    "level": "L2",
+    "question": "A train arrives at 215 St at 9:00. What time did it depart Times Sq 42 St?",
+    "answer": "8:27",
+    "evidence_hint": "Find 9:00 in 215 St column, look at Times Sq 42 St column"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does it take the 12:00 Mon train to travel from South Ferry to Chambers St?",
+    "answer": "4 minutes.",
+    "evidence_hint": "Calculate difference between 12:04 and 12:00"
+  },
+  {
+    "level": "L3",
+    "question": "How long is the journey from Times Sq 42 St to 66 St Lincoln Center for the train departing South Ferry at 12:09?",
+    "answer": "5 minutes.",
+    "evidence_hint": "Calculate difference between 12:31 and 12:26"
+  },
+  {
+    "level": "L3",
+    "question": "What is the travel time between 96 St and 103 St for the train leaving South Ferry at 12:14?",
+    "answer": "2 minutes.",
+    "evidence_hint": "Calculate difference between 12:44 and 12:42"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does the 12:19 xMon train take to travel from 137 St City College to 168 St Washington Hts?",
+    "answer": "5 minutes.",
+    "evidence_hint": "Calculate difference between 12:59 and 12:54"
+  },
+  {
+    "level": "L3",
+    "question": "What is the duration of the trip from Dyckman St to 215 St for the train departing South Ferry at 12:28?",
+    "answer": "3 minutes.",
+    "evidence_hint": "Calculate difference between 1:17 and 1:14"
+  },
+  {
+    "level": "L3",
+    "question": "How long does it take the 12:32 xMon train to go from 238 St to Van Cortlandt Park 242 St?",
+    "answer": "2 minutes.",
+    "evidence_hint": "Calculate difference between 1:30 and 1:28"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total travel time from South Ferry to Van Cortlandt Park 242 St for the 12:45 Mon train?",
+    "answer": "57 minutes.",
+    "evidence_hint": "Calculate difference between 1:42 and 12:45"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does the 12:59 xMon train take to travel from Chambers St to Times Sq 42 St?",
+    "answer": "13 minutes.",
+    "evidence_hint": "Calculate difference between 1:16 and 1:03"
+  },
+  {
+    "level": "L3",
+    "question": "What is the travel time between 66 St Lincoln Center and 96 St for the 1:00 Mon train?",
+    "answer": "5 minutes.",
+    "evidence_hint": "Calculate difference between 1:28 and 1:23"
+  },
+  {
+    "level": "L3",
+    "question": "How long is the journey from 103 St to 137 St City College for the train departing South Ferry at 1:14?",
+    "answer": "6 minutes.",
+    "evidence_hint": "Calculate difference between 1:49 and 1:43"
+  },
+  {
+    "level": "L3",
+    "question": "What is the duration of the trip from 168 St Washington Hts to Dyckman St for the train leaving South Ferry at 1:34?",
+    "answer": "5 minutes.",
+    "evidence_hint": "Calculate difference between 2:19 and 2:14"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does the 1:54 train take to travel from 215 St to 238 St?",
+    "answer": "8 minutes.",
+    "evidence_hint": "Calculate difference between 2:50 and 2:42"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total travel time from South Ferry to Van Cortlandt Park 242 St for the 2:14 train?",
+    "answer": "58 minutes.",
+    "evidence_hint": "Calculate difference between 3:12 and 2:14"
+  },
+  {
+    "level": "L3",
+    "question": "How long does it take the 2:34 train to go from Chambers St to 66 St Lincoln Center?",
+    "answer": "18 minutes.",
+    "evidence_hint": "Calculate difference between 2:56 and 2:38"
+  },
+  {
+    "level": "L3",
+    "question": "What is the travel time between Times Sq 42 St and 103 St for the train departing South Ferry at 2:54?",
+    "answer": "12 minutes.",
+    "evidence_hint": "Calculate difference between 3:23 and 3:11"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does the 3:14 train take to travel from 96 St to 137 St City College?",
+    "answer": "7 minutes.",
+    "evidence_hint": "Calculate difference between 3:49 and 3:42"
+  },
+  {
+    "level": "L3",
+    "question": "What is the duration of the trip from 103 St to 168 St Washington Hts for the train leaving South Ferry at 3:34?",
+    "answer": "11 minutes.",
+    "evidence_hint": "Calculate difference between 4:14 and 4:03"
+  },
+  {
+    "level": "L3",
+    "question": "How long is the journey from 137 St City College to Dyckman St for the train departing South Ferry at 3:54?",
+    "answer": "10 minutes.",
+    "evidence_hint": "Calculate difference between 4:39 and 4:29"
+  },
+  {
+    "level": "L3",
+    "question": "What is the travel time between 168 St Washington Hts to 215 St for the train leaving South Ferry at 4:14?",
+    "answer": "8 minutes.",
+    "evidence_hint": "Calculate difference between 5:02 and 4:54"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does the 4:34 train take to travel from Dyckman St to 238 St?",
+    "answer": "10 minutes.",
+    "evidence_hint": "Calculate difference between 5:29 and 5:19"
+  },
+  {
+    "level": "L3",
+    "question": "Between the 12:45 Mon train and the 12:45 xMon train, which one arrives at Van Cortlandt Park 242 St earlier?",
+    "answer": "The 12:45 Mon train arrives earlier.",
+    "evidence_hint": "Compare 1:42 (Mon) and 1:43 (xMon) in the Van Cortlandt Park 242 St column"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains depart South Ferry between 12:00 and 12:30 inclusive?",
+    "answer": "5 trains.",
+    "evidence_hint": "Count departures: 12:00, 12:09, 12:14, 12:19, 12:28"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains depart South Ferry in the 1:00 hour (1:00 to 1:59)?",
+    "answer": "4 trains.",
+    "evidence_hint": "Count departures: 1:00, 1:14, 1:34, 1:54"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains depart South Ferry in the 6:00 hour (6:00 to 6:59)?",
+    "answer": "7 trains.",
+    "evidence_hint": "Count departures: 6:01, 6:11, 6:21, 6:31, 6:39, 6:47, 6:55"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains depart South Ferry in the 7:00 hour (7:00 to 7:59)?",
+    "answer": "9 trains.",
+    "evidence_hint": "Count departures: 7:03, 7:11, 7:19, 7:26, 7:32, 7:38, 7:44, 7:50, 7:55"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any trains listed that depart South Ferry at 8:05 but do not complete the trip to Van Cortlandt Park 242 St?",
+    "answer": "Yes, the 8:05 train terminates at 137 St City College.",
+    "evidence_hint": "Check the 8:05 row; cells after 137 St City College are blank"
+  },
+  {
+    "level": "L3",
+    "question": "Which train departing South Ferry in the 7:00 hour terminates early and does not reach Van Cortlandt Park 242 St?",
+    "answer": "The 7:50 train.",
+    "evidence_hint": "Check the 7:50 row; it ends at 137 St City College at 8:26"
+  },
+  {
+    "level": "L3",
+    "question": "Which trains departing South Ferry in the 8:00 hour terminate early and do not reach Van Cortlandt Park 242 St?",
+    "answer": "The 8:05, 8:18, and 8:33 trains.",
+    "evidence_hint": "Check rows 8:05, 8:18, and 8:33; they all end at 137 St City College"
+  },
+  {
+    "level": "L3",
+    "question": "What is the time difference in arrival at Times Sq 42 St between the 6:01 and 6:11 trains from South Ferry?",
+    "answer": "10 minutes.",
+    "evidence_hint": "Calculate difference between 6:28 and 6:18"
+  },
+  {
+    "level": "L3",
+    "question": "Does the travel time from South Ferry to Chambers St remain constant for all trains listed in the 1:00 hour?",
+    "answer": "Yes, it takes exactly 4 minutes for all of them.",
+    "evidence_hint": "Check 1:00 to 1:04, 1:14 to 1:18, 1:34 to 1:38, 1:54 to 1:58"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes separate the departures of the first two trains listed from South Ferry?",
+    "answer": "9 minutes.",
+    "evidence_hint": "Calculate difference between 12:09 and 12:00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the longest gap between consecutive train departures from South Ferry in the 2:00 hour?",
+    "answer": "20 minutes.",
+    "evidence_hint": "Departures are 2:14, 2:34, 2:54; gaps are 20 minutes each"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains have the note 'Mon'?",
+    "answer": "5 trains.",
+    "evidence_hint": "Count 'Mon' in Notes column: 12:00, 12:14, 12:28, 12:45, 1:00"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains have the note 'xMon'?",
+    "answer": "5 trains.",
+    "evidence_hint": "Count 'xMon' in Notes column: 12:09, 12:19, 12:32, 12:45, 12:59"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of stations listed in the column headers?",
+    "answer": "12 stations.",
+    "evidence_hint": "Count columns from South Ferry to Van Cortlandt Park 242 St"
+  },
+  {
+    "level": "L3",
+    "question": "For the train departing South Ferry at 8:18, what is its final listed arrival time and station?",
+    "answer": "8:54 at 137 St City College.",
+    "evidence_hint": "Follow 8:18 row to the last filled cell"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in travel time from South Ferry to Van Cortlandt Park 242 St between the 12:00 Mon train and the 12:09 xMon train?",
+    "answer": "1 minute.",
+    "evidence_hint": "12:00 train takes 57 mins (12:57-12:00); 12:09 train takes 58 mins (1:07-12:09)"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains arrive at Van Cortlandt Park 242 St between 1:00 and 1:30 inclusive?",
+    "answer": "5 trains.",
+    "evidence_hint": "Count arrivals: 1:07, 1:11, 1:17, 1:25, 1:30"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains arrive at Van Cortlandt Park 242 St between 2:00 and 2:59 inclusive?",
+    "answer": "3 trains.",
+    "evidence_hint": "Count arrivals: 2:12, 2:32, 2:52"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average time between departures from South Ferry from 6:01 to 6:31?",
+    "answer": "10 minutes.",
+    "evidence_hint": "Departures are 6:01, 6:11, 6:21, 6:31; intervals are 10 mins each"
+  },
+  {
+    "level": "L3",
+    "question": "Which station is exactly halfway between South Ferry and Van Cortlandt Park 242 St in terms of the number of stops listed?",
+    "answer": "The halfway point is between 103 St and 137 St City College.",
+    "evidence_hint": "There are 12 stations; halfway is between the 6th (103 St) and 7th (137 St City College)"
+  },
+  {
+    "level": "L3",
+    "question": "If you miss the 7:26 train at South Ferry, how long do you have to wait for the next train?",
+    "answer": "6 minutes.",
+    "evidence_hint": "Next train is at 7:32; 7:32 - 7:26 = 6 minutes"
+  },
+  {
+    "level": "L3",
+    "question": "If you arrive at Times Sq 42 St at 8:00, what is the departure time of the next available train to The Bronx?",
+    "answer": "8:01.",
+    "evidence_hint": "Find the first time after 8:00 in Times Sq 42 St column, which is 8:01"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains are scheduled to depart South Ferry after 8:00 but before 8:30?",
+    "answer": "7 trains.",
+    "evidence_hint": "Count departures: 8:05, 8:10, 8:14, 8:18, 8:22, 8:26, 8:29"
+  },
+  {
+    "level": "L3",
+    "question": "What is the travel time from 168 St Washington Hts to Van Cortlandt Park 242 St for the 8:22 train from South Ferry?",
+    "answer": "15 minutes.",
+    "evidence_hint": "Calculate difference between 9:19 and 9:04"
+  },
+  {
+    "level": "L3",
+    "question": "Does the 7:50 train from South Ferry stop at 168 St Washington Hts?",
+    "answer": "No, its schedule ends at 137 St City College.",
+    "evidence_hint": "Check 7:50 row; 168 St Washington Hts cell is blank"
+  },
+  {
+    "level": "L3",
+    "question": "How many minutes does it take for the 8:29 train to travel from South Ferry to 137 St City College?",
+    "answer": "37 minutes.",
+    "evidence_hint": "Calculate difference between 9:06 and 8:29"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the travel time from Chambers St to Times Sq 42 St for the 12:00 Mon train and the 8:33 train. Are they the same?",
+    "answer": "Yes, both take 13 minutes.",
+    "evidence_hint": "12:17 - 12:04 = 13 mins; 8:51 - 8:38 = 13 mins"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total duration of the last fully completed trip listed on the page (departing South Ferry at 8:29)?",
+    "answer": "57 minutes.",
+    "evidence_hint": "Calculate difference between 9:26 and 8:29"
+  },
+  {
+    "level": "L3",
+    "question": "How many trains listed on this page do not complete the full route to Van Cortlandt Park 242 St?",
+    "answer": "4 trains.",
+    "evidence_hint": "Count rows with blank final cells: 7:50, 8:05, 8:18, 8:33"
+  }
+]

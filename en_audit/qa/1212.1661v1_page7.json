@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the value of b1 for August in the top table?",
+    "answer": "-1.861",
+    "evidence_hint": "Top table, August row, b1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of b2 for April in the top table?",
+    "answer": "1.770",
+    "evidence_hint": "Top table, April row, b2 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 6?",
+    "answer": "The monthly models for BEN.",
+    "evidence_hint": "Table 6 title text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of C1 for October in Table 6?",
+    "answer": "FB",
+    "evidence_hint": "Table 6, October row, C1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of d for September in Table 6?",
+    "answer": "1533.079",
+    "evidence_hint": "Table 6, September row, d column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of sterr,$ for March in Table 6?",
+    "answer": "7.270",
+    "evidence_hint": "Table 6, March row, sterr,$ column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 7?",
+    "answer": "Cross correlation coefficients for six CPI time series and their first differences.",
+    "evidence_hint": "Table 7 title text."
+  },
+  {
+    "level": "L1",
+    "question": "How many readings do the original series include according to Table 7?",
+    "answer": "124 readings",
+    "evidence_hint": "Table 7 caption text regarding original series."
+  },
+  {
+    "level": "L1",
+    "question": "How many readings do the first differences include according to Table 7?",
+    "answer": "123 readings",
+    "evidence_hint": "Table 7 caption text regarding first differences."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cross correlation coefficient between FB and F?",
+    "answer": "0.99998",
+    "evidence_hint": "Table 7, FB row, F column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cross correlation coefficient between ORPR and SEFV?",
+    "answer": "0.98702",
+    "evidence_hint": "Table 7, ORPR row, SEFV column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cross correlation coefficient between dFB and dF?",
+    "answer": "0.994",
+    "evidence_hint": "Table 7, dFB row, dF column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cross correlation coefficient between dSEFV and dF?",
+    "answer": "0.47 [0.49]",
+    "evidence_hint": "Table 7, dSEFV row, dF column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ratio (b1/b2) for BAC mentioned in the discussion?",
+    "answer": "-2.23",
+    "evidence_hint": "Discussion text, ratio (b1/b2) for BAC."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ratio (b1/b2) for MS mentioned in the discussion?",
+    "answer": "-1.65",
+    "evidence_hint": "Discussion text, ratio (b1/b2) for MS."
+  },
+  {
+    "level": "L1",
+    "question": "Which two stock prices are well correlated according to the discussion?",
+    "answer": "BAC and MS",
+    "evidence_hint": "Discussion text, first sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What guarantees similar evolution of their prices according to the discussion?",
+    "answer": "The closeness of the ratios",
+    "evidence_hint": "Discussion text, sentence about closeness of ratios."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of c for June in Table 6?",
+    "answer": "69.375",
+    "evidence_hint": "Table 6, June row, c column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of t2 for May in Table 6?",
+    "answer": "9",
+    "evidence_hint": "Table 6, May row, t2 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of C2 for April in the top table?",
+    "answer": "FAB",
+    "evidence_hint": "Top table, April row, C2 column."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of c for the month where C1 is FH?",
+    "answer": "10.219",
+    "evidence_hint": "Top table, find row where C1 is FH (April), then read c column."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of d for the month where b2 is 1.051?",
+    "answer": "109.260",
+    "evidence_hint": "Top table, find row where b2 is 1.051 (March), then read d column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of b1 for the month where c is 69.578?",
+    "answer": "-7.333",
+    "evidence_hint": "Table 6, find row where c is 69.578 (October), then read b1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of c for the month where d is 1529.705?",
+    "answer": "69.304",
+    "evidence_hint": "Table 6, find row where d is 1529.705 (May), then read c column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between O and RSH?",
+    "answer": "0.93924",
+    "evidence_hint": "Table 7, intersect O row and RSH column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between dO and dSEFV?",
+    "answer": "0.06 [0.29]",
+    "evidence_hint": "Table 7, intersect dO row and dSEFV column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between dRSH and dORPR?",
+    "answer": "0.31 [0.37]",
+    "evidence_hint": "Table 7, intersect dRSH row and dORPR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of b2 for the month where d is 1529.960?",
+    "answer": "-1.513",
+    "evidence_hint": "Table 6, find row where d is 1529.960 (August), then read b2 column."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of t1 for the month where b1 is -1.863 and b2 is 1.024?",
+    "answer": "4",
+    "evidence_hint": "Top table, find row where b1 is -1.863 and b2 is 1.024 (July or May), then read t1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of C2 for the month where sterr,$ is 7.350?",
+    "answer": "O",
+    "evidence_hint": "Table 6, find row where sterr,$ is 7.350 (June), then read C2 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the value in brackets for the cross correlation between dSEFV and dF?",
+    "answer": "[0.49]",
+    "evidence_hint": "Table 7, intersect dSEFV row and dF column, read value in brackets."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the value in brackets for the cross correlation between dORPR and dFB?",
+    "answer": "[0.26]",
+    "evidence_hint": "Table 7, intersect dORPR row and dFB column, read value in brackets."
+  },
+  {
+    "level": "L2",
+    "question": "According to the discussion, what is the ratio (b1/b2) for the stock whose price is well correlated with MS?",
+    "answer": "-2.23",
+    "evidence_hint": "Discussion text, find stock correlated with MS (BAC), then read its ratio."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of b1 for the month where C2 is FAB?",
+    "answer": "-1.254",
+    "evidence_hint": "Top table, find row where C2 is FAB (April), then read b1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of sterr,$ for the month where c is 69.428?",
+    "answer": "7.361",
+    "evidence_hint": "Table 6, find row where c is 69.428 (September), then read sterr,$ column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between the variable that has a 1 with RSH and SEFV?",
+    "answer": "0.97736",
+    "evidence_hint": "Table 7, find variable with 1 correlation to RSH (RSH), then intersect with SEFV column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between dO and the variable that has a 1 with dF?",
+    "answer": "-0.18 [030]",
+    "evidence_hint": "Table 7, find variable with 1 correlation to dF (dF), then intersect with dO row."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of d for the month where b1 is -1.863 and c is 6.877?",
+    "answer": "112.182",
+    "evidence_hint": "Top table, find row where b1 is -1.863 and c is 6.877 (May), then read d column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of t1 for the month where d is 1530.410?",
+    "answer": "4",
+    "evidence_hint": "Table 6, find row where d is 1530.410 (April), then read t1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between O and the variable that has a 0.98702 correlation with SEFV?",
+    "answer": "0.95629",
+    "evidence_hint": "Table 7, find variable with 0.98702 correlation to SEFV (ORPR), then intersect with O row."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between dRSH and the variable that has a 0.994 correlation with dF?",
+    "answer": "0.12 [0.28]",
+    "evidence_hint": "Table 7, find variable with 0.994 correlation to dF (dFB), then intersect with dRSH row."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of b2 for the month where d is 112.342?",
+    "answer": "1.024",
+    "evidence_hint": "Top table, find row where d is 112.342 (June), then read b2 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of b1 for the month where sterr,$ is 7.270?",
+    "answer": "-7.309",
+    "evidence_hint": "Table 6, find row where sterr,$ is 7.270 (March), then read b1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between ORPR and the variable that has a 0.99998 correlation with FB?",
+    "answer": "0.98356",
+    "evidence_hint": "Table 7, find variable with 0.99998 correlation to FB (F), then intersect with ORPR row."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between dO and the variable that has a 0.31 [0.37] correlation with dORPR?",
+    "answer": "0.04 [-0.29]",
+    "evidence_hint": "Table 7, find variable with 0.31 [0.37] correlation to dORPR (dRSH), then intersect with dO row."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of c for the month where sterr,$ is 2.914?",
+    "answer": "6.898",
+    "evidence_hint": "Top table, find row where sterr,$ is 2.914 (August), then read c column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 6, what is the value of d for the month where c is 69.286?",
+    "answer": "1530.175",
+    "evidence_hint": "Table 6, find row where c is 69.286 (July), then read d column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between RSH and the variable that has a 0.99671 correlation with SEFV?",
+    "answer": "0.97478",
+    "evidence_hint": "Table 7, find variable with 0.99671 correlation to SEFV (FB), then intersect with RSH row."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the cross correlation coefficient between dORPR and the variable that has a 0.48 [0.49] correlation with dFB?",
+    "answer": "0.31 [0.35]",
+    "evidence_hint": "Table 7, find variable with 0.48 [0.49] correlation to dFB (dSEFV), then intersect with dORPR row."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table, what is the value of sterr,$ for the month where c is 6.791?",
+    "answer": "2.839",
+    "evidence_hint": "Top table, find row where c is 6.791 (March), then read sterr,$ column."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of months in the top table where the C1 value is F.",
+    "answer": "5",
+    "evidence_hint": "Top table, C1 column, count occurrences of F."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the month in the top table that records the lowest b1 value.",
+    "answer": "March",
+    "evidence_hint": "Top table, b1 column, find minimum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Which month exhibits the highest b2 value in the top table?",
+    "answer": "April",
+    "evidence_hint": "Top table, b2 column, find maximum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average t1 value across all the months listed in the top table.",
+    "answer": "4",
+    "evidence_hint": "Top table, t1 column, calculate average of all values."
+  },
+  {
+    "level": "L3",
+    "question": "Determine the difference between the maximum and minimum c values in the top table.",
+    "answer": "3.428",
+    "evidence_hint": "Top table, c column, subtract minimum from maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which month in the top table is the only one to have a negative d value?",
+    "answer": "April",
+    "evidence_hint": "Top table, d column, identify row with negative value."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in Table 6 feature 'O' as the C2 value?",
+    "answer": "8",
+    "evidence_hint": "Table 6, C2 column, count occurrences of O."
+  },
+  {
+    "level": "L3",
+    "question": "Find the month in Table 6 with the most negative b1 value.",
+    "answer": "October",
+    "evidence_hint": "Table 6, b1 column, find minimum (most negative) value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Which months in Table 6 share the highest b2 value?",
+    "answer": "August, May, and March",
+    "evidence_hint": "Table 6, b2 column, find maximum value and corresponding months."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the range (difference between highest and lowest) of the sterr,$ values in Table 6.",
+    "answer": "0.095",
+    "evidence_hint": "Table 6, sterr,$ column, subtract minimum from maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the month with the peak d value in Table 6.",
+    "answer": "October",
+    "evidence_hint": "Table 6, d column, find maximum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Which month records the minimum c value in Table 6?",
+    "answer": "August",
+    "evidence_hint": "Table 6, c column, find minimum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Excluding self-correlations of 1, which pair of original series in Table 7 shows the strongest cross correlation?",
+    "answer": "F and FB",
+    "evidence_hint": "Table 7, original series, find maximum value excluding 1s."
+  },
+  {
+    "level": "L3",
+    "question": "Which two original series in Table 7 have the weakest cross correlation coefficient?",
+    "answer": "O and RSH",
+    "evidence_hint": "Table 7, original series, find minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Among the first differences in Table 7, which pair exhibits the highest cross correlation coefficient, excluding 1s?",
+    "answer": "dF and dFB",
+    "evidence_hint": "Table 7, first differences, find maximum value excluding 1s."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the pair of first differences in Table 7 with the lowest cross correlation coefficient.",
+    "answer": "dO and dF (or dO and dFB)",
+    "evidence_hint": "Table 7, first differences, find minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of cross correlation coefficients for original series in Table 7 that exceed 0.99, ignoring self-correlations.",
+    "answer": "4",
+    "evidence_hint": "Table 7, original series, count values > 0.99 excluding 1s."
+  },
+  {
+    "level": "L3",
+    "question": "How many primary cross correlation coefficients (outside brackets) for first differences in Table 7 are negative?",
+    "answer": "2",
+    "evidence_hint": "Table 7, first differences, count negative primary values."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the t1 and t2 values for April in the top table.",
+    "answer": "6",
+    "evidence_hint": "Top table, April row, add t1 and t2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined total of t1 and t2 for October in Table 6?",
+    "answer": "13",
+    "evidence_hint": "Table 6, October row, add t1 and t2."
+  },
+  {
+    "level": "L3",
+    "question": "Which month in the top table presents the highest sterr,$ value?",
+    "answer": "August",
+    "evidence_hint": "Top table, sterr,$ column, find maximum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the month with the lowest sterr,$ in the top table.",
+    "answer": "March",
+    "evidence_hint": "Top table, sterr,$ column, find minimum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mean t1 value for all the months shown in Table 6?",
+    "answer": "4",
+    "evidence_hint": "Table 6, t1 column, calculate average."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average t2 value across the months in Table 6.",
+    "answer": "9",
+    "evidence_hint": "Table 6, t2 column, calculate average."
+  },
+  {
+    "level": "L3",
+    "question": "Determine the difference in cross correlation coefficients between the F-FB pair and the dF-dFB pair in Table 7.",
+    "answer": "0.00598",
+    "evidence_hint": "Table 7, subtract dF-dFB correlation from F-FB correlation."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the cross correlation coefficient of SEFV-F exceed that of dSEFV-dF in Table 7?",
+    "answer": "0.52714",
+    "evidence_hint": "Table 7, subtract dSEFV-dF correlation from SEFV-F correlation."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the discussion, calculate the difference between the (b1/b2) ratio for BAC and MS.",
+    "answer": "-0.58",
+    "evidence_hint": "Discussion text, subtract MS ratio from BAC ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Count the occurrences of 'ORPR' in the C2 column of the top table.",
+    "answer": "5",
+    "evidence_hint": "Top table, C2 column, count occurrences of ORPR."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does 'FB' appear in the C1 column of Table 6?",
+    "answer": "8",
+    "evidence_hint": "Table 6, C1 column, count occurrences of FB."
+  },
+  {
+    "level": "L3",
+    "question": "Multiply the t1 and t2 values for June in the top table.",
+    "answer": "8",
+    "evidence_hint": "Top table, June row, multiply t1 and t2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of t1 and t2 for July in Table 6?",
+    "answer": "36",
+    "evidence_hint": "Table 6, July row, multiply t1 and t2."
+  },
+  {
+    "level": "L3",
+    "question": "Which month in the top table is the only one with a c value exceeding 10?",
+    "answer": "April",
+    "evidence_hint": "Top table, c column, find value > 10 and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the months in Table 6 where the d value falls below 1530.",
+    "answer": "August and May",
+    "evidence_hint": "Table 6, d column, find values < 1530 and corresponding months."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the F-FB and SEFV-F cross correlation coefficients from Table 7.",
+    "answer": "1.99712",
+    "evidence_hint": "Table 7, add F-FB and SEFV-F correlations."
+  },
+  {
+    "level": "L3",
+    "question": "Add the cross correlation coefficients of dF-dFB and dSEFV-dF from Table 7.",
+    "answer": "1.464",
+    "evidence_hint": "Table 7, add dF-dFB and dSEFV-dF correlations."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of t1 to t2 for August in the top table?",
+    "answer": "2",
+    "evidence_hint": "Top table, August row, divide t1 by t2."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of t2 to t1 for September in Table 6.",
+    "answer": "2.25",
+    "evidence_hint": "Table 6, September row, divide t2 by t1."
+  },
+  {
+    "level": "L3",
+    "question": "Which month records the maximum d value in the top table?",
+    "answer": "June",
+    "evidence_hint": "Top table, d column, find maximum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the month with the minimum d value in Table 6.",
+    "answer": "May",
+    "evidence_hint": "Table 6, d column, find minimum value and corresponding month."
+  },
+  {
+    "level": "L3",
+    "question": "Excluding self-correlation, which variable in Table 7 correlates most strongly with O?",
+    "answer": "SEFV",
+    "evidence_hint": "Table 7, O row/column, find maximum value excluding 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which variables in Table 7 have the lowest cross correlation coefficient with dO?",
+    "answer": "dF and dFB",
+    "evidence_hint": "Table 7, dO row/column, find minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in b1 values between August and March in the top table.",
+    "answer": "0.017",
+    "evidence_hint": "Top table, b1 column, subtract March value from August value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the b1 values for October and March in Table 6?",
+    "answer": "-0.024",
+    "evidence_hint": "Table 6, b1 column, subtract March value from October value."
+  },
+  {
+    "level": "L3",
+    "question": "Determine the difference between the ORPR-F and RSH-F cross correlation coefficients in Table 7.",
+    "answer": "0.00823",
+    "evidence_hint": "Table 7, subtract RSH-F correlation from ORPR-F correlation."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the dORPR-dF cross correlation coefficient differ from dRSH-dF in Table 7?",
+    "answer": "-0.01",
+    "evidence_hint": "Table 7, subtract dRSH-dF correlation from dORPR-dF correlation."
+  },
+  {
+    "level": "L3",
+    "question": "Count the months in the top table where the sterr,$ value is strictly greater than 2.9.",
+    "answer": "5",
+    "evidence_hint": "Top table, sterr,$ column, count values > 2.9."
+  },
+  {
+    "level": "L3",
+    "question": "How many months in Table 6 have a sterr,$ value exceeding 7.35?",
+    "answer": "4",
+    "evidence_hint": "Table 6, sterr,$ column, count values > 7.35."
+  },
+  {
+    "level": "L3",
+    "question": "Excluding 1s, how many cross correlation coefficients for original series in Table 7 are below 0.98?",
+    "answer": "7",
+    "evidence_hint": "Table 7, original series, count values < 0.98 excluding 1s."
+  },
+  {
+    "level": "L3",
+    "question": "Count the primary cross correlation coefficients for first differences in Table 7 that are greater than 0.4, excluding self-correlations.",
+    "answer": "3",
+    "evidence_hint": "Table 7, first differences, count primary values > 0.4 excluding 1s."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the b2 values for July and June in the top table.",
+    "answer": "2.048",
+    "evidence_hint": "Top table, b2 column, add July and June values."
+  }
+]

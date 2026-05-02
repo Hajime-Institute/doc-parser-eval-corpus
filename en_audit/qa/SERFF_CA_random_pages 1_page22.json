@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Access General Insurance Company.",
+    "evidence_hint": "Header section, 'Company: Access General Insurance Company'"
+  },
+  {
+    "level": "L1",
+    "question": "In which state is this insurance program applicable?",
+    "answer": "California.",
+    "evidence_hint": "Header section, 'State: California'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the effective date for New Business?",
+    "answer": "May 28, 2012.",
+    "evidence_hint": "Header section, 'Effective: New Business May 28, 2012'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the program?",
+    "answer": "Private Passenger Auto.",
+    "evidence_hint": "Header section, 'Program: Private Passenger Auto'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base rate for TW?",
+    "answer": "21.",
+    "evidence_hint": "Table (A) - Base Rates, TW row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the conviction factor for 0 convictions?",
+    "answer": "-0.125.",
+    "evidence_hint": "Table (B) - Conviction Factors, 0 Conv. row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the accident factor for 10+ accidents?",
+    "answer": "3.249.",
+    "evidence_hint": "Table (C) - Accident Factors, 10+ Acc. row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the term factor for a 6-month term?",
+    "answer": "0.500.",
+    "evidence_hint": "Table (D) - Term Factors, 6 months row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the mileage factor for the 50,000+ band?",
+    "answer": "0.219.",
+    "evidence_hint": "Table (E) - Mileage Factors, 50,000+ row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for MedPay Limits of 500?",
+    "answer": "1.00.",
+    "evidence_hint": "Table (F) - MedPay Limits, 500 row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for 15/30/10 limits in Table G?",
+    "answer": "1.00.",
+    "evidence_hint": "Table (G) - BI/PD UM/UIM BI/PD Limits, 15/30/10 row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Comp factor for a $500 deductible?",
+    "answer": "0.850.",
+    "evidence_hint": "Table (H) - Deductible Factors, $500 row under Comp"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Coll factor for a $1,000 deductible?",
+    "answer": "0.600.",
+    "evidence_hint": "Table (H) - Deductible Factors, $1,000 row under Coll"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a $250 Collision Deductible Waiver?",
+    "answer": "$20.",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, $250 row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unbracketed base rate for BI?",
+    "answer": "319.",
+    "evidence_hint": "Table (A) - Base Rates, BI row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the bracketed base rate for PD?",
+    "answer": "[242].",
+    "evidence_hint": "Table (A) - Base Rates, PD row"
+  },
+  {
+    "level": "L1",
+    "question": "Which mileage band corresponds to a factor of -0.065?",
+    "answer": "4,500-5,700.",
+    "evidence_hint": "Table (E) - Mileage Factors, -0.065 factor row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the conviction factor for 15+ convictions?",
+    "answer": "2.800.",
+    "evidence_hint": "Table (B) - Conviction Factors, 15+ row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the accident factor for 0 accidents?",
+    "answer": "-0.001.",
+    "evidence_hint": "Table (C) - Accident Factors, 0 Acc. row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the term factor for 1 month?",
+    "answer": "0.083.",
+    "evidence_hint": "Table (D) - Term Factors, 1 month row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the unbracketed and bracketed base rates for MP, respectively?",
+    "answer": "The unbracketed base rate is 39 and the bracketed base rate is [52].",
+    "evidence_hint": "Table (A) - Base Rates, MP row"
+  },
+  {
+    "level": "L2",
+    "question": "How does the conviction factor for 5 compare to the accident factor for 5?",
+    "answer": "The conviction factor for 5 is 0.772, while the accident factor for 5 is 1.624.",
+    "evidence_hint": "Table (B) Conviction Factors and Table (C) Accident Factors, row 5"
+  },
+  {
+    "level": "L2",
+    "question": "What are the term factors for 3 months and 12 months?",
+    "answer": "The term factor for 3 months is 0.250, and for 12 months it is 1.000.",
+    "evidence_hint": "Table (D) - Term Factors, 3 months and 12 months rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the mileage factors for the lowest (0-2,499) and highest (50,000+) bands?",
+    "answer": "The factor for 0-2,499 is -0.136, and the factor for 50,000+ is 0.219.",
+    "evidence_hint": "Table (E) - Mileage Factors, first and last rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MedPay factor for 1,000 limits compared to the BI/PD limits factor for 100/300/50?",
+    "answer": "The MedPay factor for 1,000 is 1.20, while the BI/PD limits factor for 100/300/50 is 1.47.",
+    "evidence_hint": "Table (F) and Table (G), respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Comp and Coll factors for a $1,500 deductible?",
+    "answer": "Both the Comp and Coll factors are 0.500 for a $1,500 deductible.",
+    "evidence_hint": "Table (H) - Deductible Factors, $1,500 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Max Ded Credit for Comp versus Coll at a $2,000 deductible?",
+    "answer": "The Max Ded Credit for Comp is $60, and for Coll it is $125.",
+    "evidence_hint": "Table (H) - Deductible Factors, $2,000 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for the Collision Deductible Waiver at $500 versus $1,000?",
+    "answer": "The premium is $28 for a $500 deductible and $40 for a $1,000 deductible.",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, $500 and $1,000 rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the bracketed base rates for UM/UIM BI and UM/UIM PD?",
+    "answer": "The bracketed base rate for UM/UIM BI is [104], and for UM/UIM PD it is [18].",
+    "evidence_hint": "Table (A) - Base Rates, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the unbracketed base rates for CP and CL?",
+    "answer": "The unbracketed base rate for CP is 151, and for CL it is 603.",
+    "evidence_hint": "Table (A) - Base Rates, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the conviction factor for 1 compared to the accident factor for 1?",
+    "answer": "The conviction factor for 1 is 0.070, and the accident factor for 1 is 0.259.",
+    "evidence_hint": "Table (B) and Table (C), row 1"
+  },
+  {
+    "level": "L2",
+    "question": "What are the mileage factors for the 7,000-8,500 and 8,501-10,000 bands?",
+    "answer": "The factor for 7,000-8,500 is -0.001, and for 8,501-10,000 it is 0.006.",
+    "evidence_hint": "Table (E) - Mileage Factors, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the factors for 15/30/5 limits and 15/30/10 limits?",
+    "answer": "The factor for 15/30/5 is 0.97, and for 15/30/10 it is 1.00.",
+    "evidence_hint": "Table (G) - BI/PD UM/UIM BI/PD Limits, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Max Ded Credit for Comp at $500 versus $1,000?",
+    "answer": "The Max Ded Credit for Comp is $13 at $500 and $40 at $1,000.",
+    "evidence_hint": "Table (H) - Deductible Factors, Comp Max Ded Credit column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Max Ded Credit for Coll at $1,500 versus $2,000?",
+    "answer": "The Max Ded Credit for Coll is $100 at $1,500 and $125 at $2,000.",
+    "evidence_hint": "Table (H) - Deductible Factors, Coll Max Ded Credit column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for the Collision Deductible Waiver at $1,500 versus $2,000?",
+    "answer": "The premium is $50 at $1,500 and $60 at $2,000.",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the bracketed base rates for BI and PD?",
+    "answer": "The bracketed base rate for BI is [290], and for PD it is [242].",
+    "evidence_hint": "Table (A) - Base Rates, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the conviction factor for 10 compared to the accident factor for 10+?",
+    "answer": "The conviction factor for 10 is 1.825, and the accident factor for 10+ is 3.249.",
+    "evidence_hint": "Table (B) row 10 and Table (C) row 10+"
+  },
+  {
+    "level": "L2",
+    "question": "What are the mileage factors for the 10,001-11,500 and 11,501-13,000 bands?",
+    "answer": "The factor for 10,001-11,500 is 0.037, and for 11,501-13,000 it is 0.049.",
+    "evidence_hint": "Table (E) - Mileage Factors, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Comp factor for a $250 deductible versus a $500 deductible?",
+    "answer": "The Comp factor is 1.000 for a $250 deductible and 0.850 for a $500 deductible.",
+    "evidence_hint": "Table (H) - Deductible Factors, Comp column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Coll factor for a $250 deductible versus a $500 deductible?",
+    "answer": "The Coll factor is 1.000 for a $250 deductible and 0.850 for a $500 deductible.",
+    "evidence_hint": "Table (H) - Deductible Factors, Coll column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Max Ded Credit for Comp at $1,000 versus $1,500?",
+    "answer": "The Max Ded Credit for Comp is $40 at $1,000 and $50 at $1,500.",
+    "evidence_hint": "Table (H) - Deductible Factors, Comp Max Ded Credit column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Max Ded Credit for Coll at $500 versus $1,000?",
+    "answer": "The Max Ded Credit for Coll is $27 at $500 and $80 at $1,000.",
+    "evidence_hint": "Table (H) - Deductible Factors, Coll Max Ded Credit column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for the Collision Deductible Waiver at $250 versus $2,000?",
+    "answer": "The premium is $20 at $250 and $60 at $2,000.",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the bracketed base rates for MP and CP?",
+    "answer": "The bracketed base rate for MP is [52], and for CP it is [172].",
+    "evidence_hint": "Table (A) - Base Rates, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the conviction factor for 2 compared to the accident factor for 2?",
+    "answer": "The conviction factor for 2 is 0.200, and the accident factor for 2 is 0.649.",
+    "evidence_hint": "Table (B) and Table (C), row 2"
+  },
+  {
+    "level": "L2",
+    "question": "What are the mileage factors for the 13,001-14,250 and 14,251-15,500 bands?",
+    "answer": "The factor for 13,001-14,250 is 0.075, and for 14,251-15,500 it is 0.091.",
+    "evidence_hint": "Table (E) - Mileage Factors, respective rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Comp factor for a $1,000 deductible versus a $2,000 deductible?",
+    "answer": "The Comp factor is 0.600 for a $1,000 deductible and 0.400 for a $2,000 deductible.",
+    "evidence_hint": "Table (H) - Deductible Factors, Comp column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Coll factor for a $1,000 deductible versus a $2,000 deductible?",
+    "answer": "The Coll factor is 0.600 for a $1,000 deductible and 0.400 for a $2,000 deductible.",
+    "evidence_hint": "Table (H) - Deductible Factors, Coll column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Max Ded Credit for Comp at $500 versus $2,000?",
+    "answer": "The Max Ded Credit for Comp is $13 at $500 and $60 at $2,000.",
+    "evidence_hint": "Table (H) - Deductible Factors, Comp Max Ded Credit column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the unbracketed and bracketed base rate for BI?",
+    "answer": "The difference is 29 (319 - 290).",
+    "evidence_hint": "Table (A) - Base Rates, BI row: 319 and [290]"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the unbracketed and bracketed base rate for PD?",
+    "answer": "The difference is 48 (290 - 242).",
+    "evidence_hint": "Table (A) - Base Rates, PD row: 290 and [242]"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the bracketed and unbracketed base rate for MP?",
+    "answer": "The difference is 13 (52 - 39).",
+    "evidence_hint": "Table (A) - Base Rates, MP row: [52] and 39"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the bracketed and unbracketed base rate for UM/UIM BI?",
+    "answer": "The difference is 18 (104 - 86).",
+    "evidence_hint": "Table (A) - Base Rates, UM/UIM BI row: [104] and 86"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the unbracketed and bracketed base rate for UM/UIM PD?",
+    "answer": "The difference is 2 (20 - 18).",
+    "evidence_hint": "Table (A) - Base Rates, UM/UIM PD row: 20 and [18]"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the bracketed and unbracketed base rate for CP?",
+    "answer": "The difference is 21 (172 - 151).",
+    "evidence_hint": "Table (A) - Base Rates, CP row: [172] and 151"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the unbracketed and bracketed base rate for CL?",
+    "answer": "The difference is 23 (603 - 580).",
+    "evidence_hint": "Table (A) - Base Rates, CL row: 603 and [580]"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all unbracketed base rates, excluding TW?",
+    "answer": "The sum is 1,508.",
+    "evidence_hint": "Table (A) - Base Rates: 319 + 290 + 39 + 86 + 20 + 151 + 603"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all bracketed base rates?",
+    "answer": "The sum is 1,458.",
+    "evidence_hint": "Table (A) - Base Rates: 290 + 242 + 52 + 104 + 18 + 172 + 580"
+  },
+  {
+    "level": "L3",
+    "question": "Which base rate category has the highest unbracketed value?",
+    "answer": "CL has the highest unbracketed value at 603.",
+    "evidence_hint": "Table (A) - Base Rates, comparing all unbracketed values"
+  },
+  {
+    "level": "L3",
+    "question": "Which base rate category has the lowest bracketed value?",
+    "answer": "UM/UIM PD has the lowest bracketed value at [18].",
+    "evidence_hint": "Table (A) - Base Rates, comparing all bracketed values"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the conviction factor increase when moving from 0 to 1 conviction?",
+    "answer": "It increases by 0.195 (from -0.125 to 0.070).",
+    "evidence_hint": "Table (B) - Conviction Factors, rows 0 and 1"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the accident factor increase when moving from 0 to 1 accident?",
+    "answer": "It increases by 0.260 (from -0.001 to 0.259).",
+    "evidence_hint": "Table (C) - Accident Factors, rows 0 and 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the term factor for 6 months to the term factor for 3 months?",
+    "answer": "The ratio is 2 (0.500 / 0.250).",
+    "evidence_hint": "Table (D) - Term Factors, rows 6 months and 3 months"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the term factor for 12 months to the term factor for 6 months?",
+    "answer": "The ratio is 2 (1.000 / 0.500).",
+    "evidence_hint": "Table (D) - Term Factors, rows 12 months and 6 months"
+  },
+  {
+    "level": "L3",
+    "question": "How many mileage bands have a negative factor?",
+    "answer": "There are 5 mileage bands with a negative factor.",
+    "evidence_hint": "Table (E) - Mileage Factors: 0-2,499, 2,499-4,499, 4,500-5,700, 5,701-6,999, and 7,000-8,500 all have negative factors."
+  },
+  {
+    "level": "L3",
+    "question": "Which mileage band has the highest factor?",
+    "answer": "The 50,000+ band has the highest factor at 0.219.",
+    "evidence_hint": "Table (E) - Mileage Factors, comparing all factors"
+  },
+  {
+    "level": "L3",
+    "question": "Which mileage band has the lowest factor?",
+    "answer": "The 0 - 2,499 band has the lowest factor at -0.136.",
+    "evidence_hint": "Table (E) - Mileage Factors, comparing all factors"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between MedPay limits of 1,000 and 500?",
+    "answer": "The difference is 0.20 (1.20 - 1.00).",
+    "evidence_hint": "Table (F) - MedPay Limits, rows 1,000 and 500"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between BI/PD limits of 100/300/50 and 15/30/10?",
+    "answer": "The difference is 0.47 (1.47 - 1.00).",
+    "evidence_hint": "Table (G) - BI/PD UM/UIM BI/PD Limits, rows 100/300/50 and 15/30/10"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Comp factor decrease when the deductible increases from $250 to $500?",
+    "answer": "It decreases by 0.150 (from 1.000 to 0.850).",
+    "evidence_hint": "Table (H) - Deductible Factors, Comp column, rows $250 and $500"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Coll factor decrease when the deductible increases from $500 to $1,000?",
+    "answer": "It decreases by 0.250 (from 0.850 to 0.600).",
+    "evidence_hint": "Table (H) - Deductible Factors, Coll column, rows $500 and $1,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Max Ded Credit for Coll versus Comp at a $500 deductible?",
+    "answer": "The difference is $14 ($27 - $13).",
+    "evidence_hint": "Table (H) - Deductible Factors, $500 row, Coll Max Ded Credit vs Comp Max Ded Credit"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Max Ded Credit for Coll versus Comp at a $1,000 deductible?",
+    "answer": "The difference is $40 ($80 - $40).",
+    "evidence_hint": "Table (H) - Deductible Factors, $1,000 row, Coll Max Ded Credit vs Comp Max Ded Credit"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Max Ded Credit for Coll versus Comp at a $1,500 deductible?",
+    "answer": "The difference is $50 ($100 - $50).",
+    "evidence_hint": "Table (H) - Deductible Factors, $1,500 row, Coll Max Ded Credit vs Comp Max Ded Credit"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Max Ded Credit for Coll versus Comp at a $2,000 deductible?",
+    "answer": "The difference is $65 ($125 - $60).",
+    "evidence_hint": "Table (H) - Deductible Factors, $2,000 row, Coll Max Ded Credit vs Comp Max Ded Credit"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Collision Deductible Waiver premium increase from a $250 to a $500 deductible?",
+    "answer": "It increases by $8 ($28 - $20).",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, rows $250 and $500"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Collision Deductible Waiver premium increase from a $500 to a $1,000 deductible?",
+    "answer": "It increases by $12 ($40 - $28).",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, rows $500 and $1,000"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Collision Deductible Waiver premium increase from a $1,000 to a $1,500 deductible?",
+    "answer": "It increases by $10 ($50 - $40).",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, rows $1,000 and $1,500"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Collision Deductible Waiver premium increase from a $1,500 to a $2,000 deductible?",
+    "answer": "It increases by $10 ($60 - $50).",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, rows $1,500 and $2,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Max Ded Credit for both Comp and Coll combined at a $1,000 deductible?",
+    "answer": "The total is $120 ($40 + $80).",
+    "evidence_hint": "Table (H) - Deductible Factors, $1,000 row, summing Comp and Coll Max Ded Credits"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Max Ded Credit for both Comp and Coll combined at a $2,000 deductible?",
+    "answer": "The total is $185 ($60 + $125).",
+    "evidence_hint": "Table (H) - Deductible Factors, $2,000 row, summing Comp and Coll Max Ded Credits"
+  },
+  {
+    "level": "L3",
+    "question": "If a policy has 3 convictions and 2 accidents, what is the sum of their respective factors?",
+    "answer": "The sum is 1.044 (0.395 + 0.649).",
+    "evidence_hint": "Table (B) row 3 and Table (C) row 2"
+  },
+  {
+    "level": "L3",
+    "question": "If a policy has 0 convictions and 0 accidents, what is the sum of their respective factors?",
+    "answer": "The sum is -0.126 (-0.125 + -0.001).",
+    "evidence_hint": "Table (B) row 0 and Table (C) row 0"
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is higher: the factor for 5 convictions or the factor for 3 accidents?",
+    "answer": "The factor for 3 accidents is higher (0.974 vs 0.772).",
+    "evidence_hint": "Table (B) row 5 and Table (C) row 3"
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is higher: the factor for 10 convictions or the factor for 6 accidents?",
+    "answer": "The factor for 6 accidents is higher (1.949 vs 1.825).",
+    "evidence_hint": "Table (B) row 10 and Table (C) row 6"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the term factors for 3 months and 6 months?",
+    "answer": "The average is 0.375 ((0.250 + 0.500) / 2).",
+    "evidence_hint": "Table (D) - Term Factors, rows 3 months and 6 months"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest conviction factors listed?",
+    "answer": "The difference is 2.925 (2.800 - (-0.125)).",
+    "evidence_hint": "Table (B) - Conviction Factors, rows 15+ and 0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest accident factors listed?",
+    "answer": "The difference is 3.250 (3.249 - (-0.001)).",
+    "evidence_hint": "Table (C) - Accident Factors, rows 10+ and 0"
+  },
+  {
+    "level": "L3",
+    "question": "How many conviction levels have a factor strictly greater than 2.000?",
+    "answer": "There are 5 levels (11, 12, 13, 14, 15+).",
+    "evidence_hint": "Table (B) - Conviction Factors, counting factors > 2.000"
+  },
+  {
+    "level": "L3",
+    "question": "How many accident levels have a factor strictly greater than 2.000?",
+    "answer": "There are 4 levels (7, 8, 9, 10+).",
+    "evidence_hint": "Table (C) - Accident Factors, counting factors > 2.000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the premiums for Collision Deductible Waivers across all listed deductible levels?",
+    "answer": "The sum is $198 ($20 + $28 + $40 + $50 + $60).",
+    "evidence_hint": "Table (I) - Collision Deductible Waiver, summing all premium values"
+  },
+  {
+    "level": "L3",
+    "question": "Which deductible amount has the largest absolute difference between its Comp Max Ded Credit and Coll Max Ded Credit?",
+    "answer": "The $2,000 deductible has the largest difference at $65 ($125 - $60).",
+    "evidence_hint": "Table (H) - Deductible Factors, comparing the differences between Comp and Coll credits for each row"
+  },
+  {
+    "level": "L3",
+    "question": "Are the Comp and Coll factors identical for every deductible amount listed in Table H?",
+    "answer": "Yes, they are identical for all listed amounts (1.000, 0.850, 0.600, 0.500, 0.400).",
+    "evidence_hint": "Table (H) - Deductible Factors, comparing Comp and Coll columns row by row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the term factor for 6 months and the MedPay factor for 1,000 limits?",
+    "answer": "The product is 0.600 (0.500 * 1.20).",
+    "evidence_hint": "Table (D) row 6 months and Table (F) row 1,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which mileage band represents the smallest positive factor?",
+    "answer": "The 8,501-10,000 band has the smallest positive factor at 0.006.",
+    "evidence_hint": "Table (E) - Mileage Factors, identifying the lowest factor greater than 0"
+  },
+  {
+    "level": "L3",
+    "question": "Which mileage band represents the factor closest to zero?",
+    "answer": "The 7,000-8,500 band is closest to zero with a factor of -0.001.",
+    "evidence_hint": "Table (E) - Mileage Factors, comparing absolute values of all factors"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the unbracketed base rate for CL compared to the unbracketed base rate for BI?",
+    "answer": "It is 284 higher (603 - 319).",
+    "evidence_hint": "Table (A) - Base Rates, CL and BI rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the factors for the 15/30/5 and 100/300/50 BI/PD limits?",
+    "answer": "The sum is 2.44 (0.97 + 1.47).",
+    "evidence_hint": "Table (G) - BI/PD UM/UIM BI/PD Limits, rows 15/30/5 and 100/300/50"
+  },
+  {
+    "level": "L3",
+    "question": "If a driver moves from the 10,001-11,500 mileage band to the 15,501-16,750 band, how much does their factor increase?",
+    "answer": "The factor increases by 0.076 (0.113 - 0.037).",
+    "evidence_hint": "Table (E) - Mileage Factors, rows 10,001-11,500 and 15,501-16,750"
+  }
+]

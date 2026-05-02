@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company listed at the top of the document?",
+    "answer": "Greenwich Insurance Company",
+    "evidence_hint": "Directly extracted from the 'Company:' field in the header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Line of insurance specified in the header?",
+    "answer": "Other Liability",
+    "evidence_hint": "Directly extracted from the 'Line:' field in the header."
+  },
+  {
+    "level": "L1",
+    "question": "Which department is referenced in the top left corner?",
+    "answer": "Department of Insurance (CDI)",
+    "evidence_hint": "Directly extracted from the header under 'State of California'."
+  },
+  {
+    "level": "L1",
+    "question": "What state is listed at the top left of the document?",
+    "answer": "State of California",
+    "evidence_hint": "Directly extracted from the top left header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "ADDITIONAL CALENDAR YEAR DATA REQUIRED BY STATUTE",
+    "evidence_hint": "Directly extracted from the centered bold title."
+  },
+  {
+    "level": "L1",
+    "question": "Which CIC sections are referenced for more information?",
+    "answer": "CIC §1857.7, CIC §1857.9 and CIC §1864",
+    "evidence_hint": "Directly extracted from the italicized subtitle."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Calendar Year listed in Line (0)?",
+    "answer": "2015",
+    "evidence_hint": "Directly extracted from the value column for Line (0)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (1)?",
+    "answer": "5",
+    "evidence_hint": "Directly extracted from the value column for Line (1)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (2)?",
+    "answer": "8",
+    "evidence_hint": "Directly extracted from the value column for Line (2)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (3)?",
+    "answer": "6",
+    "evidence_hint": "Directly extracted from the value column for Line (3)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (5)?",
+    "answer": "$215,444",
+    "evidence_hint": "Directly extracted from the value column for Line (5)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (6)?",
+    "answer": "$375,926",
+    "evidence_hint": "Directly extracted from the value column for Line (6)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (7)?",
+    "answer": "$212,609",
+    "evidence_hint": "Directly extracted from the value column for Line (7)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (8)?",
+    "answer": "$71,597.01",
+    "evidence_hint": "Directly extracted from the value column for Line (8)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (9)?",
+    "answer": "248.8%",
+    "evidence_hint": "Directly extracted from the value column for Line (9)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (12)?",
+    "answer": "248",
+    "evidence_hint": "Directly extracted from the value column for Line (12)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (13)?",
+    "answer": "9",
+    "evidence_hint": "Directly extracted from the value column for Line (13)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Line (14)?",
+    "answer": "44",
+    "evidence_hint": "Directly extracted from the value column for Line (14)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date listed in the footer?",
+    "answer": "4/29/2016 Edition",
+    "evidence_hint": "Directly extracted from the bottom left footer."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is listed in the footer?",
+    "answer": "Page 7",
+    "evidence_hint": "Directly extracted from the bottom right footer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description and value for Line (10)?",
+    "answer": "The description is 'Net investment gain or loss and other income or gain or loss allocated to the line' and the value is $10,614.",
+    "evidence_hint": "Cross-references the Line number with its Type of Data and Most Recent Calendar Year value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula and value for Line (11)?",
+    "answer": "The formula is '[ (10) + (15) ]' and the value is ($312,560).",
+    "evidence_hint": "Cross-references the formula in the Type of Data column for Line (11) with its corresponding value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula and value for Line (15)?",
+    "answer": "The formula is '( = CY earned premiums less CY incurred loss less CY incurred expense )' and the value is ($323,174.84).",
+    "evidence_hint": "Cross-references the formula in the Type of Data column for Line (15) with its corresponding value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for '(a) commissions and brokerage expense' and its corresponding line number?",
+    "answer": "The value is $76,761 and it is located on Line (17).",
+    "evidence_hint": "Cross-references the specific expense description with its line number and value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for '(b) other acquisition costs' and its corresponding line number?",
+    "answer": "The value is $0 and it is located on Line (18).",
+    "evidence_hint": "Cross-references the specific expense description with its line number and value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for '(c) general office expenses' and its corresponding line number?",
+    "answer": "The value is $19,776 and it is located on Line (19).",
+    "evidence_hint": "Cross-references the specific expense description with its line number and value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for '(d) taxes, licenses and fees' and its corresponding line number?",
+    "answer": "The value is $7,447 and it is located on Line (20).",
+    "evidence_hint": "Cross-references the specific expense description with its line number and value."
+  },
+  {
+    "level": "L2",
+    "question": "Where is the '(e) loss adjustment expense (DCCE & AOE)' included?",
+    "answer": "It is 'included in 7-9'.",
+    "evidence_hint": "Cross-references the description in Line (21) with its value column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula for 'Number of claims outstanding at year's end'?",
+    "answer": "The formula is '[ (1) + (2) - (3) ]'.",
+    "evidence_hint": "Locates the description in Line (4) and extracts the formula provided within it."
+  },
+  {
+    "level": "L2",
+    "question": "Which line represents 'Net loss reserves for claims incurred but not reported (IBNR)' and what is the amount?",
+    "answer": "It is represented on Line (8) with an amount of $71,597.01.",
+    "evidence_hint": "Matches the description to Line (8) and retrieves the corresponding value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text of the formula for Net underwriting gain or loss?",
+    "answer": "( = CY earned premiums less CY incurred loss less CY incurred expense )",
+    "evidence_hint": "Locates 'Net underwriting gain or loss' in Line (15) and extracts the formula text."
+  },
+  {
+    "level": "L2",
+    "question": "What type of data is recorded in Line (16)?",
+    "answer": "Separate allocations of expenses for:",
+    "evidence_hint": "Looks up Line (16) and reads the Type of Data column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for Line (22) '(f) other expenses'?",
+    "answer": "The value is blank.",
+    "evidence_hint": "Locates Line (22) and observes the empty cell in the value column."
+  },
+  {
+    "level": "L2",
+    "question": "How many claims were closed during the year according to Line (3)?",
+    "answer": "6",
+    "evidence_hint": "Matches 'claims closed during the year' to Line (3) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the dollar amount of claims paid, and which line is it?",
+    "answer": "The amount is $375,926, located on Line (6).",
+    "evidence_hint": "Matches 'Dollar amount of claims paid' to Line (6) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of losses incurred to premiums earned, including IBNR?",
+    "answer": "248.8%",
+    "evidence_hint": "Matches the description in Line (9) and retrieves the percentage value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total number of policies in force on the last day of the reporting period?",
+    "answer": "248",
+    "evidence_hint": "Matches the description in Line (12) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "How many policies were non-renewed during the year?",
+    "answer": "44",
+    "evidence_hint": "Matches 'Total number of policies non-renewed' to Line (14) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the net investment gain or loss allocated to the line?",
+    "answer": "$10,614",
+    "evidence_hint": "Matches the description in Line (10) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the net income before federal and foreign income taxes?",
+    "answer": "($312,560)",
+    "evidence_hint": "Matches the description in Line (11) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the net underwriting gain or loss?",
+    "answer": "($323,174.84)",
+    "evidence_hint": "Matches the description in Line (15) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of case reserves (excluding IBNR) for outstanding claims?",
+    "answer": "$212,609",
+    "evidence_hint": "Matches the description in Line (7) and retrieves the value."
+  },
+  {
+    "level": "L2",
+    "question": "What document type is indicated in the footer?",
+    "answer": "Prior Approval Rate Application",
+    "evidence_hint": "Locates the center text in the footer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header for the values provided?",
+    "answer": "Most Recent Calendar Year",
+    "evidence_hint": "Locates the header of the third column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header for the descriptions?",
+    "answer": "Type of Data",
+    "evidence_hint": "Locates the header of the second column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header for the numbering?",
+    "answer": "Line",
+    "evidence_hint": "Locates the header of the first column."
+  },
+  {
+    "level": "L2",
+    "question": "Which line number corresponds to 'Total number of policies canceled'?",
+    "answer": "Line (13)",
+    "evidence_hint": "Matches the description to its corresponding line number."
+  },
+  {
+    "level": "L2",
+    "question": "Which line number corresponds to 'Unearned Premiums'?",
+    "answer": "Line (5)",
+    "evidence_hint": "Matches the description to its corresponding line number."
+  },
+  {
+    "level": "L2",
+    "question": "Which line number corresponds to 'Number of claims during the year'?",
+    "answer": "Line (2)",
+    "evidence_hint": "Matches the description to its corresponding line number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Calendar Year' and its corresponding line number?",
+    "answer": "The value is 2015 and it is located on Line (0).",
+    "evidence_hint": "Cross-references the description 'Calendar Year' with its line number and value."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the calculation for Line (4) using the formula provided.",
+    "answer": "The formula is [ (1) + (2) - (3) ]. Substituting the values: 5 + 8 - 6 = 7. The table correctly shows 7.",
+    "evidence_hint": "Extracts values from Lines 1, 2, and 3, applies the formula from Line 4, and compares the result to the value in Line 4."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the calculation for Line (11) using the formula provided.",
+    "answer": "The formula is [ (10) + (15) ]. Substituting the values: $10,614 + (-$323,174.84) = -$312,560.84. The table shows ($312,560), which is rounded to the nearest dollar.",
+    "evidence_hint": "Extracts values from Lines 10 and 15, applies the formula from Line 11, and compares the result to the value in Line 11."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of policies that were either canceled or non-renewed?",
+    "answer": "53",
+    "evidence_hint": "Adds the value of Line 13 (9) and Line 14 (44)."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more policies canceled or non-renewed?",
+    "answer": "There are more policies non-renewed (44) than canceled (9).",
+    "evidence_hint": "Compares the value of Line 13 (9) with Line 14 (44)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all separate allocations of expenses with explicit dollar amounts (Lines 17-20)?",
+    "answer": "$103,984",
+    "evidence_hint": "Adds the values of Lines 17, 18, 19, and 20 ($76,761 + $0 + $19,776 + $7,447)."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific expense allocation category has the highest cost?",
+    "answer": "commissions and brokerage expense at $76,761.",
+    "evidence_hint": "Compares the values in Lines 17-20 and identifies the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific expense allocation category has the lowest explicit cost?",
+    "answer": "other acquisition costs at $0.",
+    "evidence_hint": "Compares the values in Lines 17-20 and identifies the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the dollar amount of claims paid and unearned premiums?",
+    "answer": "$160,482",
+    "evidence_hint": "Subtracts the value of Line 5 ($215,444) from Line 6 ($375,926)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total net loss reserves (case reserves plus IBNR)?",
+    "answer": "$284,206.01",
+    "evidence_hint": "Adds the value of Line 7 ($212,609) and Line 8 ($71,597.01)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the net income before federal and foreign income taxes a positive or negative value?",
+    "answer": "Negative, as indicated by the parentheses around $312,560.",
+    "evidence_hint": "Interprets the accounting notation (parentheses) in Line 11."
+  },
+  {
+    "level": "L3",
+    "question": "Is the net underwriting gain or loss a positive or negative value?",
+    "answer": "Negative, as indicated by the parentheses around $323,174.84.",
+    "evidence_hint": "Interprets the accounting notation (parentheses) in Line 15."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of claims closed during the year to claims during the year?",
+    "answer": "0.75 or 75%",
+    "evidence_hint": "Divides the value of Line 3 (6) by Line 2 (8)."
+  },
+  {
+    "level": "L3",
+    "question": "How many more claims were outstanding at year's end compared to the beginning of the year?",
+    "answer": "2",
+    "evidence_hint": "Subtracts the value of Line 1 (5) from Line 4 (7)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of claims during the year and claims closed during the year?",
+    "answer": "2",
+    "evidence_hint": "Subtracts the value of Line 3 (6) from Line 2 (8)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the expense allocations (Lines 17-20) from highest to lowest.",
+    "answer": "commissions and brokerage expense ($76,761), general office expenses ($19,776), taxes, licenses and fees ($7,447), other acquisition costs ($0).",
+    "evidence_hint": "Sorts the values of Lines 17, 18, 19, and 20 in descending order."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of claims handled during the year (outstanding at beginning + new during the year)?",
+    "answer": "13",
+    "evidence_hint": "Adds the value of Line 1 (5) and Line 2 (8)."
+  },
+  {
+    "level": "L3",
+    "question": "If the net investment gain is $10,614 and the net underwriting loss is ($323,174.84), what is the exact unrounded sum?",
+    "answer": "-$312,560.84",
+    "evidence_hint": "Adds the value of Line 10 ($10,614) and Line 15 (-$323,174.84)."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger are the case reserves (Line 7) compared to the IBNR reserves (Line 8)?",
+    "answer": "$141,011.99",
+    "evidence_hint": "Subtracts the value of Line 8 ($71,597.01) from Line 7 ($212,609)."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total policies in force at the end of the period is equivalent to the number of policies canceled?",
+    "answer": "Approximately 3.63%",
+    "evidence_hint": "Divides the value of Line 13 (9) by Line 12 (248)."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total policies in force at the end of the period is equivalent to the number of policies non-renewed?",
+    "answer": "Approximately 17.74%",
+    "evidence_hint": "Divides the value of Line 14 (44) by Line 12 (248)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the company have more general office expenses or taxes, licenses and fees?",
+    "answer": "General office expenses ($19,776 vs $7,447).",
+    "evidence_hint": "Compares the value of Line 19 ($19,776) with Line 20 ($7,447)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of unearned premiums and dollar amount of claims paid?",
+    "answer": "$591,370",
+    "evidence_hint": "Adds the value of Line 5 ($215,444) and Line 6 ($375,926)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average cost per claim paid, assuming the dollar amount of claims paid applies only to the claims closed during the year?",
+    "answer": "$62,654.33",
+    "evidence_hint": "Divides the value of Line 6 ($375,926) by Line 3 (6)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of policies affected by cancellation or non-renewal compared to policies in force?",
+    "answer": "53 affected vs 248 in force.",
+    "evidence_hint": "Adds Lines 13 and 14 (9 + 44 = 53) and compares to Line 12 (248)."
+  },
+  {
+    "level": "L3",
+    "question": "Are the net loss reserves for IBNR provided as a whole dollar amount?",
+    "answer": "No, it includes cents: $71,597.01.",
+    "evidence_hint": "Examines the format of the value in Line 8."
+  },
+  {
+    "level": "L3",
+    "question": "Are the net loss reserves for case reserves provided as a whole dollar amount?",
+    "answer": "Yes, $212,609.",
+    "evidence_hint": "Examines the format of the value in Line 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the net underwriting loss and the net income before taxes?",
+    "answer": "The difference is the net investment gain: $10,614. (Mathematically, -$312,560 - (-$323,174.84) = $10,614.84 due to rounding).",
+    "evidence_hint": "Subtracts Line 15 from Line 11 and relates it to Line 10."
+  },
+  {
+    "level": "L3",
+    "question": "Which line item contains a percentage value?",
+    "answer": "Line (9), which is 248.8%.",
+    "evidence_hint": "Scans the value column for a percentage symbol."
+  },
+  {
+    "level": "L3",
+    "question": "Which line items contain negative financial values?",
+    "answer": "Line (11) and Line (15), indicated by parentheses.",
+    "evidence_hint": "Scans the value column for accounting notation of negative numbers (parentheses)."
+  },
+  {
+    "level": "L3",
+    "question": "How many lines are dedicated to 'Separate allocations of expenses'?",
+    "answer": "Seven lines: Line 16 as the header, and Lines 17-22 for the items.",
+    "evidence_hint": "Counts the rows nested under the Line 16 category."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Line (1) and Line (4)?",
+    "answer": "12",
+    "evidence_hint": "Adds the value of Line 1 (5) and Line 4 (7)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the number of claims closed during the year and the number of policies canceled?",
+    "answer": "54",
+    "evidence_hint": "Multiplies the value of Line 3 (6) by Line 13 (9)."
+  },
+  {
+    "level": "L3",
+    "question": "How many lines in the table have a blank value in the 'Most Recent Calendar Year' column?",
+    "answer": "Two lines: Line (16) and Line (22).",
+    "evidence_hint": "Scans the value column for empty cells."
+  },
+  {
+    "level": "L3",
+    "question": "Which lines explicitly mention 'IBNR'?",
+    "answer": "Line (8) and Line (9).",
+    "evidence_hint": "Searches the Type of Data column for the acronym 'IBNR'."
+  },
+  {
+    "level": "L3",
+    "question": "Which lines explicitly mention 'CY'?",
+    "answer": "Line (15) mentions it three times.",
+    "evidence_hint": "Searches the Type of Data column for the acronym 'CY'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of claims mentioned in Lines 1, 2, and 3 combined?",
+    "answer": "19",
+    "evidence_hint": "Adds the values of Lines 1, 2, and 3 (5 + 8 + 6)."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract general office expenses from commissions and brokerage expense, what is the result?",
+    "answer": "$56,985",
+    "evidence_hint": "Subtracts the value of Line 19 ($19,776) from Line 17 ($76,761)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of taxes, licenses and fees, and general office expenses?",
+    "answer": "$27,223",
+    "evidence_hint": "Adds the value of Line 20 ($7,447) and Line 19 ($19,776)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document report any 'other acquisition costs'?",
+    "answer": "No, the value is $0.",
+    "evidence_hint": "Checks the value for Line 18."
+  },
+  {
+    "level": "L3",
+    "question": "Are 'loss adjustment expense (DCCE & AOE)' reported as a separate dollar amount in Line (21)?",
+    "answer": "No, they are stated as 'included in 7-9'.",
+    "evidence_hint": "Reads the text value in Line 21 instead of a dollar amount."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of policies in force and the number of policies non-renewed?",
+    "answer": "204",
+    "evidence_hint": "Subtracts the value of Line 14 (44) from Line 12 (248)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of policies in force and the number of policies canceled?",
+    "answer": "239",
+    "evidence_hint": "Subtracts the value of Line 13 (9) from Line 12 (248)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the value for Line (9) greater than 100%?",
+    "answer": "Yes, it is 248.8%.",
+    "evidence_hint": "Evaluates the percentage value in Line 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all positive dollar amounts listed in Lines 5 through 10?",
+    "answer": "$886,190.01",
+    "evidence_hint": "Adds the values of Lines 5, 6, 7, 8, and 10 ($215,444 + $375,926 + $212,609 + $71,597.01 + $10,614)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the absolute values of Line (15) and Line (11)?",
+    "answer": "$10,614.84",
+    "evidence_hint": "Subtracts the absolute value of Line 11 ($312,560) from Line 15 ($323,174.84)."
+  },
+  {
+    "level": "L3",
+    "question": "How many lines have a value exactly equal to 0?",
+    "answer": "One line: Line (18) has $0.",
+    "evidence_hint": "Scans the value column for the exact number 0."
+  },
+  {
+    "level": "L3",
+    "question": "Which line has the highest absolute dollar value?",
+    "answer": "Line (6) Dollar amount of claims paid at $375,926.",
+    "evidence_hint": "Compares all dollar values in the table to find the maximum absolute value."
+  },
+  {
+    "level": "L3",
+    "question": "Which line has the lowest positive non-zero dollar value?",
+    "answer": "Line (20) taxes, licenses and fees at $7,447.",
+    "evidence_hint": "Compares all positive dollar values greater than zero to find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of policies canceled to policies non-renewed?",
+    "answer": "Approximately 0.2045 (9 / 44).",
+    "evidence_hint": "Divides the value of Line 13 (9) by Line 14 (44)."
+  },
+  {
+    "level": "L3",
+    "question": "If the number of claims outstanding at the beginning of the year doubled, what would be the new value for Line (4) assuming other values stay the same?",
+    "answer": "12",
+    "evidence_hint": "Doubles Line 1 (5 * 2 = 10), then applies the formula for Line 4: 10 + 8 - 6 = 12."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the journal name and publication year of the document?",
+    "answer": "Journal of Economic Entomology, 2020.",
+    "evidence_hint": "Found in the header at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the volume and issue number of the journal?",
+    "answer": "Vol. XX, No. XX.",
+    "evidence_hint": "Found in the header at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What distance does the scale bar in Figure 1 indicate?",
+    "answer": "~2 m.",
+    "evidence_hint": "Found directly above the schematic in Figure 1."
+  },
+  {
+    "level": "L1",
+    "question": "How many bioassay arena positions are numbered in Figure 1?",
+    "answer": "1-10.",
+    "evidence_hint": "Found in the caption of Figure 1: 'The bioassay arena positions are numbered 1–10.'"
+  },
+  {
+    "level": "L1",
+    "question": "What do the black boxes, white circles, and rectangles represent in Figure 1?",
+    "answer": "They represent large structural features on the third floor such as support columns, milling equipment, sifters, and large storage bins.",
+    "evidence_hint": "Found in the caption of Figure 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source cited for the schematic in Figure 1?",
+    "answer": "Scheff et al. (2018).",
+    "evidence_hint": "Found at the end of the Figure 1 caption."
+  },
+  {
+    "level": "L1",
+    "question": "What was the total aerosol application time?",
+    "answer": "Approximately 2-5 min.",
+    "evidence_hint": "Found in the first paragraph of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "How long was the ventilation system turned on to remove residual aerosol particles?",
+    "answer": "Approximately 10 min.",
+    "evidence_hint": "Found in the first paragraph of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "How many total aerosol applications were conducted across the three days?",
+    "answer": "16 aerosol applications.",
+    "evidence_hint": "Found at the end of the first paragraph of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What insect species was used in the bioassays?",
+    "answer": "T. confusum larvae.",
+    "evidence_hint": "Found in the first sentence of the 'Bioassays' section."
+  },
+  {
+    "level": "L1",
+    "question": "What was the diet composition for the Tribolium confusum colonies?",
+    "answer": "95% organic whole-wheat flour and 5% brewer's yeast.",
+    "evidence_hint": "Found in the first paragraph of the 'Bioassays' section."
+  },
+  {
+    "level": "L1",
+    "question": "What are the dimensions of the smaller Petri dishes used as testing arenas?",
+    "answer": "60 x 15 mm (~22 cm²).",
+    "evidence_hint": "Found in the second paragraph of the 'Bioassays' section."
+  },
+  {
+    "level": "L1",
+    "question": "What brand of dry powder driveway patching material was used to create the concrete dishes?",
+    "answer": "Rockite, Hartline Product Co., Inc., Cleveland, OH.",
+    "evidence_hint": "Found in the second paragraph of the 'Bioassays' section."
+  },
+  {
+    "level": "L1",
+    "question": "How many untreated control arenas were placed on the first floor of the mill?",
+    "answer": "Two additional testing arenas.",
+    "evidence_hint": "Found in the first paragraph of the second column."
+  },
+  {
+    "level": "L1",
+    "question": "Which bioassay arenas were placed in the four major corners of the mill floor?",
+    "answer": "Arenas 4, 5, 8, 10.",
+    "evidence_hint": "Found in the first paragraph of the second column."
+  },
+  {
+    "level": "L1",
+    "question": "What software was used for statistical analysis of the adult emergence data?",
+    "answer": "Version 9.4, SAS Institute, Cary, NC.",
+    "evidence_hint": "Found in the third paragraph of the second column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the range of the efficacy value index?",
+    "answer": "It ranges from 1 to 21.",
+    "evidence_hint": "Found in the 'Aerosol Dispersal Patterns' section."
+  },
+  {
+    "level": "L1",
+    "question": "What does an efficacy index of 1 represent?",
+    "answer": "The weakest efficacy response with five adults.",
+    "evidence_hint": "Found in the 'Aerosol Dispersal Patterns' section."
+  },
+  {
+    "level": "L1",
+    "question": "What does an efficacy index of 21 represent?",
+    "answer": "The strongest response with five larvae.",
+    "evidence_hint": "Found in the 'Aerosol Dispersal Patterns' section."
+  },
+  {
+    "level": "L1",
+    "question": "On what date was the article downloaded by the guest?",
+    "answer": "01 June 2020.",
+    "evidence_hint": "Found in the vertical text on the right margin."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, which bioassay arena is located closest to the scale bar?",
+    "answer": "Arena 5.",
+    "evidence_hint": "Requires locating the scale bar at the top left of Figure 1 and identifying the nearest numbered arena."
+  },
+  {
+    "level": "L2",
+    "question": "Which aerosol application location is closest to bioassay arena 10 in Figure 1?",
+    "answer": "A2.",
+    "evidence_hint": "Requires locating arena 10 at the bottom left of Figure 1 and identifying the nearest gray square label."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, what do the labels A1, A2, and A3 inside the gray squares denote?",
+    "answer": "The location of each aerosol application position.",
+    "evidence_hint": "Requires matching the labels in the figure to the description in the Figure 1 caption."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what is the spatial relationship between arena 1 and aerosol application location 1?",
+    "answer": "Bioassay arena 1 was placed directly in front of aerosol application location 1.",
+    "evidence_hint": "Requires finding arena 1 in the text and reading its placement relative to the application locations."
+  },
+  {
+    "level": "L2",
+    "question": "Which bioassay arenas were placed approximately 0.5 m away from the wall?",
+    "answer": "Arenas 4, 5, 6, 8, 9, 10.",
+    "evidence_hint": "Requires locating the list of arenas placed along the walls in the second column."
+  },
+  {
+    "level": "L2",
+    "question": "Which aerosol treatment was conducted first, and which followed?",
+    "answer": "The pyrethrin + pyriproxyfen aerosol treatments were conducted first, followed by the pyrethrin + methoprene aerosol treatments.",
+    "evidence_hint": "Requires locating the treatment order in the first paragraph of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in size between the inner and outer Petri dishes used for testing arenas?",
+    "answer": "The inner dishes are 60 x 15 mm (~22 cm²) and the outer dishes are 150 x 20 mm (~137 cm²).",
+    "evidence_hint": "Requires comparing the dimensions of the two types of Petri dishes described in the 'Bioassays' section."
+  },
+  {
+    "level": "L2",
+    "question": "How many concrete arenas were placed inside each large Petri dish, and how many of those were used for residual bioassays?",
+    "answer": "Four concrete arenas were placed inside, and three were used for residual bioassays.",
+    "evidence_hint": "Requires reading the second paragraph of the 'Bioassays' section to find both numbers."
+  },
+  {
+    "level": "L2",
+    "question": "Which bioassay arenas were placed next to aerosol application locations 2 and 3?",
+    "answer": "Arenas 9 and 4, respectively.",
+    "evidence_hint": "Requires locating the placement description in the first paragraph of the second column."
+  },
+  {
+    "level": "L2",
+    "question": "How much diet and how many larvae were added to the concrete arenas during the post-aerosol bioassays?",
+    "answer": "~400 mg of diet and five 3-4 wk old larvae.",
+    "evidence_hint": "Requires combining the amounts of diet and larvae mentioned in the second paragraph of the second column."
+  },
+  {
+    "level": "L2",
+    "question": "What environmental conditions were maintained for both the Tribolium confusum colonies and the post-aerosol bioassay arenas?",
+    "answer": "27°C, 60% RH, and 0:24 (L:D) h.",
+    "evidence_hint": "Requires cross-referencing the conditions listed in the 'Bioassays' section and the post-aerosol holding section."
+  },
+  {
+    "level": "L2",
+    "question": "Which bioassay arena was placed underneath a piece of milling equipment?",
+    "answer": "Bioassay arena 7.",
+    "evidence_hint": "Requires locating the specific placement of arena 7 in the second column."
+  },
+  {
+    "level": "L2",
+    "question": "Which bioassay arena was placed between two large pieces of milling equipment and pneumatic conveying ducts?",
+    "answer": "Bioassay arena 2.",
+    "evidence_hint": "Requires locating the specific placement of arena 2 in the second column."
+  },
+  {
+    "level": "L2",
+    "question": "What aerodynamic particle sizer units were used, and at how many positions were they placed?",
+    "answer": "APS 3321, TSI Inc., Shoreview, MN; they were placed at nine positions.",
+    "evidence_hint": "Requires finding the APS unit details and the number of positions in the 'Bioassays' section."
+  },
+  {
+    "level": "L2",
+    "question": "What citation is provided for the concrete dish preparation method?",
+    "answer": "Arthur (2015).",
+    "evidence_hint": "Requires finding the concrete dish preparation description and its associated citation."
+  },
+  {
+    "level": "L2",
+    "question": "What citation is provided for the efficacy value index conversion?",
+    "answer": "Campbell et al. (2014).",
+    "evidence_hint": "Requires finding the efficacy value index description and its associated citation."
+  },
+  {
+    "level": "L2",
+    "question": "What citation is provided for the angular values transformation prior to analysis?",
+    "answer": "Zar (2010).",
+    "evidence_hint": "Requires finding the statistical analysis section and the citation for angular values."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three main effects used in the three-way analysis of variance?",
+    "answer": "Bioassay position, application position, and residual week.",
+    "evidence_hint": "Requires locating the statistical analysis details at the end of the second column's third paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What morphological states are represented by the numbers in brackets for the efficacy index values?",
+    "answer": "Adults, pupae, and larvae.",
+    "evidence_hint": "Requires reading the explanation of the bracketed values in the 'Aerosol Dispersal Patterns' section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the bracketed value for an efficacy index of 10?",
+    "answer": "[2,0,3].",
+    "evidence_hint": "Requires looking up the index value 10 in the list provided in the 'Aerosol Dispersal Patterns' section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the bracketed value for an efficacy index of 16?",
+    "answer": "[0,5,0].",
+    "evidence_hint": "Requires looking up the index value 16 in the list provided in the 'Aerosol Dispersal Patterns' section."
+  },
+  {
+    "level": "L2",
+    "question": "Which efficacy index corresponds to 1 adult, 2 pupae, and 2 larvae?",
+    "answer": "13.",
+    "evidence_hint": "Requires finding the bracketed value [1,2,2] and identifying its corresponding index number."
+  },
+  {
+    "level": "L2",
+    "question": "Which efficacy index corresponds to 3 adults, 1 pupa, and 1 larva?",
+    "answer": "5.",
+    "evidence_hint": "Requires finding the bracketed value [3,1,1] and identifying its corresponding index number."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, how many white circles are depicted in the central cluster?",
+    "answer": "Eight white circles.",
+    "evidence_hint": "Requires counting the specific visual elements (white circles) grouped together in the center of Figure 1."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, which bioassay arena is located in the top right corner?",
+    "answer": "Arena 4.",
+    "evidence_hint": "Requires visually scanning Figure 1 to identify the number in the top right corner."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1, which bioassay arena is located in the bottom left corner?",
+    "answer": "Arena 10.",
+    "evidence_hint": "Requires visually scanning Figure 1 to identify the number in the bottom left corner."
+  },
+  {
+    "level": "L2",
+    "question": "What is the DOI of the article as seen in the downloaded from URL?",
+    "answer": "10.1093/jee/toaa103.",
+    "evidence_hint": "Requires extracting the DOI portion from the URL printed vertically on the right margin."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what was done to the concrete dishes after mixing the Rockite powder with water?",
+    "answer": "They were held at ambient conditions for approximately 7 d.",
+    "evidence_hint": "Requires finding the concrete preparation steps and identifying the holding conditions."
+  },
+  {
+    "level": "L2",
+    "question": "How frequently were the larvae examined for adult emergence, and for how long?",
+    "answer": "Examined twice weekly, up to 4 wk.",
+    "evidence_hint": "Requires locating the examination schedule in the second paragraph of the second column."
+  },
+  {
+    "level": "L2",
+    "question": "What was done to emerged adults during the 4 wk examination period, and why?",
+    "answer": "They were removed from dishes to prevent cannibalism.",
+    "evidence_hint": "Requires combining the action taken on emerged adults with the reason provided in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, does a higher number of surviving adults result in a higher or lower index value?",
+    "answer": "A lower index value.",
+    "evidence_hint": "Requires reasoning that 5 adults corresponds to index 1 (weakest), while 0 adults corresponds to higher indices up to 21."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of trials conducted across all three days.",
+    "answer": "16 trials.",
+    "evidence_hint": "Requires adding the trials from Day 1 (5), Day 2 (6), and Day 3 (5)."
+  },
+  {
+    "level": "L3",
+    "question": "If the total aerosol application time is 2-5 min and the exposure period is 1 h, what is the minimum total time before the ventilation system is turned on?",
+    "answer": "62 minutes.",
+    "evidence_hint": "Requires adding the minimum application time (2 min) to the exposure period (60 min)."
+  },
+  {
+    "level": "L3",
+    "question": "How many total bioassay arenas are shown in Figure 1, and how many additional untreated control arenas were used?",
+    "answer": "10 arenas are shown in Figure 1, and 2 additional untreated control arenas were used, totaling 12.",
+    "evidence_hint": "Requires counting the arenas in Figure 1 (1-10) and adding the two control arenas mentioned in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the locations of arenas 4 and 9 relative to the aerosol application locations.",
+    "answer": "Arena 4 is next to aerosol application location 3, while arena 9 is next to aerosol application location 2.",
+    "evidence_hint": "Requires extracting and comparing the specific placement details for arenas 4 and 9 from the text."
+  },
+  {
+    "level": "L3",
+    "question": "Which bioassay arenas in Figure 1 are located along the walls but NOT in the four major corners?",
+    "answer": "Arenas 6 and 9.",
+    "evidence_hint": "Requires taking the list of wall arenas (4, 5, 6, 8, 9, 10) and subtracting the corner arenas (4, 5, 8, 10)."
+  },
+  {
+    "level": "L3",
+    "question": "In the efficacy index, what is the difference in the number of larvae between index 21 and index 1?",
+    "answer": "5 larvae.",
+    "evidence_hint": "Requires finding the larvae count for index 21 (5) and index 1 (0), then calculating the difference."
+  },
+  {
+    "level": "L3",
+    "question": "Looking at the efficacy index values, what is the total number of individuals (adults + pupae + larvae) for every single index value?",
+    "answer": "Five individuals.",
+    "evidence_hint": "Requires observing that the sum of the numbers in every bracketed array (e.g., [5,0,0], [3,1,1]) always equals 5."
+  },
+  {
+    "level": "L3",
+    "question": "Which efficacy index value represents a state where all 5 individuals are pupae?",
+    "answer": "Index 16.",
+    "evidence_hint": "Requires finding the bracketed array [0,5,0] and identifying its corresponding index."
+  },
+  {
+    "level": "L3",
+    "question": "How many efficacy index values represent a state with exactly zero adults?",
+    "answer": "Six values (16, 17, 18, 19, 20, 21).",
+    "evidence_hint": "Requires counting all bracketed arrays in the efficacy index list that start with 0."
+  },
+  {
+    "level": "L3",
+    "question": "How many efficacy index values represent a state with exactly zero larvae?",
+    "answer": "Six values (1, 2, 4, 7, 11, 16).",
+    "evidence_hint": "Requires counting all bracketed arrays in the efficacy index list that end with 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of adults, pupae, and larvae for efficacy index 14?",
+    "answer": "5.",
+    "evidence_hint": "Requires finding index 14 [1,1,3] and adding the values together."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 1, which aerosol application location (A1, A2, or A3) is positioned closest to the cluster of eight white circles?",
+    "answer": "A3.",
+    "evidence_hint": "Requires visually assessing the distance between the gray squares (A1, A2, A3) and the central white circles in Figure 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1, which bioassay arena is positioned directly between A1 and the central cluster of white circles?",
+    "answer": "Arena 1.",
+    "evidence_hint": "Requires visually identifying the arena located spatially between the A1 square and the white circles."
+  },
+  {
+    "level": "L3",
+    "question": "If aerosol application 4 was released from all three locations (A1, A2, A3) with a 1/3 dose at each, what is the total dose applied compared to a standard application?",
+    "answer": "The total dose is the same as a standard application, as it equals 1 full dose (1/3 + 1/3 + 1/3).",
+    "evidence_hint": "Requires calculating the sum of the fractional doses mentioned in the Figure 1 caption."
+  },
+  {
+    "level": "L3",
+    "question": "What is the area difference between the larger plastic Petri dish and the smaller concrete-filled Petri dish?",
+    "answer": "~115 cm².",
+    "evidence_hint": "Requires subtracting the area of the smaller dish (~22 cm²) from the larger dish (~137 cm²)."
+  },
+  {
+    "level": "L3",
+    "question": "How many concrete arenas per large Petri dish were NOT used for residual bioassays at 2, 4, and 6 wk?",
+    "answer": "One concrete arena.",
+    "evidence_hint": "Requires subtracting the number of arenas used for residual bioassays (3) from the total placed inside (4)."
+  },
+  {
+    "level": "L3",
+    "question": "If larvae were examined twice weekly up to 4 wk, what is the maximum number of examinations per arena?",
+    "answer": "8 examinations.",
+    "evidence_hint": "Requires multiplying the frequency (2 times per week) by the duration (4 weeks)."
+  },
+  {
+    "level": "L3",
+    "question": "How many more trials were conducted on Day 2 compared to Day 1?",
+    "answer": "One more trial.",
+    "evidence_hint": "Requires subtracting the number of trials on Day 1 (5) from Day 2 (6)."
+  },
+  {
+    "level": "L3",
+    "question": "How many positions on the third floor had bioassay arenas but did NOT have aerodynamic particle sizer units?",
+    "answer": "One position.",
+    "evidence_hint": "Requires subtracting the number of APS unit positions (9) from the total bioassay arena positions (10)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the following efficacy indices from most adults to fewest adults: 4, 8, 12, 16.",
+    "answer": "4, 8, 12, 16.",
+    "evidence_hint": "Requires looking up the adult counts for indices 4 (3), 8 (2), 12 (1), and 16 (0) and ordering them."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the following efficacy indices from most larvae to fewest larvae: 21, 19, 13, 7.",
+    "answer": "21, 19, 13, 7.",
+    "evidence_hint": "Requires looking up the larvae counts for indices 21 (5), 19 (3), 13 (2), and 7 (0) and ordering them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of organic whole-wheat flour to brewer's yeast in the Tribolium confusum diet?",
+    "answer": "19:1 (or 95:5).",
+    "evidence_hint": "Requires extracting the percentages (95% and 5%) and calculating their ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, what is the median number of pupae across the indices 16, 17, 18, 19, and 20?",
+    "answer": "3 pupae.",
+    "evidence_hint": "Requires extracting the pupae counts for indices 16(5), 17(4), 18(3), 19(2), 20(1) and finding the median."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1, how many total structural features are represented by black boxes and white circles combined?",
+    "answer": "11 features.",
+    "evidence_hint": "Requires counting the black boxes (3) and white circles (8) in Figure 1 and adding them together."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of bioassay arenas located along the walls minus the number of arenas located in the four major corners.",
+    "answer": "2 arenas.",
+    "evidence_hint": "Requires subtracting the number of corner arenas (4) from the number of wall arenas (6)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, which index value has the highest number of pupae, and how many pupae does it have?",
+    "answer": "Index 16, with 5 pupae.",
+    "evidence_hint": "Requires scanning the middle value of all bracketed arrays in the efficacy index list to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more bioassay arenas located along the walls or in the interior of the room?",
+    "answer": "There are more along the walls (6 arenas) than in the interior (4 arenas).",
+    "evidence_hint": "Requires comparing the count of wall arenas (4, 5, 6, 8, 9, 10) to the remaining interior arenas (1, 2, 3, 7)."
+  },
+  {
+    "level": "L3",
+    "question": "If 3 concrete arenas per dish are used for residual bioassays, and each receives 5 larvae, what is the total number of larvae used per dish across all residual bioassays?",
+    "answer": "15 larvae.",
+    "evidence_hint": "Requires multiplying the number of arenas used for residual bioassays (3) by the number of larvae added to each (5)."
+  },
+  {
+    "level": "L3",
+    "question": "If 400 mg of diet is added to one concrete arena containing 5 larvae, how much diet is available per larva on average?",
+    "answer": "80 mg per larva.",
+    "evidence_hint": "Requires dividing the total diet amount (400 mg) by the number of larvae (5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in temperature between the Tribolium confusum colony maintenance and the post-aerosol bioassay holding conditions?",
+    "answer": "0°C difference.",
+    "evidence_hint": "Requires comparing the temperature for colony maintenance (27°C) and post-aerosol holding (27°C)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in relative humidity between the colony maintenance and the post-aerosol bioassay holding conditions?",
+    "answer": "0% difference.",
+    "evidence_hint": "Requires comparing the RH for colony maintenance (60%) and post-aerosol holding (60%)."
+  },
+  {
+    "level": "L3",
+    "question": "In the efficacy index, which index number represents an equal number of adults, pupae, and larvae?",
+    "answer": "None, as the total number of individuals is 5, which cannot be divided equally among 3 states.",
+    "evidence_hint": "Requires reasoning that 5 is indivisible by 3, so no bracketed array can have three equal numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Which efficacy index values contain exactly 2 pupae?",
+    "answer": "Indices 4, 8, 13, and 19.",
+    "evidence_hint": "Requires scanning the middle value of all bracketed arrays in the efficacy index list for the number 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which efficacy index values contain exactly 1 adult and 1 pupa?",
+    "answer": "Index 14.",
+    "evidence_hint": "Requires scanning the bracketed arrays for a pattern starting with [1,1,...]."
+  },
+  {
+    "level": "L3",
+    "question": "If all 10 bioassay arenas on the third floor were evaluated at week 4, what is the maximum total number of individuals classified across all these arenas?",
+    "answer": "50 individuals.",
+    "evidence_hint": "Requires multiplying the number of arenas (10) by the number of individuals per arena (5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total duration of the light cycle (L) in the environmental chamber?",
+    "answer": "0 hours.",
+    "evidence_hint": "Requires interpreting the 0:24 (L:D) h notation to determine the light hours."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total duration of the dark cycle (D) in the environmental chamber?",
+    "answer": "24 hours.",
+    "evidence_hint": "Requires interpreting the 0:24 (L:D) h notation to determine the dark hours."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, if a dish has 2 adults, 0 pupae, and 3 larvae, what is its index value?",
+    "answer": "10.",
+    "evidence_hint": "Requires matching the state [2,0,3] to its corresponding index number in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, if a dish has 0 adults, 4 pupae, and 1 larva, what is its index value?",
+    "answer": "17.",
+    "evidence_hint": "Requires matching the state [0,4,1] to its corresponding index number in the text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of white circles to black boxes depicted in Figure 1?",
+    "answer": "8:3.",
+    "evidence_hint": "Requires counting the white circles (8) and black boxes (3) in Figure 1 and forming a ratio."
+  },
+  {
+    "level": "L3",
+    "question": "How many more white circles are there than rectangles in Figure 1?",
+    "answer": "3 more white circles.",
+    "evidence_hint": "Requires counting the white circles (8) and rectangles (5) in Figure 1, then calculating the difference."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 1, if you draw a straight line from arena 5 to arena 8, which aerosol application location does the line pass closest to?",
+    "answer": "A2.",
+    "evidence_hint": "Requires visually tracing a path between arena 5 (top left) and arena 8 (bottom right) and identifying the nearest gray square."
+  },
+  {
+    "level": "L3",
+    "question": "Which bioassay arena is located at the furthest top-left position relative to the other arenas in Figure 1?",
+    "answer": "Arena 5.",
+    "evidence_hint": "Requires visually comparing the spatial coordinates of all numbered arenas in Figure 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which bioassay arena is located at the furthest bottom-right position relative to the other arenas in Figure 1?",
+    "answer": "Arena 8.",
+    "evidence_hint": "Requires visually comparing the spatial coordinates of all numbered arenas in Figure 1."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, what is the average number of adults for the indices 1, 2, and 3?",
+    "answer": "4.33 adults.",
+    "evidence_hint": "Requires extracting the adult counts for indices 1(5), 2(4), 3(4) and calculating the average ((5+4+4)/3)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, what is the average number of larvae for the indices 19, 20, and 21?",
+    "answer": "4 larvae.",
+    "evidence_hint": "Requires extracting the larvae counts for indices 19(3), 20(4), 21(5) and calculating the average ((3+4+5)/3)."
+  },
+  {
+    "level": "L3",
+    "question": "If the larvae are 3-4 wk old when added, and are examined for up to 4 wk, what is their maximum possible age at the end of the examination period?",
+    "answer": "8 weeks old.",
+    "evidence_hint": "Requires adding the initial maximum age (4 wk) to the examination duration (4 wk)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, which index values have exactly one more pupa than index 12?",
+    "answer": "Indices 11 and 17.",
+    "evidence_hint": "Requires finding the pupae count for index 12 (3), adding 1 to get 4, and finding the indices with 4 pupae."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the efficacy index, which index values have exactly one fewer adult than index 5?",
+    "answer": "Indices 7, 8, 9, and 10.",
+    "evidence_hint": "Requires finding the adult count for index 5 (3), subtracting 1 to get 2, and finding the indices with 2 adults."
+  }
+]

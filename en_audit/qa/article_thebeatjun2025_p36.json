@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for the Russell 2000?",
+    "answer": "The Expected EPS Growth for the Russell 2000 is 33.37.",
+    "evidence_hint": "Regions/Styles chart, Russell 2000 red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for Russell 1000 Growth?",
+    "answer": "The 2024 EPS Growth for Russell 1000 Growth is 28.97.",
+    "evidence_hint": "Regions/Styles chart, Russell 1000 Growth grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for the S&P 500 sector Info. Tech.?",
+    "answer": "The Expected EPS Growth for Info. Tech. is 17.59.",
+    "evidence_hint": "S&P 500 Sectors chart, Info. Tech. red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for the Energy sector?",
+    "answer": "The 2024 EPS Growth for the Energy sector is -17.82.",
+    "evidence_hint": "S&P 500 Sectors chart, Energy grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for MSCI EM?",
+    "answer": "The Expected EPS Growth for MSCI EM is 12.85.",
+    "evidence_hint": "Regions/Styles chart, MSCI EM red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for MSCI World ex USA Small Cap?",
+    "answer": "The 2024 EPS Growth for MSCI World ex USA Small Cap is 7.38.",
+    "evidence_hint": "Regions/Styles chart, MSCI World ex USA Small Cap grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for the Health Care sector?",
+    "answer": "The Expected EPS Growth for the Health Care sector is 14.52.",
+    "evidence_hint": "S&P 500 Sectors chart, Health Care red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for the Materials sector?",
+    "answer": "The 2024 EPS Growth for the Materials sector is -10.24.",
+    "evidence_hint": "S&P 500 Sectors chart, Materials grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for MSCI Europe?",
+    "answer": "The Expected EPS Growth for MSCI Europe is 3.37.",
+    "evidence_hint": "Regions/Styles chart, MSCI Europe red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for Russell 1000 Value?",
+    "answer": "The 2024 EPS Growth for Russell 1000 Value is 0.15.",
+    "evidence_hint": "Regions/Styles chart, Russell 1000 Value grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for the Financials sector?",
+    "answer": "The Expected EPS Growth for the Financials sector is 6.88.",
+    "evidence_hint": "S&P 500 Sectors chart, Financials red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for the Discretionary sector?",
+    "answer": "The 2024 EPS Growth for the Discretionary sector is 16.84.",
+    "evidence_hint": "S&P 500 Sectors chart, Discretionary grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for MSCI Asia Pac?",
+    "answer": "The Expected EPS Growth for MSCI Asia Pac is 7.53.",
+    "evidence_hint": "Regions/Styles chart, MSCI Asia Pac red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for the Utilities sector?",
+    "answer": "The 2024 EPS Growth for the Utilities sector is 12.52.",
+    "evidence_hint": "S&P 500 Sectors chart, Utilities grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Expected EPS Growth for the Staples sector?",
+    "answer": "The Expected EPS Growth for the Staples sector is 0.09.",
+    "evidence_hint": "S&P 500 Sectors chart, Staples red bar value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 EPS Growth for MSCI EAFE?",
+    "answer": "The 2024 EPS Growth for MSCI EAFE is 3.02.",
+    "evidence_hint": "Regions/Styles chart, MSCI EAFE grey dot value."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data provided in the document?",
+    "answer": "The source is FactSet as of 5/31/25.",
+    "evidence_hint": "Footer text starting with 'Source:'"
+  },
+  {
+    "level": "L1",
+    "question": "What publication and date are listed in the bottom left corner?",
+    "answer": "The publication is The BEAT | June 2025.",
+    "evidence_hint": "Bottom left corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What does the red bar represent in the charts?",
+    "answer": "The red bar represents Expected EPS Growth.",
+    "evidence_hint": "Chart legend."
+  },
+  {
+    "level": "L1",
+    "question": "What does the grey dot represent in the charts?",
+    "answer": "The grey dot represents 2024 EPS Growth.",
+    "evidence_hint": "Chart legend."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Expected EPS Growth and 2024 EPS Growth for the Russell 2000?",
+    "answer": "The Expected EPS Growth is 33.37 and the 2024 EPS Growth is 1.31.",
+    "evidence_hint": "Regions/Styles chart, Russell 2000 data points."
+  },
+  {
+    "level": "L2",
+    "question": "For the Communications sector, what are the Expected EPS Growth and 2024 EPS Growth respectively?",
+    "answer": "The Expected EPS Growth is 15.81 and the 2024 EPS Growth is 23.85.",
+    "evidence_hint": "S&P 500 Sectors chart, Communications data points."
+  },
+  {
+    "level": "L2",
+    "question": "Which Region/Style has an Expected EPS Growth of 9.22 and a 2024 EPS Growth of 10.48?",
+    "answer": "The S&P 500.",
+    "evidence_hint": "Regions/Styles chart, matching values to the S&P 500 label."
+  },
+  {
+    "level": "L2",
+    "question": "Which S&P 500 Sector has an Expected EPS Growth of 8.73 and a 2024 EPS Growth of 0.04?",
+    "answer": "The Industrials sector.",
+    "evidence_hint": "S&P 500 Sectors chart, matching values to the Industrials label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Expected EPS Growth for the region with a 2024 EPS Growth of 17.31?",
+    "answer": "The Expected EPS Growth is 7.53 (for MSCI Asia Pac).",
+    "evidence_hint": "Regions/Styles chart, finding 17.31 (grey dot) and reading the corresponding red bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 EPS Growth for the sector with an Expected EPS Growth of 3.64?",
+    "answer": "The 2024 EPS Growth is 4.13 (for Real Estate).",
+    "evidence_hint": "S&P 500 Sectors chart, finding 3.64 (red bar) and reading the corresponding grey dot."
+  },
+  {
+    "level": "L2",
+    "question": "In the Regions/Styles chart, which index has an Expected EPS Growth of 7.27?",
+    "answer": "MSCI World.",
+    "evidence_hint": "Regions/Styles chart, matching 7.27 to the MSCI World label."
+  },
+  {
+    "level": "L2",
+    "question": "In the S&P 500 Sectors chart, which sector has a 2024 EPS Growth of 2.17?",
+    "answer": "Staples.",
+    "evidence_hint": "S&P 500 Sectors chart, matching 2.17 to the Staples label."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Expected EPS Growth and 2024 EPS Growth for MSCI World.",
+    "answer": "The Expected EPS Growth is 7.27 and the 2024 EPS Growth is 7.46.",
+    "evidence_hint": "Regions/Styles chart, MSCI World data points."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Expected EPS Growth and 2024 EPS Growth for the Utilities sector.",
+    "answer": "The Expected EPS Growth is 6.67 and the 2024 EPS Growth is 12.52.",
+    "evidence_hint": "S&P 500 Sectors chart, Utilities data points."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two EPS growth metrics for MSCI EM?",
+    "answer": "The Expected EPS Growth is 12.85 and the 2024 EPS Growth is 18.22.",
+    "evidence_hint": "Regions/Styles chart, MSCI EM data points."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two EPS growth metrics for the Financials sector?",
+    "answer": "The Expected EPS Growth is 6.88 and the 2024 EPS Growth is 18.74.",
+    "evidence_hint": "S&P 500 Sectors chart, Financials data points."
+  },
+  {
+    "level": "L2",
+    "question": "Which Region/Style has a 2024 EPS Growth of 0.50, and what is its Expected EPS Growth?",
+    "answer": "MSCI Europe has a 2024 EPS Growth of 0.50, and its Expected EPS Growth is 3.37.",
+    "evidence_hint": "Regions/Styles chart, matching 0.50 to MSCI Europe and reading its red bar."
+  },
+  {
+    "level": "L2",
+    "question": "Which S&P 500 Sector has an Expected EPS Growth of 0.68, and what is its 2024 EPS Growth?",
+    "answer": "Discretionary has an Expected EPS Growth of 0.68, and its 2024 EPS Growth is 16.84.",
+    "evidence_hint": "S&P 500 Sectors chart, matching 0.68 to Discretionary and reading its grey dot."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Expected EPS Growth for the region with a 2024 EPS Growth of 28.97?",
+    "answer": "The Expected EPS Growth is 13.93 (for Russell 1000 Growth).",
+    "evidence_hint": "Regions/Styles chart, finding 28.97 and reading the corresponding red bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 EPS Growth for the sector with an Expected EPS Growth of 14.52?",
+    "answer": "The 2024 EPS Growth is 4.01 (for Health Care).",
+    "evidence_hint": "S&P 500 Sectors chart, finding 14.52 and reading the corresponding grey dot."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Region/Style with an Expected EPS Growth of 5.47 and state its 2024 EPS Growth.",
+    "answer": "Russell 1000 Value has an Expected EPS Growth of 5.47, and its 2024 EPS Growth is 0.15.",
+    "evidence_hint": "Regions/Styles chart, matching 5.47 to Russell 1000 Value and reading its grey dot."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the S&P 500 Sector with a 2024 EPS Growth of -10.24 and state its Expected EPS Growth.",
+    "answer": "Materials has a 2024 EPS Growth of -10.24, and its Expected EPS Growth is 7.82.",
+    "evidence_hint": "S&P 500 Sectors chart, matching -10.24 to Materials and reading its red bar."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Expected EPS Growth and 2024 EPS Growth for MSCI EAFE?",
+    "answer": "The Expected EPS Growth is 3.57 and the 2024 EPS Growth is 3.02.",
+    "evidence_hint": "Regions/Styles chart, MSCI EAFE data points."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Expected EPS Growth and 2024 EPS Growth for the Energy sector?",
+    "answer": "The Expected EPS Growth is -13.03 and the 2024 EPS Growth is -17.82.",
+    "evidence_hint": "S&P 500 Sectors chart, Energy data points."
+  },
+  {
+    "level": "L2",
+    "question": "According to the footnotes, how is Expected EPS Growth defined?",
+    "answer": "It is defined as the expected % change in the EPS growth from the beginning of the current calendar year though the end of the calendar year.",
+    "evidence_hint": "Footer text definitions."
+  },
+  {
+    "level": "L2",
+    "question": "According to the footnotes, how is 2024 EPS Growth defined?",
+    "answer": "It is defined as the % change in EPS from the beginning of the year through the end of the year.",
+    "evidence_hint": "Footer text definitions."
+  },
+  {
+    "level": "L2",
+    "question": "Which Region/Style has an Expected EPS Growth of 13.18 and a 2024 EPS Growth of 7.38?",
+    "answer": "MSCI World ex USA Small Cap.",
+    "evidence_hint": "Regions/Styles chart, matching values to the MSCI World ex USA Small Cap label."
+  },
+  {
+    "level": "L2",
+    "question": "Which S&P 500 Sector has an Expected EPS Growth of 17.59 and a 2024 EPS Growth of 18.96?",
+    "answer": "Info. Tech.",
+    "evidence_hint": "S&P 500 Sectors chart, matching values to the Info. Tech. label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Expected EPS Growth for the region with a 2024 EPS Growth of 7.46?",
+    "answer": "The Expected EPS Growth is 7.27 (for MSCI World).",
+    "evidence_hint": "Regions/Styles chart, finding 7.46 and reading the corresponding red bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 2024 EPS Growth for the sector with an Expected EPS Growth of 0.09?",
+    "answer": "The 2024 EPS Growth is 2.17 (for Staples).",
+    "evidence_hint": "S&P 500 Sectors chart, finding 0.09 and reading the corresponding grey dot."
+  },
+  {
+    "level": "L2",
+    "question": "In the Regions/Styles chart, which index has a 2024 EPS Growth of 3.02?",
+    "answer": "MSCI EAFE.",
+    "evidence_hint": "Regions/Styles chart, matching 3.02 to the MSCI EAFE label."
+  },
+  {
+    "level": "L2",
+    "question": "In the S&P 500 Sectors chart, which sector has an Expected EPS Growth of 6.88?",
+    "answer": "Financials.",
+    "evidence_hint": "S&P 500 Sectors chart, matching 6.88 to the Financials label."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Expected EPS Growth and 2024 EPS Growth for the S&P 500 in the Regions/Styles chart?",
+    "answer": "The Expected EPS Growth is 9.22 and the 2024 EPS Growth is 10.48.",
+    "evidence_hint": "Regions/Styles chart, S&P 500 data points."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Expected EPS Growth and 2024 EPS Growth for the Real Estate sector?",
+    "answer": "The Expected EPS Growth is 3.64 and the 2024 EPS Growth is 4.13.",
+    "evidence_hint": "S&P 500 Sectors chart, Real Estate data points."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has the highest Expected EPS Growth?",
+    "answer": "Russell 2000, with an Expected EPS Growth of 33.37.",
+    "evidence_hint": "Regions/Styles chart, comparing all red bar values."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has the highest 2024 EPS Growth?",
+    "answer": "Communications, with a 2024 EPS Growth of 23.85.",
+    "evidence_hint": "S&P 500 Sectors chart, comparing all grey dot values."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has the lowest 2024 EPS Growth?",
+    "answer": "Russell 1000 Value, with a 2024 EPS Growth of 0.15.",
+    "evidence_hint": "Regions/Styles chart, comparing all grey dot values."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has the lowest Expected EPS Growth?",
+    "answer": "Energy, with an Expected EPS Growth of -13.03.",
+    "evidence_hint": "S&P 500 Sectors chart, comparing all red bar values."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Expected EPS Growth for Russell 2000 compared to Russell 1000 Growth?",
+    "answer": "It is 19.44 higher (33.37 - 13.93).",
+    "evidence_hint": "Regions/Styles chart, calculating the difference between 33.37 and 13.93."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 2024 EPS Growth between the Communications and Info. Tech. sectors?",
+    "answer": "The difference is 4.89 (23.85 - 18.96).",
+    "evidence_hint": "S&P 500 Sectors chart, calculating the difference between 23.85 and 18.96."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has a higher Expected EPS Growth: MSCI EM or S&P 500?",
+    "answer": "MSCI EM has a higher Expected EPS Growth (12.85 vs 9.22).",
+    "evidence_hint": "Regions/Styles chart, comparing 12.85 and 9.22."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has a lower 2024 EPS Growth: Materials or Energy?",
+    "answer": "Energy has a lower 2024 EPS Growth (-17.82 vs -10.24).",
+    "evidence_hint": "S&P 500 Sectors chart, comparing -17.82 and -10.24."
+  },
+  {
+    "level": "L3",
+    "question": "How many Regions/Styles have an Expected EPS Growth greater than 10.0?",
+    "answer": "Four Regions/Styles have an Expected EPS Growth greater than 10.0 (Russell 2000, Russell 1000 Growth, MSCI World ex USA Small Cap, MSCI EM).",
+    "evidence_hint": "Regions/Styles chart, counting red bars above 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many S&P 500 Sectors have a negative 2024 EPS Growth?",
+    "answer": "Two sectors have a negative 2024 EPS Growth (Materials and Energy).",
+    "evidence_hint": "S&P 500 Sectors chart, counting grey dots below 0.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Expected EPS Growth for the top two Regions/Styles?",
+    "answer": "The sum is 47.30 (33.37 + 13.93).",
+    "evidence_hint": "Regions/Styles chart, adding the two highest red bar values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2024 EPS Growth for the top two S&P 500 Sectors?",
+    "answer": "The sum is 42.81 (23.85 + 18.96).",
+    "evidence_hint": "S&P 500 Sectors chart, adding the two highest grey dot values."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has the largest difference between its Expected EPS Growth and 2024 EPS Growth?",
+    "answer": "Russell 2000 has the largest difference, which is 32.06 (33.37 - 1.31).",
+    "evidence_hint": "Regions/Styles chart, calculating the absolute difference for each pair."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has the largest difference between its 2024 EPS Growth and Expected EPS Growth?",
+    "answer": "Materials has the largest difference, which is 18.06 (7.82 - (-10.24)).",
+    "evidence_hint": "S&P 500 Sectors chart, calculating the absolute difference for each pair."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Regions/Styles where the 2024 EPS Growth is higher than the Expected EPS Growth? If so, name one.",
+    "answer": "Yes, examples include Russell 1000 Growth, MSCI EM, S&P 500, MSCI Asia Pac, and MSCI World.",
+    "evidence_hint": "Regions/Styles chart, identifying where the grey dot is higher than the red bar."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any S&P 500 Sectors where the Expected EPS Growth is higher than the 2024 EPS Growth? If so, name one.",
+    "answer": "Yes, examples include Health Care, Industrials, and Materials.",
+    "evidence_hint": "S&P 500 Sectors chart, identifying where the red bar is higher than the grey dot."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Expected EPS Growth of the Russell 2000 and Russell 1000 Growth?",
+    "answer": "The average is 23.65 ((33.37 + 13.93) / 2).",
+    "evidence_hint": "Regions/Styles chart, calculating the mean of 33.37 and 13.93."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average 2024 EPS Growth of the Info. Tech. and Communications sectors?",
+    "answer": "The average is 21.405 ((18.96 + 23.85) / 2).",
+    "evidence_hint": "S&P 500 Sectors chart, calculating the mean of 18.96 and 23.85."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three Regions/Styles by Expected EPS Growth in descending order.",
+    "answer": "Russell 2000 (33.37), Russell 1000 Growth (13.93), and MSCI World ex USA Small Cap (13.18).",
+    "evidence_hint": "Regions/Styles chart, sorting the highest red bar values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom three S&P 500 Sectors by 2024 EPS Growth in ascending order.",
+    "answer": "Energy (-17.82), Materials (-10.24), and Industrials (0.04).",
+    "evidence_hint": "S&P 500 Sectors chart, sorting the lowest grey dot values."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has a 2024 EPS Growth closest to zero?",
+    "answer": "Russell 1000 Value, with a 2024 EPS Growth of 0.15.",
+    "evidence_hint": "Regions/Styles chart, finding the grey dot value nearest to 0.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has an Expected EPS Growth closest to zero?",
+    "answer": "Staples, with an Expected EPS Growth of 0.09.",
+    "evidence_hint": "S&P 500 Sectors chart, finding the red bar value nearest to 0.0."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Expected EPS Growth for MSCI Europe higher or lower than its 2024 EPS Growth?",
+    "answer": "It is higher (3.37 vs 0.50).",
+    "evidence_hint": "Regions/Styles chart, comparing the red bar and grey dot for MSCI Europe."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 2024 EPS Growth for the Financials sector higher or lower than its Expected EPS Growth?",
+    "answer": "It is higher (18.74 vs 6.88).",
+    "evidence_hint": "S&P 500 Sectors chart, comparing the grey dot and red bar for Financials."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Expected EPS Growth and 2024 EPS Growth for the Health Care sector?",
+    "answer": "The difference is 10.51 (14.52 - 4.01).",
+    "evidence_hint": "S&P 500 Sectors chart, calculating 14.52 minus 4.01."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the 2024 EPS Growth for MSCI Asia Pac compared to MSCI World?",
+    "answer": "It is 9.85 higher (17.31 - 7.46).",
+    "evidence_hint": "Regions/Styles chart, calculating the difference between 17.31 and 7.46."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has the highest Expected EPS Growth, and what is the value?",
+    "answer": "Info. Tech. has the highest Expected EPS Growth at 17.59.",
+    "evidence_hint": "S&P 500 Sectors chart, identifying the maximum red bar value."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has the lowest Expected EPS Growth, and what is the value?",
+    "answer": "MSCI Europe has the lowest Expected EPS Growth at 3.37.",
+    "evidence_hint": "Regions/Styles chart, identifying the minimum red bar value."
+  },
+  {
+    "level": "L3",
+    "question": "How many Regions/Styles have a 2024 EPS Growth greater than 15.0?",
+    "answer": "Three Regions/Styles have a 2024 EPS Growth greater than 15.0 (Russell 1000 Growth, MSCI EM, MSCI Asia Pac).",
+    "evidence_hint": "Regions/Styles chart, counting grey dots above 15.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many S&P 500 Sectors have an Expected EPS Growth greater than 10.0?",
+    "answer": "Three sectors have an Expected EPS Growth greater than 10.0 (Info. Tech., Communications, Health Care).",
+    "evidence_hint": "S&P 500 Sectors chart, counting red bars above 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Expected EPS Growth between the highest and lowest Regions/Styles?",
+    "answer": "The difference is 30.00 (33.37 - 3.37).",
+    "evidence_hint": "Regions/Styles chart, subtracting the lowest red bar (3.37) from the highest (33.37)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 2024 EPS Growth between the highest and lowest S&P 500 Sectors?",
+    "answer": "The difference is 41.67 (23.85 - (-17.82)).",
+    "evidence_hint": "S&P 500 Sectors chart, subtracting the lowest grey dot (-17.82) from the highest (23.85)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has a 2024 EPS Growth that is more than double its Expected EPS Growth?",
+    "answer": "Russell 1000 Growth (28.97 vs 13.93) and MSCI Asia Pac (17.31 vs 7.53) both fit this criteria.",
+    "evidence_hint": "Regions/Styles chart, comparing grey dots to red bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has a 2024 EPS Growth that is more than double its Expected EPS Growth?",
+    "answer": "Financials (18.74 vs 6.88), Discretionary (16.84 vs 0.68), and Staples (2.17 vs 0.09) all fit this criteria.",
+    "evidence_hint": "S&P 500 Sectors chart, comparing grey dots to red bars."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Expected EPS Growth of MSCI EAFE and MSCI Europe. Which is higher?",
+    "answer": "MSCI EAFE is higher (3.57 vs 3.37).",
+    "evidence_hint": "Regions/Styles chart, comparing the red bars for MSCI EAFE and MSCI Europe."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 2024 EPS Growth of the Utilities and Real Estate sectors. Which is higher?",
+    "answer": "Utilities is higher (12.52 vs 4.13).",
+    "evidence_hint": "S&P 500 Sectors chart, comparing the grey dots for Utilities and Real Estate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Expected EPS Growth for the three lowest Regions/Styles?",
+    "answer": "The sum is 12.41 (5.47 + 3.57 + 3.37).",
+    "evidence_hint": "Regions/Styles chart, adding the three lowest red bar values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2024 EPS Growth for the three lowest S&P 500 Sectors?",
+    "answer": "The sum is -28.02 (0.04 + (-10.24) + (-17.82)).",
+    "evidence_hint": "S&P 500 Sectors chart, adding the three lowest grey dot values."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has the smallest difference between its Expected EPS Growth and 2024 EPS Growth?",
+    "answer": "MSCI World has the smallest difference, which is 0.19 (7.46 - 7.27).",
+    "evidence_hint": "Regions/Styles chart, calculating the absolute difference for each pair."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has the smallest difference between its Expected EPS Growth and 2024 EPS Growth?",
+    "answer": "Real Estate has the smallest difference, which is 0.49 (4.13 - 3.64).",
+    "evidence_hint": "S&P 500 Sectors chart, calculating the absolute difference for each pair."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Regions/Styles with a negative Expected EPS Growth?",
+    "answer": "No, all Regions/Styles have a positive Expected EPS Growth.",
+    "evidence_hint": "Regions/Styles chart, checking if any red bars are below 0.0."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any S&P 500 Sectors with a negative Expected EPS Growth?",
+    "answer": "Yes, the Energy sector has a negative Expected EPS Growth (-13.03).",
+    "evidence_hint": "S&P 500 Sectors chart, checking if any red bars are below 0.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Expected EPS Growth of the MSCI EAFE and MSCI Europe?",
+    "answer": "The average is 3.47 ((3.57 + 3.37) / 2).",
+    "evidence_hint": "Regions/Styles chart, calculating the mean of 3.57 and 3.37."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average 2024 EPS Growth of the Materials and Energy sectors?",
+    "answer": "The average is -14.03 ((-10.24 + -17.82) / 2).",
+    "evidence_hint": "S&P 500 Sectors chart, calculating the mean of -10.24 and -17.82."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three S&P 500 Sectors by Expected EPS Growth in descending order.",
+    "answer": "Info. Tech. (17.59), Communications (15.81), and Health Care (14.52).",
+    "evidence_hint": "S&P 500 Sectors chart, sorting the highest red bar values."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom three Regions/Styles by 2024 EPS Growth in ascending order.",
+    "answer": "Russell 1000 Value (0.15), MSCI Europe (0.50), and Russell 2000 (1.31).",
+    "evidence_hint": "Regions/Styles chart, sorting the lowest grey dot values."
+  },
+  {
+    "level": "L3",
+    "question": "Which Region/Style has an Expected EPS Growth closest to 10.0?",
+    "answer": "The S&P 500, with an Expected EPS Growth of 9.22.",
+    "evidence_hint": "Regions/Styles chart, finding the red bar value nearest to 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which S&P 500 Sector has a 2024 EPS Growth closest to 10.0?",
+    "answer": "Utilities, with a 2024 EPS Growth of 12.52.",
+    "evidence_hint": "S&P 500 Sectors chart, finding the grey dot value nearest to 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Expected EPS Growth for the Industrials sector higher or lower than its 2024 EPS Growth?",
+    "answer": "It is higher (8.73 vs 0.04).",
+    "evidence_hint": "S&P 500 Sectors chart, comparing the red bar and grey dot for Industrials."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 2024 EPS Growth for the Russell 1000 Growth higher or lower than its Expected EPS Growth?",
+    "answer": "It is higher (28.97 vs 13.93).",
+    "evidence_hint": "Regions/Styles chart, comparing the grey dot and red bar for Russell 1000 Growth."
+  }
+]

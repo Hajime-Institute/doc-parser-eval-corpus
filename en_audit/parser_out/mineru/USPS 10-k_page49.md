@@ -1,0 +1,7 @@
+# UNITED STATES POSTAL SERVICE STATEMENTS OF CHANGES IN NET DEFICIENCY
+
+<table><tr><td rowspan=1 colspan=1>(in millions)</td><td rowspan=1 colspan=1>CapitalContributions ofU.S. Government</td></tr><tr><td rowspan=1 colspan=1>Balance, September 30, 2022</td><td rowspan=1 colspan=1>$              16,132</td></tr><tr><td rowspan=1 colspan=1>Net loss</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>Balance, September 30, 2023</td><td rowspan=1 colspan=1>$              16,132</td></tr><tr><td rowspan=1 colspan=1>Net loss</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>Balance, September 30, 2024</td><td rowspan=1 colspan=1>$              16,132</td></tr><tr><td rowspan=1 colspan=1>Net loss</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>Balance, September 30, 2025</td><td rowspan=1 colspan=1>$             16,132</td></tr></table>
+
+See accompanying notes to the financial statements.
+
+<table><tr><td>Accumulated Deficit Since Reorganization</td><td></td><td>Total Net Deficiency</td></tr><tr><td>$</td><td>(32,766) $</td><td>(16,634)</td></tr><tr><td>$</td><td>(6,478)</td><td>(6,478)</td></tr><tr><td>$</td><td>(39,244) $</td><td>(23,112)</td></tr><tr><td>$</td><td>(9,520)</td><td>(9,520)</td></tr><tr><td>$</td><td>(48,764) $</td><td>(32,632)</td></tr><tr><td></td><td>(8,978)</td><td>(8,978)</td></tr><tr><td>$</td><td>(57,742) $</td><td>(41,610)</td></tr></table>

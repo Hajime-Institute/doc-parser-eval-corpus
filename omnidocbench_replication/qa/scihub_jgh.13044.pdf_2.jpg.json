@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "Basic characteristics of study population according the Chinese famine",
+    "evidence_hint": "Table 1 title"
+  },
+  {
+    "level": "L1",
+    "question": "How many total subjects are included in the study population in Table 1?",
+    "answer": "10 935",
+    "evidence_hint": "All subjects (n = 10 935)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the mean age for all subjects in Table 1?",
+    "answer": "49.93 ± 2.97 years.",
+    "evidence_hint": "Age (years) row, All subjects column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the P value for Age (years) in Table 1?",
+    "answer": "0.1351",
+    "evidence_hint": "Age (years) row, P* column"
+  },
+  {
+    "level": "L1",
+    "question": "How is obesity defined according to the footnotes in Table 1?",
+    "answer": "Obesity was defined as BMI ≥ 28.",
+    "evidence_hint": "Footnote ‡"
+  },
+  {
+    "level": "L1",
+    "question": "How is hyperglycemia defined according to the footnotes in Table 1?",
+    "answer": "Hyperglycemia was defined as FPG ≥ 6.1 mmol/L.",
+    "evidence_hint": "Footnote ¶"
+  },
+  {
+    "level": "L1",
+    "question": "What statistical tests were used to calculate the P values in Table 1?",
+    "answer": "Student t-test, Wilcoxon rank sum test, or chi-square test.",
+    "evidence_hint": "Footnote *"
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage did the odds ratio for obesity increase for subjects born in 1961?",
+    "answer": "38.4%",
+    "evidence_hint": "Text: 'odds ratio for obesity of the subjects born in 1961 was increased by 38.4%'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 95% CI for the odds ratio of being hyperglycemia for subjects born in 1960?",
+    "answer": "1.041–1.605",
+    "evidence_hint": "Text: '1960 (1.293 times, 95% CI: 1.041–1.605)'"
+  },
+  {
+    "level": "L1",
+    "question": "What disease prevalence does Figure 1(a) represent?",
+    "answer": "Fatty liver disease.",
+    "evidence_hint": "Figure 1 caption: '(a) fatty liver disease'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the blue line with diamonds represent in Figure 1?",
+    "answer": "Male subjects.",
+    "evidence_hint": "Figure 1 legend: 'blue diamond, male'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the red line with squares represent in Figure 1?",
+    "answer": "Female subjects.",
+    "evidence_hint": "Figure 1 legend: 'red square, female'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the range of birth years shown on the x-axis of Figure 1?",
+    "answer": "1956 to 1965.",
+    "evidence_hint": "Figure 1 x-axis labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the journal listed in the footer?",
+    "answer": "Journal of Gastroenterology and Hepatology",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication year of the journal article?",
+    "answer": "2016",
+    "evidence_hint": "Footer text: '31 (2016)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "202",
+    "evidence_hint": "Bottom left footer"
+  },
+  {
+    "level": "L1",
+    "question": "What is the mean height for male subjects in Table 1?",
+    "answer": "167.80 ± 5.96 cm.",
+    "evidence_hint": "Height(cm) row, Male column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the median Gamma-glutamyl transferase (U/L) for female subjects?",
+    "answer": "17.00",
+    "evidence_hint": "Gamma-glutamyl transferase row, Female column"
+  },
+  {
+    "level": "L1",
+    "question": "How many female subjects are there in the study population?",
+    "answer": "4642",
+    "evidence_hint": "Female (n = 4642) column header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the statistical value for Weight(kg) in Table 1?",
+    "answer": "73.58",
+    "evidence_hint": "Weight(kg) row, Statistical values column"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the mean BMI of male and female subjects in Table 1.",
+    "answer": "Males have a mean BMI of 24.76 ± 2.87 kg/m², while females have a mean BMI of 23.32 ± 2.81 kg/m².",
+    "evidence_hint": "Body mass index row, Male and Female columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which characteristic in Table 1 has a P value of 0.1351?",
+    "answer": "Age (years).",
+    "evidence_hint": "P* column, 0.1351 matches Age (years) row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of male and female subjects in the study?",
+    "answer": "There are 1651 more male subjects than female subjects (6293 - 4642).",
+    "evidence_hint": "Male (n = 6293) and Female (n = 4642) column headers"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the percentage of fatty liver disease among male subjects compared to female subjects?",
+    "answer": "45.42% for males compared to 20.62% for females.",
+    "evidence_hint": "Fatty liver disease (%) row, Male and Female columns"
+  },
+  {
+    "level": "L2",
+    "question": "According to Figure 1's legend, which group corresponds to the green line with triangles?",
+    "answer": "Total subjects.",
+    "evidence_hint": "Figure 1 legend: 'green triangle, total'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the definition of hypertension provided in the footnotes of Table 1?",
+    "answer": "SBP ≥ 140 mmHg and/or DBP ≥ 90 mmHg in at least two measurements, or a previous diagnosis of hypertension by a clinician or self-reported current use of anti-hypertensive medication.",
+    "evidence_hint": "Footnote §"
+  },
+  {
+    "level": "L2",
+    "question": "Which birth year had an odds ratio of 1.362 times for hyperglycemia?",
+    "answer": "1962.",
+    "evidence_hint": "Text: '1962 (1.362 times, 95% CI: 1.156–1.604)'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three birth years mentioned in the text that have significantly higher odds ratios for hyperglycemia?",
+    "answer": "1960, 1961, and 1962.",
+    "evidence_hint": "Text: 'subjects born in 1960... 1961... and 1962'"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1(b), what is the highest prevalence percentage shown on the y-axis?",
+    "answer": "18.00%",
+    "evidence_hint": "Figure 1(b) y-axis top label"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean ± standard deviation for Systolic blood pressure (mmHg) for all subjects?",
+    "answer": "125.11 ± 18.39",
+    "evidence_hint": "Systolic blood pressure row, All subjects column"
+  },
+  {
+    "level": "L2",
+    "question": "Which group has a higher mean Fasting plasma glucose (FPG, mmol/L) in Table 1, males or females?",
+    "answer": "Males (5.67 ± 1.48) have a higher mean than females (5.28 ± 0.93).",
+    "evidence_hint": "Fasting plasma glucose row, Male and Female columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the statistical value and P value for Diastolic blood pressure (mmHg)?",
+    "answer": "The statistical value is 31.53 and the P value is <0.0001.",
+    "evidence_hint": "Diastolic blood pressure row, Statistical values and P* columns"
+  },
+  {
+    "level": "L2",
+    "question": "How is the data for Alanine aminotransferase (U/L) presented in Table 1?",
+    "answer": "As median (interquantile range).",
+    "evidence_hint": "Alanine aminotransferase row format (e.g., 21.00(16.00)) and Footnote †"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of Hypertension (%) for all subjects in Table 1?",
+    "answer": "24.87%",
+    "evidence_hint": "Hypertension (%) row, All subjects column"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1(c), what is the y-axis maximum value?",
+    "answer": "40.00%",
+    "evidence_hint": "Figure 1(c) y-axis top label"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 95% CI for the odds ratio of obesity for subjects born in 1961?",
+    "answer": "1.101–1.738",
+    "evidence_hint": "Text: 'increased by 38.4% (95% CI: 1.101–1.738)'"
+  },
+  {
+    "level": "L2",
+    "question": "Does the text state there is a positive association between Chinese famine and hypertension?",
+    "answer": "No, the text states 'No positive association was observed in effects of Chinese famine on hypertension among total study population.'",
+    "evidence_hint": "Text at the end of the left column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean Weight(kg) for the group with n = 6293?",
+    "answer": "69.78 ± 9.54 kg.",
+    "evidence_hint": "Weight(kg) row, Male (n = 6293) column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the median Aspartate aminotransferase (U/L) for all subjects?",
+    "answer": "22.00",
+    "evidence_hint": "Aspartate aminotransferase row, All subjects column"
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows the gender-specific prevalence of hyperglycemia?",
+    "answer": "Figure 1(d).",
+    "evidence_hint": "Figure 1 caption: '(d) hyperglycemia'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prevalence of Obesity (%) for females in Table 1?",
+    "answer": "6.25%",
+    "evidence_hint": "Obesity (%) row, Female column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the statistical value for Hyperglycemia (%) in Table 1?",
+    "answer": "260.21",
+    "evidence_hint": "Hyperglycemia (%) row, Statistical values column"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what can maternal nutritional status during pregnancy induce in animal models?",
+    "answer": "Permanent changes in the fetus.",
+    "evidence_hint": "Discussion section: 'maternal nutritional status during pregnancy can induce permanent changes in the fetus'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the copyright year and holder listed in the footer?",
+    "answer": "© 2015 Journal of Gastroenterology and Hepatology Foundation and Wiley Publishing Asia Pty Ltd",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, which characteristic has a statistical value of 722.87?",
+    "answer": "Fatty liver disease (%).",
+    "evidence_hint": "Statistical values column, 722.87 matches Fatty liver disease (%) row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean ± standard deviation for Height(cm) for female subjects?",
+    "answer": "156.80 ± 5.50",
+    "evidence_hint": "Height(cm) row, Female column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percentage of Hyperglycemia (%) for male subjects in Table 1?",
+    "answer": "18.97%",
+    "evidence_hint": "Hyperglycemia (%) row, Male column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the P value for Fatty liver disease (%) in Table 1?",
+    "answer": "<0.0001",
+    "evidence_hint": "Fatty liver disease (%) row, P* column"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1(a), what is the y-axis maximum value?",
+    "answer": "60.00%",
+    "evidence_hint": "Figure 1(a) y-axis top label"
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean Age (years) for the group with n = 4642?",
+    "answer": "49.98 ± 2.95",
+    "evidence_hint": "Age (years) row, Female (n = 4642) column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which characteristic has the highest statistical value?",
+    "answer": "Fatty liver disease (%), with a statistical value of 722.87.",
+    "evidence_hint": "Compare all numbers in the 'Statistical values' column."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in mean Weight(kg) between male and female subjects.",
+    "answer": "12.45 kg (69.78 - 57.33).",
+    "evidence_hint": "Weight(kg) row, Male and Female columns"
+  },
+  {
+    "level": "L3",
+    "question": "Which of the four charts in Figure 1 shows the highest overall prevalence percentages on its y-axis?",
+    "answer": "Figure 1(a) Fatty liver disease, which goes up to 60.00%.",
+    "evidence_hint": "Compare y-axis maximums: (a) 60.00, (b) 18.00, (c) 40.00, (d) 30.00."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(a), which birth year shows the peak prevalence of fatty liver disease for both males and females?",
+    "answer": "1961.",
+    "evidence_hint": "Observe the highest point on both the blue and red lines in Figure 1(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 1(b), is the prevalence of obesity consistently higher in males or females across all birth years?",
+    "answer": "Males.",
+    "evidence_hint": "The blue line (males) is consistently above the red line (females) in Figure 1(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(c), does the prevalence of hypertension generally trend upwards or downwards from 1956 to 1965?",
+    "answer": "Downwards.",
+    "evidence_hint": "Observe the overall negative slope of the lines in Figure 1(c)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of male and female subjects with fatty liver disease and compare it to the 'All subjects' total.",
+    "answer": "2858 males + 957 females = 3815, which exactly matches the 'All subjects' total.",
+    "evidence_hint": "Fatty liver disease (%) row, Male, Female, and All subjects columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which characteristic in Table 1 is the only one that does not have a statistically significant P value (<0.0001)?",
+    "answer": "Age (years), which has a P value of 0.1351.",
+    "evidence_hint": "Scan the P* column for any value other than <0.0001."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the ratio of male to female subjects with obesity (using the raw numbers)?",
+    "answer": "808 to 290.",
+    "evidence_hint": "Obesity (%) row, raw numbers in Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, rank the birth years 1960, 1961, and 1962 by their odds ratio for hyperglycemia from highest to lowest.",
+    "answer": "1962 (1.362), 1961 (1.321), 1960 (1.293).",
+    "evidence_hint": "Extract and sort the odds ratios from the text."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(d), approximately what year does the prevalence of hyperglycemia peak for males?",
+    "answer": "1960 or 1961.",
+    "evidence_hint": "Observe the highest point on the blue line in Figure 1(d)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the percentage of hypertension between males and females in Table 1.",
+    "answer": "13.89% (30.76% - 16.87%).",
+    "evidence_hint": "Hypertension (%) row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart in Figure 1 shows a distinct initial peak in 1956 followed by a general decline?",
+    "answer": "Figure 1(c) Hypertension.",
+    "evidence_hint": "Observe the shape of the curves in all four charts."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, is the median Gamma-glutamyl transferase higher for males or females, and by how much?",
+    "answer": "Higher for males by 17.00 U/L (34.00 - 17.00).",
+    "evidence_hint": "Gamma-glutamyl transferase row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnotes, if a subject has a BMI of 27.5, would they be classified as obese?",
+    "answer": "No, because obesity is defined as BMI ≥ 28.",
+    "evidence_hint": "Footnote ‡."
+  },
+  {
+    "level": "L3",
+    "question": "If a subject has an FPG of 6.0 mmol/L, would they be classified as having hyperglycemia according to the footnotes?",
+    "answer": "No, because hyperglycemia is defined as FPG ≥ 6.1 mmol/L.",
+    "evidence_hint": "Footnote ¶."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which aminotransferase (Alanine or Aspartate) has a higher median value for all subjects?",
+    "answer": "Aspartate aminotransferase (22.00 U/L) is higher than Alanine aminotransferase (21.00 U/L).",
+    "evidence_hint": "Compare the median values in the All subjects column for both rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in mean Systolic blood pressure between males and females.",
+    "answer": "6.30 mmHg (127.80 - 121.50).",
+    "evidence_hint": "Systolic blood pressure row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(a), is the peak prevalence for males above or below 40%?",
+    "answer": "Above 40% (it peaks near 50%).",
+    "evidence_hint": "Observe the peak of the blue line in Figure 1(a) relative to the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(b), is the peak prevalence for females above or below 10%?",
+    "answer": "Slightly above 10%.",
+    "evidence_hint": "Observe the peak of the red line in Figure 1(b) relative to the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the difference in the odds ratio for hyperglycemia between subjects born in 1962 and 1961?",
+    "answer": "0.041 (1.362 - 1.321).",
+    "evidence_hint": "Extract the odds ratios from the text and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the percentage of fatty liver disease between males and females?",
+    "answer": "24.80% (45.42% - 20.62%).",
+    "evidence_hint": "Fatty liver disease (%) row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which characteristic in Table 1 has a statistical value closest to 100?",
+    "answer": "Height(cm), with a statistical value of 98.34.",
+    "evidence_hint": "Scan the Statistical values column for the number closest to 100."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(c), which gender has a higher prevalence of hypertension in 1956?",
+    "answer": "Males.",
+    "evidence_hint": "Compare the starting points of the blue and red lines in Figure 1(c)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the sum of the statistical values for Systolic and Diastolic blood pressure?",
+    "answer": "49.50 (17.97 + 31.53).",
+    "evidence_hint": "Add the statistical values for the two blood pressure rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart in Figure 1 has a y-axis scale that goes up to 30.00?",
+    "answer": "Figure 1(d) Hyperglycemia.",
+    "evidence_hint": "Check the y-axis maximums of all four charts."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in mean BMI between males and females?",
+    "answer": "1.44 kg/m² (24.76 - 23.32).",
+    "evidence_hint": "Body mass index row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnotes, if a subject has a SBP of 135 mmHg and a DBP of 95 mmHg, would they be classified as having hypertension?",
+    "answer": "Yes, because their DBP is ≥ 90 mmHg.",
+    "evidence_hint": "Footnote §."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(d), does the total prevalence line (green triangles) ever exceed 20.00%?",
+    "answer": "No, it peaks around 15%.",
+    "evidence_hint": "Observe the green line in Figure 1(d) relative to the 20.00 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage of the total study population that is male.",
+    "answer": "Approximately 57.55% (6293 / 10935).",
+    "evidence_hint": "Divide the number of males by the total number of subjects."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which characteristic has the lowest statistical value (excluding Age)?",
+    "answer": "Fasting plasma glucose (FPG, mmol/L), with a value of 15.72.",
+    "evidence_hint": "Scan the Statistical values column for the lowest number > 1.49."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the lower bound of the 95% CI for the odds ratio of obesity for subjects born in 1961?",
+    "answer": "1.101",
+    "evidence_hint": "Text: '95% CI: 1.101–1.738'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(a), does the prevalence of fatty liver disease for females ever exceed the prevalence for males?",
+    "answer": "No, the red line is consistently below the blue line.",
+    "evidence_hint": "Compare the blue and red lines in Figure 1(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the interquantile range for Gamma-glutamyl transferase between males and females?",
+    "answer": "26.00 (37.00 - 11.00).",
+    "evidence_hint": "Gamma-glutamyl transferase row, numbers in parentheses for Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the upper bound of the 95% CI for the odds ratio of hyperglycemia for subjects born in 1960?",
+    "answer": "1.605",
+    "evidence_hint": "Text: '95% CI: 1.041–1.605'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(b), which year shows the lowest prevalence of obesity for males?",
+    "answer": "1956.",
+    "evidence_hint": "Find the lowest point on the blue line in Figure 1(b)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the percentage of hyperglycemia between males and females?",
+    "answer": "10.93% (18.97% - 8.04%).",
+    "evidence_hint": "Hyperglycemia (%) row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the association between Chinese famine and hypertension positive, negative, or not observed?",
+    "answer": "Not observed (no positive association was observed).",
+    "evidence_hint": "Text: 'No positive association was observed in effects of Chinese famine on hypertension'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(c), does the prevalence of hypertension for females ever drop below 5.00%?",
+    "answer": "Yes, it drops below 5.00% around 1964-1965.",
+    "evidence_hint": "Observe the red line in Figure 1(c) relative to the 5.00 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in mean Height(cm) between males and females.",
+    "answer": "11.00 cm (167.80 - 156.80).",
+    "evidence_hint": "Height(cm) row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which characteristic has a statistical value of exactly 1.49?",
+    "answer": "Age (years).",
+    "evidence_hint": "Scan the Statistical values column for 1.49."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnotes, what are the three statistical tests used to calculate P values?",
+    "answer": "Student t-test, Wilcoxon rank sum test, and chi-square test.",
+    "evidence_hint": "Footnote *."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(d), which year shows the lowest prevalence of hyperglycemia for females?",
+    "answer": "1965.",
+    "evidence_hint": "Find the lowest point on the red line in Figure 1(d)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the number of subjects with fatty liver disease between males and females?",
+    "answer": "1901 (2858 - 957).",
+    "evidence_hint": "Fatty liver disease (%) row, raw numbers in Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the odds ratio for hyperglycemia for subjects born in 1960?",
+    "answer": "1.293 times.",
+    "evidence_hint": "Text: '1960 (1.293 times...)'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(a), does the total prevalence line (green triangles) ever drop below 10.00%?",
+    "answer": "No, its lowest point is around 20%.",
+    "evidence_hint": "Observe the green line in Figure 1(a) relative to the 10.00 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in the percentage of obesity between males and females?",
+    "answer": "6.59% (12.84% - 6.25%).",
+    "evidence_hint": "Obesity (%) row, Male and Female columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the 95% CI for the odds ratio of hyperglycemia for subjects born in 1962?",
+    "answer": "1.156–1.604",
+    "evidence_hint": "Text: '1962 (1.362 times, 95% CI: 1.156–1.604)'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1(b), does the prevalence of obesity for males ever exceed 16.00%?",
+    "answer": "Yes, it peaks slightly above 16.00% around 1961.",
+    "evidence_hint": "Observe the peak of the blue line in Figure 1(b) relative to the 16.00 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in median Alanine aminotransferase between males and females.",
+    "answer": "8.00 U/L (25.00 - 17.00).",
+    "evidence_hint": "Alanine aminotransferase row, Male and Female columns."
+  }
+]

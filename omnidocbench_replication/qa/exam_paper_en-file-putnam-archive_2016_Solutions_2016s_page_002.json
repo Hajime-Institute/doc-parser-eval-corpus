@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "2",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Which AoPS user suggested the cleaner variant of the approach?",
+    "answer": "user henrikjb",
+    "evidence_hint": "...suggested on AoPS, user henrikjb..."
+  },
+  {
+    "level": "L1",
+    "question": "What is the integral expression provided for tan^{-1}(x)?",
+    "answer": "\\int_0^x \\frac{1}{1+y^2} dy",
+    "evidence_hint": "\\tan^{-1}(x) = \\int_0^x \\frac{1}{1+y^2} dy"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum number of tiles required according to section A4?",
+    "answer": "mn",
+    "evidence_hint": "The minimum number of tiles is mn."
+  },
+  {
+    "level": "L1",
+    "question": "What are the bounds for the index i when labeling the squares (i, j)?",
+    "answer": "1 \\le i \\le 2m-1",
+    "evidence_hint": "...label the squares (i, j) with 1 \\le i \\le 2m-1..."
+  },
+  {
+    "level": "L1",
+    "question": "What are the bounds for the index j when labeling the squares (i, j)?",
+    "answer": "1 \\le j \\le 2n-1",
+    "evidence_hint": "...and 1 \\le j \\le 2n-1..."
+  },
+  {
+    "level": "L1",
+    "question": "Under what condition is a square (i, j) colored red?",
+    "answer": "When i and j are both odd.",
+    "evidence_hint": "...for each square with i, j both odd, color the square red..."
+  },
+  {
+    "level": "L1",
+    "question": "How many red squares are there in total in the rectangle?",
+    "answer": "mn",
+    "evidence_hint": "...there are mn red squares."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum number of red squares a single tile can cover?",
+    "answer": "One.",
+    "evidence_hint": "...no tile can cover more than one red square..."
+  },
+  {
+    "level": "L1",
+    "question": "What condition must m and n satisfy to cover the rectangle with mn tiles?",
+    "answer": "m, n \\ge 4",
+    "evidence_hint": "...when m, n \\ge 4."
+  },
+  {
+    "level": "L1",
+    "question": "How many tiles are needed to cover a 7 x 7 square?",
+    "answer": "16 tiles.",
+    "evidence_hint": "...we can cover a 7 \\times 7 square with 16 tiles..."
+  },
+  {
+    "level": "L1",
+    "question": "How many tiles of the first type are used in the 7 x 7 square tiling?",
+    "answer": "15 tiles.",
+    "evidence_hint": "...the tiling must consist of 15 tiles of the first type..."
+  },
+  {
+    "level": "L1",
+    "question": "How many tiles of the second type are used in the 7 x 7 square tiling?",
+    "answer": "1 tile.",
+    "evidence_hint": "...and 1 of the second type..."
+  },
+  {
+    "level": "L1",
+    "question": "How many tiles of the first type are needed to cover any 2 x 3 rectangle?",
+    "answer": "2 tiles.",
+    "evidence_hint": "...any 2 \\times 3 rectangle can be covered using 2 tiles of the first type."
+  },
+  {
+    "level": "L1",
+    "question": "What set of values can m_i and n_i take in the first solution of A5?",
+    "answer": "\\{-1, 1\\}",
+    "evidence_hint": "...values m_1, n_1, \\dots, m_r, n_r \\in \\{-1, 1\\}..."
+  },
+  {
+    "level": "L1",
+    "question": "What is the element s_0 interpreted as in the proof?",
+    "answer": "e",
+    "evidence_hint": "interpreting s_0 as e;"
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical principle is used to deduce that there must exist indices where s_i = s_j?",
+    "answer": "The pigeonhole principle.",
+    "evidence_hint": "...by the pigeonhole principle there must exist indices..."
+  },
+  {
+    "level": "L1",
+    "question": "Which elements generate g^2 in the Reinterpretation section?",
+    "answer": "gh, gh^{-1}, g^{-1}h, g^{-1}h^{-1}",
+    "evidence_hint": "Note that the elements gh, gh^{-1}, g^{-1}h, g^{-1}h^{-1} generate gh(g^{-1}h)^{-1} = g^2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum length of the shortest path in the Cayley digraph?",
+    "answer": "|G|",
+    "evidence_hint": "The shortest such path... has length at most |G|."
+  },
+  {
+    "level": "L1",
+    "question": "How is the set S_r defined in the second solution?",
+    "answer": "The set of s \\in G which admit a representation of length at most r.",
+    "evidence_hint": "...let S_r be the set of s \\in G which admit a representation of length at most r..."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total number of tiles calculated by summing the decomposed rectangles in A4?",
+    "answer": "16 + 4(m-4) + m(n-4) = mn tiles.",
+    "evidence_hint": "Decomposing this rectangle... tiling each of these rectangles separately, for a total of 16 + 4(m-4) + m(n-4) = mn tiles."
+  },
+  {
+    "level": "L2",
+    "question": "How is the (2m-1) x (2n-1) rectangle decomposed?",
+    "answer": "Into a 7 x 7 square in the lower left corner, m-4 (2 x 7) rectangles to the right, and n-4 ((2m-1) x 2) rectangles above.",
+    "evidence_hint": "...by decomposing this rectangle into a 7 \\times 7 square in the lower left corner, along with m-4 (2 \\times 7) rectangles to the right of the square, and n-4 ((2m-1) \\times 2) rectangles above..."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact composition of tiles for a 2 x (2k-1) rectangle with k \\ge 3?",
+    "answer": "One of the first type, then k-2 of the second type, and finally one of the first type.",
+    "evidence_hint": "...we can tile any 2 \\times (2k-1) rectangle with k \\ge 3 by k tiles: one of the first type, then k-2 of the second type, and finally one of the first type."
+  },
+  {
+    "level": "L2",
+    "question": "Why does the set S contain g^{-2} in the first solution of A5?",
+    "answer": "Because S contains gh and its inverse h^{-1}g^{-1}, as well as g^{-1}h, which multiply to form g^{-2}.",
+    "evidence_hint": "S contains not only gh but also its inverse h^{-1}g^{-1}; since S also contains g^{-1}h, we deduce that S contains g^{-2}."
+  },
+  {
+    "level": "L2",
+    "question": "Why is g^{-2} considered a generator of the cyclic subgroup containing g?",
+    "answer": "Because g is of odd order in G.",
+    "evidence_hint": "Since g is of odd order in G, g^{-2} is also a generator of the cyclic subgroup containing g..."
+  },
+  {
+    "level": "L2",
+    "question": "What is the consequence of considering s_1, \\dots, s_r instead of s_0, \\dots, s_{r-1}?",
+    "answer": "The case s=e must be handled separately to avoid ending up with a representation of length 0.",
+    "evidence_hint": "If one considers s_1, \\dots, s_r instead of s_0, \\dots, s_{r-1}, then the case s=e must be handled separately: otherwise, one might end up with a representation of length 0..."
+  },
+  {
+    "level": "L2",
+    "question": "What contradiction is reached at the end of the first solution of A5?",
+    "answer": "Finding another representation of s of strictly less length than r, contradicting the assumption that r was the smallest possible length.",
+    "evidence_hint": "is another representation of s of strictly less length than r, a contradiction."
+  },
+  {
+    "level": "L2",
+    "question": "In the Reinterpretation section, what is the condition for a directed edge to exist from s_1 to s_2?",
+    "answer": "Whenever s_2 = s_1 * for * \\in \\{gh, gh^{-1}, g^{-1}h, g^{-1}h^{-1}\\}.",
+    "evidence_hint": "...the directed graph with an edge from s_1 to s_2 whenever s_2 = s_1 * for * \\in \\{gh, gh^{-1}, g^{-1}h, g^{-1}h^{-1}\\}."
+  },
+  {
+    "level": "L2",
+    "question": "Why is the Cayley digraph strongly connected?",
+    "answer": "Because G is finite and the specified elements generate all of G.",
+    "evidence_hint": "...generate gh(g^{-1}h)^{-1} = g^2 and hence all of G... Since G is finite, this digraph is strongly connected..."
+  },
+  {
+    "level": "L2",
+    "question": "What does the inequality \\#S_r \\ge \\min\\{r, |G|\\} imply in the second solution?",
+    "answer": "It implies that S_r = G for some r \\le |G|.",
+    "evidence_hint": "...this will imply by induction on r that \\#S_r \\ge \\min\\{r, |G|\\} and hence that S_r = G for some r \\le |G|."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between S_r and S_{r+1} in the second solution?",
+    "answer": "S_r \\subseteq S_{r+1}, and S_r \\neq S_{r+1} unless S_r = G.",
+    "evidence_hint": "...obviously S_r \\subseteq S_{r+1}. We will show that S_r \\neq S_{r+1} unless S_r = G..."
+  },
+  {
+    "level": "L2",
+    "question": "What do the dashed lines in the A4 diagram represent?",
+    "answer": "A shape that can be covered by two tiles, formed by attaching the center square to one of the 2 x 3 rectangles.",
+    "evidence_hint": "...we can attach the center square to one of these rectangles to get a shape that can be covered by two tiles. An example of such a covering... is depicted below."
+  },
+  {
+    "level": "L2",
+    "question": "Why are the remaining 2 x 3 rectangles left intact in the diagram?",
+    "answer": "For visual clarity.",
+    "evidence_hint": "...with the remaining 2 \\times 3 rectangles left intact for visual clarity, is depicted below."
+  },
+  {
+    "level": "L2",
+    "question": "How does the number of red squares relate to the minimum number of tiles?",
+    "answer": "There are mn red squares, and since no tile can cover more than one red square, the minimum number of tiles is mn.",
+    "evidence_hint": "...no tile can cover more than one red square, and there are mn red squares. The minimum number of tiles is mn."
+  },
+  {
+    "level": "L2",
+    "question": "What is the mathematical expression for s_i in the first solution of A5?",
+    "answer": "s_i = g^{m_1} h^{n_1} \\dots g^{m_i} h^{n_i}",
+    "evidence_hint": "Set s_i = g^{m_1} h^{n_1} \\dots g^{m_i} h^{n_i}"
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of the index i for the sequence s_i?",
+    "answer": "i = 0, \\dots, r-1",
+    "evidence_hint": "(i = 0, \\dots, r-1)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the expression for s in terms of m_i and n_i?",
+    "answer": "s = g^{m_1} h^{n_1} \\dots g^{m_r} h^{n_r}",
+    "evidence_hint": "s = g^{m_1} h^{n_1} \\dots g^{m_r} h^{n_r}"
+  },
+  {
+    "level": "L2",
+    "question": "What is the expression for s after substituting the equal segments s_i and s_j?",
+    "answer": "s = g^{m_1} h^{n_1} \\dots g^{m_i} h^{n_j} g^{m_{j+1}} h^{n_{j+1}} \\dots g^{m_r} h^{n_r}",
+    "evidence_hint": "s = g^{m_1} h^{n_1} \\dots g^{m_i} h^{n_j} g^{m_{j+1}} h^{n_{j+1}} \\dots g^{m_r} h^{n_r}"
+  },
+  {
+    "level": "L2",
+    "question": "What variable represents the length of the representation defined in A5?",
+    "answer": "r",
+    "evidence_hint": "...define a representation of s of length r to be a sequence..."
+  },
+  {
+    "level": "L2",
+    "question": "What condition must r satisfy in the first solution of A5?",
+    "answer": "r must be a positive integer.",
+    "evidence_hint": "For s \\in G and r a positive integer..."
+  },
+  {
+    "level": "L2",
+    "question": "What condition on r is required to apply the pigeonhole principle in the proof?",
+    "answer": "r > |G|",
+    "evidence_hint": "...since r > |G| by hypothesis, by the pigeonhole principle..."
+  },
+  {
+    "level": "L2",
+    "question": "What is the condition on the indices i and j when applying the pigeonhole principle?",
+    "answer": "0 \\le i < j \\le r-1",
+    "evidence_hint": "...there must exist indices 0 \\le i < j \\le r-1 such that s_i = s_j."
+  },
+  {
+    "level": "L2",
+    "question": "How is the set S defined in the first solution of A5?",
+    "answer": "The set of s \\in G which admit representations of some length.",
+    "evidence_hint": "...let S be the set of s \\in G which admit representations of some length..."
+  },
+  {
+    "level": "L2",
+    "question": "Why is the set S closed under the formation of inverses?",
+    "answer": "Because S is closed under the group operation and G is finite.",
+    "evidence_hint": "Since S is closed under the group operation and G is finite, S is also closed under formation of inverses..."
+  },
+  {
+    "level": "L2",
+    "question": "What does the fact that S is closed under inverses and contains the identity imply about S?",
+    "answer": "It implies that S is a subgroup of G.",
+    "evidence_hint": "...S is also closed under formation of inverses and contains the identity element; that is, S is a subgroup of G."
+  },
+  {
+    "level": "L2",
+    "question": "What is the product of gh and (g^{-1}h)^{-1} in the Reinterpretation section?",
+    "answer": "g^2",
+    "evidence_hint": "...generate gh(g^{-1}h)^{-1} = g^2..."
+  },
+  {
+    "level": "L2",
+    "question": "Why can the shortest path in the Cayley digraph not repeat any vertices?",
+    "answer": "To ensure it is the shortest path, except for the starting and ending vertices in case they coincide.",
+    "evidence_hint": "The shortest such path cannot repeat any vertices (except the starting and ending vertices in case they coincide)..."
+  },
+  {
+    "level": "L2",
+    "question": "What proof method is used to show \\#S_r \\ge \\min\\{r, |G|\\} in the second solution?",
+    "answer": "Induction on r.",
+    "evidence_hint": "...this will imply by induction on r that \\#S_r \\ge \\min\\{r, |G|\\}..."
+  },
+  {
+    "level": "L2",
+    "question": "On what platform was the cleaner variant of the approach suggested?",
+    "answer": "AoPS",
+    "evidence_hint": "...suggested on AoPS, user henrikjb..."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical operation is performed on the resulting double integral?",
+    "answer": "A change of variable.",
+    "evidence_hint": "...and do a change of variable on the resulting double integral."
+  },
+  {
+    "level": "L3",
+    "question": "If m=5 and n=6, what is the minimum number of tiles required according to the formula in A4?",
+    "answer": "30 tiles.",
+    "evidence_hint": "The minimum number of tiles is mn. For m=5, n=6, 5*6 = 30."
+  },
+  {
+    "level": "L3",
+    "question": "If m=5 and n=6, what are the dimensions of the main rectangle being tiled?",
+    "answer": "9 x 11",
+    "evidence_hint": "The rectangle is (2m-1) x (2n-1). For m=5, n=6, it is (2*5-1) x (2*6-1) = 9 x 11."
+  },
+  {
+    "level": "L3",
+    "question": "In a rectangle where m=5 and n=6, how many 2 x 7 rectangles are used in the decomposition?",
+    "answer": "1",
+    "evidence_hint": "The decomposition uses m-4 (2 x 7) rectangles. For m=5, 5-4 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "In a rectangle where m=5 and n=6, how many 9 x 2 rectangles are used in the decomposition?",
+    "answer": "2",
+    "evidence_hint": "The decomposition uses n-4 ((2m-1) x 2) rectangles. For m=5, n=6, it uses 6-4 = 2 rectangles of size 9 x 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the result of the total tile count formula 16 + 4(m-4) + m(n-4) when m=5 and n=6?",
+    "answer": "30",
+    "evidence_hint": "16 + 4(5-4) + 5(6-4) = 16 + 4(1) + 5(2) = 16 + 4 + 10 = 30."
+  },
+  {
+    "level": "L3",
+    "question": "If k=4, what are the dimensions of the rectangle covered by k tiles?",
+    "answer": "2 x 7",
+    "evidence_hint": "The rectangle is 2 x (2k-1). For k=4, it is 2 x (2*4-1) = 2 x 7."
+  },
+  {
+    "level": "L3",
+    "question": "For a 2 x 7 rectangle (where k=4), how many tiles of the second type are used?",
+    "answer": "2",
+    "evidence_hint": "It uses k-2 of the second type. For k=4, 4-2 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "For a 2 x 7 rectangle (where k=4), how many tiles of the first type are used in total?",
+    "answer": "2",
+    "evidence_hint": "It uses 'one of the first type, then k-2 of the second type, and finally one of the first type', totaling 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total area of a 7 x 7 square?",
+    "answer": "49",
+    "evidence_hint": "7 * 7 = 49."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the fact that a 2 x 3 rectangle can be covered by 2 tiles of the first type, what is the area of a single tile of the first type?",
+    "answer": "3",
+    "evidence_hint": "Area of 2 x 3 is 6. Covered by 2 tiles, so 6 / 2 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 7 x 7 square using 15 tiles of the first type (area 3 each) and 1 of the second type, what is the area of the second type of tile?",
+    "answer": "4",
+    "evidence_hint": "Total area 49. 15 tiles of area 3 = 45. Remaining area for the 1 second type tile is 49 - 45 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many total tiles are used to cover a 2 x (2k-1) rectangle?",
+    "answer": "k",
+    "evidence_hint": "...we can tile any 2 \\times (2k-1) rectangle with k \\ge 3 by k tiles..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total area of a 2 x (2k-1) rectangle?",
+    "answer": "4k - 2",
+    "evidence_hint": "2 * (2k - 1) = 4k - 2."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the area of a 2 x (2k-1) rectangle using the areas of its constituent tiles (two of area 3, k-2 of area 4).",
+    "answer": "2(3) + (k-2)4 = 6 + 4k - 8 = 4k - 2.",
+    "evidence_hint": "Two tiles of first type (area 3) and k-2 of second type (area 4)."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the area of the 7 x 7 square using the areas of its constituent tiles (15 of area 3, 1 of area 4).",
+    "answer": "15(3) + 1(4) = 45 + 4 = 49.",
+    "evidence_hint": "15 tiles of the first type and 1 of the second type."
+  },
+  {
+    "level": "L3",
+    "question": "In the diagram, how many distinct rectangular blocks are formed by the solid straight lines extending across the grid?",
+    "answer": "9",
+    "evidence_hint": "The solid lines divide the 7x7 square into a 3x3 grid of smaller rectangular blocks."
+  },
+  {
+    "level": "L3",
+    "question": "What is the shape of the dashed region in the center of the diagram?",
+    "answer": "A 7-square shape formed by attaching the center square to a 2 x 3 rectangle.",
+    "evidence_hint": "...attach the center square to one of these rectangles to get a shape that can be covered by two tiles."
+  },
+  {
+    "level": "L3",
+    "question": "How many tiles are required to cover the dashed shape in the diagram?",
+    "answer": "2",
+    "evidence_hint": "...to get a shape that can be covered by two tiles."
+  },
+  {
+    "level": "L3",
+    "question": "If |G| = 10, what is the maximum length of the shortest path between any two vertices in the Cayley digraph?",
+    "answer": "10",
+    "evidence_hint": "The shortest such path... has length at most |G|."
+  },
+  {
+    "level": "L3",
+    "question": "If r = |G| + 1, what does the pigeonhole principle guarantee about the sequence s_0, \\dots, s_{r-1}?",
+    "answer": "That at least two elements in the sequence are equal.",
+    "evidence_hint": "Since r > |G| by hypothesis, by the pigeonhole principle there must exist indices... such that s_i = s_j."
+  },
+  {
+    "level": "L3",
+    "question": "How many elements are in the sequence s_0, s_1, \\dots, s_{r-1}?",
+    "answer": "r",
+    "evidence_hint": "The indices go from 0 to r-1, which totals r elements."
+  },
+  {
+    "level": "L3",
+    "question": "Why does s_i = s_j imply a representation of strictly less length than r?",
+    "answer": "Because the segment of the representation between index i and j evaluates to the identity, so removing it yields a shorter valid representation.",
+    "evidence_hint": "Then s = ... is another representation of s of strictly less length than r..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the length of the new representation s = g^{m_1} h^{n_1} \\dots g^{m_i} h^{n_j} g^{m_{j+1}} h^{n_{j+1}} \\dots g^{m_r} h^{n_r}?",
+    "answer": "r - (j - i)",
+    "evidence_hint": "The segment from i to j is removed, reducing the length by j - i."
+  },
+  {
+    "level": "L3",
+    "question": "If i=2 and j=5, by how much is the new representation shorter than r?",
+    "answer": "3",
+    "evidence_hint": "The length is reduced by j - i = 5 - 2 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many generators are specified for the Cayley digraph in the Reinterpretation section?",
+    "answer": "4",
+    "evidence_hint": "The elements are gh, gh^{-1}, g^{-1}h, g^{-1}h^{-1}."
+  },
+  {
+    "level": "L3",
+    "question": "What is the inverse of g^{-1}h used in the product to generate g^2?",
+    "answer": "h^{-1}g",
+    "evidence_hint": "(g^{-1}h)^{-1} = h^{-1}(g^{-1})^{-1} = h^{-1}g."
+  },
+  {
+    "level": "L3",
+    "question": "Show how gh and (g^{-1}h)^{-1} multiply to yield g^2.",
+    "answer": "gh(g^{-1}h)^{-1} = gh(h^{-1}g) = g(hh^{-1})g = g(e)g = g^2.",
+    "evidence_hint": "generate gh(g^{-1}h)^{-1} = g^2"
+  },
+  {
+    "level": "L3",
+    "question": "Why does generating g^2 imply generating all of G?",
+    "answer": "Because g has odd order, making g^2 a generator of the same cyclic subgroup as g, which combined with h generates G.",
+    "evidence_hint": "...generate gh(g^{-1}h)^{-1} = g^2 and hence all of G (again using the hypothesis that g has odd order...)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum number of tiles required to cover a 15 x 15 rectangle (where m=8, n=8)?",
+    "answer": "64",
+    "evidence_hint": "Minimum tiles is mn. For m=8, n=8, 8*8 = 64."
+  },
+  {
+    "level": "L3",
+    "question": "For a 15 x 15 rectangle (m=8, n=8), what are the dimensions of the main rectangle?",
+    "answer": "15 x 15",
+    "evidence_hint": "(2m-1) x (2n-1) = (16-1) x (16-1) = 15 x 15."
+  },
+  {
+    "level": "L3",
+    "question": "For a 15 x 15 rectangle (m=8, n=8), how many 2 x 7 rectangles are used in the decomposition?",
+    "answer": "4",
+    "evidence_hint": "m-4 = 8-4 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "For a 15 x 15 rectangle (m=8, n=8), how many 15 x 2 rectangles are used in the decomposition?",
+    "answer": "4",
+    "evidence_hint": "n-4 = 8-4 = 4. The dimensions are ((2m-1) x 2) = 15 x 2."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total tiles for the 15 x 15 rectangle using the decomposition formula 16 + 4(m-4) + m(n-4).",
+    "answer": "16 + 4(4) + 8(4) = 16 + 16 + 32 = 64.",
+    "evidence_hint": "Substitute m=8, n=8 into 16 + 4(m-4) + m(n-4)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the area of the 15 x 15 rectangle?",
+    "answer": "225",
+    "evidence_hint": "15 * 15 = 225."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average area per tile if 64 tiles are used to cover a 15 x 15 rectangle?",
+    "answer": "225 / 64 (or approximately 3.51)",
+    "evidence_hint": "Total area 225 divided by 64 tiles."
+  },
+  {
+    "level": "L3",
+    "question": "If S_r \\neq S_{r+1}, what is the minimum increase in the size of the set?",
+    "answer": "1",
+    "evidence_hint": "Since they are finite sets and S_r \\subseteq S_{r+1}, if they are not equal, the larger set must have at least 1 more element."
+  },
+  {
+    "level": "L3",
+    "question": "How does the inequality \\#S_r \\ge \\min\\{r, |G|\\} follow from S_r \\neq S_{r+1} unless S_r = G?",
+    "answer": "The set size grows by at least 1 at each step r until it reaches the maximum possible size, |G|.",
+    "evidence_hint": "We will show that S_r \\neq S_{r+1} unless S_r = G; this will imply by induction on r that \\#S_r \\ge \\min\\{r, |G|\\}..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum possible value for \\#S_r?",
+    "answer": "|G|",
+    "evidence_hint": "S_r is a subset of G, so its size cannot exceed |G|."
+  },
+  {
+    "level": "L3",
+    "question": "If |G| = 15, at what maximum length r is S_r guaranteed to equal G?",
+    "answer": "15",
+    "evidence_hint": "Since \\#S_r \\ge \\min\\{r, |G|\\}, when r=15, \\#S_{15} \\ge 15, so S_{15} = G."
+  },
+  {
+    "level": "L3",
+    "question": "In the first solution of A5, what is the parity of the order of g?",
+    "answer": "Odd.",
+    "evidence_hint": "Since g is of odd order in G..."
+  },
+  {
+    "level": "L3",
+    "question": "If the order of g is 2k+1, what power of g^{-2} equals g?",
+    "answer": "-k",
+    "evidence_hint": "(g^{-2})^{-k} = g^{2k}. Since g^{2k+1} = e, g^{2k} = g^{-1}. Wait, (g^{-2})^k = g^{-2k} = g. So the power is k."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the number of red squares and the minimum number of tiles?",
+    "answer": "They are equal (mn).",
+    "evidence_hint": "...no tile can cover more than one red square, and there are mn red squares. The minimum number of tiles is mn."
+  },
+  {
+    "level": "L3",
+    "question": "Why can no tile cover more than one red square?",
+    "answer": "Because red squares are located at coordinates where both i and j are odd, meaning they are separated by at least one non-red square, which exceeds the span of a single tile.",
+    "evidence_hint": "...for each square with i, j both odd, color the square red; then no tile can cover more than one red square..."
+  },
+  {
+    "level": "L3",
+    "question": "In the decomposition of the (2m-1) x (2n-1) rectangle, what are the dimensions of the rectangles placed above the 7 x 7 square?",
+    "answer": "(2m-1) x 2",
+    "evidence_hint": "...and n-4 ((2m-1) \\times 2) rectangles above..."
+  },
+  {
+    "level": "L3",
+    "question": "How many ((2m-1) x 2) rectangles are placed above the 7 x 7 square?",
+    "answer": "n-4",
+    "evidence_hint": "...and n-4 ((2m-1) \\times 2) rectangles above..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total width of the 7 x 7 square and the m-4 (2 x 7) rectangles combined?",
+    "answer": "2m - 1",
+    "evidence_hint": "7 + (m-4)*2 = 7 + 2m - 8 = 2m - 1, which matches the width of the main rectangle."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total height of the 7 x 7 square and the n-4 ((2m-1) x 2) rectangles combined?",
+    "answer": "2n - 1",
+    "evidence_hint": "7 + (n-4)*2 = 7 + 2n - 8 = 2n - 1, which matches the height of the main rectangle."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual proportions in the diagram, what are the dimensions of the bottom-left block?",
+    "answer": "3 x 3",
+    "evidence_hint": "The grid is 7x7, divided into blocks. The bottom-left block is the largest square block, taking up 3x3 units to leave 4 units for the remaining 2x2 and 2x3 blocks."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total area of the m-4 (2 x 7) rectangles?",
+    "answer": "14(m-4)",
+    "evidence_hint": "Area of one is 14. Total is 14 * (m-4)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total area of the n-4 ((2m-1) x 2) rectangles?",
+    "answer": "2(2m-1)(n-4)",
+    "evidence_hint": "Area of one is 2(2m-1). Total is (n-4) * 2(2m-1)."
+  }
+]

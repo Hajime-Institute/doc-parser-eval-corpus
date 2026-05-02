@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Travelers Casualty and Surety Company of America.",
+    "evidence_hint": "The name 'Travelers Casualty and Surety Company of America' is stated at the top of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the filing number?",
+    "answer": "2008-11-0006.",
+    "evidence_hint": "The document lists 'Filing Number: 2008-11-0006' in the top right section."
+  },
+  {
+    "level": "L1",
+    "question": "What state is listed on the document?",
+    "answer": "California.",
+    "evidence_hint": "The word 'California' is printed in blue above the filing number."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the plan discussed?",
+    "answer": "EXPERIENCE MODIFICATION PLAN.",
+    "evidence_hint": "The section header reads 'EXPERIENCE MODIFICATION PLAN' in blue text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for the 'None - Immaterial' description?",
+    "answer": "1.00 - 1.00.",
+    "evidence_hint": "In the table, the row for 'None - Immaterial' lists '1.00 - 1.00' under Modification Factors."
+  },
+  {
+    "level": "L1",
+    "question": "Which modification factors are assigned to the 'Minimal' category?",
+    "answer": "1.00 - 1.20.",
+    "evidence_hint": "In the table, the row for 'Minimal' lists '1.00 - 1.20' under Modification Factors."
+  },
+  {
+    "level": "L1",
+    "question": "What range of modification factors applies to 'Material'?",
+    "answer": "1.20 - 1.40.",
+    "evidence_hint": "In the table, the row for 'Material' lists '1.20 - 1.40' under Modification Factors."
+  },
+  {
+    "level": "L1",
+    "question": "Identify the modification factors associated with 'Major'.",
+    "answer": "1.40 - 1.60.",
+    "evidence_hint": "In the table, the row for 'Major' lists '1.40 - 1.60' under Modification Factors."
+  },
+  {
+    "level": "L1",
+    "question": "What is the copyright year?",
+    "answer": "2010.",
+    "evidence_hint": "The footer contains the text '©2010 The Travelers Companies, Inc.'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate page number?",
+    "answer": "Rate Page 12.",
+    "evidence_hint": "The bottom right corner of the document says 'Rate Page 12'."
+  },
+  {
+    "level": "L1",
+    "question": "What type of directors and officers is this for?",
+    "answer": "Non-Profit Directors & Officers.",
+    "evidence_hint": "The top right corner reads 'Non-Profit Directors & Officers'."
+  },
+  {
+    "level": "L1",
+    "question": "What kind of rates are these?",
+    "answer": "Manual Rates.",
+    "evidence_hint": "The text 'Manual Rates' is printed in red near the top right."
+  },
+  {
+    "level": "L1",
+    "question": "Where was the document printed?",
+    "answer": "Printed in USA.",
+    "evidence_hint": "The footer includes the phrase 'Printed in USA'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document edition code?",
+    "answer": "55867 CA Ed. 11a-2008.",
+    "evidence_hint": "The bottom left footer shows the code '55867 CA Ed. 11a-2008'."
+  },
+  {
+    "level": "L1",
+    "question": "What condition makes the experience modification not apply?",
+    "answer": "If insured does not have one full experience year.",
+    "evidence_hint": "The text states 'Experience modification does not apply if insured does not have one full experience year.'"
+  },
+  {
+    "level": "L1",
+    "question": "What do experience modification factors relate to?",
+    "answer": "Directors' and officers' claims or litigation that have been brought against the insured.",
+    "evidence_hint": "The text explains 'Experience modification factors relate to directors' and officers' claims or litigation that have been brought against the insured.'"
+  },
+  {
+    "level": "L1",
+    "question": "How is a modification factor applied?",
+    "answer": "Based on claim experience.",
+    "evidence_hint": "The document states 'A modification factor is applied based on claim experience'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'None - Immaterial'?",
+    "answer": "No claims reported, or claims reported have had either no payout or a low likelihood of ultimate payout.",
+    "evidence_hint": "This exact definition is provided next to 'None - Immaterial' under 'Definitions for above criteria:'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Minimal'?",
+    "answer": "Little to no impact on overall earnings or financial condition; Little to no loss paid by carrier.",
+    "evidence_hint": "This exact definition is provided next to 'Minimal' under 'Definitions for above criteria:'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of 'Material'?",
+    "answer": "Impact on overall earnings or financial condition; the carrier has paid in excess of retention.",
+    "evidence_hint": "This exact definition is provided next to 'Material' under 'Definitions for above criteria:'."
+  },
+  {
+    "level": "L2",
+    "question": "Which description corresponds to a modification factor of 1.40 - 1.60?",
+    "answer": "Major.",
+    "evidence_hint": "In the modification factors table, the description 'Major' is paired with the factors '1.40 - 1.60'."
+  },
+  {
+    "level": "L2",
+    "question": "A modification factor of 1.20 - 1.40 is linked to which description?",
+    "answer": "Material.",
+    "evidence_hint": "In the modification factors table, the description 'Material' is paired with the factors '1.20 - 1.40'."
+  },
+  {
+    "level": "L2",
+    "question": "What category is assigned the modification factors 1.00 - 1.20?",
+    "answer": "Minimal.",
+    "evidence_hint": "In the modification factors table, the description 'Minimal' is paired with the factors '1.00 - 1.20'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the modification factor range for the criteria where the carrier has paid significantly in excess of retention?",
+    "answer": "1.40 - 1.60.",
+    "evidence_hint": "The definition for 'Major' includes 'paid significantly in excess of retention', and the table shows 'Major' has a factor of 1.40 - 1.60."
+  },
+  {
+    "level": "L2",
+    "question": "Determine the modification factor range when there is little to no impact on overall earnings.",
+    "answer": "1.00 - 1.20.",
+    "evidence_hint": "The definition for 'Minimal' includes 'Little to no impact on overall earnings', and the table shows 'Minimal' has a factor of 1.00 - 1.20."
+  },
+  {
+    "level": "L2",
+    "question": "If no claims are reported, what modification factor range is applicable?",
+    "answer": "1.00 - 1.00.",
+    "evidence_hint": "The definition for 'None - Immaterial' includes 'No claims reported', and the table shows 'None - Immaterial' has a factor of 1.00 - 1.00."
+  },
+  {
+    "level": "L2",
+    "question": "What modification factors apply when the carrier has paid in excess of retention but not significantly?",
+    "answer": "1.20 - 1.40.",
+    "evidence_hint": "The definition for 'Material' includes 'paid in excess of retention' (without 'significantly'), and the table shows 'Material' has a factor of 1.20 - 1.40."
+  },
+  {
+    "level": "L2",
+    "question": "If an insured has a claim with a low likelihood of ultimate payout, what is their modification factor?",
+    "answer": "1.00 - 1.00.",
+    "evidence_hint": "The definition for 'None - Immaterial' includes 'low likelihood of ultimate payout', and the table shows 'None - Immaterial' has a factor of 1.00 - 1.00."
+  },
+  {
+    "level": "L2",
+    "question": "When a claim has a significant impact on financial condition, what modification factor is applied?",
+    "answer": "1.40 - 1.60.",
+    "evidence_hint": "The definition for 'Major' includes 'Significant impact on overall earnings or financial condition', and the table shows 'Major' has a factor of 1.40 - 1.60."
+  },
+  {
+    "level": "L2",
+    "question": "What description is given to a claim that results in little to no loss paid by the carrier?",
+    "answer": "Minimal.",
+    "evidence_hint": "The definitions section lists 'Little to no loss paid by carrier' next to the description 'Minimal'."
+  },
+  {
+    "level": "L2",
+    "question": "Which category describes a situation where the carrier has paid in excess of retention?",
+    "answer": "Material.",
+    "evidence_hint": "The definitions section lists 'the carrier has paid in excess of retention' next to the description 'Material'."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the description for a claim where the carrier has paid significantly in excess of retention.",
+    "answer": "Major.",
+    "evidence_hint": "The definitions section lists 'the carrier has paid significantly in excess of retention' next to the description 'Major'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the designated description for a scenario with no claims reported?",
+    "answer": "None - Immaterial.",
+    "evidence_hint": "The definitions section lists 'No claims reported' next to the description 'None - Immaterial'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum modification factor for a 'Material' claim?",
+    "answer": "1.40.",
+    "evidence_hint": "The table shows the modification factors for 'Material' are 1.20 - 1.40, making 1.40 the maximum."
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum modification factor for a 'Major' claim?",
+    "answer": "1.40.",
+    "evidence_hint": "The table shows the modification factors for 'Major' are 1.40 - 1.60, making 1.40 the minimum."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the highest modification factor possible for a 'Minimal' claim.",
+    "answer": "1.20.",
+    "evidence_hint": "The table shows the modification factors for 'Minimal' are 1.00 - 1.20, making 1.20 the maximum."
+  },
+  {
+    "level": "L2",
+    "question": "State the lowest modification factor for a 'Material' claim.",
+    "answer": "1.20.",
+    "evidence_hint": "The table shows the modification factors for 'Material' are 1.20 - 1.40, making 1.20 the minimum."
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum modification factor for a 'Minimal' claim?",
+    "answer": "1.00.",
+    "evidence_hint": "The table shows the modification factors for 'Minimal' are 1.00 - 1.20, making 1.00 the minimum."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum modification factor for 'None - Immaterial'?",
+    "answer": "1.00.",
+    "evidence_hint": "The table shows the modification factors for 'None - Immaterial' are 1.00 - 1.00, making 1.00 the maximum."
+  },
+  {
+    "level": "L2",
+    "question": "Under what filing number is the Experience Modification Plan for California filed?",
+    "answer": "2008-11-0006.",
+    "evidence_hint": "The top right of the document lists 'California' and 'Filing Number: 2008-11-0006' above the 'EXPERIENCE MODIFICATION PLAN' section."
+  },
+  {
+    "level": "L2",
+    "question": "For Non-Profit Directors & Officers in California, what is the modification factor for a Major claim?",
+    "answer": "1.40 - 1.60.",
+    "evidence_hint": "The document is for 'Non-Profit Directors & Officers' in 'California', and the table lists '1.40 - 1.60' for 'Major'."
+  },
+  {
+    "level": "L2",
+    "question": "On what rate page can you find the definition for 'Minimal' claims?",
+    "answer": "Rate Page 12.",
+    "evidence_hint": "The definition for 'Minimal' is on this document, which is labeled 'Rate Page 12' in the bottom right corner."
+  },
+  {
+    "level": "L2",
+    "question": "What company holds the copyright for the Manual Rates on Rate Page 12?",
+    "answer": "The Travelers Companies, Inc.",
+    "evidence_hint": "The footer of Rate Page 12 states '©2010 The Travelers Companies, Inc. All Rights Reserved'."
+  },
+  {
+    "level": "L2",
+    "question": "What happens to the modification factor if the insured does not have one full experience year?",
+    "answer": "Experience modification does not apply.",
+    "evidence_hint": "The text under the header states 'Experience modification does not apply if insured does not have one full experience year.'"
+  },
+  {
+    "level": "L2",
+    "question": "If a claim has an impact on overall earnings or financial condition, what is the corresponding modification factor range?",
+    "answer": "1.20 - 1.40.",
+    "evidence_hint": "The definition for 'Material' starts with 'Impact on overall earnings or financial condition', and its factor range is 1.20 - 1.40."
+  },
+  {
+    "level": "L2",
+    "question": "What is the modification factor range for claims that have little to no impact on overall earnings or financial condition?",
+    "answer": "1.00 - 1.20.",
+    "evidence_hint": "The definition for 'Minimal' starts with 'Little to no impact on overall earnings or financial condition', and its factor range is 1.00 - 1.20."
+  },
+  {
+    "level": "L2",
+    "question": "What is the modification factor range for claims that have a significant impact on overall earnings or financial condition?",
+    "answer": "1.40 - 1.60.",
+    "evidence_hint": "The definition for 'Major' starts with 'Significant impact on overall earnings or financial condition', and its factor range is 1.40 - 1.60."
+  },
+  {
+    "level": "L2",
+    "question": "Which description applies when claims reported have had either no payout or a low likelihood of ultimate payout?",
+    "answer": "None - Immaterial.",
+    "evidence_hint": "The definitions section links this exact phrase to the 'None - Immaterial' description."
+  },
+  {
+    "level": "L2",
+    "question": "Which description applies when there is little to no loss paid by the carrier?",
+    "answer": "Minimal.",
+    "evidence_hint": "The definitions section links this exact phrase to the 'Minimal' description."
+  },
+  {
+    "level": "L2",
+    "question": "Which description applies when the carrier has paid in excess of retention?",
+    "answer": "Material.",
+    "evidence_hint": "The definitions section links this exact phrase to the 'Material' description."
+  },
+  {
+    "level": "L3",
+    "question": "How many description categories are listed in the modification factors table?",
+    "answer": "Four.",
+    "evidence_hint": "The table lists four distinct descriptions: None - Immaterial, Minimal, Material, and Major."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the maximum and minimum modification factor for 'Major'.",
+    "answer": "0.20.",
+    "evidence_hint": "The factors for 'Major' are 1.40 - 1.60. Subtracting the minimum (1.40) from the maximum (1.60) yields 0.20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the spread between the highest and lowest modification factors for 'Material'?",
+    "answer": "0.20.",
+    "evidence_hint": "The factors for 'Material' are 1.20 - 1.40. Subtracting the minimum (1.20) from the maximum (1.40) yields 0.20."
+  },
+  {
+    "level": "L3",
+    "question": "Determine the difference between the maximum and minimum modification factor for 'Minimal'.",
+    "answer": "0.20.",
+    "evidence_hint": "The factors for 'Minimal' are 1.00 - 1.20. Subtracting the minimum (1.00) from the maximum (1.20) yields 0.20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the variance between the maximum and minimum modification factor for 'None - Immaterial'?",
+    "answer": "0.00.",
+    "evidence_hint": "The factors for 'None - Immaterial' are 1.00 - 1.00. Subtracting the minimum (1.00) from the maximum (1.00) yields 0.00."
+  },
+  {
+    "level": "L3",
+    "question": "Which description has the highest possible modification factor?",
+    "answer": "Major.",
+    "evidence_hint": "The 'Major' category has a maximum modification factor of 1.60, which is the highest value listed in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Which description has the lowest possible modification factor?",
+    "answer": "None - Immaterial and Minimal both share the lowest possible factor of 1.00.",
+    "evidence_hint": "The minimum factor for both 'None - Immaterial' and 'Minimal' is 1.00, the lowest value in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Do the modification factor ranges overlap at their boundaries?",
+    "answer": "Yes, the maximum factor of one category is the minimum factor of the next.",
+    "evidence_hint": "For example, 'Minimal' ends at 1.20 and 'Material' begins at 1.20, showing an overlap at the boundary."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total range of modification factors across all descriptions?",
+    "answer": "1.00 to 1.60.",
+    "evidence_hint": "The lowest minimum factor is 1.00 (for None - Immaterial) and the highest maximum factor is 1.60 (for Major)."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured's claim severity increases from 'Minimal' to 'Material', how much does the minimum modification factor increase?",
+    "answer": "0.20.",
+    "evidence_hint": "The minimum factor for 'Minimal' is 1.00, and for 'Material' is 1.20. The difference is 1.20 - 1.00 = 0.20."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured's claim severity increases from 'Material' to 'Major', how much does the maximum modification factor increase?",
+    "answer": "0.20.",
+    "evidence_hint": "The maximum factor for 'Material' is 1.40, and for 'Major' is 1.60. The difference is 1.60 - 1.40 = 0.20."
+  },
+  {
+    "level": "L3",
+    "question": "Which two descriptions share the modification factor boundary of 1.20?",
+    "answer": "Minimal and Material.",
+    "evidence_hint": "The maximum factor for 'Minimal' is 1.20, and the minimum factor for 'Material' is 1.20."
+  },
+  {
+    "level": "L3",
+    "question": "Which two descriptions share the modification factor boundary of 1.40?",
+    "answer": "Material and Major.",
+    "evidence_hint": "The maximum factor for 'Material' is 1.40, and the minimum factor for 'Major' is 1.40."
+  },
+  {
+    "level": "L3",
+    "question": "Which two descriptions share the modification factor boundary of 1.00?",
+    "answer": "None - Immaterial and Minimal.",
+    "evidence_hint": "The maximum factor for 'None - Immaterial' is 1.00, and the minimum factor for 'Minimal' is 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the descriptions from lowest to highest maximum modification factor.",
+    "answer": "None - Immaterial, Minimal, Material, Major.",
+    "evidence_hint": "The maximum factors are 1.00 (None - Immaterial), 1.20 (Minimal), 1.40 (Material), and 1.60 (Major)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the descriptions from highest to lowest minimum modification factor.",
+    "answer": "Major, Material, Minimal, None - Immaterial.",
+    "evidence_hint": "The minimum factors are 1.40 (Major), 1.20 (Material), 1.00 (Minimal), and 1.00 (None - Immaterial)."
+  },
+  {
+    "level": "L3",
+    "question": "What distinguishes a 'Material' claim from a 'Major' claim in terms of carrier payment?",
+    "answer": "A 'Material' claim involves the carrier paying 'in excess of retention', while a 'Major' claim involves paying 'significantly in excess of retention'.",
+    "evidence_hint": "Comparing the definitions, 'Material' states 'paid in excess of retention' and 'Major' adds the word 'significantly'."
+  },
+  {
+    "level": "L3",
+    "question": "What distinguishes a 'Minimal' claim from a 'Material' claim in terms of carrier payment?",
+    "answer": "A 'Minimal' claim has 'Little to no loss paid by carrier', whereas a 'Material' claim means the carrier has 'paid in excess of retention'.",
+    "evidence_hint": "The definition for 'Minimal' specifies little to no loss paid, while 'Material' specifies payment exceeding retention."
+  },
+  {
+    "level": "L3",
+    "question": "What distinguishes 'None - Immaterial' from 'Minimal' in terms of payout?",
+    "answer": "'None - Immaterial' involves 'no payout or a low likelihood of ultimate payout', while 'Minimal' involves 'Little to no loss paid by carrier'.",
+    "evidence_hint": "The definitions explicitly state these different payout conditions for the two categories."
+  },
+  {
+    "level": "L3",
+    "question": "How does the impact on overall earnings differ between 'Minimal' and 'Major'?",
+    "answer": "'Minimal' has 'Little to no impact', while 'Major' has a 'Significant impact' on overall earnings.",
+    "evidence_hint": "The definition for 'Minimal' starts with 'Little to no impact', whereas 'Major' starts with 'Significant impact'."
+  },
+  {
+    "level": "L3",
+    "question": "How does the impact on overall earnings differ between 'Material' and 'Major'?",
+    "answer": "'Material' has an 'Impact', while 'Major' has a 'Significant impact' on overall earnings.",
+    "evidence_hint": "The definition for 'Material' begins with 'Impact', and 'Major' begins with 'Significant impact'."
+  },
+  {
+    "level": "L3",
+    "question": "Is it possible for an insured with less than one full experience year to receive a modification factor of 1.20?",
+    "answer": "No, experience modification does not apply if the insured does not have one full experience year.",
+    "evidence_hint": "The document explicitly states 'Experience modification does not apply if insured does not have one full experience year'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the minimum and maximum modification factors for 'Material'?",
+    "answer": "1.30.",
+    "evidence_hint": "The factors for 'Material' are 1.20 and 1.40. The average is (1.20 + 1.40) / 2 = 1.30."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the minimum and maximum modification factors for 'Major'?",
+    "answer": "1.50.",
+    "evidence_hint": "The factors for 'Major' are 1.40 and 1.60. The average is (1.40 + 1.60) / 2 = 1.50."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the minimum and maximum modification factors for 'Minimal'?",
+    "answer": "1.10.",
+    "evidence_hint": "The factors for 'Minimal' are 1.00 and 1.20. The average is (1.00 + 1.20) / 2 = 1.10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the minimum and maximum modification factors for 'None - Immaterial'?",
+    "answer": "1.00.",
+    "evidence_hint": "The factors for 'None - Immaterial' are 1.00 and 1.00. The average is (1.00 + 1.00) / 2 = 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "If a carrier's payment does not exceed the retention, can the claim be classified as 'Material'?",
+    "answer": "No, a 'Material' claim requires that the carrier has paid in excess of retention.",
+    "evidence_hint": "The definition for 'Material' explicitly states 'the carrier has paid in excess of retention'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum modification factor of 'Major' to the maximum modification factor of 'None - Immaterial'?",
+    "answer": "1.6 to 1.",
+    "evidence_hint": "The maximum factor for 'Major' is 1.60, and for 'None - Immaterial' is 1.00. The ratio is 1.60 / 1.00 = 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the minimum modification factor of 'Material' to the minimum modification factor of 'None - Immaterial'?",
+    "answer": "1.2 to 1.",
+    "evidence_hint": "The minimum factor for 'Material' is 1.20, and for 'None - Immaterial' is 1.00. The ratio is 1.20 / 1.00 = 1.2."
+  },
+  {
+    "level": "L3",
+    "question": "How many categories mention 'overall earnings or financial condition' in their definitions?",
+    "answer": "Three categories mention this phrase.",
+    "evidence_hint": "The definitions for 'Minimal', 'Material', and 'Major' all include the exact phrase 'overall earnings or financial condition'."
+  },
+  {
+    "level": "L3",
+    "question": "Which category is the only one that mentions 'likelihood of ultimate payout'?",
+    "answer": "None - Immaterial.",
+    "evidence_hint": "The phrase 'likelihood of ultimate payout' only appears in the definition for 'None - Immaterial'."
+  },
+  {
+    "level": "L3",
+    "question": "Which category is the only one that mentions 'retention' without the word 'significantly'?",
+    "answer": "Material.",
+    "evidence_hint": "The definition for 'Material' says 'in excess of retention', whereas 'Major' says 'significantly in excess of retention'."
+  },
+  {
+    "level": "L3",
+    "question": "How many categories involve the carrier paying in excess of retention?",
+    "answer": "Two categories.",
+    "evidence_hint": "Both 'Material' ('paid in excess of retention') and 'Major' ('paid significantly in excess of retention') involve paying in excess of retention."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the maximum modification factors for all four categories?",
+    "answer": "5.20.",
+    "evidence_hint": "The maximum factors are 1.00, 1.20, 1.40, and 1.60. Their sum is 1.00 + 1.20 + 1.40 + 1.60 = 5.20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the minimum modification factors for all four categories?",
+    "answer": "4.60.",
+    "evidence_hint": "The minimum factors are 1.00, 1.00, 1.20, and 1.40. Their sum is 1.00 + 1.00 + 1.20 + 1.40 = 4.60."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured has a modification factor of 1.35, which description applies to them?",
+    "answer": "Material.",
+    "evidence_hint": "The factor 1.35 falls within the 1.20 - 1.40 range, which corresponds to 'Material'."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured has a modification factor of 1.55, which description applies to them?",
+    "answer": "Major.",
+    "evidence_hint": "The factor 1.55 falls within the 1.40 - 1.60 range, which corresponds to 'Major'."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured has a modification factor of 1.15, which description applies to them?",
+    "answer": "Minimal.",
+    "evidence_hint": "The factor 1.15 falls within the 1.00 - 1.20 range, which corresponds to 'Minimal'."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured has a modification factor of 1.00, which descriptions could potentially apply to them?",
+    "answer": "None - Immaterial or Minimal.",
+    "evidence_hint": "The factor 1.00 is the maximum for 'None - Immaterial' and the minimum for 'Minimal'."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured has a modification factor of 1.40, which descriptions could potentially apply to them?",
+    "answer": "Material or Major.",
+    "evidence_hint": "The factor 1.40 is the maximum for 'Material' and the minimum for 'Major'."
+  },
+  {
+    "level": "L3",
+    "question": "If an insured has a modification factor of 1.20, which descriptions could potentially apply to them?",
+    "answer": "Minimal or Material.",
+    "evidence_hint": "The factor 1.20 is the maximum for 'Minimal' and the minimum for 'Material'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase from the lowest possible modification factor to the highest possible modification factor?",
+    "answer": "60%.",
+    "evidence_hint": "The lowest factor is 1.00 and the highest is 1.60. The increase is 0.60, which is a 60% increase from 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide modification factors for insureds with half a year of experience?",
+    "answer": "No, experience modification does not apply if the insured does not have one full experience year.",
+    "evidence_hint": "The document explicitly states 'Experience modification does not apply if insured does not have one full experience year'."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the modification factors table?",
+    "answer": "Two.",
+    "evidence_hint": "The table has two columns with headers 'Description' and 'Modification Factors'."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data (excluding headers) are in the modification factors table?",
+    "answer": "Four.",
+    "evidence_hint": "There are four rows of data corresponding to the four description categories."
+  },
+  {
+    "level": "L3",
+    "question": "Which description category has a modification factor range where the minimum and maximum are identical?",
+    "answer": "None - Immaterial.",
+    "evidence_hint": "The modification factors for 'None - Immaterial' are 1.00 - 1.00, meaning the minimum and maximum are the same."
+  },
+  {
+    "level": "L3",
+    "question": "What word is added to the 'Material' definition to create the 'Major' definition regarding the impact on earnings?",
+    "answer": "'Significant'.",
+    "evidence_hint": "'Material' says 'Impact on overall earnings', while 'Major' says 'Significant impact on overall earnings'."
+  },
+  {
+    "level": "L3",
+    "question": "What word is added to the 'Material' definition to create the 'Major' definition regarding the payment in excess of retention?",
+    "answer": "'significantly'.",
+    "evidence_hint": "'Material' says 'paid in excess of retention', while 'Major' says 'paid significantly in excess of retention'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the definitions, does a claim need to be reported to fall under 'None - Immaterial'?",
+    "answer": "No, the definition includes situations where there are 'No claims reported'.",
+    "evidence_hint": "The definition for 'None - Immaterial' begins with 'No claims reported, or claims reported have had...'."
+  },
+  {
+    "level": "L3",
+    "question": "Is the modification factor applied based on the number of employees?",
+    "answer": "No, it is applied based on claim experience.",
+    "evidence_hint": "The text states 'A modification factor is applied based on claim experience'."
+  }
+]

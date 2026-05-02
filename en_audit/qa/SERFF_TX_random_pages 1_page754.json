@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Guarantee Trust Life Insurance Company.",
+    "evidence_hint": "Top of the page, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the \"as of\" date for the Legacy LTC Inforce Data?",
+    "answer": "12/31/2017.",
+    "evidence_hint": "Top of the page, second line."
+  },
+  {
+    "level": "L1",
+    "question": "Which forms are specified in the document's subtitle?",
+    "answer": "forms G9800 et al.",
+    "evidence_hint": "Top of the page, end of the second line."
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Nationwide Premium for the 30-39 Issue Age group.",
+    "answer": "615.",
+    "evidence_hint": "Issue Age table, row 30-39, Nationwide Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "How many Texas Counts are recorded for the 40-49 Issue Age?",
+    "answer": "5.",
+    "evidence_hint": "Issue Age table, row 40-49, Texas Count column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide Count for individuals with an Attained Age of 100+?",
+    "answer": "2.",
+    "evidence_hint": "Attained Age table, row 100+, Nationwide Count column."
+  },
+  {
+    "level": "L1",
+    "question": "Find the Texas Premium amount for the 90-99 Attained Age category.",
+    "answer": "81,946.",
+    "evidence_hint": "Attained Age table, row 90-99, Texas Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "State the Nationwide Premium for the Preferred Underwriting Class.",
+    "answer": "2,750,428.",
+    "evidence_hint": "Underwriting Class table, row Preferred, Nationwide Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Count for the Standard Underwriting Class?",
+    "answer": "54.",
+    "evidence_hint": "Underwriting Class table, row Standard, Texas Count column."
+  },
+  {
+    "level": "L1",
+    "question": "How much is the Nationwide Premium for a 1 Year Benefit Period?",
+    "answer": "119,030.",
+    "evidence_hint": "Benefit Period table, row 1 Year, Nationwide Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "Give the Texas Count for the Life Benefit Period.",
+    "answer": "234.",
+    "evidence_hint": "Benefit Period table, row Life, Texas Count column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide Count for a 0 Days Elimination Period?",
+    "answer": "981.",
+    "evidence_hint": "Elimination Period table, row 0 Days, Nationwide Count column."
+  },
+  {
+    "level": "L1",
+    "question": "Determine the Texas Premium for a 100 Days Elimination Period.",
+    "answer": "147,480.",
+    "evidence_hint": "Elimination Period table, row 100 Days, Texas Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide Premium for a 365 Days Elimination Period?",
+    "answer": "23,172.",
+    "evidence_hint": "Elimination Period table, row 365 Days, Nationwide Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Nationwide Premium across all categories?",
+    "answer": "3,475,761.",
+    "evidence_hint": "Total row in any of the tables, Nationwide Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "State the Total Texas Count reported in the tables.",
+    "answer": "374.",
+    "evidence_hint": "Total row in any of the tables, Texas Count column."
+  },
+  {
+    "level": "L1",
+    "question": "How many Nationwide Counts are there for the 80+ Issue Age?",
+    "answer": "19.",
+    "evidence_hint": "Issue Age table, row 80+, Nationwide Count column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Premium for the 60-69 Issue Age group?",
+    "answer": "524,184.",
+    "evidence_hint": "Issue Age table, row 60-69, Texas Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "Find the Nationwide Premium for the 50-59 Attained Age bracket.",
+    "answer": "2,470.",
+    "evidence_hint": "Attained Age table, row 50-59, Nationwide Premium column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Count for the 60-69 Attained Age group?",
+    "answer": "13.",
+    "evidence_hint": "Attained Age table, row 60-69, Texas Count column."
+  },
+  {
+    "level": "L2",
+    "question": "For the 50-59 Issue Age, what are the respective Nationwide Premium and Texas Premium amounts?",
+    "answer": "The Nationwide Premium is 198,858 and the Texas Premium is 45,028.",
+    "evidence_hint": "Issue Age table, row 50-59, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Nationwide Count and Texas Count for the 80-89 Attained Age group.",
+    "answer": "The Nationwide Count is 1,149 and the Texas Count is 237.",
+    "evidence_hint": "Attained Age table, row 80-89, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide Premium for the Preferred Underwriting Class, and what is its corresponding Texas Premium?",
+    "answer": "The Nationwide Premium is 2,750,428 and the Texas Premium is 722,977.",
+    "evidence_hint": "Underwriting Class table, row Preferred, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "For the 3 Years Benefit Period, list both the Nationwide Count and Texas Count.",
+    "answer": "The Nationwide Count is 437 and the Texas Count is 81.",
+    "evidence_hint": "Benefit Period table, row 3 Years, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Nationwide Premium and Texas Premium for the 20 Days Elimination Period.",
+    "answer": "The Nationwide Premium is 433,792 and the Texas Premium is 122,236.",
+    "evidence_hint": "Elimination Period table, row 20 Days, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Texas Count for both the 70-79 Issue Age and the 70-79 Attained Age.",
+    "answer": "The Texas Count for Issue Age 70-79 is 100, and for Attained Age 70-79 is 97.",
+    "evidence_hint": "Issue Age table, row 70-79, Texas Count column; Attained Age table, row 70-79, Texas Count column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide Premium for the 60-69 Issue Age compared to the 60-69 Attained Age?",
+    "answer": "The Nationwide Premium for Issue Age 60-69 is 1,958,020, and for Attained Age 60-69 is 66,247.",
+    "evidence_hint": "Issue Age table, row 60-69, Nationwide Premium column; Attained Age table, row 60-69, Nationwide Premium column."
+  },
+  {
+    "level": "L2",
+    "question": "For the Standard Underwriting Class, what are the Nationwide Count and Texas Count values?",
+    "answer": "The Nationwide Count is 356 and the Texas Count is 54.",
+    "evidence_hint": "Underwriting Class table, row Standard, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "State the Nationwide Premium and Texas Premium for the 5 Years Benefit Period.",
+    "answer": "The Nationwide Premium is 330,650 and the Texas Premium is 82,308.",
+    "evidence_hint": "Benefit Period table, row 5 Years, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Nationwide Count for both the 7 Days and 30 Days Elimination Periods.",
+    "answer": "The Nationwide Count for 7 Days is 4, and for 30 Days is 2.",
+    "evidence_hint": "Elimination Period table, rows 7 Days and 30 Days, Nationwide Count column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Texas Premium and Texas Count for the 30-39 Issue Age?",
+    "answer": "The Texas Premium is 615 and the Texas Count is 1.",
+    "evidence_hint": "Issue Age table, row 30-39, Texas Premium and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "List the Nationwide Premium and Nationwide Count for the 100+ Attained Age.",
+    "answer": "The Nationwide Premium is 99 and the Nationwide Count is 2.",
+    "evidence_hint": "Attained Age table, row 100+, Nationwide Premium and Nationwide Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "For the 2 Years Benefit Period, what are the Nationwide Premium and Texas Premium?",
+    "answer": "The Nationwide Premium is 274,484 and the Texas Premium is 35,085.",
+    "evidence_hint": "Benefit Period table, row 2 Years, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Nationwide Count and Texas Count for the 100 Days Elimination Period?",
+    "answer": "The Nationwide Count is 600 and the Texas Count is 71.",
+    "evidence_hint": "Elimination Period table, row 100 Days, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Texas Premium for both the 60 Days and 90 Days Elimination Periods.",
+    "answer": "The Texas Premium for 60 Days is 0, and for 90 Days is 0.",
+    "evidence_hint": "Elimination Period table, rows 60 Days and 90 Days, Texas Premium column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide Premium for the 40-49 Issue Age, and what is the Texas Premium for the same group?",
+    "answer": "The Nationwide Premium is 16,933 and the Texas Premium is 5,095.",
+    "evidence_hint": "Issue Age table, row 40-49, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "For the 90-99 Attained Age, what are the Nationwide Count and Texas Count?",
+    "answer": "The Nationwide Count is 158 and the Texas Count is 25.",
+    "evidence_hint": "Attained Age table, row 90-99, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Nationwide Premium and Texas Premium for the Life Benefit Period.",
+    "answer": "The Nationwide Premium is 1,927,049 and the Texas Premium is 561,272.",
+    "evidence_hint": "Benefit Period table, row Life, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Nationwide Count for both the 180 Days and 365 Days Elimination Periods.",
+    "answer": "The Nationwide Count for 180 Days is 13, and for 365 Days is 9.",
+    "evidence_hint": "Elimination Period table, rows 180 Days and 365 Days, Nationwide Count column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Texas Premium and Texas Count for the Preferred Underwriting Class?",
+    "answer": "The Texas Premium is 722,977 and the Texas Count is 320.",
+    "evidence_hint": "Underwriting Class table, row Preferred, Texas Premium and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "For the 80+ Issue Age, what are the Nationwide Premium and Texas Premium?",
+    "answer": "The Nationwide Premium is 55,588 and the Texas Premium is 4,549.",
+    "evidence_hint": "Issue Age table, row 80+, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "List the Nationwide Count and Texas Count for the 50-59 Attained Age.",
+    "answer": "The Nationwide Count is 10 and the Texas Count is 2.",
+    "evidence_hint": "Attained Age table, row 50-59, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Nationwide Premium for both the 1 Year and 2 Years Benefit Periods.",
+    "answer": "The Nationwide Premium for 1 Year is 119,030, and for 2 Years is 274,484.",
+    "evidence_hint": "Benefit Period table, rows 1 Year and 2 Years, Nationwide Premium column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Texas Premium and Texas Count for the 0 Days Elimination Period?",
+    "answer": "The Texas Premium is 593,020 and the Texas Count is 253.",
+    "evidence_hint": "Elimination Period table, row 0 Days, Texas Premium and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "For the Standard Underwriting Class, what are the Nationwide Premium and Texas Premium?",
+    "answer": "The Nationwide Premium is 725,332 and the Texas Premium is 139,759.",
+    "evidence_hint": "Underwriting Class table, row Standard, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "State the Nationwide Count and Texas Count for the 60-69 Issue Age.",
+    "answer": "The Nationwide Count is 1,100 and the Texas Count is 238.",
+    "evidence_hint": "Issue Age table, row 60-69, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Texas Premium for both the 80-89 and 90-99 Attained Age groups.",
+    "answer": "The Texas Premium for 80-89 is 581,107, and for 90-99 is 81,946.",
+    "evidence_hint": "Attained Age table, rows 80-89 and 90-99, Texas Premium column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Nationwide Premium and Texas Premium for the 3 Years Benefit Period?",
+    "answer": "The Nationwide Premium is 824,547 and the Texas Premium is 174,268.",
+    "evidence_hint": "Benefit Period table, row 3 Years, Nationwide Premium and Texas Premium columns."
+  },
+  {
+    "level": "L2",
+    "question": "For the 20 Days Elimination Period, what are the Nationwide Count and Texas Count?",
+    "answer": "The Nationwide Count is 218 and the Texas Count is 50.",
+    "evidence_hint": "Elimination Period table, row 20 Days, Nationwide Count and Texas Count columns."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Texas Premium and Texas Count for the Life Benefit Period.",
+    "answer": "The Texas Premium is 561,272 and the Texas Count is 234.",
+    "evidence_hint": "Benefit Period table, row Life, Texas Premium and Texas Count columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which Issue Age group generates the highest Nationwide Premium?",
+    "answer": "The 60-69 Issue Age group, with a Nationwide Premium of 1,958,020.",
+    "evidence_hint": "Issue Age table, Nationwide Premium column, comparing all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Among the Attained Age groups, which one has the highest Texas Count?",
+    "answer": "The 80-89 Attained Age group, with a Texas Count of 237.",
+    "evidence_hint": "Attained Age table, Texas Count column, comparing all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Premium between the Preferred and Standard Underwriting Classes.",
+    "answer": "The difference is 2,025,096.",
+    "evidence_hint": "Underwriting Class table: Preferred (2,750,428) - Standard (725,332)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Benefit Period has the lowest non-zero Texas Premium?",
+    "answer": "The 1 Year Benefit Period, with a Texas Premium of 9,804.",
+    "evidence_hint": "Benefit Period table, Texas Premium column, comparing all non-zero values."
+  },
+  {
+    "level": "L3",
+    "question": "How many Elimination Periods have a Texas Count of exactly 0?",
+    "answer": "Six Elimination Periods (7 Days, 30 Days, 60 Days, 90 Days, 180 Days, 365 Days).",
+    "evidence_hint": "Elimination Period table, counting rows where Texas Count is 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Nationwide Count for all Elimination Periods of 60 days or more?",
+    "answer": "The total is 626.",
+    "evidence_hint": "Elimination Period table: 60 Days (1) + 90 Days (3) + 100 Days (600) + 180 Days (13) + 365 Days (9)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Issue Age group has the lowest Nationwide Count?",
+    "answer": "The 30-39 Issue Age group, with a Nationwide Count of 1.",
+    "evidence_hint": "Issue Age table, Nationwide Count column, comparing all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Texas Premium between the 80-89 and 70-79 Attained Age groups.",
+    "answer": "The difference is 401,046.",
+    "evidence_hint": "Attained Age table: 80-89 (581,107) - 70-79 (180,061)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Benefit Period accounts for the highest Nationwide Count?",
+    "answer": "The Life Benefit Period, with a Nationwide Count of 933.",
+    "evidence_hint": "Benefit Period table, Nationwide Count column, comparing all rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Texas Premium for all Elimination Periods combined, as shown in the Total row?",
+    "answer": "The total is 862,737.",
+    "evidence_hint": "Elimination Period table, Total row, Texas Premium column."
+  },
+  {
+    "level": "L3",
+    "question": "Between the Preferred and Standard Underwriting Classes, which has a higher Texas Count?",
+    "answer": "The Preferred Underwriting Class, with a Texas Count of 320 compared to Standard's 54.",
+    "evidence_hint": "Underwriting Class table, Texas Count column, comparing Preferred and Standard."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Premium between the 60-69 and 70-79 Issue Age groups.",
+    "answer": "The difference is 712,273.",
+    "evidence_hint": "Issue Age table: 60-69 (1,958,020) - 70-79 (1,245,747)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Attained Age group has the lowest Nationwide Premium?",
+    "answer": "The 100+ Attained Age group, with a Nationwide Premium of 99.",
+    "evidence_hint": "Attained Age table, Nationwide Premium column, comparing all rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined Nationwide Count for the 3 Years and 5 Years Benefit Periods?",
+    "answer": "The combined count is 575.",
+    "evidence_hint": "Benefit Period table: 3 Years (437) + 5 Years (138)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Elimination Period generates the highest Nationwide Premium?",
+    "answer": "The 0 Days Elimination Period, with a Nationwide Premium of 1,905,783.",
+    "evidence_hint": "Elimination Period table, Nationwide Premium column, comparing all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Texas Count between the Preferred and Standard Underwriting Classes.",
+    "answer": "The difference is 266.",
+    "evidence_hint": "Underwriting Class table: Preferred (320) - Standard (54)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Issue Age group has a Texas Premium of exactly 615?",
+    "answer": "The 30-39 Issue Age group.",
+    "evidence_hint": "Issue Age table, Texas Premium column, finding the value 615."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Nationwide Premium for the 90-99 and 100+ Attained Age groups combined?",
+    "answer": "The total is 408,260.",
+    "evidence_hint": "Attained Age table: 90-99 (408,161) + 100+ (99)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Benefit Period has a Texas Count of exactly 22?",
+    "answer": "The 2 Years Benefit Period.",
+    "evidence_hint": "Benefit Period table, Texas Count column, finding the value 22."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Count between the 0 Days and 100 Days Elimination Periods.",
+    "answer": "The difference is 381.",
+    "evidence_hint": "Elimination Period table: 0 Days (981) - 100 Days (600)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Elimination Period corresponds to a Nationwide Premium of exactly 8,701?",
+    "answer": "The 7 Days Elimination Period.",
+    "evidence_hint": "Elimination Period table, Nationwide Premium column, finding the value 8,701."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Texas Premium for the 30-39 and 40-49 Issue Age groups combined?",
+    "answer": "The total is 5,710.",
+    "evidence_hint": "Issue Age table: 30-39 (615) + 40-49 (5,095)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Attained Age group has a Texas Count of exactly 0?",
+    "answer": "The 100+ Attained Age group.",
+    "evidence_hint": "Attained Age table, Texas Count column, finding the value 0."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Premium between the Life and 3 Years Benefit Periods.",
+    "answer": "The difference is 1,102,502.",
+    "evidence_hint": "Benefit Period table: Life (1,927,049) - 3 Years (824,547)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Underwriting Class has a Nationwide Count of exactly 356?",
+    "answer": "The Standard Underwriting Class.",
+    "evidence_hint": "Underwriting Class table, Nationwide Count column, finding the value 356."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined Texas Count for the 1 Year and 2 Years Benefit Periods?",
+    "answer": "The combined count is 30.",
+    "evidence_hint": "Benefit Period table: 1 Year (8) + 2 Years (22)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Elimination Period has a Texas Premium of exactly 122,236?",
+    "answer": "The 20 Days Elimination Period.",
+    "evidence_hint": "Elimination Period table, Texas Premium column, finding the value 122,236."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Count between the 50-59 and 40-49 Issue Age groups.",
+    "answer": "The difference is 96.",
+    "evidence_hint": "Issue Age table: 50-59 (125) - 40-49 (29)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Attained Age group corresponds to a Nationwide Premium of exactly 66,247?",
+    "answer": "The 60-69 Attained Age group.",
+    "evidence_hint": "Attained Age table, Nationwide Premium column, finding the value 66,247."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Nationwide Premium for the 7 Days, 30 Days, and 60 Days Elimination Periods combined?",
+    "answer": "The total is 17,420.",
+    "evidence_hint": "Elimination Period table: 7 Days (8,701) + 30 Days (5,655) + 60 Days (3,064)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Benefit Period has a Nationwide Premium of exactly 330,650?",
+    "answer": "The 5 Years Benefit Period.",
+    "evidence_hint": "Benefit Period table, Nationwide Premium column, finding the value 330,650."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Texas Premium between the Preferred and Standard Underwriting Classes.",
+    "answer": "The difference is 583,218.",
+    "evidence_hint": "Underwriting Class table: Preferred (722,977) - Standard (139,759)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Issue Age group has a Nationwide Count of exactly 19?",
+    "answer": "The 80+ Issue Age group.",
+    "evidence_hint": "Issue Age table, Nationwide Count column, finding the value 19."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined Texas Count for the 50-59 and 60-69 Attained Age groups?",
+    "answer": "The combined count is 15.",
+    "evidence_hint": "Attained Age table: 50-59 (2) + 60-69 (13)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Elimination Period has a Nationwide Count of exactly 13?",
+    "answer": "The 180 Days Elimination Period.",
+    "evidence_hint": "Elimination Period table, Nationwide Count column, finding the value 13."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Premium between the 70-79 and 60-69 Attained Age groups.",
+    "answer": "The difference is 674,263.",
+    "evidence_hint": "Attained Age table: 70-79 (740,510) - 60-69 (66,247)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Benefit Period corresponds to a Texas Premium of exactly 174,268?",
+    "answer": "The 3 Years Benefit Period.",
+    "evidence_hint": "Benefit Period table, Texas Premium column, finding the value 174,268."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Nationwide Count for the 70-79 and 80+ Issue Age groups combined?",
+    "answer": "The total is 576.",
+    "evidence_hint": "Issue Age table: 70-79 (557) + 80+ (19)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Underwriting Class has a Texas Premium of exactly 139,759?",
+    "answer": "The Standard Underwriting Class.",
+    "evidence_hint": "Underwriting Class table, Texas Premium column, finding the value 139,759."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Texas Count between the Life and 5 Years Benefit Periods.",
+    "answer": "The difference is 205.",
+    "evidence_hint": "Benefit Period table: Life (234) - 5 Years (29)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Elimination Period has a Nationwide Premium of exactly 23,172?",
+    "answer": "The 365 Days Elimination Period.",
+    "evidence_hint": "Elimination Period table, Nationwide Premium column, finding the value 23,172."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined Texas Premium for the 3 Years and 5 Years Benefit Periods?",
+    "answer": "The combined premium is 256,576.",
+    "evidence_hint": "Benefit Period table: 3 Years (174,268) + 5 Years (82,308)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Attained Age group has a Nationwide Count of exactly 158?",
+    "answer": "The 90-99 Attained Age group.",
+    "evidence_hint": "Attained Age table, Nationwide Count column, finding the value 158."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Nationwide Count between the Preferred and Standard Underwriting Classes.",
+    "answer": "The difference is 1,119.",
+    "evidence_hint": "Underwriting Class table: Preferred (1,475) - Standard (356)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Issue Age group corresponds to a Texas Count of exactly 5?",
+    "answer": "The 40-49 Issue Age group.",
+    "evidence_hint": "Issue Age table, Texas Count column, finding the value 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Nationwide Premium for the 90 Days and 180 Days Elimination Periods combined?",
+    "answer": "The total is 23,879.",
+    "evidence_hint": "Elimination Period table: 90 Days (6,047) + 180 Days (17,832)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Benefit Period has a Nationwide Count of exactly 122?",
+    "answer": "The 1 Year Benefit Period.",
+    "evidence_hint": "Benefit Period table, Nationwide Count column, finding the value 122."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Texas Premium between the 50-59 and 40-49 Issue Age groups.",
+    "answer": "The difference is 39,933.",
+    "evidence_hint": "Issue Age table: 50-59 (45,028) - 40-49 (5,095)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Attained Age group has a Texas Premium of exactly 1,352?",
+    "answer": "The 50-59 Attained Age group.",
+    "evidence_hint": "Attained Age table, Texas Premium column, finding the value 1,352."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined Nationwide Count for the 20 Days and 100 Days Elimination Periods?",
+    "answer": "The combined count is 818.",
+    "evidence_hint": "Elimination Period table: 20 Days (218) + 100 Days (600)."
+  }
+]

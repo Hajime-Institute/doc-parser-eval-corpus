@@ -1,0 +1,596 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "156",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What journal is this article published in?",
+    "answer": "J. Chromatogr. A",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the volume and year of the journal?",
+    "answer": "1083 (2005)",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "How many WWTPs are in operation in Kuwait according to the text?",
+    "answer": "Four",
+    "evidence_hint": "Section 3, first paragraph: 'There are four WWTPs in operation in Kuwait.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the domestic sewage quantity received by Jahra?",
+    "answer": "70,000 m2/day",
+    "evidence_hint": "Section 3, first paragraph: '70,000 m2/day for Jahra'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the domestic sewage quantity received by Reqqa?",
+    "answer": "27,000 m2/day",
+    "evidence_hint": "Section 3, first paragraph: '27,000 m2/day for Reqqa'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the domestic sewage quantity received by Om Al-Haymann?",
+    "answer": "27,000 m2/day",
+    "evidence_hint": "Section 3, first paragraph: '27,000 m2/day for Om Al-Haymann'"
+  },
+  {
+    "level": "L1",
+    "question": "What extreme summer temperature is mentioned in the text?",
+    "answer": "~55 °C",
+    "evidence_hint": "Section 3, first paragraph: 'due to the unique and extreme temperature in summer (~55 °C)'"
+  },
+  {
+    "level": "L1",
+    "question": "What concentration of internal standard was added to the extract?",
+    "answer": "1 µg/ml",
+    "evidence_hint": "Section 2.9, first paragraph: 'concentrated to 1 ml to which 1 µg/ml of internal standard was added.'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the final column filled with to remove co-extractive compounds?",
+    "answer": "5 g silica + 3 g Al2O3",
+    "evidence_hint": "Section 2.9, first paragraph: 'final column filled with 5 g silica + 3 g Al2O3'"
+  },
+  {
+    "level": "L1",
+    "question": "How much of the first eluent was discarded during the extraction process?",
+    "answer": "The first 18 ml",
+    "evidence_hint": "Section 2.9, first paragraph: 'the first 18 ml of eluent was discarded'"
+  },
+  {
+    "level": "L1",
+    "question": "What size were the copper bars used for sulfur removal?",
+    "answer": "0.5 cm",
+    "evidence_hint": "Section 2.9, second paragraph: 'Copper bars (0.5 cm)'"
+  },
+  {
+    "level": "L1",
+    "question": "What acid concentration was used to activate the copper bars?",
+    "answer": "30% HCl",
+    "evidence_hint": "Section 2.9, second paragraph: 'activated with 30% HCl'"
+  },
+  {
+    "level": "L1",
+    "question": "How long were the copper bars activated?",
+    "answer": "30 s",
+    "evidence_hint": "Section 2.9, second paragraph: 'activated with 30% HCl for 30 s'"
+  },
+  {
+    "level": "L1",
+    "question": "What material was used to remove co-extracted lipids?",
+    "answer": "Bio-Beads",
+    "evidence_hint": "Section 2.9, second paragraph: 'Bio-Beads were used to remove the co-extracted lipids'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the concentration of the spiked sewage sludge samples mentioned in the title of Table 3?",
+    "answer": "0.2 µg/ml",
+    "evidence_hint": "Table 3 title: 'spiked sewage sludge samples (0.2 µg/ml)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Soxtec recovery percentage and RSD for NAP in Table 3?",
+    "answer": "68.3 ± 19.7",
+    "evidence_hint": "Table 3, NAP row, Soxtec column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Soxhlet recovery percentage and RSD for ACY in Table 3?",
+    "answer": "79.6 ± 0.77",
+    "evidence_hint": "Table 3, ACY row, Soxhlet column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PLE recovery percentage and RSD for ACE in Table 3?",
+    "answer": "74.8 ± 7.9",
+    "evidence_hint": "Table 3, ACE row, PLE column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Soxtec recovery percentage and RSD for FLU in Table 3?",
+    "answer": "71.9 ± 22.7",
+    "evidence_hint": "Table 3, FLU row, Soxtec column."
+  },
+  {
+    "level": "L2",
+    "question": "Which two WWTPs are equipped with aerobic digesters?",
+    "answer": "Riqqa and Om Al-Haymann",
+    "evidence_hint": "Section 3, first paragraph: 'Riqqa and Om Al-Haymann are equipped with aerobic digesters'"
+  },
+  {
+    "level": "L2",
+    "question": "How does the disposal of sludge at Ardiya WWTP differ from Jahra?",
+    "answer": "Ardiya disposes of liquid sludge without digestion, while Jahra dries thickened undigested sludge on sludge drying beds.",
+    "evidence_hint": "Section 3, first paragraph: 'Ardiya WWTP is disposed of, as liquid sludge without digestion... and in Jahra thickened undigested sludge is only dried on sludge drying beds.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three different extraction techniques compared in Table 3?",
+    "answer": "Soxtec, Soxhlet, and PLE",
+    "evidence_hint": "Table 3 column headers under '% Recovery ± RSD'."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the Soxtec recovery and RSD for PHE?",
+    "answer": "84.7 ± 16.3",
+    "evidence_hint": "Table 3, PHE row, Soxtec column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the Soxhlet recovery and RSD for ANT?",
+    "answer": "91.8 ± 1.1",
+    "evidence_hint": "Table 3, ANT row, Soxhlet column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the PLE recovery and RSD for FLT?",
+    "answer": "86.4 ± 9.2",
+    "evidence_hint": "Table 3, FLT row, PLE column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxtec recovery for PYR and the Soxhlet recovery for BaA?",
+    "answer": "The Soxtec recovery for PYR is 64.7 ± 17.6, and the Soxhlet recovery for BaA is 76.8 ± 5.5.",
+    "evidence_hint": "Table 3, PYR row (Soxtec) and BaA row (Soxhlet)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxhlet recovery for CHR and the PLE recovery for BbF?",
+    "answer": "The Soxhlet recovery for CHR is 71.7 ± 5.6, and the PLE recovery for BbF is 93.4 ± 7.1.",
+    "evidence_hint": "Table 3, CHR row (Soxhlet) and BbF row (PLE)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxtec recovery for BkF and the Soxhlet recovery for BaP?",
+    "answer": "The Soxtec recovery for BkF is 86.4 ± 2.8, and the Soxhlet recovery for BaP is 90.8 ± 1.5.",
+    "evidence_hint": "Table 3, BkF row (Soxtec) and BaP row (Soxhlet)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PLE recovery for BPY and the Soxtec recovery for DBA?",
+    "answer": "The PLE recovery for BPY is 91.0 ± 4.5, and the Soxtec recovery for DBA is 84.6 ± 1.7.",
+    "evidence_hint": "Table 3, BPY row (PLE) and DBA row (Soxtec)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxhlet recovery for IND and the PLE recovery for NAP?",
+    "answer": "The Soxhlet recovery for IND is 90.3 ± 2.2, and the PLE recovery for NAP is 60.0 ± 8.2.",
+    "evidence_hint": "Table 3, IND row (Soxhlet) and NAP row (PLE)."
+  },
+  {
+    "level": "L2",
+    "question": "According to Section 3.1, what is the range of extraction recoveries and RSDs for Soxhlet extraction?",
+    "answer": "Extraction recoveries ranged from 65.0 to 91.8%, and RSDs varied from 0.59 to 7.0%.",
+    "evidence_hint": "Section 3.1: 'they ranged from 65.0 to 91.8%. The relative standard deviations (RSDs, %) varied from 0.59 to 7.0%'"
+  },
+  {
+    "level": "L2",
+    "question": "According to Section 3.2, what is the range of extraction recoveries and RSDs for Soxtec extraction?",
+    "answer": "Recoveries varied from 61.5 to 90.5%, and RSDs varied from 1.7 to 22.7%.",
+    "evidence_hint": "Section 3.2: 'Recoveries varied from 61.5 to 90.5% with a relative standard deviations varied from 1.7 to 22.7%.'"
+  },
+  {
+    "level": "L2",
+    "question": "According to Section 3.3, what is the range of extraction recoveries and RSDs for Pressurized liquid extraction (PLE)?",
+    "answer": "Recoveries varied from 60.0 to 93.4%, and RSDs varied from 2.9 to 17.5%.",
+    "evidence_hint": "Section 3.3: 'PLE recoveries of sludge samples varied from 60.0 to 93.4% with a RSDs varying from 2.9 to 17.5%.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which extraction method appears to be more simple and efficient when compared to Soxhlet extraction?",
+    "answer": "The Soxtec method.",
+    "evidence_hint": "Section 3.2: 'The Soxtec method appears to be more simple and efficient when compared to Soxhlet extraction.'"
+  },
+  {
+    "level": "L2",
+    "question": "What solvents were used to clean the copper bars after activation?",
+    "answer": "Acetone and n-hexane.",
+    "evidence_hint": "Section 2.9, second paragraph: 'cleaned with acetone, n-hexane'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the extract eluted with before the first 18 ml was discarded?",
+    "answer": "120 ml of DCM:n-hexane (1:1).",
+    "evidence_hint": "Section 2.9, first paragraph: 'The extract was eluted with 120 ml of DCM:n-hexane (1:1), the first 18 ml of eluent was discarded'"
+  },
+  {
+    "level": "L2",
+    "question": "What analytical method was used to analyze the spiked sewage sludge samples in Table 3?",
+    "answer": "GC–EI–MS–MS.",
+    "evidence_hint": "Table 3 title: 'analysed by GC–EI–MS–MS'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxtec recovery for ACY and the PLE recovery for ACY?",
+    "answer": "The Soxtec recovery is 61.5 ± 5.6, and the PLE recovery is 66.4 ± 5.2.",
+    "evidence_hint": "Table 3, ACY row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxhlet recovery for ACE and the Soxtec recovery for ACE?",
+    "answer": "The Soxhlet recovery is 73.9 ± 2.2, and the Soxtec recovery is 65.3 ± 14.4.",
+    "evidence_hint": "Table 3, ACE row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PLE recovery for FLU and the Soxhlet recovery for FLU?",
+    "answer": "The PLE recovery is 75.3 ± 17.5, and the Soxhlet recovery is 82.5 ± 0.59.",
+    "evidence_hint": "Table 3, FLU row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxtec recovery for PHE and the Soxhlet recovery for PHE?",
+    "answer": "The Soxtec recovery is 84.7 ± 16.3, and the Soxhlet recovery is 83.9 ± 1.8.",
+    "evidence_hint": "Table 3, PHE row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PLE recovery for ANT and the Soxtec recovery for ANT?",
+    "answer": "The PLE recovery is 87.9 ± 7.6, and the Soxtec recovery is 88.2 ± 11.1.",
+    "evidence_hint": "Table 3, ANT row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxhlet recovery for FLT and the PLE recovery for FLT?",
+    "answer": "The Soxhlet recovery is 86.3 ± 2.7, and the PLE recovery is 86.4 ± 9.2.",
+    "evidence_hint": "Table 3, FLT row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxtec recovery for PYR and the PLE recovery for PYR?",
+    "answer": "The Soxtec recovery is 64.7 ± 17.6, and the PLE recovery is 86.0 ± 12.3.",
+    "evidence_hint": "Table 3, PYR row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxhlet recovery for BaA and the Soxtec recovery for BaA?",
+    "answer": "The Soxhlet recovery is 76.8 ± 5.5, and the Soxtec recovery is 90.5 ± 5.1.",
+    "evidence_hint": "Table 3, BaA row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PLE recovery for CHR and the Soxhlet recovery for CHR?",
+    "answer": "The PLE recovery is 91.9 ± 8.4, and the Soxhlet recovery is 71.7 ± 5.6.",
+    "evidence_hint": "Table 3, CHR row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxtec recovery for BbF and the PLE recovery for BbF?",
+    "answer": "The Soxtec recovery is 88.0 ± 2.7, and the PLE recovery is 93.4 ± 7.1.",
+    "evidence_hint": "Table 3, BbF row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Soxhlet recovery for BkF and the Soxtec recovery for BkF?",
+    "answer": "The Soxhlet recovery is 89.7 ± 1.5, and the Soxtec recovery is 86.4 ± 2.8.",
+    "evidence_hint": "Table 3, BkF row."
+  },
+  {
+    "level": "L3",
+    "question": "Which WWTP receives the highest quantity of domestic sewage, and what is the amount?",
+    "answer": "Jahra receives the highest quantity, with 70,000 m2/day.",
+    "evidence_hint": "Section 3 compares Reqqa (27,000), Jahra (70,000), and Om Al-Haymann (27,000)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined domestic sewage quantity received by Reqqa, Jahra, and Om Al-Haymann?",
+    "answer": "124,000 m2/day.",
+    "evidence_hint": "Calculated from Section 3: 27,000 (Reqqa) + 70,000 (Jahra) + 27,000 (Om Al-Haymann) = 124,000."
+  },
+  {
+    "level": "L3",
+    "question": "How much more domestic sewage does Jahra receive compared to Reqqa?",
+    "answer": "43,000 m2/day.",
+    "evidence_hint": "Calculated from Section 3: 70,000 (Jahra) - 27,000 (Reqqa) = 43,000."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which PAH compound has the highest % Recovery using the Soxtec method?",
+    "answer": "BaA, with a recovery of 90.5%.",
+    "evidence_hint": "Comparing all values in the Soxtec column of Table 3; 90.5 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which PAH compound has the lowest % Recovery using the Soxtec method?",
+    "answer": "ACY, with a recovery of 61.5%.",
+    "evidence_hint": "Comparing all values in the Soxtec column of Table 3; 61.5 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which PAH compound has the highest % Recovery using the Soxhlet method?",
+    "answer": "ANT, with a recovery of 91.8%.",
+    "evidence_hint": "Comparing all values in the Soxhlet column of Table 3; 91.8 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which PAH compound has the lowest % Recovery using the Soxhlet method?",
+    "answer": "NAP, with a recovery of 65.6%.",
+    "evidence_hint": "Comparing all values in the Soxhlet column of Table 3; 65.6 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which PAH compound has the highest % Recovery using the PLE method?",
+    "answer": "BbF, with a recovery of 93.4%.",
+    "evidence_hint": "Comparing all values in the PLE column of Table 3; 93.4 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which PAH compound has the lowest % Recovery using the PLE method?",
+    "answer": "NAP, with a recovery of 60.0%.",
+    "evidence_hint": "Comparing all values in the PLE column of Table 3; 60.0 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound NAP, which extraction technique yields the highest recovery?",
+    "answer": "Soxtec, with 68.3%.",
+    "evidence_hint": "Comparing NAP recoveries: Soxtec (68.3), Soxhlet (65.6), PLE (60.0)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound ACY, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 79.6%.",
+    "evidence_hint": "Comparing ACY recoveries: Soxtec (61.5), Soxhlet (79.6), PLE (66.4)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound ACE, which extraction technique yields the highest recovery?",
+    "answer": "PLE, with 74.8%.",
+    "evidence_hint": "Comparing ACE recoveries: Soxtec (65.3), Soxhlet (73.9), PLE (74.8)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound FLU, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 82.5%.",
+    "evidence_hint": "Comparing FLU recoveries: Soxtec (71.9), Soxhlet (82.5), PLE (75.3)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound PHE, which extraction technique yields the highest recovery?",
+    "answer": "PLE, with 88.2%.",
+    "evidence_hint": "Comparing PHE recoveries: Soxtec (84.7), Soxhlet (83.9), PLE (88.2)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound ANT, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 91.8%.",
+    "evidence_hint": "Comparing ANT recoveries: Soxtec (88.2), Soxhlet (91.8), PLE (87.9)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound FLT, which extraction technique yields the highest recovery?",
+    "answer": "PLE, with 86.4%.",
+    "evidence_hint": "Comparing FLT recoveries: Soxtec (63.2), Soxhlet (86.3), PLE (86.4)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound PYR, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 90.2%.",
+    "evidence_hint": "Comparing PYR recoveries: Soxtec (64.7), Soxhlet (90.2), PLE (86.0)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound BaA, which extraction technique yields the highest recovery?",
+    "answer": "Soxtec, with 90.5%.",
+    "evidence_hint": "Comparing BaA recoveries: Soxtec (90.5), Soxhlet (76.8), PLE (88.6)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound CHR, which extraction technique yields the highest recovery?",
+    "answer": "PLE, with 91.9%.",
+    "evidence_hint": "Comparing CHR recoveries: Soxtec (87.7), Soxhlet (71.7), PLE (91.9)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound BbF, which extraction technique yields the highest recovery?",
+    "answer": "PLE, with 93.4%.",
+    "evidence_hint": "Comparing BbF recoveries: Soxtec (88.0), Soxhlet (90.4), PLE (93.4)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound BkF, which extraction technique yields the highest recovery?",
+    "answer": "PLE, with 91.4%.",
+    "evidence_hint": "Comparing BkF recoveries: Soxtec (86.4), Soxhlet (89.7), PLE (91.4)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound BaP, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 90.8%.",
+    "evidence_hint": "Comparing BaP recoveries: Soxtec (86.3), Soxhlet (90.8), PLE (84.8)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound BPY, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 91.2%.",
+    "evidence_hint": "Comparing BPY recoveries: Soxtec (87.3), Soxhlet (91.2), PLE (91.0)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound DBA, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 89.7%.",
+    "evidence_hint": "Comparing DBA recoveries: Soxtec (84.6), Soxhlet (89.7), PLE (82.4)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound IND, which extraction technique yields the highest recovery?",
+    "answer": "Soxhlet, with 90.3%.",
+    "evidence_hint": "Comparing IND recoveries: Soxtec (84.6), Soxhlet (90.3), PLE (85)."
+  },
+  {
+    "level": "L3",
+    "question": "Which extraction method has the highest maximum RSD value reported in text sections 3.1, 3.2, and 3.3?",
+    "answer": "Soxtec, with a maximum RSD of 22.7%.",
+    "evidence_hint": "Comparing max RSDs: Soxhlet (7.0%), Soxtec (22.7%), PLE (17.5%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which extraction method has the lowest minimum RSD value reported in text sections 3.1, 3.2, and 3.3?",
+    "answer": "Soxhlet, with a minimum RSD of 0.59%.",
+    "evidence_hint": "Comparing min RSDs: Soxhlet (0.59%), Soxtec (1.7%), PLE (2.9%)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the difference in % Recovery between Soxhlet and Soxtec for the compound PYR?",
+    "answer": "25.5%.",
+    "evidence_hint": "Calculated from Table 3: Soxhlet (90.2) - Soxtec (64.7) = 25.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the difference in % Recovery between PLE and Soxhlet for the compound CHR?",
+    "answer": "20.2%.",
+    "evidence_hint": "Calculated from Table 3: PLE (91.9) - Soxhlet (71.7) = 20.2."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the difference in % Recovery between Soxtec and PLE for the compound BaA?",
+    "answer": "1.9%.",
+    "evidence_hint": "Calculated from Table 3: Soxtec (90.5) - PLE (88.6) = 1.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which PAH compound shows the highest RSD across all three methods in Table 3?",
+    "answer": "FLU under the Soxtec method, with an RSD of 22.7.",
+    "evidence_hint": "Scanning all RSD values in Table 3; 22.7 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which PAH compound shows the lowest RSD across all three methods in Table 3?",
+    "answer": "FLU under the Soxhlet method, with an RSD of 0.59.",
+    "evidence_hint": "Scanning all RSD values in Table 3; 0.59 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many PAH compounds in Table 3 have a Soxhlet recovery greater than 90%?",
+    "answer": "Six compounds (ANT, PYR, BbF, BaP, BPY, IND).",
+    "evidence_hint": "Counting values > 90 in the Soxhlet column: ANT (91.8), PYR (90.2), BbF (90.4), BaP (90.8), BPY (91.2), IND (90.3)."
+  },
+  {
+    "level": "L3",
+    "question": "How many PAH compounds in Table 3 have a Soxtec recovery less than 70%?",
+    "answer": "Four compounds (NAP, ACY, ACE, PYR).",
+    "evidence_hint": "Counting values < 70 in the Soxtec column: NAP (68.3), ACY (61.5), ACE (65.3), PYR (64.7)."
+  },
+  {
+    "level": "L3",
+    "question": "How many PAH compounds in Table 3 have a PLE recovery greater than 90%?",
+    "answer": "Four compounds (CHR, BbF, BkF, BPY).",
+    "evidence_hint": "Counting values > 90 in the PLE column: CHR (91.9), BbF (93.4), BkF (91.4), BPY (91.0)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound FLT, rank the extraction techniques from highest to lowest recovery.",
+    "answer": "PLE (86.4), Soxhlet (86.3), Soxtec (63.2).",
+    "evidence_hint": "Comparing FLT row values: PLE (86.4) > Soxhlet (86.3) > Soxtec (63.2)."
+  },
+  {
+    "level": "L3",
+    "question": "For the compound BaA, rank the extraction techniques from highest to lowest recovery.",
+    "answer": "Soxtec (90.5), PLE (88.6), Soxhlet (76.8).",
+    "evidence_hint": "Comparing BaA row values: Soxtec (90.5) > PLE (88.6) > Soxhlet (76.8)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Soxhlet recoveries for NAP, ACY, and ACE?",
+    "answer": "73.03%.",
+    "evidence_hint": "Calculated from Table 3: (65.6 + 79.6 + 73.9) / 3 = 219.1 / 3 = 73.033..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Soxtec recoveries for BaP, BPY, and DBA?",
+    "answer": "86.07%.",
+    "evidence_hint": "Calculated from Table 3: (86.3 + 87.3 + 84.6) / 3 = 258.2 / 3 = 86.066..."
+  },
+  {
+    "level": "L3",
+    "question": "Which extraction technique has a tighter range of recoveries (smallest difference between max and min) according to text sections 3.1, 3.2, and 3.3?",
+    "answer": "Soxhlet, with a range of 26.8% (91.8% - 65.0%).",
+    "evidence_hint": "Soxhlet range: 91.8 - 65.0 = 26.8. Soxtec range: 90.5 - 61.5 = 29.0. PLE range: 93.4 - 60.0 = 33.4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, is the RSD for Soxhlet generally higher or lower than the RSD for Soxtec for the first four compounds (NAP, ACY, ACE, FLU)?",
+    "answer": "Lower. The Soxhlet RSDs range from 0.59 to 2.2, while Soxtec RSDs range from 5.6 to 22.7.",
+    "evidence_hint": "Comparing RSDs for NAP, ACY, ACE, FLU: Soxhlet (1.4, 0.77, 2.2, 0.59) vs Soxtec (19.7, 5.6, 14.4, 22.7)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the domestic sewage quantity of Jahra to Om Al-Haymann?",
+    "answer": "Approximately 2.59 to 1.",
+    "evidence_hint": "Calculated from Section 3: 70,000 (Jahra) / 27,000 (Om Al-Haymann) = 2.592..."
+  },
+  {
+    "level": "L3",
+    "question": "Which two compounds have the exact same Soxtec recovery of 84.6% in Table 3?",
+    "answer": "DBA and IND.",
+    "evidence_hint": "Scanning the Soxtec column: DBA is 84.6 ± 1.7 and IND is 84.6 ± 4.7."
+  },
+  {
+    "level": "L3",
+    "question": "Which extraction method and compound combination yields a recovery percentage with no decimal point in Table 3?",
+    "answer": "PLE for IND, which is listed as 85 ± 7.9.",
+    "evidence_hint": "Scanning Table 3 for whole numbers; IND under PLE is '85' instead of '85.0'."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the sum of the PLE recoveries for the first two compounds (NAP and ACY)?",
+    "answer": "126.4%.",
+    "evidence_hint": "Calculated from Table 3: NAP (60.0) + ACY (66.4) = 126.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which method shows the largest discrepancy between its highest and lowest recovery values in Table 3?",
+    "answer": "PLE, with a discrepancy of 33.4% (93.4% - 60.0%).",
+    "evidence_hint": "PLE max (93.4) - min (60.0) = 33.4. Soxtec max (90.5) - min (61.5) = 29.0. Soxhlet max (91.8) - min (65.6) = 26.2."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Soxtec and Soxhlet recoveries for ANT. Which is higher and by how much?",
+    "answer": "Soxhlet is higher by 3.6%.",
+    "evidence_hint": "Calculated from Table 3: Soxhlet (91.8) - Soxtec (88.2) = 3.6."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the PLE and Soxtec recoveries for BbF. Which is higher and by how much?",
+    "answer": "PLE is higher by 5.4%.",
+    "evidence_hint": "Calculated from Table 3: PLE (93.4) - Soxtec (88.0) = 5.4."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what multi-step process explains the high RSD value for PAHs in Soxhlet extraction?",
+    "answer": "Spiking, extraction, and evaporation.",
+    "evidence_hint": "Section 3.1: 'the high value in RSD, could be explained due to the multi-step process such as spiking, extraction and evaporation.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined recovery percentage of NAP across all three extraction methods in Table 3?",
+    "answer": "193.9%.",
+    "evidence_hint": "Calculated from Table 3: Soxtec (68.3) + Soxhlet (65.6) + PLE (60.0) = 193.9."
+  }
+]

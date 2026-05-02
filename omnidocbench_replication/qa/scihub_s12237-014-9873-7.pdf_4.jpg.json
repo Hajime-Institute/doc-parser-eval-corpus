@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the journal at the top of the page?",
+    "answer": "Estuaries and Coasts",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What species is listed in the 'Species' column for all experiments?",
+    "answer": "C. concholepas Veliger larvae",
+    "evidence_hint": "Table 1, 'Species' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit for Total Alkalinity (TA) as specified in the table header?",
+    "answer": "μmol kg^-1",
+    "evidence_hint": "Table 1 header, 'TA (μmol kg^-1)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three Nominal CO2 levels tested in each experiment?",
+    "answer": "400, 700, and 1,000",
+    "evidence_hint": "Table 1, 'Nominal CO2 levels' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Temperature (°C) for Exp I at 400 Nominal CO2?",
+    "answer": "10.9±0.3",
+    "evidence_hint": "Table 1, Exp I row, 400 Nominal CO2 level, 'Temperature (°C)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Salinity for Exp II at 700 Nominal CO2?",
+    "answer": "31.7±1.9",
+    "evidence_hint": "Table 1, Exp II row, 700 Nominal CO2 level, 'Salinity' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the pH_T for Exp III at 1,000 Nominal CO2?",
+    "answer": "7.631±0.020",
+    "evidence_hint": "Table 1, Exp III row, 1,000 Nominal CO2 level, 'pH_T' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the TA (μmol kg^-1) for Exp IV at 400 Nominal CO2?",
+    "answer": "2265.0±25.1",
+    "evidence_hint": "Table 1, Exp IV row, 400 Nominal CO2 level, 'TA' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the pCO2 (μatm) for Exp V at 700 Nominal CO2?",
+    "answer": "718.2±74.1",
+    "evidence_hint": "Table 1, Exp V row, 700 Nominal CO2 level, 'pCO2' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the [CO3^2-] in situ (μmol kg^-1) for Exp VI at 1,000 Nominal CO2?",
+    "answer": "77.0±7.1",
+    "evidence_hint": "Table 1, Exp VI row, 1,000 Nominal CO2 level, '[CO3^2-] in situ' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Ω_calc for Exp I at 700 Nominal CO2?",
+    "answer": "1.7±0.1",
+    "evidence_hint": "Table 1, Exp I row, 700 Nominal CO2 level, 'Ω_calc' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Ω_arag for Exp II at 400 Nominal CO2?",
+    "answer": "1.7±0.2",
+    "evidence_hint": "Table 1, Exp II row, 400 Nominal CO2 level, 'Ω_arag' column."
+  },
+  {
+    "level": "L1",
+    "question": "According to the table caption, what period does the rearing period cover?",
+    "answer": "June 2011 to April 2012",
+    "evidence_hint": "Table 1 caption text."
+  },
+  {
+    "level": "L1",
+    "question": "How are the different experimental CO2 levels achieved and maintained according to the footer?",
+    "answer": "By active injection of mixed CO2 and air.",
+    "evidence_hint": "Footer text below Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What does the 700 ppm CO2 level represent according to the footer?",
+    "answer": "year 2100*",
+    "evidence_hint": "Footer text below Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "How many decimals are pH_T values presented with?",
+    "answer": "Three decimals.",
+    "evidence_hint": "Footer text below Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What guide is referenced for the presentation of pH_T values?",
+    "answer": "Guide to best practices for ocean acidification research and data reporting",
+    "evidence_hint": "Footer text below Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What publisher name is at the bottom right of the page?",
+    "answer": "Springer",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does the symbol Ω_arag stand for in the table caption?",
+    "answer": "Saturation states of the water with respect to aragonite minerals",
+    "evidence_hint": "Table 1 caption text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date listed for Exp III?",
+    "answer": "18 Oct",
+    "evidence_hint": "Table 1, Exp III row, 'Date' column."
+  },
+  {
+    "level": "L2",
+    "question": "Which location corresponds to the experiment conducted on 25 Jan?",
+    "answer": "Las Cruces",
+    "evidence_hint": "Cross-reference 'Date' (25 Jan) with 'Location' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the pCO2 (μatm) for the experiment in Antofagasta on 02 Aug at a Nominal CO2 level of 1,000?",
+    "answer": "1102.0±64.1",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (02 Aug), Nominal CO2 (1,000) to find pCO2."
+  },
+  {
+    "level": "L2",
+    "question": "For the Calfuco experiment on 13 Apr, what is the Ω_arag at 400 Nominal CO2?",
+    "answer": "2.5±0.1",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (13 Apr), Nominal CO2 (400) to find Ω_arag."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Temperature (°C) for the Las Cruces experiment on 18 Oct at 700 Nominal CO2?",
+    "answer": "13.4±0.7",
+    "evidence_hint": "Cross-reference Location (Las Cruces), Date (18 Oct), Nominal CO2 (700) to find Temperature."
+  },
+  {
+    "level": "L2",
+    "question": "In Exp VI, what is the pH_T when the Nominal CO2 level is 700?",
+    "answer": "7.821±0.021",
+    "evidence_hint": "Cross-reference Exp VI, Nominal CO2 (700) to find pH_T."
+  },
+  {
+    "level": "L2",
+    "question": "What is the TA (μmol kg^-1) for the Antofagasta experiment on 20 June at 700 Nominal CO2?",
+    "answer": "2170.6±18.1",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (20 June), Nominal CO2 (700) to find TA."
+  },
+  {
+    "level": "L2",
+    "question": "Find the [CO3^2-] in situ (μmol kg^-1) for the experiment in Las Cruces on 25 Jan at 1,000 Nominal CO2.",
+    "answer": "78.6±7.1",
+    "evidence_hint": "Cross-reference Location (Las Cruces), Date (25 Jan), Nominal CO2 (1,000) to find [CO3^2-]."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Ω_calc for the Calfuco experiment on 15 Apr at 400 Nominal CO2?",
+    "answer": "3.8±0.2",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (15 Apr), Nominal CO2 (400) to find Ω_calc."
+  },
+  {
+    "level": "L2",
+    "question": "Which experiment (Roman numeral) was conducted in Antofagasta on 02 Aug?",
+    "answer": "II",
+    "evidence_hint": "Cross-reference Location (Antofagasta) and Date (02 Aug) to find Exp numeral."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Salinity for the experiment conducted on 13 Apr at 1,000 Nominal CO2?",
+    "answer": "33.3±1.0",
+    "evidence_hint": "Cross-reference Date (13 Apr) and Nominal CO2 (1,000) to find Salinity."
+  },
+  {
+    "level": "L2",
+    "question": "For Exp I, what is the pCO2 (μatm) at the Nominal CO2 level representing the present day (400 ppm)?",
+    "answer": "410.1±22.0",
+    "evidence_hint": "Cross-reference Exp I, Nominal CO2 (400, identified as present day in footer) to find pCO2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Temperature (°C) for the experiment representing year 2100* (700 ppm) in Exp III?",
+    "answer": "13.4±0.7",
+    "evidence_hint": "Cross-reference Exp III, Nominal CO2 (700, identified as year 2100* in footer) to find Temperature."
+  },
+  {
+    "level": "L2",
+    "question": "In the experiment conducted on 15 Apr, what is the Ω_arag at the Nominal CO2 level representing year 2200* (1,000 ppm)?",
+    "answer": "1.2±0.1",
+    "evidence_hint": "Cross-reference Date (15 Apr), Nominal CO2 (1,000, identified as year 2200* in footer) to find Ω_arag."
+  },
+  {
+    "level": "L2",
+    "question": "What is the pH_T for the Antofagasta experiment on 20 June at 1,000 Nominal CO2?",
+    "answer": "7.630±0.061",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (20 June), Nominal CO2 (1,000) to find pH_T."
+  },
+  {
+    "level": "L2",
+    "question": "What is the TA (μmol kg^-1) for the Las Cruces experiment on 25 Jan at 700 Nominal CO2?",
+    "answer": "2269.4±20.3",
+    "evidence_hint": "Cross-reference Location (Las Cruces), Date (25 Jan), Nominal CO2 (700) to find TA."
+  },
+  {
+    "level": "L2",
+    "question": "Find the [CO3^2-] in situ (μmol kg^-1) for the Calfuco experiment on 13 Apr at 700 Nominal CO2.",
+    "answer": "99.3±8.2",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (13 Apr), Nominal CO2 (700) to find [CO3^2-]."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Ω_calc for the Antofagasta experiment on 02 Aug at 400 Nominal CO2?",
+    "answer": "2.8±0.3",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (02 Aug), Nominal CO2 (400) to find Ω_calc."
+  },
+  {
+    "level": "L2",
+    "question": "What is the pCO2 (μatm) for the Las Cruces experiment on 18 Oct at 400 Nominal CO2?",
+    "answer": "381.2±14.1",
+    "evidence_hint": "Cross-reference Location (Las Cruces), Date (18 Oct), Nominal CO2 (400) to find pCO2."
+  },
+  {
+    "level": "L2",
+    "question": "For the experiment in Calfuco on 15 Apr, what is the Salinity at 700 Nominal CO2?",
+    "answer": "33.5±0.9",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (15 Apr), Nominal CO2 (700) to find Salinity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Temperature (°C) for the Antofagasta experiment on 20 June at 1,000 Nominal CO2?",
+    "answer": "11.1±0.4",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (20 June), Nominal CO2 (1,000) to find Temperature."
+  },
+  {
+    "level": "L2",
+    "question": "In Exp V, what is the pH_T when the Nominal CO2 level is 400?",
+    "answer": "8.061±0.021",
+    "evidence_hint": "Cross-reference Exp V, Nominal CO2 (400) to find pH_T."
+  },
+  {
+    "level": "L2",
+    "question": "What is the TA (μmol kg^-1) for the Antofagasta experiment on 02 Aug at 1,000 Nominal CO2?",
+    "answer": "2148.3±106.4",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (02 Aug), Nominal CO2 (1,000) to find TA."
+  },
+  {
+    "level": "L2",
+    "question": "Find the [CO3^2-] in situ (μmol kg^-1) for the Las Cruces experiment on 18 Oct at 700 Nominal CO2.",
+    "answer": "74.6±5.3",
+    "evidence_hint": "Cross-reference Location (Las Cruces), Date (18 Oct), Nominal CO2 (700) to find [CO3^2-]."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Ω_calc for the Calfuco experiment on 13 Apr at 1,000 Nominal CO2?",
+    "answer": "1.9±0.2",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (13 Apr), Nominal CO2 (1,000) to find Ω_calc."
+  },
+  {
+    "level": "L2",
+    "question": "What is the pCO2 (μatm) for the Antofagasta experiment on 20 June at 700 Nominal CO2?",
+    "answer": "785.1±61.1",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (20 June), Nominal CO2 (700) to find pCO2."
+  },
+  {
+    "level": "L2",
+    "question": "For the experiment in Las Cruces on 25 Jan, what is the Salinity at 400 Nominal CO2?",
+    "answer": "34.6±0.8",
+    "evidence_hint": "Cross-reference Location (Las Cruces), Date (25 Jan), Nominal CO2 (400) to find Salinity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Temperature (°C) for the Calfuco experiment on 15 Apr at 1,000 Nominal CO2?",
+    "answer": "15.8±1.7",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (15 Apr), Nominal CO2 (1,000) to find Temperature."
+  },
+  {
+    "level": "L2",
+    "question": "In Exp II, what is the pH_T when the Nominal CO2 level is 700?",
+    "answer": "7.779±0.031",
+    "evidence_hint": "Cross-reference Exp II, Nominal CO2 (700) to find pH_T."
+  },
+  {
+    "level": "L2",
+    "question": "What is the TA (μmol kg^-1) for the Calfuco experiment on 13 Apr at 400 Nominal CO2?",
+    "answer": "2264.7±46.1",
+    "evidence_hint": "Cross-reference Location (Calfuco), Date (13 Apr), Nominal CO2 (400) to find TA."
+  },
+  {
+    "level": "L2",
+    "question": "Find the [CO3^2-] in situ (μmol kg^-1) for the Antofagasta experiment on 02 Aug at 1,000 Nominal CO2.",
+    "answer": "51.0±5.1",
+    "evidence_hint": "Cross-reference Location (Antofagasta), Date (02 Aug), Nominal CO2 (1,000) to find [CO3^2-]."
+  },
+  {
+    "level": "L3",
+    "question": "How many total experiments (Roman numerals) are listed in Table 1?",
+    "answer": "Six experiments are listed, labeled I through VI.",
+    "evidence_hint": "Count the distinct Roman numerals in the 'Exp' column."
+  },
+  {
+    "level": "L3",
+    "question": "Which location had the highest recorded Temperature (°C) across all experiments and CO2 levels?",
+    "answer": "Las Cruces, with a temperature of 16.5±1.0 in Exp IV.",
+    "evidence_hint": "Compare all values in the 'Temperature (°C)' column to find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Nominal CO2 levels between the highest and lowest treatments in any given experiment?",
+    "answer": "The difference is 600.",
+    "evidence_hint": "Calculate 1,000 minus 400 from the 'Nominal CO2 levels' column."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp I, does the pH_T increase or decrease as the Nominal CO2 level goes from 400 to 1,000?",
+    "answer": "The pH_T decreases from 8.015±0.031 to 7.630±0.061.",
+    "evidence_hint": "Compare pH_T values for Exp I at 400 and 1,000 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "Across all experiments, what is the consistent trend for Ω_arag as Nominal CO2 increases from 400 to 1,000?",
+    "answer": "Ω_arag consistently decreases as Nominal CO2 increases in all experiments.",
+    "evidence_hint": "Observe the trend in the 'Ω_arag' column for each experiment block."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment (I-VI) has the lowest recorded pCO2 (μatm) at the 400 Nominal CO2 level?",
+    "answer": "Exp IV has the lowest at 376.8±20.0 μatm.",
+    "evidence_hint": "Compare pCO2 values across all experiments specifically at the 400 Nominal CO2 row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Temperature (°C) between the 400 and 1,000 Nominal CO2 levels in Exp V.",
+    "answer": "The difference is 0.1 °C.",
+    "evidence_hint": "Subtract 15.6 from 15.7 in the Exp V Temperature column."
+  },
+  {
+    "level": "L3",
+    "question": "Which location was used for experiments in both the months of January and October?",
+    "answer": "Las Cruces, used for Exp III on 18 Oct and Exp IV on 25 Jan.",
+    "evidence_hint": "Cross-reference the 'Location' and 'Date' columns to find the matching location."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the [CO3^2-] in situ (μmol kg^-1) for Exp I and Exp II at 400 Nominal CO2; which is higher?",
+    "answer": "Exp I is higher at 117.7±7.3 compared to Exp II at 113.4±11.0.",
+    "evidence_hint": "Compare the [CO3^2-] values for Exp I and Exp II at the 400 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp III, what is the absolute difference in Ω_calc when Nominal CO2 increases from 400 to 700?",
+    "answer": "The absolute difference is a decrease of 1.2.",
+    "evidence_hint": "Subtract 1.8 from 3.0 in the Exp III Ω_calc column."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment date has the highest Salinity recorded at the 400 Nominal CO2 level?",
+    "answer": "25 Jan, Exp IV, with a Salinity of 34.6±0.8.",
+    "evidence_hint": "Compare Salinity values across all experiments at the 400 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Temperature (°C) values for Exp V and Exp VI at 400 Nominal CO2 identical?",
+    "answer": "Yes, both are 15.6±1.7.",
+    "evidence_hint": "Compare the Temperature values for Exp V and Exp VI at 400 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "How many locations had more than one experiment conducted there?",
+    "answer": "All three locations (Antofagasta, Las Cruces, and Calfuco) had exactly two experiments each.",
+    "evidence_hint": "Count the occurrences of each location in the 'Location' column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between pCO2 (μatm) and Nominal CO2 levels across all experiments?",
+    "answer": "As Nominal CO2 levels increase, the measured pCO2 (μatm) also increases.",
+    "evidence_hint": "Observe the trend in the 'pCO2' column relative to the 'Nominal CO2 levels' column."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment (I-VI) shows the largest absolute drop in pH_T between the 400 and 1,000 Nominal CO2 levels?",
+    "answer": "Exp III shows the largest drop of 0.410.",
+    "evidence_hint": "Calculate the difference between pH_T at 400 and 1,000 for each experiment and find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp VI, is the TA (μmol kg^-1) higher at 400 or 1,000 Nominal CO2?",
+    "answer": "It is higher at 400 Nominal CO2, which is 2268.5±40.0 compared to 2264.3±41.1 at 1,000.",
+    "evidence_hint": "Compare the TA values for Exp VI at 400 and 1,000 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Nominal CO2 level across the three treatments in any experiment?",
+    "answer": "The average is 700.",
+    "evidence_hint": "Calculate (400 + 700 + 1000) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which location has the lowest Temperature (°C) recorded at 400 Nominal CO2?",
+    "answer": "Antofagasta, with 10.9±0.3 in Exp I.",
+    "evidence_hint": "Compare Temperature values across all locations at the 400 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Ω_arag values for Exp IV at 400 and 1,000 Nominal CO2. How much does it decrease?",
+    "answer": "It decreases by 1.4, from 2.6±0.1 to 1.2±0.1.",
+    "evidence_hint": "Subtract 1.2 from 2.6 in the Exp IV Ω_arag column."
+  },
+  {
+    "level": "L3",
+    "question": "Does Salinity vary by more than 1.0 within the three CO2 levels of Exp II?",
+    "answer": "No, it varies from 31.5±1.9 to 31.9±1.8, a maximum difference of 0.4.",
+    "evidence_hint": "Find the max and min Salinity in Exp II and calculate the difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment has a pCO2 (μatm) value closest to 1100 at the 1,000 Nominal CO2 level?",
+    "answer": "Exp II has a pCO2 of 1102.0±64.1, which is closest to 1100.",
+    "evidence_hint": "Compare pCO2 values at 1,000 Nominal CO2 across all experiments to find the one nearest to 1100."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp V, what happens to [CO3^2-] in situ (μmol kg^-1) as Nominal CO2 increases?",
+    "answer": "It decreases from 159.0±9.1 at 400 to 77.0±7.3 at 1,000.",
+    "evidence_hint": "Observe the trend in the '[CO3^2-]' column for Exp V."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Ω_calc value ever below 1.0 in any of the experiments?",
+    "answer": "No, the lowest Ω_calc value is 1.2±0.1 in Exp II at 1,000 Nominal CO2.",
+    "evidence_hint": "Scan the entire 'Ω_calc' column to find the minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment (I-VI) has the highest TA (μmol kg^-1) at 700 Nominal CO2?",
+    "answer": "Exp IV has the highest at 2269.4±20.3.",
+    "evidence_hint": "Compare TA values across all experiments at the 700 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the pH_T of Exp III and Exp IV at 400 Nominal CO2. Which is more basic (higher pH)?",
+    "answer": "Exp IV is more basic with a pH_T of 8.063±0.021 compared to Exp III's 8.041±0.021.",
+    "evidence_hint": "Compare the pH_T values for Exp III and Exp IV at 400 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of data rows presented in Table 1?",
+    "answer": "There are 18 data rows, 3 for each of the 6 experiments.",
+    "evidence_hint": "Count the total number of rows containing numerical data in the table."
+  },
+  {
+    "level": "L3",
+    "question": "In which month was the experiment with the highest recorded pCO2 (μatm) conducted?",
+    "answer": "August, specifically 02 Aug in Exp II, with a pCO2 of 1102.0±64.1.",
+    "evidence_hint": "Find the maximum value in the 'pCO2' column and cross-reference with the 'Date' column."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Temperature (°C) in Exp I compare to Exp II across all CO2 levels?",
+    "answer": "Exp I temperatures (10.9-11.1) are generally slightly lower than Exp II temperatures (11.1-11.2).",
+    "evidence_hint": "Compare the range of Temperature values between Exp I and Exp II."
+  },
+  {
+    "level": "L3",
+    "question": "Which location's experiments (Antofagasta, Las Cruces, Calfuco) consistently show the highest TA (μmol kg^-1) values?",
+    "answer": "Calfuco consistently shows the highest TA values, all above 2264.",
+    "evidence_hint": "Compare the general range of TA values across the three locations."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Ω_calc between the 400 and 700 Nominal CO2 levels in Exp VI.",
+    "answer": "The difference is 1.4, from 3.8±0.2 to 2.4±0.2.",
+    "evidence_hint": "Subtract 2.4 from 3.8 in the Exp VI Ω_calc column."
+  },
+  {
+    "level": "L3",
+    "question": "Is the [CO3^2-] in situ (μmol kg^-1) for Exp IV at 1,000 Nominal CO2 higher or lower than that of Exp V at 1,000 Nominal CO2?",
+    "answer": "It is higher; Exp IV is 78.6±7.1 while Exp V is 77.0±7.3.",
+    "evidence_hint": "Compare the [CO3^2-] values for Exp IV and Exp V at 1,000 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment shows the least variation in Temperature (°C) across its three CO2 levels?",
+    "answer": "Exp VI shows the least variation, with 15.6±1.7, 15.6±1.7, and 15.8±1.7, a range of only 0.2.",
+    "evidence_hint": "Calculate the range (max - min) of Temperature for each experiment."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp I, what is the ratio of Nominal CO2 levels between the highest and lowest treatments?",
+    "answer": "The ratio is 2.5.",
+    "evidence_hint": "Calculate 1,000 divided by 400."
+  },
+  {
+    "level": "L3",
+    "question": "Does any experiment have a Salinity exactly equal to 34.0?",
+    "answer": "Yes, Exp IV at 1,000 Nominal CO2 has a Salinity of 34.0±0.6.",
+    "evidence_hint": "Scan the 'Salinity' column for the exact value 34.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment has the highest Ω_arag at 400 Nominal CO2?",
+    "answer": "Exp IV has the highest at 2.6±0.1.",
+    "evidence_hint": "Compare Ω_arag values across all experiments at the 400 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the pCO2 (μatm) for Exp III and Exp IV at 1,000 Nominal CO2. Which is higher?",
+    "answer": "Exp III is higher at 1067.7±68.1 compared to Exp IV's 1006.0±99.1.",
+    "evidence_hint": "Compare the pCO2 values for Exp III and Exp IV at 1,000 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in pH_T between the 400 and 700 Nominal CO2 levels in Exp II?",
+    "answer": "The difference is 0.236, from 8.015±0.020 to 7.779±0.031.",
+    "evidence_hint": "Subtract 7.779 from 8.015 in the Exp II pH_T column."
+  },
+  {
+    "level": "L3",
+    "question": "Which location has the lowest [CO3^2-] in situ (μmol kg^-1) recorded at 1,000 Nominal CO2?",
+    "answer": "Antofagasta, with 51.0±5.1 in Exp II.",
+    "evidence_hint": "Compare [CO3^2-] values across all locations at the 1,000 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp V, is the TA (μmol kg^-1) at 700 Nominal CO2 higher or lower than at 400 Nominal CO2?",
+    "answer": "It is higher; 2268.5±40.2 at 700 compared to 2264.7±46.1 at 400.",
+    "evidence_hint": "Compare the TA values for Exp V at 400 and 700 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Nominal CO2 levels tested in a single experiment?",
+    "answer": "The sum is 2,100.",
+    "evidence_hint": "Calculate 400 + 700 + 1,000."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment date in Calfuco had a higher Temperature (°C) at 1,000 Nominal CO2?",
+    "answer": "15 Apr, Exp VI, with 15.8±1.7 compared to 13 Apr, Exp V, with 15.7±1.7.",
+    "evidence_hint": "Compare the Temperature values for the two Calfuco experiments at 1,000 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "Across all experiments, does TA (μmol kg^-1) show a consistent increasing or decreasing trend with increasing Nominal CO2?",
+    "answer": "No, TA fluctuates slightly and does not show a consistent increasing or decreasing trend with Nominal CO2.",
+    "evidence_hint": "Observe the trend in the 'TA' column for each experiment block."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment has the lowest Ω_calc at 700 Nominal CO2?",
+    "answer": "Exp II has the lowest at 1.7±0.2.",
+    "evidence_hint": "Compare Ω_calc values across all experiments at the 700 Nominal CO2 level."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Salinity of Exp I and Exp VI at 400 Nominal CO2. Which is higher?",
+    "answer": "Exp VI is higher at 33.5±0.9 compared to Exp I's 33.0±0.1.",
+    "evidence_hint": "Compare the Salinity values for Exp I and Exp VI at 400 Nominal CO2."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp III, what is the difference in [CO3^2-] in situ (μmol kg^-1) between the 400 and 1,000 Nominal CO2 levels?",
+    "answer": "The difference is 71.2, from 123.7±8.3 to 52.5±3.8.",
+    "evidence_hint": "Subtract 52.5 from 123.7 in the Exp III [CO3^2-] column."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment has a pCO2 (μatm) value closest to 400 at the 400 Nominal CO2 level?",
+    "answer": "Exp I has a pCO2 of 410.1±22.0, which is closest to 400.",
+    "evidence_hint": "Compare pCO2 values at 400 Nominal CO2 across all experiments to find the one nearest to 400."
+  },
+  {
+    "level": "L3",
+    "question": "Is the pH_T for Exp IV at 700 Nominal CO2 higher or lower than 7.8?",
+    "answer": "It is higher, at 7.822±0.030.",
+    "evidence_hint": "Check the pH_T value for Exp IV at 700 Nominal CO2 and compare it to 7.8."
+  },
+  {
+    "level": "L3",
+    "question": "Which location's experiments show the largest difference in Temperature (°C) between its two experiment dates at 400 Nominal CO2?",
+    "answer": "Las Cruces shows the largest difference, from 13.5±0.8 in Exp III to 16.5±1.0 in Exp IV, a difference of 3.0.",
+    "evidence_hint": "Calculate the difference in Temperature at 400 Nominal CO2 between the two experiments for each location."
+  },
+  {
+    "level": "L3",
+    "question": "In Exp II, what is the percentage of the 400 Nominal CO2 level compared to the 1,000 Nominal CO2 level?",
+    "answer": "It is 40%.",
+    "evidence_hint": "Calculate (400 / 1,000) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "Which experiment has the highest [CO3^2-] in situ (μmol kg^-1) at 700 Nominal CO2?",
+    "answer": "Exp IV has the highest at 103.5±6.0.",
+    "evidence_hint": "Compare [CO3^2-] values across all experiments at the 700 Nominal CO2 level."
+  }
+]

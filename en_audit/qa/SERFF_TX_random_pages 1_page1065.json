@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company sending the letter?",
+    "answer": "John Hancock Life Insurance Company (U.S.A.)",
+    "evidence_hint": "Found in the top left header of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Post Office Box number for the sender?",
+    "answer": "Post Office Box 111 C-7-30",
+    "evidence_hint": "Found in the sender's address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the zip code for Boston, Massachusetts listed in the header?",
+    "answer": "02117",
+    "evidence_hint": "Found in the sender's address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the toll-free phone number provided in the header?",
+    "answer": "1-888-877-6075",
+    "evidence_hint": "Found in the sender's contact information."
+  },
+  {
+    "level": "L1",
+    "question": "What email address is listed for cfolsom?",
+    "answer": "cfolsom@jhancock.com",
+    "evidence_hint": "Found in the sender's contact information."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the Senior Contract Consultant?",
+    "answer": "Carol A. Folsom",
+    "evidence_hint": "Found in the sender's signature block."
+  },
+  {
+    "level": "L1",
+    "question": "What is Carol A. Folsom's title?",
+    "answer": "Senior Contract Consultant",
+    "evidence_hint": "Found below Carol A. Folsom's name."
+  },
+  {
+    "level": "L1",
+    "question": "What department does Carol A. Folsom work in?",
+    "answer": "US Insurance Legacy – LTC",
+    "evidence_hint": "Found below Carol A. Folsom's title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the letter?",
+    "answer": "May 10, 2018",
+    "evidence_hint": "Found above the recipient's address block."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the letter addressed to?",
+    "answer": "KENT SULLIVAN",
+    "evidence_hint": "Found in the recipient's address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is KENT SULLIVAN's title?",
+    "answer": "Commissioner",
+    "evidence_hint": "Found below KENT SULLIVAN's name."
+  },
+  {
+    "level": "L1",
+    "question": "What department does KENT SULLIVAN work for?",
+    "answer": "Texas Department of Insurance",
+    "evidence_hint": "Found in the recipient's address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the street address for the Texas Department of Insurance?",
+    "answer": "333 Guadalupe Street",
+    "evidence_hint": "Found in the recipient's address block."
+  },
+  {
+    "level": "L1",
+    "question": "What city and state is the Texas Department of Insurance located in?",
+    "answer": "Austin, Texas",
+    "evidence_hint": "Found in the recipient's address block."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Company NAIC #?",
+    "answer": "65838",
+    "evidence_hint": "Found in the 'Re:' section of the letter."
+  },
+  {
+    "level": "L1",
+    "question": "What is the FEIN #?",
+    "answer": "01-0233346",
+    "evidence_hint": "Found in the 'Re:' section of the letter."
+  },
+  {
+    "level": "L1",
+    "question": "What Policy Series is listed in the table?",
+    "answer": "LTC-06 TX",
+    "evidence_hint": "Found in the first column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date listed in the table?",
+    "answer": "11/2/2006",
+    "evidence_hint": "Found in the second column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Increase Percentage requested in the table?",
+    "answer": "26.9%",
+    "evidence_hint": "Found in the fourth column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What year was the comprehensive claims study conducted?",
+    "answer": "2016",
+    "evidence_hint": "Found in the first paragraph of the letter body."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the Senior Contract Consultant sending the letter to Commissioner Sullivan?",
+    "answer": "Carol A. Folsom.",
+    "evidence_hint": "Cross-references the sender's title with the recipient's title."
+  },
+  {
+    "level": "L2",
+    "question": "What is the email address of the Senior Contract Consultant for US Insurance Legacy – LTC?",
+    "answer": "cfolsom@jhancock.com.",
+    "evidence_hint": "Cross-references the sender's email with their title and department."
+  },
+  {
+    "level": "L2",
+    "question": "What policy series is associated with the 26.9% increase percentage in the table?",
+    "answer": "LTC-06 TX.",
+    "evidence_hint": "Cross-references the 'Increase Percentage' column with the 'Policy Series' column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the years sold for the policy series approved on 11/2/2006?",
+    "answer": "2007 – 2014.",
+    "evidence_hint": "Cross-references the 'Approval Date' column with the 'Years Sold' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the NAIC number for the company submitting the Revised Actuarial Memo LTC-06 TX?",
+    "answer": "65838.",
+    "evidence_hint": "Cross-references the NAIC number with the memo title in the 'Re:' section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the FEIN number for John Hancock Life Insurance Company (U.S.A.)?",
+    "answer": "01-0233346.",
+    "evidence_hint": "Cross-references the company name with the FEIN number in the 'Re:' section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the person located at 333 Guadalupe Street?",
+    "answer": "Commissioner.",
+    "evidence_hint": "Cross-references the recipient's street address with their title."
+  },
+  {
+    "level": "L2",
+    "question": "What organization does Commissioner Kent Sullivan work for?",
+    "answer": "Texas Department of Insurance.",
+    "evidence_hint": "Cross-references the recipient's name and title with their organization."
+  },
+  {
+    "level": "L2",
+    "question": "What is the phone number for the company located at John Hancock Place?",
+    "answer": "1-888-877-6075.",
+    "evidence_hint": "Cross-references the sender's building name with their phone number."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approval date for the policy series that was sold from 2007 to 2014?",
+    "answer": "11/2/2006.",
+    "evidence_hint": "Cross-references the 'Years Sold' column with the 'Approval Date' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the increase percentage requested for policy series LTC-06 TX?",
+    "answer": "26.9%.",
+    "evidence_hint": "Cross-references the 'Policy Series' column with the 'Increase Percentage' column."
+  },
+  {
+    "level": "L2",
+    "question": "What study generated the information for the Individual Long-Term Care Insurance Rate Revision Submission?",
+    "answer": "The comprehensive 2016 claims study.",
+    "evidence_hint": "Cross-references the submission title in the 'Re:' section with the study mentioned in the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What specific option is available to policyholders who originally purchased lifetime 5% compound inflation?",
+    "answer": "They can retain their existing premium by decreasing their future inflation coverage to a lower percentage.",
+    "evidence_hint": "Cross-references the specific policyholder group with the option provided in the 'Policyholder Options' section."
+  },
+  {
+    "level": "L2",
+    "question": "How long is the policyholder notification period before proposed premium rates become effective?",
+    "answer": "90 days.",
+    "evidence_hint": "Cross-references the effective date conditions with the notification period length."
+  },
+  {
+    "level": "L2",
+    "question": "When will the proposed premium rates be effective after the 90-day notification period?",
+    "answer": "On the next policy anniversary date.",
+    "evidence_hint": "Cross-references the notification period with the effective date."
+  },
+  {
+    "level": "L2",
+    "question": "What regulation describes the enhanced contingent nonforfeiture benefit being voluntarily administered?",
+    "answer": "NAIC LTCi Model Regulation # 641 (2017).",
+    "evidence_hint": "Cross-references the voluntary administration with the specific regulation cited."
+  },
+  {
+    "level": "L2",
+    "question": "What bulletin is referenced alongside the NAIC LTCi Model Regulation # 641 (2017)?",
+    "answer": "NAIC Model Bulletin 'Announcement of Alternative Filing Requirements for Long-Term Care Premium Rate Increases'.",
+    "evidence_hint": "Cross-references the regulation with the bulletin cited in the same sentence."
+  },
+  {
+    "level": "L2",
+    "question": "When was the NAIC Model Bulletin adopted by the Senior Issues Task Force?",
+    "answer": "8/9/2013.",
+    "evidence_hint": "Cross-references the bulletin title with its adoption date."
+  },
+  {
+    "level": "L2",
+    "question": "What happens to accrued inflation increase amounts for policyholders who decrease their future inflation coverage?",
+    "answer": "They will be able to keep all accrued inflation increase amounts to date.",
+    "evidence_hint": "Cross-references the action of decreasing coverage with the outcome for accrued amounts."
+  },
+  {
+    "level": "L2",
+    "question": "How will the lower inflation index apply to policyholders who choose to decrease their future inflation coverage?",
+    "answer": "It will apply on a prospective basis only.",
+    "evidence_hint": "Cross-references the lower inflation index with its method of application."
+  },
+  {
+    "level": "L2",
+    "question": "What will be filed under a separate forms submission to implement the benefit reduction option?",
+    "answer": "The endorsements and other applicable forms.",
+    "evidence_hint": "Cross-references the benefit reduction option with the separate forms submission."
+  },
+  {
+    "level": "L2",
+    "question": "What triggers paid-up coverage for customers according to the Policyholder Options?",
+    "answer": "Where the NAIC contingent nonforfeiture benefit or the nonforfeiture benefit (if purchased) is triggered.",
+    "evidence_hint": "Cross-references paid-up coverage with its triggering conditions."
+  },
+  {
+    "level": "L2",
+    "question": "What specific demographic is seeing increased claim incidence according to the 2016 claims study?",
+    "answer": "The older attained ages.",
+    "evidence_hint": "Cross-references the claims study findings with the demographic mentioned."
+  },
+  {
+    "level": "L2",
+    "question": "What three trends were seen in the 2016 claims study regarding the insured population?",
+    "answer": "Longer-lasting claims, more expensive claims, and increased claim incidence at the older attained ages.",
+    "evidence_hint": "Cross-references the 2016 claims study with the three listed trends."
+  },
+  {
+    "level": "L2",
+    "question": "What is the zip code for the Texas Department of Insurance located in Austin?",
+    "answer": "78701.",
+    "evidence_hint": "Cross-references the recipient's organization and city with their zip code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the zip code for John Hancock Life Insurance Company (U.S.A.) located in Boston?",
+    "answer": "02117.",
+    "evidence_hint": "Cross-references the sender's company and city with their zip code."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full address of the Texas Department of Insurance?",
+    "answer": "333 Guadalupe Street, Austin, Texas 78701.",
+    "evidence_hint": "Combines the street, city, state, and zip code of the recipient."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full address of John Hancock Life Insurance Company (U.S.A.)?",
+    "answer": "John Hancock Place, Post Office Box 111 C-7-30, Boston, Massachusetts 02117.",
+    "evidence_hint": "Combines the building, PO Box, city, state, and zip code of the sender."
+  },
+  {
+    "level": "L2",
+    "question": "What is the subject of the letter sent on May 10, 2018?",
+    "answer": "Individual Long-Term Care Insurance Rate Revision Submission, Revised Actuarial Memo LTC-06 TX.",
+    "evidence_hint": "Cross-references the date of the letter with the 'Re:' section."
+  },
+  {
+    "level": "L2",
+    "question": "What is enclosed with the letter for review and acceptance by Commissioner Sullivan?",
+    "answer": "The actuarial memo and rates.",
+    "evidence_hint": "Cross-references the recipient with the enclosures mentioned in the second paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the approval date of policy series LTC-06 TX and the date of this letter?",
+    "answer": "Approximately 11.5 years.",
+    "evidence_hint": "Calculates the difference between the Approval Date (11/2/2006) and the letter date (May 10, 2018)."
+  },
+  {
+    "level": "L3",
+    "question": "How many inclusive years was the LTC-06 TX policy series sold?",
+    "answer": "8 years.",
+    "evidence_hint": "Calculates the inclusive range of the 'Years Sold' column (2007 through 2014)."
+  },
+  {
+    "level": "L3",
+    "question": "Did the 2016 claims study take place before or after the LTC-06 TX policy series stopped being sold?",
+    "answer": "After.",
+    "evidence_hint": "Compares the end of the 'Years Sold' range (2014) with the year of the claims study (2016)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the requested increase percentage greater than one-quarter?",
+    "answer": "Yes, the requested increase percentage is 26.9%, which is greater than 25%.",
+    "evidence_hint": "Compares the 'Increase Percentage' (26.9%) to one-quarter (25%)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder's anniversary date is 30 days after state acceptance, will the new rate apply on that anniversary?",
+    "answer": "No, the new rate applies on the next policy anniversary date following a 90-day policyholder notification period.",
+    "evidence_hint": "Reasons based on the sequence of events: state acceptance must be followed by a 90-day notification period before the rate applies on an anniversary."
+  },
+  {
+    "level": "L3",
+    "question": "How many options are explicitly listed in the second paragraph of 'Policyholder Options' for reducing benefits?",
+    "answer": "Four options: reduce benefit period, adjust daily/monthly benefit amount, drop optional benefit riders, or extend elimination period.",
+    "evidence_hint": "Aggregates the distinct options listed in the specified paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Does the company require the state to mandate contingent nonforfeiture for it to be allowed in this filing?",
+    "answer": "No, the company is allowing it even if it was not otherwise required in the State.",
+    "evidence_hint": "Reasons based on the statement that they are allowing it 'even if it was not otherwise required in your State'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the application of past versus future inflation increases for those reducing their inflation coverage?",
+    "answer": "Past (accrued) increases are kept, while the lower inflation index applies only to future (prospective) increases.",
+    "evidence_hint": "Compares the treatment of 'accrued inflation increase amounts to date' with the 'lower inflation index' applying on a 'prospective basis only'."
+  },
+  {
+    "level": "L3",
+    "question": "How many NAIC model documents are explicitly cited in the final paragraph?",
+    "answer": "Two: NAIC LTCi Model Regulation # 641 (2017) and NAIC Model Bulletin.",
+    "evidence_hint": "Aggregates the distinct NAIC documents cited in the text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the causal relationship between the 2016 claims study and the requested rate increase?",
+    "answer": "The study showed longer, more expensive claims and higher incidence, which are the factors driving the request for a rate increase.",
+    "evidence_hint": "Identifies the structural cause-and-effect relationship between the study's findings and the rate increase request."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the Senior Issues Task Force and the NAIC Model Bulletin?",
+    "answer": "The Senior Issues Task Force is the entity that adopted the NAIC Model Bulletin on 8/9/2013.",
+    "evidence_hint": "Identifies the relationship between the task force and the bulletin based on the parenthetical citation."
+  },
+  {
+    "level": "L3",
+    "question": "How many digits are in the Company NAIC # compared to the FEIN #?",
+    "answer": "The NAIC # has 5 digits (65838), and the FEIN # has 9 digits (01-0233346).",
+    "evidence_hint": "Calculates and compares the number of digits in the two identification numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Is the sender's zip code numerically higher or lower than the recipient's zip code?",
+    "answer": "Lower (02117 vs 78701).",
+    "evidence_hint": "Compares the numerical values of the sender's zip code (02117) and the recipient's zip code (78701)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the subject line, what specific type of insurance is being revised, and how does this relate to the department the sender works in?",
+    "answer": "The revision is for Individual Long-Term Care Insurance, which aligns with the sender's department, US Insurance Legacy – LTC.",
+    "evidence_hint": "Cross-references the insurance type in the 'Re:' section with the sender's department acronym (LTC)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the letter state that the benefit reduction options will completely eliminate the impact of the rate increase?",
+    "answer": "No, it states they will help 'mitigate' the impact.",
+    "evidence_hint": "Reasons based on the specific vocabulary used ('mitigate' vs 'eliminate')."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has a lifetime 4% compound inflation policy, does the letter explicitly guarantee them the ability to retain their existing premium by decreasing future inflation coverage?",
+    "answer": "No, the letter specifically mentions this option for those who originally purchased lifetime '5% compound inflation'.",
+    "evidence_hint": "Reasons based on the specific condition (5%) required for the mentioned option."
+  },
+  {
+    "level": "L3",
+    "question": "Are the endorsements for the benefit reduction option included in this specific submission?",
+    "answer": "No, they will be filed under a separate forms submission.",
+    "evidence_hint": "Identifies the structural relationship between the current submission and the required endorsements."
+  },
+  {
+    "level": "L3",
+    "question": "What condition must be met for the contingent nonforfeiture benefit to be allowed for affected policyholders?",
+    "answer": "The rate increase trigger must be met.",
+    "evidence_hint": "Reasons based on the conditional statement 'if the rate increase trigger is met'."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the table detailing the policy series?",
+    "answer": "Four columns.",
+    "evidence_hint": "Aggregates the number of columns in the provided table."
+  },
+  {
+    "level": "L3",
+    "question": "What are the headers of the table provided in the document?",
+    "answer": "Policy Series, Approval Date, Years Sold, Increase Percentage.",
+    "evidence_hint": "Aggregates the text of all four table headers."
+  },
+  {
+    "level": "L3",
+    "question": "Which column in the table contains a percentage value?",
+    "answer": "The 'Increase Percentage' column.",
+    "evidence_hint": "Identifies the structural relationship between the data format (%) and the column header."
+  },
+  {
+    "level": "L3",
+    "question": "Which column in the table contains a specific day, month, and year?",
+    "answer": "The 'Approval Date' column.",
+    "evidence_hint": "Identifies the structural relationship between the data format (MM/DD/YYYY) and the column header."
+  },
+  {
+    "level": "L3",
+    "question": "Which column in the table contains a range of years?",
+    "answer": "The 'Years Sold' column.",
+    "evidence_hint": "Identifies the structural relationship between the data format (YYYY - YYYY) and the column header."
+  },
+  {
+    "level": "L3",
+    "question": "Is the approval date of the policy series before or after the years it was sold?",
+    "answer": "Before. It was approved on 11/2/2006 and sold starting in 2007.",
+    "evidence_hint": "Compares the chronological order of the 'Approval Date' and the start of the 'Years Sold'."
+  },
+  {
+    "level": "L3",
+    "question": "Does the letter indicate that claim incidence is increasing across all age groups?",
+    "answer": "No, it specifies increased claim incidence 'at the older attained ages'.",
+    "evidence_hint": "Reasons based on the specific demographic limitation mentioned in the text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary purpose of the letter sent to Commissioner Sullivan?",
+    "answer": "To submit an Individual Long-Term Care Insurance Rate Revision for review and acceptance.",
+    "evidence_hint": "Synthesizes the subject line and the opening statements to determine the document's overall purpose."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sequence of events required before the proposed premium rates become effective?",
+    "answer": "State acceptance, followed by a 90-day policyholder notification period, and then effective on the next policy anniversary date.",
+    "evidence_hint": "Identifies the structural sequence of conditions required for the rate effective date."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the adoption of the NAIC Model Bulletin and the NAIC LTCi Model Regulation mentioned?",
+    "answer": "4 years.",
+    "evidence_hint": "Calculates the difference between the Bulletin adoption year (2013) and the Regulation year (2017)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years after the claims study was this letter written?",
+    "answer": "2 years.",
+    "evidence_hint": "Calculates the difference between the claims study year (2016) and the letter date year (2018)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the policy approval date and the claims study?",
+    "answer": "Approximately 10 years.",
+    "evidence_hint": "Calculates the difference between the Approval Date year (2006) and the claims study year (2016)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the end of the policy sales period and the claims study?",
+    "answer": "2 years.",
+    "evidence_hint": "Calculates the difference between the end of the 'Years Sold' (2014) and the claims study year (2016)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the policy series still being sold as of the letter date?",
+    "answer": "No, sales ended in 2014, and the letter is dated 2018.",
+    "evidence_hint": "Compares the end of the 'Years Sold' range with the current date of the letter."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder drops an optional benefit rider, what is the intended effect according to the letter?",
+    "answer": "To help mitigate the impact of the rate increase.",
+    "evidence_hint": "Reasons the purpose of the options listed in the 'Policyholder Options' section."
+  },
+  {
+    "level": "L3",
+    "question": "Does the lower inflation index apply retroactively to accrued amounts?",
+    "answer": "No, it applies on a prospective basis only.",
+    "evidence_hint": "Reasons based on the explicit statement regarding how the lower inflation index applies."
+  },
+  {
+    "level": "L3",
+    "question": "Where is the sender's contact information located on the page?",
+    "answer": "In the top left corner.",
+    "evidence_hint": "Identifies the structural layout of the document header."
+  },
+  {
+    "level": "L3",
+    "question": "Where is the recipient's information located relative to the date?",
+    "answer": "Directly below the date, left-aligned.",
+    "evidence_hint": "Identifies the structural layout of the recipient block relative to other elements."
+  },
+  {
+    "level": "L3",
+    "question": "What section immediately follows the table?",
+    "answer": "The paragraph explaining the effective date and notification period, followed by the 'Policyholder Options' section.",
+    "evidence_hint": "Identifies the structural flow of the document following the data table."
+  },
+  {
+    "level": "L3",
+    "question": "List all three components of the 'Re:' section.",
+    "answer": "Company NAIC # 65838; FEIN #: 01-0233346, Individual Long-Term Care Insurance Rate Revision Submission, Revised Actuarial Memo LTC-06 TX.",
+    "evidence_hint": "Aggregates the distinct lines of information provided in the subject block."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the company voluntarily administering the enhanced contingent nonforfeiture benefit?",
+    "answer": "To provide paid-up coverage if the rate increase trigger is met, even if not required by the State.",
+    "evidence_hint": "Reasons the motivation behind the voluntary administration based on the text."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the year the NAIC LTCi Model Regulation was issued to the year the claims study was conducted.",
+    "answer": "The Regulation was issued in 2017, which is one year after the 2016 claims study.",
+    "evidence_hint": "Compares the year of the regulation (2017) with the year of the claims study (2016)."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer's nonforfeiture benefit is triggered, what type of coverage are they offered?",
+    "answer": "Paid-up coverage.",
+    "evidence_hint": "Reasons the outcome of a triggered nonforfeiture benefit based on the text."
+  },
+  {
+    "level": "L3",
+    "question": "What are the two ways a customer can trigger paid-up coverage according to the final paragraph?",
+    "answer": "Through the NAIC contingent nonforfeiture benefit or the nonforfeiture benefit (if purchased).",
+    "evidence_hint": "Aggregates the two conditions listed that trigger paid-up coverage."
+  },
+  {
+    "level": "L3",
+    "question": "Can a policyholder extend their benefit period to mitigate the rate increase?",
+    "answer": "No, the option provided is to reduce their benefit period.",
+    "evidence_hint": "Reasons based on the specific direction (reduce vs extend) of the benefit period option."
+  },
+  {
+    "level": "L3",
+    "question": "Can a policyholder shorten their elimination period to mitigate the rate increase?",
+    "answer": "No, the option provided is to extend their elimination period.",
+    "evidence_hint": "Reasons based on the specific direction (extend vs shorten) of the elimination period option."
+  },
+  {
+    "level": "L3",
+    "question": "Does the letter state that claims are becoming cheaper or more expensive?",
+    "answer": "More expensive.",
+    "evidence_hint": "Compares the text's description of claim costs to the options provided in the question."
+  },
+  {
+    "level": "L3",
+    "question": "Does the letter state that claims are becoming shorter or longer-lasting?",
+    "answer": "Longer-lasting.",
+    "evidence_hint": "Compares the text's description of claim duration to the options provided in the question."
+  },
+  {
+    "level": "L3",
+    "question": "How many total options are presented across the first and second paragraphs of the 'Policyholder Options' section?",
+    "answer": "Five (decrease future inflation coverage, reduce benefit period, adjust daily/monthly benefit amount, drop optional benefit riders, extend elimination period).",
+    "evidence_hint": "Aggregates all distinct options listed across multiple paragraphs."
+  },
+  {
+    "level": "L3",
+    "question": "What is the prerequisite for the 90-day policyholder notification period to begin?",
+    "answer": "State acceptance.",
+    "evidence_hint": "Reasons the sequence of events based on the phrase 'following state acceptance'."
+  },
+  {
+    "level": "L3",
+    "question": "How is the policy series identified in the text versus the table?",
+    "answer": "The text refers to the 'policy series listed below', while the table explicitly names it 'LTC-06 TX'.",
+    "evidence_hint": "Compares the structural reference in the paragraph to the explicit data in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate increase applied immediately upon state acceptance?",
+    "answer": "No, it requires a 90-day notification period and applies on the next policy anniversary date.",
+    "evidence_hint": "Reasons the timeline of the rate increase application based on the stated conditions."
+  }
+]

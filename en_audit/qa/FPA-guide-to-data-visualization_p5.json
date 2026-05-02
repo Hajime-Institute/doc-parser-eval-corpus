@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the AFP guide shown at the top of the page?",
+    "answer": "AFP GUIDE: Data Visualization: How to Tell Number Stories with Pictures",
+    "evidence_hint": "Top header text"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the president and CEO of BPM Partners?",
+    "answer": "Craig Schiff",
+    "evidence_hint": "Text in the second paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the survey mentioned in the text?",
+    "answer": "2014 BPM Pulse Survey",
+    "evidence_hint": "Text in the second paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest percentage shown in the first pie chart?",
+    "answer": "40.9%",
+    "evidence_hint": "First pie chart data labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage shown in the first pie chart?",
+    "answer": "24.0%",
+    "evidence_hint": "First pie chart data labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest percentage shown in the bar chart?",
+    "answer": "70.6%",
+    "evidence_hint": "Bar chart data labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage shown in the bar chart?",
+    "answer": "7.1%",
+    "evidence_hint": "Bar chart data labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest percentage shown in the second pie chart?",
+    "answer": "72.9%",
+    "evidence_hint": "Second pie chart data labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage shown in the second pie chart?",
+    "answer": "11.8%",
+    "evidence_hint": "Second pie chart data labels"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the first pie chart?",
+    "answer": "Do you require data visualization capabilities beyond standard charts and graphs?",
+    "evidence_hint": "Title above the first pie chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the bar chart?",
+    "answer": "What data visualization capabilities do you need that you are not getting today? (select all that apply)",
+    "evidence_hint": "Title above the bar chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the second pie chart?",
+    "answer": "Where would you prefer to get these data visualization capabilities from?",
+    "evidence_hint": "Title above the second pie chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the copyright year listed at the bottom of the page?",
+    "answer": "2014",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What website is listed at the bottom right of the page?",
+    "answer": "www.AFPonline.org",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What organization holds the copyright for this document?",
+    "answer": "Association for Financial Professionals, Inc.",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what percentage of finance professionals require data visualization beyond typical charts in Excel?",
+    "answer": "40 percent",
+    "evidence_hint": "Text in the second paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what percentage of respondents wanted more chart types and tools?",
+    "answer": "Fifty percent",
+    "evidence_hint": "Text in the third paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what percentage preferred data visualization capabilities be integrated into the core product?",
+    "answer": "71 percent",
+    "evidence_hint": "Text in the fourth paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what percentage of respondents wanted more interactive features?",
+    "answer": "71 percent",
+    "evidence_hint": "Text in the third paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact title of the section that begins the text?",
+    "answer": "Introduction: The Trend",
+    "evidence_hint": "Main heading of the text block"
+  },
+  {
+    "level": "L2",
+    "question": "In the bar chart, which capability corresponds to exactly 43.5%?",
+    "answer": "Access to more data sources (internal)",
+    "evidence_hint": "Match 43.5% label to the corresponding bar and y-axis label"
+  },
+  {
+    "level": "L2",
+    "question": "In the first pie chart, which response corresponds to 35.1%?",
+    "answer": "Not sure",
+    "evidence_hint": "Match 35.1% slice color (dark blue) to the legend"
+  },
+  {
+    "level": "L2",
+    "question": "In the second pie chart, which preference corresponds to 72.9%?",
+    "answer": "Included in performance management solution",
+    "evidence_hint": "Match 72.9% slice color (dark blue) to the legend"
+  },
+  {
+    "level": "L2",
+    "question": "What are the specific examples of 'More chart types' listed in the bar chart?",
+    "answer": "heat chart, fractals, tree map, bubble chart, etc.",
+    "evidence_hint": "Read the sub-text under the 'More chart types' label on the y-axis"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the text and the bar chart: what is the percentage given for 'More interactive' features in each?",
+    "answer": "The text says 71 percent, while the bar chart says 70.6%.",
+    "evidence_hint": "Find 'More interactive' in the text (third paragraph) and in the bar chart"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the text and the bar chart: what is the percentage given for 'more chart types' in each?",
+    "answer": "The text says Fifty percent, while the bar chart says 56.5%.",
+    "evidence_hint": "Find 'more chart types' in the text (third paragraph) and in the bar chart"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the text and the second pie chart: what is the percentage for integrating into the core product / included in performance management solution in each?",
+    "answer": "The text says 71 percent, while the second pie chart says 72.9%.",
+    "evidence_hint": "Find the integration preference in the text (fourth paragraph) and the second pie chart"
+  },
+  {
+    "level": "L2",
+    "question": "Which chart explicitly allows respondents to 'select all that apply'?",
+    "answer": "The bar chart titled 'What data visualization capabilities do you need that you are not getting today?'",
+    "evidence_hint": "Read the titles of all three charts"
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the question for the pie chart showing 40.9% for 'No'?",
+    "answer": "Do you require data visualization capabilities beyond standard charts and graphs?",
+    "evidence_hint": "Find 40.9%, identify it as 'No' via legend, read the chart title"
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the question for the pie chart showing 11.8% for 'Doesn't matter'?",
+    "answer": "Where would you prefer to get these data visualization capabilities from?",
+    "evidence_hint": "Find 11.8%, identify it as 'Doesn't matter' via legend, read the chart title"
+  },
+  {
+    "level": "L2",
+    "question": "Which capability in the bar chart is the least needed among respondents who are not 'Not sure'?",
+    "answer": "Access to more data sources (external) at 21.2%.",
+    "evidence_hint": "Scan bar chart values, exclude 'Not sure', find the lowest value and its label"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three choices provided in the text for the source of data visualization tools?",
+    "answer": "third-party providers, included in their performance management solution, or doesn't matter.",
+    "evidence_hint": "Read the fourth paragraph detailing the survey choices"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three choices provided in the legend of the second pie chart?",
+    "answer": "Included in performance management solution, Doesn't matter, Third-party solution that may access my performance management data.",
+    "evidence_hint": "Read the legend next to the second pie chart"
+  },
+  {
+    "level": "L2",
+    "question": "Who is quoted in the text saying 'That's a large and growing number'?",
+    "answer": "Craig Schiff",
+    "evidence_hint": "Find the quote in the second paragraph and identify the speaker"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the firm that Craig Schiff leads, and what is its specialty?",
+    "answer": "BPM Partners, a vendor-neutral advisory services firm specializing in business performance management (BPM) and business intelligence solutions.",
+    "evidence_hint": "Read the appositive following Craig Schiff's name in the second paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact source cited at the bottom of the charts?",
+    "answer": "Source: BPM Partners 2014 BPM Pulse Survey",
+    "evidence_hint": "Read the italicized text below the second pie chart"
+  },
+  {
+    "level": "L2",
+    "question": "Which two categories in the bar chart relate to data sources?",
+    "answer": "Access to more data sources (internal) and Access to more data sources (external).",
+    "evidence_hint": "Read the y-axis labels on the bar chart"
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for 'Yes' in the first pie chart?",
+    "answer": "Orange",
+    "evidence_hint": "Match 'Yes' in the legend to the slice color"
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for 'Not sure' in the first pie chart?",
+    "answer": "Dark blue",
+    "evidence_hint": "Match 'Not sure' in the legend to the slice color"
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for 'Included in performance management solution' in the second pie chart?",
+    "answer": "Dark blue",
+    "evidence_hint": "Match the label in the legend to the slice color"
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for 'Doesn't matter' in the second pie chart?",
+    "answer": "Red/Orange",
+    "evidence_hint": "Match the label in the legend to the slice color"
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for 'Third-party solution...' in the second pie chart?",
+    "answer": "Orange",
+    "evidence_hint": "Match the label in the legend to the slice color"
+  },
+  {
+    "level": "L2",
+    "question": "According to Craig Schiff, what is one of the challenges of third-party tools?",
+    "answer": "How to connect them to the source data.",
+    "evidence_hint": "Find the quote about third-party tools in the fourth paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why are budgeting tools advantageous for integration?",
+    "answer": "Integration is already built into the budgeting tools, they speak the financial language, and are designed for business end-user self-sufficiency.",
+    "evidence_hint": "Read the sentences following the mention of budgeting tools in the fourth paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page number of this document?",
+    "answer": "2",
+    "evidence_hint": "Look at the bottom left corner of the footer"
+  },
+  {
+    "level": "L2",
+    "question": "What does BPM stand for according to the text?",
+    "answer": "business performance management",
+    "evidence_hint": "Find the acronym BPM in parentheses and read the preceding words"
+  },
+  {
+    "level": "L2",
+    "question": "What type of professionals are mentioned as having a growing trend toward greater use of visualization?",
+    "answer": "FP&A professionals",
+    "evidence_hint": "Read the first sentence of the second paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What are the x-axis labels on the bar chart?",
+    "answer": "0%, 20%, 40%, 60%, 80%",
+    "evidence_hint": "Read the numbers along the bottom axis of the bar chart"
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say standalone tools require more of?",
+    "answer": "More IT knowledge to connect them to the data sources.",
+    "evidence_hint": "Find 'standalone tools' in the fourth paragraph and read the requirement"
+  },
+  {
+    "level": "L2",
+    "question": "What is the primary reason respondents want more interactive features, according to the text?",
+    "answer": "To understand what's going on behind the scenes and drill back into the detail to broaden understanding.",
+    "evidence_hint": "Read the quotes and explanation in the third paragraph regarding interactive features"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of respondents who answered either 'Yes' or 'Not sure' in the first pie chart?",
+    "answer": "59.1% (24.0% + 35.1%)",
+    "evidence_hint": "Add the percentages for 'Yes' and 'Not sure' from the first pie chart"
+  },
+  {
+    "level": "L3",
+    "question": "In the first pie chart, what is the difference between the percentage of 'No' and 'Yes' responses?",
+    "answer": "16.9% (40.9% - 24.0%)",
+    "evidence_hint": "Subtract the 'Yes' percentage from the 'No' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "In the first pie chart, what is the difference between 'No' and 'Not sure'?",
+    "answer": "5.8% (40.9% - 35.1%)",
+    "evidence_hint": "Subtract the 'Not sure' percentage from the 'No' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the responses in the first pie chart from highest to lowest percentage.",
+    "answer": "No (40.9%), Not sure (35.1%), Yes (24.0%)",
+    "evidence_hint": "Compare the three values in the first pie chart and order them"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percentages for all three options in the first pie chart?",
+    "answer": "100.0% (24.0% + 40.9% + 35.1%)",
+    "evidence_hint": "Add all three values in the first pie chart"
+  },
+  {
+    "level": "L3",
+    "question": "In the bar chart, what is the total percentage of respondents who need access to more data sources (internal and external combined)?",
+    "answer": "64.7% (43.5% + 21.2%)",
+    "evidence_hint": "Add the percentages for internal and external data sources"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three capabilities needed according to the bar chart.",
+    "answer": "More interactive (70.6%), More chart types (56.5%), Access to more data sources (internal) (43.5%)",
+    "evidence_hint": "Identify and order the three highest values in the bar chart"
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of respondents needing internal data sources to those needing external data sources in the bar chart?",
+    "answer": "Approximately 2.05 to 1 (43.5% / 21.2%)",
+    "evidence_hint": "Divide the internal data source percentage by the external data source percentage"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the demand for 'More interactive' capabilities than 'More chart types' in the bar chart?",
+    "answer": "14.1% (70.6% - 56.5%)",
+    "evidence_hint": "Subtract the 'More chart types' percentage from the 'More interactive' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the demand for 'More chart types' than 'Access to more data sources (internal)'?",
+    "answer": "13.0% (56.5% - 43.5%)",
+    "evidence_hint": "Subtract the internal data sources percentage from the 'More chart types' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest specific capability needs (excluding 'Not sure') in the bar chart?",
+    "answer": "49.4% (70.6% - 21.2%)",
+    "evidence_hint": "Subtract the lowest specific capability (external data) from the highest (interactive)"
+  },
+  {
+    "level": "L3",
+    "question": "In the second pie chart, what is the total percentage of respondents who have a specific preference (excluding 'Doesn't matter')?",
+    "answer": "88.2% (72.9% + 15.3%)",
+    "evidence_hint": "Add the percentages for 'Included' and 'Third-party'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the percentage of respondents who prefer inclusion in a performance management solution versus a third-party solution?",
+    "answer": "57.6% (72.9% - 15.3%)",
+    "evidence_hint": "Subtract the third-party percentage from the included percentage"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the preferences in the second pie chart from least to most popular.",
+    "answer": "Doesn't matter (11.8%), Third-party solution (15.3%), Included in performance management solution (72.9%)",
+    "evidence_hint": "Compare the three values in the second pie chart and order them ascending"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percentages in the second pie chart?",
+    "answer": "100.0% (72.9% + 15.3% + 11.8%)",
+    "evidence_hint": "Add all three values in the second pie chart"
+  },
+  {
+    "level": "L3",
+    "question": "What is the numerical discrepancy between the percentage of finance professionals who require data visualization beyond typical charts according to the text, and the 'Yes' respondents in the first pie chart?",
+    "answer": "16% (40% in text vs 24.0% in chart)",
+    "evidence_hint": "Subtract the chart's 'Yes' percentage from the text's stated percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the text's rounded figure for interactive features and the bar chart's exact figure?",
+    "answer": "0.4% (71% - 70.6%)",
+    "evidence_hint": "Subtract the bar chart percentage from the text percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the text's figure for more chart types and the bar chart's figure?",
+    "answer": "6.5% (56.5% - 50%)",
+    "evidence_hint": "Subtract the text percentage from the bar chart percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the text's figure for integrated capabilities and the second pie chart's figure?",
+    "answer": "1.9% (72.9% - 71%)",
+    "evidence_hint": "Subtract the text percentage from the second pie chart percentage"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the bar chart, what is the minimum percentage of respondents who must have selected both 'More interactive' and 'More chart types'?",
+    "answer": "27.1% (70.6% + 56.5% - 100%)",
+    "evidence_hint": "Calculate the overlap by adding the two percentages and subtracting 100%"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the bar chart, what is the sum of all percentages shown?",
+    "answer": "198.9%",
+    "evidence_hint": "Add all five values in the bar chart"
+  },
+  {
+    "level": "L3",
+    "question": "Why does the sum of percentages in the bar chart exceed 100%?",
+    "answer": "Because respondents were asked to 'select all that apply', allowing multiple choices per person.",
+    "evidence_hint": "Read the instruction in the bar chart title and infer the mathematical result"
+  },
+  {
+    "level": "L3",
+    "question": "In the first pie chart, is the 'No' slice larger than the combined 'Yes' and 'Not sure' slices?",
+    "answer": "No, 40.9% is less than the combined 59.1%.",
+    "evidence_hint": "Compare the 'No' percentage to the sum of the other two percentages"
+  },
+  {
+    "level": "L3",
+    "question": "In the second pie chart, is the 'Included in performance management solution' slice larger than the other two slices combined?",
+    "answer": "Yes, 72.9% is greater than the combined 27.1%.",
+    "evidence_hint": "Compare the 'Included' percentage to the sum of the other two percentages"
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three charts has the highest single percentage value displayed?",
+    "answer": "The second pie chart (72.9%).",
+    "evidence_hint": "Compare the maximum values across all three charts"
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three charts has the lowest single percentage value displayed?",
+    "answer": "The bar chart (7.1%).",
+    "evidence_hint": "Compare the minimum values across all three charts"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the acronym 'BPM' appear in the source citation at the bottom of the charts?",
+    "answer": "Twice ('BPM Partners 2014 BPM Pulse Survey').",
+    "evidence_hint": "Count the occurrences of 'BPM' in the italicized source text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of respondents in the second pie chart who do NOT prefer a third-party solution?",
+    "answer": "84.7% (72.9% + 11.8%)",
+    "evidence_hint": "Add the percentages for 'Included' and 'Doesn't matter'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of respondents in the first pie chart who do NOT say 'Yes'?",
+    "answer": "76.0% (40.9% + 35.1%)",
+    "evidence_hint": "Add the percentages for 'No' and 'Not sure'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest percentage in the bar chart and the highest percentage in the second pie chart.",
+    "answer": "2.3% (72.9% - 70.6%)",
+    "evidence_hint": "Subtract the max bar chart value from the max second pie chart value"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the lowest percentage in the bar chart and the lowest percentage in the second pie chart.",
+    "answer": "4.7% (11.8% - 7.1%)",
+    "evidence_hint": "Subtract the min bar chart value from the min second pie chart value"
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater: the percentage of people who want external data sources, or the percentage of people who say 'Yes' to requiring capabilities beyond standard charts?",
+    "answer": "'Yes' to beyond standard charts is greater (24.0% vs 21.2%).",
+    "evidence_hint": "Compare the external data percentage in the bar chart to the 'Yes' percentage in the first pie chart"
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater: the percentage of people who are 'Not sure' about needing capabilities beyond standard charts, or the percentage who are 'Not sure' about what capabilities they need?",
+    "answer": "'Not sure' in the first pie chart is greater (35.1% vs 7.1%).",
+    "evidence_hint": "Compare the 'Not sure' percentage in the first pie chart to the 'Not sure' percentage in the bar chart"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the two 'Not sure' percentages across the charts?",
+    "answer": "28.0% (35.1% - 7.1%)",
+    "evidence_hint": "Subtract the bar chart 'Not sure' percentage from the first pie chart 'Not sure' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "How many specific chart types are listed as examples in the bar chart?",
+    "answer": "Four (heat chart, fractals, tree map, bubble chart).",
+    "evidence_hint": "Count the items listed in parentheses under 'More chart types'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the percentages for internal and external data source access in the bar chart?",
+    "answer": "32.35% ((43.5% + 21.2%) / 2)",
+    "evidence_hint": "Add the internal and external percentages and divide by 2"
+  },
+  {
+    "level": "L3",
+    "question": "If the 11.8% who say it 'Doesn't matter' in the second pie chart were split evenly between the other two options, what would be the new percentage for 'Third-party solution'?",
+    "answer": "21.2% (15.3% + 5.9%)",
+    "evidence_hint": "Divide 11.8% by 2 and add it to the third-party percentage"
+  },
+  {
+    "level": "L3",
+    "question": "If the 11.8% who say it 'Doesn't matter' were split evenly, what would be the new percentage for 'Included in performance management solution'?",
+    "answer": "78.8% (72.9% + 5.9%)",
+    "evidence_hint": "Divide 11.8% by 2 and add it to the included percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of respondents who prefer inclusion in a performance management solution to those who say it doesn't matter?",
+    "answer": "Approximately 6.2 to 1 (72.9% / 11.8%)",
+    "evidence_hint": "Divide the included percentage by the doesn't matter percentage"
+  },
+  {
+    "level": "L3",
+    "question": "In the first pie chart, the 'No' respondents outnumber the 'Yes' respondents by what multiplier?",
+    "answer": "Approximately 1.7 times (40.9% / 24.0%)",
+    "evidence_hint": "Divide the 'No' percentage by the 'Yes' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "How many total data points (percentages) are explicitly labeled across all three charts?",
+    "answer": "11 (3 in first pie, 5 in bar, 3 in second pie).",
+    "evidence_hint": "Count every percentage label shown on the charts"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the lowest percentage in each of the three charts?",
+    "answer": "42.9% (24.0% + 7.1% + 11.8%)",
+    "evidence_hint": "Identify the minimum value in each chart and add them together"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the highest percentage in each of the three charts?",
+    "answer": "184.4% (40.9% + 70.6% + 72.9%)",
+    "evidence_hint": "Identify the maximum value in each chart and add them together"
+  },
+  {
+    "level": "L3",
+    "question": "Are there more respondents who are 'Not sure' if they require data visualization beyond standard charts, or more respondents who prefer a third-party solution?",
+    "answer": "More are 'Not sure' in the first pie chart (35.1% vs 15.3%).",
+    "evidence_hint": "Compare the 'Not sure' percentage in the first pie chart to the third-party percentage in the second pie chart"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what two things do budgeting tools already have built-in that third-party tools struggle with?",
+    "answer": "Integration to source data and speaking the financial language.",
+    "evidence_hint": "Synthesize the challenges of third-party tools with the advantages of budgeting tools in the fourth paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 'Yes' percentage in the first pie chart and the 'Access to more data sources (external)' percentage in the bar chart?",
+    "answer": "2.8% (24.0% - 21.2%)",
+    "evidence_hint": "Subtract the external data percentage from the 'Yes' percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 'No' percentage in the first pie chart and the 'Access to more data sources (internal)' percentage in the bar chart?",
+    "answer": "2.6% (43.5% - 40.9%)",
+    "evidence_hint": "Subtract the 'No' percentage from the internal data percentage"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 'Not sure' percentages from both charts where it appears?",
+    "answer": "42.2% (35.1% + 7.1%)",
+    "evidence_hint": "Add the 'Not sure' percentage from the first pie chart and the bar chart"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the sum of the top two bar chart categories and the top category in the second pie chart?",
+    "answer": "54.2% ((70.6% + 56.5%) - 72.9%)",
+    "evidence_hint": "Add the top two bar chart values and subtract the top second pie chart value"
+  },
+  {
+    "level": "L3",
+    "question": "If the 7.1% who are 'Not sure' in the bar chart were removed, what would be the new sum of the remaining percentages?",
+    "answer": "191.8% (198.9% - 7.1%)",
+    "evidence_hint": "Subtract 7.1% from the total sum of the bar chart percentages"
+  }
+]

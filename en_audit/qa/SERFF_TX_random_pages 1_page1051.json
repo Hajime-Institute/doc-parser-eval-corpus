@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company at the top of the document?",
+    "answer": "Mercury Casualty Company",
+    "evidence_hint": "Top left of the document"
+  },
+  {
+    "level": "L1",
+    "question": "What state and insurance line are specified?",
+    "answer": "Texas Homeowners",
+    "evidence_hint": "Top left of the document, below the company name"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "Water Leak Detection Discount Factor",
+    "evidence_hint": "Header row of the table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading of the first column?",
+    "answer": "Form",
+    "evidence_hint": "First column header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading of the second column?",
+    "answer": "Device Type",
+    "evidence_hint": "Second column header"
+  },
+  {
+    "level": "L1",
+    "question": "What are the headings for the columns after Device Type?",
+    "answer": "P1, P2, P3, P4, P5, P6, P7, P8, P9, P10",
+    "evidence_hint": "Column headers from the third column onwards"
+  },
+  {
+    "level": "L1",
+    "question": "What form is listed in the first row of the table?",
+    "answer": "HO-3",
+    "evidence_hint": "First row, Form column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the device type listed in the first row?",
+    "answer": "No",
+    "evidence_hint": "First row, Device Type column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the device type listed in the second row?",
+    "answer": "Central Monitor",
+    "evidence_hint": "Second row, Device Type column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the device type listed in the third row?",
+    "answer": "Valve Closure",
+    "evidence_hint": "Third row, Device Type column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the device type listed in the fourth row?",
+    "answer": "Valve Closure with Central Monitor",
+    "evidence_hint": "Fourth row, Device Type column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the P1 column for the first row?",
+    "answer": "1.000",
+    "evidence_hint": "First row, P1 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the P5 column for the second row?",
+    "answer": "0.950",
+    "evidence_hint": "Second row, P5 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the P10 column for the fourth row?",
+    "answer": "1.000",
+    "evidence_hint": "Fourth row, P10 column"
+  },
+  {
+    "level": "L1",
+    "question": "Which forms are mentioned in the footnote?",
+    "answer": "HO4 and HO6",
+    "evidence_hint": "Footnote at the bottom of the table"
+  },
+  {
+    "level": "L1",
+    "question": "What does the footnote state regarding the discount?",
+    "answer": "* This discount not applicable for HO4 and HO6.",
+    "evidence_hint": "Footnote text"
+  },
+  {
+    "level": "L1",
+    "question": "How many rows of data are present under the column headings?",
+    "answer": "4",
+    "evidence_hint": "Count of rows below the header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the P2 column for the third row?",
+    "answer": "1.000",
+    "evidence_hint": "Third row, P2 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the P8 column for the second row?",
+    "answer": "1.000",
+    "evidence_hint": "Second row, P8 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the P6 column for the fourth row?",
+    "answer": "1.000",
+    "evidence_hint": "Fourth row, P6 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'No' device type under P5?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'No' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with a 'Central Monitor' under P5?",
+    "answer": "0.950",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'Valve Closure' under P5?",
+    "answer": "0.950",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'Valve Closure with Central Monitor' under P5?",
+    "answer": "0.950",
+    "evidence_hint": "Intersection of 'Valve Closure with Central Monitor' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with a 'Central Monitor' under P1?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P1 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'Valve Closure' under P2?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P2 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'Valve Closure with Central Monitor' under P3?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure with Central Monitor' row and P3 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'No' device type under P4?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'No' row and P4 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with a 'Central Monitor' under P6?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P6 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'Valve Closure' under P7?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P7 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'Valve Closure with Central Monitor' under P8?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure with Central Monitor' row and P8 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with 'No' device type under P9?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'No' row and P9 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for an HO-3 form with a 'Central Monitor' under P10?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P10 column"
+  },
+  {
+    "level": "L2",
+    "question": "Which device type has a factor of 1.000 under the P5 column?",
+    "answer": "No",
+    "evidence_hint": "Scanning P5 column for 1.000"
+  },
+  {
+    "level": "L2",
+    "question": "Which device types have a factor of 0.950 under the P5 column?",
+    "answer": "Central Monitor, Valve Closure, and Valve Closure with Central Monitor",
+    "evidence_hint": "Scanning P5 column for 0.950"
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for P5 when the device type is 'Valve Closure'?",
+    "answer": "0.950",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for P5 when the device type is 'Central Monitor'?",
+    "answer": "0.950",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for P5 when the device type is 'Valve Closure with Central Monitor'?",
+    "answer": "0.950",
+    "evidence_hint": "Intersection of 'Valve Closure with Central Monitor' row and P5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for P1 when the device type is 'Valve Closure'?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P1 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for P10 when the device type is 'Central Monitor'?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P10 column"
+  },
+  {
+    "level": "L2",
+    "question": "For which form is the 'Central Monitor' discount factor listed in the table?",
+    "answer": "HO-3",
+    "evidence_hint": "Form column for 'Central Monitor' row"
+  },
+  {
+    "level": "L2",
+    "question": "For which form is the 'Valve Closure' discount factor listed in the table?",
+    "answer": "HO-3",
+    "evidence_hint": "Form column for 'Valve Closure' row"
+  },
+  {
+    "level": "L2",
+    "question": "For which form is the 'Valve Closure with Central Monitor' discount factor listed in the table?",
+    "answer": "HO-3",
+    "evidence_hint": "Form column for 'Valve Closure with Central Monitor' row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P4 for the 'Valve Closure' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P4 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P7 for the 'Central Monitor' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P7 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P9 for the 'Valve Closure with Central Monitor' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure with Central Monitor' row and P9 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P3 for the 'No' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'No' row and P3 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P8 for the 'Valve Closure' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure' row and P8 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P2 for the 'Central Monitor' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Central Monitor' row and P2 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for P6 for the 'Valve Closure with Central Monitor' device type?",
+    "answer": "1.000",
+    "evidence_hint": "Intersection of 'Valve Closure with Central Monitor' row and P6 column"
+  },
+  {
+    "level": "L3",
+    "question": "How many device types receive a discount factor other than 1.000 in column P5?",
+    "answer": "3",
+    "evidence_hint": "Count of 0.950 values in P5 column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only column that contains a discount factor of 0.950?",
+    "answer": "P5",
+    "evidence_hint": "Scanning all columns for 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "Which P columns have identical values of 1.000 across all device types?",
+    "answer": "P1, P2, P3, P4, P6, P7, P8, P9, P10",
+    "evidence_hint": "Comparing all columns across all rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the P5 discount factor between the 'No' device type and the 'Central Monitor' device type?",
+    "answer": "0.050",
+    "evidence_hint": "1.000 - 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "Do the 'Valve Closure' and 'Central Monitor' device types have the same discount factors across all columns?",
+    "answer": "Yes, both have 0.950 for P5 and 1.000 for all other columns.",
+    "evidence_hint": "Comparing rows 2 and 3"
+  },
+  {
+    "level": "L3",
+    "question": "Is the discount factor for P5 lower or higher for 'Valve Closure' compared to the 'No' device type?",
+    "answer": "Lower",
+    "evidence_hint": "0.950 vs 1.000"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns have a value of 1.000 for the 'Central Monitor' device type?",
+    "answer": "9",
+    "evidence_hint": "Count of 1.000 in row 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns have a value of 1.000 for the 'No' device type?",
+    "answer": "10",
+    "evidence_hint": "Count of 1.000 in row 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for P5 across all four device types?",
+    "answer": "3.850",
+    "evidence_hint": "1.000 + 0.950 + 0.950 + 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average discount factor for P5 across all four device types?",
+    "answer": "0.9625",
+    "evidence_hint": "3.850 / 4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for the 'Central Monitor' row from P1 to P10?",
+    "answer": "9.950",
+    "evidence_hint": "9 * 1.000 + 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for the 'No' row from P1 to P10?",
+    "answer": "10.000",
+    "evidence_hint": "10 * 1.000"
+  },
+  {
+    "level": "L3",
+    "question": "Which device type provides the least discount (highest factor) in column P5?",
+    "answer": "No",
+    "evidence_hint": "Comparing values in P5 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which device types provide the greatest discount (lowest factor) in column P5?",
+    "answer": "Central Monitor, Valve Closure, Valve Closure with Central Monitor",
+    "evidence_hint": "Comparing values in P5 column"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any discounts applicable for HO4 policies according to the document?",
+    "answer": "No, the footnote states the discount is not applicable for HO4.",
+    "evidence_hint": "Footnote analysis"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any discounts applicable for HO6 policies according to the document?",
+    "answer": "No, the footnote states the discount is not applicable for HO6.",
+    "evidence_hint": "Footnote analysis"
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has an HO-3 form and a 'Central Monitor', what is their discount factor for P5?",
+    "answer": "0.950",
+    "evidence_hint": "Cross-referencing Form, Device Type, and P5"
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder upgrades from 'No' device to 'Valve Closure', how much does their P5 factor decrease?",
+    "answer": "0.050",
+    "evidence_hint": "1.000 - 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "Does upgrading from 'Central Monitor' to 'Valve Closure with Central Monitor' change the discount factor in any column?",
+    "answer": "No, the factors remain the same.",
+    "evidence_hint": "Comparing rows 2 and 4"
+  },
+  {
+    "level": "L3",
+    "question": "How many total cells in the table contain the value 0.950?",
+    "answer": "3",
+    "evidence_hint": "Counting all occurrences of 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "How many total cells in the table contain the value 1.000?",
+    "answer": "37",
+    "evidence_hint": "40 total cells - 3 cells with 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the P5 column values are 0.950?",
+    "answer": "75%",
+    "evidence_hint": "3 out of 4"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the P5 column values are 1.000?",
+    "answer": "25%",
+    "evidence_hint": "1 out of 4"
+  },
+  {
+    "level": "L3",
+    "question": "Which column has the lowest sum of discount factors across all rows?",
+    "answer": "P5",
+    "evidence_hint": "Comparing column sums"
+  },
+  {
+    "level": "L3",
+    "question": "Which columns have the highest sum of discount factors across all rows?",
+    "answer": "P1, P2, P3, P4, P6, P7, P8, P9, P10",
+    "evidence_hint": "Comparing column sums"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of all discount factors for the 'Valve Closure' device type?",
+    "answer": "0.950",
+    "evidence_hint": "1.000^9 * 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of all discount factors for the 'No' device type?",
+    "answer": "1.000",
+    "evidence_hint": "1.000^10"
+  },
+  {
+    "level": "L3",
+    "question": "How many device types include the word 'Monitor'?",
+    "answer": "2",
+    "evidence_hint": "Central Monitor, Valve Closure with Central Monitor"
+  },
+  {
+    "level": "L3",
+    "question": "How many device types include the word 'Valve'?",
+    "answer": "2",
+    "evidence_hint": "Valve Closure, Valve Closure with Central Monitor"
+  },
+  {
+    "level": "L3",
+    "question": "Is the discount factor for P10 the same for all device types?",
+    "answer": "Yes, it is 1.000 for all.",
+    "evidence_hint": "Checking P10 column"
+  },
+  {
+    "level": "L3",
+    "question": "Is the discount factor for P5 the same for all device types?",
+    "answer": "No, it is 1.000 for 'No' and 0.950 for the others.",
+    "evidence_hint": "Checking P5 column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum discount factor found in the table?",
+    "answer": "1.000",
+    "evidence_hint": "Scanning all values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum discount factor found in the table?",
+    "answer": "0.950",
+    "evidence_hint": "Scanning all values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of discount factors in column P5?",
+    "answer": "0.050",
+    "evidence_hint": "1.000 - 0.950"
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of discount factors in column P1?",
+    "answer": "0.000",
+    "evidence_hint": "1.000 - 1.000"
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has an HO4 form, what is their discount factor for a Central Monitor?",
+    "answer": "The discount is not applicable for HO4.",
+    "evidence_hint": "Applying footnote rule"
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has an HO6 form, what is their discount factor for Valve Closure?",
+    "answer": "The discount is not applicable for HO6.",
+    "evidence_hint": "Applying footnote rule"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns represent the 'P' categories?",
+    "answer": "10",
+    "evidence_hint": "Counting P1 through P10"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 0.950 values to 1.000 values in the 'Valve Closure' row?",
+    "answer": "1 to 9",
+    "evidence_hint": "1 cell is 0.950, 9 cells are 1.000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 0.950 values to 1.000 values in the 'No' row?",
+    "answer": "0 to 10",
+    "evidence_hint": "0 cells are 0.950, 10 cells are 1.000"
+  },
+  {
+    "level": "L3",
+    "question": "Which row has the highest total sum of factors from P1 to P10?",
+    "answer": "The 'No' row",
+    "evidence_hint": "Comparing row sums"
+  },
+  {
+    "level": "L3",
+    "question": "Which rows have the lowest total sum of factors from P1 to P10?",
+    "answer": "Central Monitor, Valve Closure, and Valve Closure with Central Monitor",
+    "evidence_hint": "Comparing row sums"
+  },
+  {
+    "level": "L3",
+    "question": "Does the addition of a 'Central Monitor' to a 'Valve Closure' system improve the discount factor?",
+    "answer": "No, the factors remain identical.",
+    "evidence_hint": "Comparing rows 3 and 4"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value 1.000 appear in the P5 column?",
+    "answer": "1",
+    "evidence_hint": "Counting 1.000 in P5"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the value 1.000 appear in the P1 column?",
+    "answer": "4",
+    "evidence_hint": "Counting 1.000 in P1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the sum of the P1 column and the sum of the P5 column?",
+    "answer": "0.150",
+    "evidence_hint": "4.000 - 3.850"
+  },
+  {
+    "level": "L3",
+    "question": "If the discount factor is applied as a multiplier, which device type results in the highest premium for P5?",
+    "answer": "No",
+    "evidence_hint": "Highest factor means highest premium"
+  },
+  {
+    "level": "L3",
+    "question": "If the discount factor is applied as a multiplier, which device types result in the lowest premium for P5?",
+    "answer": "Central Monitor, Valve Closure, Valve Closure with Central Monitor",
+    "evidence_hint": "Lowest factor means lowest premium"
+  },
+  {
+    "level": "L3",
+    "question": "Are the discount factors for P1 through P4 identical to P6 through P10 for all rows?",
+    "answer": "Yes, all are 1.000.",
+    "evidence_hint": "Comparing column groups"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, does the type of water leak detection device affect any factor other than P5?",
+    "answer": "No, all other factors are 1.000 regardless of device type.",
+    "evidence_hint": "Observing that only P5 changes"
+  }
+]

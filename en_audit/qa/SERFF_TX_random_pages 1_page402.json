@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company submitting the revisions?",
+    "answer": "American Modern Lloyds Insurance Company.",
+    "evidence_hint": "Header text at the top of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the program being revised?",
+    "answer": "Riders Choice Program.",
+    "evidence_hint": "Header text under the company name."
+  },
+  {
+    "level": "L1",
+    "question": "For which state is this explanatory memorandum issued?",
+    "answer": "TEXAS.",
+    "evidence_hint": "Header text under 'EXPLANATORY MEMORANDUM'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the requested new business effective date?",
+    "answer": "12/02/2014.",
+    "evidence_hint": "First paragraph, 'requesting a new business effective date of 12/02/2014'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the requested renewal business date?",
+    "answer": "12/24/2014.",
+    "evidence_hint": "First paragraph, 'and renewal business date of 12/24/2014'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Territory Relativity factor for BI in Territory 21?",
+    "answer": "0.91.",
+    "evidence_hint": "Territory Relativity table, row 21, column BI."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Territory Relativity factor for COMP in Territory 28?",
+    "answer": "1.02.",
+    "evidence_hint": "Territory Relativity table, row 28, column COMP."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate for BI?",
+    "answer": "$11.00.",
+    "evidence_hint": "Base Rates table, column BI."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate for PD?",
+    "answer": "$9.50.",
+    "evidence_hint": "Base Rates table, column PD."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate for PIP?",
+    "answer": "$36.75.",
+    "evidence_hint": "Base Rates table, column PIP."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate for COMP?",
+    "answer": "$50.00.",
+    "evidence_hint": "Base Rates table, column COMP."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Base Rate for COLL?",
+    "answer": "%150.00.",
+    "evidence_hint": "Base Rates table, column COLL."
+  },
+  {
+    "level": "L1",
+    "question": "To how many decimal places have the factors in Sub Class Relativity been increased?",
+    "answer": "Three places.",
+    "evidence_hint": "Sub Class Relativity section, last bullet point."
+  },
+  {
+    "level": "L1",
+    "question": "To how many decimal places have the factors in Increased Limits Relativity been increased?",
+    "answer": "Three places.",
+    "evidence_hint": "Increased Limits Relativity section, last bullet point."
+  },
+  {
+    "level": "L1",
+    "question": "To what percentage have all Homeowner Discount Factors been revised?",
+    "answer": "10%.",
+    "evidence_hint": "Homeowner Discount Factors section."
+  },
+  {
+    "level": "L1",
+    "question": "To what percentage have the Second and Additional Renewal factors been revised?",
+    "answer": "5%.",
+    "evidence_hint": "Loss Free Renewal Discount Factors section."
+  },
+  {
+    "level": "L1",
+    "question": "For which limits do the Liability Limit UM factors change?",
+    "answer": "50/100 and 250/500.",
+    "evidence_hint": "Increased Limits Relativity section, first bullet point."
+  },
+  {
+    "level": "L1",
+    "question": "What is the revised title for the second set of factors in Increased Limits Relativity?",
+    "answer": "Property Damage Limit.",
+    "evidence_hint": "Increased Limits Relativity section, second bullet point."
+  },
+  {
+    "level": "L1",
+    "question": "Which Sub Class is listed under Class A for revisions?",
+    "answer": "Sub Class SD.",
+    "evidence_hint": "Sub Class Relativity section, first sub-bullet."
+  },
+  {
+    "level": "L1",
+    "question": "Which Sub Class is listed under Class D for revisions?",
+    "answer": "Sub Class AS.",
+    "evidence_hint": "Sub Class Relativity section, fifth sub-bullet."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Territory Relativity factors for PL and MP in Territory 21?",
+    "answer": "Both are 0.91.",
+    "evidence_hint": "Territory Relativity table, row 21, columns PL and MP."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Territory Relativity factors for UM and UMPD in Territory 28?",
+    "answer": "Both are 0.97.",
+    "evidence_hint": "Territory Relativity table, row 28, columns UM and UMPD."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Base Rates for BI and PD combined?",
+    "answer": "$11.00 for BI and $9.50 for PD.",
+    "evidence_hint": "Base Rates table, columns BI and PD."
+  },
+  {
+    "level": "L2",
+    "question": "Which two sub classes are listed for revisions under Class B?",
+    "answer": "Sub Class CR and Sub Class SD.",
+    "evidence_hint": "Sub Class Relativity section, second and third sub-bullets."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverages are revised for Class A, Sub Class SD?",
+    "answer": "Comp, Coll, UM, UMPD.",
+    "evidence_hint": "Sub Class Relativity section, first sub-bullet."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverages are revised for Class B, Sub Class CR?",
+    "answer": "Comp, UM, UMPD.",
+    "evidence_hint": "Sub Class Relativity section, second sub-bullet."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverages are revised for Class B, Sub Class SD?",
+    "answer": "Comp, Coll.",
+    "evidence_hint": "Sub Class Relativity section, third sub-bullet."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverages are revised for Class C, Sub Class CR?",
+    "answer": "MP, PIP, UM, UMPD.",
+    "evidence_hint": "Sub Class Relativity section, fourth sub-bullet."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverages are revised for Class D, Sub Class AS?",
+    "answer": "UM, UMPD.",
+    "evidence_hint": "Sub Class Relativity section, fifth sub-bullet."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two effective dates requested in the introductory paragraph?",
+    "answer": "12/02/2014 for new business and 12/24/2014 for renewal business.",
+    "evidence_hint": "First paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COMP relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.80 for Territory 21 and 1.02 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column COMP."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COLL relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.94 for Territory 21 and 1.05 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column COLL."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PIP relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column PIP."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column PD."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column BI."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PL relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column PL."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column MP."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UM relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column UM."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMPD relativity for Territory 21 and Territory 28 respectively?",
+    "answer": "0.91 for Territory 21 and 0.97 for Territory 28.",
+    "evidence_hint": "Territory Relativity table, column UMPD."
+  },
+  {
+    "level": "L2",
+    "question": "Which two sections mention increasing decimals to three places for system requirements?",
+    "answer": "Sub Class Relativity and Increased Limits Relativity.",
+    "evidence_hint": "Last bullet points in both the Sub Class Relativity and Increased Limits Relativity sections."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Base Rate for COMP and its corresponding Territory 21 relativity?",
+    "answer": "The Base Rate is $50.00 and the Territory 21 relativity is 0.80.",
+    "evidence_hint": "Base Rates table (COMP column) and Territory Relativity table (row 21, COMP column)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Base Rate for COLL and its corresponding Territory 28 relativity?",
+    "answer": "The Base Rate is %150.00 and the Territory 28 relativity is 1.05.",
+    "evidence_hint": "Base Rates table (COLL column) and Territory Relativity table (row 28, COLL column)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Base Rate for PIP and its corresponding Territory 21 relativity?",
+    "answer": "The Base Rate is $36.75 and the Territory 21 relativity is 0.91.",
+    "evidence_hint": "Base Rates table (PIP column) and Territory Relativity table (row 21, PIP column)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Base Rate for BI and its corresponding Territory 28 relativity?",
+    "answer": "The Base Rate is $11.00 and the Territory 28 relativity is 0.97.",
+    "evidence_hint": "Base Rates table (BI column) and Territory Relativity table (row 28, BI column)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Base Rate for PD and its corresponding Territory 21 relativity?",
+    "answer": "The Base Rate is $9.50 and the Territory 21 relativity is 0.91.",
+    "evidence_hint": "Base Rates table (PD column) and Territory Relativity table (row 21, PD column)."
+  },
+  {
+    "level": "L2",
+    "question": "Which class and sub class revisions mention both UM and UMPD?",
+    "answer": "Class A Sub Class SD, Class B Sub Class CR, Class C Sub Class CR, and Class D Sub Class AS.",
+    "evidence_hint": "Sub Class Relativity section, sub-bullets 1, 2, 4, and 5."
+  },
+  {
+    "level": "L2",
+    "question": "Which class and sub class revisions mention Comp?",
+    "answer": "Class A Sub Class SD, Class B Sub Class CR, and Class B Sub Class SD.",
+    "evidence_hint": "Sub Class Relativity section, sub-bullets 1, 2, and 3."
+  },
+  {
+    "level": "L2",
+    "question": "Which class and sub class revisions mention Coll?",
+    "answer": "Class A Sub Class SD and Class B Sub Class SD.",
+    "evidence_hint": "Sub Class Relativity section, sub-bullets 1 and 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the original title and the revised title for the second set of factors in Increased Limits Relativity?",
+    "answer": "The original title was Liability Limit and the revised title is Property Damage Limit.",
+    "evidence_hint": "Increased Limits Relativity section, second bullet point."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two discount factors mentioned and their revised percentages?",
+    "answer": "Homeowner Discount Factors revised to 10%, and Loss Free Renewal Discount Factors revised to 5%.",
+    "evidence_hint": "Homeowner Discount Factors and Loss Free Renewal Discount Factors sections."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the Territory Relativity table?",
+    "answer": "10 columns.",
+    "evidence_hint": "Count of columns in the Territory Relativity table (Territory + 9 coverages)."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the Base Rates table?",
+    "answer": "5 columns.",
+    "evidence_hint": "Count of columns in the Base Rates table (BI, PD, PIP, COMP, COLL)."
+  },
+  {
+    "level": "L3",
+    "question": "Which territory has higher relativity factors across all coverages?",
+    "answer": "Territory 28.",
+    "evidence_hint": "Comparing row 21 and row 28 in the Territory Relativity table; row 28 values are consistently higher."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the BI relativity factor between Territory 28 and Territory 21?",
+    "answer": "0.06.",
+    "evidence_hint": "Territory 28 BI (0.97) minus Territory 21 BI (0.91)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the COMP relativity factor between Territory 28 and Territory 21?",
+    "answer": "0.22.",
+    "evidence_hint": "Territory 28 COMP (1.02) minus Territory 21 COMP (0.80)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the COLL relativity factor between Territory 28 and Territory 21?",
+    "answer": "0.11.",
+    "evidence_hint": "Territory 28 COLL (1.05) minus Territory 21 COLL (0.94)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest relativity factor in Territory 21?",
+    "answer": "COMP, with a factor of 0.80.",
+    "evidence_hint": "Comparing all values in row 21 of the Territory Relativity table."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest relativity factor in Territory 28?",
+    "answer": "COLL, with a factor of 1.05.",
+    "evidence_hint": "Comparing all values in row 28 of the Territory Relativity table."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any relativity factors in Territory 21 that are greater than 1.00?",
+    "answer": "No, the highest factor is 0.94 (COLL).",
+    "evidence_hint": "Reviewing all values in row 21 of the Territory Relativity table."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any relativity factors in Territory 28 that are less than 1.00?",
+    "answer": "Yes, several coverages (BI, PD, PL, MP, PIP, UM, UMPD) have a factor of 0.97.",
+    "evidence_hint": "Reviewing all values in row 28 of the Territory Relativity table."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverages in Territory 28 have a relativity factor greater than 1.00?",
+    "answer": "COMP (1.02) and COLL (1.05).",
+    "evidence_hint": "Reviewing row 28 of the Territory Relativity table for values > 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages in Territory 21 share the exact same relativity factor of 0.91?",
+    "answer": "Seven coverages (BI, PD, PL, MP, PIP, UM, UMPD).",
+    "evidence_hint": "Counting the occurrences of 0.91 in row 21 of the Territory Relativity table."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages in Territory 28 share the exact same relativity factor of 0.97?",
+    "answer": "Seven coverages (BI, PD, PL, MP, PIP, UM, UMPD).",
+    "evidence_hint": "Counting the occurrences of 0.97 in row 28 of the Territory Relativity table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Base Rates for BI and PD?",
+    "answer": "$20.50.",
+    "evidence_hint": "Adding Base Rate BI ($11.00) and PD ($9.50)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Base Rates for PIP and COMP?",
+    "answer": "$86.75.",
+    "evidence_hint": "Adding Base Rate PIP ($36.75) and COMP ($50.00)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Base Rate is expressed as a percentage rather than a dollar amount?",
+    "answer": "COLL, which is listed as %150.00.",
+    "evidence_hint": "Base Rates table, COLL column uses a '%' symbol instead of '$'."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the dollar-based Base Rates from highest to lowest.",
+    "answer": "COMP ($50.00), PIP ($36.75), BI ($11.00), PD ($9.50).",
+    "evidence_hint": "Sorting the dollar values in the Base Rates table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest dollar-based Base Rates?",
+    "answer": "$40.50.",
+    "evidence_hint": "Highest is COMP ($50.00) minus lowest is PD ($9.50)."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are between the new business effective date and the renewal business date?",
+    "answer": "22 days.",
+    "evidence_hint": "Calculating the difference between 12/02/2014 and 12/24/2014."
+  },
+  {
+    "level": "L3",
+    "question": "Which Sub Class is revised in both Class A and Class B?",
+    "answer": "Sub Class SD.",
+    "evidence_hint": "Sub Class Relativity section lists 'Class A, Sub Class SD' and 'Class B, Sub Class SD'."
+  },
+  {
+    "level": "L3",
+    "question": "Which Sub Class is revised in both Class B and Class C?",
+    "answer": "Sub Class CR.",
+    "evidence_hint": "Sub Class Relativity section lists 'Class B, Sub Class CR' and 'Class C, Sub Class CR'."
+  },
+  {
+    "level": "L3",
+    "question": "Does Class D have any revisions for Comp or Coll?",
+    "answer": "No, Class D Sub Class AS only lists UM and UMPD.",
+    "evidence_hint": "Sub Class Relativity section, fifth sub-bullet."
+  },
+  {
+    "level": "L3",
+    "question": "Does Class C have any revisions for Comp or Coll?",
+    "answer": "No, Class C Sub Class CR only lists MP, PIP, UM, and UMPD.",
+    "evidence_hint": "Sub Class Relativity section, fourth sub-bullet."
+  },
+  {
+    "level": "L3",
+    "question": "How many total bullet points are listed under the Sub Class Relativity section?",
+    "answer": "Seven bullet points.",
+    "evidence_hint": "Counting the main bullets and sub-bullets under Sub Class Relativity."
+  },
+  {
+    "level": "L3",
+    "question": "How many total bullet points are listed under the Increased Limits Relativity section?",
+    "answer": "Three bullet points.",
+    "evidence_hint": "Counting the bullets under Increased Limits Relativity."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Homeowner Discount Factor to the Loss Free Renewal Discount Factor?",
+    "answer": "2:1.",
+    "evidence_hint": "Homeowner Discount is 10% and Loss Free Renewal is 5%."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy has a Base Rate for COMP of $50.00, what is the adjusted rate for Territory 21 before other factors?",
+    "answer": "$40.00.",
+    "evidence_hint": "Multiplying Base Rate COMP ($50.00) by Territory 21 COMP relativity (0.80)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy has a Base Rate for COMP of $50.00, what is the adjusted rate for Territory 28 before other factors?",
+    "answer": "$51.00.",
+    "evidence_hint": "Multiplying Base Rate COMP ($50.00) by Territory 28 COMP relativity (1.02)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy has a Base Rate for BI of $11.00, what is the adjusted rate for Territory 21 before other factors?",
+    "answer": "$10.01.",
+    "evidence_hint": "Multiplying Base Rate BI ($11.00) by Territory 21 BI relativity (0.91)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy has a Base Rate for PD of $9.50, what is the adjusted rate for Territory 28 before other factors?",
+    "answer": "$9.215.",
+    "evidence_hint": "Multiplying Base Rate PD ($9.50) by Territory 28 PD relativity (0.97)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Base Rate of $36.75 and what is its Territory 28 relativity?",
+    "answer": "PIP, and its Territory 28 relativity is 0.97.",
+    "evidence_hint": "Matching $36.75 in Base Rates to PIP, then looking up PIP in Territory 28."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Base Rate of $50.00 and what is its Territory 21 relativity?",
+    "answer": "COMP, and its Territory 21 relativity is 0.80.",
+    "evidence_hint": "Matching $50.00 in Base Rates to COMP, then looking up COMP in Territory 21."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages are listed in the Territory Relativity table that are NOT listed in the Base Rates table?",
+    "answer": "Four coverages (PL, MP, UM, UMPD).",
+    "evidence_hint": "Comparing the 9 coverages in Territory Relativity to the 5 coverages in Base Rates."
+  },
+  {
+    "level": "L3",
+    "question": "Are all coverages in the Base Rates table present in the Territory Relativity table?",
+    "answer": "Yes, BI, PD, PIP, COMP, and COLL are all present in both tables.",
+    "evidence_hint": "Cross-referencing the columns of both tables."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the BI and PD relativity factors for Territory 21?",
+    "answer": "0.91.",
+    "evidence_hint": "Both BI and PD are 0.91 in Territory 21, so the average is 0.91."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the COMP and COLL relativity factors for Territory 28?",
+    "answer": "1.035.",
+    "evidence_hint": "COMP is 1.02 and COLL is 1.05 in Territory 28. (1.02 + 1.05) / 2 = 1.035."
+  },
+  {
+    "level": "L3",
+    "question": "Which section contains the most bullet points?",
+    "answer": "Sub Class Relativity.",
+    "evidence_hint": "Counting bullets: Sub Class Relativity has 7, Increased Limits has 3, others have 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which sections contain exactly one bullet point?",
+    "answer": "Homeowner Discount Factors and Loss Free Renewal Discount Factors.",
+    "evidence_hint": "Reviewing the document structure for single-bullet sections."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of specific Class/Sub Class combinations listed for revisions?",
+    "answer": "Five combinations.",
+    "evidence_hint": "Counting the sub-bullets under Sub Class Relativity (A/SD, B/CR, B/SD, C/CR, D/AS)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the phrase 'The decimals for all factors have been increased to three places for our system requirements.' appear?",
+    "answer": "Twice.",
+    "evidence_hint": "It appears at the end of both the Sub Class Relativity and Increased Limits Relativity sections."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverages are revised for Class A Sub Class SD but NOT for Class B Sub Class SD?",
+    "answer": "UM and UMPD.",
+    "evidence_hint": "Comparing Class A SD (Comp, Coll, UM, UMPD) to Class B SD (Comp, Coll)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverages are revised for Class B Sub Class CR but NOT for Class C Sub Class CR?",
+    "answer": "Comp.",
+    "evidence_hint": "Comparing Class B CR (Comp, UM, UMPD) to Class C CR (MP, PIP, UM, UMPD)."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverages are revised for Class C Sub Class CR but NOT for Class B Sub Class CR?",
+    "answer": "MP and PIP.",
+    "evidence_hint": "Comparing Class C CR (MP, PIP, UM, UMPD) to Class B CR (Comp, UM, UMPD)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Homeowner Discount Factor and the Loss Free Renewal Discount Factor?",
+    "answer": "5%.",
+    "evidence_hint": "Homeowner Discount is 10% minus Loss Free Renewal Discount of 5%."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Base Rate for COLL a fixed dollar amount?",
+    "answer": "No, it is a percentage (%150.00).",
+    "evidence_hint": "Base Rates table, COLL column shows '%150.00' instead of a dollar sign."
+  },
+  {
+    "level": "L3",
+    "question": "Which territory has a COMP relativity factor less than 1.00?",
+    "answer": "Territory 21.",
+    "evidence_hint": "Territory 21 COMP is 0.80, while Territory 28 COMP is 1.02."
+  },
+  {
+    "level": "L3",
+    "question": "Which territory has a COLL relativity factor greater than 1.00?",
+    "answer": "Territory 28.",
+    "evidence_hint": "Territory 28 COLL is 1.05, while Territory 21 COLL is 0.94."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Territory 21 and Territory 28 relativity factors for BI?",
+    "answer": "1.88.",
+    "evidence_hint": "Adding Territory 21 BI (0.91) and Territory 28 BI (0.97)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Territory 21 and Territory 28 relativity factors for COMP?",
+    "answer": "1.82.",
+    "evidence_hint": "Adding Territory 21 COMP (0.80) and Territory 28 COMP (1.02)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Territory 21 and Territory 28 relativity factors for COLL?",
+    "answer": "1.99.",
+    "evidence_hint": "Adding Territory 21 COLL (0.94) and Territory 28 COLL (1.05)."
+  }
+]

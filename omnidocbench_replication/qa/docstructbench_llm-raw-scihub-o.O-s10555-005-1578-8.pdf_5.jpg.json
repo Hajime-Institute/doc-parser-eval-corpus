@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 3?",
+    "answer": "The expression of PKC isoforms in human melanoma cells in vivo",
+    "evidence_hint": "Table 3 title"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'ALM' stand for in the footnotes of Table 3?",
+    "answer": "acral lentiginous melanoma",
+    "evidence_hint": "Table 3 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'SSM' stand for in the footnotes of Table 3?",
+    "answer": "superficial spreading melanoma",
+    "evidence_hint": "Table 3 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'NS' stand for in the footnotes of Table 3?",
+    "answer": "not stated",
+    "evidence_hint": "Table 3 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'W' stand for in the detection column footnotes of Table 3?",
+    "answer": "Western blot",
+    "evidence_hint": "Table 3 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'I' stand for in the detection column footnotes of Table 3?",
+    "answer": "immunohistochemistry",
+    "evidence_hint": "Table 3 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'N' stand for in the footnotes of Table 2?",
+    "answer": "Northern blot",
+    "evidence_hint": "Table 2 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'F' stand for in the footnotes of Table 2?",
+    "answer": "Flow cytometry",
+    "evidence_hint": "Table 2 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'R' stand for in the footnotes of Table 2?",
+    "answer": "Reverse transcription-polymerase chain reaction",
+    "evidence_hint": "Table 2 footnotes"
+  },
+  {
+    "level": "L1",
+    "question": "What is the reference number for the B16-F1 (metastatic) cell line in Table 2?",
+    "answer": "[38]",
+    "evidence_hint": "Table 2, B16-F1 (metastatic) row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the reference number for the SK-Mel 28 (metastatic) cell line in Table 2?",
+    "answer": "[29]",
+    "evidence_hint": "Table 2, SK-Mel 28 (metastatic) row"
+  },
+  {
+    "level": "L1",
+    "question": "Which yeast-derived extracellular glycolipid is mentioned in the text?",
+    "answer": "mannosylerythiritol lipid",
+    "evidence_hint": "Main text, right column"
+  },
+  {
+    "level": "L1",
+    "question": "What cell line does mannosylerythiritol lipid induce differentiation in, according to the text?",
+    "answer": "HL-60 promyelocytic leukemia cells",
+    "evidence_hint": "Main text, right column"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the top right of the document?",
+    "answer": "291",
+    "evidence_hint": "Top right header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the first column in Table 2?",
+    "answer": "Cell line",
+    "evidence_hint": "Table 2 headers"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the first column in Table 3?",
+    "answer": "Origin",
+    "evidence_hint": "Table 3 headers"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the second column in Table 3?",
+    "answer": "Clinical type*",
+    "evidence_hint": "Table 3 headers"
+  },
+  {
+    "level": "L1",
+    "question": "Which PKC isoform is indispensable for tyrosinase activity according to the text?",
+    "answer": "the β isoform",
+    "evidence_hint": "Main text, left column"
+  },
+  {
+    "level": "L1",
+    "question": "Which PKC isoform is increased in murine B16 melanoma cells treated with retinoic acid?",
+    "answer": "the α isoform",
+    "evidence_hint": "Main text, left column"
+  },
+  {
+    "level": "L1",
+    "question": "What does '***' denote in the footnotes of Table 3?",
+    "answer": "Not determined.",
+    "evidence_hint": "Table 3 footnotes"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what detection methods are used for the A375 (primary) cell line?",
+    "answer": "W, R",
+    "evidence_hint": "Table 2, A375 (primary) row, Detection column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the α isoform expression for B16-BL6 (metastatic) from reference [46]?",
+    "answer": "ND",
+    "evidence_hint": "Table 2, B16-BL6 (metastatic) row, Ref [46], α column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the clinical type for the Primary origin from reference [25]?",
+    "answer": "ALM",
+    "evidence_hint": "Table 3, Primary row, Ref [25], Clinical type column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what detection method is used for Metastatic SSM from reference [28]?",
+    "answer": "W",
+    "evidence_hint": "Table 3, Metastatic SSM row, Ref [28], Detection column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the γ isoform expression for Metastatic NS (5 cases) from reference [27]?",
+    "answer": "ND",
+    "evidence_hint": "Table 3, Metastatic NS (5 cases) row, Ref [27], γ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the δ isoform expression for WM115 (primary)?",
+    "answer": "ND",
+    "evidence_hint": "Table 2, WM115 (primary) row, δ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the ε isoform expression for SK-Mel 28 (metastatic)?",
+    "answer": "+",
+    "evidence_hint": "Table 2, SK-Mel 28 (metastatic) row, ε column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the ζ isoform expression for B16 (metastatic) from reference [44]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [44], ζ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the α isoform expression for Primary ALM (11 cases) from reference [36]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Primary ALM (11 cases) row, Ref [36], α column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the βI/βII isoform expression for Metastatic Unknown from reference [25]?",
+    "answer": "-",
+    "evidence_hint": "Table 3, Metastatic Unknown row, Ref [25], βI/βII column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the θ isoform expression for Metastatic ALM (2cases) from reference [28]?",
+    "answer": "-",
+    "evidence_hint": "Table 3, Metastatic ALM (2cases) row, Ref [28], θ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the λ/ι isoform expression for Metastatic NS (5 cases) from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Metastatic NS (5 cases) row, Ref [28], λ/ι column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the η isoform expression for B16 (metastatic) from reference [41]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [41], η column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the θ isoform expression for B16 (metastatic) from reference [43]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [43], θ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the γ isoform expression for B16 (metastatic) from reference [37]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [37], γ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the βI/βII isoform expression for B16 (metastatic) from reference [39]?",
+    "answer": "-",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [39], βI/βII column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what detection method is used for B16 (metastatic) from reference [30]?",
+    "answer": "W",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [30], Detection column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what detection method is used for B16 (metastatic) from reference [39]?",
+    "answer": "N",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [39], Detection column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the clinical type for the Metastatic origin from reference [25]?",
+    "answer": "Unknown",
+    "evidence_hint": "Table 3, Metastatic row, Ref [25], Clinical type column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the ε isoform expression for Primary ALM from reference [25]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Primary ALM row, Ref [25], ε column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the δ isoform expression for Metastatic SSM from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Metastatic SSM row, Ref [28], δ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the ζ isoform expression for Primary SSM (7 cases) from reference [36]?",
+    "answer": "ND",
+    "evidence_hint": "Table 3, Primary SSM (7 cases) row, Ref [36], ζ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the η isoform expression for Metastatic ALM (2 cases) from reference [36]?",
+    "answer": "ND",
+    "evidence_hint": "Table 3, Metastatic ALM (2 cases) row, Ref [36], η column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the α isoform expression for WM1205Lu (metastatic)?",
+    "answer": "+",
+    "evidence_hint": "Table 2, WM1205Lu (metastatic) row, α column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the λ/ι isoform expression for B16 (metastatic) from reference [41]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [41], λ/ι column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the ε isoform expression for B16-BL6 (metastatic) from reference [45]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16-BL6 (metastatic) row, Ref [45], ε column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the δ isoform expression for B16 (metastatic) from reference [44]?",
+    "answer": "+",
+    "evidence_hint": "Table 2, B16 (metastatic) row, Ref [44], δ column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what detection method is used for Primary ALM from reference [36]?",
+    "answer": "I",
+    "evidence_hint": "Table 3, Primary ALM row, Ref [36], Detection column"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the α isoform expression for Metastatic NS (5 cases) from reference [27] where βI/βII is '-'?",
+    "answer": "ND",
+    "evidence_hint": "Table 3, Metastatic NS (5 cases) row, Ref [27], second row for this ref"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the βI/βII isoform expression for Metastatic NS (5 cases) from reference [27] where α is 'ND' and it is the first row for this reference?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Metastatic NS (5 cases) row, Ref [27], first row for this ref"
+  },
+  {
+    "level": "L3",
+    "question": "How many cell lines in Table 2 use both Western blot and Reverse transcription-polymerase chain reaction for detection?",
+    "answer": "Two cell lines: SK-Mel 28 (metastatic) and A375 (primary).",
+    "evidence_hint": "Table 2, Detection column, count rows with 'W, R'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which murine cell line from reference [46] has a '-' expression for the δ isoform?",
+    "answer": "B16-BL6 (metastatic)",
+    "evidence_hint": "Table 2, Ref [46] row, check δ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, how many rows correspond to the 'Primary' origin?",
+    "answer": "Four rows.",
+    "evidence_hint": "Table 3, Origin column, count 'Primary'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, how many rows correspond to the 'Metastatic' origin?",
+    "answer": "Eight rows.",
+    "evidence_hint": "Table 3, Origin column, count 'Metastatic'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which reference number is associated with the most rows?",
+    "answer": "Reference [36] is associated with six rows.",
+    "evidence_hint": "Table 3, Reference column, count occurrences of each ref"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the total number of cases explicitly mentioned in the 'Clinical type*' column for reference [36]?",
+    "answer": "22 cases (11 ALM + 7 SSM + 2 ALM + 2 SSM).",
+    "evidence_hint": "Table 3, Ref [36] rows, sum numbers in Clinical type column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the total number of cases explicitly mentioned in the 'Clinical type*' column for reference [27]?",
+    "answer": "10 cases (5 NS + 5 NS).",
+    "evidence_hint": "Table 3, Ref [27] rows, sum numbers in Clinical type column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the total number of cases explicitly mentioned in the 'Clinical type*' column for reference [28]?",
+    "answer": "7 cases (5 NS + 2 ALM).",
+    "evidence_hint": "Table 3, Ref [28] rows, sum numbers in Clinical type column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, how many times is the exact cell line name 'B16 (metastatic)' listed under the Murine category?",
+    "answer": "Eight times.",
+    "evidence_hint": "Table 2, Cell line column, count exact matches for 'B16 (metastatic)'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16 (metastatic) shows '+' expression for the λ/ι isoform?",
+    "answer": "Reference [41].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, find '+' in λ/ι column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16 (metastatic) shows '+' expression for the βI/βII isoform?",
+    "answer": "Reference [43].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, find '+' in βI/βII column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, how many references for the exact cell line 'B16 (metastatic)' show '-' expression for the βI/βII isoform?",
+    "answer": "Five references: [37], [39], [30], [41], and [44].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, count '-' in βI/βII column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16 (metastatic) shows '-' expression for the ε isoform?",
+    "answer": "Reference [30] and [44].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, find '-' in ε column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16 (metastatic) shows '-' expression for the η isoform?",
+    "answer": "Reference [44].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, find '-' in η column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which clinical types under the Metastatic origin from reference [28] have identical PKC isoform expression profiles?",
+    "answer": "Metastatic NS (5 cases) and Metastatic ALM (2cases) have identical profiles (+, +, -, +, +, +, -, +, +).",
+    "evidence_hint": "Table 3, Ref [28] rows, compare isoform columns"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, how does the PKC isoform expression profile of Metastatic SSM from reference [28] differ from Metastatic NS (5 cases) from the same reference?",
+    "answer": "Metastatic SSM has '-' for the η isoform, while Metastatic NS has '+'.",
+    "evidence_hint": "Table 3, Ref [28] rows, compare Metastatic SSM and Metastatic NS"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which reference uses only immunohistochemistry (I) for detection?",
+    "answer": "Reference [27] and [36].",
+    "evidence_hint": "Table 3, Detection column, find refs with only 'I'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which reference uses only Western blot (W) for detection?",
+    "answer": "Reference [25] and [28].",
+    "evidence_hint": "Table 3, Detection column, find refs with only 'W'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, how many cell lines/references have '+' for α and 'ND' for all other PKC isoforms?",
+    "answer": "Five: WM115 (primary), WM1205Lu (metastatic), B16-F1 (metastatic) [38], B16 (metastatic) [40], and B16 (metastatic) [42].",
+    "evidence_hint": "Table 2, scan rows for pattern '+, ND, ND, ND, ND, ND, ND, ND, ND'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16-BL6 (metastatic) shows '+' expression for the α isoform?",
+    "answer": "Reference [45].",
+    "evidence_hint": "Table 2, B16-BL6 (metastatic) rows, find '+' in α column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16-BL6 (metastatic) shows 'ND' expression for the α isoform?",
+    "answer": "Reference [46].",
+    "evidence_hint": "Table 2, B16-BL6 (metastatic) rows, find 'ND' in α column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the only PKC isoform that is not 'ND' for Metastatic NS (5 cases) from reference [27] in the first row for this reference?",
+    "answer": "The βI/βII isoform is '+'.",
+    "evidence_hint": "Table 3, Ref [27] first row, scan isoform columns"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the only PKC isoform that is not 'ND' for Metastatic NS (5 cases) from reference [27] in the second row for this reference?",
+    "answer": "The βI/βII isoform is '-'.",
+    "evidence_hint": "Table 3, Ref [27] second row, scan isoform columns"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, how many rows from reference [36] have '+' expression for the α isoform?",
+    "answer": "Five rows.",
+    "evidence_hint": "Table 3, Ref [36] rows, count '+' in α column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which row from reference [36] has '-' expression for the α isoform?",
+    "answer": "Primary ALM.",
+    "evidence_hint": "Table 3, Ref [36] rows, find '-' in α column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the ζ isoform for all rows from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Ref [28] rows, check ζ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the λ/ι isoform for all rows from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Ref [28] rows, check λ/ι column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the θ isoform for all rows from reference [28]?",
+    "answer": "-",
+    "evidence_hint": "Table 3, Ref [28] rows, check θ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the γ isoform for all rows from reference [28]?",
+    "answer": "-",
+    "evidence_hint": "Table 3, Ref [28] rows, check γ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the α isoform for all rows from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Ref [28] rows, check α column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the βI/βII isoform for all rows from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Ref [28] rows, check βI/βII column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the δ isoform for all rows from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Ref [28] rows, check δ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the expression of the ε isoform for all rows from reference [28]?",
+    "answer": "+",
+    "evidence_hint": "Table 3, Ref [28] rows, check ε column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which reference for B16 (metastatic) uses Northern blot (N) for detection?",
+    "answer": "References [37] and [39].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, find 'N' in Detection column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, how many references for the exact cell line 'B16 (metastatic)' use Western blot (W) for detection?",
+    "answer": "Six references: [30], [40], [41], [42], [43], and [44].",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, count 'W' in Detection column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the α isoform for all cell lines listed before the Murine category?",
+    "answer": "+",
+    "evidence_hint": "Table 2, rows before 'Murine', check α column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the γ isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "-",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check γ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the δ isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "+",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check δ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the ε isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "+",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check ε column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the η isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "ND",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check η column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the θ isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "+",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check θ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the ζ isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "+",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check ζ column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the expression of the λ/ι isoform for SK-Mel 28 (metastatic) and A375 (primary)?",
+    "answer": "ND",
+    "evidence_hint": "Table 2, SK-Mel 28 and A375 rows, check λ/ι column"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the sum of all explicitly numbered ALM cases?",
+    "answer": "15 cases (11 Primary + 2 Metastatic + 2 Metastatic).",
+    "evidence_hint": "Table 3, Clinical type column, sum numbers associated with ALM"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the sum of all explicitly numbered SSM cases?",
+    "answer": "9 cases (7 Primary + 2 Metastatic).",
+    "evidence_hint": "Table 3, Clinical type column, sum numbers associated with SSM"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, what is the sum of all explicitly numbered NS cases?",
+    "answer": "15 cases (5 Metastatic + 5 Metastatic + 5 Metastatic).",
+    "evidence_hint": "Table 3, Clinical type column, sum numbers associated with NS"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, how many total references are cited for the exact cell line 'B16 (metastatic)'?",
+    "answer": "Eight references.",
+    "evidence_hint": "Table 2, count rows exactly named 'B16 (metastatic)'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which origin category has the most rows associated with reference [36]?",
+    "answer": "Primary, with three rows.",
+    "evidence_hint": "Table 3, Ref [36] rows, count by Origin category"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which origin category has the most rows associated with reference [28]?",
+    "answer": "Metastatic, with three rows.",
+    "evidence_hint": "Table 3, Ref [28] rows, count by Origin category"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the ratio of Northern blot (N) to Western blot (W) detection methods used specifically for the rows labeled exactly 'B16 (metastatic)'?",
+    "answer": "2 to 6.",
+    "evidence_hint": "Table 2, B16 (metastatic) rows, count 'N' and 'W' in Detection column"
+  }
+]

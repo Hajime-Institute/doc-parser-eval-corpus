@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What company is listed at the top of the document?",
+    "answer": "CHICAGO TITLE INSURANCE COMPANY",
+    "evidence_hint": "Top of the page header."
+  },
+  {
+    "level": "L1",
+    "question": "What chapter is this document from?",
+    "answer": "Chapter 8",
+    "evidence_hint": "Title reads 'Chapter 8 Escrow Fees and Charges Applicable to Zone 7'."
+  },
+  {
+    "level": "L1",
+    "question": "What zone do these escrow fees and charges apply to?",
+    "answer": "Zone 7",
+    "evidence_hint": "Title reads 'Chapter 8 Escrow Fees and Charges Applicable to Zone 7'."
+  },
+  {
+    "level": "L1",
+    "question": "Which county is specified for Zone 7?",
+    "answer": "Imperial County",
+    "evidence_hint": "Text below the chapter title reads '(Imperial County)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section 8.0?",
+    "answer": "Residential Sale Escrow Services",
+    "evidence_hint": "Section 8.0 heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base escrow rate for a residential sale up to $1,000,000?",
+    "answer": "$300",
+    "evidence_hint": "Table in 8.0, row 1: '$300 base plus $3.00 per thousand'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the per thousand rate added to the base for sales up to $1,000,000?",
+    "answer": "$3.00",
+    "evidence_hint": "Table in 8.0, row 1: '$300 base plus $3.00 per thousand'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum escrow rate for a residential sale over $1,000,000?",
+    "answer": "$3,300",
+    "evidence_hint": "Table in 8.0, row 2: 'Minimum $3,300'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section 8.1?",
+    "answer": "Residential Loan Escrow Services (including refinance)",
+    "evidence_hint": "Section 8.1 heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the escrow rate for a residential loan transaction amount of $0-$250,000?",
+    "answer": "$400.00",
+    "evidence_hint": "Table in 8.1, row 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the escrow rate for a residential loan transaction amount of $250,001-$500,000?",
+    "answer": "$450.00",
+    "evidence_hint": "Table in 8.1, row 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the escrow rate for a residential loan transaction amount of $500,001-$750,000?",
+    "answer": "$500.00",
+    "evidence_hint": "Table in 8.1, row 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the escrow rate for a residential loan transaction amount of $750,001-$1,500,000?",
+    "answer": "$550.00",
+    "evidence_hint": "Table in 8.1, row 4."
+  },
+  {
+    "level": "L1",
+    "question": "What is the escrow rate for a residential loan transaction amount of $1,500,001-$3,000,000?",
+    "answer": "$650.00",
+    "evidence_hint": "Table in 8.1, row 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the escrow rate for a residential loan transaction amount of $3,000,001-$5,000,000?",
+    "answer": "$750.00",
+    "evidence_hint": "Table in 8.1, row 6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum escrow rate for a residential loan over $5,000,000?",
+    "answer": "$750.00",
+    "evidence_hint": "Table in 8.1, row 7: 'Minimum $750.00'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section 8.2?",
+    "answer": "Relocation Escrow Rate",
+    "evidence_hint": "Section 8.2 heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the charge that may be applied for relocation escrow?",
+    "answer": "$900.00",
+    "evidence_hint": "Text in 8.2: 'a charge of $900.00 may be applied'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the effective date of this document?",
+    "answer": "August 30, 2010",
+    "evidence_hint": "Footer text: 'Effective: August 30, 2010'."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom?",
+    "answer": "29",
+    "evidence_hint": "Page number 29 is centered above the footer."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.0, what deleted value corresponds to the current $300 base rate?",
+    "answer": "400",
+    "evidence_hint": "Callout 'Deleted: 400' points to '$300'."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.0, what deleted value corresponds to the current $3.00 per thousand rate?",
+    "answer": "4.00",
+    "evidence_hint": "Callout 'Deleted: 4.00' points to '$3.00'."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.0, what deleted value corresponds to the current $3,300 minimum rate?",
+    "answer": "4,400",
+    "evidence_hint": "Callout 'Deleted: 4,400' points to '$3,300'."
+  },
+  {
+    "level": "L2",
+    "question": "For a residential sale over $1,000,000, what must be done if additional charges are to be made?",
+    "answer": "They must be agreed to by the customer in writing.",
+    "evidence_hint": "Table in 8.0, row 2 text."
+  },
+  {
+    "level": "L2",
+    "question": "What does 'in writing' include according to the text in section 8.0?",
+    "answer": "Customer’s approval of settlement statement.",
+    "evidence_hint": "Table in 8.0, row 2 text."
+  },
+  {
+    "level": "L2",
+    "question": "For a residential loan over $5,000,000, what are additional charges based on?",
+    "answer": "The costs incurred and additional responsibilities assumed by the Company.",
+    "evidence_hint": "Table in 8.1, row 7 text."
+  },
+  {
+    "level": "L2",
+    "question": "What types of properties does the Relocation Escrow Rate apply to?",
+    "answer": "Relocation 1-to-4 family residential properties.",
+    "evidence_hint": "Text in section 8.2."
+  },
+  {
+    "level": "L2",
+    "question": "Which section includes refinance in its title?",
+    "answer": "Section 8.1 Residential Loan Escrow Services.",
+    "evidence_hint": "Heading of 8.1 includes '(including refinance)'."
+  },
+  {
+    "level": "L2",
+    "question": "How many transaction amount tiers are listed with fixed dollar escrow rates in section 8.1?",
+    "answer": "Six tiers.",
+    "evidence_hint": "Count of rows in 8.1 table before the 'Over $5,000,000' row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the escrow rate between the $0-$250,000 tier and the $250,001-$500,000 tier in section 8.1?",
+    "answer": "$50.00",
+    "evidence_hint": "$450.00 - $400.00 = $50.00."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the escrow rate between the $500,001-$750,000 tier and the $750,001-$1,500,000 tier?",
+    "answer": "$50.00",
+    "evidence_hint": "$550.00 - $500.00 = $50.00."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the escrow rate between the $1,500,001-$3,000,000 tier and the $3,000,001-$5,000,000 tier?",
+    "answer": "$100.00",
+    "evidence_hint": "$750.00 - $650.00 = $100.00."
+  },
+  {
+    "level": "L2",
+    "question": "Which transaction amount tier in section 8.1 has an escrow rate of $650.00?",
+    "answer": "$1,500,001-$3,000,000",
+    "evidence_hint": "Lookup $650.00 in 8.1 table."
+  },
+  {
+    "level": "L2",
+    "question": "Which transaction amount tier in section 8.1 has an escrow rate of $550.00?",
+    "answer": "$750,001-$1,500,000",
+    "evidence_hint": "Lookup $550.00 in 8.1 table."
+  },
+  {
+    "level": "L2",
+    "question": "Which transaction amount tier in section 8.1 has an escrow rate of $500.00?",
+    "answer": "$500,001-$750,000",
+    "evidence_hint": "Lookup $500.00 in 8.1 table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the state and document title listed in the footer?",
+    "answer": "State of California – Escrow Fees and Charges",
+    "evidence_hint": "Footer text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest fixed escrow rate listed in the table for section 8.1 before the 'Over $5,000,000' category?",
+    "answer": "$750.00",
+    "evidence_hint": "Row 6 of 8.1 table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest fixed escrow rate listed in the table for section 8.1?",
+    "answer": "$400.00",
+    "evidence_hint": "Row 1 of 8.1 table."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.1, what is the maximum transaction amount that qualifies for the $450.00 rate?",
+    "answer": "$500,000",
+    "evidence_hint": "Tier is $250,001-$500,000."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.1, what is the minimum transaction amount that qualifies for the $650.00 rate?",
+    "answer": "$1,500,001",
+    "evidence_hint": "Tier is $1,500,001-$3,000,000."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.1, what is the maximum transaction amount that qualifies for the $550.00 rate?",
+    "answer": "$1,500,000",
+    "evidence_hint": "Tier is $750,001-$1,500,000."
+  },
+  {
+    "level": "L2",
+    "question": "In section 8.1, what is the minimum transaction amount that qualifies for the $750.00 rate?",
+    "answer": "$3,000,001",
+    "evidence_hint": "Tier is $3,000,001-$5,000,000."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $500,000?",
+    "answer": "$450.00",
+    "evidence_hint": "Falls in the $250,001-$500,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $750,000?",
+    "answer": "$500.00",
+    "evidence_hint": "Falls in the $500,001-$750,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $1,500,000?",
+    "answer": "$550.00",
+    "evidence_hint": "Falls in the $750,001-$1,500,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $3,000,000?",
+    "answer": "$650.00",
+    "evidence_hint": "Falls in the $1,500,001-$3,000,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $5,000,000?",
+    "answer": "$750.00",
+    "evidence_hint": "Falls in the $3,000,001-$5,000,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $250,000?",
+    "answer": "$400.00",
+    "evidence_hint": "Falls in the $0-$250,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $250,001?",
+    "answer": "$450.00",
+    "evidence_hint": "Falls in the $250,001-$500,000 tier."
+  },
+  {
+    "level": "L2",
+    "question": "What is the escrow rate for a residential loan of exactly $500,001?",
+    "answer": "$500.00",
+    "evidence_hint": "Falls in the $500,001-$750,000 tier."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $100,000.",
+    "answer": "$600",
+    "evidence_hint": "$300 base + ($3.00 * 100) = $600."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $500,000.",
+    "answer": "$1,800",
+    "evidence_hint": "$300 base + ($3.00 * 500) = $1,800."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $200,000.",
+    "answer": "$900",
+    "evidence_hint": "$300 base + ($3.00 * 200) = $900."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $800,000.",
+    "answer": "$2,700",
+    "evidence_hint": "$300 base + ($3.00 * 800) = $2,700."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $1,000,000.",
+    "answer": "$3,300",
+    "evidence_hint": "$300 base + ($3.00 * 1000) = $3,300."
+  },
+  {
+    "level": "L3",
+    "question": "If the deleted rates were still in effect, what would be the escrow rate for a residential sale of $100,000?",
+    "answer": "$800",
+    "evidence_hint": "400 base + (4.00 * 100) = 800."
+  },
+  {
+    "level": "L3",
+    "question": "If the deleted rates were still in effect, what would be the escrow rate for a residential sale of $500,000?",
+    "answer": "$2,400",
+    "evidence_hint": "400 base + (4.00 * 500) = 2400."
+  },
+  {
+    "level": "L3",
+    "question": "If the deleted rates were still in effect, what would be the escrow rate for a residential sale of $1,000,000?",
+    "answer": "$4,400",
+    "evidence_hint": "400 base + (4.00 * 1000) = 4400."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the base rate for residential sales up to $1,000,000 decrease based on the deleted values?",
+    "answer": "$100",
+    "evidence_hint": "Deleted 400 - current 300 = 100."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the per thousand rate for residential sales up to $1,000,000 decrease based on the deleted values?",
+    "answer": "$1.00",
+    "evidence_hint": "Deleted 4.00 - current 3.00 = 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the minimum rate for residential sales over $1,000,000 decrease based on the deleted values?",
+    "answer": "$1,100",
+    "evidence_hint": "Deleted 4,400 - current 3,300 = 1,100."
+  },
+  {
+    "level": "L3",
+    "question": "For a residential loan of $300,000, how much less is the escrow rate compared to a loan of $600,000?",
+    "answer": "$50.00",
+    "evidence_hint": "$600k is $500.00, $300k is $450.00. Difference is $50.00."
+  },
+  {
+    "level": "L3",
+    "question": "For a residential loan of $1,000,000, how much less is the escrow rate compared to a loan of $2,000,000?",
+    "answer": "$100.00",
+    "evidence_hint": "$2m is $650.00, $1m is $550.00. Difference is $100.00."
+  },
+  {
+    "level": "L3",
+    "question": "For a residential loan of $4,000,000, how much more is the escrow rate compared to a loan of $2,000,000?",
+    "answer": "$100.00",
+    "evidence_hint": "$4m is $750.00, $2m is $650.00. Difference is $100.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total escrow rate for two separate residential loans, one for $200,000 and one for $400,000?",
+    "answer": "$850.00",
+    "evidence_hint": "$400.00 + $450.00 = $850.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total escrow rate for two separate residential loans, one for $600,000 and one for $800,000?",
+    "answer": "$1,050.00",
+    "evidence_hint": "$500.00 + $550.00 = $1,050.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total escrow rate for two separate residential loans, one for $1,600,000 and one for $3,500,000?",
+    "answer": "$1,400.00",
+    "evidence_hint": "$650.00 + $750.00 = $1,400.00."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has a residential sale of $500,000 and a residential loan of $500,000, what is the combined escrow rate?",
+    "answer": "$2,250.00",
+    "evidence_hint": "Sale: $300 + (3*500) = $1800. Loan: $450. Total = $2250.00."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has a residential sale of $1,000,000 and a residential loan of $1,000,000, what is the combined escrow rate?",
+    "answer": "$3,850.00",
+    "evidence_hint": "Sale: $3300. Loan: $550. Total = $3850.00."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has a residential sale of $200,000 and a residential loan of $200,000, what is the combined escrow rate?",
+    "answer": "$1,300.00",
+    "evidence_hint": "Sale: $300 + (3*200) = $900. Loan: $400. Total = $1300.00."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the escrow rate of a $250,000 residential loan to a $250,001 residential loan. What is the difference?",
+    "answer": "$50.00",
+    "evidence_hint": "$450.00 - $400.00 = $50.00."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the escrow rate of a $500,000 residential loan to a $500,001 residential loan. What is the difference?",
+    "answer": "$50.00",
+    "evidence_hint": "$500.00 - $450.00 = $50.00."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the escrow rate of a $750,000 residential loan to a $750,001 residential loan. What is the difference?",
+    "answer": "$50.00",
+    "evidence_hint": "$550.00 - $500.00 = $50.00."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the escrow rate of a $1,500,000 residential loan to a $1,500,001 residential loan. What is the difference?",
+    "answer": "$100.00",
+    "evidence_hint": "$650.00 - $550.00 = $100.00."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the escrow rate of a $3,000,000 residential loan to a $3,000,001 residential loan. What is the difference?",
+    "answer": "$100.00",
+    "evidence_hint": "$750.00 - $650.00 = $100.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the fixed escrow rates listed for the first three tiers in section 8.1?",
+    "answer": "$450.00",
+    "evidence_hint": "($400 + $450 + $500) / 3 = $450.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the fixed escrow rates listed for the last three tiers (before 'Over $5,000,000') in section 8.1?",
+    "answer": "$650.00",
+    "evidence_hint": "($550 + $650 + $750) / 3 = $650.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the relocation escrow rate than the lowest residential loan escrow rate?",
+    "answer": "2.25 times",
+    "evidence_hint": "$900 / $400 = 2.25."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the relocation escrow rate than the highest fixed residential loan escrow rate?",
+    "answer": "$150.00",
+    "evidence_hint": "$900 - $750 = $150.00."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer pays the relocation escrow rate and the minimum rate for a residential sale over $1,000,000, what is the total?",
+    "answer": "$4,200",
+    "evidence_hint": "$900 + $3,300 = $4,200."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer pays the relocation escrow rate and the minimum rate for a residential loan over $5,000,000, what is the total?",
+    "answer": "$1,650",
+    "evidence_hint": "$900 + $750 = $1,650."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $50,000.",
+    "answer": "$450",
+    "evidence_hint": "$300 base + ($3.00 * 50) = $450."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $10,000.",
+    "answer": "$330",
+    "evidence_hint": "$300 base + ($3.00 * 10) = $330."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $900,000.",
+    "answer": "$3,000",
+    "evidence_hint": "$300 base + ($3.00 * 900) = $3,000."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the escrow rate for a residential sale of $999,000.",
+    "answer": "$3,297",
+    "evidence_hint": "$300 base + ($3.00 * 999) = $3,297."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the deleted base rate to the current base rate for residential sales up to $1,000,000?",
+    "answer": "4:3 or 1.33",
+    "evidence_hint": "400 / 300 = 1.33."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the deleted minimum rate to the current minimum rate for residential sales over $1,000,000?",
+    "answer": "4:3 or 1.33",
+    "evidence_hint": "4400 / 3300 = 1.33."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the deleted per thousand rate to the current per thousand rate for residential sales up to $1,000,000?",
+    "answer": "4:3 or 1.33",
+    "evidence_hint": "4.00 / 3.00 = 1.33."
+  },
+  {
+    "level": "L3",
+    "question": "If the transaction amount for a residential loan increases from $200,000 to $800,000, how much does the escrow rate increase?",
+    "answer": "$150.00",
+    "evidence_hint": "$550.00 - $400.00 = $150.00."
+  },
+  {
+    "level": "L3",
+    "question": "If the transaction amount for a residential loan increases from $400,000 to $1,600,000, how much does the escrow rate increase?",
+    "answer": "$200.00",
+    "evidence_hint": "$650.00 - $450.00 = $200.00."
+  },
+  {
+    "level": "L3",
+    "question": "If the transaction amount for a residential loan increases from $600,000 to $3,500,000, how much does the escrow rate increase?",
+    "answer": "$250.00",
+    "evidence_hint": "$750.00 - $500.00 = $250.00."
+  },
+  {
+    "level": "L3",
+    "question": "Which increases the escrow rate more: moving from the $0-$250,000 tier to the $250,001-$500,000 tier, or moving from the $750,001-$1,500,000 tier to the $1,500,001-$3,000,000 tier?",
+    "answer": "Moving from the $750,001-$1,500,000 tier to the $1,500,001-$3,000,000 tier increases it more.",
+    "evidence_hint": "First is $50 increase, second is $100 increase."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of three residential loans valued at $100,000, $300,000, and $600,000 respectively?",
+    "answer": "$1,350.00",
+    "evidence_hint": "$400 + $450 + $500 = $1,350."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of three residential loans valued at $1,000,000, $2,000,000, and $4,000,000 respectively?",
+    "answer": "$1,950.00",
+    "evidence_hint": "$550 + $650 + $750 = $1,950."
+  },
+  {
+    "level": "L3",
+    "question": "A customer has a budget of $600 for a residential loan escrow rate. What is the maximum transaction amount they can process?",
+    "answer": "$1,500,000",
+    "evidence_hint": "The $750,001-$1,500,000 tier costs $550. The next tier costs $650, which exceeds the budget."
+  },
+  {
+    "level": "L3",
+    "question": "A customer has a budget of $500 for a residential loan escrow rate. What is the maximum transaction amount they can process?",
+    "answer": "$750,000",
+    "evidence_hint": "The $500,001-$750,000 tier costs exactly $500."
+  },
+  {
+    "level": "L3",
+    "question": "A customer has a budget of $1,000 for a residential sale escrow rate. What is the maximum sale price they can process?",
+    "answer": "$233,333.33",
+    "evidence_hint": "1000 = 300 + 3 * (X/1000) -> 700 = 3 * (X/1000) -> X/1000 = 233.333 -> X = 233,333.33."
+  },
+  {
+    "level": "L3",
+    "question": "A customer has a budget of $2,000 for a residential sale escrow rate. What is the maximum sale price they can process?",
+    "answer": "$566,666.66",
+    "evidence_hint": "2000 = 300 + 3 * (X/1000) -> 1700 = 3 * (X/1000) -> X/1000 = 566.666 -> X = 566,666.66."
+  },
+  {
+    "level": "L3",
+    "question": "Is the minimum rate for a residential sale over $1,000,000 higher or lower than the minimum rate for a residential loan over $5,000,000, and by how much?",
+    "answer": "Higher by $2,550.00",
+    "evidence_hint": "$3,300 - $750 = $2,550."
+  },
+  {
+    "level": "L3",
+    "question": "If a relocation escrow charge is applied alongside a residential loan of $250,000, what percentage of the total cost is the relocation charge?",
+    "answer": "69.23%",
+    "evidence_hint": "Relocation is $900. Loan is $400. Total is $1300. 900 / 1300 = 0.6923 or 69.23%."
+  }
+]

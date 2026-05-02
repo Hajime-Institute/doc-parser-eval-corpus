@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the chapter number and title shown at the top of the page?",
+    "answer": "Chapter 2 | Descriptive Statistics.",
+    "evidence_hint": "Header text at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "82.",
+    "evidence_hint": "Header text at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the table number provided for the data table?",
+    "answer": "Table 2.28.",
+    "evidence_hint": "Caption below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total sum in the last column of the table?",
+    "answer": "9.7375.",
+    "evidence_hint": "Last row, last column of Table 2.28."
+  },
+  {
+    "level": "L1",
+    "question": "What is the frequency for the data value 9?",
+    "answer": "1.",
+    "evidence_hint": "Row 1, Freq. column of Table 2.28."
+  },
+  {
+    "level": "L1",
+    "question": "What is the deviation for the data value 10?",
+    "answer": "-0.525.",
+    "evidence_hint": "Row 3, Deviations column of Table 2.28."
+  },
+  {
+    "level": "L1",
+    "question": "What is the squared deviation for the data value 10.5?",
+    "answer": "0.000625.",
+    "evidence_hint": "Row 4, Deviations^2 column of Table 2.28."
+  },
+  {
+    "level": "L1",
+    "question": "What is the frequency for the data value 11?",
+    "answer": "6.",
+    "evidence_hint": "Row 5, Freq. column of Table 2.28."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample variance s^2 calculated as?",
+    "answer": "0.5125.",
+    "evidence_hint": "Equation below Table 2.28."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unrounded sample standard deviation s?",
+    "answer": "0.715891.",
+    "evidence_hint": "Equation below the sample variance calculation."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample standard deviation rounded to two decimal places?",
+    "answer": "0.72.",
+    "evidence_hint": "Text following the unrounded standard deviation calculation."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what does a positive deviation indicate?",
+    "answer": "A positive deviation occurs when the data value is greater than the mean.",
+    "evidence_hint": "First paragraph under 'Explanation of the standard deviation calculation shown in the table'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sum of the deviations always equal to?",
+    "answer": "Zero.",
+    "evidence_hint": "First paragraph under the explanation section, bolded text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the deviation for the data value nine?",
+    "answer": "-1.525.",
+    "evidence_hint": "First paragraph under the explanation section."
+  },
+  {
+    "level": "L1",
+    "question": "What happens when you square the deviations?",
+    "answer": "You make them positive numbers.",
+    "evidence_hint": "Second paragraph under the explanation section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the variance defined as in the text?",
+    "answer": "The average squared deviation.",
+    "evidence_hint": "Second paragraph under the explanation section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the denominator used when calculating the sample variance?",
+    "answer": "20 - 1 or 19.",
+    "evidence_hint": "Equation below Table 2.28 and text in the fourth paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What does the standard deviation measure the spread in?",
+    "answer": "The same units as the data.",
+    "evidence_hint": "Third paragraph under the explanation section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample variance an estimate of?",
+    "answer": "The population variance.",
+    "evidence_hint": "Fourth paragraph under the explanation section, bolded text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the URL where the OpenStax book is available for free?",
+    "answer": "http://cnx.org/content/col11776/1.33.",
+    "evidence_hint": "Footer text at the bottom of the page."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2.28, what is the product of the frequency and squared deviation for the data value 9.5?",
+    "answer": "2.101250.",
+    "evidence_hint": "Row 2, last column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "Which data value in the table has the highest frequency, and what is that frequency?",
+    "answer": "Data value 11, with a frequency of 6.",
+    "evidence_hint": "Scan Freq. column for max value (6), match with Data column (11)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula used in the table to calculate the deviation for the data value 11.5?",
+    "answer": "11.5 - 10.525 = 0.975.",
+    "evidence_hint": "Row 6, Deviations column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "How is the value 1.1025 derived in the last column of the table?",
+    "answer": "By multiplying the frequency 4 by the squared deviation 0.275625.",
+    "evidence_hint": "Row 3, last column shows '4 x 0.275625 = 1.1025'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two data values have a frequency of 4?",
+    "answer": "10 and 10.5.",
+    "evidence_hint": "Scan Freq. column for 4, match with Data column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the squared deviation for the data value that has a frequency of 3?",
+    "answer": "0.950625.",
+    "evidence_hint": "Find frequency 3 in row 6, match with Deviations^2 column."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why is the data value 11.5 considered farther from the mean than the data value 11?",
+    "answer": "Because its deviation is 0.97 compared to 11's deviation of 0.47.",
+    "evidence_hint": "First paragraph under the explanation section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the sample variance and the sample standard deviation values calculated below the table?",
+    "answer": "The sample variance is 0.5125, while the standard deviation is 0.715891.",
+    "evidence_hint": "Equations below Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text explain the calculation of the denominator 19?",
+    "answer": "It is calculated by taking the total number of data values minus one, n - 1 = 20 - 1 = 19.",
+    "evidence_hint": "Fourth paragraph under the explanation section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the variance and the standard deviation regarding units?",
+    "answer": "Variance is a squared measure without the same units as the data, while standard deviation takes the square root to have the same units as the data.",
+    "evidence_hint": "Third paragraph under the explanation section."
+  },
+  {
+    "level": "L2",
+    "question": "What symbol is used for the sample variance, and what is its calculated value?",
+    "answer": "s^2, with a value of 0.5125.",
+    "evidence_hint": "Equation below Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What symbol is used for the sample standard deviation, and what is its rounded value?",
+    "answer": "s, with a value of 0.72.",
+    "evidence_hint": "Equation below the sample variance calculation."
+  },
+  {
+    "level": "L2",
+    "question": "Which data value has a deviation of -1.025, and what is its frequency?",
+    "answer": "Data value 9.5, with a frequency of 2.",
+    "evidence_hint": "Scan Deviations column for -1.025, match with Data and Freq. columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of (x - x_bar)^2 for the data value 11?",
+    "answer": "0.225625.",
+    "evidence_hint": "Row 5, Deviations^2 column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the final value in the (Freq.)(Deviations^2) column for the data value 11.5?",
+    "answer": "2.851875.",
+    "evidence_hint": "Row 6, last column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the mean (x_bar) used in the deviation calculations in Table 2.28?",
+    "answer": "10.525.",
+    "evidence_hint": "Extracted from the subtraction in the Deviations column (e.g., 9 - 10.525)."
+  },
+  {
+    "level": "L2",
+    "question": "Which data value results in the smallest squared deviation?",
+    "answer": "10.5.",
+    "evidence_hint": "Scan Deviations^2 column for min value (0.000625), match with Data column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the frequency of the data value that has a deviation of -1.525?",
+    "answer": "1.",
+    "evidence_hint": "Scan Deviations column for -1.525, match with Freq. column."
+  },
+  {
+    "level": "L2",
+    "question": "How is the total 9.7375 used in the calculation of the sample variance?",
+    "answer": "It is divided by 20 - 1.",
+    "evidence_hint": "Text and equation immediately below Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the result of squaring the deviation -0.525?",
+    "answer": "0.275625.",
+    "evidence_hint": "Row 3, Deviations^2 column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the result of multiplying the frequency 6 by the squared deviation 0.225625?",
+    "answer": "1.35375.",
+    "evidence_hint": "Row 5, last column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what happens when the standard deviation is zero?",
+    "answer": "There is no spread; all data values are equal to each other and to the mean.",
+    "evidence_hint": "Last paragraph of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What does a standard deviation larger than zero indicate?",
+    "answer": "The data values show more variation from the mean.",
+    "evidence_hint": "Last paragraph of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What can make the standard deviation (s or sigma) very large?",
+    "answer": "Outliers.",
+    "evidence_hint": "Last sentence of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total number of deviations (n) mentioned for Example 2.29?",
+    "answer": "20.",
+    "evidence_hint": "First paragraph under the explanation section."
+  },
+  {
+    "level": "L2",
+    "question": "Why do observations far from the mean get greater weight in variance calculations?",
+    "answer": "Because squaring the deviations places an extreme penalty on them.",
+    "evidence_hint": "Second paragraph under the explanation section."
+  },
+  {
+    "level": "L2",
+    "question": "What are the deviation values for data values 9 and 11.5?",
+    "answer": "-1.525 and 0.975.",
+    "evidence_hint": "Rows 1 and 6, Deviations column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the squared deviation for the data value 9?",
+    "answer": "2.325625.",
+    "evidence_hint": "Row 1, Deviations^2 column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the product of frequency and squared deviation for the data value 10.5?",
+    "answer": "0.0025.",
+    "evidence_hint": "Row 4, last column of Table 2.28."
+  },
+  {
+    "level": "L2",
+    "question": "What is the deviation for the data value 10.5?",
+    "answer": "-0.025.",
+    "evidence_hint": "Row 4, Deviations column of Table 2.28."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of data values (n) represented in Table 2.28?",
+    "answer": "20, calculated by summing the frequencies (1+2+4+4+6+3).",
+    "evidence_hint": "Sum of the Freq. column in Table 2.28."
+  },
+  {
+    "level": "L3",
+    "question": "Which data value contributes the most to the total sum in the last column?",
+    "answer": "11.5, which contributes 2.851875.",
+    "evidence_hint": "Compare values in the last column of Table 2.28; 2.851875 is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which data value contributes the least to the total sum in the last column?",
+    "answer": "10.5, which contributes 0.0025.",
+    "evidence_hint": "Compare values in the last column of Table 2.28; 0.0025 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the unique data values from highest to lowest based on their frequency.",
+    "answer": "11 (freq 6), 10 and 10.5 (freq 4), 11.5 (freq 3), 9.5 (freq 2), 9 (freq 1).",
+    "evidence_hint": "Sort the Freq. column in descending order and match with Data column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the frequencies for data values strictly less than the mean (10.525)?",
+    "answer": "11, from the frequencies 1, 2, 4, and 4 for data values 9, 9.5, 10, and 10.5.",
+    "evidence_hint": "Identify data values < 10.525 and sum their frequencies."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the frequencies for data values strictly greater than the mean (10.525)?",
+    "answer": "9, from the frequencies 6 and 3 for data values 11 and 11.5.",
+    "evidence_hint": "Identify data values > 10.525 and sum their frequencies."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest frequencies in the table?",
+    "answer": "5, calculated as 6 minus 1.",
+    "evidence_hint": "Max frequency is 6, min frequency is 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the frequency of data value 11 to the frequency of data value 9.5?",
+    "answer": "3 to 1, since 6 divided by 2 is 3.",
+    "evidence_hint": "Frequency of 11 is 6; frequency of 9.5 is 2."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the squared deviation for data value 9 compared to data value 9.5?",
+    "answer": "1.275, calculated as 2.325625 - 1.050625.",
+    "evidence_hint": "Subtract the Deviations^2 value of 9.5 from that of 9."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total 20 data values have a value of 11?",
+    "answer": "30%, calculated as 6 / 20 * 100.",
+    "evidence_hint": "Frequency of 11 is 6; total n is 20."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total data values have a value of either 10 or 10.5?",
+    "answer": "40%, calculated as (4 + 4) / 20 * 100.",
+    "evidence_hint": "Frequencies for 10 and 10.5 are 4 each; total n is 20."
+  },
+  {
+    "level": "L3",
+    "question": "If the frequency of data value 9 were 2 instead of 1, what would its contribution to the last column be?",
+    "answer": "4.65125, calculated as 2 * 2.325625.",
+    "evidence_hint": "Multiply the Deviations^2 value for 9 by 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which data value is closest to the mean, and what is its absolute deviation?",
+    "answer": "10.5, with an absolute deviation of 0.025.",
+    "evidence_hint": "Find the minimum absolute value in the Deviations column."
+  },
+  {
+    "level": "L3",
+    "question": "Which data value is farthest from the mean, and what is its absolute deviation?",
+    "answer": "9, with an absolute deviation of 1.525.",
+    "evidence_hint": "Find the maximum absolute value in the Deviations column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the squared deviations (column 4) for all unique data values?",
+    "answer": "4.82875, calculated by adding all six values in the Deviations^2 column.",
+    "evidence_hint": "Sum the values: 2.325625 + 1.050625 + 0.275625 + 0.000625 + 0.225625 + 0.950625."
+  },
+  {
+    "level": "L3",
+    "question": "How does the contribution of data value 11 to the final sum compare to that of data value 10?",
+    "answer": "It is larger; 1.35375 compared to 1.1025.",
+    "evidence_hint": "Compare the last column values for rows 5 and 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average frequency per unique data value in the table?",
+    "answer": "Approximately 3.33, calculated as 20 total frequencies divided by 6 unique values.",
+    "evidence_hint": "Total n is 20, number of rows (unique values) is 6."
+  },
+  {
+    "level": "L3",
+    "question": "If the sample variance formula divided by n instead of n - 1, what would the denominator be?",
+    "answer": "20.",
+    "evidence_hint": "Total n is 20, as stated in the text and calculated from frequencies."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the deviation for 10.5 negative even though 10.5 is a positive number?",
+    "answer": "Because 10.5 is less than the mean of 10.525.",
+    "evidence_hint": "Deviation is calculated as x - x_bar (10.5 - 10.525)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the deviations (x - x_bar) for the unique data values shown in the table?",
+    "answer": "-0.15, calculated by summing the six values in the Deviations column.",
+    "evidence_hint": "Sum: -1.525 + -1.025 + -0.525 + -0.025 + 0.475 + 0.975."
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of the unique deviations in the table equal zero?",
+    "answer": "No, it equals -0.15; only the sum of all 20 individual deviations equals zero.",
+    "evidence_hint": "Compare the sum of unique deviations (-0.15) to the text stating the sum of all deviations is zero."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the highest data value and its frequency?",
+    "answer": "34.5, calculated as 11.5 * 3.",
+    "evidence_hint": "Highest data value is 11.5, frequency is 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the lowest data value and its frequency?",
+    "answer": "9, calculated as 9 * 1.",
+    "evidence_hint": "Lowest data value is 9, frequency is 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique data values have a negative deviation?",
+    "answer": "4 data values: 9, 9.5, 10, and 10.5.",
+    "evidence_hint": "Count the negative values in the Deviations column."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique data values have a positive deviation?",
+    "answer": "2 data values: 11 and 11.5.",
+    "evidence_hint": "Count the positive values in the Deviations column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total frequency of all data values with a negative deviation?",
+    "answer": "11, calculated as 1 + 2 + 4 + 4.",
+    "evidence_hint": "Sum frequencies for rows 1-4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total frequency of all data values with a positive deviation?",
+    "answer": "9, calculated as 6 + 3.",
+    "evidence_hint": "Sum frequencies for rows 5-6."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the total frequency of negative deviations to positive deviations.",
+    "answer": "Negative deviations have a higher total frequency (11) compared to positive deviations (9).",
+    "evidence_hint": "Compare the sums of frequencies for negative vs positive deviations."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the (Freq.)(Deviations^2) for data values with negative deviations?",
+    "answer": "5.531875, calculated as 2.325625 + 2.101250 + 1.1025 + 0.0025.",
+    "evidence_hint": "Sum the last column values for rows 1-4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the (Freq.)(Deviations^2) for data values with positive deviations?",
+    "answer": "4.205625, calculated as 1.35375 + 2.851875.",
+    "evidence_hint": "Sum the last column values for rows 5-6."
+  },
+  {
+    "level": "L3",
+    "question": "Which group contributes more to the total variance: data values below the mean or above the mean?",
+    "answer": "Data values below the mean, contributing 5.531875 compared to 4.205625.",
+    "evidence_hint": "Compare the sums of the last column for negative vs positive deviations."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median of the unique data values listed in the table?",
+    "answer": "10.25, which is the average of the two middle values, 10 and 10.5.",
+    "evidence_hint": "Find the median of the set {9, 9.5, 10, 10.5, 11, 11.5}."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the data values in the table?",
+    "answer": "2.5, calculated as 11.5 - 9.",
+    "evidence_hint": "Subtract the minimum data value (9) from the maximum (11.5)."
+  },
+  {
+    "level": "L3",
+    "question": "If the mean is 10.525, what is the difference between the mean and the highest data value?",
+    "answer": "0.975, calculated as 11.5 - 10.525.",
+    "evidence_hint": "Subtract the mean from the maximum data value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the mean and the lowest data value?",
+    "answer": "1.525, calculated as 10.525 - 9.",
+    "evidence_hint": "Subtract the minimum data value from the mean."
+  },
+  {
+    "level": "L3",
+    "question": "Is the distribution of the data values perfectly symmetric around the mean?",
+    "answer": "No, the lowest value is 1.525 away while the highest is 0.975 away, and the frequencies are not symmetric.",
+    "evidence_hint": "Compare the absolute deviations and frequencies of the extremes."
+  },
+  {
+    "level": "L3",
+    "question": "What would the variance be if it were calculated as a population variance (dividing by n instead of n-1)?",
+    "answer": "0.486875, calculated as 9.7375 / 20.",
+    "evidence_hint": "Divide the total sum (9.7375) by n (20)."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the sample variance (0.5125) than the hypothetical population variance (0.486875)?",
+    "answer": "0.025625.",
+    "evidence_hint": "Subtract 0.486875 from 0.5125."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the squared deviation of data value 9 to the squared deviation of data value 10.5?",
+    "answer": "3721, calculated as 2.325625 / 0.000625.",
+    "evidence_hint": "Divide the Deviations^2 value for 9 by the value for 10.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which two adjacent data values have the largest difference in their squared deviations?",
+    "answer": "9 and 9.5, with a difference of 1.275.",
+    "evidence_hint": "Calculate differences between adjacent rows in the Deviations^2 column."
+  },
+  {
+    "level": "L3",
+    "question": "Which two adjacent data values have the smallest difference in their squared deviations?",
+    "answer": "10.5 and 11, with a difference of 0.225.",
+    "evidence_hint": "Calculate differences between adjacent rows in the Deviations^2 column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the first three values in the (Freq.)(Deviations^2) column?",
+    "answer": "5.529375, calculated as 2.325625 + 2.101250 + 1.1025.",
+    "evidence_hint": "Sum the last column values for rows 1-3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the last three values in the (Freq.)(Deviations^2) column?",
+    "answer": "4.208125, calculated as 0.0025 + 1.35375 + 2.851875.",
+    "evidence_hint": "Sum the last column values for rows 4-6."
+  },
+  {
+    "level": "L3",
+    "question": "If you multiply the rounded sample standard deviation s = 0.72 by 2, what is the result?",
+    "answer": "1.44.",
+    "evidence_hint": "Multiply 0.72 by 2."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text's example of 'unusualness', what would be the value of 'Two standard deviations above the mean' using the rounded s and the mean?",
+    "answer": "11.965, calculated as 10.525 + 2 * 0.72.",
+    "evidence_hint": "Add 2 * 0.72 to the mean 10.525."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique data values in the table are more than one rounded standard deviation (0.72) away from the mean (10.525)?",
+    "answer": "3 unique values: 9, 9.5, and 11.5, since their absolute deviations are greater than 0.72.",
+    "evidence_hint": "Compare absolute values in the Deviations column to 0.72."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total frequency of data values that are more than one rounded standard deviation away from the mean?",
+    "answer": "6, calculated as 1 + 2 + 3 for data values 9, 9.5, and 11.5.",
+    "evidence_hint": "Sum the frequencies of the data values identified as > 0.72 away from the mean."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total frequency of data values that are within one rounded standard deviation of the mean?",
+    "answer": "14, calculated as 4 + 4 + 6 for data values 10, 10.5, and 11.",
+    "evidence_hint": "Sum the frequencies of the data values identified as <= 0.72 away from the mean."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the data values multiplied by their frequencies?",
+    "answer": "210.5, calculated as (9*1) + (9.5*2) + (10*4) + (10.5*4) + (11*6) + (11.5*3).",
+    "evidence_hint": "Multiply each Data value by its Freq. and sum the results."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mean calculated directly from the sum of the data values multiplied by their frequencies?",
+    "answer": "10.525, calculated as 210.5 / 20.",
+    "evidence_hint": "Divide the sum of (x * f) by the total frequency n (20)."
+  }
+]

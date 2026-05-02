@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "Transmittal Checklist for Life / Health Rate and Form Filings",
+    "evidence_hint": "First line of text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle or number listed directly below the main title?",
+    "answer": "#4",
+    "evidence_hint": "Second line of text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the first column header in the table?",
+    "answer": "Form #",
+    "evidence_hint": "First column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the second column header in the table?",
+    "answer": "Approval Date",
+    "evidence_hint": "Second column header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form MCP-3?",
+    "answer": "06-10-1983",
+    "evidence_hint": "Row 1, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form ALMC2?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Row 2, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form ALMC3?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Row 3, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form AL-0100-1?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 4, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form AL-0100-3?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 5, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form AL-03-1?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 6, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date listed for Form IF40?",
+    "answer": "See TX DOI database",
+    "evidence_hint": "Row 7, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form MSP-3?",
+    "answer": "02-03-1982",
+    "evidence_hint": "Row 8, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form MSP-4?",
+    "answer": "02-03-1982",
+    "evidence_hint": "Row 9, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date for Form MSP-5?",
+    "answer": "02-03-1982",
+    "evidence_hint": "Row 10, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Approval Date listed for Form S-35-2?",
+    "answer": "See TX DOI database",
+    "evidence_hint": "Row 11, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "Which form is listed immediately after AL-03-1?",
+    "answer": "IF40",
+    "evidence_hint": "Row 7, column 1."
+  },
+  {
+    "level": "L1",
+    "question": "Which form is listed at the very bottom of the table?",
+    "answer": "S-35-2",
+    "evidence_hint": "Row 11, column 1."
+  },
+  {
+    "level": "L1",
+    "question": "Which form is listed at the very top of the table data?",
+    "answer": "MCP-3",
+    "evidence_hint": "Row 1, column 1."
+  },
+  {
+    "level": "L1",
+    "question": "What date is listed for the first ALMC form in the table?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Row 2, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text shown for the approval date of IF40?",
+    "answer": "See TX DOI database",
+    "evidence_hint": "Row 7, column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which two forms have the Approval Date \"See TX DOI database\"?",
+    "answer": "IF40 and S-35-2",
+    "evidence_hint": "Rows 7 and 11, cross-referencing column 2 values."
+  },
+  {
+    "level": "L2",
+    "question": "Which forms share the Approval Date 02-16-1989?",
+    "answer": "ALMC2 and ALMC3",
+    "evidence_hint": "Rows 2 and 3, cross-referencing column 2 values."
+  },
+  {
+    "level": "L2",
+    "question": "List the three forms that have an Approval Date of 08-22-1979.",
+    "answer": "AL-0100-1, AL-0100-3, and AL-03-1",
+    "evidence_hint": "Rows 4, 5, and 6, cross-referencing column 2 values."
+  },
+  {
+    "level": "L2",
+    "question": "Which forms share the Approval Date 02-03-1982?",
+    "answer": "MSP-3, MSP-4, and MSP-5",
+    "evidence_hint": "Rows 8, 9, and 10, cross-referencing column 2 values."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form listed right before IF40?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 6 (AL-03-1), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form listed right after IF40?",
+    "answer": "02-03-1982",
+    "evidence_hint": "Row 8 (MSP-3), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is listed between ALMC2 and AL-0100-1?",
+    "answer": "ALMC3",
+    "evidence_hint": "Row 3, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Approval Dates for the first and last forms listed in the table?",
+    "answer": "06-10-1983 for MCP-3 and \"See TX DOI database\" for S-35-2.",
+    "evidence_hint": "Rows 1 and 11, column 2."
+  },
+  {
+    "level": "L2",
+    "question": "If you look up MSP-4, what is the form listed immediately below it and its date?",
+    "answer": "MSP-5, with an Approval Date of 02-03-1982.",
+    "evidence_hint": "Row 10, columns 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form number is associated with the first instance of the date 08-22-1979?",
+    "answer": "AL-0100-1",
+    "evidence_hint": "Row 4, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "Which form number is associated with the last instance of the date 08-22-1979?",
+    "answer": "AL-03-1",
+    "evidence_hint": "Row 6, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form that follows AL-0100-1?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 5 (AL-0100-3), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is listed immediately before the first \"See TX DOI database\" entry?",
+    "answer": "AL-03-1",
+    "evidence_hint": "Row 6, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is listed immediately after the first \"See TX DOI database\" entry?",
+    "answer": "MSP-3",
+    "evidence_hint": "Row 8, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form located two rows below ALMC3?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 5 (AL-0100-3), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form located two rows above MSP-3?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 6 (AL-03-1), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which two forms are listed immediately before and after ALMC3?",
+    "answer": "ALMC2 and AL-0100-1",
+    "evidence_hint": "Rows 2 and 4, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Approval Dates for the forms starting with \"ALMC\"?",
+    "answer": "02-16-1989 for both ALMC2 and ALMC3.",
+    "evidence_hint": "Rows 2 and 3, column 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form listed directly above S-35-2?",
+    "answer": "02-03-1982",
+    "evidence_hint": "Row 10 (MSP-5), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form has the date 06-10-1983 and where is it positioned in the list?",
+    "answer": "MCP-3, and it is the first form listed.",
+    "evidence_hint": "Row 1, columns 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the third form in the table?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Row 3 (ALMC3), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the eighth form in the table?",
+    "answer": "02-03-1982",
+    "evidence_hint": "Row 8 (MSP-3), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is in the ninth row of the data table?",
+    "answer": "MSP-4",
+    "evidence_hint": "Row 9, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is in the tenth row of the data table?",
+    "answer": "MSP-5",
+    "evidence_hint": "Row 10, column 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form in the fifth row of the data table?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 5 (AL-0100-3), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form in the sixth row of the data table?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Row 6 (AL-03-1), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is listed directly below the last AL-prefixed form?",
+    "answer": "IF40",
+    "evidence_hint": "Row 7, column 1 (below AL-03-1)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form listed directly above the first MSP-prefixed form?",
+    "answer": "See TX DOI database",
+    "evidence_hint": "Row 7 (IF40), column 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is listed directly below the last MSP-prefixed form?",
+    "answer": "S-35-2",
+    "evidence_hint": "Row 11, column 1 (below MSP-5)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Approval Date for the form listed directly above the first AL-prefixed form?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Row 3 (ALMC3), column 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many total forms are listed in the table?",
+    "answer": "11 forms",
+    "evidence_hint": "Counting all rows in the data table."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have an explicit Approval Date listed rather than a reference to a database?",
+    "answer": "9 forms",
+    "evidence_hint": "Counting rows with actual dates in column 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms refer to the \"TX DOI database\" for their Approval Date?",
+    "answer": "2 forms",
+    "evidence_hint": "Counting occurrences of 'See TX DOI database'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the earliest explicit Approval Date listed in the table?",
+    "answer": "08-22-1979",
+    "evidence_hint": "Comparing all date values chronologically."
+  },
+  {
+    "level": "L3",
+    "question": "What is the latest explicit Approval Date listed in the table?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Comparing all date values chronologically."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the year 1979?",
+    "answer": "3 forms",
+    "evidence_hint": "Counting dates ending in 1979."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the year 1982?",
+    "answer": "3 forms",
+    "evidence_hint": "Counting dates ending in 1982."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the year 1983?",
+    "answer": "1 form",
+    "evidence_hint": "Counting dates ending in 1983."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the year 1989?",
+    "answer": "2 forms",
+    "evidence_hint": "Counting dates ending in 1989."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the most forms approved according to the explicit dates?",
+    "answer": "1979 and 1982 tie with 3 forms each.",
+    "evidence_hint": "Aggregating and comparing counts by year."
+  },
+  {
+    "level": "L3",
+    "question": "List all the unique explicit Approval Dates found in the table.",
+    "answer": "06-10-1983, 02-16-1989, 08-22-1979, and 02-03-1982.",
+    "evidence_hint": "Extracting distinct date values."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique explicit Approval Dates are there?",
+    "answer": "4 unique dates",
+    "evidence_hint": "Counting distinct date values."
+  },
+  {
+    "level": "L3",
+    "question": "Which explicit Approval Date is associated with the most forms?",
+    "answer": "08-22-1979 and 02-03-1982 tie with 3 forms each.",
+    "evidence_hint": "Aggregating counts by exact date."
+  },
+  {
+    "level": "L3",
+    "question": "Are the forms listed in chronological order by Approval Date?",
+    "answer": "No, they jump from 1983 to 1989, then back to 1979 and 1982.",
+    "evidence_hint": "Analyzing the sequence of dates."
+  },
+  {
+    "level": "L3",
+    "question": "Are the forms listed in alphabetical order by Form #?",
+    "answer": "No, MCP-3 comes before ALMC2.",
+    "evidence_hint": "Analyzing the alphabetical sequence of column 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have a prefix starting with \"AL\" (including ALMC and AL-)?",
+    "answer": "5 forms",
+    "evidence_hint": "Counting forms ALMC2, ALMC3, AL-0100-1, AL-0100-3, AL-03-1."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have a prefix starting with \"MSP\"?",
+    "answer": "3 forms",
+    "evidence_hint": "Counting forms MSP-3, MSP-4, MSP-5."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms contain \"MSP\" in their Form #?",
+    "answer": "3 forms",
+    "evidence_hint": "Counting occurrences of the substring 'MSP'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms contain \"AL\" in their Form #?",
+    "answer": "5 forms",
+    "evidence_hint": "Counting occurrences of the substring 'AL'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of forms approved in the 1980s (1980-1989)?",
+    "answer": "6 forms",
+    "evidence_hint": "Summing forms from 1982, 1983, and 1989."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of forms approved in the 1970s?",
+    "answer": "3 forms",
+    "evidence_hint": "Summing forms from 1979."
+  },
+  {
+    "level": "L3",
+    "question": "Which form was approved first chronologically among those with explicit dates?",
+    "answer": "AL-0100-1, AL-0100-3, or AL-03-1 (all approved on 08-22-1979).",
+    "evidence_hint": "Finding the earliest date and its corresponding forms."
+  },
+  {
+    "level": "L3",
+    "question": "Which form was approved last chronologically among those with explicit dates?",
+    "answer": "ALMC2 or ALMC3 (both approved on 02-16-1989).",
+    "evidence_hint": "Finding the latest date and its corresponding forms."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have a single digit after their final hyphen?",
+    "answer": "8 forms",
+    "evidence_hint": "Counting MCP-3, AL-0100-1, AL-0100-3, AL-03-1, MSP-3, MSP-4, MSP-5, S-35-2."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms end with the number \"3\"?",
+    "answer": "4 forms",
+    "evidence_hint": "Counting MCP-3, ALMC3, AL-0100-3, MSP-3."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms end with the number \"2\"?",
+    "answer": "2 forms",
+    "evidence_hint": "Counting ALMC2, S-35-2."
+  },
+  {
+    "level": "L3",
+    "question": "Which forms end with the number \"1\"?",
+    "answer": "AL-0100-1 and AL-03-1",
+    "evidence_hint": "Filtering column 1 by ending character '1'."
+  },
+  {
+    "level": "L3",
+    "question": "Which forms end with the number \"2\"?",
+    "answer": "ALMC2 and S-35-2",
+    "evidence_hint": "Filtering column 1 by ending character '2'."
+  },
+  {
+    "level": "L3",
+    "question": "Which forms end with the number \"3\"?",
+    "answer": "MCP-3, ALMC3, AL-0100-3, and MSP-3",
+    "evidence_hint": "Filtering column 1 by ending character '3'."
+  },
+  {
+    "level": "L3",
+    "question": "Which forms end with the number \"4\"?",
+    "answer": "MSP-4",
+    "evidence_hint": "Filtering column 1 by ending character '4'."
+  },
+  {
+    "level": "L3",
+    "question": "Which forms end with the number \"5\"?",
+    "answer": "MSP-5",
+    "evidence_hint": "Filtering column 1 by ending character '5'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have exactly one hyphen in their Form #?",
+    "answer": "4 forms",
+    "evidence_hint": "Counting MCP-3, MSP-3, MSP-4, MSP-5."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have exactly two hyphens in their Form #?",
+    "answer": "4 forms",
+    "evidence_hint": "Counting AL-0100-1, AL-0100-3, AL-03-1, S-35-2."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms have no hyphens in their Form #?",
+    "answer": "3 forms",
+    "evidence_hint": "Counting ALMC2, ALMC3, IF40."
+  },
+  {
+    "level": "L3",
+    "question": "What is the chronological order of the unique explicit approval years?",
+    "answer": "1979, 1982, 1983, 1989",
+    "evidence_hint": "Extracting and sorting the years."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the most form approvals based on the explicit dates?",
+    "answer": "February, with 5 approvals.",
+    "evidence_hint": "Counting dates starting with '02'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the month of August?",
+    "answer": "3 forms",
+    "evidence_hint": "Counting dates starting with '08'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the month of June?",
+    "answer": "1 form",
+    "evidence_hint": "Counting dates starting with '06'."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms were approved in the month of February?",
+    "answer": "5 forms",
+    "evidence_hint": "Counting dates starting with '02'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the time gap in years between the earliest and latest explicit approval dates?",
+    "answer": "10 years",
+    "evidence_hint": "Subtracting 1979 from 1989."
+  },
+  {
+    "level": "L3",
+    "question": "Which form has the longest Form # by character count?",
+    "answer": "AL-0100-1 and AL-0100-3 (both have 9 characters).",
+    "evidence_hint": "Measuring string length of column 1 values."
+  },
+  {
+    "level": "L3",
+    "question": "Which form has the shortest Form # by character count?",
+    "answer": "IF40 (4 characters).",
+    "evidence_hint": "Measuring string length of column 1 values."
+  },
+  {
+    "level": "L3",
+    "question": "Group the forms by their explicit approval dates. Which date has exactly one form associated with it?",
+    "answer": "06-10-1983",
+    "evidence_hint": "Finding the date that appears only once."
+  },
+  {
+    "level": "L3",
+    "question": "Group the forms by their explicit approval dates. Which date has exactly two forms associated with it?",
+    "answer": "02-16-1989",
+    "evidence_hint": "Finding the date that appears exactly twice."
+  },
+  {
+    "level": "L3",
+    "question": "If you sort the forms alphabetically by Form #, which form comes first?",
+    "answer": "AL-0100-1",
+    "evidence_hint": "Alphabetical sorting of column 1."
+  },
+  {
+    "level": "L3",
+    "question": "If you sort the forms alphabetically by Form #, which form comes last?",
+    "answer": "S-35-2",
+    "evidence_hint": "Alphabetical sorting of column 1."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the forms (rounded to nearest whole number) do not have an explicit approval date?",
+    "answer": "18%",
+    "evidence_hint": "Calculating 2 out of 11 forms."
+  },
+  {
+    "level": "L3",
+    "question": "How many forms contain the number \"0\" in their Form #?",
+    "answer": "4 forms",
+    "evidence_hint": "Counting AL-0100-1, AL-0100-3, AL-03-1, IF40."
+  },
+  {
+    "level": "L3",
+    "question": "Which form numbers contain the sequence \"100\"?",
+    "answer": "AL-0100-1 and AL-0100-3",
+    "evidence_hint": "Searching for substring '100' in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "Excluding forms that refer to the TX DOI database, how many forms have a Form # that starts with a letter other than 'A' or 'M'?",
+    "answer": "0 forms",
+    "evidence_hint": "Checking the first letter of MCP, ALMC, AL, and MSP."
+  }
+]

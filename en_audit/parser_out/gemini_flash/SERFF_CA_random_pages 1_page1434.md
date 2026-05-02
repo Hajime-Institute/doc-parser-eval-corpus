@@ -1,0 +1,25 @@
+FIXED_INV_INC_FACTOR 8.39%
+VAR INV INC FACTOR 5.38%
+ANNUAL NET TREND -6.70%
+COMP TREND -24.23%
+MAX PROFIT 14.16%
+MIN PROFIT -11.86%
+UW PROFIT 3.43%
+MAX DENOM 0.535
+MIN DENOM 0.795
+MAX PREMIUM $387.55
+MIN PREMIUM $260.79
+CHANGE AT MIN -15.77%
+CHANGE AT MAX 25.16%
+
+Alternate Calculation with Reinsurance
+
+| COMMISSION_RATE | | | | 0.00% |
+| :---------------- | :-- | :-- | :-- | :---- |
+| RE_PREM | - | - | - | 0 |
+| RE_RECOV | - | - | - | 0 |
+| RE_PREM_PER_EXP | 0.00 | 0.00 | 0.00 | 0.00 |
+| RE_RECOV_PER_EXP | 0.00 | 0.00 | 0.00 | 0.00 |
+| COMP_LOSS_RE | 1.44 | 1.54 | 1.70 | 138.78 |
+| RMAX_PREMIUM | | | | NA |
+| RCHANGE_AT_MAX | | | | NA |

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Washington National Insurance Company.",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "For which state are these annual rates applicable?",
+    "answer": "State of Texas.",
+    "evidence_hint": "Second line at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the form number associated with this document?",
+    "answer": "Form CIC-1000.",
+    "evidence_hint": "Third line at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What type of risk is specified for these premiums?",
+    "answer": "Preferred Risk.",
+    "evidence_hint": "Third line at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Which specific area do these gross premiums apply to?",
+    "answer": "AREA F.",
+    "evidence_hint": "Fourth line at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What are the zip codes covered by this rate sheet?",
+    "answer": "750-753, 774, 793.",
+    "evidence_hint": "Fifth line at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What year are these annual rates for?",
+    "answer": "2023.",
+    "evidence_hint": "Sixth line at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Female Plan A rate for Attained Age Under 65*?",
+    "answer": "6,807.70.",
+    "evidence_hint": "Female Rates table, Under 65* row, Plan A column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Male Plan A rate for Attained Age Under 65*?",
+    "answer": "8,507.30.",
+    "evidence_hint": "Male Rates table, Under 65* row, Plan A column."
+  },
+  {
+    "level": "L1",
+    "question": "What does the asterisk (*) next to 'Under 65' indicate?",
+    "answer": "On Medicare due to disability.",
+    "evidence_hint": "Footnote at the bottom left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the amount of the Policy Fee?",
+    "answer": "$15.",
+    "evidence_hint": "Footnote regarding Policy Fee at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "Is the Policy Fee refundable?",
+    "answer": "No, it is non-refundable.",
+    "evidence_hint": "Footnote regarding Policy Fee at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "Who prepared this document?",
+    "answer": "Actuarial.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "On what date was this document prepared?",
+    "answer": "12/16/2022.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the conversion formula for a Semi-Annual premium?",
+    "answer": "Annual x .525.",
+    "evidence_hint": "Annual Premium Conversion Formulas section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the conversion formula for a Quarterly premium?",
+    "answer": "Annual x .2625.",
+    "evidence_hint": "Annual Premium Conversion Formulas section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the conversion formula for a Monthly PAC premium?",
+    "answer": "Annual x .085.",
+    "evidence_hint": "Annual Premium Conversion Formulas section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Female Plan D rate at age 65?",
+    "answer": "2,900.30.",
+    "evidence_hint": "Female Rates table, age 65 row, Plan D column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Male Plan F rate at age 84?",
+    "answer": "6,331.80.",
+    "evidence_hint": "Male Rates table, age 84 row, Plan F column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Female Plan J rate at age 70?",
+    "answer": "3,684.50.",
+    "evidence_hint": "Female Rates table, age 70 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan D rate for someone aged 68?",
+    "answer": "3,755.50.",
+    "evidence_hint": "Male Rates table, age 68 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan F rate for someone aged 75?",
+    "answer": "4,334.10.",
+    "evidence_hint": "Female Rates table, age 75 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Male Plan J rate for age 82.",
+    "answer": "5,744.00.",
+    "evidence_hint": "Male Rates table, age 82 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan A rate for age 77?",
+    "answer": "4,016.20.",
+    "evidence_hint": "Female Rates table, age 77 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan A rate for age 71?",
+    "answer": "3,884.10.",
+    "evidence_hint": "Male Rates table, age 71 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "Look up the Female Plan D rate for age 80.",
+    "answer": "4,552.60.",
+    "evidence_hint": "Female Rates table, age 80 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan F rate for age 66?",
+    "answer": "3,612.30.",
+    "evidence_hint": "Male Rates table, age 66 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Female Plan J rate for age 79.",
+    "answer": "4,490.80.",
+    "evidence_hint": "Female Rates table, age 79 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan D rate for age 74?",
+    "answer": "4,651.50.",
+    "evidence_hint": "Male Rates table, age 74 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan F rate for age 83?",
+    "answer": "5,374.00.",
+    "evidence_hint": "Female Rates table, age 83 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Male Plan J rate for age 69.",
+    "answer": "3,909.10.",
+    "evidence_hint": "Male Rates table, age 69 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan A rate for age 72?",
+    "answer": "3,525.30.",
+    "evidence_hint": "Female Rates table, age 72 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan A rate for age 78?",
+    "answer": "5,030.40.",
+    "evidence_hint": "Male Rates table, age 78 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "Look up the Female Plan D rate for age 76.",
+    "answer": "3,826.90.",
+    "evidence_hint": "Female Rates table, age 76 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan F rate for age 81?",
+    "answer": "5,878.70.",
+    "evidence_hint": "Male Rates table, age 81 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Female Plan J rate for age 67.",
+    "answer": "3,403.80.",
+    "evidence_hint": "Female Rates table, age 67 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan D rate for age 73?",
+    "answer": "4,524.40.",
+    "evidence_hint": "Male Rates table, age 73 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan F rate for age 68?",
+    "answer": "3,434.60.",
+    "evidence_hint": "Female Rates table, age 68 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Male Plan J rate for age 75.",
+    "answer": "4,766.60.",
+    "evidence_hint": "Male Rates table, age 75 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan A rate for age 84?",
+    "answer": "4,774.00.",
+    "evidence_hint": "Female Rates table, age 84 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan A rate for age 67?",
+    "answer": "3,274.60.",
+    "evidence_hint": "Male Rates table, age 67 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "Look up the Female Plan D rate for age 71.",
+    "answer": "3,329.20.",
+    "evidence_hint": "Female Rates table, age 71 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan F rate for age 79?",
+    "answer": "5,586.40.",
+    "evidence_hint": "Male Rates table, age 79 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Female Plan J rate for age 81.",
+    "answer": "4,699.80.",
+    "evidence_hint": "Female Rates table, age 81 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan D rate for age 83?",
+    "answer": "5,641.10.",
+    "evidence_hint": "Male Rates table, age 83 row, Plan D column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan F rate for age 74?",
+    "answer": "4,212.80.",
+    "evidence_hint": "Female Rates table, age 74 row, Plan F column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Male Plan J rate for age 77.",
+    "answer": "5,028.40.",
+    "evidence_hint": "Male Rates table, age 77 row, Plan J column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Female Plan A rate for age 69?",
+    "answer": "3,204.40.",
+    "evidence_hint": "Female Rates table, age 69 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Male Plan A rate for age 80?",
+    "answer": "5,362.40.",
+    "evidence_hint": "Male Rates table, age 80 row, Plan A column."
+  },
+  {
+    "level": "L2",
+    "question": "Look up the Female Plan D rate for age 82.",
+    "answer": "4,783.10.",
+    "evidence_hint": "Female Rates table, age 82 row, Plan D column."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Semi-Annual premium for a Female age 65 on Plan A.",
+    "answer": "1,435.88.",
+    "evidence_hint": "Female Plan A age 65 is 2,735.00. Semi-Annual formula is Annual x .525. 2735.00 * 0.525 = 1435.875."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Quarterly premium for a Male age 70 on Plan F.",
+    "answer": "1,124.29.",
+    "evidence_hint": "Male Plan F age 70 is 4,283.00. Quarterly formula is Annual x .2625. 4283.00 * 0.2625 = 1124.2875."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Monthly PAC for a Female age 80 on Plan J.",
+    "answer": "389.04.",
+    "evidence_hint": "Female Plan J age 80 is 4,576.90. Monthly PAC formula is Annual x .085. 4576.90 * 0.085 = 389.0365."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total first premium payment for a Male age 65 on Plan A, paying annually?",
+    "answer": "3,025.00.",
+    "evidence_hint": "Male Plan A age 65 is 3,010.00. Add $15 Policy Fee to first premium. 3010.00 + 15 = 3025.00."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Semi-Annual premium for a Male Under 65* on Plan A.",
+    "answer": "4,466.33.",
+    "evidence_hint": "Male Plan A Under 65* is 8,507.30. Semi-Annual formula is Annual x .525. 8507.30 * 0.525 = 4466.3325."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Quarterly premium for a Female age 84 on Plan D.",
+    "answer": "1,318.85.",
+    "evidence_hint": "Female Plan D age 84 is 5,024.20. Quarterly formula is Annual x .2625. 5024.20 * 0.2625 = 1318.8525."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Monthly PAC for a Male age 75 on Plan D.",
+    "answer": "405.93.",
+    "evidence_hint": "Male Plan D age 75 is 4,775.60. Monthly PAC formula is Annual x .085. 4775.60 * 0.085 = 405.926."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total first premium payment for a Female age 72 on Plan F, paying Monthly PAC?",
+    "answer": "352.43.",
+    "evidence_hint": "Female Plan F age 72 is 3,969.80. Monthly PAC is 3969.80 * 0.085 = 337.433. Add $15 Policy Fee. 337.43 + 15 = 352.43."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Semi-Annual premium for a Male age 82 on Plan J.",
+    "answer": "3,015.60.",
+    "evidence_hint": "Male Plan J age 82 is 5,744.00. Semi-Annual formula is Annual x .525. 5744.00 * 0.525 = 3015.60."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Quarterly premium for a Female age 68 on Plan A.",
+    "answer": "814.30.",
+    "evidence_hint": "Female Plan A age 68 is 3,102.10. Quarterly formula is Annual x .2625. 3102.10 * 0.2625 = 814.30125."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Male Plan A rate than the Female Plan A rate at age 65?",
+    "answer": "275.00.",
+    "evidence_hint": "Male Plan A age 65 is 3,010.00. Female Plan A age 65 is 2,735.00. 3010.00 - 2735.00 = 275.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Male and Female Plan F rates at age 70?",
+    "answer": "556.20.",
+    "evidence_hint": "Male Plan F age 70 is 4,283.00. Female Plan F age 70 is 3,726.80. 4283.00 - 3726.80 = 556.20."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Male Plan J rate than the Female Plan J rate at age 84?",
+    "answer": "966.90.",
+    "evidence_hint": "Male Plan J age 84 is 6,058.40. Female Plan J age 84 is 5,091.50. 6058.40 - 5091.50 = 966.90."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Male and Female Plan D rates at age 75?",
+    "answer": "1,131.80.",
+    "evidence_hint": "Male Plan D age 75 is 4,775.60. Female Plan D age 75 is 3,643.80. 4775.60 - 3643.80 = 1131.80."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Male Plan A rate than the Female Plan A rate for Under 65*?",
+    "answer": "1,699.60.",
+    "evidence_hint": "Male Plan A Under 65* is 8,507.30. Female Plan A Under 65* is 6,807.70. 8507.30 - 6807.70 = 1699.60."
+  },
+  {
+    "level": "L3",
+    "question": "For a Female age 80, which plan is the most expensive?",
+    "answer": "Plan F.",
+    "evidence_hint": "Compare Female age 80 rates: Plan A (4,291.20), Plan D (4,552.60), Plan F (4,990.90), Plan J (4,576.90). Plan F is highest."
+  },
+  {
+    "level": "L3",
+    "question": "For a Male age 72, which plan is the least expensive?",
+    "answer": "Plan A.",
+    "evidence_hint": "Compare Male age 72 rates: Plan A (4,054.00), Plan D (4,397.60), Plan F (4,563.40), Plan J (4,333.50). Plan A is lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in cost between Plan F and Plan A for a Female age 65?",
+    "answer": "407.70.",
+    "evidence_hint": "Female Plan F age 65 is 3,142.70. Female Plan A age 65 is 2,735.00. 3142.70 - 2735.00 = 407.70."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does Plan F cost compared to Plan D for a Male age 78?",
+    "answer": "380.00.",
+    "evidence_hint": "Male Plan F age 78 is 5,434.60. Male Plan D age 78 is 5,054.60. 5434.60 - 5054.60 = 380.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Plan J and Plan A for a Female age 84?",
+    "answer": "317.50.",
+    "evidence_hint": "Female Plan J age 84 is 5,091.50. Female Plan A age 84 is 4,774.00. 5091.50 - 4774.00 = 317.50."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Female Plan A rate increase from age 65 to age 66?",
+    "answer": "116.10.",
+    "evidence_hint": "Female Plan A age 66 is 2,851.10. Female Plan A age 65 is 2,735.00. 2851.10 - 2735.00 = 116.10."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Male Plan F rate increase from age 79 to age 80?",
+    "answer": "149.50.",
+    "evidence_hint": "Male Plan F age 80 is 5,735.90. Male Plan F age 79 is 5,586.40. 5735.90 - 5586.40 = 149.50."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total increase in the Female Plan D rate from age 83 to age 84?",
+    "answer": "121.60.",
+    "evidence_hint": "Female Plan D age 84 is 5,024.20. Female Plan D age 83 is 4,902.60. 5024.20 - 4902.60 = 121.60."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Male Plan J rate increase from age 69 to age 70?",
+    "answer": "136.80.",
+    "evidence_hint": "Male Plan J age 70 is 4,045.90. Male Plan J age 69 is 3,909.10. 4045.90 - 3909.10 = 136.80."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Female Plan F rate between age 74 and age 75?",
+    "answer": "121.30.",
+    "evidence_hint": "Female Plan F age 75 is 4,334.10. Female Plan F age 74 is 4,212.80. 4334.10 - 4212.80 = 121.30."
+  },
+  {
+    "level": "L3",
+    "question": "What is the Semi-Annual premium for a 67-year-old Male on Plan A?",
+    "answer": "1,719.17.",
+    "evidence_hint": "Male Plan A age 67 is 3,274.60. Semi-Annual formula is Annual x .525. 3274.60 * 0.525 = 1719.165."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Monthly PAC for a Female age 77 on Plan D.",
+    "answer": "340.58.",
+    "evidence_hint": "Female Plan D age 77 is 4,006.80. Monthly PAC formula is Annual x .085. 4006.80 * 0.085 = 340.578."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Quarterly premium for a Male age 81 on Plan J.",
+    "answer": "1,468.35.",
+    "evidence_hint": "Male Plan J age 81 is 5,593.70. Quarterly formula is Annual x .2625. 5593.70 * 0.2625 = 1468.34625."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total first premium payment for a Female age 69 on Plan F, paying Quarterly?",
+    "answer": "954.59.",
+    "evidence_hint": "Female Plan F age 69 is 3,579.40. Quarterly is 3579.40 * 0.2625 = 939.5925. Add $15 Policy Fee. 939.59 + 15 = 954.59."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Semi-Annual premium for a Female age 73 on Plan J.",
+    "answer": "2,091.02.",
+    "evidence_hint": "Female Plan J age 73 is 3,982.90. Semi-Annual formula is Annual x .525. 3982.90 * 0.525 = 2091.0225."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Monthly PAC for a Male age 68 on Plan F.",
+    "answer": "335.66.",
+    "evidence_hint": "Male Plan F age 68 is 3,948.90. Monthly PAC formula is Annual x .085. 3948.90 * 0.085 = 335.6565."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total first premium payment for a Male age 83 on Plan D, paying Semi-Annually?",
+    "answer": "2,976.58.",
+    "evidence_hint": "Male Plan D age 83 is 5,641.10. Semi-Annual is 5641.10 * 0.525 = 2961.5775. Add $15 Policy Fee. 2961.58 + 15 = 2976.58."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Quarterly premium for a Female age 76 on Plan A.",
+    "answer": "1,030.89.",
+    "evidence_hint": "Female Plan A age 76 is 3,927.20. Quarterly formula is Annual x .2625. 3927.20 * 0.2625 = 1030.89."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the Monthly PAC for a Male age 71 on Plan A.",
+    "answer": "330.15.",
+    "evidence_hint": "Male Plan A age 71 is 3,884.10. Monthly PAC formula is Annual x .085. 3884.10 * 0.085 = 330.1485."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total first premium payment for a Female age 82 on Plan J, paying Annually?",
+    "answer": "4,842.60.",
+    "evidence_hint": "Female Plan J age 82 is 4,827.60. Add $15 Policy Fee. 4827.60 + 15 = 4842.60."
+  },
+  {
+    "level": "L3",
+    "question": "Which age has a Female Plan D rate of 3,407.90?",
+    "answer": "72.",
+    "evidence_hint": "Scan Female Plan D column for 3,407.90. It corresponds to age 72."
+  },
+  {
+    "level": "L3",
+    "question": "Which age has a Male Plan F rate of 4,841.10?",
+    "answer": "74.",
+    "evidence_hint": "Scan Male Plan F column for 4,841.10. It corresponds to age 74."
+  },
+  {
+    "level": "L3",
+    "question": "At what age does the Female Plan A rate first exceed 4,000.00?",
+    "answer": "77.",
+    "evidence_hint": "Female Plan A age 76 is 3,927.20. Age 77 is 4,016.20, which is the first to exceed 4,000.00."
+  },
+  {
+    "level": "L3",
+    "question": "At what age does the Male Plan J rate first exceed 5,000.00?",
+    "answer": "77.",
+    "evidence_hint": "Male Plan J age 76 is 4,895.40. Age 77 is 5,028.40, which is the first to exceed 5,000.00."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan is cheaper for a 66-year-old Female: Plan D or Plan F?",
+    "answer": "Plan D.",
+    "evidence_hint": "Female age 66 Plan D is 2,900.30. Plan F is 3,142.70. Plan D is cheaper."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan is more expensive for an 81-year-old Male: Plan D or Plan J?",
+    "answer": "Plan J.",
+    "evidence_hint": "Male age 81 Plan D is 5,369.50. Plan J is 5,593.70. Plan J is more expensive."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Female Plan A rates for ages 65-84?",
+    "answer": "2,039.00.",
+    "evidence_hint": "Highest is age 84 (4,774.00). Lowest is age 65 (2,735.00). 4774.00 - 2735.00 = 2039.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Male Plan F rates for ages 65-84?",
+    "answer": "2,719.50.",
+    "evidence_hint": "Highest is age 84 (6,331.80). Lowest is age 65 (3,612.30). 6331.80 - 3612.30 = 2719.50."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Female Plan F rate at age 84 compared to age 65?",
+    "answer": "2,366.80.",
+    "evidence_hint": "Female Plan F age 84 is 5,509.50. Age 65 is 3,142.70. 5509.50 - 3142.70 = 2366.80."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Male Plan D rate at age 84 compared to age 65?",
+    "answer": "2,418.40.",
+    "evidence_hint": "Male Plan D age 84 is 5,783.00. Age 65 is 3,364.60. 5783.00 - 3364.60 = 2418.40."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Female Plan D rates for ages 65 and 66 the same?",
+    "answer": "Yes, both are 2,900.30.",
+    "evidence_hint": "Female Plan D age 65 is 2,900.30. Age 66 is 2,900.30."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Male Plan D rates for ages 65 and 66 the same?",
+    "answer": "Yes, both are 3,364.60.",
+    "evidence_hint": "Male Plan D age 65 is 3,364.60. Age 66 is 3,364.60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Female Plan A rates for ages 65 and 66?",
+    "answer": "2,793.05.",
+    "evidence_hint": "Female Plan A age 65 is 2,735.00. Age 66 is 2,851.10. (2735.00 + 2851.10) / 2 = 2793.05."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Male Plan J rates for ages 83 and 84?",
+    "answer": "11,958.00.",
+    "evidence_hint": "Male Plan J age 83 is 5,899.60. Age 84 is 6,058.40. 5899.60 + 6058.40 = 11958.00."
+  },
+  {
+    "level": "L3",
+    "question": "If a 70-year-old Female on Plan F pays the $15 policy fee with her first annual premium, what is her total payment?",
+    "answer": "3,741.80.",
+    "evidence_hint": "Female Plan F age 70 is 3,726.80. Add $15 Policy Fee. 3726.80 + 15 = 3741.80."
+  }
+]

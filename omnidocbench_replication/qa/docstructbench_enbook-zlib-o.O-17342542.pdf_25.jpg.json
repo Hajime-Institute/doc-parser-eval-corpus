@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main heading of the page?",
+    "answer": "Enclosed Basic Switches",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What catalog number designates the enclosed basic switches?",
+    "answer": "3SE03-EB",
+    "evidence_hint": "Second sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What region's limit switches are mentioned in the text?",
+    "answer": "North American",
+    "evidence_hint": "First sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom?",
+    "answer": "25",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first preconfigured actuator type listed in the text?",
+    "answer": "plunger actuator",
+    "evidence_hint": "Third sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last preconfigured actuator type listed in the text?",
+    "answer": "booted roller plunger",
+    "evidence_hint": "End of the third sentence in the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the label for the switch diagram located in the top-left position?",
+    "answer": "Roller Lever",
+    "evidence_hint": "Label next to the top-left diagram pair."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the label for the switch diagram located in the top-right position?",
+    "answer": "Booted Roller Lever",
+    "evidence_hint": "Label next to the top-right diagram pair."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the label for the switch diagram located in the middle-left position?",
+    "answer": "Plunger Actuator",
+    "evidence_hint": "Label next to the middle-left diagram pair."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the label for the switch diagram located in the middle-right position?",
+    "answer": "Booted Plunger",
+    "evidence_hint": "Label next to the middle-right diagram pair."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the label for the switch diagram located in the bottom-left position?",
+    "answer": "Roller Plunger",
+    "evidence_hint": "Label next to the bottom-left diagram pair."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the label for the switch diagram located in the bottom-right position?",
+    "answer": "Booted Roller Plunger",
+    "evidence_hint": "Label next to the bottom-right diagram pair."
+  },
+  {
+    "level": "L1",
+    "question": "What word immediately precedes 'limit switches' in the first sentence?",
+    "answer": "American",
+    "evidence_hint": "First sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What version are the North American limit switches also available in?",
+    "answer": "an enclosed basic version",
+    "evidence_hint": "First sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Are the enclosed basic switches described as preconfigured?",
+    "answer": "Yes, the text states they are 'preconfigured'.",
+    "evidence_hint": "Third sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Does the text explicitly mention a 'booted roller lever'?",
+    "answer": "Yes.",
+    "evidence_hint": "Third sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Does the text explicitly mention a 'roller plunger'?",
+    "answer": "Yes.",
+    "evidence_hint": "Third sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the catalog number prefix before the hyphen?",
+    "answer": "3SE03",
+    "evidence_hint": "Second sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the catalog number suffix after the hyphen?",
+    "answer": "EB",
+    "evidence_hint": "Second sentence of the main paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the second sentence in the paragraph?",
+    "answer": "These switches are designated by the catalog number 3SE03-EB.",
+    "evidence_hint": "Second sentence of the main paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Does the number of actuator types listed in the text match the number of labeled diagrams shown?",
+    "answer": "Yes, there are 6 types listed in the text and 6 labeled diagrams.",
+    "evidence_hint": "Count of items in the text list vs. count of labeled diagram pairs."
+  },
+  {
+    "level": "L2",
+    "question": "Which labeled diagram corresponds to the first actuator type listed in the text?",
+    "answer": "The diagram labeled 'Plunger Actuator' in the middle-left position.",
+    "evidence_hint": "Matches 'plunger actuator' from text to the middle-left diagram label."
+  },
+  {
+    "level": "L2",
+    "question": "Which labeled diagram corresponds to the third actuator type listed in the text?",
+    "answer": "The diagram labeled 'Roller Lever' in the top-left position.",
+    "evidence_hint": "Matches 'roller lever' from text to the top-left diagram label."
+  },
+  {
+    "level": "L2",
+    "question": "How many of the diagram labels include the word 'Booted'?",
+    "answer": "Three.",
+    "evidence_hint": "Count of labels containing 'Booted': Booted Roller Lever, Booted Plunger, Booted Roller Plunger."
+  },
+  {
+    "level": "L2",
+    "question": "How many of the diagram labels include the word 'Roller'?",
+    "answer": "Four.",
+    "evidence_hint": "Count of labels containing 'Roller': Roller Lever, Booted Roller Lever, Roller Plunger, Booted Roller Plunger."
+  },
+  {
+    "level": "L2",
+    "question": "Which diagram labels contain both the words 'Booted' and 'Roller'?",
+    "answer": "Booted Roller Lever and Booted Roller Plunger.",
+    "evidence_hint": "Cross-referencing labels for both keywords."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the labels between the left and right diagrams in the middle row?",
+    "answer": "The left is labeled 'Plunger Actuator' and the right is labeled 'Booted Plunger'.",
+    "evidence_hint": "Comparing labels in the middle row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the labels between the left and right diagrams in the top row?",
+    "answer": "The left is labeled 'Roller Lever' and the right is labeled 'Booted Roller Lever'.",
+    "evidence_hint": "Comparing labels in the top row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the labels between the left and right diagrams in the bottom row?",
+    "answer": "The left is labeled 'Roller Plunger' and the right is labeled 'Booted Roller Plunger'.",
+    "evidence_hint": "Comparing labels in the bottom row."
+  },
+  {
+    "level": "L2",
+    "question": "Which diagram label includes the word 'Actuator'?",
+    "answer": "Plunger Actuator.",
+    "evidence_hint": "Scanning all labels for the word 'Actuator'."
+  },
+  {
+    "level": "L2",
+    "question": "Is the 'roller lever' listed before or after the 'booted plunger' in the text paragraph?",
+    "answer": "After.",
+    "evidence_hint": "Comparing the order of items in the text list."
+  },
+  {
+    "level": "L2",
+    "question": "Is the 'booted roller plunger' listed before or after the 'roller plunger' in the text paragraph?",
+    "answer": "After.",
+    "evidence_hint": "Comparing the order of items in the text list."
+  },
+  {
+    "level": "L2",
+    "question": "Which switch type is mentioned immediately after 'roller lever' in the text?",
+    "answer": "booted roller lever.",
+    "evidence_hint": "Reading the sequence in the text list."
+  },
+  {
+    "level": "L2",
+    "question": "Which switch type is mentioned immediately before 'booted plunger' in the text?",
+    "answer": "plunger actuator.",
+    "evidence_hint": "Reading the sequence in the text list."
+  },
+  {
+    "level": "L2",
+    "question": "How many views or angles are shown for each labeled switch type in the diagrams?",
+    "answer": "Two views (a side view and a front view).",
+    "evidence_hint": "Observing that each label corresponds to a pair of drawings."
+  },
+  {
+    "level": "L2",
+    "question": "Do all the base switch types designated by 3SE03-EB have a booted version shown in the diagrams?",
+    "answer": "Yes, the Plunger, Roller Lever, and Roller Plunger all have corresponding booted versions shown.",
+    "evidence_hint": "Matching non-booted diagrams to their booted counterparts."
+  },
+  {
+    "level": "L2",
+    "question": "What catalog number applies to the switch labeled 'Booted Roller Lever'?",
+    "answer": "3SE03-EB.",
+    "evidence_hint": "Connecting the general catalog number in the text to a specific diagram."
+  },
+  {
+    "level": "L2",
+    "question": "What catalog number applies to the switch labeled 'Plunger Actuator'?",
+    "answer": "3SE03-EB.",
+    "evidence_hint": "Connecting the general catalog number in the text to a specific diagram."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the text and diagrams, what is the catalog number for the 'Roller Plunger'?",
+    "answer": "3SE03-EB.",
+    "evidence_hint": "Connecting the general catalog number in the text to a specific diagram."
+  },
+  {
+    "level": "L2",
+    "question": "Which row of diagrams shows the 'Plunger Actuator' and 'Booted Plunger'?",
+    "answer": "The middle row.",
+    "evidence_hint": "Locating the specific labels within the visual grid."
+  },
+  {
+    "level": "L2",
+    "question": "Which row of diagrams shows the 'Roller Lever' and 'Booted Roller Lever'?",
+    "answer": "The top row.",
+    "evidence_hint": "Locating the specific labels within the visual grid."
+  },
+  {
+    "level": "L2",
+    "question": "Which row of diagrams shows the 'Roller Plunger' and 'Booted Roller Plunger'?",
+    "answer": "The bottom row.",
+    "evidence_hint": "Locating the specific labels within the visual grid."
+  },
+  {
+    "level": "L2",
+    "question": "Are the 'booted' versions of the switches consistently located on the left or right side of the diagram layout?",
+    "answer": "Right side.",
+    "evidence_hint": "Observing the spatial arrangement of the booted vs non-booted labels."
+  },
+  {
+    "level": "L2",
+    "question": "Are the non-booted versions of the switches consistently located on the left or right side of the diagram layout?",
+    "answer": "Left side.",
+    "evidence_hint": "Observing the spatial arrangement of the booted vs non-booted labels."
+  },
+  {
+    "level": "L2",
+    "question": "How many total individual switch illustrations (including both views for each type) are on the page?",
+    "answer": "Twelve.",
+    "evidence_hint": "Counting 6 pairs of drawings (6 * 2 = 12)."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text mention any catalog number other than 3SE03-EB?",
+    "answer": "No.",
+    "evidence_hint": "Scanning the text for other alphanumeric codes."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the heading and the catalog number mentioned?",
+    "answer": "The heading 'Enclosed Basic Switches' refers to the type of switch designated by catalog number 3SE03-EB.",
+    "evidence_hint": "Connecting the heading to the subject of the second sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Which label is positioned highest on the page?",
+    "answer": "Booted Roller Lever.",
+    "evidence_hint": "Comparing the vertical position of all text labels in the diagram area."
+  },
+  {
+    "level": "L2",
+    "question": "Which label is positioned lowest on the page?",
+    "answer": "Booted Roller Plunger.",
+    "evidence_hint": "Comparing the vertical position of all text labels in the diagram area."
+  },
+  {
+    "level": "L2",
+    "question": "In the text paragraph, how many times does the word 'plunger' appear?",
+    "answer": "Four times.",
+    "evidence_hint": "Counting occurrences in the text: plunger actuator, booted plunger, roller plunger, booted roller plunger."
+  },
+  {
+    "level": "L3",
+    "question": "Does the order of switch types listed in the text match their top-to-bottom visual order in the diagrams?",
+    "answer": "No. The text lists plunger types first, but the diagrams show roller lever types at the top.",
+    "evidence_hint": "Comparing the sequence in the text list to the vertical arrangement of the diagram rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of booted to non-booted switch types shown in the diagrams?",
+    "answer": "1:1 (or 3 to 3).",
+    "evidence_hint": "Counting 3 booted types and 3 non-booted types and calculating the ratio."
+  },
+  {
+    "level": "L3",
+    "question": "How many total words are in the labels of the six diagrams combined?",
+    "answer": "14 words.",
+    "evidence_hint": "Summing words: Roller Lever(2) + Booted Roller Lever(3) + Plunger Actuator(2) + Booted Plunger(2) + Roller Plunger(2) + Booted Roller Plunger(3)."
+  },
+  {
+    "level": "L3",
+    "question": "Which base switch type (Plunger, Roller Lever, Roller Plunger) has the longest label for its non-booted version?",
+    "answer": "Plunger Actuator.",
+    "evidence_hint": "Comparing character lengths: 'Plunger Actuator' (16 chars) vs 'Roller Lever' (12 chars) vs 'Roller Plunger' (14 chars)."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer wants a switch from the top row of the diagrams, what are their two options?",
+    "answer": "Roller Lever or Booted Roller Lever.",
+    "evidence_hint": "Identifying the labels in the top row."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer wants a switch from the bottom row of the diagrams, what are their two options?",
+    "answer": "Roller Plunger or Booted Roller Plunger.",
+    "evidence_hint": "Identifying the labels in the bottom row."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature distinguishes the 'Booted' versions from their non-booted counterparts in the diagrams?",
+    "answer": "The booted versions have a corrugated, bellows-like cover over the base of the actuator mechanism.",
+    "evidence_hint": "Visually comparing the left and right diagrams in each row to identify the added component."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagrams, which switch types feature a lever arm?",
+    "answer": "Roller Lever and Booted Roller Lever.",
+    "evidence_hint": "Visually identifying the lever arm component in the top row diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagrams, which switch types feature a roller but no lever arm?",
+    "answer": "Roller Plunger and Booted Roller Plunger.",
+    "evidence_hint": "Visually identifying rollers without lever arms in the bottom row diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagrams, which switch types feature neither a roller nor a lever arm?",
+    "answer": "Plunger Actuator and Booted Plunger.",
+    "evidence_hint": "Visually identifying the absence of rollers and levers in the middle row diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the six switch types feature a roller mechanism?",
+    "answer": "Four.",
+    "evidence_hint": "Counting the types with rollers: Roller Lever, Booted Roller Lever, Roller Plunger, Booted Roller Plunger."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the six switch types do NOT feature a roller mechanism?",
+    "answer": "Two.",
+    "evidence_hint": "Counting the types without rollers: Plunger Actuator, Booted Plunger."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage of switch types shown that are 'booted'.",
+    "answer": "50%.",
+    "evidence_hint": "3 booted types out of 6 total types = 50%."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage of switch types shown that include a 'roller'.",
+    "answer": "66.67% (or two-thirds).",
+    "evidence_hint": "4 roller types out of 6 total types = 66.67%."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three base switch types (Plunger, Roller Lever, Roller Plunger) by their order of appearance in the text paragraph.",
+    "answer": "1. Plunger, 2. Roller Lever, 3. Roller Plunger.",
+    "evidence_hint": "Extracting the sequence from the text list."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three base switch types (Plunger, Roller Lever, Roller Plunger) by their top-to-bottom position in the diagram section.",
+    "answer": "1. Roller Lever, 2. Plunger, 3. Roller Plunger.",
+    "evidence_hint": "Extracting the sequence from the visual rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only switch type whose label includes the word 'Actuator'?",
+    "answer": "Plunger Actuator.",
+    "evidence_hint": "Scanning all labels for the unique word."
+  },
+  {
+    "level": "L3",
+    "question": "Does the word 'Actuator' appear in the label for the booted version of the plunger?",
+    "answer": "No, it is simply labeled 'Booted Plunger'.",
+    "evidence_hint": "Comparing 'Plunger Actuator' to 'Booted Plunger'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'roller' appear in the main paragraph?",
+    "answer": "Four times.",
+    "evidence_hint": "Counting occurrences in text: roller lever, booted roller lever, roller plunger, booted roller plunger."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'booted' appear in the main paragraph?",
+    "answer": "Three times.",
+    "evidence_hint": "Counting occurrences in text: booted plunger, booted roller lever, booted roller plunger."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'switch' or 'switches' appear in the main paragraph?",
+    "answer": "Three times.",
+    "evidence_hint": "Counting occurrences in text: limit switches, These switches, Enclosed basic switches."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming each switch type listed corresponds to exactly one diagram pair, how many diagram pairs are there?",
+    "answer": "Six.",
+    "evidence_hint": "Deducing the number of pairs from the 6 listed types."
+  },
+  {
+    "level": "L3",
+    "question": "What structural element is common to the base of all six switch diagrams shown?",
+    "answer": "They all have a rectangular base housing with two mounting holes visible on the side view.",
+    "evidence_hint": "Visually comparing the bottom portion of all 12 drawings."
+  },
+  {
+    "level": "L3",
+    "question": "In the front views (the right-side drawing of each pair), what feature is consistently visible at the bottom right of the switch body?",
+    "answer": "A threaded conduit entry or connection port.",
+    "evidence_hint": "Visually inspecting the bottom right of all 6 front-view drawings."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the side views of the 'Roller Lever' and 'Roller Plunger'. How does the orientation of the roller differ?",
+    "answer": "The Roller Lever has the roller at the end of a horizontal arm, while the Roller Plunger has the roller mounted directly on top of a vertical plunger.",
+    "evidence_hint": "Visual comparison of the roller placement in the top-left and bottom-left diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Which diagrams show a lever arm pointing to the left in their side view?",
+    "answer": "Roller Lever and Booted Roller Lever.",
+    "evidence_hint": "Visual inspection of the top row side views."
+  },
+  {
+    "level": "L3",
+    "question": "Are the mounting holes visible in the front views of the switches?",
+    "answer": "No, they are only visible in the side views.",
+    "evidence_hint": "Comparing the side views (showing holes) to the front views (showing a flat face)."
+  },
+  {
+    "level": "L3",
+    "question": "How many mounting holes are visible on the side view of each switch?",
+    "answer": "Two.",
+    "evidence_hint": "Counting the circles on the rectangular base in any side view."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of mounting holes visible across all side views on the page.",
+    "answer": "Twelve.",
+    "evidence_hint": "6 side views * 2 holes per view = 12 holes."
+  },
+  {
+    "level": "L3",
+    "question": "In the text, the list of preconfigured switches uses what conjunction before the final item?",
+    "answer": "or",
+    "evidence_hint": "Analyzing the grammar of the final sentence: '...roller plunger, or a booted roller plunger.'"
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark separates the items in the list of preconfigured switches?",
+    "answer": "Comma.",
+    "evidence_hint": "Analyzing the punctuation in the final sentence."
+  },
+  {
+    "level": "L3",
+    "question": "Is the catalog number 3SE03-EB applicable to all six diagrams shown?",
+    "answer": "Yes, the text states 'Enclosed basic switches are preconfigured with...' and lists all six types, implying they all share this catalog number.",
+    "evidence_hint": "Logical inference connecting the second and third sentences to the diagrams."
+  },
+  {
+    "level": "L3",
+    "question": "Which switch type has the longest name in the text paragraph (character count including spaces)?",
+    "answer": "booted roller plunger (21 characters).",
+    "evidence_hint": "Calculating character lengths of the 6 listed items."
+  },
+  {
+    "level": "L3",
+    "question": "Which switch type has the shortest name in the text paragraph (character count including spaces)?",
+    "answer": "roller lever (12 characters).",
+    "evidence_hint": "Calculating character lengths of the 6 listed items."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual layout, if you draw a vertical line down the center of the diagrams, which category of switches falls on the right side?",
+    "answer": "The Booted switches.",
+    "evidence_hint": "Spatial analysis of the diagram layout."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual layout, if you draw a vertical line down the center of the diagrams, which category of switches falls on the left side?",
+    "answer": "The non-booted switches.",
+    "evidence_hint": "Spatial analysis of the diagram layout."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of individual drawings (views) on the right half of the diagram section?",
+    "answer": "Six drawings.",
+    "evidence_hint": "Counting 3 pairs of drawings on the right side (3 * 2 = 6)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of individual drawings (views) on the left half of the diagram section?",
+    "answer": "Six drawings.",
+    "evidence_hint": "Counting 3 pairs of drawings on the left side (3 * 2 = 6)."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the 'Booted Roller Lever' diagram. Does the boot cover the roller itself?",
+    "answer": "No, the boot covers the base of the lever mechanism, not the roller.",
+    "evidence_hint": "Visual analysis of the top-right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the 'Booted Roller Plunger' diagram. Does the boot cover the roller itself?",
+    "answer": "No, the boot covers the plunger shaft below the roller.",
+    "evidence_hint": "Visual analysis of the bottom-right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Plunger Actuator' and 'Booted Plunger' diagrams. What is the primary visual difference between their side views?",
+    "answer": "The presence of the corrugated boot on the Booted Plunger instead of the smooth cylindrical base on the Plunger Actuator.",
+    "evidence_hint": "Visual comparison of the middle row side views."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the 'enclosed basic version' the only version of North American limit switches available?",
+    "answer": "No, the text says they are 'also available' in this version, implying other versions exist.",
+    "evidence_hint": "Logical inference from the word 'also' in the first sentence."
+  },
+  {
+    "level": "L3",
+    "question": "If a user needs a switch with a lever, how many preconfigured options do they have according to the text?",
+    "answer": "Two: roller lever and booted roller lever.",
+    "evidence_hint": "Filtering the text list for items containing 'lever'."
+  },
+  {
+    "level": "L3",
+    "question": "If a user needs a switch without a roller, how many preconfigured options do they have according to the text?",
+    "answer": "Two: plunger actuator and booted plunger.",
+    "evidence_hint": "Filtering the text list for items NOT containing 'roller'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alphanumeric structure of the catalog number?",
+    "answer": "A digit, two letters, two digits, a hyphen, and two letters (3SE03-EB).",
+    "evidence_hint": "Structural analysis of '3SE03-EB'."
+  },
+  {
+    "level": "L3",
+    "question": "How many capital letters are in the catalog number?",
+    "answer": "Four (S, E, E, B).",
+    "evidence_hint": "Counting letters in '3SE03-EB'."
+  },
+  {
+    "level": "L3",
+    "question": "How many numerical digits are in the catalog number?",
+    "answer": "Three (3, 0, 3).",
+    "evidence_hint": "Counting digits in '3SE03-EB'."
+  },
+  {
+    "level": "L3",
+    "question": "Does the page contain any information about the electrical ratings of the switches?",
+    "answer": "No.",
+    "evidence_hint": "Scanning the entire page for electrical units (V, A, etc.) and finding none."
+  },
+  {
+    "level": "L3",
+    "question": "Which view (left or right in a pair) shows the circular profile of the roller on the Roller Plunger?",
+    "answer": "The left drawing (side view) shows the circular profile.",
+    "evidence_hint": "Visual analysis of the bottom-left diagram pair."
+  },
+  {
+    "level": "L3",
+    "question": "Which view (left or right in a pair) shows the circular profile of the roller on the Roller Lever?",
+    "answer": "The left drawing (side view) shows the circular profile.",
+    "evidence_hint": "Visual analysis of the top-left diagram pair."
+  }
+]

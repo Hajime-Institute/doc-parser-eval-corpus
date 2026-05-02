@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What was the Total GCLA for the three months ended December 2024?",
+    "answer": "$422,091 million.",
+    "evidence_hint": "Table 'Average for the Three Months Ended December 2024', row 'Total' under Denomination or Asset Class."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total GCLA for the year ended December 2023?",
+    "answer": "$406,998 million.",
+    "evidence_hint": "Table 'Average for the Year Ended December 2023', row 'Total'."
+  },
+  {
+    "level": "L1",
+    "question": "How much U.S. dollar-denominated GCLA was there for the year ended December 2024?",
+    "answer": "$300,535 million.",
+    "evidence_hint": "Table 'Denomination', row 'U.S. dollar', column 'Year Ended December 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum LCR requirement?",
+    "answer": "100%.",
+    "evidence_hint": "Text block 'Liquidity Regulatory Framework': 'We are required to maintain a minimum LCR of 100%.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum NSFR requirement?",
+    "answer": "100%.",
+    "evidence_hint": "Text block below LCR table: 'We are required to maintain a minimum NSFR of 100%.'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the average daily LCR for the three months ended September 2024?",
+    "answer": "133%.",
+    "evidence_hint": "LCR Table, row 'LCR', column 'September 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total ASF for the three months ended December 2024?",
+    "answer": "$692,474 million.",
+    "evidence_hint": "NSFR Table, row 'Total ASF', column 'December 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Total RSF for the three months ended December 2023?",
+    "answer": "$542,089 million.",
+    "evidence_hint": "NSFR Table, row 'Total RSF', column 'December 2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the fair value of other unencumbered assets for the year ended December 2024?",
+    "answer": "$292.22 billion.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets': '$292.22 billion for the year ended December 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the fair value of other unencumbered assets for the three months ended December 2023?",
+    "answer": "$286.51 billion.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets': '$286.51 billion for the three months ended December 2023'."
+  },
+  {
+    "level": "L1",
+    "question": "Which four countries' government obligations are included in the non-U.S. dollar-denominated GCLA?",
+    "answer": "German, French, Japanese and U.K. government obligations.",
+    "evidence_hint": "Bullet points under GCLA table: '(only unencumbered German, French, Japanese and U.K. government obligations)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does LCR stand for?",
+    "answer": "Liquidity Coverage Ratio.",
+    "evidence_hint": "Text block 'Liquidity Regulatory Framework': 'minimum Liquidity Coverage Ratio (LCR)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does NSFR stand for?",
+    "answer": "Net Stable Funding Ratio.",
+    "evidence_hint": "Text block below LCR table: 'minimum Net Stable Funding Ratio (NSFR)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does HQLA stand for?",
+    "answer": "High-quality liquid assets.",
+    "evidence_hint": "Text block 'Liquidity Regulatory Framework': 'eligible high-quality liquid assets (HQLA)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does ASF stand for?",
+    "answer": "Available stable funding.",
+    "evidence_hint": "Text block below LCR table: 'available stable funding (ASF)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does RSF stand for?",
+    "answer": "Required stable funding.",
+    "evidence_hint": "Text block below LCR table: 'required stable funding (RSF)'."
+  },
+  {
+    "level": "L1",
+    "question": "How much GCLA was held by Major bank subsidiaries for the three months ended December 2024?",
+    "answer": "$247,486 million.",
+    "evidence_hint": "GCLA Table, Entity Type, row 'Major bank subsidiaries', column 'Three Months Ended December 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "How much GCLA was held by Group Inc. and Funding IHC for the year ended December 2023?",
+    "answer": "$66,803 million.",
+    "evidence_hint": "GCLA Table, Entity Type, row 'Group Inc. and Funding IHC', column 'Year Ended December 2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the value of Overnight cash deposits in the GCLA for the three months ended December 2023?",
+    "answer": "$204,929 million.",
+    "evidence_hint": "GCLA Table, Asset Class, row 'Overnight cash deposits', column 'Three Months Ended December 2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the value of U.S. agency obligations in the GCLA for the year ended December 2024?",
+    "answer": "$32,102 million.",
+    "evidence_hint": "GCLA Table, Asset Class, row 'U.S. agency obligations', column 'Year Ended December 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "In the GCLA table, which asset class had the highest value for the three months ended December 2024?",
+    "answer": "U.S. government obligations at $177,721 million.",
+    "evidence_hint": "Compare values in Asset Class section for Three Months Ended Dec 2024: 143563, 177721, 46979, 53828."
+  },
+  {
+    "level": "L2",
+    "question": "In the GCLA table, which entity type held the lowest amount of GCLA for the year ended December 2024?",
+    "answer": "Group Inc. and Funding IHC at $65,965 million.",
+    "evidence_hint": "Compare values in Entity Type section for Year Ended Dec 2024: 65965, 117204, 246011."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Total HQLA and Eligible HQLA for the three months ended December 2024.",
+    "answer": "Total HQLA was $407,348 million and Eligible HQLA was $352,494 million.",
+    "evidence_hint": "LCR Table, rows 'Total HQLA' and 'Eligible HQLA', column 'December 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "Did the average daily LCR increase or decrease from September 2024 to December 2024?",
+    "answer": "It decreased from 133% to 126%.",
+    "evidence_hint": "LCR Table, row 'LCR', columns 'September 2024' and 'December 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "Did the average daily NSFR increase or decrease from September 2024 to December 2024?",
+    "answer": "It decreased from 117% to 116%.",
+    "evidence_hint": "NSFR Table, row 'NSFR', columns 'September 2024' and 'December 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the difference in Total ASF between the three months ended December 2024 and September 2024?",
+    "answer": "$18,614 million.",
+    "evidence_hint": "NSFR Table, Total ASF: $692,474 - $673,860."
+  },
+  {
+    "level": "L2",
+    "question": "What was the difference in Total RSF between the three months ended December 2024 and December 2023?",
+    "answer": "$53,263 million.",
+    "evidence_hint": "NSFR Table, Total RSF: $595,352 - $542,089."
+  },
+  {
+    "level": "L2",
+    "question": "Which period had a higher average daily LCR: the three months ended December 2024 or December 2023?",
+    "answer": "December 2023, at 128% compared to 126%.",
+    "evidence_hint": "LCR Table, row 'LCR', columns 'December 2024' and 'December 2023'."
+  },
+  {
+    "level": "L2",
+    "question": "Which period had a higher average daily NSFR: the three months ended December 2024 or December 2023?",
+    "answer": "They were the same, both at 116%.",
+    "evidence_hint": "NSFR Table, row 'NSFR', columns 'December 2024' and 'December 2023'."
+  },
+  {
+    "level": "L2",
+    "question": "How much higher was the U.S. dollar-denominated GCLA than the Non-U.S. dollar-denominated GCLA for the three months ended December 2024?",
+    "answer": "$201,587 million.",
+    "evidence_hint": "GCLA Table, Denomination: $311,839 - $110,252."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sum of U.S. government obligations and U.S. agency obligations in the GCLA for the year ended December 2024?",
+    "answer": "$196,085 million.",
+    "evidence_hint": "GCLA Table, Asset Class: $163,983 + $32,102."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total GCLA held by Major broker-dealer subsidiaries and Major bank subsidiaries combined for the three months ended December 2024?",
+    "answer": "$361,482 million.",
+    "evidence_hint": "GCLA Table, Entity Type: $113,996 + $247,486."
+  },
+  {
+    "level": "L2",
+    "question": "For the year ended December 2023, what was the difference between Overnight cash deposits and U.S. government obligations in the GCLA?",
+    "answer": "$98,066 million.",
+    "evidence_hint": "GCLA Table, Asset Class: $231,066 - $133,000."
+  },
+  {
+    "level": "L2",
+    "question": "What was the fair value of other unencumbered assets for the three months ended December 2024 compared to the year ended December 2024?",
+    "answer": "$295.49 billion for the three months ended, compared to $292.22 billion for the year ended.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets', comparing the two figures."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between Total HQLA and Eligible HQLA for the three months ended September 2024?",
+    "answer": "$65,137 million.",
+    "evidence_hint": "LCR Table: $434,256 - $369,119."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between Total HQLA and Eligible HQLA for the three months ended December 2023?",
+    "answer": "$75,540 million.",
+    "evidence_hint": "LCR Table: $401,721 - $326,181."
+  },
+  {
+    "level": "L2",
+    "question": "How much did Net cash outflows increase from the three months ended December 2023 to December 2024?",
+    "answer": "$24,262 million.",
+    "evidence_hint": "LCR Table, Net cash outflows: $279,368 - $255,106."
+  },
+  {
+    "level": "L2",
+    "question": "How much did Total ASF increase from the three months ended December 2023 to December 2024?",
+    "answer": "$63,740 million.",
+    "evidence_hint": "NSFR Table, Total ASF: $692,474 - $628,734."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of Eligible HQLA to Net cash outflows for the three months ended December 2024, as presented in the LCR table?",
+    "answer": "126%.",
+    "evidence_hint": "LCR Table, row 'LCR' represents this ratio."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of Total ASF to Total RSF for the three months ended September 2024, as presented in the NSFR table?",
+    "answer": "117%.",
+    "evidence_hint": "NSFR Table, row 'NSFR' represents this ratio."
+  },
+  {
+    "level": "L2",
+    "question": "In the GCLA table, did Non-U.S. dollar denomination increase or decrease from the year ended December 2023 to the year ended December 2024?",
+    "answer": "It increased from $124,691 million to $128,645 million.",
+    "evidence_hint": "GCLA Table, Denomination, row 'Non-U.S. dollar'."
+  },
+  {
+    "level": "L2",
+    "question": "In the GCLA table, did Overnight cash deposits increase or decrease from the three months ended December 2023 to the three months ended December 2024?",
+    "answer": "It decreased from $204,929 million to $143,563 million.",
+    "evidence_hint": "GCLA Table, Asset Class, row 'Overnight cash deposits'."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity type saw a decrease in GCLA from the three months ended December 2023 to the three months ended December 2024?",
+    "answer": "Group Inc. and Funding IHC, and Major broker-dealer subsidiaries.",
+    "evidence_hint": "GCLA Table, Entity Type: Group Inc. (65,952 to 60,609) and Major broker-dealer (117,818 to 113,996)."
+  },
+  {
+    "level": "L2",
+    "question": "Which asset class saw the largest absolute dollar increase from the year ended December 2023 to the year ended December 2024?",
+    "answer": "U.S. government obligations, increasing by $30,983 million.",
+    "evidence_hint": "GCLA Table, Asset Class: 163,983 - 133,000 = 30,983. Compare with others."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total value of Non-U.S. government obligations for the three months ended December 2024 and December 2023 combined?",
+    "answer": "$88,788 million.",
+    "evidence_hint": "GCLA Table, Asset Class: $53,828 + $34,960."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total value of U.S. agency obligations for the year ended December 2024 and December 2023 combined?",
+    "answer": "$48,489 million.",
+    "evidence_hint": "GCLA Table, Asset Class: $32,102 + $16,387."
+  },
+  {
+    "level": "L2",
+    "question": "How much higher were Net cash outflows for the three months ended September 2024 compared to December 2023?",
+    "answer": "$22,719 million.",
+    "evidence_hint": "LCR Table, Net cash outflows: $277,825 - $255,106."
+  },
+  {
+    "level": "L2",
+    "question": "How much higher was Total RSF for the three months ended September 2024 compared to December 2023?",
+    "answer": "$35,436 million.",
+    "evidence_hint": "NSFR Table, Total RSF: $577,525 - $542,089."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in fair value of other unencumbered assets between the three months ended December 2024 and December 2023?",
+    "answer": "$8.98 billion.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets': $295.49 billion - $286.51 billion."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in fair value of other unencumbered assets between the year ended December 2024 and December 2023?",
+    "answer": "$10.27 billion.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets': $292.22 billion - $281.95 billion."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the Total GCLA for the three months ended December 2024 was denominated in U.S. dollars?",
+    "answer": "Approximately 73.88%.",
+    "evidence_hint": "GCLA Table: $311,839 / $422,091."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the Total GCLA for the year ended December 2024 was denominated in Non-U.S. dollars?",
+    "answer": "Approximately 29.97%.",
+    "evidence_hint": "GCLA Table: $128,645 / $429,180."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the asset classes in the GCLA from highest to lowest for the three months ended December 2024.",
+    "answer": "U.S. government obligations, Overnight cash deposits, Non-U.S. government obligations, U.S. agency obligations.",
+    "evidence_hint": "GCLA Table, Asset Class Dec 2024: 177,721 > 143,563 > 53,828 > 46,979."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the entity types in the GCLA from highest to lowest for the year ended December 2023.",
+    "answer": "Major bank subsidiaries, Major broker-dealer subsidiaries, Group Inc. and Funding IHC.",
+    "evidence_hint": "GCLA Table, Entity Type Dec 2023: 225,371 > 114,824 > 66,803."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage change in Total GCLA from the year ended December 2023 to the year ended December 2024.",
+    "answer": "An increase of approximately 5.45%.",
+    "evidence_hint": "GCLA Table: ($429,180 - $406,998) / $406,998."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage change in Overnight cash deposits from the three months ended December 2023 to the three months ended December 2024.",
+    "answer": "A decrease of approximately 29.94%.",
+    "evidence_hint": "GCLA Table: ($143,563 - $204,929) / $204,929."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of U.S. government obligations to U.S. agency obligations for the three months ended December 2024?",
+    "answer": "Approximately 3.78.",
+    "evidence_hint": "GCLA Table: $177,721 / $46,979."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Major bank subsidiaries' GCLA to Major broker-dealer subsidiaries' GCLA for the year ended December 2024?",
+    "answer": "Approximately 2.10.",
+    "evidence_hint": "GCLA Table: $246,011 / $117,204."
+  },
+  {
+    "level": "L3",
+    "question": "If Eligible HQLA is divided by Net cash outflows for the three months ended September 2024, what is the exact calculated percentage, and does it match the reported LCR?",
+    "answer": "132.86%, which rounds to the reported 133%.",
+    "evidence_hint": "LCR Table: $369,119 / $277,825."
+  },
+  {
+    "level": "L3",
+    "question": "If Total ASF is divided by Total RSF for the three months ended December 2024, what is the exact calculated percentage, and does it match the reported NSFR?",
+    "answer": "116.31%, which rounds to the reported 116%.",
+    "evidence_hint": "NSFR Table: $692,474 / $595,352."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of Total HQLA was considered Eligible HQLA for the three months ended December 2024?",
+    "answer": "Approximately 86.53%.",
+    "evidence_hint": "LCR Table: $352,494 / $407,348."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of Total HQLA was considered Eligible HQLA for the three months ended December 2023?",
+    "answer": "Approximately 81.19%.",
+    "evidence_hint": "LCR Table: $326,181 / $401,721."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, why is some HQLA excluded from Eligible HQLA?",
+    "answer": "Because it is held by subsidiaries in excess of their minimum requirement and is subject to transfer restrictions.",
+    "evidence_hint": "Text block 'Liquidity Regulatory Framework': 'Eligible HQLA excludes HQLA held by subsidiaries that is in excess of their minimum requirement and is subject to transfer restrictions.'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, why is some ASF excluded from Total ASF?",
+    "answer": "Because it is held by subsidiaries in excess of their minimum requirement and is subject to transfer restrictions.",
+    "evidence_hint": "Text block below LCR table: 'Total ASF excludes ASF held by subsidiaries that is in excess of their minimum requirement and is subject to transfer restrictions.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total average daily LCR across all three reported periods?",
+    "answer": "387%.",
+    "evidence_hint": "LCR Table: 126% + 133% + 128%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total average daily NSFR across all three reported periods?",
+    "answer": "349%.",
+    "evidence_hint": "NSFR Table: 116% + 117% + 116%."
+  },
+  {
+    "level": "L3",
+    "question": "Which asset class in the GCLA had the largest percentage increase from the year ended December 2023 to the year ended December 2024?",
+    "answer": "U.S. agency obligations, with an increase of approximately 95.9%.",
+    "evidence_hint": "GCLA Table: ($32,102 - $16,387) / $16,387."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity type in the GCLA had the largest percentage increase from the year ended December 2023 to the year ended December 2024?",
+    "answer": "Major bank subsidiaries, with an increase of approximately 9.16%.",
+    "evidence_hint": "GCLA Table: ($246,011 - $225,371) / $225,371."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the sum of all U.S. dollar-denominated GCLA and the sum of all Non-U.S. dollar-denominated GCLA across the four reported periods.",
+    "answer": "$682,331 million.",
+    "evidence_hint": "GCLA Table: Sum of U.S. dollar ($1,177,095) minus sum of Non-U.S. dollar ($494,764)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Total GCLA for the two \"Year Ended\" periods?",
+    "answer": "$418,089 million.",
+    "evidence_hint": "GCLA Table: ($429,180 + $406,998) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Total GCLA for the two \"Three Months Ended\" periods?",
+    "answer": "$417,840.5 million.",
+    "evidence_hint": "GCLA Table: ($422,091 + $413,590) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the average daily LCR for the three months ended September 2024 compared to the minimum required LCR?",
+    "answer": "33 percentage points.",
+    "evidence_hint": "LCR Table (133%) minus text requirement (100%)."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the average daily NSFR for the three months ended December 2024 compared to the minimum required NSFR?",
+    "answer": "16 percentage points.",
+    "evidence_hint": "NSFR Table (116%) minus text requirement (100%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total fair value of other unencumbered assets for the two \"three months ended\" periods combined?",
+    "answer": "$582.00 billion.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets': $295.49 billion + $286.51 billion."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total fair value of other unencumbered assets for the two \"year ended\" periods combined?",
+    "answer": "$574.17 billion.",
+    "evidence_hint": "Text block 'Other Unencumbered Assets': $292.22 billion + $281.95 billion."
+  },
+  {
+    "level": "L3",
+    "question": "In the GCLA table, what is the share of Major bank subsidiaries out of the Total GCLA for the three months ended December 2024?",
+    "answer": "Approximately 58.63%.",
+    "evidence_hint": "GCLA Table: $247,486 / $422,091."
+  },
+  {
+    "level": "L3",
+    "question": "In the GCLA table, what is the share of Group Inc. and Funding IHC out of the Total GCLA for the year ended December 2024?",
+    "answer": "Approximately 15.37%.",
+    "evidence_hint": "GCLA Table: $65,965 / $429,180."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Net cash outflows for all three reported periods in the LCR table.",
+    "answer": "$812,299 million.",
+    "evidence_hint": "LCR Table: $279,368 + $277,825 + $255,106."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Total RSF for all three reported periods in the NSFR table.",
+    "answer": "$1,714,966 million.",
+    "evidence_hint": "NSFR Table: $595,352 + $577,525 + $542,089."
+  },
+  {
+    "level": "L3",
+    "question": "Which period in the LCR table had the highest Net cash outflows, and what was the LCR for that period?",
+    "answer": "December 2024 with $279,368 million, and the LCR was 126%.",
+    "evidence_hint": "LCR Table, comparing Net cash outflows across the three columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which period in the NSFR table had the lowest Total ASF, and what was the NSFR for that period?",
+    "answer": "December 2023 with $628,734 million, and the NSFR was 116%.",
+    "evidence_hint": "NSFR Table, comparing Total ASF across the three columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest LCR values reported in the table?",
+    "answer": "7%.",
+    "evidence_hint": "LCR Table: 133% (highest) - 126% (lowest)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest NSFR values reported in the table?",
+    "answer": "1%.",
+    "evidence_hint": "NSFR Table: 117% (highest) - 116% (lowest)."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract Total RSF from Total ASF for the three months ended December 2024, what is the surplus?",
+    "answer": "$97,122 million.",
+    "evidence_hint": "NSFR Table: $692,474 - $595,352."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract Net cash outflows from Eligible HQLA for the three months ended September 2024, what is the surplus?",
+    "answer": "$91,294 million.",
+    "evidence_hint": "LCR Table: $369,119 - $277,825."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage change in Total HQLA from the three months ended September 2024 to December 2024?",
+    "answer": "A decrease of approximately 6.19%.",
+    "evidence_hint": "LCR Table: ($407,348 - $434,256) / $434,256."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage change in Total ASF from the three months ended September 2024 to December 2024?",
+    "answer": "An increase of approximately 2.76%.",
+    "evidence_hint": "NSFR Table: ($692,474 - $673,860) / $673,860."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what two conditions must be met for liquidity held in major broker-dealer and bank subsidiaries to be available to Group Inc. or Funding IHC?",
+    "answer": "It must be (i) legally provided for and (ii) there are no additional regulatory, tax or other restrictions.",
+    "evidence_hint": "Text block below GCLA table: 'unless (i) legally provided for and (ii) there are no additional regulatory, tax or other restrictions.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Total ASF to Total HQLA for the three months ended December 2024?",
+    "answer": "Approximately 1.70.",
+    "evidence_hint": "NSFR Table ($692,474) / LCR Table ($407,348)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Total RSF to Net cash outflows for the three months ended December 2023?",
+    "answer": "Approximately 2.12.",
+    "evidence_hint": "NSFR Table ($542,089) / LCR Table ($255,106)."
+  },
+  {
+    "level": "L3",
+    "question": "In the GCLA table, what is the sum of all \"Total\" row values for the four periods?",
+    "answer": "$1,671,859 million.",
+    "evidence_hint": "GCLA Table: $422,091 + $413,590 + $429,180 + $406,998."
+  },
+  {
+    "level": "L3",
+    "question": "Which asset class had the smallest value in the GCLA for the year ended December 2023, and what percentage of the Total GCLA was it?",
+    "answer": "U.S. agency obligations at $16,387 million, which is approximately 4.03% of the Total GCLA.",
+    "evidence_hint": "GCLA Table: $16,387 / $406,998."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity type had the largest value in the GCLA for the three months ended December 2023, and what percentage of the Total GCLA was it?",
+    "answer": "Major bank subsidiaries at $229,820 million, which is approximately 55.57% of the Total GCLA.",
+    "evidence_hint": "GCLA Table: $229,820 / $413,590."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average Net cash outflows for the three reported periods.",
+    "answer": "$270,766.33 million.",
+    "evidence_hint": "LCR Table: ($279,368 + $277,825 + $255,106) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average Total RSF for the three reported periods.",
+    "answer": "$571,655.33 million.",
+    "evidence_hint": "NSFR Table: ($595,352 + $577,525 + $542,089) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the fair value of other unencumbered assets for the three months ended December 2024 and the Total GCLA for the same period?",
+    "answer": "$126.601 billion.",
+    "evidence_hint": "GCLA Table ($422,091 million = $422.091 billion) minus Text block ($295.49 billion)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the fair value of other unencumbered assets for the year ended December 2024 and the Total GCLA for the same period?",
+    "answer": "$136.96 billion.",
+    "evidence_hint": "GCLA Table ($429,180 million = $429.180 billion) minus Text block ($292.22 billion)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the surplus of Eligible HQLA over Net cash outflows change from the three months ended September 2024 to December 2024?",
+    "answer": "It decreased by $18,168 million.",
+    "evidence_hint": "LCR Table: Sep surplus ($369,119 - $277,825 = $91,294) minus Dec surplus ($352,494 - $279,368 = $73,126)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the surplus of Total ASF over Total RSF change from the three months ended September 2024 to December 2024?",
+    "answer": "It increased by $787 million.",
+    "evidence_hint": "NSFR Table: Dec surplus ($692,474 - $595,352 = $97,122) minus Sep surplus ($673,860 - $577,525 = $96,335)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three reported periods by their Eligible HQLA from highest to lowest.",
+    "answer": "September 2024, December 2024, December 2023.",
+    "evidence_hint": "LCR Table: $369,119 > $352,494 > $326,181."
+  }
+]

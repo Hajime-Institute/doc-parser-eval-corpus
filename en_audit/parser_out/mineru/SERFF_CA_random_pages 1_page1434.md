@@ -1,0 +1,5 @@
+<table><tr><td>FIXED_INV_INC_FACTOR 8.39%</td></tr><tr><td>VAR_INV_INC_FACTOR 5.38%</td></tr><tr><td>ANNUAL _NET_TREND -6.70%</td></tr><tr><td>COMP TREND -24.23%</td></tr><tr><td>MAX_PROFIT 14.16%</td></tr><tr><td>MIN_PROFIT -11.86%</td></tr><tr><td>UW_PROFIT 3.43%</td></tr><tr><td>MAX_DENOM 0.535</td></tr><tr><td>MIN_DENOM 0.795</td></tr><tr><td>MAX PREMIUM $387.55</td></tr><tr><td>MIN_PREMIUM $260.79</td></tr><tr><td>CHANGE AT_MIN -15.77%</td></tr><tr><td>25.16% CHANGE AT MAX</td></tr></table>
+
+Alternate Calculation with Reinsurance   
+
+<table><tr><td colspan="2">COMMISSION_RATE</td><td colspan="3"></td></tr><tr><td>RE_PREM</td><td></td><td></td><td></td><td>0.00% 0</td></tr><tr><td>RE_RECOV</td><td></td><td></td><td></td><td>0</td></tr><tr><td>RE_PREM_PER _EXP</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>RE_RECOV_PER EXP</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.00</td></tr><tr><td>COMP_LOSS_RE</td><td>1.44</td><td>1.54</td><td>1.70</td><td>138.78</td></tr><tr><td>RMAX PREMIUM</td><td></td><td></td><td>NA</td><td></td></tr><tr><td>RCHANGE_AT_MAX</td><td colspan="3"></td><td>NA</td></tr></table>

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the slide?",
+    "answer": "The main title is \"Bases & Orthonormal Bases\".",
+    "evidence_hint": "Top red text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the alternative term given for \"Basis\"?",
+    "answer": "The alternative term is \"axes\".",
+    "evidence_hint": "Text: 'Basis (or axes):'"
+  },
+  {
+    "level": "L1",
+    "question": "What phrase defines \"Basis (or axes)\"?",
+    "answer": "It is defined as a \"frame of reference\".",
+    "evidence_hint": "Text: 'Basis (or axes): frame of reference'"
+  },
+  {
+    "level": "L1",
+    "question": "What word is positioned between the two diagrams?",
+    "answer": "The word \"vs\" is between the diagrams.",
+    "evidence_hint": "Center of the slide between the left and right images"
+  },
+  {
+    "level": "L1",
+    "question": "How is a space totally defined according to the text?",
+    "answer": "A space is totally defined \"by a set of vectors\".",
+    "evidence_hint": "Text: 'Basis: a space is totally defined by a set of vectors'"
+  },
+  {
+    "level": "L1",
+    "question": "Any point is described as what of the basis?",
+    "answer": "Any point is described as a \"linear combination\" of the basis.",
+    "evidence_hint": "Text: 'any point is a linear combination of the basis'"
+  },
+  {
+    "level": "L1",
+    "question": "What two words make up the definition of \"Ortho-Normal\"?",
+    "answer": "The words are \"orthogonal + normal\".",
+    "evidence_hint": "Text: 'Ortho-Normal: orthogonal + normal'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading of the bracketed section?",
+    "answer": "The heading is \"[Sneak peek:\".",
+    "evidence_hint": "Text inside the brackets on the lower left"
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of Orthogonal provided in the sneak peek?",
+    "answer": "The definition is \"dot product is zero\".",
+    "evidence_hint": "Text: 'Orthogonal: dot product is zero'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of Normal provided in the sneak peek?",
+    "answer": "The definition is \"magnitude is one\".",
+    "evidence_hint": "Text: 'Normal: magnitude is one'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the matrix definition of vector x?",
+    "answer": "The definition is x = [1 0 0]^T.",
+    "evidence_hint": "Top equation in the right column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the matrix definition of vector y?",
+    "answer": "The definition is y = [0 1 0]^T.",
+    "evidence_hint": "Middle equation in the right column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the matrix definition of vector z?",
+    "answer": "The definition is z = [0 0 1]^T.",
+    "evidence_hint": "Bottom equation in the right column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the result of the dot product x · y?",
+    "answer": "The result is 0.",
+    "evidence_hint": "Equation: 'x · y = 0'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the result of the dot product x · z?",
+    "answer": "The result is 0.",
+    "evidence_hint": "Equation: 'x · z = 0'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the result of the dot product y · z?",
+    "answer": "The result is 0.",
+    "evidence_hint": "Equation: 'y · z = 0'"
+  },
+  {
+    "level": "L1",
+    "question": "What institution is named in the bottom left corner?",
+    "answer": "The institution is \"Rensselaer Polytechnic Institute\".",
+    "evidence_hint": "Footer text, bottom left"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the slide?",
+    "answer": "The page number is 8.",
+    "evidence_hint": "Footer text, bottom center"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the author named in the bottom right?",
+    "answer": "The author is Shivkumar Kalyanaraman.",
+    "evidence_hint": "Footer text, bottom right above the Google logo"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Google search query suggested on the slide?",
+    "answer": "The suggested query is \"shiv rpi\".",
+    "evidence_hint": "Footer text next to the Google logo"
+  },
+  {
+    "level": "L2",
+    "question": "Which vector has a '1' in the first position of its matrix?",
+    "answer": "Vector x has a '1' in the first position.",
+    "evidence_hint": "Matrix definition: x = [1 0 0]^T"
+  },
+  {
+    "level": "L2",
+    "question": "Which vector has a '1' in the second position of its matrix?",
+    "answer": "Vector y has a '1' in the second position.",
+    "evidence_hint": "Matrix definition: y = [0 1 0]^T"
+  },
+  {
+    "level": "L2",
+    "question": "Which vector has a '1' in the third position of its matrix?",
+    "answer": "Vector z has a '1' in the third position.",
+    "evidence_hint": "Matrix definition: z = [0 0 1]^T"
+  },
+  {
+    "level": "L2",
+    "question": "What are the coordinates of the vector labeled 'v' in the right diagram?",
+    "answer": "The coordinates are (v1, v2).",
+    "evidence_hint": "Right diagram, label at the tip of vector v"
+  },
+  {
+    "level": "L2",
+    "question": "What are the labels of the two axes in the right diagram?",
+    "answer": "The axes are labeled x and y.",
+    "evidence_hint": "Right diagram, ends of the horizontal and vertical lines"
+  },
+  {
+    "level": "L2",
+    "question": "Which two vectors have a dot product of zero shown at the top of the right column?",
+    "answer": "Vectors x and y.",
+    "evidence_hint": "Top right equation: x · y = 0"
+  },
+  {
+    "level": "L2",
+    "question": "Which two vectors have a dot product of zero shown in the middle of the right column?",
+    "answer": "Vectors x and z.",
+    "evidence_hint": "Middle right equation: x · z = 0"
+  },
+  {
+    "level": "L2",
+    "question": "Which two vectors have a dot product of zero shown at the bottom of the right column?",
+    "answer": "Vectors y and z.",
+    "evidence_hint": "Bottom right equation: y · z = 0"
+  },
+  {
+    "level": "L2",
+    "question": "What typographical formatting is applied to the phrase \"linear combination\"?",
+    "answer": "The phrase is italicized.",
+    "evidence_hint": "Text block defining Basis"
+  },
+  {
+    "level": "L2",
+    "question": "What typographical formatting is applied to the words \"Orthogonal\" and \"Normal\" in the sneak peek?",
+    "answer": "Both words are bolded and underlined.",
+    "evidence_hint": "Sneak peek section text"
+  },
+  {
+    "level": "L2",
+    "question": "What punctuation marks enclose the \"Sneak peek\" section?",
+    "answer": "The section is enclosed by square brackets.",
+    "evidence_hint": "Text: '[Sneak peek: ... ]'"
+  },
+  {
+    "level": "L2",
+    "question": "What symbol is used to indicate the transpose of the matrices for x, y, and z?",
+    "answer": "A superscript 'T' is used.",
+    "evidence_hint": "Matrix definitions ending in ]^T"
+  },
+  {
+    "level": "L2",
+    "question": "What symbol is used to represent the dot product between vectors like x and y?",
+    "answer": "A middle dot (·) is used.",
+    "evidence_hint": "Equations like x · y = 0"
+  },
+  {
+    "level": "L2",
+    "question": "In the right diagram, what does the arrow labeled 'v' point towards?",
+    "answer": "It points towards the coordinates (v1, v2).",
+    "evidence_hint": "Right diagram visual"
+  },
+  {
+    "level": "L2",
+    "question": "What color is the title text compared to the body text?",
+    "answer": "The title text is red, while the body text is black.",
+    "evidence_hint": "Visual comparison of title and body"
+  },
+  {
+    "level": "L2",
+    "question": "Which institution is associated with the page number 8?",
+    "answer": "Rensselaer Polytechnic Institute.",
+    "evidence_hint": "Footer alignment: institution on left, page 8 in center"
+  },
+  {
+    "level": "L2",
+    "question": "Which author is associated with the Google search query \"shiv rpi\"?",
+    "answer": "Shivkumar Kalyanaraman.",
+    "evidence_hint": "Footer alignment: author name directly above the Google search"
+  },
+  {
+    "level": "L2",
+    "question": "What visual element separates the left diagram of parallel arrows from the right Cartesian diagram?",
+    "answer": "The word \"vs\" separates them.",
+    "evidence_hint": "Center of the slide"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what defines a space and allows any point to be a linear combination?",
+    "answer": "A \"Basis\" or \"set of vectors\".",
+    "evidence_hint": "Text: 'Basis: a space is totally defined by a set of vectors'"
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical condition corresponds to the word \"Orthogonal\" in the sneak peek?",
+    "answer": "The condition is \"dot product is zero\".",
+    "evidence_hint": "Text: 'Orthogonal: dot product is zero'"
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical condition corresponds to the word \"Normal\" in the sneak peek?",
+    "answer": "The condition is \"magnitude is one\".",
+    "evidence_hint": "Text: 'Normal: magnitude is one'"
+  },
+  {
+    "level": "L2",
+    "question": "How many arrows are shown in the left diagram?",
+    "answer": "There are four arrows.",
+    "evidence_hint": "Left diagram visual"
+  },
+  {
+    "level": "L2",
+    "question": "How many axes are explicitly labeled in the right diagram?",
+    "answer": "Two axes are labeled (x and y).",
+    "evidence_hint": "Right diagram visual"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between \"Ortho-Normal\" and the two terms in the sneak peek?",
+    "answer": "Ortho-Normal is the combination of orthogonal and normal.",
+    "evidence_hint": "Text: 'Ortho-Normal: orthogonal + normal' and the sneak peek defines both terms."
+  },
+  {
+    "level": "L2",
+    "question": "Which vector equation proves that x and z are orthogonal?",
+    "answer": "The equation x · z = 0.",
+    "evidence_hint": "Cross-referencing the orthogonal definition with the dot product equations."
+  },
+  {
+    "level": "L2",
+    "question": "Which vector equation proves that y and z are orthogonal?",
+    "answer": "The equation y · z = 0.",
+    "evidence_hint": "Cross-referencing the orthogonal definition with the dot product equations."
+  },
+  {
+    "level": "L2",
+    "question": "Which vector equation proves that x and y are orthogonal?",
+    "answer": "The equation x · y = 0.",
+    "evidence_hint": "Cross-referencing the orthogonal definition with the dot product equations."
+  },
+  {
+    "level": "L2",
+    "question": "What logo appears next to the search query \"shiv rpi\"?",
+    "answer": "The Google logo.",
+    "evidence_hint": "Bottom right corner"
+  },
+  {
+    "level": "L2",
+    "question": "What is the first word of the text block that defines a space?",
+    "answer": "The word is \"Basis:\".",
+    "evidence_hint": "Text: 'Basis: a space is totally defined...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the first word of the text block that defines orthogonal + normal?",
+    "answer": "The word is \"Ortho-Normal:\".",
+    "evidence_hint": "Text: 'Ortho-Normal: orthogonal + normal'"
+  },
+  {
+    "level": "L3",
+    "question": "How many total numerical matrices are defined on the right side of the page?",
+    "answer": "There are three numerical matrices defined (x, y, and z).",
+    "evidence_hint": "Counting the equations x=..., y=..., z=..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all the numbers inside the matrix definition for vector x?",
+    "answer": "The sum is one (1 + 0 + 0).",
+    "evidence_hint": "Matrix x = [1 0 0]^T"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all the numbers inside the matrix definition for vector y?",
+    "answer": "The sum is one (0 + 1 + 0).",
+    "evidence_hint": "Matrix y = [0 1 0]^T"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all the numbers inside the matrix definition for vector z?",
+    "answer": "The sum is one (0 + 0 + 1).",
+    "evidence_hint": "Matrix z = [0 0 1]^T"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the digit '0' appear across all three matrix definitions combined?",
+    "answer": "The digit '0' appears six times.",
+    "evidence_hint": "Two zeros in x, two in y, two in z."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the digit '1' appear across all three matrix definitions combined?",
+    "answer": "The digit '1' appears three times.",
+    "evidence_hint": "One in x, one in y, one in z."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of zeros to ones in the matrix definition of vector x?",
+    "answer": "The ratio is 2 to 1.",
+    "evidence_hint": "Matrix x = [1 0 0]^T has two zeros and one one."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the matrix definitions, how many dimensions do the vectors x, y, and z have?",
+    "answer": "They have three dimensions, as each matrix contains three components.",
+    "evidence_hint": "Counting the elements in [1 0 0]^T, etc."
+  },
+  {
+    "level": "L3",
+    "question": "How many dimensions are represented by the axes in the right-hand diagram?",
+    "answer": "Two dimensions are represented (x and y axes).",
+    "evidence_hint": "Visual analysis of the Cartesian plane."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the dimensionality of the defined matrices to the right-hand diagram.",
+    "answer": "The defined matrices are 3D (three components), while the diagram is 2D (two axes).",
+    "evidence_hint": "Comparing the 3-element arrays to the 2-axis graph."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the \"Sneak peek\", what two mathematical conditions must the vectors x, y, and z satisfy to be an \"Ortho-Normal\" basis?",
+    "answer": "Their dot products must be zero, and their magnitudes must be one.",
+    "evidence_hint": "Combining the definitions of Orthogonal and Normal."
+  },
+  {
+    "level": "L3",
+    "question": "Which diagram (left or right) visually represents the \"Orthogonal\" condition defined in the text?",
+    "answer": "The right diagram, because its axes are perpendicular, aligning with a dot product of zero.",
+    "evidence_hint": "Relating 'dot product is zero' to the perpendicular x and y axes."
+  },
+  {
+    "level": "L3",
+    "question": "How does the right diagram illustrate the concept that \"any point is a linear combination of the basis\"?",
+    "answer": "It shows a point (v1, v2) that is reached by combining coordinates along the x and y basis axes.",
+    "evidence_hint": "Connecting the text definition to the visual of vector v."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct dot product equations are provided to show the relationships between x, y, and z?",
+    "answer": "There are three distinct equations.",
+    "evidence_hint": "Counting x·y=0, x·z=0, y·z=0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural difference between the arrows in the left diagram and the right diagram?",
+    "answer": "The left arrows are unanchored and parallel, while the right diagram features anchored, perpendicular axes.",
+    "evidence_hint": "Visual comparison of the two diagrams separated by 'vs'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of equations (both matrix definitions and dot products) listed on the right side.",
+    "answer": "There are six equations in total.",
+    "evidence_hint": "3 matrix definitions + 3 dot product equations."
+  },
+  {
+    "level": "L3",
+    "question": "In the matrix for vector x, what is the position of the non-zero element?",
+    "answer": "It is in the first position.",
+    "evidence_hint": "x = [1 0 0]^T"
+  },
+  {
+    "level": "L3",
+    "question": "In the matrix for vector y, what is the position of the non-zero element?",
+    "answer": "It is in the second position.",
+    "evidence_hint": "y = [0 1 0]^T"
+  },
+  {
+    "level": "L3",
+    "question": "In the matrix for vector z, what is the position of the non-zero element?",
+    "answer": "It is in the third position.",
+    "evidence_hint": "z = [0 0 1]^T"
+  },
+  {
+    "level": "L3",
+    "question": "What is the common result for all three dot product equations shown?",
+    "answer": "The common result is zero.",
+    "evidence_hint": "Observing the right side of x·y=0, x·z=0, y·z=0."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if a set of vectors has a magnitude of one and their dot product is zero, what compound term describes them?",
+    "answer": "They are described as \"Ortho-Normal\".",
+    "evidence_hint": "Synthesizing the sneak peek definitions with the Ortho-Normal heading."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific word is italicized to emphasize the mathematical relationship between a point and a basis?",
+    "answer": "The phrase \"linear combination\" is italicized.",
+    "evidence_hint": "Typographical analysis of the Basis definition block."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation is used to separate the word \"Basis\" from its definition \"a space is totally defined...\"?",
+    "answer": "A colon is used.",
+    "evidence_hint": "Text: 'Basis: a space...'"
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation is used to separate the word \"Ortho-Normal\" from its definition \"orthogonal + normal\"?",
+    "answer": "A colon is used.",
+    "evidence_hint": "Text: 'Ortho-Normal: orthogonal + normal'"
+  },
+  {
+    "level": "L3",
+    "question": "How many bulleted or indented definitions are contained within the \"Sneak peek\" brackets?",
+    "answer": "There are two definitions (Orthogonal and Normal).",
+    "evidence_hint": "Counting the items inside the brackets."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact sequence of numbers in the matrix for vector z?",
+    "answer": "The sequence is 0, 0, 1.",
+    "evidence_hint": "Reading the contents of z = [0 0 1]^T."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact sequence of numbers in the matrix for vector y?",
+    "answer": "The sequence is 0, 1, 0.",
+    "evidence_hint": "Reading the contents of y = [0 1 0]^T."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact sequence of numbers in the matrix for vector x?",
+    "answer": "The sequence is 1, 0, 0.",
+    "evidence_hint": "Reading the contents of x = [1 0 0]^T."
+  },
+  {
+    "level": "L3",
+    "question": "Which vector equation defines the orthogonal relationship between the first and third matrices?",
+    "answer": "The equation is x · z = 0.",
+    "evidence_hint": "Mapping 'first' to x and 'third' to z, then finding their dot product."
+  },
+  {
+    "level": "L3",
+    "question": "Which vector equation defines the orthogonal relationship between the second and third matrices?",
+    "answer": "The equation is y · z = 0.",
+    "evidence_hint": "Mapping 'second' to y and 'third' to z, then finding their dot product."
+  },
+  {
+    "level": "L3",
+    "question": "Which vector equation defines the orthogonal relationship between the first and second matrices?",
+    "answer": "The equation is x · y = 0.",
+    "evidence_hint": "Mapping 'first' to x and 'second' to y, then finding their dot product."
+  },
+  {
+    "level": "L3",
+    "question": "In the right diagram, what is the visual relationship between the vector 'v' and the origin?",
+    "answer": "The vector 'v' originates from the intersection of the x and y axes (the origin).",
+    "evidence_hint": "Visual analysis of the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of words in the main red title?",
+    "answer": "There are four words.",
+    "evidence_hint": "Counting words in 'Bases & Orthonormal Bases' (treating & as a word/symbol)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word \"Basis\" or \"Bases\" appear in the red title?",
+    "answer": "It appears two times.",
+    "evidence_hint": "Title: 'Bases & Orthonormal Bases'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the word \"vs\" relative to the two visual diagrams?",
+    "answer": "It is centered horizontally between them.",
+    "evidence_hint": "Spatial analysis of the slide layout."
+  },
+  {
+    "level": "L3",
+    "question": "Does the vector 'v' in the right diagram lie exactly on the x or y axis?",
+    "answer": "No, it is positioned diagonally between them.",
+    "evidence_hint": "Visual analysis of vector v's placement."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence, are the four arrows in the left diagram orthogonal to each other?",
+    "answer": "No, they appear parallel to one another.",
+    "evidence_hint": "Comparing the left diagram to the definition of orthogonal."
+  },
+  {
+    "level": "L3",
+    "question": "What mathematical property is explicitly linked to the value \"one\" in the text?",
+    "answer": "The property is magnitude.",
+    "evidence_hint": "Text: 'Normal: magnitude is one'"
+  },
+  {
+    "level": "L3",
+    "question": "What mathematical property is explicitly linked to the value \"zero\" in the text?",
+    "answer": "The property is the dot product.",
+    "evidence_hint": "Text: 'Orthogonal: dot product is zero'"
+  },
+  {
+    "level": "L3",
+    "question": "How many total elements (numbers) are present across all three matrix definitions?",
+    "answer": "There are nine elements in total.",
+    "evidence_hint": "3 matrices * 3 elements each = 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the non-zero elements across all three matrices?",
+    "answer": "The sum is three.",
+    "evidence_hint": "1 (from x) + 1 (from y) + 1 (from z) = 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which axis in the right diagram is horizontal?",
+    "answer": "The x-axis is horizontal.",
+    "evidence_hint": "Visual analysis of the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Which axis in the right diagram is vertical?",
+    "answer": "The y-axis is vertical.",
+    "evidence_hint": "Visual analysis of the right diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the institution name in the footer?",
+    "answer": "It is left-aligned.",
+    "evidence_hint": "Footer layout analysis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the author's name in the footer?",
+    "answer": "It is right-aligned, positioned above the Google search.",
+    "evidence_hint": "Footer layout analysis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the page number in the footer?",
+    "answer": "It is center-aligned.",
+    "evidence_hint": "Footer layout analysis."
+  },
+  {
+    "level": "L3",
+    "question": "How many opening square brackets '[' are used in the matrix definitions?",
+    "answer": "There are three opening square brackets.",
+    "evidence_hint": "Counting '[' in the x, y, and z equations."
+  },
+  {
+    "level": "L3",
+    "question": "How many closing square brackets ']' are used in the matrix definitions?",
+    "answer": "There are three closing square brackets.",
+    "evidence_hint": "Counting ']' in the x, y, and z equations."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only color used for text other than black on this slide?",
+    "answer": "Red is the only other color, used for the title.",
+    "evidence_hint": "Visual scan of text colors."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the slide's definitions, what must be true about the dot product of any two distinct vectors in an orthonormal basis?",
+    "answer": "Their dot product must be zero.",
+    "evidence_hint": "Synthesizing 'Ortho-Normal' with 'Orthogonal: dot product is zero'."
+  }
+]

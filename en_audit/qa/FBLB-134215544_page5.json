@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the SERFF Tracking # listed at the top of the document?",
+    "answer": "The SERFF Tracking # is FBLB-134215544.",
+    "evidence_hint": "Top header, first item: 'SERFF Tracking #: FBLB-134215544'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Company Tracking #?",
+    "answer": "The Company Tracking # is MS-2024-07.",
+    "evidence_hint": "Top header, third item: 'Company Tracking #: MS-2024-07'"
+  },
+  {
+    "level": "L1",
+    "question": "Which state is listed in the header?",
+    "answer": "The state listed is Utah.",
+    "evidence_hint": "Header section: 'State: Utah'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the First Filing Company?",
+    "answer": "The First Filing Company is Farm Bureau Property & Casualty Insurance Company, ...",
+    "evidence_hint": "Header section: 'First Filing Company: Farm Bureau Property & Casualty Insurance Company, ...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the TOI/Sub-TOI classification?",
+    "answer": "The TOI/Sub-TOI is 30.0 Homeowner/ Auto Combinations/30.0000 Homeowner/Auto Combinations.",
+    "evidence_hint": "Header section: 'TOI/Sub-TOI: 30.0 Homeowner/ Auto Combinations/30.0000 Homeowner/Auto Combinations'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Product Name?",
+    "answer": "The Product Name is Farm Bureau Member's Choice.",
+    "evidence_hint": "Header section: 'Product Name: Farm Bureau Member's Choice'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Project Name/Number?",
+    "answer": "The Project Name/Number is listed as a forward slash (/).",
+    "evidence_hint": "Header section: 'Project Name/Number: /'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "The main title is Correspondence Summary.",
+    "evidence_hint": "Large bold text below the header: 'Correspondence Summary'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the status listed under the Dispositions table?",
+    "answer": "The status is FILED FOR USE.",
+    "evidence_hint": "Dispositions table, Status column: 'FILED FOR USE'"
+  },
+  {
+    "level": "L1",
+    "question": "Who created the entry in the Dispositions table?",
+    "answer": "The entry was created by Kathy Stajduhar.",
+    "evidence_hint": "Dispositions table, Created By column: 'Kathy Stajduhar'"
+  },
+  {
+    "level": "L1",
+    "question": "On what date was the Disposition created?",
+    "answer": "The Disposition was created on 11/18/2024.",
+    "evidence_hint": "Dispositions table, Created On column: '11/18/2024'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Schedule for the first item in the Amendments table?",
+    "answer": "The Schedule is Rate.",
+    "evidence_hint": "Amendments table, first row, Schedule column: 'Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Who created the items in the Amendments table?",
+    "answer": "Lisa Morrissey created the items in the Amendments table.",
+    "evidence_hint": "Amendments table, Created By column: 'Lisa Morrissey'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Subject of the entry in the Filing Notes table?",
+    "answer": "The Subject is FILING ASSIGNED.",
+    "evidence_hint": "Filing Notes table, Subject column: 'FILING ASSIGNED'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Note Type listed in the Filing Notes table?",
+    "answer": "The Note Type is Note To Filer.",
+    "evidence_hint": "Filing Notes table, Note Type column: 'Note To Filer'"
+  },
+  {
+    "level": "L1",
+    "question": "Who created the Filing Note?",
+    "answer": "Christine Osborne created the Filing Note.",
+    "evidence_hint": "Filing Notes table, Created By column: 'Christine Osborne'"
+  },
+  {
+    "level": "L1",
+    "question": "When was the Filing Note submitted?",
+    "answer": "The Filing Note was submitted on 09/24/2024.",
+    "evidence_hint": "Filing Notes table, Date Submitted column: '09/24/2024'"
+  },
+  {
+    "level": "L1",
+    "question": "When was the PDF generated according to the footer?",
+    "answer": "The PDF was generated on 11/26/2024 at 04:14 PM.",
+    "evidence_hint": "Footer text: 'Generated 11/26/2024 04:14 PM'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Schedule Item Name for the first Amendment?",
+    "answer": "The Schedule Item Name is UT FBPCIC Filed Pages 2025-01-23.",
+    "evidence_hint": "Amendments table, first row, Schedule Item Name column: 'UT FBPCIC Filed Pages 2025-01-23'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Schedule Item Name for the second Amendment?",
+    "answer": "The Schedule Item Name is UT WAIC Express Filed Pages 2025-01-23.",
+    "evidence_hint": "Amendments table, second row, Schedule Item Name column: 'UT WAIC Express Filed Pages 2025-01-23'"
+  },
+  {
+    "level": "L2",
+    "question": "Which company is associated with the SERFF Tracking # FBLB-134215544?",
+    "answer": "Farm Bureau Property & Casualty Insurance Company, ... is associated with that tracking number.",
+    "evidence_hint": "Header links 'SERFF Tracking #: FBLB-134215544' with 'First Filing Company: Farm Bureau Property & Casualty Insurance Company, ...'"
+  },
+  {
+    "level": "L2",
+    "question": "What product is being filed in the state of Utah?",
+    "answer": "The product being filed is Farm Bureau Member's Choice.",
+    "evidence_hint": "Header links 'State: Utah' with 'Product Name: Farm Bureau Member's Choice'"
+  },
+  {
+    "level": "L2",
+    "question": "Who submitted the item with the status 'FILED FOR USE' and on what date?",
+    "answer": "Kathy Stajduhar submitted it on 11/18/2024.",
+    "evidence_hint": "Dispositions table links Status 'FILED FOR USE' with Created By 'Kathy Stajduhar' and Date Submitted '11/18/2024'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Schedule Item Names created by Lisa Morrissey?",
+    "answer": "The Schedule Item Names are UT FBPCIC Filed Pages 2025-01-23 and UT WAIC Express Filed Pages 2025-01-23.",
+    "evidence_hint": "Amendments table links Created By 'Lisa Morrissey' to both Schedule Item Names."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Note Type for the subject 'FILING ASSIGNED'?",
+    "answer": "The Note Type is Note To Filer.",
+    "evidence_hint": "Filing Notes table links Subject 'FILING ASSIGNED' with Note Type 'Note To Filer'"
+  },
+  {
+    "level": "L2",
+    "question": "Who created the note on 09/24/2024 and what was its subject?",
+    "answer": "Christine Osborne created the note, and its subject was FILING ASSIGNED.",
+    "evidence_hint": "Filing Notes table links Created On '09/24/2024' with Created By 'Christine Osborne' and Subject 'FILING ASSIGNED'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the TOI/Sub-TOI for the Farm Bureau Member's Choice product?",
+    "answer": "The TOI/Sub-TOI is 30.0 Homeowner/ Auto Combinations/30.0000 Homeowner/Auto Combinations.",
+    "evidence_hint": "Header links 'Product Name: Farm Bureau Member's Choice' with the TOI/Sub-TOI field."
+  },
+  {
+    "level": "L2",
+    "question": "Which SERFF tracking number is associated with Company Tracking # MS-2024-07?",
+    "answer": "The SERFF Tracking # is FBLB-134215544.",
+    "evidence_hint": "Header links 'Company Tracking #: MS-2024-07' with 'SERFF Tracking #: FBLB-134215544'"
+  },
+  {
+    "level": "L2",
+    "question": "What schedule and date submitted apply to the 'UT WAIC Express Filed Pages 2025-01-23'?",
+    "answer": "The schedule is Rate, and the date submitted is 11/08/2024.",
+    "evidence_hint": "Amendments table, second row links the Schedule Item Name to Schedule 'Rate' and Date Submitted '11/08/2024'"
+  },
+  {
+    "level": "L2",
+    "question": "Who created the amendment for 'UT FBPCIC Filed Pages 2025-01-23' and when?",
+    "answer": "Lisa Morrissey created it on 11/08/2024.",
+    "evidence_hint": "Amendments table, first row links the Schedule Item Name to Created By 'Lisa Morrissey' and Created On '11/08/2024'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the item submitted on 11/18/2024?",
+    "answer": "The status is FILED FOR USE.",
+    "evidence_hint": "Dispositions table links Date Submitted '11/18/2024' with Status 'FILED FOR USE'"
+  },
+  {
+    "level": "L2",
+    "question": "What note type did Christine Osborne create?",
+    "answer": "She created a Note To Filer.",
+    "evidence_hint": "Filing Notes table links Created By 'Christine Osborne' with Note Type 'Note To Filer'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the project name/number for the filing in Utah?",
+    "answer": "The project name/number is /.",
+    "evidence_hint": "Header links 'State: Utah' with 'Project Name/Number: /'"
+  },
+  {
+    "level": "L2",
+    "question": "What schedule item name is listed directly below 'UT FBPCIC Filed Pages 2025-01-23'?",
+    "answer": "The schedule item name is UT WAIC Express Filed Pages 2025-01-23.",
+    "evidence_hint": "Amendments table shows the second row directly below the first."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date submitted for the disposition created by Kathy Stajduhar?",
+    "answer": "The date submitted is 11/18/2024.",
+    "evidence_hint": "Dispositions table links Created By 'Kathy Stajduhar' with Date Submitted '11/18/2024'"
+  },
+  {
+    "level": "L2",
+    "question": "Which person created the Filing Notes subject 'FILING ASSIGNED'?",
+    "answer": "Christine Osborne created it.",
+    "evidence_hint": "Filing Notes table links Subject 'FILING ASSIGNED' with Created By 'Christine Osborne'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state and product name for Company Tracking # MS-2024-07?",
+    "answer": "The state is Utah and the product name is Farm Bureau Member's Choice.",
+    "evidence_hint": "Header links Company Tracking # 'MS-2024-07' with State 'Utah' and Product Name 'Farm Bureau Member's Choice'"
+  },
+  {
+    "level": "L2",
+    "question": "What schedule is associated with the amendments created on 11/08/2024?",
+    "answer": "The schedule is Rate.",
+    "evidence_hint": "Amendments table links Created On '11/08/2024' with Schedule 'Rate' for both rows."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the creator of the disposition for the Farm Bureau Member's Choice product?",
+    "answer": "Kathy Stajduhar is the creator.",
+    "evidence_hint": "Header Product Name 'Farm Bureau Member's Choice' applies to the document; Dispositions table Created By is 'Kathy Stajduhar'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date submitted for the note type 'Note To Filer'?",
+    "answer": "The date submitted is 09/24/2024.",
+    "evidence_hint": "Filing Notes table links Note Type 'Note To Filer' with Date Submitted '09/24/2024'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the SERFF Tracking # listed in the footer generation note?",
+    "answer": "The SERFF Tracking # is FBLB-134215544.",
+    "evidence_hint": "Footer text: 'PDF Pipeline for SERFF Tracking Number FBLB-134215544'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Created On and Date Submitted values for the Filing Notes?",
+    "answer": "Both values are 09/24/2024.",
+    "evidence_hint": "Filing Notes table shows '09/24/2024' in both the Created On and Date Submitted columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Schedule Item Name for the Rate schedule created on 11/08/2024 that mentions 'WAIC'?",
+    "answer": "The Schedule Item Name is UT WAIC Express Filed Pages 2025-01-23.",
+    "evidence_hint": "Amendments table, second row matches Schedule 'Rate', Created On '11/08/2024', and contains 'WAIC'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Schedule Item Name for the Rate schedule created on 11/08/2024 that mentions 'FBPCIC'?",
+    "answer": "The Schedule Item Name is UT FBPCIC Filed Pages 2025-01-23.",
+    "evidence_hint": "Amendments table, first row matches Schedule 'Rate', Created On '11/08/2024', and contains 'FBPCIC'."
+  },
+  {
+    "level": "L2",
+    "question": "Who submitted the 'FILED FOR USE' status item?",
+    "answer": "Kathy Stajduhar submitted it.",
+    "evidence_hint": "Dispositions table links Status 'FILED FOR USE' with Created By 'Kathy Stajduhar'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the First Filing Company for the TOI/Sub-TOI '30.0 Homeowner/ Auto Combinations/30.0000 Homeowner/Auto Combinations'?",
+    "answer": "The First Filing Company is Farm Bureau Property & Casualty Insurance Company, ...",
+    "evidence_hint": "Header links the TOI/Sub-TOI field with the First Filing Company field."
+  },
+  {
+    "level": "L2",
+    "question": "What is the subject of the note created by Christine Osborne?",
+    "answer": "The subject is FILING ASSIGNED.",
+    "evidence_hint": "Filing Notes table links Created By 'Christine Osborne' with Subject 'FILING ASSIGNED'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the disposition created by Kathy Stajduhar?",
+    "answer": "The status is FILED FOR USE.",
+    "evidence_hint": "Dispositions table links Created By 'Kathy Stajduhar' with Status 'FILED FOR USE'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Created On dates for the items created by Lisa Morrissey?",
+    "answer": "The Created On dates are 11/08/2024 for both items.",
+    "evidence_hint": "Amendments table links Created By 'Lisa Morrissey' with Created On '11/08/2024' in both rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Date Submitted for the amendment 'UT FBPCIC Filed Pages 2025-01-23'?",
+    "answer": "The Date Submitted is 11/08/2024.",
+    "evidence_hint": "Amendments table links Schedule Item Name 'UT FBPCIC Filed Pages 2025-01-23' with Date Submitted '11/08/2024'"
+  },
+  {
+    "level": "L3",
+    "question": "How many total amendments are listed in the Amendments table?",
+    "answer": "There are 2 amendments listed.",
+    "evidence_hint": "The Amendments table contains exactly two data rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many different individuals are listed as creators across all tables?",
+    "answer": "There are 3 different individuals: Kathy Stajduhar, Lisa Morrissey, and Christine Osborne.",
+    "evidence_hint": "Created By columns contain Kathy Stajduhar (Dispositions), Lisa Morrissey (Amendments), and Christine Osborne (Filing Notes)."
+  },
+  {
+    "level": "L3",
+    "question": "Who is the earliest creator chronologically based on the 'Created On' dates?",
+    "answer": "Christine Osborne is the earliest creator.",
+    "evidence_hint": "Created On dates are 11/18/2024, 11/08/2024, and 09/24/2024. 09/24/2024 is the earliest, created by Christine Osborne."
+  },
+  {
+    "level": "L3",
+    "question": "Who is the most recent creator chronologically based on the 'Created On' dates?",
+    "answer": "Kathy Stajduhar is the most recent creator.",
+    "evidence_hint": "Created On dates are 11/18/2024, 11/08/2024, and 09/24/2024. 11/18/2024 is the most recent, created by Kathy Stajduhar."
+  },
+  {
+    "level": "L3",
+    "question": "How many days elapsed between the creation of the Filing Note and the creation of the Amendments?",
+    "answer": "45 days elapsed.",
+    "evidence_hint": "Filing Note created 09/24/2024. Amendments created 11/08/2024. 6 days in Sep + 31 in Oct + 8 in Nov = 45 days."
+  },
+  {
+    "level": "L3",
+    "question": "How many days elapsed between the creation of the Amendments and the Disposition?",
+    "answer": "10 days elapsed.",
+    "evidence_hint": "Amendments created 11/08/2024. Disposition created 11/18/2024. 18 - 8 = 10 days."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'Created On' and 'Date Submitted' dates identical for every entry in the document?",
+    "answer": "Yes, they are identical for every entry.",
+    "evidence_hint": "Dispositions: 11/18/2024 & 11/18/2024. Amendments: 11/08/2024 & 11/08/2024. Filing Notes: 09/24/2024 & 09/24/2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which table contains the most rows of data (excluding headers)?",
+    "answer": "The Amendments table contains the most rows.",
+    "evidence_hint": "Dispositions has 1 row, Amendments has 2 rows, Filing Notes has 1 row."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the name 'Lisa Morrissey' appear in the 'Created By' columns?",
+    "answer": "The name appears 2 times.",
+    "evidence_hint": "Lisa Morrissey is listed in both rows of the Amendments table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of items submitted in November 2024 across all tables?",
+    "answer": "There are 3 items submitted in November 2024.",
+    "evidence_hint": "One disposition on 11/18/2024 and two amendments on 11/08/2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which tracking number field is left blank in the header?",
+    "answer": "The State Tracking # field is left blank.",
+    "evidence_hint": "Header shows 'State Tracking #:' with no value following it."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document contain any amendments with a schedule other than 'Rate'?",
+    "answer": "No, both amendments have the schedule 'Rate'.",
+    "evidence_hint": "Amendments table Schedule column shows 'Rate' for both rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct Schedule Item Names are present in the Amendments table?",
+    "answer": "There are 2 distinct Schedule Item Names.",
+    "evidence_hint": "The names are 'UT FBPCIC Filed Pages 2025-01-23' and 'UT WAIC Express Filed Pages 2025-01-23'."
+  },
+  {
+    "level": "L3",
+    "question": "Which person created an entry with a 'Note Type' classification?",
+    "answer": "Christine Osborne created that entry.",
+    "evidence_hint": "The 'Note Type' column only exists in the Filing Notes table, where the creator is Christine Osborne."
+  },
+  {
+    "level": "L3",
+    "question": "What is the chronological order of the three tables based on their earliest 'Created On' dates?",
+    "answer": "The order is Filing Notes, Amendments, then Dispositions.",
+    "evidence_hint": "Filing Notes (09/24/2024), Amendments (11/08/2024), Dispositions (11/18/2024)."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the Amendments table compared to the Dispositions table?",
+    "answer": "The Amendments table has 5 columns, while the Dispositions table has 4 columns.",
+    "evidence_hint": "Amendments: Schedule, Schedule Item Name, Created By, Created On, Date Submitted (5). Dispositions: Status, Created By, Created On, Date Submitted (4)."
+  },
+  {
+    "level": "L3",
+    "question": "Which creator's entry has the longest 'Schedule Item Name' by character count?",
+    "answer": "Lisa Morrissey's entry 'UT WAIC Express Filed Pages 2025-01-23' is the longest.",
+    "evidence_hint": "'UT WAIC Express Filed Pages 2025-01-23' (38 chars) is longer than 'UT FBPCIC Filed Pages 2025-01-23' (34 chars). Both were created by Lisa Morrissey."
+  },
+  {
+    "level": "L3",
+    "question": "How many total dates are listed in the 'Date Submitted' columns across all three tables?",
+    "answer": "There are 4 dates listed.",
+    "evidence_hint": "One in Dispositions, two in Amendments, one in Filing Notes. 1 + 2 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Rate schedules to Dispositions in the document?",
+    "answer": "The ratio is 2:1.",
+    "evidence_hint": "There are 2 Rate schedules in the Amendments table and 1 Disposition in the Dispositions table."
+  },
+  {
+    "level": "L3",
+    "question": "Which table is positioned vertically between Dispositions and Filing Notes?",
+    "answer": "The Amendments table is positioned between them.",
+    "evidence_hint": "The document layout shows Dispositions first, then Amendments, then Filing Notes."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Homeowner' appear in the TOI/Sub-TOI field?",
+    "answer": "The word 'Homeowner' appears 2 times.",
+    "evidence_hint": "TOI/Sub-TOI: '30.0 Homeowner/ Auto Combinations/30.0000 Homeowner/Auto Combinations'."
+  },
+  {
+    "level": "L3",
+    "question": "Is the PDF generation date before or after the latest 'Date Submitted' in the tables?",
+    "answer": "The PDF generation date is after the latest 'Date Submitted'.",
+    "evidence_hint": "Latest Date Submitted is 11/18/2024. PDF generated on 11/26/2024."
+  },
+  {
+    "level": "L3",
+    "question": "How many days after the latest submission was the PDF generated?",
+    "answer": "The PDF was generated 8 days later.",
+    "evidence_hint": "Latest submission is 11/18/2024. PDF generated 11/26/2024. 26 - 18 = 8 days."
+  },
+  {
+    "level": "L3",
+    "question": "Which creator is associated with the 'FILED FOR USE' status?",
+    "answer": "Kathy Stajduhar is associated with that status.",
+    "evidence_hint": "Dispositions table row 1: Status 'FILED FOR USE', Created By 'Kathy Stajduhar'."
+  },
+  {
+    "level": "L3",
+    "question": "How many tables have exactly one row of data?",
+    "answer": "Two tables have exactly one row of data.",
+    "evidence_hint": "Dispositions and Filing Notes each have 1 row. Amendments has 2 rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only Note Type listed in the document?",
+    "answer": "The only Note Type is Note To Filer.",
+    "evidence_hint": "Filing Notes table, Note Type column has only one entry: 'Note To Filer'."
+  },
+  {
+    "level": "L3",
+    "question": "Which Schedule Item Name appears first alphabetically?",
+    "answer": "UT FBPCIC Filed Pages 2025-01-23 appears first.",
+    "evidence_hint": "'UT FBPCIC...' comes alphabetically before 'UT WAIC...'."
+  },
+  {
+    "level": "L3",
+    "question": "How many different statuses are listed in the Dispositions table?",
+    "answer": "There is only 1 status listed.",
+    "evidence_hint": "The Dispositions table has only one row with the status 'FILED FOR USE'."
+  },
+  {
+    "level": "L3",
+    "question": "Which individual submitted multiple items on the same day?",
+    "answer": "Lisa Morrissey submitted multiple items on the same day.",
+    "evidence_hint": "Lisa Morrissey submitted two amendments on 11/08/2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns in the Filing Notes table?",
+    "answer": "There are 5 columns.",
+    "evidence_hint": "Columns: Subject, Note Type, Created By, Created On, Date Submitted."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any amendments created in September 2024?",
+    "answer": "No, the amendments were created in November 2024.",
+    "evidence_hint": "Amendments table Created On dates are both 11/08/2024. Only the Filing Note was created in September."
+  },
+  {
+    "level": "L3",
+    "question": "Which table includes a 'Subject' column?",
+    "answer": "The Filing Notes table includes a 'Subject' column.",
+    "evidence_hint": "Filing Notes table headers: Subject, Note Type, Created By, Created On, Date Submitted."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct dates are present in the 'Created On' columns across the entire page?",
+    "answer": "There are 3 distinct dates.",
+    "evidence_hint": "The dates are 11/18/2024, 11/08/2024, and 09/24/2024."
+  },
+  {
+    "level": "L3",
+    "question": "Does the First Filing Company name end with an ellipsis?",
+    "answer": "Yes, it ends with an ellipsis (...).",
+    "evidence_hint": "Header: 'Farm Bureau Property & Casualty Insurance Company, ...'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of columns between the Amendments table and the Filing Notes table?",
+    "answer": "There is no difference; both have 5 columns.",
+    "evidence_hint": "Amendments has 5 columns. Filing Notes has 5 columns. 5 - 5 = 0."
+  },
+  {
+    "level": "L3",
+    "question": "Which section contains the 'Project Name/Number' field?",
+    "answer": "The header section contains that field.",
+    "evidence_hint": "The field 'Project Name/Number: /' is located in the top header block above the tables."
+  },
+  {
+    "level": "L3",
+    "question": "How many items were submitted before October 1, 2024?",
+    "answer": "Only 1 item was submitted before that date.",
+    "evidence_hint": "The Filing Note was submitted on 09/24/2024. The other items were submitted in November."
+  },
+  {
+    "level": "L3",
+    "question": "Which table contains the column 'Status'?",
+    "answer": "The Dispositions table contains the 'Status' column.",
+    "evidence_hint": "Dispositions table headers: Status, Created By, Created On, Date Submitted."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the year '2024' appear in the 'Date Submitted' columns?",
+    "answer": "The year '2024' appears 4 times.",
+    "evidence_hint": "11/18/2024 (1), 11/08/2024 (2), 09/24/2024 (1). Total = 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only schedule type listed under Amendments?",
+    "answer": "The only schedule type is Rate.",
+    "evidence_hint": "Both rows in the Amendments table have 'Rate' in the Schedule column."
+  },
+  {
+    "level": "L3",
+    "question": "Which creator's first name starts with the letter 'C'?",
+    "answer": "Christine Osborne's first name starts with 'C'.",
+    "evidence_hint": "Creators are Kathy, Lisa, and Christine. Only Christine starts with 'C'."
+  },
+  {
+    "level": "L3",
+    "question": "How many items have a 'Created On' date in November?",
+    "answer": "There are 3 items.",
+    "evidence_hint": "One disposition on 11/18/2024 and two amendments on 11/08/2024."
+  },
+  {
+    "level": "L3",
+    "question": "Is the State Tracking # provided or omitted?",
+    "answer": "It is omitted (left blank).",
+    "evidence_hint": "Header: 'State Tracking #:' with no text following it."
+  },
+  {
+    "level": "L3",
+    "question": "Which table has the most columns?",
+    "answer": "The Amendments and Filing Notes tables tie for the most columns, with 5 each.",
+    "evidence_hint": "Dispositions has 4. Amendments has 5. Filing Notes has 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of data cells (excluding headers) in the Dispositions table?",
+    "answer": "There are 4 data cells.",
+    "evidence_hint": "1 row multiplied by 4 columns equals 4 cells."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of data cells (excluding headers) in the Amendments table?",
+    "answer": "There are 10 data cells.",
+    "evidence_hint": "2 rows multiplied by 5 columns equals 10 cells."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of data cells (excluding headers) in the Filing Notes table?",
+    "answer": "There are 5 data cells.",
+    "evidence_hint": "1 row multiplied by 5 columns equals 5 cells."
+  },
+  {
+    "level": "L3",
+    "question": "Which table records an action taken on 09/24/2024?",
+    "answer": "The Filing Notes table records an action on that date.",
+    "evidence_hint": "Filing Notes table shows Created On and Date Submitted as 09/24/2024."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct schedule item names contain the text '2025-01-23'?",
+    "answer": "There are 2 distinct schedule item names containing that text.",
+    "evidence_hint": "Both 'UT FBPCIC Filed Pages 2025-01-23' and 'UT WAIC Express Filed Pages 2025-01-23' contain it."
+  },
+  {
+    "level": "L3",
+    "question": "Which person is responsible for the highest number of entries across all tables?",
+    "answer": "Lisa Morrissey is responsible for the highest number.",
+    "evidence_hint": "Lisa Morrissey has 2 entries (Amendments), while Kathy Stajduhar and Christine Osborne each have 1."
+  }
+]

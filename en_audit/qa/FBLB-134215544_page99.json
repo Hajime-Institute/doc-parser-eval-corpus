@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "Property Section Rates and Factors",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the gray bar section?",
+    "answer": "Additional Factors Used in Rating",
+    "evidence_hint": "Text inside the gray horizontal bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the header of the table?",
+    "answer": "Upper & Lower Thresholds",
+    "evidence_hint": "Top row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first row item listed under the thresholds header?",
+    "answer": "Lower % Threshold",
+    "evidence_hint": "First row in the left column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "Which threshold is listed in the second row of the table?",
+    "answer": "Upper % Threshold",
+    "evidence_hint": "Second row in the left column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the third threshold category provided?",
+    "answer": "Lower $ Threshold",
+    "evidence_hint": "Third row in the left column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the final threshold listed at the bottom of the left column?",
+    "answer": "Upper $ Threshold",
+    "evidence_hint": "Fourth row in the left column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value given for the thresholds in the right column of the table?",
+    "answer": "No Cap",
+    "evidence_hint": "The single merged cell in the right column."
+  },
+  {
+    "level": "L1",
+    "question": "What insurance company is named in the footer?",
+    "answer": "Western Agricultural Insurance Company (Utah)",
+    "evidence_hint": "First line of the bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What policy is referenced in the footer?",
+    "answer": "FARM BUREAU MEMBER'S CHOICE POLICY",
+    "evidence_hint": "Second line of the bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What section of the policy is specified in the footer?",
+    "answer": "PROPERTY SECTION",
+    "evidence_hint": "Second line of the bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What date is listed in the footer?",
+    "answer": "01/23/2025",
+    "evidence_hint": "End of the second line in the bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What code or form number is listed in the bottom center?",
+    "answer": "951W - 1000W",
+    "evidence_hint": "Third line of the bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What text appears in the bottom right corner?",
+    "answer": "Rates and Factors",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Which state is mentioned in parentheses in the company name?",
+    "answer": "Utah",
+    "evidence_hint": "Inside parentheses in the first footer line."
+  },
+  {
+    "level": "L1",
+    "question": "What symbol is used to denote percentage in the table?",
+    "answer": "%",
+    "evidence_hint": "Used in the first and second rows of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What symbol is used to denote currency in the table?",
+    "answer": "$",
+    "evidence_hint": "Used in the third and fourth rows of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What word precedes 'Factors' in the gray bar?",
+    "answer": "Additional",
+    "evidence_hint": "First word in the gray bar."
+  },
+  {
+    "level": "L1",
+    "question": "What word precedes '% Threshold' in the first row of the table?",
+    "answer": "Lower",
+    "evidence_hint": "First word of the first table row."
+  },
+  {
+    "level": "L1",
+    "question": "What word precedes '% Threshold' in the second row of the table?",
+    "answer": "Upper",
+    "evidence_hint": "First word of the second table row."
+  },
+  {
+    "level": "L2",
+    "question": "What cap applies specifically to the 'Lower % Threshold'?",
+    "answer": "No Cap",
+    "evidence_hint": "Cross-referencing the first row with the right column."
+  },
+  {
+    "level": "L2",
+    "question": "If evaluating the 'Upper % Threshold', what is the maximum limit shown?",
+    "answer": "No Cap",
+    "evidence_hint": "Cross-referencing the second row with the right column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated cap for the 'Lower $ Threshold'?",
+    "answer": "No Cap",
+    "evidence_hint": "Cross-referencing the third row with the right column."
+  },
+  {
+    "level": "L2",
+    "question": "For the 'Upper $ Threshold', what restriction is listed in the right column?",
+    "answer": "No Cap",
+    "evidence_hint": "Cross-referencing the fourth row with the right column."
+  },
+  {
+    "level": "L2",
+    "question": "Which company issues the 'FARM BUREAU MEMBER'S CHOICE POLICY' mentioned here?",
+    "answer": "Western Agricultural Insurance Company (Utah)",
+    "evidence_hint": "Combining the first and second lines of the footer."
+  },
+  {
+    "level": "L2",
+    "question": "The date 01/23/2025 applies to which specific policy section?",
+    "answer": "PROPERTY SECTION",
+    "evidence_hint": "Reading the sequence in the second line of the footer."
+  },
+  {
+    "level": "L2",
+    "question": "What document section corresponds to the code '951W - 1000W'?",
+    "answer": "Rates and Factors",
+    "evidence_hint": "Linking the bottom center code with the bottom right text."
+  },
+  {
+    "level": "L2",
+    "question": "Which two thresholds use the '%' symbol and share the same 'No Cap' value?",
+    "answer": "Lower % Threshold and Upper % Threshold",
+    "evidence_hint": "Identifying the two percentage rows and their corresponding value."
+  },
+  {
+    "level": "L2",
+    "question": "Which two thresholds use the '$' symbol and share the same 'No Cap' value?",
+    "answer": "Lower $ Threshold and Upper $ Threshold",
+    "evidence_hint": "Identifying the two dollar rows and their corresponding value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the 'Upper & Lower Thresholds' and the 'Additional Factors Used in Rating'?",
+    "answer": "The thresholds are listed as the specific factors under the 'Additional Factors Used in Rating' section.",
+    "evidence_hint": "Observing the table's placement directly below the gray header bar."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Lower $ Threshold' have a different cap than the 'Upper $ Threshold'?",
+    "answer": "No, both are listed as 'No Cap'.",
+    "evidence_hint": "Comparing the values for the third and fourth rows."
+  },
+  {
+    "level": "L2",
+    "question": "What text is located directly below the main title 'Property Section Rates and Factors'?",
+    "answer": "Additional Factors Used in Rating",
+    "evidence_hint": "Spatial relationship between the main title and the gray bar."
+  },
+  {
+    "level": "L2",
+    "question": "What text is located directly to the left of the date '01/23/2025'?",
+    "answer": "PROPERTY SECTION -",
+    "evidence_hint": "Reading the second line of the footer from left to right."
+  },
+  {
+    "level": "L2",
+    "question": "In the footer, what follows the company name 'Western Agricultural Insurance Company (Utah)'?",
+    "answer": "FARM BUREAU MEMBER'S CHOICE POLICY - PROPERTY SECTION - 01/23/2025",
+    "evidence_hint": "Reading the line immediately below the company name."
+  },
+  {
+    "level": "L2",
+    "question": "What is the cap for all thresholds listed under 'Upper & Lower Thresholds'?",
+    "answer": "No Cap",
+    "evidence_hint": "Observing that 'No Cap' spans all rows in the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which threshold is listed immediately after 'Upper % Threshold'?",
+    "answer": "Lower $ Threshold",
+    "evidence_hint": "Looking at the sequence of rows in the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which threshold is listed immediately before 'Upper $ Threshold'?",
+    "answer": "Lower $ Threshold",
+    "evidence_hint": "Looking at the sequence of rows in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the second line of the footer?",
+    "answer": "FARM BUREAU MEMBER'S CHOICE POLICY - PROPERTY SECTION - 01/23/2025",
+    "evidence_hint": "Extracting the complete second line at the bottom."
+  },
+  {
+    "level": "L2",
+    "question": "How is the value 'No Cap' visually applied to the four threshold rows?",
+    "answer": "It is in a single merged cell spanning all four rows.",
+    "evidence_hint": "Analyzing the structure of the right column in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What policy name and date are associated with the '951W - 1000W' form?",
+    "answer": "FARM BUREAU MEMBER'S CHOICE POLICY and 01/23/2025",
+    "evidence_hint": "Linking the third footer line with the second footer line."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any numerical limits specified for the thresholds in the table?",
+    "answer": "No, the only value provided is 'No Cap'.",
+    "evidence_hint": "Scanning the table values for numbers."
+  },
+  {
+    "level": "L2",
+    "question": "What state is associated with the Western Agricultural Insurance Company in this document?",
+    "answer": "Utah",
+    "evidence_hint": "Extracting the state from the company name in the footer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrase used to describe the policy in the footer?",
+    "answer": "FARM BUREAU MEMBER'S CHOICE POLICY",
+    "evidence_hint": "Extracting the specific policy name string."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrase used to describe the section in the footer?",
+    "answer": "PROPERTY SECTION",
+    "evidence_hint": "Extracting the specific section name string."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrase used to describe the factors in the gray bar?",
+    "answer": "Additional Factors Used in Rating",
+    "evidence_hint": "Extracting the specific string from the gray bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrase used to describe the thresholds in the table header?",
+    "answer": "Upper & Lower Thresholds",
+    "evidence_hint": "Extracting the specific string from the table header."
+  },
+  {
+    "level": "L2",
+    "question": "Which threshold combines 'Lower' and the dollar sign?",
+    "answer": "Lower $ Threshold",
+    "evidence_hint": "Locating the specific row matching these two terms."
+  },
+  {
+    "level": "L2",
+    "question": "Which threshold combines 'Upper' and the percentage sign?",
+    "answer": "Upper % Threshold",
+    "evidence_hint": "Locating the specific row matching these two terms."
+  },
+  {
+    "level": "L2",
+    "question": "What is the last threshold listed before the footer?",
+    "answer": "Upper $ Threshold",
+    "evidence_hint": "Identifying the bottom-most row in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What text appears on the same horizontal level as '951W - 1000W' but aligned to the right?",
+    "answer": "Rates and Factors",
+    "evidence_hint": "Comparing the vertical alignment of the bottom center and bottom right text."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct threshold types are listed in the table?",
+    "answer": "Four",
+    "evidence_hint": "Counting the number of rows in the left column."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the listed thresholds are percentage-based?",
+    "answer": "Two",
+    "evidence_hint": "Counting the rows containing the '%' symbol."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the listed thresholds are dollar-based?",
+    "answer": "Two",
+    "evidence_hint": "Counting the rows containing the '$' symbol."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of percentage thresholds to dollar thresholds?",
+    "answer": "1:1 (or 2 to 2)",
+    "evidence_hint": "Comparing the count of '%' rows to '$' rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Threshold' appear in the table, including the header?",
+    "answer": "Five times",
+    "evidence_hint": "Counting 'Thresholds' in the header and 'Threshold' in the four rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Upper' appear in the table, including the header?",
+    "answer": "Three times",
+    "evidence_hint": "Counting 'Upper' in the header, row 2, and row 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Lower' appear in the table, including the header?",
+    "answer": "Three times",
+    "evidence_hint": "Counting 'Lower' in the header, row 1, and row 3."
+  },
+  {
+    "level": "L3",
+    "question": "Is there any threshold listed that has a specific numerical cap?",
+    "answer": "No, all are listed as 'No Cap'.",
+    "evidence_hint": "Evaluating the values in the right column for any numbers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the left column of the table, excluding the header?",
+    "answer": "Four",
+    "evidence_hint": "Counting the data rows under 'Upper & Lower Thresholds'."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide the specific percentage for the 'Lower % Threshold'?",
+    "answer": "No, it only states 'No Cap'.",
+    "evidence_hint": "Checking if a numerical percentage is provided."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide the specific dollar amount for the 'Upper $ Threshold'?",
+    "answer": "No, it only states 'No Cap'.",
+    "evidence_hint": "Checking if a numerical dollar amount is provided."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the main title of the document?",
+    "answer": "Five words",
+    "evidence_hint": "Counting words in 'Property Section Rates and Factors'."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the gray bar header?",
+    "answer": "Five words",
+    "evidence_hint": "Counting words in 'Additional Factors Used in Rating'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of words and symbols in the table header 'Upper & Lower Thresholds'?",
+    "answer": "Four",
+    "evidence_hint": "Counting 'Upper', '&', 'Lower', 'Thresholds'."
+  },
+  {
+    "level": "L3",
+    "question": "Are the percentage thresholds listed before or after the dollar thresholds?",
+    "answer": "Before",
+    "evidence_hint": "Observing the vertical order of the rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which word is longer: the first word of the main title or the first word of the gray bar header?",
+    "answer": "The first word of the gray bar header ('Additional' has 10 letters, 'Property' has 8).",
+    "evidence_hint": "Comparing character counts of 'Property' and 'Additional'."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct dates are mentioned in the document?",
+    "answer": "One (01/23/2025)",
+    "evidence_hint": "Scanning the entire page for date formats."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct states are mentioned in the document?",
+    "answer": "One (Utah)",
+    "evidence_hint": "Scanning the entire page for state names."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct insurance companies are mentioned in the document?",
+    "answer": "One (Western Agricultural Insurance Company)",
+    "evidence_hint": "Scanning the entire page for company names."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical grouping of the four thresholds?",
+    "answer": "They are grouped by unit type (% then $) and then by limit type (Lower then Upper) within each unit type.",
+    "evidence_hint": "Analyzing the sorting logic of the four rows."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder wanted to know the maximum dollar limit for a rating factor, what does this table indicate?",
+    "answer": "It indicates there is 'No Cap'.",
+    "evidence_hint": "Deducing the meaning of 'Upper $ Threshold' being 'No Cap'."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder wanted to know the minimum percentage limit for a rating factor, what does this table indicate?",
+    "answer": "It indicates there is 'No Cap'.",
+    "evidence_hint": "Deducing the meaning of 'Lower % Threshold' being 'No Cap'."
+  },
+  {
+    "level": "L3",
+    "question": "How many hyphens are used in the footer text?",
+    "answer": "Three",
+    "evidence_hint": "Counting hyphens: two in the second line, one in the third line."
+  },
+  {
+    "level": "L3",
+    "question": "How many slashes are used in the date in the footer?",
+    "answer": "Two",
+    "evidence_hint": "Counting slashes in '01/23/2025'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of characters in the date '01/23/2025'?",
+    "answer": "Ten characters",
+    "evidence_hint": "Counting numbers and slashes in the date string."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table contain any merged cells?",
+    "answer": "Yes, the right column containing 'No Cap' is merged across all four threshold rows.",
+    "evidence_hint": "Analyzing the table's grid structure."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'Upper' and 'Lower' thresholds for percentages identical in their cap status?",
+    "answer": "Yes, both are 'No Cap'.",
+    "evidence_hint": "Comparing the values for row 1 and row 2."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'Upper' and 'Lower' thresholds for dollars identical in their cap status?",
+    "answer": "Yes, both are 'No Cap'.",
+    "evidence_hint": "Comparing the values for row 3 and row 4."
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'Policy' used in the main title or the footer?",
+    "answer": "It is used in the footer.",
+    "evidence_hint": "Searching for 'Policy' in the title vs footer."
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'Rating' used in the main title or the gray bar header?",
+    "answer": "It is used in the gray bar header.",
+    "evidence_hint": "Searching for 'Rating' in the title vs gray bar."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Section' appear in the entire document?",
+    "answer": "Two times",
+    "evidence_hint": "Counting 'Section' in the main title and in the footer."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Factors' appear in the entire document?",
+    "answer": "Three times",
+    "evidence_hint": "Counting 'Factors' in the main title, gray bar, and bottom right footer."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Rates' appear in the entire document?",
+    "answer": "Two times",
+    "evidence_hint": "Counting 'Rates' in the main title and bottom right footer."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of words between the 'Lower % Threshold' label and the 'Upper $ Threshold' label?",
+    "answer": "There is no difference; both have three words/symbols.",
+    "evidence_hint": "Counting words in both strings and subtracting."
+  },
+  {
+    "level": "L3",
+    "question": "Which threshold label contains the most characters?",
+    "answer": "They all contain the same number of characters (17 including spaces).",
+    "evidence_hint": "Counting characters for all four row labels."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alphabetical order of the four threshold labels?",
+    "answer": "1. Lower $ Threshold, 2. Lower % Threshold, 3. Upper $ Threshold, 4. Upper % Threshold",
+    "evidence_hint": "Sorting the four strings alphabetically (L before U, $ before %)."
+  },
+  {
+    "level": "L3",
+    "question": "Which threshold label comes first alphabetically?",
+    "answer": "Lower $ Threshold",
+    "evidence_hint": "Applying alphabetical sorting to the row labels."
+  },
+  {
+    "level": "L3",
+    "question": "Which threshold label comes last alphabetically?",
+    "answer": "Upper % Threshold",
+    "evidence_hint": "Applying alphabetical sorting to the row labels."
+  },
+  {
+    "level": "L3",
+    "question": "How many capital letters are in the string 'No Cap'?",
+    "answer": "Two (N and C)",
+    "evidence_hint": "Counting uppercase characters in the string."
+  },
+  {
+    "level": "L3",
+    "question": "How many capital letters are in the string 'FARM BUREAU MEMBER'S CHOICE POLICY'?",
+    "answer": "Thirty (All letters are capitalized)",
+    "evidence_hint": "Counting uppercase characters in the string."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark is used to indicate possession in the footer?",
+    "answer": "An apostrophe (in MEMBER'S)",
+    "evidence_hint": "Identifying punctuation in the policy name."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation marks enclose the state name in the footer?",
+    "answer": "Parentheses",
+    "evidence_hint": "Identifying punctuation around 'Utah'."
+  },
+  {
+    "level": "L3",
+    "question": "Is the document primarily text-based, table-based, or chart-based?",
+    "answer": "It is primarily text-based with one small table.",
+    "evidence_hint": "Analyzing the overall layout and content types."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document contain any footnotes?",
+    "answer": "No",
+    "evidence_hint": "Scanning the bottom of the page for footnote markers."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document contain any page numbers?",
+    "answer": "No",
+    "evidence_hint": "Scanning the corners and bottom for page numbers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the year specified in the document's date?",
+    "answer": "2025",
+    "evidence_hint": "Extracting the year from '01/23/2025'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the month specified in the document's date?",
+    "answer": "01 (January)",
+    "evidence_hint": "Extracting the month from '01/23/2025'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the day specified in the document's date?",
+    "answer": "23",
+    "evidence_hint": "Extracting the day from '01/23/2025'."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming '951W - 1000W' represents a numerical range, what is the difference between the two numbers?",
+    "answer": "49",
+    "evidence_hint": "Calculating 1000 - 951."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the document, is there any scenario where a threshold has a cap?",
+    "answer": "No, the only listed condition is 'No Cap' for all thresholds.",
+    "evidence_hint": "Deducing from the fact that 'No Cap' applies to all listed items."
+  }
+]

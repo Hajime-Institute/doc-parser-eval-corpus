@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Average score for GPT-NeoX 20B in Table 9?",
+    "answer": "The Average score for GPT-NeoX 20B is 33.6.",
+    "evidence_hint": "Table 9, GPT-NeoX 20B row, Average column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the STEM score for Chinchilla 70B?",
+    "answer": "The STEM score for Chinchilla 70B is 54.9.",
+    "evidence_hint": "Table 9, Chinchilla 70B row, STEM column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Humanities score for PaLM 540B?",
+    "answer": "The Humanities score for PaLM 540B is 77.0.",
+    "evidence_hint": "Table 9, PaLM 540B row, Humanities column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Social Sciences score for LLaMA 13B?",
+    "answer": "The Social Sciences score for LLaMA 13B is 53.8.",
+    "evidence_hint": "Table 9, LLaMA 13B row, Social Sciences column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Other score for GPT-3 175B?",
+    "answer": "The Other score for GPT-3 175B is 48.8.",
+    "evidence_hint": "Table 9, GPT-3 175B row, Other column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Average score for Gopher 280B?",
+    "answer": "The Average score for Gopher 280B is 60.0.",
+    "evidence_hint": "Table 9, Gopher 280B row, Average column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the STEM score for LLaMA 65B?",
+    "answer": "The STEM score for LLaMA 65B is 51.7.",
+    "evidence_hint": "Table 9, LLaMA 65B row, STEM column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Humanities score for PaLM 8B?",
+    "answer": "The Humanities score for PaLM 8B is 25.6.",
+    "evidence_hint": "Table 9, PaLM 8B row, Humanities column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Social Sciences score for LLaMA 33B?",
+    "answer": "The Social Sciences score for LLaMA 33B is 66.7.",
+    "evidence_hint": "Table 9, LLaMA 33B row, Social Sciences column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Other score for PaLM 62B?",
+    "answer": "The Other score for PaLM 62B is 55.8.",
+    "evidence_hint": "Table 9, PaLM 62B row, Other column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the score for OPT 30B in Table 10?",
+    "answer": "The score for OPT 30B is 26.1.",
+    "evidence_hint": "Table 10, OPT 30B row, score column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the score for GLM 120B in Table 10?",
+    "answer": "The score for GLM 120B is 44.8.",
+    "evidence_hint": "Table 10, GLM 120B row, score column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the score for Flan-T5-XXL 11B in Table 10?",
+    "answer": "The score for Flan-T5-XXL 11B is 55.1.",
+    "evidence_hint": "Table 10, Flan-T5-XXL 11B row, score column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the score for LLaMA-I 65B in Table 10?",
+    "answer": "The score for LLaMA-I 65B is 68.9.",
+    "evidence_hint": "Table 10, LLaMA-I 65B row, score column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the state-of-the-art score on MMLU mentioned in the text?",
+    "answer": "The state-of-the-art score on MMLU is 77.4.",
+    "evidence_hint": "Section 4 text: '...state-of-the-art, that is 77.4...'"
+  },
+  {
+    "level": "L1",
+    "question": "Which model holds the state-of-the-art score of 77.4 on MMLU?",
+    "answer": "GPT code-davinci-002 holds the state-of-the-art score.",
+    "evidence_hint": "Section 4 text: '...77.4 for GPT code-davinci-002 on MMLU...'"
+  },
+  {
+    "level": "L1",
+    "question": "How many tasks are evaluated for MMLU according to the text?",
+    "answer": "There are 57 tasks evaluated for MMLU.",
+    "evidence_hint": "Section 4 text: '...performance on MMLU on the 57 tasks...'"
+  },
+  {
+    "level": "L1",
+    "question": "Which table in the appendix contains details of performance on MMLU on the 57 tasks?",
+    "answer": "Table 16 contains the details.",
+    "evidence_hint": "Section 4 text: '...can be found in Table 16 of the appendix.'"
+  },
+  {
+    "level": "L1",
+    "question": "What protocol was followed to train the instruct model LLaMA-I?",
+    "answer": "The protocol by Chung et al. (2022) was followed.",
+    "evidence_hint": "Section 4 text: '...following the same protocol as Chung et al. (2022)...'"
+  },
+  {
+    "level": "L1",
+    "question": "What section discusses Bias, Toxicity and Misinformation?",
+    "answer": "Section 5 discusses Bias, Toxicity and Misinformation.",
+    "evidence_hint": "Section 5 heading."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, which model size of PaLM achieves a 55.6 score in STEM?",
+    "answer": "The PaLM 540B model achieves a 55.6 score in STEM.",
+    "evidence_hint": "Table 9, PaLM section, match STEM 55.6 to size 540B."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Humanities score for the LLaMA model with a size of 65B?",
+    "answer": "The Humanities score for LLaMA 65B is 61.8.",
+    "evidence_hint": "Table 9, LLaMA section, match size 65B to Humanities column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what are the Humanities and STEM scores for LLaMA 7B?",
+    "answer": "The Humanities score is 34.0 and the STEM score is 30.5.",
+    "evidence_hint": "Table 9, LLaMA 7B row, Humanities and STEM columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 10 has a score of 66.1?",
+    "answer": "Flan-PaLM-cont 62B has a score of 66.1.",
+    "evidence_hint": "Table 10, match score 66.1 to model Flan-PaLM-cont 62B."
+  },
+  {
+    "level": "L2",
+    "question": "What is the score of the non-finetuned PaLM-cont 62B model in Table 10?",
+    "answer": "The score is 62.8.",
+    "evidence_hint": "Table 10, top section (without instruction finetuning), PaLM-cont 62B row."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Social Sciences score for the model that has an Average of 67.5?",
+    "answer": "The Social Sciences score is 79.3.",
+    "evidence_hint": "Table 9, match Average 67.5 to Chinchilla 70B, then find Social Sciences score."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 9 has a Humanities score of 40.8 and what is its size?",
+    "answer": "GPT-3 has a Humanities score of 40.8, and its size is 175B.",
+    "evidence_hint": "Table 9, match Humanities 40.8 to model GPT-3 and size 175B."
+  },
+  {
+    "level": "L2",
+    "question": "What are the sizes of the two LLaMA models that have similar performance during training on WinoGrande?",
+    "answer": "The sizes are 33B and 65B.",
+    "evidence_hint": "Text before Section 4: '...the LLaMA-33B and LLaMA-65B have similar performance...'"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 10, what is the score for the instruction finetuned version of OPT 30B?",
+    "answer": "The score for OPT-IML-Max 30B is 43.2.",
+    "evidence_hint": "Table 10, bottom section (with instruction finetuning), OPT-IML-Max 30B row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the score of the instruction finetuned version of LLaMA 65B in Table 10?",
+    "answer": "The score for LLaMA-I 65B is 68.9.",
+    "evidence_hint": "Table 10, bottom section, LLaMA-I 65B row."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Other score for the model with a STEM score of 47.4?",
+    "answer": "The Other score is 66.1.",
+    "evidence_hint": "Table 9, match STEM 47.4 to Gopher 280B, then find Other score."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 10 has a size of 120B and what is its score?",
+    "answer": "GLM has a size of 120B, and its score is 44.8.",
+    "evidence_hint": "Table 10, match size 120B to model GLM and score 44.8."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Average score for the smallest PaLM model listed?",
+    "answer": "The Average score is 25.4.",
+    "evidence_hint": "Table 9, PaLM section, smallest size is 8B, Average is 25.4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Social Sciences score for the largest LLaMA model in Table 9?",
+    "answer": "The Social Sciences score is 72.9.",
+    "evidence_hint": "Table 9, LLaMA section, largest size is 65B, Social Sciences is 72.9."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 10, which instruction finetuned model has a size of 11B?",
+    "answer": "Flan-T5-XXL has a size of 11B.",
+    "evidence_hint": "Table 10, bottom section, match size 11B to Flan-T5-XXL."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Humanities score for the model that scores 73.9 in the Other category in Table 9?",
+    "answer": "The Humanities score is 63.6.",
+    "evidence_hint": "Table 9, match Other 73.9 to Chinchilla 70B, then find Humanities score."
+  },
+  {
+    "level": "L2",
+    "question": "Which two models in Table 10 have a score of 55.1?",
+    "answer": "PaLM 62B and Flan-T5-XXL 11B both have a score of 55.1.",
+    "evidence_hint": "Table 10, match score 55.1 to PaLM 62B and Flan-T5-XXL 11B."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the STEM score for the model with a Humanities score of 29.8?",
+    "answer": "The STEM score is 34.9.",
+    "evidence_hint": "Table 9, match Humanities 29.8 to GPT-NeoX 20B, then find STEM score."
+  },
+  {
+    "level": "L2",
+    "question": "What is the size of the Chinchilla model in Table 9 and what is its Average score?",
+    "answer": "The size is 70B and its Average score is 67.5.",
+    "evidence_hint": "Table 9, Chinchilla row, size and Average columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 10, what is the score for the non-finetuned PaLM 62B model?",
+    "answer": "The score is 55.1.",
+    "evidence_hint": "Table 10, top section, PaLM 62B row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the score for the instruction finetuned Flan-PaLM 62B model in Table 10?",
+    "answer": "The score is 59.6.",
+    "evidence_hint": "Table 10, bottom section, Flan-PaLM 62B row."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Social Sciences score for the model with an Average of 43.9?",
+    "answer": "The Social Sciences score is 50.4.",
+    "evidence_hint": "Table 9, match Average 43.9 to GPT-3 175B, then find Social Sciences score."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 9 has a STEM score of 23.8 and what is its size?",
+    "answer": "PaLM has a STEM score of 23.8, and its size is 8B.",
+    "evidence_hint": "Table 9, match STEM 23.8 to PaLM and size 8B."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Other score for the LLaMA model that has a Humanities score of 45.0?",
+    "answer": "The Other score is 53.3.",
+    "evidence_hint": "Table 9, match Humanities 45.0 to LLaMA 13B, then find Other score."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 10, what is the score for the non-finetuned LLaMA 65B model?",
+    "answer": "The score is 63.4.",
+    "evidence_hint": "Table 10, top section, LLaMA 65B row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the size of the Gopher model in Table 9 and what is its Social Sciences score?",
+    "answer": "The size is 280B and its Social Sciences score is 71.9.",
+    "evidence_hint": "Table 9, Gopher row, size and Social Sciences columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Average score for the model with a Humanities score of 55.8?",
+    "answer": "The Average score is 57.8.",
+    "evidence_hint": "Table 9, match Humanities 55.8 to LLaMA 33B, then find Average score."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 10 has a score of 67.5?",
+    "answer": "Chinchilla 70B has a score of 67.5.",
+    "evidence_hint": "Table 10, match score 67.5 to Chinchilla 70B."
+  },
+  {
+    "level": "L2",
+    "question": "What is the STEM score for the model that has a Social Sciences score of 33.7 in Table 9?",
+    "answer": "The STEM score is 34.9.",
+    "evidence_hint": "Table 9, match Social Sciences 33.7 to GPT-NeoX 20B, then find STEM score."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 9, what is the Humanities score for the model with an Average of 69.3?",
+    "answer": "The Humanities score is 77.0.",
+    "evidence_hint": "Table 9, match Average 69.3 to PaLM 540B, then find Humanities score."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model achieves the highest Average score?",
+    "answer": "PaLM 540B achieves the highest Average score with 69.3.",
+    "evidence_hint": "Table 9, compare all values in the Average column; 69.3 is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has the lowest STEM score?",
+    "answer": "PaLM 8B has the lowest STEM score with 23.8.",
+    "evidence_hint": "Table 9, compare all values in the STEM column; 23.8 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Average score of LLaMA 65B compared to LLaMA 33B in Table 9?",
+    "answer": "The Average score is 5.6 higher.",
+    "evidence_hint": "Table 9, LLaMA 65B Average (63.4) minus LLaMA 33B Average (57.8) equals 5.6."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the difference in the Humanities score between PaLM 540B and Chinchilla 70B?",
+    "answer": "The difference is 13.4.",
+    "evidence_hint": "Table 9, PaLM 540B Humanities (77.0) minus Chinchilla 70B Humanities (63.6) equals 13.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which LLaMA model in Table 9 has the highest Social Sciences score?",
+    "answer": "LLaMA 65B has the highest Social Sciences score with 72.9.",
+    "evidence_hint": "Table 9, compare Social Sciences scores for LLaMA models (38.3, 53.8, 66.7, 72.9); 72.9 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, does GPT-3 175B or LLaMA 13B have a higher Average score?",
+    "answer": "LLaMA 13B has a higher Average score (46.9 vs 43.9).",
+    "evidence_hint": "Table 9, compare Average scores: LLaMA 13B (46.9) > GPT-3 175B (43.9)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Average scores for all LLaMA models in Table 9?",
+    "answer": "The total sum is 203.2.",
+    "evidence_hint": "Table 9, sum of LLaMA Average scores: 35.1 + 46.9 + 57.8 + 63.4 = 203.2."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, how much does instruction finetuning improve the score of LLaMA 65B?",
+    "answer": "Instruction finetuning improves the score by 5.5.",
+    "evidence_hint": "Table 10, LLaMA-I 65B (68.9) minus LLaMA 65B (63.4) equals 5.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the difference in score between Flan-PaLM 62B and PaLM 62B?",
+    "answer": "The difference is 4.5.",
+    "evidence_hint": "Table 10, Flan-PaLM 62B (59.6) minus PaLM 62B (55.1) equals 4.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, which instruction finetuned model achieves the highest score?",
+    "answer": "LLaMA-I 65B achieves the highest score with 68.9.",
+    "evidence_hint": "Table 10, bottom section, compare scores; 68.9 is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which category (Humanities, STEM, Social Sciences, Other) has the highest score for PaLM 540B?",
+    "answer": "Social Sciences has the highest score with 81.0.",
+    "evidence_hint": "Table 9, PaLM 540B row, compare category scores (77.0, 55.6, 81.0, 69.6); 81.0 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has a higher STEM score: Gopher 280B or LLaMA 33B?",
+    "answer": "Gopher 280B has a higher STEM score (47.4 vs 46.0).",
+    "evidence_hint": "Table 9, compare STEM scores: Gopher 280B (47.4) > LLaMA 33B (46.0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the STEM scores for the four LLaMA models in Table 9?",
+    "answer": "The average is 41.0.",
+    "evidence_hint": "Table 9, (30.5 + 35.8 + 46.0 + 51.7) / 4 = 164.0 / 4 = 41.0."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, how many models have an Average score strictly greater than 60.0?",
+    "answer": "Three models have an Average score strictly greater than 60.0.",
+    "evidence_hint": "Table 9, count Average > 60.0: Chinchilla 70B (67.5), PaLM 540B (69.3), LLaMA 65B (63.4)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the score improvement from OPT 30B to OPT-IML-Max 30B?",
+    "answer": "The score improvement is 17.1.",
+    "evidence_hint": "Table 10, OPT-IML-Max 30B (43.2) minus OPT 30B (26.1) equals 17.1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model size of PaLM shows the greatest absolute increase in Average score compared to its next smaller size?",
+    "answer": "The 62B model shows the greatest increase.",
+    "evidence_hint": "Table 9, 62B vs 8B increase is 28.3 (53.7 - 25.4); 540B vs 62B increase is 15.6 (69.3 - 53.7)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the difference between the highest and lowest Social Sciences scores among the LLaMA models?",
+    "answer": "The difference is 34.6.",
+    "evidence_hint": "Table 9, LLaMA highest Social Sciences (72.9) minus lowest (38.3) equals 34.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which model in Table 9 has the highest score in the Other category?",
+    "answer": "Chinchilla 70B has the highest score with 73.9.",
+    "evidence_hint": "Table 9, compare all values in the Other column; 73.9 is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, does Flan-PaLM-cont 62B or LLaMA-I 65B have a higher score?",
+    "answer": "LLaMA-I 65B has a higher score (68.9 vs 66.1).",
+    "evidence_hint": "Table 10, compare scores: LLaMA-I 65B (68.9) > Flan-PaLM-cont 62B (66.1)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the ratio of the Humanities score of PaLM 540B to LLaMA 7B, rounded to one decimal place?",
+    "answer": "The ratio is 2.3.",
+    "evidence_hint": "Table 9, PaLM 540B Humanities (77.0) divided by LLaMA 7B Humanities (34.0) equals 2.264..., rounded to 2.3."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which category has the lowest score for GPT-NeoX 20B?",
+    "answer": "Humanities has the lowest score with 29.8.",
+    "evidence_hint": "Table 9, GPT-NeoX 20B row, compare category scores (29.8, 34.9, 33.7, 37.7); 29.8 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the state-of-the-art score for GPT code-davinci-002 compared to LLaMA-I (65B)?",
+    "answer": "The state-of-the-art score is 8.5 higher.",
+    "evidence_hint": "Section 4 text, 77.4 (GPT code-davinci-002) minus 68.9 (LLaMA-I) equals 8.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the difference in the STEM score between LLaMA 65B and Chinchilla 70B?",
+    "answer": "The difference is 3.2.",
+    "evidence_hint": "Table 9, Chinchilla 70B STEM (54.9) minus LLaMA 65B STEM (51.7) equals 3.2."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the average score of the models without instruction finetuning?",
+    "answer": "The average score is approximately 53.28.",
+    "evidence_hint": "Table 10, top section: (26.1 + 44.8 + 55.1 + 62.8 + 67.5 + 63.4) / 6 = 319.7 / 6 ≈ 53.28."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has the lowest Humanities score?",
+    "answer": "PaLM 8B has the lowest Humanities score with 25.6.",
+    "evidence_hint": "Table 9, compare all values in the Humanities column; 25.6 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, how many models have a Social Sciences score above 70.0?",
+    "answer": "Four models have a Social Sciences score above 70.0.",
+    "evidence_hint": "Table 9, count Social Sciences > 70.0: Gopher 280B (71.9), Chinchilla 70B (79.3), PaLM 540B (81.0), LLaMA 65B (72.9)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the difference in score between PaLM-cont 62B and Flan-PaLM-cont 62B?",
+    "answer": "The difference is 3.3.",
+    "evidence_hint": "Table 10, Flan-PaLM-cont 62B (66.1) minus PaLM-cont 62B (62.8) equals 3.3."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which LLaMA model has an Average score closest to PaLM 62B?",
+    "answer": "LLaMA 33B has the closest Average score.",
+    "evidence_hint": "Table 9, PaLM 62B Average is 53.7. LLaMA 33B (57.8) difference is 4.1, LLaMA 13B (46.9) difference is 6.8. 33B is closest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the sum of the Average scores for GPT-NeoX 20B and GPT-3 175B?",
+    "answer": "The sum is 77.5.",
+    "evidence_hint": "Table 9, GPT-NeoX 20B Average (33.6) + GPT-3 175B Average (43.9) = 77.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which category has the highest score for LLaMA 13B?",
+    "answer": "Social Sciences has the highest score with 53.8.",
+    "evidence_hint": "Table 9, LLaMA 13B row, compare category scores (45.0, 35.8, 53.8, 53.3); 53.8 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, which model without instruction finetuning has the lowest score?",
+    "answer": "OPT 30B has the lowest score with 26.1.",
+    "evidence_hint": "Table 10, top section, compare scores; 26.1 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the difference between the Humanities and STEM scores for Gopher 280B?",
+    "answer": "The difference is 8.8.",
+    "evidence_hint": "Table 9, Gopher 280B Humanities (56.2) minus STEM (47.4) equals 8.8."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has a higher Other score: PaLM 540B or LLaMA 65B?",
+    "answer": "PaLM 540B has a higher Other score (69.6 vs 67.4).",
+    "evidence_hint": "Table 9, compare Other scores: PaLM 540B (69.6) > LLaMA 65B (67.4)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, how much higher is the score of Chinchilla 70B compared to GLM 120B?",
+    "answer": "The score is 22.7 higher.",
+    "evidence_hint": "Table 10, Chinchilla 70B (67.5) minus GLM 120B (44.8) equals 22.7."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the average of the Other scores for the three PaLM models?",
+    "answer": "The average is approximately 51.1.",
+    "evidence_hint": "Table 9, (27.8 + 55.8 + 69.6) / 3 = 153.2 / 3 ≈ 51.07."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has the smallest difference between its Humanities and STEM scores?",
+    "answer": "PaLM 8B has the smallest difference of 1.8.",
+    "evidence_hint": "Table 9, calculate absolute differences for all models; PaLM 8B (25.6 - 23.8 = 1.8) is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the total sum of the scores for the instruction finetuned models?",
+    "answer": "The total sum is 292.9.",
+    "evidence_hint": "Table 10, bottom section: 43.2 + 55.1 + 59.6 + 66.1 + 68.9 = 292.9."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, how many models have a STEM score lower than 40.0?",
+    "answer": "Five models have a STEM score lower than 40.0.",
+    "evidence_hint": "Table 9, count STEM < 40.0: GPT-NeoX 20B (34.9), GPT-3 175B (36.7), PaLM 8B (23.8), LLaMA 7B (30.5), LLaMA 13B (35.8)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the difference in the Social Sciences score between PaLM 540B and GPT-3 175B?",
+    "answer": "The difference is 30.6.",
+    "evidence_hint": "Table 9, PaLM 540B Social Sciences (81.0) minus GPT-3 175B Social Sciences (50.4) equals 30.6."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, which instruction finetuned model has the lowest score?",
+    "answer": "OPT-IML-Max 30B has the lowest score with 43.2.",
+    "evidence_hint": "Table 10, bottom section, compare scores; 43.2 is the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which category has the lowest score for Chinchilla 70B?",
+    "answer": "STEM has the lowest score with 54.9.",
+    "evidence_hint": "Table 9, Chinchilla 70B row, compare category scores (63.6, 54.9, 79.3, 73.9); 54.9 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the ratio of the Average score of LLaMA 65B to LLaMA 7B, rounded to two decimal places?",
+    "answer": "The ratio is 1.81.",
+    "evidence_hint": "Table 9, LLaMA 65B Average (63.4) divided by LLaMA 7B Average (35.1) equals 1.806..., rounded to 1.81."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, how much higher is the score of Flan-PaLM-cont 62B compared to Flan-PaLM 62B?",
+    "answer": "The score is 6.5 higher.",
+    "evidence_hint": "Table 10, Flan-PaLM-cont 62B (66.1) minus Flan-PaLM 62B (59.6) equals 6.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the sum of the Humanities scores for all models listed?",
+    "answer": "The sum is 549.1.",
+    "evidence_hint": "Table 9, sum of all Humanities scores: 29.8 + 40.8 + 56.2 + 63.6 + 25.6 + 59.5 + 77.0 + 34.0 + 45.0 + 55.8 + 61.8 = 549.1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has a higher Social Sciences score: Gopher 280B or LLaMA 65B?",
+    "answer": "LLaMA 65B has a higher Social Sciences score (72.9 vs 71.9).",
+    "evidence_hint": "Table 9, compare Social Sciences scores: LLaMA 65B (72.9) > Gopher 280B (71.9)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the difference between the highest and lowest scores among the models without instruction finetuning?",
+    "answer": "The difference is 41.4.",
+    "evidence_hint": "Table 10, top section, highest (Chinchilla 70B: 67.5) minus lowest (OPT 30B: 26.1) equals 41.4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, what is the average of the Average scores for the GPT-NeoX 20B, GPT-3 175B, and Gopher 280B models?",
+    "answer": "The average is approximately 45.8.",
+    "evidence_hint": "Table 9, (33.6 + 43.9 + 60.0) / 3 = 137.5 / 3 ≈ 45.83."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, which model has the largest difference between its Social Sciences and STEM scores?",
+    "answer": "PaLM 540B has the largest difference of 25.4.",
+    "evidence_hint": "Table 9, calculate absolute differences for all models; PaLM 540B (81.0 - 55.6 = 25.4) is the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 10, what is the sum of the scores for the two 30B models?",
+    "answer": "The sum is 69.3.",
+    "evidence_hint": "Table 10, OPT 30B (26.1) + OPT-IML-Max 30B (43.2) = 69.3."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 9, how many models have an Average score lower than 50.0?",
+    "answer": "Five models have an Average score lower than 50.0.",
+    "evidence_hint": "Table 9, count Average < 50.0: GPT-NeoX 20B (33.6), GPT-3 175B (43.9), PaLM 8B (25.4), LLaMA 7B (35.1), LLaMA 13B (46.9)."
+  }
+]

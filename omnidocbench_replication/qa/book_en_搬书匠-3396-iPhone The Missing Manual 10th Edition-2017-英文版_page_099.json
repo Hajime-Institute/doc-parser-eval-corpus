@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the carrier shown in the top left corner of the left screenshot?",
+    "answer": "Verizon.",
+    "evidence_hint": "Top left corner of the left screenshot shows 'Verizon'."
+  },
+  {
+    "level": "L1",
+    "question": "What time is displayed at the very top center of the left screenshot?",
+    "answer": "12:14 PM.",
+    "evidence_hint": "Top center of the left screenshot shows '12:14 PM'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the battery percentage shown in the left screenshot?",
+    "answer": "95%.",
+    "evidence_hint": "Top right corner of the left screenshot shows '95%' next to the battery icon."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the note displayed in the left screenshot?",
+    "answer": "October 1, 2013.",
+    "evidence_hint": "Below the header in the left screenshot, the date 'October 1, 2013' is visible."
+  },
+  {
+    "level": "L1",
+    "question": "What is the time of the note displayed in the right screenshot?",
+    "answer": "12:11 PM.",
+    "evidence_hint": "Below the header in the right screenshot, the time '12:11 PM' is visible."
+  },
+  {
+    "level": "L1",
+    "question": "What is the battery percentage shown in the right screenshot?",
+    "answer": "94%.",
+    "evidence_hint": "Top right corner of the right screenshot shows '94%' next to the battery icon."
+  },
+  {
+    "level": "L1",
+    "question": "What app is being used in both screenshots?",
+    "answer": "Notes.",
+    "evidence_hint": "The top left header in both screenshots says '< Notes'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first keyboard option listed in the popup menu in the left screenshot?",
+    "answer": "English (US).",
+    "evidence_hint": "The top item in the popup menu is 'English (US)'."
+  },
+  {
+    "level": "L1",
+    "question": "Which keyboard option is highlighted in blue in the left screenshot?",
+    "answer": "简体手写.",
+    "evidence_hint": "The second item in the popup menu, '简体手写', has a blue background."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last keyboard option visible in the popup menu?",
+    "answer": "Emoji.",
+    "evidence_hint": "The bottom item in the popup menu is 'Emoji'."
+  },
+  {
+    "level": "L1",
+    "question": "What text is written in the note before the quotation marks in the left screenshot?",
+    "answer": "He was new to China. In fact, his first words were,",
+    "evidence_hint": "The text in the note reads: 'He was new to China. In fact, his first words were, \" \"'."
+  },
+  {
+    "level": "L1",
+    "question": "What character is drawn in the large handwriting area of the right screenshot?",
+    "answer": "夫.",
+    "evidence_hint": "A large, hand-drawn character '夫' is visible in the center of the right screenshot."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first candidate character shown above the handwriting area in the right screenshot?",
+    "answer": "夫.",
+    "evidence_hint": "The first character in the candidate bar is '夫'."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what appears briefly on the space bar when you rotate keyboards?",
+    "answer": "The new language's name.",
+    "evidence_hint": "The text states: 'The new language's name appears briefly on the space bar to identify it.'"
+  },
+  {
+    "level": "L1",
+    "question": "What button allows you to freely mix languages without going to a control panel?",
+    "answer": "The globe icon button.",
+    "evidence_hint": "The text states: 'Thanks to that [globe icon] button, you can freely mix languages...'"
+  },
+  {
+    "level": "L1",
+    "question": "How many ways does the text say the globe button works?",
+    "answer": "Three ways.",
+    "evidence_hint": "The text states: 'The [globe icon] button works in three ways:'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the first bullet point, what action restores the most recent keyboard?",
+    "answer": "Tap it once.",
+    "evidence_hint": "The first bullet point says: 'Tap it once to restore the most recent keyboard.'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the second bullet point, what action cycles among all selected keyboards?",
+    "answer": "Tap it rapidly.",
+    "evidence_hint": "The second bullet point says: 'Tap it rapidly to cycle among all the keyboards you've selected.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the chapter or section title printed at the bottom of the page?",
+    "answer": "Typing, Editing & Searching.",
+    "evidence_hint": "The footer text reads 'Typing, Editing & Searching'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number printed at the bottom right?",
+    "answer": "85.",
+    "evidence_hint": "The number '85' is in the bottom right corner."
+  },
+  {
+    "level": "L2",
+    "question": "How does the battery percentage change between the system time of 12:12 PM and 12:14 PM?",
+    "answer": "It increases from 94% to 95%.",
+    "evidence_hint": "Right screenshot (12:12 PM) shows 94%; left screenshot (12:14 PM) shows 95%."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the note timestamps in the left and right screenshots.",
+    "answer": "The left screenshot's note is timestamped 12:14 PM, while the right screenshot's note is timestamped 12:11 PM.",
+    "evidence_hint": "Left note shows 'October 1, 2013, 12:14 PM'; right note shows 'October 1, 2013, 12:11 PM'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of filled signal dots between the left and right screenshots?",
+    "answer": "The left screenshot has 3 filled dots, while the right screenshot has 4 filled dots.",
+    "evidence_hint": "Left screenshot top left shows 3 solid dots; right screenshot top left shows 4 solid dots."
+  },
+  {
+    "level": "L2",
+    "question": "In the left screenshot, what key is located immediately to the left of the 'space' bar?",
+    "answer": "The microphone icon key.",
+    "evidence_hint": "Bottom row of the left keyboard shows a microphone icon next to 'space'."
+  },
+  {
+    "level": "L2",
+    "question": "In the right screenshot, what text replaces the 'space' and 'return' keys seen in the left screenshot?",
+    "answer": "'下一页' and '确认'.",
+    "evidence_hint": "The bottom right keys in the right screenshot are '下一页' and '确认', replacing 'space' and 'return'."
+  },
+  {
+    "level": "L2",
+    "question": "Which keyboard option is located directly below 'Català' in the popup menu?",
+    "answer": "Français (Canada).",
+    "evidence_hint": "In the popup menu, 'Français (Canada)' is listed immediately under 'Català'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two actions described for the globe key that involve tapping?",
+    "answer": "Tapping it once to restore the most recent keyboard, and tapping it rapidly to cycle among all selected keyboards.",
+    "evidence_hint": "Bullet 1 says 'Tap it once...'; Bullet 2 says 'Tap it rapidly...'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what happens to the actual letters on the 'keys' when you switch languages?",
+    "answer": "They change in real time.",
+    "evidence_hint": "The text states: '...the actual letters on the \"keys\" change in real time.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the drawn character in the right screenshot and the text in the note?",
+    "answer": "The drawn character '夫' is the last character entered in the note text '上班夫'.",
+    "evidence_hint": "The drawing area shows '夫', and the note text ends with '上班夫|'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the second and third candidate words shown above the handwriting area in the right screenshot?",
+    "answer": "夫妻 and 夫人.",
+    "evidence_hint": "The candidate bar shows '夫 夫妻 夫人...'."
+  },
+  {
+    "level": "L2",
+    "question": "If you are a 'United Nations translator', what action does the text suggest instead of tapping the globe key over and over?",
+    "answer": "Hold your finger down.",
+    "evidence_hint": "The third bullet point says: 'If you, some United Nations translator... Instead, hold your finger down'."
+  },
+  {
+    "level": "L2",
+    "question": "What visual element indicates that the phone is charging in both screenshots?",
+    "answer": "A lightning bolt icon next to the battery percentage.",
+    "evidence_hint": "Both screenshots show a lightning bolt inside the battery icon at the top right."
+  },
+  {
+    "level": "L2",
+    "question": "In the left screenshot, what letters are visible on the middle row of the partially obscured QWERTY keyboard?",
+    "answer": "J K L.",
+    "evidence_hint": "The middle row of keys visible behind the popup menu shows 'J K L'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of the 'Done' button in both screenshots?",
+    "answer": "It is yellow/orange text located in the top right corner.",
+    "evidence_hint": "Both screenshots show 'Done' in yellow/orange text at the top right."
+  },
+  {
+    "level": "L2",
+    "question": "How many total keyboard options are visible in the popup menu on the left?",
+    "answer": "Five options.",
+    "evidence_hint": "The menu lists English (US), 简体手写, Català, Français (Canada), and Emoji."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the note in the right screenshot, including the Chinese characters?",
+    "answer": "He was new to China. In fact, his first words were, \"上班夫",
+    "evidence_hint": "The note text reads exactly: 'He was new to China. In fact, his first words were, \"上班夫|'."
+  },
+  {
+    "level": "L2",
+    "question": "What icon is located between the '123' key and the microphone key in both screenshots?",
+    "answer": "The globe icon.",
+    "evidence_hint": "The bottom row in both screenshots shows '123', then the globe icon, then the microphone icon."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the system time and the note time in the left screenshot?",
+    "answer": "There is no difference; both are 12:14 PM.",
+    "evidence_hint": "System time is 12:14 PM; note time is 12:14 PM."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the system time and the note time in the right screenshot?",
+    "answer": "The system time is 12:12 PM and the note time is 12:11 PM, a one-minute difference.",
+    "evidence_hint": "System time is 12:12 PM; note time is 12:11 PM."
+  },
+  {
+    "level": "L2",
+    "question": "Which screenshot shows a standard QWERTY keyboard layout, and which shows a handwriting input area?",
+    "answer": "The left screenshot shows a QWERTY layout, and the right shows a handwriting area.",
+    "evidence_hint": "Left shows letter keys (U I O P); right shows a blank drawing area with a drawn character."
+  },
+  {
+    "level": "L2",
+    "question": "What is the fourth candidate character/word shown in the right screenshot's candidate bar?",
+    "answer": "夬.",
+    "evidence_hint": "The candidate bar shows '夫 夫妻 夫人 夬...'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the fifth candidate character/word shown in the right screenshot's candidate bar?",
+    "answer": "去.",
+    "evidence_hint": "The candidate bar shows '夫 夫妻 夫人 夬 去'."
+  },
+  {
+    "level": "L2",
+    "question": "What icon is on the far right of the candidate bar in the right screenshot?",
+    "answer": "An 'x' inside a hexagon.",
+    "evidence_hint": "The far right of the candidate bar shows a delete icon (x in a hexagon)."
+  },
+  {
+    "level": "L2",
+    "question": "What key is located to the right of the 'N M' keys in the left screenshot?",
+    "answer": "The delete/backspace key with an 'x' in a hexagon.",
+    "evidence_hint": "Next to 'N M' is a key with an 'x' inside a hexagon."
+  },
+  {
+    "level": "L2",
+    "question": "What is the purpose of tapping the globe button rapidly, and what visual feedback helps you?",
+    "answer": "It cycles among selected keyboards, and the language name appears briefly on the space bar.",
+    "evidence_hint": "Bullet 2: 'Tap it rapidly to cycle... The name of the language appears briefly on the space bar...'"
+  },
+  {
+    "level": "L2",
+    "question": "What kind of user does the text joke might 'write in a lot of different languages'?",
+    "answer": "A United Nations translator.",
+    "evidence_hint": "Bullet 3 starts: 'If you, some United Nations translator...'"
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say you don't have to 'duck back to' in order to change languages?",
+    "answer": "Some control panel.",
+    "evidence_hint": "Paragraph 2: '...without having to duck back to some control panel to make the change.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the first word of the paragraph that explains the three ways the globe button works?",
+    "answer": "The.",
+    "evidence_hint": "The paragraph reads: 'The [globe icon] button works in three ways:'"
+  },
+  {
+    "level": "L2",
+    "question": "What punctuation mark ends the sentence about the 'United Nations translator'?",
+    "answer": "There is no ending punctuation visible; the sentence cuts off after the word 'down'.",
+    "evidence_hint": "The last visible text is 'Instead, hold your finger down' with no period."
+  },
+  {
+    "level": "L2",
+    "question": "In the left screenshot, what is the title of the screen as indicated in the top left corner?",
+    "answer": "Notes.",
+    "evidence_hint": "The top left corner has a back arrow followed by 'Notes'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the system times, which screenshot was likely taken first?",
+    "answer": "The right screenshot was likely taken first, at 12:12 PM, before the left screenshot at 12:14 PM.",
+    "evidence_hint": "Right system time is 12:12 PM; left system time is 12:14 PM."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the time elapsed between the note's creation/last edit time in the right screenshot and the system time in the left screenshot.",
+    "answer": "3 minutes.",
+    "evidence_hint": "Right note time is 12:11 PM; left system time is 12:14 PM. 12:14 - 12:11 = 3 minutes."
+  },
+  {
+    "level": "L3",
+    "question": "If the user taps the globe icon once while using the English keyboard, what will happen according to the text?",
+    "answer": "It will restore the most recent keyboard used before English.",
+    "evidence_hint": "Bullet 1 states tapping once restores 'the most recent keyboard'."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the '简体手写' option highlighted in blue in the left screenshot?",
+    "answer": "It indicates that '简体手写' is the currently selected or active keyboard layout from the popup menu.",
+    "evidence_hint": "Standard UI convention shown in the image where the active selection has a blue background."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the right screenshot, what input method is currently active?",
+    "answer": "Simplified Chinese Handwriting (简体手写).",
+    "evidence_hint": "The interface shows a handwriting drawing area and Chinese characters, matching the highlighted menu option in the left screenshot."
+  },
+  {
+    "level": "L3",
+    "question": "How does the user input the character '夫' into the note in the right screenshot?",
+    "answer": "By drawing it with their finger in the large blank handwriting area in the lower half of the screen.",
+    "evidence_hint": "The right screenshot shows the character '夫' drawn with stroke lines in the dedicated input area."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical connection between the highlighted menu item in the left screenshot and the interface shown in the right screenshot?",
+    "answer": "The highlighted item '简体手写' translates to Simplified Handwriting, which is the exact interface displayed in the right screenshot.",
+    "evidence_hint": "Left shows '简体手写' selected; right shows a handwriting interface for Chinese characters."
+  },
+  {
+    "level": "L3",
+    "question": "If a user wants to switch from English to Emoji, what are two methods described or implied by the text and images?",
+    "answer": "They can tap the globe icon rapidly to cycle to it, or hold the globe icon to bring up the popup menu and select 'Emoji'.",
+    "evidence_hint": "Text mentions tapping rapidly to cycle, and holding down to bring up the menu (shown in the left image containing 'Emoji')."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the visible keyboard options in the left screenshot's popup menu from top to bottom.",
+    "answer": "1. English (US), 2. 简体手写, 3. Català, 4. Français (Canada), 5. Emoji.",
+    "evidence_hint": "Reading the popup menu list from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "What evidence suggests the phone is plugged into a power source?",
+    "answer": "Both screenshots show a small lightning bolt icon next to the battery percentage in the top right corner.",
+    "evidence_hint": "The battery icon at the top right of both screens contains a lightning bolt, indicating charging."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the signal strength between the two screenshots. Which has a stronger connection?",
+    "answer": "The right screenshot has a stronger connection with 4 filled dots compared to the left's 3 filled dots.",
+    "evidence_hint": "Left shows 3 filled dots; right shows 4 filled dots."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary advantage of the globe button for multilingual users?",
+    "answer": "It allows seamless switching between languages within the same document without navigating to system settings.",
+    "evidence_hint": "Text says: 'freely mix languages... without having to duck back to some control panel'."
+  },
+  {
+    "level": "L3",
+    "question": "What happens to the space bar when a user cycles through keyboards?",
+    "answer": "The name of the newly selected language briefly appears on it to identify the active keyboard.",
+    "evidence_hint": "Text says: 'The new language's name appears briefly on the space bar to identify it.'"
+  },
+  {
+    "level": "L3",
+    "question": "In the right screenshot, what is the function of the row of characters ('夫 夫妻 夫人 夬 去') above the drawing area?",
+    "answer": "They are predictive text or character recognition candidates based on the user's handwriting.",
+    "evidence_hint": "The drawn character '夫' matches the first candidate, showing it's a recognition/prediction bar."
+  },
+  {
+    "level": "L3",
+    "question": "How many total characters/words are offered as suggestions for the drawn shape in the right screenshot?",
+    "answer": "Five suggestions are offered.",
+    "evidence_hint": "The candidate bar shows exactly five text options: 夫, 夫妻, 夫人, 夬, 去."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the globe icon and the popup menu in the left screenshot?",
+    "answer": "Holding down the globe icon triggers the popup menu to appear, allowing direct selection of a keyboard.",
+    "evidence_hint": "The popup menu is visually anchored above the globe icon, and the text mentions holding the finger down as an alternative to tapping."
+  },
+  {
+    "level": "L3",
+    "question": "If the user in the right screenshot taps the 'x' in the hexagon, what will likely happen to the text in the note?",
+    "answer": "The cursor is after '夫', so tapping delete will likely erase the character '夫' from the note.",
+    "evidence_hint": "The cursor '|' is right after '夫' in '上班夫|', and the 'x' hexagon is the standard delete key."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the bottom-right key's function between the English QWERTY keyboard and the Chinese Handwriting keyboard?",
+    "answer": "In English it is 'return' for a new line, while in Chinese Handwriting it is '确认' for confirm.",
+    "evidence_hint": "Left screenshot shows 'return'; right screenshot shows '确认'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the key to the left of the bottom-right key between the two keyboards?",
+    "answer": "In English it is 'space', while in Chinese Handwriting it is '下一页' for next page.",
+    "evidence_hint": "Left screenshot shows 'space'; right screenshot shows '下一页'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the difference between tapping the globe icon once versus tapping it rapidly?",
+    "answer": "Tapping once toggles between the two most recent keyboards, while tapping rapidly cycles through all enabled keyboards.",
+    "evidence_hint": "Bullet 1: 'restore the most recent'. Bullet 2: 'cycle among all the keyboards'."
+  },
+  {
+    "level": "L3",
+    "question": "What implies that the text at the bottom is part of a larger manual or book?",
+    "answer": "The presence of a chapter/section title 'Typing, Editing & Searching' and a page number '85' at the bottom.",
+    "evidence_hint": "The footer format 'Typing, Editing & Searching 85' is typical of a book or manual page."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the user is writing the sentence 'He was new to China...', why might they have switched to the Chinese keyboard?",
+    "answer": "To input the Chinese translation of his 'first words' inside the quotation marks.",
+    "evidence_hint": "The English text sets up a quote about China, and the right screenshot shows Chinese characters '上班夫' being entered inside the quotes."
+  },
+  {
+    "level": "L3",
+    "question": "What visual cue in the left screenshot indicates that the popup menu is a temporary overlay?",
+    "answer": "It has a drop shadow and covers the underlying text and keyboard interface.",
+    "evidence_hint": "The menu box casts a shadow over the QWERTY keys (U I O P, etc.) and the note text."
+  },
+  {
+    "level": "L3",
+    "question": "How many letters are visible on the top row of the partially obscured QWERTY keyboard in the left screenshot?",
+    "answer": "Four letters: U, I, O, P.",
+    "evidence_hint": "The keys 'U I O P' are visible to the right of the popup menu."
+  },
+  {
+    "level": "L3",
+    "question": "How many letters are visible on the middle row of the partially obscured QWERTY keyboard?",
+    "answer": "Three letters: J, K, L.",
+    "evidence_hint": "The keys 'J K L' are visible to the right of the popup menu."
+  },
+  {
+    "level": "L3",
+    "question": "How many letters are visible on the bottom row of the partially obscured QWERTY keyboard?",
+    "answer": "Two letters: N, M.",
+    "evidence_hint": "The keys 'N M' are visible to the right of the popup menu."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of alphabetical keys partially or fully visible on the QWERTY keyboard in the left screenshot?",
+    "answer": "Nine alphabetical keys.",
+    "evidence_hint": "Counting U, I, O, P, J, K, L, N, M gives 9 keys."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if a user has 5 keyboards installed, how many times must they tap the globe icon rapidly to return to their starting keyboard?",
+    "answer": "Five times.",
+    "evidence_hint": "Tapping rapidly cycles through all selected keyboards, so cycling through 5 requires 5 taps to return to the start."
+  },
+  {
+    "level": "L3",
+    "question": "What is the purpose of the third bullet point regarding the globe button?",
+    "answer": "To explain an alternative method—holding the button down—for users with many keyboards, though the explanation is cut off.",
+    "evidence_hint": "It addresses users with 'a lot of different languages' and says 'Instead, hold your finger down'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the alignment of the text in the note to the alignment of the candidate characters in the right screenshot.",
+    "answer": "The note text is left-aligned, while the candidate characters are spread horizontally across the bar.",
+    "evidence_hint": "Note text starts at the left margin; candidate characters '夫 夫妻...' are distributed across the width of the bar."
+  },
+  {
+    "level": "L3",
+    "question": "What indicates that the note in the right screenshot is actively being edited?",
+    "answer": "The presence of a vertical blinking cursor immediately after the character '夫'.",
+    "evidence_hint": "A vertical line '|' (cursor) is visible right after '上班夫'."
+  },
+  {
+    "level": "L3",
+    "question": "In the left screenshot, what is the spatial relationship between the popup menu and the globe key?",
+    "answer": "The popup menu appears directly above the globe key, originating from it.",
+    "evidence_hint": "The menu box is positioned vertically aligned above the globe icon key."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of filled to empty signal dots in the left screenshot?",
+    "answer": "3 filled to 2 empty, or 3:2.",
+    "evidence_hint": "Top left shows 3 solid dots and 2 outline dots."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of filled to empty signal dots in the right screenshot?",
+    "answer": "4 filled to 1 empty, or 4:1.",
+    "evidence_hint": "Top left shows 4 solid dots and 1 outline dot."
+  },
+  {
+    "level": "L3",
+    "question": "If the battery charged from 94% to 95% between 12:12 PM and 12:14 PM, what is the average charging rate per minute?",
+    "answer": "0.5% per minute.",
+    "evidence_hint": "1% increase over 2 minutes (12:14 - 12:12) equals 0.5% per minute."
+  },
+  {
+    "level": "L3",
+    "question": "What is the significance of the phrase 'duck back to some control panel' in the text?",
+    "answer": "It highlights the inefficiency of older methods of switching languages compared to the new globe button feature.",
+    "evidence_hint": "The text contrasts 'freely mix languages' with 'having to duck back to some control panel', emphasizing convenience."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual evidence, is the 'Emoji' keyboard considered a language layout by the system?",
+    "answer": "Yes, it is listed in the same popup menu alongside standard languages like English and French.",
+    "evidence_hint": "The popup menu lists 'Emoji' as an equal option among 'English (US)', 'Català', etc."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element separates the candidate characters from the handwriting area in the right screenshot?",
+    "answer": "A thin horizontal gray line.",
+    "evidence_hint": "There is a line dividing the row with '夫 夫妻...' and the blank drawing area below it."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element separates the handwriting area from the bottom row of keys in the right screenshot?",
+    "answer": "A thin horizontal gray line.",
+    "evidence_hint": "There is a line dividing the blank drawing area and the bottom row containing '123', globe, etc."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text describe the appearance of the new language's name when cycling keyboards?",
+    "answer": "It appears 'briefly on the space bar'.",
+    "evidence_hint": "Text says: 'The new language's name appears briefly on the space bar to identify it.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the implied action required to complete the sentence in the third bullet point?",
+    "answer": "The user must hold their finger down on the globe key to bring up a menu, as shown in the left screenshot.",
+    "evidence_hint": "The sentence ends 'hold your finger down', and the left image shows the menu that appears when you do this."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the width of the 'space' bar in the left screenshot to the '下一页' key in the right screenshot.",
+    "answer": "The 'space' bar is significantly wider than the '下一页' key.",
+    "evidence_hint": "The 'space' bar spans the width of about 4 standard keys, while '下一页' spans about 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the microphone icon relative to the globe icon in both screenshots?",
+    "answer": "The microphone icon is immediately to the right of the globe icon.",
+    "evidence_hint": "In both bottom rows, the microphone is the next key to the right of the globe."
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the '123' key relative to the globe icon in both screenshots?",
+    "answer": "The '123' key is immediately to the left of the globe icon.",
+    "evidence_hint": "In both bottom rows, '123' is the key to the left of the globe."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what feature allows the actual letters on the keys to change in real time?",
+    "answer": "The iPhone's virtual keyboard.",
+    "evidence_hint": "Text says: 'And thanks to the iPhone's virtual keyboard, the actual letters on the \"keys\" change in real time.'"
+  },
+  {
+    "level": "L3",
+    "question": "If a user only has English and French keyboards enabled, which globe button tapping method is most efficient for switching between them?",
+    "answer": "Tapping it once, as it restores the most recent keyboard.",
+    "evidence_hint": "Bullet 1 says tapping once is 'Great if you're frequently flipping back and forth between two languages.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the visual difference between the 'Done' button and the '< Notes' button in the header?",
+    "answer": "'Done' is yellow/orange text on the right, while '< Notes' is yellow/orange text with a left-pointing arrow on the left.",
+    "evidence_hint": "Header shows '< Notes' on the left and 'Done' on the right."
+  },
+  {
+    "level": "L3",
+    "question": "In the right screenshot, why is the character '夫' shown both in the drawing area and in the candidate bar?",
+    "answer": "The drawing area is where the user inputs the strokes, and the candidate bar shows the system's best guess for the completed character.",
+    "evidence_hint": "The large '夫' is hand-drawn, and the small '夫' is the first typed text suggestion above it."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of icons (non-text buttons) in the bottom row of the keyboard in the left screenshot?",
+    "answer": "Two icons: the globe and the microphone.",
+    "evidence_hint": "The bottom row contains text keys ('123', 'space', 'return') and two icon keys (globe, microphone)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the page layout, what is the relationship between the screenshots and the text below them?",
+    "answer": "The text serves as a manual or guide explaining the features and functions shown in the screenshots above it.",
+    "evidence_hint": "The text explicitly describes the globe button, keyboard rotation, and language mixing shown in the images."
+  }
+]

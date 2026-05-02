@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What percentage of named journalists in Brazil are presenters or anchors from broadcast media?",
+    "answer": "86%",
+    "evidence_hint": "Text states: 'The vast majority (86%) of named journalists in Brazil are presenters or anchors from broadcast media...'"
+  },
+  {
+    "level": "L1",
+    "question": "Who heads the list of most-mentioned journalists in Brazil?",
+    "answer": "William Bonner",
+    "evidence_hint": "Text states: 'In Brazil, William Bonner, anchor for the country’s popular Jornal Nacional, heads the list...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the role of José Luiz Datena?",
+    "answer": "Presenter/Anchor",
+    "evidence_hint": "Table 'THREE MOST-MENTIONED JOURNALISTS' under BRAZIL lists José Luiz Datena's role as 'Presenter/Anchor'."
+  },
+  {
+    "level": "L1",
+    "question": "Which brand does Maria Júlia Coutinho work for?",
+    "answer": "TV Globo",
+    "evidence_hint": "Table 'THREE MOST-MENTIONED JOURNALISTS' under BRAZIL lists Maria Júlia Coutinho's brand as 'TV Globo'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of journalists mentioned in Brazil work for any print outlet?",
+    "answer": "4%",
+    "evidence_hint": "Text states: 'Just 4% of the journalists mentioned work for any print outlet.'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of mentions did TF1 receive in France?",
+    "answer": "23%",
+    "evidence_hint": "Text states: '...such as TF1 and France Télévisions – which received 23% and 21% of mentions respectively.'"
+  },
+  {
+    "level": "L1",
+    "question": "Who tops the French list of most-mentioned journalists?",
+    "answer": "Pascal Praud",
+    "evidence_hint": "Text states: 'Topping the French list are TV presenters Pascal Praud and Anne-Claire Coudray.' Table also lists Pascal Praud at rank 1."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of names come from print media in France?",
+    "answer": "6%",
+    "evidence_hint": "Text states: '...with only 6% of names coming from print media.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for Brazil in the proportion of journalists mentioned chart?",
+    "answer": "1008",
+    "evidence_hint": "Footnote states: 'Base: All who mentioned the name of a journalist: France = 723, Brazil = 1008...'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of names in Finland are columnists or reporters for print outlets?",
+    "answer": "37%",
+    "evidence_hint": "Text states: '...with over a third (37%) of names being columnists or reporters for outlets such as Iltalehti...'"
+  },
+  {
+    "level": "L1",
+    "question": "Which public broadcaster in Finland received 35% of mentions?",
+    "answer": "Yle",
+    "evidence_hint": "Text states: 'Public broadcaster Yle received 35% of mentions...'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of named journalists in Finland work for broadcast media?",
+    "answer": "60%",
+    "evidence_hint": "Text states: 'In all, six in ten (60%) journalists named in Finland work for broadcast media...'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of print journalists are named in Germany?",
+    "answer": "19%",
+    "evidence_hint": "Text states: '...Germany, where there are somewhat more print journalists (19%) named than in Brazil or France...'"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the number one most-mentioned journalist in Germany?",
+    "answer": "Marietta Slomka",
+    "evidence_hint": "Table 'THREE MOST-MENTIONED JOURNALISTS' under GERMANY lists Marietta Slomka at rank 1."
+  },
+  {
+    "level": "L1",
+    "question": "What brand does Peter Kloeppel work for?",
+    "answer": "RTL",
+    "evidence_hint": "Table 'THREE MOST-MENTIONED JOURNALISTS' under GERMANY lists Peter Kloeppel's brand as 'RTL'."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the number one most-mentioned journalist in Finland?",
+    "answer": "Sanna Ukkola",
+    "evidence_hint": "Table 'THREE MOST-MENTIONED JOURNALISTS' under FINLAND lists Sanna Ukkola at rank 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the role of Timo Haapala?",
+    "answer": "Political Correspondent/Columnist",
+    "evidence_hint": "Table 'THREE MOST-MENTIONED JOURNALISTS' under FINLAND lists Timo Haapala's role as 'Political Correspondent/Columnist'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the base sample size for the USA?",
+    "answer": "635",
+    "evidence_hint": "Footnote states: '...USA = 635...'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of journalists mentioned in the UK are from Online/other media?",
+    "answer": "8%",
+    "evidence_hint": "Stacked bar chart for UK shows the top purple bar (Online/other) labeled '8'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of journalists mentioned in France are from Broadcast (TV & Radio)?",
+    "answer": "90%",
+    "evidence_hint": "Stacked bar chart for France shows the bottom teal bar (Broadcast) labeled '90'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two journalists from TV Globo are in the top three for Brazil?",
+    "answer": "William Bonner and Maria Júlia Coutinho",
+    "evidence_hint": "Table for Brazil lists William Bonner (Rank 1) and Maria Júlia Coutinho (Rank 3) with the brand 'TV Globo'."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for France, which brands do the top three journalists work for?",
+    "answer": "CNews, TF1, and RMC",
+    "evidence_hint": "Table for France lists Pascal Praud (CNews), Anne-Claire Coudray (TF1), and Jean-Jacques Bourdin (RMC)."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the base sample sizes for France and the UK; what are they?",
+    "answer": "France is 723 and the UK is 576.",
+    "evidence_hint": "Footnote lists 'France = 723' and 'UK = 576'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the stacked bar chart, what are the percentages for Broadcast, Print, and Online/other in Brazil?",
+    "answer": "86% Broadcast, 4% Print, and 10% Online/other.",
+    "evidence_hint": "Chart for Brazil shows teal bar '86', orange bar '4', and purple bar '10'."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has 74% Broadcast, 9% Print, and 17% Online/other mentions?",
+    "answer": "USA",
+    "evidence_hint": "Chart shows the USA column with teal '74', orange '9', and purple '17'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the roles of the top three journalists in Germany?",
+    "answer": "Presenter/Anchor for all three.",
+    "evidence_hint": "Table for Germany lists the role 'Presenter/Anchor' for Marietta Slomka, Claus Kleber, and Peter Kloeppel."
+  },
+  {
+    "level": "L2",
+    "question": "Which journalist in Finland works for two brands, and what are those brands?",
+    "answer": "Sanna Ukkola works for AlfaTV and Iltalehti.",
+    "evidence_hint": "Table for Finland lists Sanna Ukkola with the brand 'AlfaTV/Iltalehti'."
+  },
+  {
+    "level": "L2",
+    "question": "In the text, which three German outlets are mentioned as spreading the print journalists named?",
+    "answer": "Die Welt, Die Zeit, and Der Spiegel.",
+    "evidence_hint": "Text states: 'Those named are spread across outlets including Die Welt, Die Zeit, and Der Spiegel.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which three German broadcasters make up two-thirds (64%) of mentions?",
+    "answer": "ARD, ZDF, and RTL.",
+    "evidence_hint": "Text states: '...being largely driven by the prominence of ARD, ZDF, and RTL, which make up two-thirds (64%) of mentions.'"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what percentage of mentions did France Télévisions receive, and which country is it in?",
+    "answer": "21%, in France.",
+    "evidence_hint": "Text under France section states: '...such as TF1 and France Télévisions – which received 23% and 21% of mentions respectively.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the base sample size for the country where Jean-Jacques Bourdin is a top-three journalist?",
+    "answer": "723",
+    "evidence_hint": "Jean-Jacques Bourdin is in the France table. The footnote lists France's base sample size as 723."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the lowest base sample size in the footnote, and what is the number?",
+    "answer": "Germany, with 327.",
+    "evidence_hint": "Footnote lists France=723, Brazil=1008, USA=635, Germany=327, UK=576, Finland=431. 327 is the lowest."
+  },
+  {
+    "level": "L2",
+    "question": "What are the names of the top three journalists in France?",
+    "answer": "Pascal Praud, Anne-Claire Coudray, and Jean-Jacques Bourdin.",
+    "evidence_hint": "Table for France lists these three names in ranks 1, 2, and 3."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, what is the Print percentage for the country where Marietta Slomka is the top journalist?",
+    "answer": "19%",
+    "evidence_hint": "Marietta Slomka is the top journalist in Germany. The chart shows Germany's Print (orange) bar is 19."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Broadcast percentage for the country with 37% Print mentions?",
+    "answer": "60%",
+    "evidence_hint": "The chart shows Finland has 37% Print (orange bar). Its Broadcast (teal bar) is 60%."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have exactly 10% or 11% Online/other mentions in the chart?",
+    "answer": "Brazil (10%) and Germany (11%).",
+    "evidence_hint": "Chart shows purple bars: Brazil is 10, Germany is 11."
+  },
+  {
+    "level": "L2",
+    "question": "What are the brands of the top three journalists in Finland?",
+    "answer": "AlfaTV/Iltalehti, Yle, and Ilta-Sanomat.",
+    "evidence_hint": "Table for Finland lists these brands for ranks 1, 2, and 3."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what percentage of journalists mentioned in Brazil work for Record TV or Band TV combined?",
+    "answer": "17%",
+    "evidence_hint": "Text states: 'A further fifth (17%) work for other top broadcasters Record TV or Band TV.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which journalist is listed as a TV Presenter (AlfaTV) and Columnist (Iltalehti)?",
+    "answer": "Sanna Ukkola",
+    "evidence_hint": "Table for Finland lists Sanna Ukkola with the role 'TV Presenter (AlfaTV) and Columnist (Iltalehti)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base sample size for the country that has 70% Broadcast mentions in the chart?",
+    "answer": "327",
+    "evidence_hint": "Chart shows Germany has 70% Broadcast. Footnote lists Germany's base as 327."
+  },
+  {
+    "level": "L2",
+    "question": "In the text, what percentage of names come from digital media outlets in Brazil and France respectively?",
+    "answer": "4% in Brazil, 3% in France.",
+    "evidence_hint": "Text states: 'Neither country sees any significant number of journalists from digital media outlets named (4% in Brazil, 3% in France).'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two journalists in Germany work for ZDF?",
+    "answer": "Marietta Slomka and Claus Kleber",
+    "evidence_hint": "Table for Germany lists Marietta Slomka and Claus Kleber with the brand 'ZDF'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the role of the number 3 journalist in Finland, and who is it?",
+    "answer": "Political Correspondent/Columnist, Timo Haapala.",
+    "evidence_hint": "Table for Finland lists rank 3 as Timo Haapala, role 'Political Correspondent/Columnist'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the chart, what is the Print percentage for the USA, and what is its Online/other percentage?",
+    "answer": "9% Print and 17% Online/other.",
+    "evidence_hint": "Chart for USA shows orange bar '9' and purple bar '17'."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has 62% Broadcast mentions and 30% Print mentions?",
+    "answer": "UK",
+    "evidence_hint": "Chart for UK shows teal bar '62' and orange bar '30'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base sample size for the country with 90% Broadcast mentions?",
+    "answer": "723",
+    "evidence_hint": "Chart shows France has 90% Broadcast. Footnote lists France's base as 723."
+  },
+  {
+    "level": "L2",
+    "question": "Which journalist is the anchor for Jornal Nacional, and what country are they from?",
+    "answer": "William Bonner, from Brazil.",
+    "evidence_hint": "Text states: 'In Brazil, William Bonner, anchor for the country’s popular Jornal Nacional...'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the names of the three Finnish print outlets mentioned in the text?",
+    "answer": "Iltalehti, Ilta-Sanomat, and Helsingin Sanomat.",
+    "evidence_hint": "Text states: '...reporters for outlets such as Iltalehti, Ilta-Sanomat, and Helsingin Sanomat.'"
+  },
+  {
+    "level": "L2",
+    "question": "What percentage of mentions did Iltalehti, Ilta-Sanomat, and Helsingin Sanomat receive together?",
+    "answer": "32%",
+    "evidence_hint": "Text states: 'Together, these papers received a third (32%) of mentions...'"
+  },
+  {
+    "level": "L2",
+    "question": "Which brand does the number 2 journalist in France work for?",
+    "answer": "TF1",
+    "evidence_hint": "Table for France lists rank 2 as Anne-Claire Coudray, brand 'TF1'."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the highest proportion of journalists mentioned from Broadcast (TV & Radio)?",
+    "answer": "France, at 90%.",
+    "evidence_hint": "Chart shows France's teal bar is 90, which is the highest among all countries shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the highest proportion of journalists mentioned from Print?",
+    "answer": "Finland, at 37%.",
+    "evidence_hint": "Chart shows Finland's orange bar is 37, the highest among all countries shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the highest proportion of journalists mentioned from Online/other?",
+    "answer": "USA, at 17%.",
+    "evidence_hint": "Chart shows USA's purple bar is 17, the highest among all countries shown."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the percentage of Broadcast mentions between France and Brazil?",
+    "answer": "4 percentage points.",
+    "evidence_hint": "Chart shows France is 90% and Brazil is 86%. 90 - 86 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the countries from highest to lowest by their percentage of Print mentions.",
+    "answer": "Finland (37%), UK (30%), Germany (19%), USA (9%), France (6%), Brazil (4%).",
+    "evidence_hint": "Chart orange bars: Finland 37, UK 30, Germany 19, USA 9, France 6, Brazil 4."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the countries from highest to lowest by their percentage of Broadcast mentions.",
+    "answer": "France (90%), Brazil (86%), USA (74%), Germany (70%), UK (62%), Finland (60%).",
+    "evidence_hint": "Chart teal bars: France 90, Brazil 86, USA 74, Germany 70, UK 62, Finland 60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total base sample size of France, Brazil, and the USA combined?",
+    "answer": "2366",
+    "evidence_hint": "Footnote: France=723, Brazil=1008, USA=635. 723 + 1008 + 635 = 2366."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in base sample size between the country with the highest Broadcast percentage and the country with the lowest Broadcast percentage?",
+    "answer": "292",
+    "evidence_hint": "Highest Broadcast is France (90%, base 723). Lowest is Finland (60%, base 431). 723 - 431 = 292."
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, what is the sum of the Print percentages for the UK and Germany?",
+    "answer": "49%",
+    "evidence_hint": "Chart shows UK Print is 30% and Germany Print is 19%. 30 + 19 = 49."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points higher is the Online/other category in the USA compared to the UK?",
+    "answer": "9 percentage points.",
+    "evidence_hint": "Chart shows USA Online/other is 17% and UK is 8%. 17 - 8 = 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Broadcast to Print mentions in France?",
+    "answer": "15 to 1.",
+    "evidence_hint": "Chart shows France Broadcast is 90% and Print is 6%. 90 / 6 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Broadcast percentage than the Print percentage in France?",
+    "answer": "15 times.",
+    "evidence_hint": "Chart shows France Broadcast is 90% and Print is 6%. 90 / 6 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Broadcast percentages for all six countries shown in the chart?",
+    "answer": "442%",
+    "evidence_hint": "Chart teal bars: 90 + 86 + 74 + 70 + 62 + 60 = 442."
+  },
+  {
+    "level": "L3",
+    "question": "Which labeled Online/other percentage is the lowest among the countries shown?",
+    "answer": "UK, at 8%.",
+    "evidence_hint": "Chart purple bars labeled are Brazil (10), USA (17), Germany (11), UK (8). UK is the lowest labeled."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the unlabeled Online/other percentage for France based on the stacked bar chart totaling 100%.",
+    "answer": "4%",
+    "evidence_hint": "France has 90% Broadcast and 6% Print. 100 - 90 - 6 = 4%."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the unlabeled Online/other percentage for Finland based on the stacked bar chart totaling 100%.",
+    "answer": "3%",
+    "evidence_hint": "Finland has 60% Broadcast and 37% Print. 100 - 60 - 37 = 3%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the difference in the percentage of journalists from digital media outlets between Brazil and France?",
+    "answer": "1 percentage point.",
+    "evidence_hint": "Text states: '...digital media outlets named (4% in Brazil, 3% in France).' 4 - 3 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the top three journalists in Brazil, France, and Germany combined have the role of 'Presenter/Anchor'?",
+    "answer": "All 9 of them.",
+    "evidence_hint": "Tables for Brazil, France, and Germany list 'Presenter/Anchor' for all 3 ranks in each country (3 x 3 = 9)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the percentage of Print mentions between Finland and Brazil?",
+    "answer": "33 percentage points.",
+    "evidence_hint": "Chart shows Finland Print is 37% and Brazil Print is 4%. 37 - 4 = 33."
+  },
+  {
+    "level": "L3",
+    "question": "Which two countries have a difference of exactly 4 percentage points in their Broadcast mentions?",
+    "answer": "France (90%) and Brazil (86%), or USA (74%) and Germany (70%).",
+    "evidence_hint": "90 - 86 = 4. 74 - 70 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average base sample size for the six countries listed in the footnote?",
+    "answer": "616.67",
+    "evidence_hint": "Footnote: (723 + 1008 + 635 + 327 + 576 + 431) / 6 = 3700 / 6 = 616.66..."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a base sample size closest to the average of all six countries?",
+    "answer": "USA, at 635.",
+    "evidence_hint": "Average is ~616.7. USA is 635, which is 18.3 away. UK is 576, which is 40.7 away."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries have a Broadcast percentage below 75%?",
+    "answer": "Four (USA, Germany, UK, Finland).",
+    "evidence_hint": "Chart teal bars: USA (74), Germany (70), UK (62), Finland (60) are all below 75."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries have a Print percentage above 15%?",
+    "answer": "Three (Germany, UK, Finland).",
+    "evidence_hint": "Chart orange bars: Germany (19), UK (30), Finland (37) are all above 15."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Most occurring brands' section, how many brands are shown for the UK?",
+    "answer": "Three (BBC News, ITV, The Guardian).",
+    "evidence_hint": "Visual count of logos under the UK column: BBC News, ITV, The Guardian."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Most occurring brands' section, how many brands are shown for the USA?",
+    "answer": "Three (Fox News, MSNBC, CNN).",
+    "evidence_hint": "Visual count of logos under the USA column: Fox News, MSNBC, CNN."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's top three journalists all work for different brands?",
+    "answer": "France (CNews, TF1, RMC) and Finland (AlfaTV/Iltalehti, Yle, Ilta-Sanomat).",
+    "evidence_hint": "Tables show France and Finland have 3 distinct brands. Brazil has 2 TV Globo. Germany has 2 ZDF."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's top three journalists include two from the same brand?",
+    "answer": "Brazil (TV Globo) and Germany (ZDF).",
+    "evidence_hint": "Table for Brazil lists TV Globo twice. Table for Germany lists ZDF twice."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of mentions for ARD, ZDF, and RTL combined in Germany?",
+    "answer": "64%",
+    "evidence_hint": "Text states: '...ARD, ZDF, and RTL, which make up two-thirds (64%) of mentions.'"
+  },
+  {
+    "level": "L3",
+    "question": "If ARD, ZDF, and RTL make up 64% of mentions, and Broadcast overall is 70% in Germany, what percentage of mentions go to other broadcasters?",
+    "answer": "6 percentage points.",
+    "evidence_hint": "70% total Broadcast - 64% for ARD/ZDF/RTL = 6%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the percentage of mentions for TV Globo in Brazil and Yle in Finland?",
+    "answer": "6 percentage points.",
+    "evidence_hint": "Text states TV Globo is 41% and Yle is 35%. 41 - 35 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what percentage of named journalists in Finland work for broadcast media, and how does it compare to the chart?",
+    "answer": "The text says 60%, which exactly matches the 60% shown in the chart for Finland's Broadcast.",
+    "evidence_hint": "Text: 'six in ten (60%) journalists named in Finland work for broadcast media'. Chart: Finland teal bar is 60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percentages of mentions for TF1 and France Télévisions?",
+    "answer": "44%",
+    "evidence_hint": "Text states TF1 received 23% and France Télévisions 21%. 23 + 21 = 44."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points higher is the Print category in the UK compared to Germany?",
+    "answer": "11 percentage points.",
+    "evidence_hint": "Chart shows UK Print is 30% and Germany Print is 19%. 30 - 19 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the largest gap between its Broadcast and Print percentages?",
+    "answer": "France, with an 84 percentage point gap.",
+    "evidence_hint": "France: 90 - 6 = 84. Brazil: 86 - 4 = 82. USA: 74 - 9 = 65. Germany: 70 - 19 = 51. UK: 62 - 30 = 32. Finland: 60 - 37 = 23."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the smallest gap between its Broadcast and Print percentages?",
+    "answer": "Finland, with a 23 percentage point gap.",
+    "evidence_hint": "Finland: 60 - 37 = 23. This is the smallest difference among the countries shown."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the base sample size of Brazil to Finland?",
+    "answer": "Approximately 2.34 to 1.",
+    "evidence_hint": "Footnote: Brazil = 1008, Finland = 431. 1008 / 431 ≈ 2.338."
+  },
+  {
+    "level": "L3",
+    "question": "How many total journalists are listed in the 'THREE MOST-MENTIONED JOURNALISTS' tables across all four markets?",
+    "answer": "12 journalists.",
+    "evidence_hint": "There are 4 tables (Brazil, France, Germany, Finland) with 3 journalists each. 4 x 3 = 12."
+  },
+  {
+    "level": "L3",
+    "question": "Among the 12 journalists listed in the tables, how many have a role other than 'Presenter/Anchor'?",
+    "answer": "Two (Sanna Ukkola and Timo Haapala).",
+    "evidence_hint": "All journalists in Brazil, France, and Germany are 'Presenter/Anchor'. In Finland, Sanna Ukkola is 'TV Presenter... and Columnist...' and Timo Haapala is 'Political Correspondent/Columnist'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total percentage of mentions for Iltalehti, Ilta-Sanomat, and Helsingin Sanomat combined?",
+    "answer": "32%",
+    "evidence_hint": "Text states: 'Together, these papers received a third (32%) of mentions...'"
+  },
+  {
+    "level": "L3",
+    "question": "If Iltalehti, Ilta-Sanomat, and Helsingin Sanomat received 32% of mentions, and Print overall in Finland is 37%, what percentage of mentions go to other print outlets?",
+    "answer": "5 percentage points.",
+    "evidence_hint": "37% total Print - 32% for the three named papers = 5%."
+  },
+  {
+    "level": "L3",
+    "question": "Which brand appears in both the 'THREE MOST-MENTIONED JOURNALISTS' table for France and the 'Most occurring brands' logos for France?",
+    "answer": "TF1 and CNews.",
+    "evidence_hint": "Table lists CNews and TF1. Logos show TF1 and CNews."
+  },
+  {
+    "level": "L3",
+    "question": "Which brand appears in both the 'THREE MOST-MENTIONED JOURNALISTS' table for Germany and the 'Most occurring brands' logos for Germany?",
+    "answer": "ZDF and RTL.",
+    "evidence_hint": "Table lists ZDF and RTL. Logos show ZDF and RTL (along with ARD)."
+  },
+  {
+    "level": "L3",
+    "question": "Which brand appears in both the 'THREE MOST-MENTIONED JOURNALISTS' table for Brazil and the 'Most occurring brands' logos for Brazil?",
+    "answer": "Band TV.",
+    "evidence_hint": "Table lists Band TV. Logos show Band News (Band TV network)."
+  },
+  {
+    "level": "L3",
+    "question": "Which brand appears in both the 'THREE MOST-MENTIONED JOURNALISTS' table for Finland and the 'Most occurring brands' logos for Finland?",
+    "answer": "Yle and Iltalehti.",
+    "evidence_hint": "Table lists Yle and Iltalehti. Logos show Yle Uutiset and Iltalehti."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the base sample size between the USA and the UK?",
+    "answer": "59",
+    "evidence_hint": "Footnote: USA = 635, UK = 576. 635 - 576 = 59."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries have an Online/other percentage greater than 10%?",
+    "answer": "Two (USA at 17%, Germany at 11%).",
+    "evidence_hint": "Chart purple bars: USA is 17, Germany is 11. Brazil is exactly 10. UK is 8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Online/other percentages for Brazil, USA, Germany, and UK?",
+    "answer": "46%",
+    "evidence_hint": "Chart purple bars: 10 + 17 + 11 + 8 = 46."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the second highest Broadcast percentage?",
+    "answer": "Brazil, at 86%.",
+    "evidence_hint": "Chart teal bars: France 90, Brazil 86. Brazil is second."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the third highest Print percentage?",
+    "answer": "Germany, at 19%.",
+    "evidence_hint": "Chart orange bars: Finland 37, UK 30, Germany 19. Germany is third."
+  }
+]

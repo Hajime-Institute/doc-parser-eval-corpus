@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Company name listed at the top of the document?",
+    "answer": "GEICO/GEICO General/GEICO Indemnity.",
+    "evidence_hint": "Header section, 'Company:' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Line of insurance for this rate template?",
+    "answer": "Auto Liability and Physical Damage.",
+    "evidence_hint": "Header section, 'Line:' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Edition date of this document?",
+    "answer": "03/01/2017.",
+    "evidence_hint": "Bottom left corner, '03/01/2017 Edition'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Combined Total Earned Exposures for Latest Year?",
+    "answer": "2,076,177.",
+    "evidence_hint": "Middle text above the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Proposed % for Bodily Injury?",
+    "answer": "8.0%.",
+    "evidence_hint": "First table, 'Bodily Injury' row, 'Proposed %' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Proposed % for Comprehensive coverage?",
+    "answer": "0.0%.",
+    "evidence_hint": "First table, 'Comprehensive' row, 'Proposed %' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Change at Minimum % for Collision?",
+    "answer": "-7.0%.",
+    "evidence_hint": "First table, 'Collision' row, 'Change at Minimum %' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Change at Maximum % for Uninsured Motorists?",
+    "answer": "27.8%.",
+    "evidence_hint": "First table, 'Uninsured Motorists' row, 'Change at Maximum %' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Latest Year Adjusted Annual Premium ($) for Rental Reimbursement?",
+    "answer": "55,485,009.",
+    "evidence_hint": "First table, 'Rental Reimbursement' row, 'Latest Year Adjusted Annual Premium ($)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Minimum Permitted Earned Premium ($) for Medical Payments?",
+    "answer": "15,506,495.",
+    "evidence_hint": "First table, 'Medical Payments' row, 'Minimum Permitted Earned Premium ($)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Maximum Permitted Earned Premium ($) for Emergency Road Service?",
+    "answer": "26,698,731.",
+    "evidence_hint": "First table, 'Emergency Road Service' row, 'Maximum Permitted Earned Premium ($)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Proposed Average Earned Premium $ per Exposure for Property Damage?",
+    "answer": "231.89.",
+    "evidence_hint": "Second table, 'Property Damage' row, 'Proposed' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Latest Year Adjusted Average Earned Premium $ per Exposure for Uninsured Motorists Property Damage?",
+    "answer": "10.82.",
+    "evidence_hint": "Second table, 'Uninsured Motorists Property Damage' row, 'Latest Year Adjusted' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Latest Year Earned Exposures for Collision?",
+    "answer": "1,542,178.",
+    "evidence_hint": "Second table, 'Collision' row, 'Latest Year Earned Exposures' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Latest Year Projected Ultimate Loss & DCCE ($) for Bodily Injury?",
+    "answer": "425,236,906.",
+    "evidence_hint": "Third table, 'Bodily Injury' row, 'Latest Year Projected Ultimate Loss & DCCE ($)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Latest Year Projected Ultimate Loss & DCCE Ratio for Comprehensive?",
+    "answer": "77.3%.",
+    "evidence_hint": "Third table, 'Comprehensive' row, 'Latest Year Projected Ultimate Loss & DCCE Ratio' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Combined Latest Year Projected Ultimate Loss & DCCE Ratio?",
+    "answer": "89.8%.",
+    "evidence_hint": "Third table, 'Combined' row, 'Latest Year Projected Ultimate Loss & DCCE Ratio' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Combined Latest Year Adjusted Annual Premium ($)?",
+    "answer": "1,974,895,795.",
+    "evidence_hint": "First and third tables, 'Combined' row, 'Latest Year Adjusted Annual Premium ($)' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Combined Maximum Permitted Average Earned Premium $ per Exposure?",
+    "answer": "1,097.87.",
+    "evidence_hint": "Second table, 'Combined' row, 'Maximum Permitted' column."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed at the bottom right of the document?",
+    "answer": "Page 2.",
+    "evidence_hint": "Bottom right corner text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed Average Earned Premium $ per Exposure for the coverage with 1,955,444 Latest Year Earned Exposures?",
+    "answer": "80.50.",
+    "evidence_hint": "Find 1,955,444 in table 2 (Uninsured Motorists), then look at its 'Proposed' column."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Proposed % of 5.9%, what is its Latest Year Projected Ultimate Loss & DCCE Ratio?",
+    "answer": "83.8%.",
+    "evidence_hint": "Find 5.9% in table 1 (Collision), then look at its ratio in table 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Latest Year Projected Ultimate Loss & DCCE ($) for the coverage that has a Change at Maximum % of 2.9%?",
+    "answer": "99,378,226.",
+    "evidence_hint": "Find 2.9% in table 1 (Comprehensive), then look at its Ultimate Loss & DCCE ($) in table 3."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the coverage with a Minimum Permitted Earned Premium ($) of 3,588,293 and state its Change at Minimum %.",
+    "answer": "Uninsured Motorists Property Damage, -13.0%.",
+    "evidence_hint": "Find 3,588,293 in table 1, identify row, read 'Change at Minimum %'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Latest Year Earned Exposures for the coverage with the lowest Proposed % (0.0%)?",
+    "answer": "1,673,519.",
+    "evidence_hint": "Find 0.0% in table 1 (Comprehensive), then look at its exposures in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "Find the coverage with a Latest Year Projected Ultimate Loss & DCCE Ratio of 91.9% and provide its Maximum Permitted Earned Premium ($).",
+    "answer": "Medical Payments, 20,618,449.",
+    "evidence_hint": "Find 91.9% in table 3 (Medical Payments), then look at its max premium in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed % for the coverage that has 451,370 Latest Year Earned Exposures?",
+    "answer": "9.0%.",
+    "evidence_hint": "Find 451,370 in table 2 (Medical Payments), then look at its Proposed % in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "For Emergency Road Service, what is the Latest Year Adjusted Annual Premium ($) in the top table and the Latest Year Projected Ultimate Loss & DCCE ($) in the bottom table?",
+    "answer": "23,301,611 and 20,044,387.",
+    "evidence_hint": "Look up Emergency Road Service in table 1 and table 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Change at Maximum % for the coverage with a Proposed Average Earned Premium $ per Exposure of 55.88?",
+    "answer": "18.1%.",
+    "evidence_hint": "Find 55.88 in table 2 (Rental Reimbursement), then look at its Change at Maximum % in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Latest Year Adjusted Average Earned Premium $ per Exposure of 220.84, and what is its Proposed %?",
+    "answer": "Property Damage, 5.0%.",
+    "evidence_hint": "Find 220.84 in table 2 (Property Damage), then look at its Proposed % in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Minimum Permitted Average Earned Premium $ per Exposure for the coverage with a Latest Year Projected Ultimate Loss & DCCE Ratio of 99.4%?",
+    "answer": "64.61.",
+    "evidence_hint": "Find 99.4% in table 3 (Uninsured Motorists), then look at its Min Permitted Average Premium in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with 381,290 Latest Year Earned Exposures, what is the Latest Year Projected Ultimate Loss & DCCE ($)?",
+    "answer": "4,065,443.",
+    "evidence_hint": "Find 381,290 in table 2 (Uninsured Motorists Property Damage), then look at its Ultimate Loss in table 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Maximum Permitted Average Earned Premium $ per Exposure for the coverage with a Change at Minimum % of -7.5%?",
+    "answer": "254.58.",
+    "evidence_hint": "Find -7.5% in table 1 (Bodily Injury), then look at its Max Permitted Average Premium in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the coverage with a Proposed % of 20.0% and state its Latest Year Adjusted Annual Premium ($).",
+    "answer": "Uninsured Motorists, 131,178,696.",
+    "evidence_hint": "Find 20.0% in table 1, identify row, read 'Latest Year Adjusted Annual Premium ($)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Latest Year Projected Ultimate Loss & DCCE Ratio for the coverage with a Maximum Permitted Earned Premium ($) of 809,840,601?",
+    "answer": "83.8%.",
+    "evidence_hint": "Find 809,840,601 in table 1 (Collision), then look at its ratio in table 3."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Minimum Permitted Earned Premium ($) of 54,668,669, what is its Latest Year Earned Exposures?",
+    "answer": "1,092,228.",
+    "evidence_hint": "Find 54,668,669 in table 1 (Rental Reimbursement), then look at its exposures in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed Average Earned Premium $ per Exposure for the coverage with a Change at Maximum % of 14.6%?",
+    "answer": "20.40.",
+    "evidence_hint": "Find 14.6% in table 1 (Emergency Road Service), then look at its Proposed Average Premium in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Latest Year Projected Ultimate Loss & DCCE ($) of 421,056,192, and what is its Change at Minimum %?",
+    "answer": "Property Damage, -14.2%.",
+    "evidence_hint": "Find 421,056,192 in table 3 (Property Damage), then look at its Change at Minimum % in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Latest Year Adjusted Annual Premium ($) for the coverage with 1,256,602 Latest Year Earned Exposures?",
+    "answer": "23,301,611.",
+    "evidence_hint": "Find 1,256,602 in table 2 (Emergency Road Service), then look at its Adjusted Annual Premium in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Proposed % of 10.0% and a Change at Maximum % of 15.7%, what is its Latest Year Projected Ultimate Loss & DCCE Ratio?",
+    "answer": "98.5%.",
+    "evidence_hint": "Find the row matching both percentages in table 1 (Uninsured Motorists Property Damage), then look at its ratio in table 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Maximum Permitted Earned Premium ($) for the coverage with a Proposed Average Earned Premium $ per Exposure of 498.49?",
+    "answer": "809,840,601.",
+    "evidence_hint": "Find 498.49 in table 2 (Collision), then look at its Max Permitted Earned Premium in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the coverage with a Latest Year Projected Ultimate Loss & DCCE Ratio of 77.3% and state its Minimum Permitted Average Earned Premium $ per Exposure.",
+    "answer": "Comprehensive, 65.95.",
+    "evidence_hint": "Find 77.3% in table 3 (Comprehensive), then look at its Min Permitted Average Premium in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Change at Maximum % for the coverage with a Latest Year Projected Ultimate Loss & DCCE ($) of 16,591,098?",
+    "answer": "14.2%.",
+    "evidence_hint": "Find 16,591,098 in table 3 (Medical Payments), then look at its Change at Maximum % in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with 2,076,177 Latest Year Earned Exposures and a Proposed % of 8.0%, what is its Latest Year Adjusted Annual Premium ($)?",
+    "answer": "429,733,962.",
+    "evidence_hint": "Find the row matching both criteria (Bodily Injury), then look at its Adjusted Annual Premium in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed % for the coverage with a Latest Year Projected Ultimate Loss & DCCE ($) of 49,213,265?",
+    "answer": "10.0%.",
+    "evidence_hint": "Find 49,213,265 in table 3 (Rental Reimbursement), then look at its Proposed % in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Minimum Permitted Earned Premium ($) of 110,374,938, and what is its Latest Year Earned Exposures?",
+    "answer": "Comprehensive, 1,673,519.",
+    "evidence_hint": "Find 110,374,938 in table 1 (Comprehensive), then look at its exposures in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Latest Year Projected Ultimate Loss & DCCE Ratio for the coverage with a Proposed Average Earned Premium $ per Exposure of 11.90?",
+    "answer": "98.5%.",
+    "evidence_hint": "Find 11.90 in table 2 (Uninsured Motorists Property Damage), then look at its ratio in table 3."
+  },
+  {
+    "level": "L2",
+    "question": "For the coverage with a Change at Minimum % of -3.9%, what is its Maximum Permitted Average Earned Premium $ per Exposure?",
+    "answer": "85.91.",
+    "evidence_hint": "Find -3.9% in table 1 (Uninsured Motorists), then look at its Max Permitted Average Premium in table 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Latest Year Adjusted Annual Premium ($) for the coverage with a Proposed Average Earned Premium $ per Exposure of 76.83?",
+    "answer": "128,582,886.",
+    "evidence_hint": "Find 76.83 in table 2 (Comprehensive), then look at its Adjusted Annual Premium in table 1."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the coverage with 1,542,178 Latest Year Earned Exposures and state its Change at Minimum %.",
+    "answer": "Collision, -7.0%.",
+    "evidence_hint": "Find 1,542,178 in table 2 (Collision), then look at its Change at Minimum % in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Latest Year Adjusted Annual Premium ($)?",
+    "answer": "Collision (725,929,129).",
+    "evidence_hint": "Compare all values in the 'Latest Year Adjusted Annual Premium ($)' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Latest Year Adjusted Annual Premium ($)?",
+    "answer": "Uninsured Motorists Property Damage (4,125,464).",
+    "evidence_hint": "Compare all values in the 'Latest Year Adjusted Annual Premium ($)' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Proposed %?",
+    "answer": "Uninsured Motorists (20.0%).",
+    "evidence_hint": "Compare all values in the 'Proposed %' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Proposed %?",
+    "answer": "Comprehensive (0.0%).",
+    "evidence_hint": "Compare all values in the 'Proposed %' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Change at Maximum %?",
+    "answer": "Uninsured Motorists (27.8%).",
+    "evidence_hint": "Compare all values in the 'Change at Maximum %' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Change at Maximum %?",
+    "answer": "Comprehensive (2.9%).",
+    "evidence_hint": "Compare all values in the 'Change at Maximum %' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverages have the most negative Change at Minimum %?",
+    "answer": "Property Damage and Comprehensive (both -14.2%).",
+    "evidence_hint": "Compare all values in the 'Change at Minimum %' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the least negative Change at Minimum %?",
+    "answer": "Rental Reimbursement (-1.5%).",
+    "evidence_hint": "Compare all values in the 'Change at Minimum %' column in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverages have the highest Latest Year Earned Exposures?",
+    "answer": "Bodily Injury and Property Damage (both 2,076,177).",
+    "evidence_hint": "Compare all values in the 'Latest Year Earned Exposures' column in table 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Latest Year Earned Exposures?",
+    "answer": "Uninsured Motorists Property Damage (381,290).",
+    "evidence_hint": "Compare all values in the 'Latest Year Earned Exposures' column in table 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Latest Year Projected Ultimate Loss & DCCE Ratio?",
+    "answer": "Uninsured Motorists (99.4%).",
+    "evidence_hint": "Compare all values in the 'Latest Year Projected Ultimate Loss & DCCE Ratio' column in table 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Latest Year Projected Ultimate Loss & DCCE Ratio?",
+    "answer": "Comprehensive (77.3%).",
+    "evidence_hint": "Compare all values in the 'Latest Year Projected Ultimate Loss & DCCE Ratio' column in table 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Proposed Average Earned Premium $ per Exposure?",
+    "answer": "Collision (498.49).",
+    "evidence_hint": "Compare all values in the 'Proposed' column under 'Average Earned Premium $ per Exposure' in table 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Proposed Average Earned Premium $ per Exposure?",
+    "answer": "Uninsured Motorists Property Damage (11.90).",
+    "evidence_hint": "Compare all values in the 'Proposed' column under 'Average Earned Premium $ per Exposure' in table 2."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Combined Maximum Permitted Earned Premium ($) and the Combined Minimum Permitted Earned Premium ($).",
+    "answer": "480,433,875.",
+    "evidence_hint": "2,279,369,465 - 1,798,935,590 = 480,433,875."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Combined Proposed Average Earned Premium $ per Exposure and the Combined Minimum Permitted Average Earned Premium $ per Exposure.",
+    "answer": "150.39.",
+    "evidence_hint": "1,016.86 - 866.47 = 150.39."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages have a Proposed % of exactly 10.0%?",
+    "answer": "Three (Uninsured Motorists Property Damage, Emergency Road Service, Rental Reimbursement).",
+    "evidence_hint": "Count the occurrences of '10.0%' in the 'Proposed %' column of table 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages have a Latest Year Projected Ultimate Loss & DCCE Ratio above 90.0%?",
+    "answer": "Five (Bodily Injury, Property Damage, Uninsured Motorists, Medical Payments, Uninsured Motorists Property Damage).",
+    "evidence_hint": "Count the ratios strictly greater than 90.0% in table 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages have a Latest Year Earned Exposures greater than 1,500,000?",
+    "answer": "Five (Bodily Injury, Property Damage, Uninsured Motorists, Collision, Comprehensive).",
+    "evidence_hint": "Count the values strictly greater than 1,500,000 in the 'Latest Year Earned Exposures' column of table 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Proposed % for Bodily Injury and Property Damage?",
+    "answer": "13.0%.",
+    "evidence_hint": "8.0% + 5.0% = 13.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Combined Latest Year Projected Ultimate Loss & DCCE Ratio higher or lower than 90.0%?",
+    "answer": "Lower (89.8%).",
+    "evidence_hint": "Compare 89.8% to 90.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a higher Latest Year Adjusted Annual Premium ($): Bodily Injury or Property Damage?",
+    "answer": "Property Damage (458,511,889 vs 429,733,962).",
+    "evidence_hint": "Compare the two values in table 1."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a higher Latest Year Projected Ultimate Loss & DCCE ($): Collision or Comprehensive?",
+    "answer": "Collision (607,973,081 vs 99,378,226).",
+    "evidence_hint": "Compare the two values in table 3."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top 3 coverages by Latest Year Adjusted Annual Premium ($) from highest to lowest.",
+    "answer": "Collision, Property Damage, Bodily Injury.",
+    "evidence_hint": "Sort the values in the 'Latest Year Adjusted Annual Premium ($)' column."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom 3 coverages by Latest Year Earned Exposures from lowest to highest.",
+    "answer": "Uninsured Motorists Property Damage, Medical Payments, Rental Reimbursement.",
+    "evidence_hint": "Sort the values in the 'Latest Year Earned Exposures' column ascending."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Combined Latest Year Adjusted Annual Premium ($) to the Combined Total Earned Exposures for Latest Year (rounded to two decimal places)?",
+    "answer": "951.22.",
+    "evidence_hint": "1,974,895,795 / 2,076,177 = 951.217... which matches the Combined Latest Year Adjusted Average Earned Premium $ per Exposure."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Combined Latest Year Earned Exposures match the Combined Total Earned Exposures for Latest Year stated above the second table?",
+    "answer": "Yes, both are 2,076,177.",
+    "evidence_hint": "Compare the text 'Combined Total Earned Exposures for Latest Year: 2,076,177' with the 'Combined' row in table 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the largest absolute difference between its Maximum and Minimum Permitted Earned Premium ($)?",
+    "answer": "Collision (134,481,081).",
+    "evidence_hint": "Calculate Max - Min for all rows in table 1. Collision: 809,840,601 - 675,359,520 = 134,481,081."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the smallest absolute difference between its Maximum and Minimum Permitted Earned Premium ($)?",
+    "answer": "Uninsured Motorists Property Damage (1,182,936).",
+    "evidence_hint": "Calculate Max - Min for all rows in table 1. UM PD: 4,771,229 - 3,588,293 = 1,182,936."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any coverages where the Proposed % is negative?",
+    "answer": "No, the lowest is 0.0%.",
+    "evidence_hint": "Check all values in the 'Proposed %' column."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any coverages where the Change at Minimum % is positive?",
+    "answer": "No, all are negative.",
+    "evidence_hint": "Check all values in the 'Change at Minimum %' column."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any coverages where the Change at Maximum % is negative?",
+    "answer": "No, all are positive.",
+    "evidence_hint": "Check all values in the 'Change at Maximum %' column."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Proposed Average Earned Premium $ per Exposure that is exactly the same as its Latest Year Adjusted Average Earned Premium $ per Exposure?",
+    "answer": "Comprehensive (76.83).",
+    "evidence_hint": "Compare 'Latest Year Adjusted' and 'Proposed' columns in table 2."
+  },
+  {
+    "level": "L3",
+    "question": "For Bodily Injury, is the Proposed Average Earned Premium $ per Exposure closer to the Minimum Permitted or Maximum Permitted Average Earned Premium $ per Exposure?",
+    "answer": "It is closer to the Maximum Permitted.",
+    "evidence_hint": "Proposed: 223.54. Min: 191.46. Max: 254.58. Difference from Max (31.04) is less than difference from Min (32.08)."
+  },
+  {
+    "level": "L3",
+    "question": "For Property Damage, is the Proposed Average Earned Premium $ per Exposure closer to the Minimum Permitted or Maximum Permitted Average Earned Premium $ per Exposure?",
+    "answer": "It is closer to the Maximum Permitted.",
+    "evidence_hint": "Proposed: 231.89. Min: 189.57. Max: 252.06. Difference from Max (20.17) is less than difference from Min (42.32)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Latest Year Earned Exposures for all Uninsured Motorists coverages (Uninsured Motorists + Uninsured Motorists Property Damage)?",
+    "answer": "2,336,734.",
+    "evidence_hint": "1,955,444 + 381,290 = 2,336,734."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Latest Year Adjusted Annual Premium ($) for Emergency Road Service and Rental Reimbursement?",
+    "answer": "78,786,620.",
+    "evidence_hint": "23,301,611 + 55,485,009 = 78,786,620."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the largest percentage point difference between Change at Maximum % and Change at Minimum %?",
+    "answer": "Uninsured Motorists (31.7 percentage points).",
+    "evidence_hint": "27.8% - (-3.9%) = 31.7 percentage points."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the smallest percentage point difference between Change at Maximum % and Change at Minimum %?",
+    "answer": "Comprehensive (17.1 percentage points).",
+    "evidence_hint": "2.9% - (-14.2%) = 17.1 percentage points."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Combined Latest Year Adjusted Annual Premium ($) and the Combined Latest Year Projected Ultimate Loss & DCCE ($).",
+    "answer": "200,961,906.",
+    "evidence_hint": "1,974,895,795 - 1,773,933,889 = 200,961,906."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Latest Year Projected Ultimate Loss & DCCE Ratio closest to 100%?",
+    "answer": "Uninsured Motorists (99.4%).",
+    "evidence_hint": "Compare all ratios in table 3 to 100%."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Latest Year Projected Ultimate Loss & DCCE Ratio closest to the Combined average of 89.8%?",
+    "answer": "Rental Reimbursement (88.7%).",
+    "evidence_hint": "Compare all ratios in table 3 to 89.8%."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages have a Proposed % strictly greater than the Combined Proposed % of 6.9%?",
+    "answer": "Six.",
+    "evidence_hint": "Bodily Injury (8.0%), Uninsured Motorists (20.0%), Medical Payments (9.0%), UM PD (10.0%), ERS (10.0%), Rental Reimbursement (10.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "How many coverages have a Proposed % strictly less than the Combined Proposed % of 6.9%?",
+    "answer": "Three.",
+    "evidence_hint": "Property Damage (5.0%), Collision (5.9%), Comprehensive (0.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Proposed % for the three coverages with exactly 10.0% Proposed %?",
+    "answer": "10.0%.",
+    "evidence_hint": "(10.0 + 10.0 + 10.0) / 3 = 10.0%."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Minimum Permitted Earned Premium ($)?",
+    "answer": "Collision (675,359,520).",
+    "evidence_hint": "Compare all values in the 'Minimum Permitted Earned Premium ($)' column."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Maximum Permitted Earned Premium ($)?",
+    "answer": "Uninsured Motorists Property Damage (4,771,229).",
+    "evidence_hint": "Compare all values in the 'Maximum Permitted Earned Premium ($)' column."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Latest Year Projected Ultimate Loss & DCCE ($) for Bodily Injury and Property Damage combined.",
+    "answer": "846,293,098.",
+    "evidence_hint": "425,236,906 + 421,056,192 = 846,293,098."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Latest Year Earned Exposures between Comprehensive and Collision?",
+    "answer": "131,341.",
+    "evidence_hint": "1,673,519 - 1,542,178 = 131,341."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has a Latest Year Adjusted Average Earned Premium $ per Exposure closest to 50.00?",
+    "answer": "Rental Reimbursement (50.80).",
+    "evidence_hint": "Compare all values in the 'Latest Year Adjusted' column of table 2 to 50.00."
+  }
+]

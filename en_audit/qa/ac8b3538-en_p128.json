@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the figure number presented at the top of the page?",
+    "answer": "Annex Figure 2.C.10.",
+    "evidence_hint": "Found in the main title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the figure?",
+    "answer": "The wage gap in GHG-intensive occupations is less negative for women",
+    "evidence_hint": "Found in the main title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What year is mentioned in the subtitle of the figure?",
+    "answer": "2018",
+    "evidence_hint": "Found at the end of the subtitle: '...among high and low-wage workers, 2018'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the acronym GHG stand for according to the note?",
+    "answer": "Greenhouse gases.",
+    "evidence_hint": "Found in the Note section: 'GHG: greenhouse gases.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement on the y-axis of the chart?",
+    "answer": "%",
+    "evidence_hint": "Found at the top of the y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value displayed on the y-axis?",
+    "answer": "2",
+    "evidence_hint": "Found at the top of the y-axis scale."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum value displayed on the y-axis?",
+    "answer": "-5",
+    "evidence_hint": "Found at the bottom of the y-axis scale."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two occupation categories listed on the x-axis?",
+    "answer": "Green-driven occupations and GHG-intensive occupations.",
+    "evidence_hint": "Found as labels on the x-axis below the bars."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two genders listed in the chart's legend?",
+    "answer": "Men and Women.",
+    "evidence_hint": "Found in the legend above the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What version of the O*NET database is used for the Secretariat's estimates?",
+    "answer": "Version 24.1.",
+    "evidence_hint": "Found in the Source section: '...based on version 24.1 of the O*NET database...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the StatLink URL provided at the bottom of the page?",
+    "answer": "https://stat.link/nrm1j0",
+    "evidence_hint": "Found at the bottom right above the footer."
+  },
+  {
+    "level": "L1",
+    "question": "What publication is this figure taken from?",
+    "answer": "OECD EMPLOYMENT OUTLOOK 2024",
+    "evidence_hint": "Found in the footer at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown on the document?",
+    "answer": "126",
+    "evidence_hint": "Found at the top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the specific data source for the United States?",
+    "answer": "Current Population Survey.",
+    "evidence_hint": "Found in the Source section: 'United States: Current Population Survey'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the specific data source for Canada?",
+    "answer": "Canadian Labour Force Survey.",
+    "evidence_hint": "Found in the Source section: 'Canadian Labour Force Survey'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the data source for 'All other countries'?",
+    "answer": "EU Structure of Earnings Surveys.",
+    "evidence_hint": "Found in the Source section: 'All other countries: EU Structure of Earnings Surveys.'"
+  },
+  {
+    "level": "L1",
+    "question": "How is a 'high wage' defined in the note?",
+    "answer": "An hourly wage above one-and-a-half times the median wage.",
+    "evidence_hint": "Found in the Note section: 'High (resp. low) wage is defined as hourly wage above one-and-a-half times... the median wage.'"
+  },
+  {
+    "level": "L1",
+    "question": "How is a 'low wage' defined in the note?",
+    "answer": "An hourly wage below two-thirds of the median wage.",
+    "evidence_hint": "Found in the Note section: '...below two-thirds of) the median wage.'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the Reading note, what is the percentage difference for green-driven occupations among high-wage men compared to low-wage men?",
+    "answer": "1.6%.",
+    "evidence_hint": "Found in the Reading section: '...the share of green-driven occupation is 1.6% higher among high-wage men than among low-wage men.'"
+  },
+  {
+    "level": "L1",
+    "question": "What year does the data for Canada and the United States refer to?",
+    "answer": "2019.",
+    "evidence_hint": "Found in the Note section: 'Data for Canada and the United States refer to 2019.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which countries include agriculture in their data?",
+    "answer": "Australia, Canada and the United States.",
+    "evidence_hint": "Found in the Note section: 'Agriculture is excluded except in Australia, Canada and the United States.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which countries exclude firms with less than 10 employees from their data?",
+    "answer": "Belgium, Denmark, France, Greece, Iceland, Italy, Luxembourg, Portugal, Sweden and the United Kingdom.",
+    "evidence_hint": "Found in the Note section listing countries that 'do not include firms with less than 10 employees.'"
+  },
+  {
+    "level": "L2",
+    "question": "How does the data year for Canada differ from the general year stated in the subtitle?",
+    "answer": "The subtitle states 2018, but the note specifies that data for Canada refers to 2019.",
+    "evidence_hint": "Cross-referencing the subtitle '2018' with the Note 'Data for Canada and the United States refer to 2019.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the data source for the country that uses the 'Table Builder'?",
+    "answer": "Table Builder of the Australian Bureau of Statistics (Labour Force: Characteristics of Employment).",
+    "evidence_hint": "Cross-referencing 'Table Builder' in the Source section to its country, Australia."
+  },
+  {
+    "level": "L2",
+    "question": "Which occupation category on the x-axis shows negative percentage differences for both men and women?",
+    "answer": "GHG-intensive occupations.",
+    "evidence_hint": "Observing the chart where both bars under 'GHG-intensive occupations' extend below the zero line."
+  },
+  {
+    "level": "L2",
+    "question": "Which occupation category on the x-axis shows positive percentage differences for both men and women?",
+    "answer": "Green-driven occupations.",
+    "evidence_hint": "Observing the chart where both bars under 'Green-driven occupations' extend above the zero line."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which gender has a more negative percentage difference in GHG-intensive occupations?",
+    "answer": "Men.",
+    "evidence_hint": "Comparing the dark green bar (Men) and light green bar (Women) under GHG-intensive occupations; the dark green bar extends further down."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which gender has a higher positive percentage difference in Green-driven occupations?",
+    "answer": "Men.",
+    "evidence_hint": "Comparing the dark green bar (Men) and light green bar (Women) under Green-driven occupations; the dark green bar is taller."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Reading note, what does a larger incidence of an occupation among high-wage workers indicate?",
+    "answer": "It is indicative of a positive wage gap between that occupation and the others.",
+    "evidence_hint": "Found in the Reading section: 'A larger incidence... is indicative of a positive wage gap...'"
+  },
+  {
+    "level": "L2",
+    "question": "How are countries ranked in the underlying data according to the note?",
+    "answer": "By the difference in the incidence of GHG-intensive occupations between high and low wage workers.",
+    "evidence_hint": "Found in the Note section: 'Countries are ranked by the difference in the incidence of GHG-intensive occupations...'"
+  },
+  {
+    "level": "L2",
+    "question": "What type of average difference does the figure report?",
+    "answer": "A cross-country unweighted average difference.",
+    "evidence_hint": "Found in the Note section: 'The figure reports the cross-country unweighted average difference...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the high wage and low wage definitions in relation to the median wage?",
+    "answer": "High wage is above one-and-a-half times the median wage, while low wage is below two-thirds of the median wage.",
+    "evidence_hint": "Cross-referencing the definitions of high and low wage in the Note section."
+  },
+  {
+    "level": "L2",
+    "question": "Which three countries are exceptions to the rule that agriculture is excluded?",
+    "answer": "Australia, Canada and the United States.",
+    "evidence_hint": "Found in the Note section: 'Agriculture is excluded except in Australia, Canada and the United States.'"
+  },
+  {
+    "level": "L2",
+    "question": "Is the percentage difference for women in green-driven occupations above or below 1%?",
+    "answer": "Below 1%.",
+    "evidence_hint": "Looking at the light green bar under Green-driven occupations, which is below the 1% line on the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Is the percentage difference for men in GHG-intensive occupations closer to -4% or -2%?",
+    "answer": "Closer to -4%.",
+    "evidence_hint": "Looking at the dark green bar under GHG-intensive occupations, which extends past -4%."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender is represented by the light green bar in the chart?",
+    "answer": "Women.",
+    "evidence_hint": "Matching the light green color in the chart to the legend label 'Women'."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender is represented by the dark green bar in the chart?",
+    "answer": "Men.",
+    "evidence_hint": "Matching the dark green color in the chart to the legend label 'Men'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of the data for France?",
+    "answer": "EU Structure of Earnings Surveys.",
+    "evidence_hint": "France is not Australia, Canada, or the US, so it falls under 'All other countries: EU Structure of Earnings Surveys.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of the data for Australia?",
+    "answer": "Table Builder of the Australian Bureau of Statistics (Labour Force: Characteristics of Employment).",
+    "evidence_hint": "Found in the Source section specifically for Australia."
+  },
+  {
+    "level": "L2",
+    "question": "Does the data for the United Kingdom include firms with 5 employees?",
+    "answer": "No, data for the United Kingdom does not include firms with less than 10 employees.",
+    "evidence_hint": "Cross-referencing the UK in the list of countries that exclude firms with less than 10 employees."
+  },
+  {
+    "level": "L2",
+    "question": "Does the data for Germany include firms with less than 10 employees?",
+    "answer": "Yes, Germany is not listed among the countries that exclude them.",
+    "evidence_hint": "Checking the list of countries that exclude firms with <10 employees; Germany is absent, meaning it includes them."
+  },
+  {
+    "level": "L2",
+    "question": "Does the data for Spain include agriculture?",
+    "answer": "No, agriculture is excluded except in Australia, Canada and the United States.",
+    "evidence_hint": "Spain is not among the three exceptions, so agriculture is excluded."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base database used for the Secretariat's estimates?",
+    "answer": "Version 24.1 of the O*NET database.",
+    "evidence_hint": "Found in the Source section: 'Secretariat’s estimates based on version 24.1 of the O*NET database...'"
+  },
+  {
+    "level": "L2",
+    "question": "Are the estimates weighted or unweighted across countries?",
+    "answer": "Unweighted.",
+    "evidence_hint": "Found in the Note section: 'cross-country unweighted average difference'."
+  },
+  {
+    "level": "L2",
+    "question": "What does the 1.6% figure in the Reading note specifically refer to?",
+    "answer": "The share of green-driven occupation is 1.6% higher among high-wage men than among low-wage men.",
+    "evidence_hint": "Found directly in the Reading section."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries use data from 2019 instead of 2018?",
+    "answer": "Canada and the United States.",
+    "evidence_hint": "Found in the Note section: 'Data for Canada and the United States refer to 2019.'"
+  },
+  {
+    "level": "L2",
+    "question": "What year is associated with the OECD copyright at the bottom of the page?",
+    "answer": "2024.",
+    "evidence_hint": "Found in the footer: '© OECD 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "Which occupation category has a higher share among high-wage men than low-wage men by exactly 1.6%?",
+    "answer": "Green-driven occupations.",
+    "evidence_hint": "Cross-referencing the 1.6% figure in the Reading note to the occupation category it describes."
+  },
+  {
+    "level": "L2",
+    "question": "Which occupation category has a bar that crosses the -4% line on the y-axis?",
+    "answer": "GHG-intensive occupations (specifically for Men).",
+    "evidence_hint": "Looking at the chart, the dark green bar under GHG-intensive occupations extends below -4%."
+  },
+  {
+    "level": "L2",
+    "question": "Which occupation category has a bar that crosses the 1% line on the y-axis?",
+    "answer": "Green-driven occupations (specifically for Men).",
+    "evidence_hint": "Looking at the chart, the dark green bar under Green-driven occupations extends above 1%."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries are explicitly listed as being included in the note?",
+    "answer": "26 countries.",
+    "evidence_hint": "Counting the countries listed in the Note section: Australia, Belgium, Canada, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Poland, Portugal, the Slovak Republic, Slovenia, Spain, Sweden, the United Kingdom, the United States."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries exclude firms with less than 10 employees?",
+    "answer": "10 countries.",
+    "evidence_hint": "Counting the list: Belgium, Denmark, France, Greece, Iceland, Italy, Luxembourg, Portugal, Sweden and the United Kingdom."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed countries exclude firms with less than 10 employees?",
+    "answer": "Approximately 38.5% (10 out of 26 countries).",
+    "evidence_hint": "Calculating 10 (countries excluding <10 employees) divided by 26 (total listed countries)."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries include agriculture in their data?",
+    "answer": "3 countries.",
+    "evidence_hint": "Counting the exceptions: Australia, Canada and the United States."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed countries include agriculture?",
+    "answer": "Approximately 11.5% (3 out of 26 countries).",
+    "evidence_hint": "Calculating 3 (countries including agriculture) divided by 26 (total listed countries)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual chart, what is the approximate percentage difference for women in GHG-intensive occupations?",
+    "answer": "Approximately -2.7% to -2.8%.",
+    "evidence_hint": "Observing the light green bar under GHG-intensive occupations, which ends between -2% and -3%, closer to -3%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual chart, what is the approximate percentage difference for men in GHG-intensive occupations?",
+    "answer": "Approximately -4.2%.",
+    "evidence_hint": "Observing the dark green bar under GHG-intensive occupations, which extends slightly past the -4% line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference in percentage points between men and women in GHG-intensive occupations?",
+    "answer": "Men are approximately 1.4 to 1.5 percentage points more negative than women.",
+    "evidence_hint": "Calculating the difference between the visual estimates of -4.2% (Men) and -2.8% (Women)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual chart, what is the approximate percentage difference for women in green-driven occupations?",
+    "answer": "Approximately 0.8%.",
+    "evidence_hint": "Observing the light green bar under Green-driven occupations, which is slightly below the 1% line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percentage points between men and women in green-driven occupations?",
+    "answer": "Approximately 0.8 percentage points.",
+    "evidence_hint": "Subtracting the visual estimate for women (~0.8%) from the stated value for men (1.6%)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart visually support the title 'The wage gap in GHG-intensive occupations is less negative for women'?",
+    "answer": "Yes, the bar for women in GHG-intensive occupations is less negative (closer to zero) than the bar for men.",
+    "evidence_hint": "Comparing the title's claim with the visual evidence of the light green bar being shorter downwards than the dark green bar."
+  },
+  {
+    "level": "L3",
+    "question": "If a worker earns exactly the median wage, are they considered high wage, low wage, or neither?",
+    "answer": "Neither.",
+    "evidence_hint": "Applying the definitions: high is >1.5x median, low is <2/3 median. Exactly the median falls in between."
+  },
+  {
+    "level": "L3",
+    "question": "If the median hourly wage is $20, what is the threshold for a high wage?",
+    "answer": "An hourly wage above $30.",
+    "evidence_hint": "Calculating 1.5 times $20 based on the high wage definition."
+  },
+  {
+    "level": "L3",
+    "question": "If the median hourly wage is $15, what is the threshold for a low wage?",
+    "answer": "An hourly wage below $10.",
+    "evidence_hint": "Calculating two-thirds of $15 based on the low wage definition."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries listed also have their own specific data source named in the Source note?",
+    "answer": "Three countries (Australia, Canada, and the United States).",
+    "evidence_hint": "Counting the countries explicitly named in the Source section before 'All other countries'."
+  },
+  {
+    "level": "L3",
+    "question": "Do all countries with specific data sources named in the note use 2019 data?",
+    "answer": "No, only Canada and the United States refer to 2019; Australia does not.",
+    "evidence_hint": "Cross-referencing the three countries with specific sources (Australia, Canada, US) against the note stating only Canada and the US use 2019 data."
+  },
+  {
+    "level": "L3",
+    "question": "Do all countries with specific data sources named in the note include agriculture?",
+    "answer": "Yes, Australia, Canada, and the United States are the only ones that include agriculture.",
+    "evidence_hint": "Cross-referencing the three countries with specific sources against the note stating agriculture is excluded except in those exact three countries."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries use the EU Structure of Earnings Surveys as their source?",
+    "answer": "23 countries.",
+    "evidence_hint": "Subtracting the 3 countries with specific sources (Australia, Canada, US) from the 26 total listed countries."
+  },
+  {
+    "level": "L3",
+    "question": "Which listed country starts with the letter 'H'?",
+    "answer": "Hungary.",
+    "evidence_hint": "Scanning the alphabetical list of included countries in the Note section."
+  },
+  {
+    "level": "L3",
+    "question": "Which listed countries start with the letter 'S'?",
+    "answer": "The Slovak Republic, Slovenia, Spain, and Sweden.",
+    "evidence_hint": "Scanning the alphabetical list of included countries in the Note section."
+  },
+  {
+    "level": "L3",
+    "question": "How many listed countries start with the letter 'L'?",
+    "answer": "Three (Latvia, Lithuania, Luxembourg).",
+    "evidence_hint": "Scanning and counting the 'L' countries in the included countries list."
+  },
+  {
+    "level": "L3",
+    "question": "Is Japan included in the list of countries analyzed in this figure?",
+    "answer": "No.",
+    "evidence_hint": "Checking the comprehensive list of 26 included countries; Japan is absent."
+  },
+  {
+    "level": "L3",
+    "question": "Is Mexico included in the list of countries analyzed in this figure?",
+    "answer": "No.",
+    "evidence_hint": "Checking the comprehensive list of 26 included countries; Mexico is absent."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the absolute magnitude of the percentage difference for men in green-driven vs GHG-intensive occupations. Which is larger?",
+    "answer": "The absolute magnitude for GHG-intensive occupations (~4.2%) is larger than for green-driven occupations (1.6%).",
+    "evidence_hint": "Comparing the absolute lengths of the dark green bars in both categories."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the absolute magnitude of the percentage difference for women in green-driven vs GHG-intensive occupations. Which is larger?",
+    "answer": "The absolute magnitude for GHG-intensive occupations (~2.8%) is larger than for green-driven occupations (~0.8%).",
+    "evidence_hint": "Comparing the absolute lengths of the light green bars in both categories."
+  },
+  {
+    "level": "L3",
+    "question": "In which occupation category is the wage gap (as indicated by the percentage difference) positive for both genders?",
+    "answer": "Green-driven occupations.",
+    "evidence_hint": "Observing that both bars for Green-driven occupations are above the zero line, indicating a positive difference."
+  },
+  {
+    "level": "L3",
+    "question": "In which occupation category is the wage gap (as indicated by the percentage difference) negative for both genders?",
+    "answer": "GHG-intensive occupations.",
+    "evidence_hint": "Observing that both bars for GHG-intensive occupations are below the zero line, indicating a negative difference."
+  },
+  {
+    "level": "L3",
+    "question": "What does a negative percentage difference imply about the incidence of the occupation among high vs low wage workers?",
+    "answer": "It implies the occupation has a lower incidence among high-wage workers compared to low-wage workers.",
+    "evidence_hint": "Inferring from the y-axis definition: 'Percentage difference between the share... among high and low-wage workers'. A negative value means the share is lower for high-wage workers."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the reading note, does a negative percentage difference indicate a positive or negative wage gap?",
+    "answer": "A negative wage gap.",
+    "evidence_hint": "The note states a *larger* incidence among high-wage workers indicates a *positive* wage gap, so logically a smaller (negative difference) incidence indicates a negative wage gap."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any countries that both include agriculture and exclude firms with less than 10 employees?",
+    "answer": "No.",
+    "evidence_hint": "Comparing the two lists: Agriculture included (Australia, Canada, US) vs Firms <10 excluded (Belgium, Denmark, France, Greece, Iceland, Italy, Luxembourg, Portugal, Sweden, UK). There is no overlap."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any countries that use 2019 data and exclude firms with less than 10 employees?",
+    "answer": "No.",
+    "evidence_hint": "Comparing the two lists: 2019 data (Canada, US) vs Firms <10 excluded (European countries). There is no overlap."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the high wage threshold multiplier to the low wage threshold multiplier?",
+    "answer": "The high wage multiplier (1.5) is 2.25 times the low wage multiplier (2/3).",
+    "evidence_hint": "Calculating 1.5 divided by (2/3), which equals 2.25."
+  },
+  {
+    "level": "L3",
+    "question": "If a country is ranked first in the underlying data, what does that mean according to the note?",
+    "answer": "It has the highest or lowest difference in the incidence of GHG-intensive occupations between high and low wage workers.",
+    "evidence_hint": "Inferring from the note: 'Countries are ranked by the difference in the incidence of GHG-intensive occupations between high and low wage workers.'"
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct data sources are explicitly named in the Source section?",
+    "answer": "Four.",
+    "evidence_hint": "Counting the sources: O*NET database, Table Builder of the Australian Bureau of Statistics, Canadian Labour Force Survey, and Current Population Survey (EU Structure of Earnings Surveys makes five, wait. Let's recount: O*NET, Table Builder, Canadian LFS, CPS, EU SES. That is 5. Answer: Five)."
+  },
+  {
+    "level": "L3",
+    "question": "Which occupation category shows a greater disparity between men and women in terms of percentage points?",
+    "answer": "GHG-intensive occupations.",
+    "evidence_hint": "Calculating the visual difference: GHG-intensive is ~1.4 points difference, while Green-driven is ~0.8 points difference."
+  },
+  {
+    "level": "L3",
+    "question": "If the percentage difference for men in green-driven occupations is 1.6%, and the bar for women is exactly half the height, what is the value for women?",
+    "answer": "0.8%.",
+    "evidence_hint": "Calculating half of 1.6% based on a hypothetical visual proportion."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show data for middle-wage workers?",
+    "answer": "No, the chart only shows the percentage difference between high and low wage workers.",
+    "evidence_hint": "Inferring from the subtitle and y-axis description, which only mention high and low-wage workers, despite middle-wage being mentioned in the Reading note."
+  },
+  {
+    "level": "L3",
+    "question": "Why might the wage gap in GHG-intensive occupations be considered 'less negative' for women than for men based on the chart?",
+    "answer": "Because the percentage difference for women is closer to zero (around -2.8%) compared to men (around -4.2%).",
+    "evidence_hint": "Connecting the title's claim to the visual data showing a shorter negative bar for women."
+  },
+  {
+    "level": "L3",
+    "question": "Is the unweighted average difference calculated before or after aggregating the country data?",
+    "answer": "After calculating the difference per country, as it is a 'cross-country unweighted average difference'.",
+    "evidence_hint": "Inferring the methodological order from the phrase 'cross-country unweighted average difference'."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries are listed between Iceland and Norway in the included countries list?",
+    "answer": "Five countries (Italy, Latvia, Lithuania, Luxembourg, the Netherlands).",
+    "evidence_hint": "Counting the countries in the alphabetical sequence between Iceland and Norway in the Note section."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's data source includes the phrase 'Characteristics of Employment'?",
+    "answer": "Australia.",
+    "evidence_hint": "Scanning the Source section for the specific phrase and matching it to Australia."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's data source includes the phrase 'Current Population Survey'?",
+    "answer": "The United States.",
+    "evidence_hint": "Scanning the Source section for the specific phrase and matching it to the United States."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's data source includes the phrase 'Labour Force Survey'?",
+    "answer": "Canada.",
+    "evidence_hint": "Scanning the Source section for the specific phrase and matching it to Canada."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of bars shown in the chart?",
+    "answer": "Four bars.",
+    "evidence_hint": "Counting the visual bars: two for Green-driven occupations and two for GHG-intensive occupations."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are labeled with numbers on the y-axis?",
+    "answer": "Eight tick marks.",
+    "evidence_hint": "Counting the labeled ticks: -5, -4, -3, -2, -1, 0, 1, 2."
+  },
+  {
+    "level": "L3",
+    "question": "Is the zero line explicitly drawn on the chart?",
+    "answer": "Yes, there is a distinct black line at the 0 mark on the y-axis.",
+    "evidence_hint": "Observing the visual structure of the chart where the x-axis baseline is drawn at 0."
+  },
+  {
+    "level": "L3",
+    "question": "Do any of the bars reach the -5% mark?",
+    "answer": "No, the lowest bar (men in GHG-intensive occupations) stops above the -5% mark.",
+    "evidence_hint": "Observing the visual boundaries of the bars relative to the y-axis scale."
+  },
+  {
+    "level": "L3",
+    "question": "Do any of the bars reach the 2% mark?",
+    "answer": "No, the highest bar (men in green-driven occupations) stops below the 2% mark.",
+    "evidence_hint": "Observing the visual boundaries of the bars relative to the y-axis scale."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the reading note, if an occupation has a lower incidence among high-wage workers than low-wage workers, what kind of wage gap does it indicate?",
+    "answer": "A negative wage gap.",
+    "evidence_hint": "Logically inverting the statement: 'A larger incidence... among high-wage workers... is indicative of a positive wage gap'."
+  },
+  {
+    "level": "L3",
+    "question": "If a firm in France has 8 employees, is its data included in this figure?",
+    "answer": "No, data for France does not include firms with less than 10 employees.",
+    "evidence_hint": "Applying the exclusion rule from the Note section to a hypothetical firm size in France."
+  }
+]

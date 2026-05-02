@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 3.13?",
+    "answer": "Peripheral Control Status",
+    "evidence_hint": "Caption at the bottom of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What does P1MD stand for?",
+    "answer": "Port 1 Mode",
+    "evidence_hint": "Definition list below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What does P2MD stand for?",
+    "answer": "Port 2 Mode",
+    "evidence_hint": "Definition list below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What does RESB stand for?",
+    "answer": "Reset Button Status Bit",
+    "evidence_hint": "Definition list below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What does NPE stand for?",
+    "answer": "Remaining Peripheral Existence Bit",
+    "evidence_hint": "Definition list below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What does PDL stand for?",
+    "answer": "Peripheral Data Location Bit",
+    "evidence_hint": "Definition list below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of bit7?",
+    "answer": "Always 1",
+    "evidence_hint": "Definition list below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What register does the SMPC output the peripheral control status to?",
+    "answer": "status register (SR)",
+    "evidence_hint": "First sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What happens to all bits except RESB if the register is read when the INTBACK command is not in use?",
+    "answer": "all bits except the RESB bit will be undefined.",
+    "evidence_hint": "Last sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What does a value of '0' mean for the NPE bit?",
+    "answer": "No remaining data",
+    "evidence_hint": "NPE definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What does a value of '1' mean for the NPE bit?",
+    "answer": "Remaining data",
+    "evidence_hint": "NPE definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What does a value of '0' mean for the RESB bit?",
+    "answer": "Reset Button OFF",
+    "evidence_hint": "RESB definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What does a value of '1' mean for the RESB bit?",
+    "answer": "Reset Button ON",
+    "evidence_hint": "RESB definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What does a value of '0' mean for the PDL bit?",
+    "answer": "2nd or above peripheral data",
+    "evidence_hint": "PDL definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What does a value of '1' mean for the PDL bit?",
+    "answer": "1st peripheral data",
+    "evidence_hint": "PDL definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "66",
+    "evidence_hint": "Bottom left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the watermark text visible on the page?",
+    "answer": "SEGA Confidential",
+    "evidence_hint": "Diagonal watermark across the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does the value '10' indicate for P1MD?",
+    "answer": "Unused",
+    "evidence_hint": "P1MD definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What does the value '11' indicate for P2MD?",
+    "answer": "0-byte mode (Port is not accessed.)",
+    "evidence_hint": "P2MD definition list."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum number of bytes returned in 255-byte mode?",
+    "answer": "255 bytes",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit is located immediately to the left of NPE in the SR register?",
+    "answer": "PDL",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit is located immediately to the right of RESB in the SR register?",
+    "answer": "P2MD1",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two bits that make up the Port 1 Mode?",
+    "answer": "P1MD1 and P1MD0",
+    "evidence_hint": "SR register table layout combined with P1MD definition."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two bits that make up the Port 2 Mode?",
+    "answer": "P2MD1 and P2MD0",
+    "evidence_hint": "SR register table layout combined with P2MD definition."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit is the only one that is NOT undefined when the register is read without the INTBACK command in use?",
+    "answer": "RESB bit",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "If P1MD is set to 00, what is the maximum number of bytes returned?",
+    "answer": "15 bytes",
+    "evidence_hint": "P1MD definition list."
+  },
+  {
+    "level": "L2",
+    "question": "If P2MD is set to 01, what mode is active?",
+    "answer": "255-byte mode",
+    "evidence_hint": "P2MD definition list."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit shows status for each V-BLANK-IN?",
+    "answer": "RESB",
+    "evidence_hint": "RESB definition list note."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the bit that can be read without regard for the INTBACK command?",
+    "answer": "Reset Button Status Bit",
+    "evidence_hint": "Introductory paragraph combined with RESB definition."
+  },
+  {
+    "level": "L2",
+    "question": "In the SR register layout, which bit occupies the bit0 position?",
+    "answer": "P1MD0",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "In the SR register layout, which bit occupies the bit7 position?",
+    "answer": "1",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "How many bits are dedicated to the Port 1 Mode in the SR register?",
+    "answer": "Two bits (P1MD1 and P1MD0)",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "How many bits are dedicated to the Port 2 Mode in the SR register?",
+    "answer": "Two bits (P2MD1 and P2MD0)",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit indicates whether it is the 1st peripheral data or the 2nd or above?",
+    "answer": "PDL (Peripheral Data Location Bit)",
+    "evidence_hint": "PDL definition list."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit indicates if there is remaining data?",
+    "answer": "NPE (Remaining Peripheral Existence Bit)",
+    "evidence_hint": "NPE definition list."
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of the Reset Button if RESB is 1?",
+    "answer": "Reset Button ON",
+    "evidence_hint": "RESB definition list."
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of the Reset Button if RESB is 0?",
+    "answer": "Reset Button OFF",
+    "evidence_hint": "RESB definition list."
+  },
+  {
+    "level": "L2",
+    "question": "If the port is not accessed, what is the binary value of P1MD?",
+    "answer": "11",
+    "evidence_hint": "P1MD definition list."
+  },
+  {
+    "level": "L2",
+    "question": "If the port is not accessed, what is the binary value of P2MD?",
+    "answer": "11",
+    "evidence_hint": "P2MD definition list."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in maximum bytes returned between mode 00 and mode 01 for P1MD?",
+    "answer": "Mode 00 returns up to 15 bytes, while mode 01 returns up to 255 bytes.",
+    "evidence_hint": "P1MD definition list."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit is positioned between PDL and RESB in the SR register?",
+    "answer": "NPE",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "Which bits are positioned between RESB and P1MD1 in the SR register?",
+    "answer": "P2MD1 and P2MD0",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the register that can be read without regard for the INTBACK command?",
+    "answer": "status register (SR)",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Under what condition does the SMPC output the peripheral control status to the SR?",
+    "answer": "when the SMPC control mode is used.",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What does the value '10' mean for both P1MD and P2MD?",
+    "answer": "Unused",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit is always set to 1 in the SR register?",
+    "answer": "bit7",
+    "evidence_hint": "SR register table layout and bit7 definition."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the 0-byte mode?",
+    "answer": "(Port is not accessed.)",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the 15-byte mode?",
+    "answer": "(Returns peripheral data up to a maximum of 15 bytes.)",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the 255-byte mode?",
+    "answer": "(Returns peripheral data up to a maximum of 255 bytes.)",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L2",
+    "question": "Which bit's reading is possible without regard for the INTBACK command?",
+    "answer": "RESB",
+    "evidence_hint": "RESB definition list note."
+  },
+  {
+    "level": "L3",
+    "question": "How many total bits are shown in the SR register diagram?",
+    "answer": "8 bits (from bit7 to bit0)",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "List the bits of the SR register from bit7 down to bit0 in order.",
+    "answer": "1, PDL, NPE, RESB, P2MD1, P2MD0, P1MD1, P1MD0",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register contains the binary value 11010011, what is the state of the Reset Button?",
+    "answer": "Reset Button ON (RESB is the 4th bit from the left, which is 1).",
+    "evidence_hint": "SR register table layout and RESB definition."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register contains the binary value 10101100, what mode is Port 1 in?",
+    "answer": "15-byte mode (P1MD is 00).",
+    "evidence_hint": "SR register table layout and P1MD definition."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register contains the binary value 10000111, what mode is Port 2 in?",
+    "answer": "255-byte mode (P2MD is 01).",
+    "evidence_hint": "SR register table layout and P2MD definition."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register contains the binary value 11101010, what is the state of the NPE bit?",
+    "answer": "Remaining data (NPE is 1).",
+    "evidence_hint": "SR register table layout and NPE definition."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register contains the binary value 10000000, what is the state of the PDL bit?",
+    "answer": "2nd or above peripheral data (PDL is 0).",
+    "evidence_hint": "SR register table layout and PDL definition."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum number of bits required to represent the Port 1 Mode?",
+    "answer": "2 bits",
+    "evidence_hint": "SR register table layout (P1MD1 and P1MD0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum number of bits required to represent the Port 2 Mode?",
+    "answer": "2 bits",
+    "evidence_hint": "SR register table layout (P2MD1 and P2MD0)."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct modes are defined for P1MD, excluding the 'Unused' state?",
+    "answer": "3 modes (15-byte, 255-byte, and 0-byte).",
+    "evidence_hint": "P1MD definition list."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct modes are defined for P2MD, excluding the 'Unused' state?",
+    "answer": "3 modes (15-byte, 255-byte, and 0-byte).",
+    "evidence_hint": "P2MD definition list."
+  },
+  {
+    "level": "L3",
+    "question": "Are the mode definitions for P1MD and P2MD identical?",
+    "answer": "Yes, both have the exact same binary values and descriptions for their modes.",
+    "evidence_hint": "Comparison of P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If a programmer wants to set Port 1 to return up to 255 bytes and Port 2 to not be accessed, what should P1MD and P2MD be set to?",
+    "answer": "P1MD should be 01 and P2MD should be 11.",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If a programmer wants to set both ports to 15-byte mode, what are the values of P2MD1, P2MD0, P1MD1, and P1MD0?",
+    "answer": "All four bits should be 0.",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the binary value of the lower nibble (bits 3 to 0) if both ports are in 0-byte mode?",
+    "answer": "1111",
+    "evidence_hint": "SR register table layout and P1MD/P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the binary value of the lower nibble (bits 3 to 0) if Port 2 is in 15-byte mode and Port 1 is in 255-byte mode?",
+    "answer": "0001",
+    "evidence_hint": "SR register table layout and P1MD/P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If the INTBACK command is not in use, which bit's value can still be reliably read?",
+    "answer": "RESB (Reset Button Status Bit)",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If the INTBACK command is not in use, can the PDL bit be reliably read?",
+    "answer": "No, it will be undefined.",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If the INTBACK command is not in use, can the NPE bit be reliably read?",
+    "answer": "No, it will be undefined.",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If the INTBACK command is not in use, can the P1MD bits be reliably read?",
+    "answer": "No, they will be undefined.",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "If the INTBACK command is not in use, can the P2MD bits be reliably read?",
+    "answer": "No, they will be undefined.",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit acts as a flag for the existence of remaining peripheral data?",
+    "answer": "NPE",
+    "evidence_hint": "NPE definition list."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit acts as a flag for the location of the peripheral data?",
+    "answer": "PDL",
+    "evidence_hint": "PDL definition list."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit acts as a flag for the reset button status?",
+    "answer": "RESB",
+    "evidence_hint": "RESB definition list."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of bytes that can be returned if both ports are in 255-byte mode?",
+    "answer": "510 bytes (255 + 255)",
+    "evidence_hint": "Calculation based on P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of bytes that can be returned if both ports are in 15-byte mode?",
+    "answer": "30 bytes (15 + 15)",
+    "evidence_hint": "Calculation based on P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of bytes that can be returned if Port 1 is in 255-byte mode and Port 2 is in 15-byte mode?",
+    "answer": "270 bytes (255 + 15)",
+    "evidence_hint": "Calculation based on P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of bytes that can be returned if Port 1 is in 0-byte mode and Port 2 is in 255-byte mode?",
+    "answer": "255 bytes (0 + 255)",
+    "evidence_hint": "Calculation based on P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register reads 11111111, what is the status of the Reset Button and the modes of both ports?",
+    "answer": "Reset Button ON, and both ports are in 0-byte mode (not accessed).",
+    "evidence_hint": "SR register table layout and definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register reads 10000000, what is the status of the Reset Button and the modes of both ports?",
+    "answer": "Reset Button OFF, and both ports are in 15-byte mode.",
+    "evidence_hint": "SR register table layout and definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to P2MD1?",
+    "answer": "bit3",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to P2MD0?",
+    "answer": "bit2",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to P1MD1?",
+    "answer": "bit1",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to P1MD0?",
+    "answer": "bit0",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to RESB?",
+    "answer": "bit4",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to NPE?",
+    "answer": "bit5",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to PDL?",
+    "answer": "bit6",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Which bit position corresponds to the constant 1?",
+    "answer": "bit7",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "If a read operation returns undefined values for bits 0-3 and 5-7, what command is likely not in use?",
+    "answer": "INTBACK command",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the SMPC control mode and the status register (SR)?",
+    "answer": "The SMPC outputs the peripheral control status to the SR when the SMPC control mode is used.",
+    "evidence_hint": "Introductory paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the document indicate that a port is not accessed?",
+    "answer": "By setting the port mode (P1MD or P2MD) to 11 (0-byte mode).",
+    "evidence_hint": "P1MD and P2MD definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "How does the document indicate that data is the 1st peripheral data?",
+    "answer": "By setting the PDL bit to 1.",
+    "evidence_hint": "PDL definition list."
+  },
+  {
+    "level": "L3",
+    "question": "How does the document indicate that data is the 2nd or above peripheral data?",
+    "answer": "By setting the PDL bit to 0.",
+    "evidence_hint": "PDL definition list."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only bit in the SR register that has a fixed, constant value?",
+    "answer": "bit7 (Always 1)",
+    "evidence_hint": "SR register table layout and bit7 definition."
+  },
+  {
+    "level": "L3",
+    "question": "Which two bits are used to determine if there is remaining data and its location?",
+    "answer": "NPE and PDL",
+    "evidence_hint": "NPE and PDL definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register is 11001001, what is the status of NPE and PDL?",
+    "answer": "PDL is 1 (1st peripheral data) and NPE is 0 (No remaining data).",
+    "evidence_hint": "SR register table layout and definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "If the SR register is 10110110, what is the status of NPE and PDL?",
+    "answer": "PDL is 0 (2nd or above peripheral data) and NPE is 1 (Remaining data).",
+    "evidence_hint": "SR register table layout and definition lists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest bit index shown in the SR register diagram?",
+    "answer": "bit7",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest bit index shown in the SR register diagram?",
+    "answer": "bit0",
+    "evidence_hint": "SR register table layout."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the document, is it possible to read the status register without the INTBACK command?",
+    "answer": "Yes, it is a register that can be read without regard for the INTBACK command, though most bits will be undefined.",
+    "evidence_hint": "Introductory paragraph."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 2?",
+    "answer": "The training matrix.",
+    "evidence_hint": "Caption below the main table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "Codification of the raw material family set",
+    "evidence_hint": "Caption above Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What journal is this article published in?",
+    "answer": "Expert Systems with Applications",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "2941",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What year was this article published?",
+    "answer": "2009",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who are the authors of this paper?",
+    "answer": "O. López-Ortega, I. Villar-Medina",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first column under the 'INPUTS' section in Fig. 2?",
+    "answer": "RAW MATERIAL FAMILY",
+    "evidence_hint": "First column header in Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the only column under the 'OUTPUT' section in Fig. 2?",
+    "answer": "MACHINE",
+    "evidence_hint": "Last column header in Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "Within what closed interval do FANNs handle values?",
+    "answer": "[0, 1]",
+    "evidence_hint": "Text in the left column: 'FANNs only handle values within the closed interval [0, 1].'"
+  },
+  {
+    "level": "L1",
+    "question": "How many processing units are in the input layer for the raw material family?",
+    "answer": "Six processing units.",
+    "evidence_hint": "Text in the left column: 'the FANN has six processing units in the input layer'."
+  },
+  {
+    "level": "L1",
+    "question": "What class performs the codification-decodification?",
+    "answer": "The encoder class.",
+    "evidence_hint": "Text in the left column: 'This codification–decodification is done by the encoder class'."
+  },
+  {
+    "level": "L1",
+    "question": "What agent is the encoder class attached to?",
+    "answer": "The machine agent.",
+    "evidence_hint": "Text in the left column: 'attached to the machine agent'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input stream for 'Paper' in Table 1?",
+    "answer": "0 0 0 0 0 1",
+    "evidence_hint": "First row of data in Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input stream for 'Other' in Table 1?",
+    "answer": "1 0 0 0 0 0",
+    "evidence_hint": "Last row of data in Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input stream for 'Fabric' in Table 1?",
+    "answer": "0 0 0 0 1 0",
+    "evidence_hint": "Second row of data in Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input stream for 'Kimdura' in Table 1?",
+    "answer": "0 0 0 1 0 0",
+    "evidence_hint": "Third row of data in Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input stream for 'Cardboard' in Table 1?",
+    "answer": "0 0 1 0 0 0",
+    "evidence_hint": "Fourth row of data in Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the input stream for 'BOPP' in Table 1?",
+    "answer": "0 1 0 0 0 0",
+    "evidence_hint": "Fifth row of data in Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "How many processing units are in the input layer of the FANN for this case?",
+    "answer": "25 processing units.",
+    "evidence_hint": "Text in the right column: 'For this case, 25 processing units in the input'."
+  },
+  {
+    "level": "L1",
+    "question": "Which tables show the resultant codification according to the text?",
+    "answer": "Tables 2–6",
+    "evidence_hint": "Text in the right column: 'Tables 2–6 show the resultant codification.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the MACHINE output for the first row of FABRIC?",
+    "answer": "830",
+    "evidence_hint": "First row of Fig. 2 under MACHINE column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the FINISHING TYPE for the first row of OTHER?",
+    "answer": "N.E.",
+    "evidence_hint": "Second to last row of Fig. 2 under FINISHING TYPE column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the RES (DPI) for the first row of PAPER?",
+    "answer": "280",
+    "evidence_hint": "First PAPER row in Fig. 2 under RES (DPI) column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TOOLS for the first row of BOPP?",
+    "answer": "1",
+    "evidence_hint": "First BOPP row in Fig. 2 under NUMBER OF TOOLS column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TINTS for the first row of KIMDURA?",
+    "answer": "0",
+    "evidence_hint": "First KIMDURA row in Fig. 2 under NUMBER OF TINTS column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the MACHINE output for the last row of CARDBOARD?",
+    "answer": "NILPETER",
+    "evidence_hint": "Last CARDBOARD row in Fig. 2 under MACHINE column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the FINISHING TYPE for the last row of FABRIC?",
+    "answer": "N.E.",
+    "evidence_hint": "Last FABRIC row in Fig. 2 under FINISHING TYPE column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the RES (DPI) for the last row of PAPER?",
+    "answer": "800",
+    "evidence_hint": "Last PAPER row in Fig. 2 under RES (DPI) column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TOOLS for the last row of BOPP?",
+    "answer": "2",
+    "evidence_hint": "Last BOPP row in Fig. 2 under NUMBER OF TOOLS column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TINTS for the last row of KIMDURA?",
+    "answer": "6",
+    "evidence_hint": "Last KIMDURA row in Fig. 2 under NUMBER OF TINTS column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the MACHINE output when RAW MATERIAL FAMILY is OTHER and NUMBER OF TINTS is 4?",
+    "answer": "NILPETER",
+    "evidence_hint": "Last row of Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the FINISHING TYPE when RAW MATERIAL FAMILY is PAPER, RES (DPI) is 600, and NUMBER OF TOOLS is 1?",
+    "answer": "SULFATED",
+    "evidence_hint": "PAPER row with 600 DPI and 1 tool in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the RES (DPI) when RAW MATERIAL FAMILY is BOPP and NUMBER OF TINTS is 1?",
+    "answer": "360",
+    "evidence_hint": "BOPP row with 1 tint in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TOOLS when RAW MATERIAL FAMILY is KIMDURA and NUMBER OF TINTS is 5?",
+    "answer": "1",
+    "evidence_hint": "KIMDURA row with 5 tints in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TINTS when RAW MATERIAL FAMILY is CARDBOARD and RES (DPI) is 500?",
+    "answer": "4",
+    "evidence_hint": "CARDBOARD row with 500 DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the MACHINE output when RAW MATERIAL FAMILY is FABRIC and NUMBER OF TINTS is 2?",
+    "answer": "830",
+    "evidence_hint": "FABRIC row with 2 tints in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the FINISHING TYPE when RAW MATERIAL FAMILY is CARDBOARD and RES (DPI) is 600?",
+    "answer": "LAMINATED",
+    "evidence_hint": "CARDBOARD row with 600 DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the RES (DPI) when RAW MATERIAL FAMILY is KIMDURA and NUMBER OF TINTS is 6?",
+    "answer": "360",
+    "evidence_hint": "KIMDURA row with 6 tints in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TOOLS when RAW MATERIAL FAMILY is BOPP and RES (DPI) is 500?",
+    "answer": "1",
+    "evidence_hint": "BOPP row with 500 DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TINTS when RAW MATERIAL FAMILY is PAPER and RES (DPI) is 500?",
+    "answer": "3",
+    "evidence_hint": "PAPER row with 500 DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the MACHINE output when RAW MATERIAL FAMILY is OTHER and RES (DPI) is N.E.?",
+    "answer": "2200",
+    "evidence_hint": "OTHER row with N.E. DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the FINISHING TYPE for FABRIC with 7 tints, 800 DPI, and 1 tool?",
+    "answer": "N.E.",
+    "evidence_hint": "FABRIC row with 7 tints, 800 DPI, and 1 tool in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the RES (DPI) when RAW MATERIAL FAMILY is CARDBOARD and NUMBER OF TINTS is 1?",
+    "answer": "360",
+    "evidence_hint": "CARDBOARD row with 1 tint in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TOOLS when RAW MATERIAL FAMILY is KIMDURA and NUMBER OF TINTS is 0?",
+    "answer": "1",
+    "evidence_hint": "KIMDURA row with 0 tints in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TINTS when RAW MATERIAL FAMILY is BOPP and RES (DPI) is 700?",
+    "answer": "6",
+    "evidence_hint": "BOPP row with 700 DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the MACHINE output when RAW MATERIAL FAMILY is PAPER, NUMBER OF TINTS is 6, and RES (DPI) is 360?",
+    "answer": "NILPETER",
+    "evidence_hint": "PAPER row with 6 tints and 360 DPI in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the FINISHING TYPE when RAW MATERIAL FAMILY is OTHER and NUMBER OF TINTS is 4?",
+    "answer": "N.E.",
+    "evidence_hint": "OTHER row with 4 tints in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the RES (DPI) for the very first row of the training matrix in Fig. 2?",
+    "answer": "N.E.",
+    "evidence_hint": "First row of Fig. 2 under RES (DPI) column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TOOLS when RAW MATERIAL FAMILY is CARDBOARD, NUMBER OF TINTS is 5, RES (DPI) is 800, and FINISHING TYPE is N.E.?",
+    "answer": "3",
+    "evidence_hint": "CARDBOARD row with 5 tints, 800 DPI, and N.E. finishing in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what is the NUMBER OF TINTS when RAW MATERIAL FAMILY is KIMDURA, RES (DPI) is 400, and NUMBER OF TOOLS is 2?",
+    "answer": "1",
+    "evidence_hint": "KIMDURA row with 400 DPI and 2 tools in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown for the RAW MATERIAL FAMILY 'OTHER' in Fig. 2?",
+    "answer": "2",
+    "evidence_hint": "Count of OTHER rows in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown for the RAW MATERIAL FAMILY 'KIMDURA' in Fig. 2?",
+    "answer": "6",
+    "evidence_hint": "Count of KIMDURA rows in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown for the RAW MATERIAL FAMILY 'BOPP' in Fig. 2?",
+    "answer": "7",
+    "evidence_hint": "Count of BOPP rows in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown for the RAW MATERIAL FAMILY 'CARDBOARD' in Fig. 2?",
+    "answer": "10",
+    "evidence_hint": "Count of CARDBOARD rows in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown for the RAW MATERIAL FAMILY 'FABRIC' in Fig. 2?",
+    "answer": "14",
+    "evidence_hint": "Count of FABRIC rows in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are shown for the RAW MATERIAL FAMILY 'PAPER' in Fig. 2?",
+    "answer": "12",
+    "evidence_hint": "Count of PAPER rows in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of data rows in the training matrix (Fig. 2) excluding the header?",
+    "answer": "51",
+    "evidence_hint": "Sum of all rows across all raw material families in Fig. 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which RAW MATERIAL FAMILY has the most entries in the training matrix?",
+    "answer": "FABRIC",
+    "evidence_hint": "Comparing row counts: FABRIC has 14, the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which RAW MATERIAL FAMILY has the fewest entries in the training matrix?",
+    "answer": "OTHER",
+    "evidence_hint": "Comparing row counts: OTHER has 2, the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique MACHINE outputs are listed in Fig. 2?",
+    "answer": "Three",
+    "evidence_hint": "Counting unique values in the MACHINE column: 830, 2200, NILPETER."
+  },
+  {
+    "level": "L3",
+    "question": "What are the unique MACHINE outputs listed in Fig. 2?",
+    "answer": "830, 2200, and NILPETER.",
+    "evidence_hint": "Extracting unique values from the MACHINE column."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '830' appear for the FABRIC family?",
+    "answer": "5",
+    "evidence_hint": "Counting '830' in the MACHINE column for FABRIC rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '2200' appear for the FABRIC family?",
+    "answer": "4",
+    "evidence_hint": "Counting '2200' in the MACHINE column for FABRIC rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output 'NILPETER' appear for the FABRIC family?",
+    "answer": "5",
+    "evidence_hint": "Counting 'NILPETER' in the MACHINE column for FABRIC rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '830' appear for the CARDBOARD family?",
+    "answer": "3",
+    "evidence_hint": "Counting '830' in the MACHINE column for CARDBOARD rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '2200' appear for the CARDBOARD family?",
+    "answer": "3",
+    "evidence_hint": "Counting '2200' in the MACHINE column for CARDBOARD rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output 'NILPETER' appear for the CARDBOARD family?",
+    "answer": "4",
+    "evidence_hint": "Counting 'NILPETER' in the MACHINE column for CARDBOARD rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '830' appear for the KIMDURA family?",
+    "answer": "0",
+    "evidence_hint": "Counting '830' in the MACHINE column for KIMDURA rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '2200' appear for the KIMDURA family?",
+    "answer": "4",
+    "evidence_hint": "Counting '2200' in the MACHINE column for KIMDURA rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output 'NILPETER' appear for the KIMDURA family?",
+    "answer": "2",
+    "evidence_hint": "Counting 'NILPETER' in the MACHINE column for KIMDURA rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '830' appear for the BOPP family?",
+    "answer": "2",
+    "evidence_hint": "Counting '830' in the MACHINE column for BOPP rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '2200' appear for the BOPP family?",
+    "answer": "4",
+    "evidence_hint": "Counting '2200' in the MACHINE column for BOPP rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output 'NILPETER' appear for the BOPP family?",
+    "answer": "1",
+    "evidence_hint": "Counting 'NILPETER' in the MACHINE column for BOPP rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '830' appear for the PAPER family?",
+    "answer": "4",
+    "evidence_hint": "Counting '830' in the MACHINE column for PAPER rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '2200' appear for the PAPER family?",
+    "answer": "5",
+    "evidence_hint": "Counting '2200' in the MACHINE column for PAPER rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output 'NILPETER' appear for the PAPER family?",
+    "answer": "3",
+    "evidence_hint": "Counting 'NILPETER' in the MACHINE column for PAPER rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '830' appear for the OTHER family?",
+    "answer": "0",
+    "evidence_hint": "Counting '830' in the MACHINE column for OTHER rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output '2200' appear for the OTHER family?",
+    "answer": "1",
+    "evidence_hint": "Counting '2200' in the MACHINE column for OTHER rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the MACHINE output 'NILPETER' appear for the OTHER family?",
+    "answer": "1",
+    "evidence_hint": "Counting 'NILPETER' in the MACHINE column for OTHER rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum NUMBER OF TINTS listed for any raw material family in Fig. 2?",
+    "answer": "7",
+    "evidence_hint": "Finding the highest numerical value in the NUMBER OF TINTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which raw material families have a maximum NUMBER OF TINTS of 7?",
+    "answer": "FABRIC and BOPP.",
+    "evidence_hint": "Scanning the NUMBER OF TINTS column for the value 7 and identifying the corresponding families."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum NUMBER OF TOOLS listed in Fig. 2?",
+    "answer": "3",
+    "evidence_hint": "Finding the highest numerical value in the NUMBER OF TOOLS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which raw material families use 3 tools in at least one configuration?",
+    "answer": "CARDBOARD, PAPER, and OTHER.",
+    "evidence_hint": "Scanning the NUMBER OF TOOLS column for the value 3 and identifying the corresponding families."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest RES (DPI) value listed in Fig. 2?",
+    "answer": "800",
+    "evidence_hint": "Finding the highest numerical value in the RES (DPI) column."
+  },
+  {
+    "level": "L3",
+    "question": "Which raw material families have a RES (DPI) of 800?",
+    "answer": "FABRIC, CARDBOARD, BOPP, and PAPER.",
+    "evidence_hint": "Scanning the RES (DPI) column for the value 800 and identifying the corresponding families."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique FINISHING TYPEs are listed in Fig. 2?",
+    "answer": "Three",
+    "evidence_hint": "Counting unique values in the FINISHING TYPE column: N.E., LAMINATED, SULFATED."
+  },
+  {
+    "level": "L3",
+    "question": "What are the unique FINISHING TYPEs listed in Fig. 2?",
+    "answer": "N.E., LAMINATED, and SULFATED.",
+    "evidence_hint": "Extracting unique values from the FINISHING TYPE column."
+  },
+  {
+    "level": "L3",
+    "question": "Which raw material family is the only one to use the 'SULFATED' finishing type?",
+    "answer": "PAPER",
+    "evidence_hint": "Scanning the FINISHING TYPE column for 'SULFATED' and identifying the corresponding family."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in Fig. 2 have a FINISHING TYPE of 'LAMINATED'?",
+    "answer": "15",
+    "evidence_hint": "Counting the occurrences of 'LAMINATED' in the FINISHING TYPE column."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in Fig. 2 have a FINISHING TYPE of 'SULFATED'?",
+    "answer": "1",
+    "evidence_hint": "Counting the occurrences of 'SULFATED' in the FINISHING TYPE column."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the sum of all the digits in the Input stream for 'Cardboard'?",
+    "answer": "1",
+    "evidence_hint": "Adding the digits 0+0+1+0+0+0 from the Cardboard row in Table 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which position (from left to right) has a '1' for the 'Kimdura' input stream?",
+    "answer": "4th position",
+    "evidence_hint": "Locating the '1' in the sequence '0 0 0 1 0 0'."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which position (from left to right) has a '1' for the 'Fabric' input stream?",
+    "answer": "5th position",
+    "evidence_hint": "Locating the '1' in the sequence '0 0 0 0 1 0'."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which position (from left to right) has a '1' for the 'Paper' input stream?",
+    "answer": "6th position",
+    "evidence_hint": "Locating the '1' in the sequence '0 0 0 0 0 1'."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which position (from left to right) has a '1' for the 'BOPP' input stream?",
+    "answer": "2nd position",
+    "evidence_hint": "Locating the '1' in the sequence '0 1 0 0 0 0'."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, which position (from left to right) has a '1' for the 'Other' input stream?",
+    "answer": "1st position",
+    "evidence_hint": "Locating the '1' in the sequence '1 0 0 0 0 0'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 1, does any raw material family have more than one '1' in its input stream?",
+    "answer": "No, each has exactly one '1'.",
+    "evidence_hint": "Observing that every row in Table 1 contains exactly one '1' and five '0's."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the number of processing units in the input layer and the number of codified input values?",
+    "answer": "They are equal.",
+    "evidence_hint": "Text in the right column: 'the number of processing units in the input layer of the FANN equals the number of codified input values.'"
+  },
+  {
+    "level": "L3",
+    "question": "If the input stream is '0 0 0 0 1 0', what is the corresponding raw material family, and what is the maximum NUMBER OF TINTS for this family in Fig. 2?",
+    "answer": "Fabric, and the maximum NUMBER OF TINTS is 7.",
+    "evidence_hint": "Cross-referencing Table 1 (0 0 0 0 1 0 = Fabric) with Fig. 2 (max tints for Fabric = 7)."
+  },
+  {
+    "level": "L3",
+    "question": "If the input stream is '0 0 1 0 0 0', what is the corresponding raw material family, and how many times does it output to the 'NILPETER' machine in Fig. 2?",
+    "answer": "Cardboard, and it outputs to NILPETER 4 times.",
+    "evidence_hint": "Cross-referencing Table 1 (0 0 1 0 0 0 = Cardboard) with Fig. 2 (counting NILPETER for Cardboard)."
+  }
+]

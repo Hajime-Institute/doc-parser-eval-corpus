@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What are the two headings in the top left box?",
+    "answer": "MONEY and GEMS.",
+    "evidence_hint": "Top left box contains these two words."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the table with numbers 1 through 31?",
+    "answer": "EQUIPMENT.",
+    "evidence_hint": "Header above the numbered list on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What are the column headers under the LANGUAGES title?",
+    "answer": "KNOWN and NOT KNOWN.",
+    "evidence_hint": "Top right table headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the box directly below the LANGUAGES table?",
+    "answer": "NON-ENCUMBERING EQUIPMENT.",
+    "evidence_hint": "Box title in the middle right."
+  },
+  {
+    "level": "L1",
+    "question": "What are the column headers in the PROPERTIES box?",
+    "answer": "Name, Location, and Value.",
+    "evidence_hint": "Headers in the lower middle right box."
+  },
+  {
+    "level": "L1",
+    "question": "What are the bottom labels in the PROPERTIES box?",
+    "answer": "Library Value and Laboratory Value.",
+    "evidence_hint": "Text at the bottom of the PROPERTIES box."
+  },
+  {
+    "level": "L1",
+    "question": "What are the column headers in the INVESTMENTS box?",
+    "answer": "Name, Type, and Value.",
+    "evidence_hint": "Headers in the bottom right box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest number listed in the EQUIPMENT table?",
+    "answer": "31.",
+    "evidence_hint": "Bottom number in the left column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest number listed in the EQUIPMENT table?",
+    "answer": "1.",
+    "evidence_hint": "Top number in the left column."
+  },
+  {
+    "level": "L1",
+    "question": "What text appears vertically next to some numbers in the EQUIPMENT table?",
+    "answer": "+1 Enc.",
+    "evidence_hint": "Vertical text blocks in the EQUIPMENT table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first column header in the INVESTMENTS table?",
+    "answer": "Name.",
+    "evidence_hint": "Leftmost header in the INVESTMENTS box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the middle column header in the INVESTMENTS table?",
+    "answer": "Type.",
+    "evidence_hint": "Middle header in the INVESTMENTS box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last column header in the INVESTMENTS table?",
+    "answer": "Value.",
+    "evidence_hint": "Rightmost header in the INVESTMENTS box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the middle column header in the PROPERTIES table?",
+    "answer": "Location.",
+    "evidence_hint": "Middle header in the PROPERTIES box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the bottom-most box on the right side?",
+    "answer": "INVESTMENTS.",
+    "evidence_hint": "Title of the bottom right box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the box directly above INVESTMENTS?",
+    "answer": "PROPERTIES.",
+    "evidence_hint": "Title of the box above INVESTMENTS."
+  },
+  {
+    "level": "L1",
+    "question": "What word is paired with 'Value' at the bottom left of the PROPERTIES box?",
+    "answer": "Library.",
+    "evidence_hint": "Text reads 'Library Value'."
+  },
+  {
+    "level": "L1",
+    "question": "What word is paired with 'Value' at the bottom right of the PROPERTIES box?",
+    "answer": "Laboratory.",
+    "evidence_hint": "Text reads 'Laboratory Value'."
+  },
+  {
+    "level": "L1",
+    "question": "What number comes immediately after 15 in the EQUIPMENT table?",
+    "answer": "16.",
+    "evidence_hint": "Sequential numbering in the EQUIPMENT table."
+  },
+  {
+    "level": "L1",
+    "question": "What number comes immediately before 31 in the EQUIPMENT table?",
+    "answer": "30.",
+    "evidence_hint": "Sequential numbering in the EQUIPMENT table."
+  },
+  {
+    "level": "L2",
+    "question": "Which two tables share the exact same first and last column headers?",
+    "answer": "PROPERTIES and INVESTMENTS.",
+    "evidence_hint": "Both have 'Name' as the first header and 'Value' as the last header."
+  },
+  {
+    "level": "L2",
+    "question": "What box is located directly to the left of the LANGUAGES table?",
+    "answer": "The box containing MONEY and GEMS.",
+    "evidence_hint": "Spatial relationship at the top of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Which box is located directly below the NON-ENCUMBERING EQUIPMENT box?",
+    "answer": "PROPERTIES.",
+    "evidence_hint": "Spatial relationship on the right side."
+  },
+  {
+    "level": "L2",
+    "question": "Which section is positioned at the very bottom right of the page?",
+    "answer": "INVESTMENTS.",
+    "evidence_hint": "Spatial layout of the document."
+  },
+  {
+    "level": "L2",
+    "question": "Which numbers in the EQUIPMENT table are adjacent to the first instance of '+1 Enc'?",
+    "answer": "6, 7, 8, 9, and 10.",
+    "evidence_hint": "The first vertical bracket aligns with these numbers."
+  },
+  {
+    "level": "L2",
+    "question": "Which numbers in the EQUIPMENT table are adjacent to the second instance of '+1 Enc'?",
+    "answer": "11, 12, 13, 14, and 15.",
+    "evidence_hint": "The second vertical bracket aligns with these numbers."
+  },
+  {
+    "level": "L2",
+    "question": "Which numbers in the EQUIPMENT table are adjacent to the third instance of '+1 Enc'?",
+    "answer": "16, 17, 18, 19, and 20.",
+    "evidence_hint": "The third vertical bracket aligns with these numbers."
+  },
+  {
+    "level": "L2",
+    "question": "Which numbers in the EQUIPMENT table are adjacent to the fourth instance of '+1 Enc'?",
+    "answer": "21, 22, 23, 24, and 25.",
+    "evidence_hint": "The fourth vertical bracket aligns with these numbers."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the middle headers in PROPERTIES and INVESTMENTS?",
+    "answer": "PROPERTIES uses 'Location', while INVESTMENTS uses 'Type'.",
+    "evidence_hint": "Comparing the middle column headers of both tables."
+  },
+  {
+    "level": "L2",
+    "question": "Which box contains a vertical dividing line but no column headers?",
+    "answer": "NON-ENCUMBERING EQUIPMENT.",
+    "evidence_hint": "Visual inspection of the middle right box."
+  },
+  {
+    "level": "L2",
+    "question": "Which section is located between LANGUAGES and PROPERTIES?",
+    "answer": "NON-ENCUMBERING EQUIPMENT.",
+    "evidence_hint": "Vertical ordering of boxes on the right side."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first number in the EQUIPMENT table that corresponds to a '+1 Enc' penalty?",
+    "answer": "6.",
+    "evidence_hint": "The top of the first vertical bracket aligns with row 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the last number in the EQUIPMENT table that corresponds to a '+1 Enc' penalty?",
+    "answer": "25.",
+    "evidence_hint": "The bottom of the last vertical bracket aligns with row 25."
+  },
+  {
+    "level": "L2",
+    "question": "In the EQUIPMENT table, what number comes immediately after the last '+1 Enc' block?",
+    "answer": "26.",
+    "evidence_hint": "Row 26 is the first row after the bracket ending at 25."
+  },
+  {
+    "level": "L2",
+    "question": "In the EQUIPMENT table, what number comes immediately before the first '+1 Enc' block?",
+    "answer": "5.",
+    "evidence_hint": "Row 5 is the last row before the bracket starting at 6."
+  },
+  {
+    "level": "L2",
+    "question": "Which two sections track 'Value' in their column headers?",
+    "answer": "PROPERTIES and INVESTMENTS.",
+    "evidence_hint": "Scanning all table headers for the word 'Value'."
+  },
+  {
+    "level": "L2",
+    "question": "Which section tracks 'Location'?",
+    "answer": "PROPERTIES.",
+    "evidence_hint": "Scanning all table headers for the word 'Location'."
+  },
+  {
+    "level": "L2",
+    "question": "Which section tracks 'Type'?",
+    "answer": "INVESTMENTS.",
+    "evidence_hint": "Scanning all table headers for the word 'Type'."
+  },
+  {
+    "level": "L2",
+    "question": "What box is located directly above NON-ENCUMBERING EQUIPMENT?",
+    "answer": "LANGUAGES.",
+    "evidence_hint": "Spatial relationship on the right side."
+  },
+  {
+    "level": "L2",
+    "question": "What box is located directly below PROPERTIES?",
+    "answer": "INVESTMENTS.",
+    "evidence_hint": "Spatial relationship on the right side."
+  },
+  {
+    "level": "L2",
+    "question": "What is the header above the left column in the LANGUAGES table?",
+    "answer": "KNOWN.",
+    "evidence_hint": "Reading the left sub-header under LANGUAGES."
+  },
+  {
+    "level": "L2",
+    "question": "What is the header above the right column in the LANGUAGES table?",
+    "answer": "NOT KNOWN.",
+    "evidence_hint": "Reading the right sub-header under LANGUAGES."
+  },
+  {
+    "level": "L2",
+    "question": "What label is located at the bottom left of the PROPERTIES box?",
+    "answer": "Library Value.",
+    "evidence_hint": "Reading the text at the bottom left of the box."
+  },
+  {
+    "level": "L2",
+    "question": "What label is located at the bottom right of the PROPERTIES box?",
+    "answer": "Laboratory Value.",
+    "evidence_hint": "Reading the text at the bottom right of the box."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header situated between Name and Value in PROPERTIES?",
+    "answer": "Location.",
+    "evidence_hint": "Reading the middle header."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column header situated between Name and Value in INVESTMENTS?",
+    "answer": "Type.",
+    "evidence_hint": "Reading the middle header."
+  },
+  {
+    "level": "L2",
+    "question": "What text spans rows 6 through 10 in the EQUIPMENT table?",
+    "answer": "+1 Enc.",
+    "evidence_hint": "Reading the vertical text next to these rows."
+  },
+  {
+    "level": "L2",
+    "question": "What text spans rows 21 through 25 in the EQUIPMENT table?",
+    "answer": "+1 Enc.",
+    "evidence_hint": "Reading the vertical text next to these rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest number in the EQUIPMENT table that lacks a '+1 Enc' label?",
+    "answer": "31.",
+    "evidence_hint": "Scanning the bottom of the table where labels are absent."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest number in the EQUIPMENT table that has a '+1 Enc' label?",
+    "answer": "6.",
+    "evidence_hint": "Scanning the top of the table where labels begin."
+  },
+  {
+    "level": "L3",
+    "question": "How many total items can be listed in the EQUIPMENT table?",
+    "answer": "31.",
+    "evidence_hint": "Counting the numbered rows from 1 to 31."
+  },
+  {
+    "level": "L3",
+    "question": "How many total items in the EQUIPMENT table incur a '+1 Enc' penalty?",
+    "answer": "20.",
+    "evidence_hint": "Four blocks of 5 items each (rows 6-25) have the penalty."
+  },
+  {
+    "level": "L3",
+    "question": "How many items in the EQUIPMENT table do NOT incur a '+1 Enc' penalty?",
+    "answer": "11.",
+    "evidence_hint": "Rows 1-5 (5 items) and rows 26-31 (6 items) lack the label. 5 + 6 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "How many '+1 Enc' blocks are there in the EQUIPMENT table?",
+    "answer": "4.",
+    "evidence_hint": "Counting the distinct vertical text labels."
+  },
+  {
+    "level": "L3",
+    "question": "How many numbered slots does each '+1 Enc' block cover?",
+    "answer": "5.",
+    "evidence_hint": "Each bracket spans exactly 5 rows (e.g., 6-10, 11-15)."
+  },
+  {
+    "level": "L3",
+    "question": "How many total language slots are available across both 'KNOWN' and 'NOT KNOWN' columns?",
+    "answer": "12.",
+    "evidence_hint": "There are 6 blank rows under each of the 2 headers. 6 x 2 = 12."
+  },
+  {
+    "level": "L3",
+    "question": "How many blank lines are under the 'KNOWN' column in the LANGUAGES table?",
+    "answer": "6.",
+    "evidence_hint": "Counting the empty rows below the header."
+  },
+  {
+    "level": "L3",
+    "question": "How many blank lines are under the 'NOT KNOWN' column in the LANGUAGES table?",
+    "answer": "6.",
+    "evidence_hint": "Counting the empty rows below the header."
+  },
+  {
+    "level": "L3",
+    "question": "How many total rows in the EQUIPMENT table end in a '0'?",
+    "answer": "3.",
+    "evidence_hint": "The numbers are 10, 20, and 30."
+  },
+  {
+    "level": "L3",
+    "question": "How many total rows in the EQUIPMENT table end in a '5'?",
+    "answer": "3.",
+    "evidence_hint": "The numbers are 5, 15, and 25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the first and last numbers in the EQUIPMENT table?",
+    "answer": "32.",
+    "evidence_hint": "1 + 31 = 32."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical difference between the highest and lowest numbers in the EQUIPMENT table?",
+    "answer": "30.",
+    "evidence_hint": "31 - 1 = 30."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median number in the EQUIPMENT table?",
+    "answer": "16.",
+    "evidence_hint": "The middle number in a sequence from 1 to 31 is 16."
+  },
+  {
+    "level": "L3",
+    "question": "Which '+1 Enc' block contains the median number of the EQUIPMENT table?",
+    "answer": "The third block.",
+    "evidence_hint": "The median is 16, which falls in the 16-20 block, the third one down."
+  },
+  {
+    "level": "L3",
+    "question": "How many items are needed to reach the first '+1 Enc' penalty?",
+    "answer": "6.",
+    "evidence_hint": "The first penalty starts at row 6."
+  },
+  {
+    "level": "L3",
+    "question": "How many items are needed to reach the maximum '+1 Enc' penalty shown?",
+    "answer": "21.",
+    "evidence_hint": "The fourth and final penalty block starts at row 21."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of distinct rectangular boxes that make up the main layout of the page?",
+    "answer": "6.",
+    "evidence_hint": "Money/Gems, Equipment, Languages, Non-Encumbering Equipment, Properties, Investments."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of column headers explicitly written out across all tables on the page?",
+    "answer": "8.",
+    "evidence_hint": "KNOWN, NOT KNOWN, Name, Location, Value, Name, Type, Value."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Value' appear on the page?",
+    "answer": "4.",
+    "evidence_hint": "PROPERTIES header, Library Value, Laboratory Value, INVESTMENTS header."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Name' appear on the page?",
+    "answer": "2.",
+    "evidence_hint": "PROPERTIES header, INVESTMENTS header."
+  },
+  {
+    "level": "L3",
+    "question": "How many sections on the page contain the word 'EQUIPMENT' in their title?",
+    "answer": "2.",
+    "evidence_hint": "EQUIPMENT and NON-ENCUMBERING EQUIPMENT."
+  },
+  {
+    "level": "L3",
+    "question": "Which section takes up the most vertical space on the page?",
+    "answer": "EQUIPMENT.",
+    "evidence_hint": "Visual comparison shows the 31-row table is the tallest element."
+  },
+  {
+    "level": "L3",
+    "question": "Which section is structurally best suited for a binary classification of skills?",
+    "answer": "LANGUAGES.",
+    "evidence_hint": "It is divided into 'KNOWN' and 'NOT KNOWN' columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which section is the only one that divides its main box into two unlabeled columns?",
+    "answer": "NON-ENCUMBERING EQUIPMENT.",
+    "evidence_hint": "It has a vertical line down the middle but no headers."
+  },
+  {
+    "level": "L3",
+    "question": "Which section is the only one to feature a sub-category specifically for 'Library'?",
+    "answer": "PROPERTIES.",
+    "evidence_hint": "Contains the 'Library Value' label."
+  },
+  {
+    "level": "L3",
+    "question": "Which section is the only one to feature a sub-category specifically for 'Laboratory'?",
+    "answer": "PROPERTIES.",
+    "evidence_hint": "Contains the 'Laboratory Value' label."
+  },
+  {
+    "level": "L3",
+    "question": "How many slots are in the EQUIPMENT table between the first '+1 Enc' block and the last '+1 Enc' block?",
+    "answer": "10.",
+    "evidence_hint": "The slots between 6-10 and 21-25 are 11 through 20, which is 10 slots."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more slots for encumbering equipment or non-encumbering equipment in the numbered EQUIPMENT table?",
+    "answer": "Encumbering equipment.",
+    "evidence_hint": "There are 20 encumbering slots (with +1 Enc) and 11 non-encumbering slots."
+  },
+  {
+    "level": "L3",
+    "question": "How many horizontal lines separate the rows in the LANGUAGES table?",
+    "answer": "5.",
+    "evidence_hint": "There are 6 rows, requiring 5 internal dividing lines."
+  },
+  {
+    "level": "L3",
+    "question": "How many horizontal lines separate the rows in the EQUIPMENT table?",
+    "answer": "30.",
+    "evidence_hint": "There are 31 rows, requiring 30 internal dividing lines."
+  },
+  {
+    "level": "L3",
+    "question": "In the PROPERTIES table, which header is right-aligned?",
+    "answer": "Value.",
+    "evidence_hint": "Visual inspection of the text alignment in the headers."
+  },
+  {
+    "level": "L3",
+    "question": "In the INVESTMENTS table, which header is right-aligned?",
+    "answer": "Value.",
+    "evidence_hint": "Visual inspection of the text alignment in the headers."
+  },
+  {
+    "level": "L3",
+    "question": "In the PROPERTIES table, which header is left-aligned?",
+    "answer": "Name.",
+    "evidence_hint": "Visual inspection of the text alignment in the headers."
+  },
+  {
+    "level": "L3",
+    "question": "In the INVESTMENTS table, which header is left-aligned?",
+    "answer": "Name.",
+    "evidence_hint": "Visual inspection of the text alignment in the headers."
+  },
+  {
+    "level": "L3",
+    "question": "In the PROPERTIES table, which header is center-aligned?",
+    "answer": "Location.",
+    "evidence_hint": "Visual inspection of the text alignment in the headers."
+  },
+  {
+    "level": "L3",
+    "question": "In the INVESTMENTS table, which header is center-aligned?",
+    "answer": "Type.",
+    "evidence_hint": "Visual inspection of the text alignment in the headers."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows are in the first unlabelled block of the EQUIPMENT table?",
+    "answer": "5.",
+    "evidence_hint": "Rows 1 through 5 have no label."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows are in the last unlabelled block of the EQUIPMENT table?",
+    "answer": "6.",
+    "evidence_hint": "Rows 26 through 31 have no label."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of encumbering blocks to non-encumbering item slots at the top of the EQUIPMENT list?",
+    "answer": "4 to 5.",
+    "evidence_hint": "There are 4 '+1 Enc' blocks and 5 unlabelled slots at the top (1-5)."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct sections on the page are dedicated to tracking wealth or assets?",
+    "answer": "3.",
+    "evidence_hint": "MONEY/GEMS, PROPERTIES, and INVESTMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "If you have 7 items, how many fall into the first '+1 Enc' category?",
+    "answer": "2.",
+    "evidence_hint": "Items 6 and 7 fall into the first penalty block."
+  },
+  {
+    "level": "L3",
+    "question": "If you have 26 items, how many fall into the final unlabelled category?",
+    "answer": "1.",
+    "evidence_hint": "Item 26 is the first item in the final unlabelled block."
+  },
+  {
+    "level": "L3",
+    "question": "If a character fills the EQUIPMENT table up to slot 15, how many '+1 Enc' penalties do they have?",
+    "answer": "2.",
+    "evidence_hint": "They fill the 6-10 block and the 11-15 block."
+  },
+  {
+    "level": "L3",
+    "question": "If a character fills the EQUIPMENT table up to slot 22, how many '+1 Enc' penalties do they have?",
+    "answer": "4.",
+    "evidence_hint": "They enter the fourth block (21-25), triggering the fourth penalty."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the '+1 Enc' blocks cover exactly 5 numbered slots?",
+    "answer": "100%.",
+    "evidence_hint": "All 4 blocks cover exactly 5 slots each."
+  },
+  {
+    "level": "L3",
+    "question": "How many items in the EQUIPMENT table are single-digit numbers?",
+    "answer": "9.",
+    "evidence_hint": "Numbers 1 through 9."
+  },
+  {
+    "level": "L3",
+    "question": "How many items in the EQUIPMENT table are two-digit numbers?",
+    "answer": "22.",
+    "evidence_hint": "Numbers 10 through 31. 31 - 9 = 22."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the numbers in the first '+1 Enc' block?",
+    "answer": "40.",
+    "evidence_hint": "6 + 7 + 8 + 9 + 10 = 40."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the numbers in the first unlabelled block?",
+    "answer": "15.",
+    "evidence_hint": "1 + 2 + 3 + 4 + 5 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "How many total empty text fields are provided for Library and Laboratory values combined?",
+    "answer": "2.",
+    "evidence_hint": "One blank line next to 'Library Value' and one next to 'Laboratory Value'."
+  }
+]

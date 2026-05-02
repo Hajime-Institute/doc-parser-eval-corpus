@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Lemonade Insurance Company",
+    "evidence_hint": "Top left of the page, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What program is this document associated with?",
+    "answer": "Homeowners Program",
+    "evidence_hint": "Top left of the page, second line."
+  },
+  {
+    "level": "L1",
+    "question": "Which state is specified in the document header?",
+    "answer": "Arizona",
+    "evidence_hint": "Top left of the page, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date of this document?",
+    "answer": "Edition April 2024",
+    "evidence_hint": "Top left of the page, fourth line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main section heading below the edition date?",
+    "answer": "Personal Property",
+    "evidence_hint": "Bold text below the header information."
+  },
+  {
+    "level": "L1",
+    "question": "What is the alphanumeric code listed under Personal Property?",
+    "answer": "LEM 03",
+    "evidence_hint": "Bold text directly under 'Personal Property'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Per' amount listed for an 'Increase in Limit'?",
+    "answer": "$1,000",
+    "evidence_hint": "First table, first column under 'Per'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Rate' listed for an 'Increase in Limit'?",
+    "answer": "$1.77",
+    "evidence_hint": "First table, second column under 'Rate'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Per' amount listed for a 'Decrease in Limit'?",
+    "answer": "$1,000",
+    "evidence_hint": "Second table, first column under 'Per'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Credit' listed for a 'Decrease in Limit'?",
+    "answer": "$0.89",
+    "evidence_hint": "Second table, second column under 'Credit'."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "89",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What are the column headers for the first table?",
+    "answer": "Per and Rate",
+    "evidence_hint": "Header row of the first table."
+  },
+  {
+    "level": "L1",
+    "question": "What are the column headers for the second table?",
+    "answer": "Per and Credit",
+    "evidence_hint": "Header row of the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What row label is associated with the $1.77 value?",
+    "answer": "Increase in Limit",
+    "evidence_hint": "Text to the left of the first table."
+  },
+  {
+    "level": "L1",
+    "question": "What row label is associated with the $0.89 value?",
+    "answer": "Decrease in Limit",
+    "evidence_hint": "Text to the left of the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the edition line?",
+    "answer": "Edition April 2024",
+    "evidence_hint": "Fourth line of the document header."
+  },
+  {
+    "level": "L1",
+    "question": "Which specific property type is mentioned in bold?",
+    "answer": "Personal Property",
+    "evidence_hint": "First bold heading on the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the first column of the first table?",
+    "answer": "$1,000",
+    "evidence_hint": "First table, under 'Per'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the first column of the second table?",
+    "answer": "$1,000",
+    "evidence_hint": "Second table, under 'Per'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact title of the program listed?",
+    "answer": "Homeowners Program",
+    "evidence_hint": "Second line of the document header."
+  },
+  {
+    "level": "L2",
+    "question": "Under the Homeowners Program in Arizona, what is the rate to increase the limit per $1,000?",
+    "answer": "$1.77",
+    "evidence_hint": "Combines header info with the 'Increase in Limit' table values."
+  },
+  {
+    "level": "L2",
+    "question": "For LEM 03, what credit is given per $1,000 when decreasing the limit?",
+    "answer": "$0.89",
+    "evidence_hint": "Combines the LEM 03 code with the 'Decrease in Limit' table values."
+  },
+  {
+    "level": "L2",
+    "question": "In the April 2024 edition, what is the 'Per' value for both increasing and decreasing the limit?",
+    "answer": "$1,000",
+    "evidence_hint": "Cross-references the edition date with the 'Per' column in both tables."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in column headers between the Increase in Limit table and the Decrease in Limit table?",
+    "answer": "The second column is 'Rate' for an increase and 'Credit' for a decrease.",
+    "evidence_hint": "Compares the header rows of the two tables."
+  },
+  {
+    "level": "L2",
+    "question": "Which company provides the Homeowners Program detailed on page 89?",
+    "answer": "Lemonade Insurance Company",
+    "evidence_hint": "Combines the company name at the top with the page number at the bottom."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for Personal Property under code LEM 03 per $1,000 increase?",
+    "answer": "$1.77",
+    "evidence_hint": "Combines 'Personal Property', 'LEM 03', and the first table."
+  },
+  {
+    "level": "L2",
+    "question": "Does the document provide a 'Rate' or a 'Credit' for a Decrease in Limit?",
+    "answer": "It provides a 'Credit'.",
+    "evidence_hint": "Cross-references the 'Decrease in Limit' label with its table header."
+  },
+  {
+    "level": "L2",
+    "question": "What state and edition date apply to the Personal Property LEM 03 rates?",
+    "answer": "Arizona, Edition April 2024",
+    "evidence_hint": "Combines state and edition lines from the header with the section title."
+  },
+  {
+    "level": "L2",
+    "question": "For Lemonade Insurance Company's Arizona program, what is the credit amount for a $1,000 decrease in limit?",
+    "answer": "$0.89",
+    "evidence_hint": "Combines company, state, and the second table's values."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the $1.77 value and the $1,000 value in the first table?",
+    "answer": "$1.77 is the Rate per $1,000 Increase in Limit.",
+    "evidence_hint": "Synthesizes the row label, column headers, and values of the first table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the $0.89 value and the $1,000 value in the second table?",
+    "answer": "$0.89 is the Credit per $1,000 Decrease in Limit.",
+    "evidence_hint": "Synthesizes the row label, column headers, and values of the second table."
+  },
+  {
+    "level": "L2",
+    "question": "On page 89, what specific code is associated with the Personal Property limit changes?",
+    "answer": "LEM 03",
+    "evidence_hint": "Combines page number with the section code."
+  },
+  {
+    "level": "L2",
+    "question": "Which table uses the term 'Rate', the one for increasing or decreasing the limit?",
+    "answer": "The table for Increase in Limit.",
+    "evidence_hint": "Cross-references the row labels with the column headers."
+  },
+  {
+    "level": "L2",
+    "question": "Which table uses the term 'Credit', the one for increasing or decreasing the limit?",
+    "answer": "The table for Decrease in Limit.",
+    "evidence_hint": "Cross-references the row labels with the column headers."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full context for the $1.77 charge?",
+    "answer": "It is the rate per $1,000 increase in limit for Personal Property under LEM 03 in the Arizona Homeowners Program, April 2024 edition.",
+    "evidence_hint": "Aggregates all header and table information for the specific value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full context for the $0.89 amount?",
+    "answer": "It is the credit per $1,000 decrease in limit for Personal Property under LEM 03 in the Arizona Homeowners Program, April 2024 edition.",
+    "evidence_hint": "Aggregates all header and table information for the specific value."
+  },
+  {
+    "level": "L2",
+    "question": "How many tables are presented under the LEM 03 section?",
+    "answer": "Two tables.",
+    "evidence_hint": "Counts the distinct tabular structures under the section heading."
+  },
+  {
+    "level": "L2",
+    "question": "What row label corresponds to the column headers 'Per' and 'Rate'?",
+    "answer": "Increase in Limit",
+    "evidence_hint": "Matches the column headers to the adjacent row label."
+  },
+  {
+    "level": "L2",
+    "question": "What row label corresponds to the column headers 'Per' and 'Credit'?",
+    "answer": "Decrease in Limit",
+    "evidence_hint": "Matches the column headers to the adjacent row label."
+  },
+  {
+    "level": "L2",
+    "question": "Are the 'Per' amounts different for an increase versus a decrease in limit?",
+    "answer": "No, both are $1,000.",
+    "evidence_hint": "Compares the 'Per' column values across both tables."
+  },
+  {
+    "level": "L2",
+    "question": "What document section contains the tables for 'Increase in Limit' and 'Decrease in Limit'?",
+    "answer": "Personal Property, LEM 03",
+    "evidence_hint": "Links the tables back to their parent section headings."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column name for the value $1.77?",
+    "answer": "Rate",
+    "evidence_hint": "Looks up the header for the specific cell value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column name for the value $0.89?",
+    "answer": "Credit",
+    "evidence_hint": "Looks up the header for the specific cell value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column name for the value $1,000 in the Decrease in Limit table?",
+    "answer": "Per",
+    "evidence_hint": "Looks up the header for the specific cell value in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column name for the value $1,000 in the Increase in Limit table?",
+    "answer": "Per",
+    "evidence_hint": "Looks up the header for the specific cell value in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "Which insurance program and state are associated with the $1.77 rate?",
+    "answer": "Homeowners Program, Arizona",
+    "evidence_hint": "Combines header info with the specific rate value."
+  },
+  {
+    "level": "L2",
+    "question": "Which insurance program and state are associated with the $0.89 credit?",
+    "answer": "Homeowners Program, Arizona",
+    "evidence_hint": "Combines header info with the specific credit value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the edition date for the Lemonade Insurance Company document on page 89?",
+    "answer": "Edition April 2024",
+    "evidence_hint": "Combines company name, page number, and edition date."
+  },
+  {
+    "level": "L2",
+    "question": "Under what specific property category are the limit adjustments listed?",
+    "answer": "Personal Property",
+    "evidence_hint": "Links the limit adjustment tables to the bold category heading."
+  },
+  {
+    "level": "L2",
+    "question": "What is the alphanumeric code for the Personal Property section on page 89?",
+    "answer": "LEM 03",
+    "evidence_hint": "Combines section heading, code, and page number."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $2,000, what is the total rate?",
+    "answer": "$3.54",
+    "evidence_hint": "Calculates $1.77 * 2 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $3,000, what is the total rate?",
+    "answer": "$5.31",
+    "evidence_hint": "Calculates $1.77 * 3 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $4,000, what is the total rate?",
+    "answer": "$7.08",
+    "evidence_hint": "Calculates $1.77 * 4 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $5,000, what is the total rate?",
+    "answer": "$8.85",
+    "evidence_hint": "Calculates $1.77 * 5 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $10,000, what is the total rate?",
+    "answer": "$17.70",
+    "evidence_hint": "Calculates $1.77 * 10 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $2,000, what is the total credit?",
+    "answer": "$1.78",
+    "evidence_hint": "Calculates $0.89 * 2 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $3,000, what is the total credit?",
+    "answer": "$2.67",
+    "evidence_hint": "Calculates $0.89 * 3 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $4,000, what is the total credit?",
+    "answer": "$3.56",
+    "evidence_hint": "Calculates $0.89 * 4 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $5,000, what is the total credit?",
+    "answer": "$4.45",
+    "evidence_hint": "Calculates $0.89 * 5 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $10,000, what is the total credit?",
+    "answer": "$8.90",
+    "evidence_hint": "Calculates $0.89 * 10 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for a $1,000 increase and the credit for a $1,000 decrease?",
+    "answer": "$0.88",
+    "evidence_hint": "Subtracts $0.89 from $1.77."
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the rate for a $2,000 increase compared to the credit for a $2,000 decrease?",
+    "answer": "$1.76",
+    "evidence_hint": "Calculates ($1.77 * 2) - ($0.89 * 2)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $6,000, what is the total rate?",
+    "answer": "$10.62",
+    "evidence_hint": "Calculates $1.77 * 6 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $6,000, what is the total credit?",
+    "answer": "$5.34",
+    "evidence_hint": "Calculates $0.89 * 6 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $7,000, what is the total rate?",
+    "answer": "$12.39",
+    "evidence_hint": "Calculates $1.77 * 7 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $7,000, what is the total credit?",
+    "answer": "$6.23",
+    "evidence_hint": "Calculates $0.89 * 7 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $8,000, what is the total rate?",
+    "answer": "$14.16",
+    "evidence_hint": "Calculates $1.77 * 8 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $8,000, what is the total credit?",
+    "answer": "$7.12",
+    "evidence_hint": "Calculates $0.89 * 8 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $9,000, what is the total rate?",
+    "answer": "$15.93",
+    "evidence_hint": "Calculates $1.77 * 9 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $9,000, what is the total credit?",
+    "answer": "$8.01",
+    "evidence_hint": "Calculates $0.89 * 9 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the rate for a $1,000 increase and the credit for a $1,000 decrease?",
+    "answer": "$2.66",
+    "evidence_hint": "Adds $1.77 and $0.89."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate for an increase higher or lower than the credit for a decrease of the same amount?",
+    "answer": "The rate for an increase is higher.",
+    "evidence_hint": "Compares $1.77 to $0.89."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the rate for an increase to the credit for a decrease per $1,000, rounded to two decimal places?",
+    "answer": "1.99",
+    "evidence_hint": "Calculates $1.77 / $0.89."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $20,000, what is the total rate?",
+    "answer": "$35.40",
+    "evidence_hint": "Calculates $1.77 * 20 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $20,000, what is the total credit?",
+    "answer": "$17.80",
+    "evidence_hint": "Calculates $0.89 * 20 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the rate for an increase ($1.77) compared to the credit for a decrease ($0.89)?",
+    "answer": "Approximately 1.99 times greater.",
+    "evidence_hint": "Calculates $1.77 / $0.89."
+  },
+  {
+    "level": "L3",
+    "question": "If the rate for an increase was applied to a $50,000 limit change, what would the total rate be?",
+    "answer": "$88.50",
+    "evidence_hint": "Calculates $1.77 * 50 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "If the credit for a decrease was applied to a $50,000 limit change, what would the total credit be?",
+    "answer": "$44.50",
+    "evidence_hint": "Calculates $0.89 * 50 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $100,000 increase in limit?",
+    "answer": "$177.00",
+    "evidence_hint": "Calculates $1.77 * 100 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total credit for a $100,000 decrease in limit?",
+    "answer": "$89.00",
+    "evidence_hint": "Calculates $0.89 * 100 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $1,000 and then decreases it by $1,000, what is the net cost difference between the rate charged and the credit received?",
+    "answer": "$0.88",
+    "evidence_hint": "Calculates $1.77 - $0.89."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder increases their limit by $5,000 and decreases another limit by $5,000, what is the net difference between the rate and the credit?",
+    "answer": "$4.40",
+    "evidence_hint": "Calculates ($1.77 * 5) - ($0.89 * 5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $12,000 increase in limit?",
+    "answer": "$21.24",
+    "evidence_hint": "Calculates $1.77 * 12 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total credit for a $12,000 decrease in limit?",
+    "answer": "$10.68",
+    "evidence_hint": "Calculates $0.89 * 12 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $15,000 increase in limit?",
+    "answer": "$26.55",
+    "evidence_hint": "Calculates $1.77 * 15 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total credit for a $15,000 decrease in limit?",
+    "answer": "$13.35",
+    "evidence_hint": "Calculates $0.89 * 15 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $25,000 increase in limit?",
+    "answer": "$44.25",
+    "evidence_hint": "Calculates $1.77 * 25 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total credit for a $25,000 decrease in limit?",
+    "answer": "$22.25",
+    "evidence_hint": "Calculates $0.89 * 25 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "If the 'Per' amount was doubled to $2,000, what would the corresponding 'Rate' be to maintain the same proportion?",
+    "answer": "$3.54",
+    "evidence_hint": "Calculates $1.77 * 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the 'Per' amount was doubled to $2,000, what would the corresponding 'Credit' be to maintain the same proportion?",
+    "answer": "$1.78",
+    "evidence_hint": "Calculates $0.89 * 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the 'Per' amount was halved to $500, what would the proportional 'Rate' be?",
+    "answer": "$0.885",
+    "evidence_hint": "Calculates $1.77 / 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the 'Per' amount was halved to $500, what would the proportional 'Credit' be?",
+    "answer": "$0.445",
+    "evidence_hint": "Calculates $0.89 / 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $30,000 increase in limit?",
+    "answer": "$53.10",
+    "evidence_hint": "Calculates $1.77 * 30 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total credit for a $30,000 decrease in limit?",
+    "answer": "$26.70",
+    "evidence_hint": "Calculates $0.89 * 30 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $40,000 increase in limit?",
+    "answer": "$70.80",
+    "evidence_hint": "Calculates $1.77 * 40 based on the 'Per $1,000' rate."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total credit for a $40,000 decrease in limit?",
+    "answer": "$35.60",
+    "evidence_hint": "Calculates $0.89 * 40 based on the 'Per $1,000' credit."
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a $10,000 increase cost in rates compared to the credit received for a $10,000 decrease?",
+    "answer": "$8.80",
+    "evidence_hint": "Calculates ($1.77 * 10) - ($0.89 * 10)."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder needs to increase their limit by $2,000, how many units of the 'Per' amount is that, and what is the final rate?",
+    "answer": "2 units, $3.54",
+    "evidence_hint": "Calculates $2,000 / $1,000 = 2 units, then 2 * $1.77."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder decreases their limit by $3,000, how many units of the 'Per' amount is that, and what is the final credit?",
+    "answer": "3 units, $2.67",
+    "evidence_hint": "Calculates $3,000 / $1,000 = 3 units, then 3 * $0.89."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total rate for a $1,000,000 increase in limit?",
+    "answer": "$1,770.00",
+    "evidence_hint": "Calculates $1.77 * 1000 based on the 'Per $1,000' rate."
+  }
+]

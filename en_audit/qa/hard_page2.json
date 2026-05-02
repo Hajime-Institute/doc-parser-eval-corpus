@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Pitkin County Land Use Code",
+    "evidence_hint": "Bottom left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the chapter number and name?",
+    "answer": "Chapter 4 – Permitted Uses",
+    "evidence_hint": "Top left header and bottom center footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the document?",
+    "answer": "July 2006",
+    "evidence_hint": "Bottom left corner under the title."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown?",
+    "answer": "Page 9",
+    "evidence_hint": "Bottom right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the table?",
+    "answer": "TABLE 4-1: Permitted Uses",
+    "evidence_hint": "Top left of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three main top-level column groupings?",
+    "answer": "Intended for Rural Areas, Intended for Urban Areas, and Either.",
+    "evidence_hint": "Topmost row of the table headers."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Logging'?",
+    "answer": "§4-30-020(f)",
+    "evidence_hint": "Rightmost column in the Logging row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Airport'?",
+    "answer": "§4-30-030(a)",
+    "evidence_hint": "Rightmost column in the Airport row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Hospital'?",
+    "answer": "§4-30-030(c)",
+    "evidence_hint": "Rightmost column in the Hospital row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Campground'?",
+    "answer": "§4-30-040(f)",
+    "evidence_hint": "Rightmost column in the Campground row."
+  },
+  {
+    "level": "L1",
+    "question": "Name the district listed under the 'Either' category.",
+    "answer": "VLP",
+    "evidence_hint": "Column header directly under 'Either'."
+  },
+  {
+    "level": "L1",
+    "question": "What category comes immediately after 'Civic & Institutional'?",
+    "answer": "Commercial & Industrial",
+    "evidence_hint": "Row header below the Civic & Institutional section."
+  },
+  {
+    "level": "L1",
+    "question": "What category comes immediately after 'Entertainment & Recreation'?",
+    "answer": "Eating, Meeting & Lodging",
+    "evidence_hint": "Row header at the very bottom of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Adult Entertainment Establishment'?",
+    "answer": "§4-30-040(a)",
+    "evidence_hint": "Rightmost column in the Adult Entertainment Establishment row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Riding Stable or Academy'?",
+    "answer": "§4-30-040(w)",
+    "evidence_hint": "Rightmost column in the Riding Stable or Academy row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Oil and Gas Extraction'?",
+    "answer": "§4-30-020(h)",
+    "evidence_hint": "Rightmost column in the Oil and Gas Extraction row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Public Facilities, Major'?",
+    "answer": "§4-30-030(e)",
+    "evidence_hint": "Rightmost column in the Public Facilities, Major row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Religious Institution'?",
+    "answer": "§4-30-030(g)",
+    "evidence_hint": "Rightmost column in the Religious Institution row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'School or University'?",
+    "answer": "§4-30-030(h)",
+    "evidence_hint": "Rightmost column in the School or University row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Use-Specific Regulation for 'Amusement or Entertainment Establishment'?",
+    "answer": "§4-30-040(b)",
+    "evidence_hint": "Rightmost column in the Amusement or Entertainment Establishment row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Kennel or Veterinary Clinic' in the 'AR-10' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Kennel or Veterinary Clinic row and AR-10 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Logging' in the 'SKI-REC' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Logging row and SKI-REC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Ranching' in the 'RS-160' district?",
+    "answer": "A",
+    "evidence_hint": "Intersection of Ranching row and RS-160 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Day Care Center' in the 'B-1' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Day Care Center row and B-1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Hospital' in the 'P-I' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Hospital row and P-I column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Park, Playground or Playfield' in the 'R-30' district?",
+    "answer": "A",
+    "evidence_hint": "Intersection of Park, Playground or Playfield row and R-30 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Public Utilities, Minor' in the 'RS-35' district?",
+    "answer": "A",
+    "evidence_hint": "Intersection of Public Utilities, Minor row and RS-35 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Sewage Disposal Area or Water Plant' in the 'VC' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Sewage Disposal Area or Water Plant row and VC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Adult Entertainment Establishment' in the 'B-1' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Adult Entertainment Establishment row and B-1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Alpine Ski Area & Support' in the 'SKI-REC' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Alpine Ski Area & Support row and SKI-REC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Campground' in the 'AR-2' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Campground row and AR-2 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Golf Course' in the 'SKI-REC' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Golf Course row and SKI-REC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Nordic Ski Area and Support Facilities' in the 'RS-30 & 20' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Nordic Ski Area and Support Facilities row and RS-30 & 20 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Outdoor Recreational, Other' in the 'RR' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Outdoor Recreational, Other row and RR column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Riding Stable or Academy' in the 'RS-G' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Riding Stable or Academy row and RS-G column."
+  },
+  {
+    "level": "L2",
+    "question": "Which Use-Specific Regulation applies to 'Mineral and Gravel Extraction'?",
+    "answer": "§4-30-020(g)",
+    "evidence_hint": "Rightmost column in the Mineral and Gravel Extraction row."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Civic & Institutional' category, what is the regulation for 'Institute'?",
+    "answer": "§4-30-030(d)",
+    "evidence_hint": "Rightmost column in the Institute row."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Entertainment & Recreation' category, what is the regulation for 'Outdoor Recreational, Other'?",
+    "answer": "§4-30-040(q)",
+    "evidence_hint": "Rightmost column in the Outdoor Recreational, Other row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Cemetery' in the 'P-I' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Cemetery row and P-I column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Educational Class' in the 'B-1' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Educational Class row and B-1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Transit Facility' in the 'SKI-REC' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Transit Facility row and SKI-REC column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Amusement or Entertainment Establishment' in the 'B-1' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Amusement or Entertainment Establishment row and B-1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Public Facilities, Major' in the 'B-1' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Public Facilities, Major row and B-1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Religious Institution' in the 'R-30' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of Religious Institution row and R-30 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'School or University' in the 'AR-2' district?",
+    "answer": "S",
+    "evidence_hint": "Intersection of School or University row and AR-2 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Day Care Center' in the 'VLP' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Day Care Center row and VLP column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Public Utilities, Major' in the 'VLP' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Public Utilities, Major row and VLP column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Public Utilities, Minor' in the 'VLP' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Public Utilities, Minor row and VLP column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Park, Playground or Playfield' in the 'VLP' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Park, Playground or Playfield row and VLP column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for 'Sewage Disposal Area or Water Plant' in the 'VLP' district?",
+    "answer": "M",
+    "evidence_hint": "Intersection of Sewage Disposal Area or Water Plant row and VLP column."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types are listed under 'Civic & Institutional'?",
+    "answer": "14",
+    "evidence_hint": "Count the rows between 'Civic & Institutional' and 'Commercial & Industrial'."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types are listed under 'Entertainment & Recreation'?",
+    "answer": "8",
+    "evidence_hint": "Count the rows between 'Entertainment & Recreation' and 'Eating, Meeting & Lodging'."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type under 'Civic & Institutional' has the most 'A' values across all districts?",
+    "answer": "Public Utilities, Minor",
+    "evidence_hint": "Compare the number of 'A' cells in each row under Civic & Institutional."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any 'A' values in the 'Entertainment & Recreation' category?",
+    "answer": "No.",
+    "evidence_hint": "Scan all rows under Entertainment & Recreation for the letter 'A'."
+  },
+  {
+    "level": "L3",
+    "question": "Which district has an 'M' for 'Airport'?",
+    "answer": "P-I",
+    "evidence_hint": "Locate the Airport row and find the column with 'M'."
+  },
+  {
+    "level": "L3",
+    "question": "Which district has an 'M' for 'Hospital'?",
+    "answer": "P-I",
+    "evidence_hint": "Locate the Hospital row and find the column with 'M'."
+  },
+  {
+    "level": "L3",
+    "question": "Which districts have an 'M' for 'Golf Course'?",
+    "answer": "SKI-REC and P-I",
+    "evidence_hint": "Locate the Golf Course row and find the columns with 'M'."
+  },
+  {
+    "level": "L3",
+    "question": "Which district has an 'M' for 'Alpine Ski Area & Support'?",
+    "answer": "SKI-REC",
+    "evidence_hint": "Locate the Alpine Ski Area & Support row and find the column with 'M'."
+  },
+  {
+    "level": "L3",
+    "question": "How many districts have an 'S' for 'Adult Entertainment Establishment'?",
+    "answer": "3",
+    "evidence_hint": "Count the 'S' cells in the Adult Entertainment Establishment row (B-1, VC, T)."
+  },
+  {
+    "level": "L3",
+    "question": "How many districts have an 'S' for 'Oil and Gas Extraction'?",
+    "answer": "3",
+    "evidence_hint": "Count the 'S' cells in the Oil and Gas Extraction row (RS-G, RR, RS-160)."
+  },
+  {
+    "level": "L3",
+    "question": "Does 'Silviculture' have any permitted uses in Urban / Suburban Residential Districts?",
+    "answer": "No.",
+    "evidence_hint": "Check the Silviculture row under the Urban / Suburban Residential District columns."
+  },
+  {
+    "level": "L3",
+    "question": "Does 'Ranching' have any permitted uses in Urban / Suburban Residential Districts?",
+    "answer": "No.",
+    "evidence_hint": "Check the Ranching row under the Urban / Suburban Residential District columns."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of districts where 'Logging' is permitted versus 'Mineral and Gravel Extraction'. Which is permitted in more districts?",
+    "answer": "Mineral and Gravel Extraction is permitted in more districts.",
+    "evidence_hint": "Count non-blank cells for Logging (7) and Mineral and Gravel Extraction (10)."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type has the regulation '§4-30-020(h)'?",
+    "answer": "Oil and Gas Extraction",
+    "evidence_hint": "Find '§4-30-020(h)' in the Use-Specific Regulation column and read the corresponding row."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type has the regulation '§4-30-030(a)'?",
+    "answer": "Airport",
+    "evidence_hint": "Find '§4-30-030(a)' in the Use-Specific Regulation column and read the corresponding row."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type has the regulation '§4-30-040(a)'?",
+    "answer": "Adult Entertainment Establishment",
+    "evidence_hint": "Find '§4-30-040(a)' in the Use-Specific Regulation column and read the corresponding row."
+  },
+  {
+    "level": "L3",
+    "question": "List all districts where 'Cemetery' is permitted with an 'S'.",
+    "answer": "RS-160, RS-35, AR-10, and AR-2.",
+    "evidence_hint": "Find the Cemetery row and list columns containing 'S'."
+  },
+  {
+    "level": "L3",
+    "question": "List all districts where 'Transit Facility' is permitted with an 'S'.",
+    "answer": "B-1 and VC.",
+    "evidence_hint": "Find the Transit Facility row and list columns containing 'S'."
+  },
+  {
+    "level": "L3",
+    "question": "Which use types in 'Entertainment & Recreation' are permitted in the 'RS-G' district?",
+    "answer": "Outdoor Recreational, Other and Riding Stable or Academy.",
+    "evidence_hint": "Check the RS-G column for non-blank cells within the Entertainment & Recreation section."
+  },
+  {
+    "level": "L3",
+    "question": "Which district has the most 'M' values for 'Civic & Institutional' uses?",
+    "answer": "P-I",
+    "evidence_hint": "Count the 'M' cells in each column within the Civic & Institutional section."
+  },
+  {
+    "level": "L3",
+    "question": "Is 'Day Care Center' permitted in more Rural Districts or Urban / Suburban Residential Districts?",
+    "answer": "Urban / Suburban Residential Districts.",
+    "evidence_hint": "Count permitted cells for Day Care Center in Rural (3) vs Urban/Suburban (9)."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any uses in 'Entertainment & Recreation' permitted in the 'R-30' district?",
+    "answer": "No.",
+    "evidence_hint": "Check the R-30 column within the Entertainment & Recreation section; all are blank."
+  },
+  {
+    "level": "L3",
+    "question": "Which use types under 'Civic & Institutional' are permitted in the fewest number of districts?",
+    "answer": "Airport and Hospital.",
+    "evidence_hint": "Count non-blank cells for each row in Civic & Institutional; Airport and Hospital only have 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only district where 'Airport' is permitted?",
+    "answer": "P-I",
+    "evidence_hint": "Find the single non-blank cell in the Airport row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only district where 'Hospital' is permitted?",
+    "answer": "P-I",
+    "evidence_hint": "Find the single non-blank cell in the Hospital row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only district where 'Alpine Ski Area & Support' is permitted?",
+    "answer": "SKI-REC",
+    "evidence_hint": "Find the single non-blank cell in the Alpine Ski Area & Support row."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Either' category (VLP district), how many use types are permitted with an 'M'?",
+    "answer": "12",
+    "evidence_hint": "Count the 'M' cells in the VLP column."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Either' category (VLP district), how many use types are permitted with an 'S'?",
+    "answer": "0",
+    "evidence_hint": "Count the 'S' cells in the VLP column."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Either' category (VLP district), how many use types are permitted with an 'A'?",
+    "answer": "0",
+    "evidence_hint": "Count the 'A' cells in the VLP column."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type in the first unlabeled category (top section) has the most 'S' values?",
+    "answer": "Mineral and Gravel Extraction",
+    "evidence_hint": "Count 'S' cells for Kennel, Logging, Mineral, Oil, Ranching, Silviculture."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type in the first unlabeled category (top section) has the most 'A' values?",
+    "answer": "Ranching",
+    "evidence_hint": "Count 'A' cells for Kennel, Logging, Mineral, Oil, Ranching, Silviculture."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types have the regulation '§4-30-020(e)'?",
+    "answer": "2",
+    "evidence_hint": "Find '§4-30-020(e)' in the Use-Specific Regulation column (Kennel and Public Facilities, Major)."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types have the regulation '4-30-030(f)'?",
+    "answer": "1",
+    "evidence_hint": "Find '4-30-030(f)' in the Use-Specific Regulation column (Public Utilities, Minor)."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types have the regulation '§4-30-040(f)'?",
+    "answer": "1",
+    "evidence_hint": "Find '§4-30-040(f)' in the Use-Specific Regulation column (Campground)."
+  },
+  {
+    "level": "L3",
+    "question": "Which use types are permitted in the 'TR-1' district?",
+    "answer": "Mineral and Gravel Extraction and Public Utilities, Minor.",
+    "evidence_hint": "List all non-blank cells in the TR-1 column."
+  },
+  {
+    "level": "L3",
+    "question": "Which use types are permitted in the 'TR-2' district?",
+    "answer": "Mineral and Gravel Extraction and Public Utilities, Minor.",
+    "evidence_hint": "List all non-blank cells in the TR-2 column."
+  },
+  {
+    "level": "L3",
+    "question": "Are the permitted uses identical for the 'TR-1' and 'TR-2' districts?",
+    "answer": "Yes.",
+    "evidence_hint": "Compare the TR-1 and TR-2 columns; both only permit Mineral and Gravel Extraction and Public Utilities, Minor."
+  },
+  {
+    "level": "L3",
+    "question": "Which use types are permitted in the 'LIR-35' district?",
+    "answer": "Ranching and Public Utilities, Minor.",
+    "evidence_hint": "List all non-blank cells in the LIR-35 column."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the permitted uses of 'Airport' and 'Hospital'. Are they identical across all districts?",
+    "answer": "Yes.",
+    "evidence_hint": "Compare the Airport and Hospital rows; both are only permitted in P-I with an 'M'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the permitted uses of 'Golf Course' and 'Alpine Ski Area & Support'. Which is permitted in more districts?",
+    "answer": "Golf Course is permitted in more districts.",
+    "evidence_hint": "Golf Course is in SKI-REC and P-I; Alpine Ski Area is only in SKI-REC."
+  },
+  {
+    "level": "L3",
+    "question": "Which district in the 'Business & Special Purpose' category permits the most use types?",
+    "answer": "P-I",
+    "evidence_hint": "Count non-blank cells in B-2, VC, P-I, and T columns."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types are permitted in the 'B-2' district?",
+    "answer": "2",
+    "evidence_hint": "Count non-blank cells in the B-2 column (Park, Playground or Playfield and Public Utilities, Minor)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only use type permitted in every single district listed in the table?",
+    "answer": "Public Utilities, Minor",
+    "evidence_hint": "Scan all rows to find the one with no blank cells across all district columns."
+  },
+  {
+    "level": "L3",
+    "question": "Is 'Public Utilities, Major' permitted in as many districts as 'Public Utilities, Minor'?",
+    "answer": "No.",
+    "evidence_hint": "Compare the Public Utilities, Major row (many blanks) to the Public Utilities, Minor row (no blanks)."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type has the regulation '§4-30-020(i),'?",
+    "answer": "Ranching",
+    "evidence_hint": "Find '§4-30-020(i),' in the Use-Specific Regulation column."
+  },
+  {
+    "level": "L3",
+    "question": "Which use type has the regulation '4-30-030(f)' without the section symbol?",
+    "answer": "Public Utilities, Minor",
+    "evidence_hint": "Find '4-30-030(f)' in the Use-Specific Regulation column."
+  },
+  {
+    "level": "L3",
+    "question": "How many use types are listed under the 'Eating, Meeting & Lodging' category?",
+    "answer": "0",
+    "evidence_hint": "Look below the 'Eating, Meeting & Lodging' header; there are no rows listed."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of districts listed under 'Urban / Suburban Residential District'?",
+    "answer": "9",
+    "evidence_hint": "Count the column headers under Urban / Suburban Residential District."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of districts listed under 'Rural Districts'?",
+    "answer": "11",
+    "evidence_hint": "Count the column headers under Rural Districts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of districts listed under 'Business & Special Purpose District'?",
+    "answer": "4",
+    "evidence_hint": "Count the column headers under Business & Special Purpose District."
+  }
+]

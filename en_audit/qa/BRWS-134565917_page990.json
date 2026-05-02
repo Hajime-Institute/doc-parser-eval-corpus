@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the state listed at the top of the document?",
+    "answer": "The state listed is Missouri.",
+    "evidence_hint": "State of: Missouri"
+  },
+  {
+    "level": "L1",
+    "question": "Which insurance company is named in the document?",
+    "answer": "The insurance company is Bristol West Insurance Company.",
+    "evidence_hint": "Bristol West Insurance Company"
+  },
+  {
+    "level": "L1",
+    "question": "What type of insurance is this rate matrix for?",
+    "answer": "It is for Private Passenger Automobile Insurance.",
+    "evidence_hint": "Private Passenger Automobile Insurance"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "The title is Relativity Support - Rate Matrix.",
+    "evidence_hint": "Relativity Support - Rate Matrix"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom right?",
+    "answer": "The page number is Page 58.",
+    "evidence_hint": "Page 58"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Earned Car Years' for Rate Matrix E?",
+    "answer": "The 'COLL/UMPD Earned Car Years' for Rate Matrix E is 10,127.",
+    "evidence_hint": "Rate Matrix E row, Earned Car Years column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Incurred Loss' for Rate Matrix F?",
+    "answer": "The 'COLL/UMPD Incurred Loss' for Rate Matrix F is 3,048,625.",
+    "evidence_hint": "Rate Matrix F row, Incurred Loss column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Incurred Count' for Rate Matrix G?",
+    "answer": "The 'COLL/UMPD Incurred Count' for Rate Matrix G is 625.",
+    "evidence_hint": "Rate Matrix G row, Incurred Count column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Frequency' for Rate Matrix H?",
+    "answer": "The 'COLL/UMPD Frequency' for Rate Matrix H is 6.56%.",
+    "evidence_hint": "Rate Matrix H row, Frequency column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Severity' for Rate Matrix I?",
+    "answer": "The 'COLL/UMPD Severity' for Rate Matrix I is 5,360.",
+    "evidence_hint": "Rate Matrix I row, Severity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Pure Premium' for Rate Matrix J?",
+    "answer": "The 'COLL/UMPD Pure Premium' for Rate Matrix J is 344.",
+    "evidence_hint": "Rate Matrix J row, Pure Premium column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Indicated Relativity' for Rate Matrix K?",
+    "answer": "The 'COLL/UMPD Indicated Relativity' for Rate Matrix K is 0.9084.",
+    "evidence_hint": "Rate Matrix K row, Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Proposed Relativity' for Rate Matrix L?",
+    "answer": "The 'COLL/UMPD Proposed Relativity' for Rate Matrix L is 0.8771.",
+    "evidence_hint": "Rate Matrix L row, Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Earned Car Years' for UW Tier 4 A?",
+    "answer": "The 'COLL/UMPD Earned Car Years' for UW Tier 4 A is 288.",
+    "evidence_hint": "UW Tier 4 A row, Earned Car Years column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Incurred Loss' for UW Tier 4 B?",
+    "answer": "The 'COLL/UMPD Incurred Loss' for UW Tier 4 B is 221,607.",
+    "evidence_hint": "UW Tier 4 B row, Incurred Loss column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Incurred Count' for UW Tier 4 C?",
+    "answer": "The 'COLL/UMPD Incurred Count' for UW Tier 4 C is 39.",
+    "evidence_hint": "UW Tier 4 C row, Incurred Count column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Frequency' for UW Tier 5 A?",
+    "answer": "The 'COLL/UMPD Frequency' for UW Tier 5 A is 4.85%.",
+    "evidence_hint": "UW Tier 5 A row, Frequency column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Severity' for UW Tier 5 B?",
+    "answer": "The 'COLL/UMPD Severity' for UW Tier 5 B is 4,757.",
+    "evidence_hint": "UW Tier 5 B row, Severity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Pure Premium' for UW Tier 5 C?",
+    "answer": "The 'COLL/UMPD Pure Premium' for UW Tier 5 C is 310.",
+    "evidence_hint": "UW Tier 5 C row, Pure Premium column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'COLL/UMPD Proposed Relativity' for UW Tier 5 D?",
+    "answer": "The 'COLL/UMPD Proposed Relativity' for UW Tier 5 D is 0.7471.",
+    "evidence_hint": "UW Tier 5 D row, Proposed Relativity column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Indicated Relativity' for the row with 10,127 'COLL/UMPD Earned Car Years'?",
+    "answer": "The 'COLL/UMPD Indicated Relativity' is 0.7665.",
+    "evidence_hint": "Find 10,127 in Earned Car Years (Rate Matrix E), then look at Indicated Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Proposed Relativity' for the Rate Matrix row with a 'COLL/UMPD Incurred Loss' of 3,048,625.",
+    "answer": "The 'COLL/UMPD Proposed Relativity' is 0.8232.",
+    "evidence_hint": "Find 3,048,625 in Incurred Loss (Rate Matrix F), then look at Proposed Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Severity' for the UW Tier 4 row with 19 'COLL/UMPD Incurred Count'?",
+    "answer": "The 'COLL/UMPD Severity' is 5,208.",
+    "evidence_hint": "Find 19 in Incurred Count (UW Tier 4 A), then look at Severity."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier 5, what is the 'COLL/UMPD Pure Premium' when the 'COLL/UMPD Frequency' is 5.45%?",
+    "answer": "The 'COLL/UMPD Pure Premium' is 259.",
+    "evidence_hint": "Find 5.45% in Frequency (UW Tier 5 B), then look at Pure Premium."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Incurred Loss' for Rate Matrix M, which has a 'COLL/UMPD Frequency' of 7.39%?",
+    "answer": "The 'COLL/UMPD Incurred Loss' is 2,913,827.",
+    "evidence_hint": "Locate Rate Matrix M with 7.39% Frequency, then look at Incurred Loss."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Earned Car Years' for UW Tier 4 D, given its 'COLL/UMPD Severity' is 5,650.",
+    "answer": "The 'COLL/UMPD Earned Car Years' is 529.",
+    "evidence_hint": "Locate UW Tier 4 D with 5,650 Severity, then look at Earned Car Years."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Indicated Relativity' for UW Tier 5 E, which has a 'COLL/UMPD Incurred Count' of 723?",
+    "answer": "The 'COLL/UMPD Indicated Relativity' is 0.8672.",
+    "evidence_hint": "Locate UW Tier 5 E with 723 Incurred Count, then look at Indicated Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "For Rate Matrix N, what is the 'COLL/UMPD Proposed Relativity' corresponding to a 'COLL/UMPD Pure Premium' of 395?",
+    "answer": "The 'COLL/UMPD Proposed Relativity' is 0.9233.",
+    "evidence_hint": "Locate Rate Matrix N with 395 Pure Premium, then look at Proposed Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Frequency' for UW Tier 4 F, which has a 'COLL/UMPD Incurred Loss' of 330,537?",
+    "answer": "The 'COLL/UMPD Frequency' is 9.07%.",
+    "evidence_hint": "Locate UW Tier 4 F with 330,537 Incurred Loss, then look at Frequency."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Severity' for Rate Matrix O, given its 'COLL/UMPD Earned Car Years' is 6,380.",
+    "answer": "The 'COLL/UMPD Severity' is 5,425.",
+    "evidence_hint": "Locate Rate Matrix O with 6,380 Earned Car Years, then look at Severity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Pure Premium' for UW Tier 5 F, which has a 'COLL/UMPD Proposed Relativity' of 0.8727?",
+    "answer": "The 'COLL/UMPD Pure Premium' is 348.",
+    "evidence_hint": "Locate UW Tier 5 F with 0.8727 Proposed Relativity, then look at Pure Premium."
+  },
+  {
+    "level": "L2",
+    "question": "For Rate Matrix P, what is the 'COLL/UMPD Incurred Count' corresponding to a 'COLL/UMPD Indicated Relativity' of 0.8372?",
+    "answer": "The 'COLL/UMPD Incurred Count' is 462.",
+    "evidence_hint": "Locate Rate Matrix P with 0.8372 Indicated Relativity, then look at Incurred Count."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Earned Car Years' for UW Tier 4 H, given its 'COLL/UMPD Frequency' is 9.40%?",
+    "answer": "The 'COLL/UMPD Earned Car Years' is 671.",
+    "evidence_hint": "Locate UW Tier 4 H with 9.40% Frequency, then look at Earned Car Years."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Incurred Loss' for UW Tier 5 G, which has a 'COLL/UMPD Severity' of 5,070.",
+    "answer": "The 'COLL/UMPD Incurred Loss' is 4,351,866.",
+    "evidence_hint": "Locate UW Tier 5 G with 5,070 Severity, then look at Incurred Loss."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Indicated Relativity' for Rate Matrix Q, which has 475 'COLL/UMPD Incurred Count'?",
+    "answer": "The 'COLL/UMPD Indicated Relativity' is 0.9123.",
+    "evidence_hint": "Locate Rate Matrix Q with 475 Incurred Count, then look at Indicated Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "For UW Tier 4 J, what is the 'COLL/UMPD Proposed Relativity' corresponding to a 'COLL/UMPD Pure Premium' of 439?",
+    "answer": "The 'COLL/UMPD Proposed Relativity' is 1.0028.",
+    "evidence_hint": "Locate UW Tier 4 J with 439 Pure Premium, then look at Proposed Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Frequency' for UW Tier 5 H, which has a 'COLL/UMPD Incurred Loss' of 4,124,629?",
+    "answer": "The 'COLL/UMPD Frequency' is 7.36%.",
+    "evidence_hint": "Locate UW Tier 5 H with 4,124,629 Incurred Loss, then look at Frequency."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Severity' for Rate Matrix R, given its 'COLL/UMPD Earned Car Years' is 5,182.",
+    "answer": "The 'COLL/UMPD Severity' is 4,835.",
+    "evidence_hint": "Locate Rate Matrix R with 5,182 Earned Car Years, then look at Severity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Pure Premium' for UW Tier 4 L, which has a 'COLL/UMPD Proposed Relativity' of 1.0068?",
+    "answer": "The 'COLL/UMPD Pure Premium' is 407.",
+    "evidence_hint": "Locate UW Tier 4 L with 1.0068 Proposed Relativity, then look at Pure Premium."
+  },
+  {
+    "level": "L2",
+    "question": "For Rate Matrix S, what is the 'COLL/UMPD Incurred Count' corresponding to a 'COLL/UMPD Indicated Relativity' of 1.0929?",
+    "answer": "The 'COLL/UMPD Incurred Count' is 414.",
+    "evidence_hint": "Locate Rate Matrix S with 1.0929 Indicated Relativity, then look at Incurred Count."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Earned Car Years' for UW Tier 5 I, given its 'COLL/UMPD Frequency' is 6.85%?",
+    "answer": "The 'COLL/UMPD Earned Car Years' is 11,013.",
+    "evidence_hint": "Locate UW Tier 5 I with 6.85% Frequency, then look at Earned Car Years."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Incurred Loss' for Rate Matrix T, which has a 'COLL/UMPD Severity' of 5,638.",
+    "answer": "The 'COLL/UMPD Incurred Loss' is 2,134,870.",
+    "evidence_hint": "Locate Rate Matrix T with 5,638 Severity, then look at Incurred Loss."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Indicated Relativity' for UW Tier 4 N, which has 49 'COLL/UMPD Incurred Count'?",
+    "answer": "The 'COLL/UMPD Indicated Relativity' is 0.9891.",
+    "evidence_hint": "Locate UW Tier 4 N with 49 Incurred Count, then look at Indicated Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "For Rate Matrix U, what is the 'COLL/UMPD Proposed Relativity' corresponding to a 'COLL/UMPD Pure Premium' of 453?",
+    "answer": "The 'COLL/UMPD Proposed Relativity' is 1.0509.",
+    "evidence_hint": "Locate Rate Matrix U with 453 Pure Premium, then look at Proposed Relativity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Frequency' for UW Tier 4 P, which has a 'COLL/UMPD Incurred Loss' of 280,192?",
+    "answer": "The 'COLL/UMPD Frequency' is 9.57%.",
+    "evidence_hint": "Locate UW Tier 4 P with 280,192 Incurred Loss, then look at Frequency."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Severity' for Rate Matrix V, given its 'COLL/UMPD Earned Car Years' is 3,877.",
+    "answer": "The 'COLL/UMPD Severity' is 4,902.",
+    "evidence_hint": "Locate Rate Matrix V with 3,877 Earned Car Years, then look at Severity."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Pure Premium' for UW Tier 4 R, which has a 'COLL/UMPD Proposed Relativity' of 1.0991?",
+    "answer": "The 'COLL/UMPD Pure Premium' is 483.",
+    "evidence_hint": "Locate UW Tier 4 R with 1.0991 Proposed Relativity, then look at Pure Premium."
+  },
+  {
+    "level": "L2",
+    "question": "For Rate Matrix W, what is the 'COLL/UMPD Incurred Count' corresponding to a 'COLL/UMPD Indicated Relativity' of 1.0310?",
+    "answer": "The 'COLL/UMPD Incurred Count' is 298.",
+    "evidence_hint": "Locate Rate Matrix W with 1.0310 Indicated Relativity, then look at Incurred Count."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'COLL/UMPD Earned Car Years' for UW Tier 4 T, given its 'COLL/UMPD Frequency' is 7.51%?",
+    "answer": "The 'COLL/UMPD Earned Car Years' is 467.",
+    "evidence_hint": "Locate UW Tier 4 T with 7.51% Frequency, then look at Earned Car Years."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'COLL/UMPD Incurred Loss' for Rate Matrix X, which has a 'COLL/UMPD Severity' of 4,918.",
+    "answer": "The 'COLL/UMPD Incurred Loss' is 1,546,380.",
+    "evidence_hint": "Locate Rate Matrix X with 4,918 Severity, then look at Incurred Loss."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the highest 'COLL/UMPD Earned Car Years'?",
+    "answer": "Rate Matrix E has the highest 'COLL/UMPD Earned Car Years' at 10,127.",
+    "evidence_hint": "Compare Earned Car Years for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the lowest 'COLL/UMPD Earned Car Years'?",
+    "answer": "Rate Matrix Y has the lowest 'COLL/UMPD Earned Car Years' at 2,322.",
+    "evidence_hint": "Compare Earned Car Years for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'COLL/UMPD Incurred Loss' of Rate Matrix E and F. Which value is higher?",
+    "answer": "Rate Matrix F is higher with 3,048,625 compared to E's 2,991,798.",
+    "evidence_hint": "Compare Incurred Loss for E and F."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total 'COLL/UMPD Incurred Count' for UW Tier 4 A and B combined?",
+    "answer": "The total is 53.",
+    "evidence_hint": "Add Incurred Count for UW Tier 4 A (19) and B (34)."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 4 row has the highest 'COLL/UMPD Frequency'?",
+    "answer": "UW Tier 4 W has the highest 'COLL/UMPD Frequency' at 11.04%.",
+    "evidence_hint": "Compare Frequency values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 5 row has the lowest 'COLL/UMPD Severity'?",
+    "answer": "UW Tier 5 A has the lowest 'COLL/UMPD Severity' at 4,543.",
+    "evidence_hint": "Compare Severity values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Pure Premium' between Rate Matrix G and H?",
+    "answer": "The difference is 53.",
+    "evidence_hint": "Subtract Pure Premium of G (314) from H (367)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in UW Tier 5 has the highest 'COLL/UMPD Indicated Relativity'?",
+    "answer": "UW Tier 5 G has the highest 'COLL/UMPD Indicated Relativity' at 0.9077.",
+    "evidence_hint": "Compare Indicated Relativity values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'COLL/UMPD Proposed Relativity' values for Rate Matrix E and F both below 0.8500?",
+    "answer": "Yes, E is 0.7736 and F is 0.8232, both of which are below 0.8500.",
+    "evidence_hint": "Check Proposed Relativity for E and F."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of 'COLL/UMPD Earned Car Years' for UW Tier 5 A and B.",
+    "answer": "The sum is 14,085.",
+    "evidence_hint": "Add Earned Car Years for UW Tier 5 A (5,332) and B (8,753)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the highest 'COLL/UMPD Severity'?",
+    "answer": "Rate Matrix T has the highest 'COLL/UMPD Severity' at 5,638.",
+    "evidence_hint": "Compare Severity values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 4 row has the lowest 'COLL/UMPD Incurred Loss'?",
+    "answer": "UW Tier 4 A has the lowest 'COLL/UMPD Incurred Loss' at 99,179.",
+    "evidence_hint": "Compare Incurred Loss values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Incurred Count' between UW Tier 5 C and D?",
+    "answer": "The difference is 28.",
+    "evidence_hint": "Subtract Incurred Count of D (592) from C (620)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in the Rate Matrix section (E to Y) has the highest 'COLL/UMPD Pure Premium'?",
+    "answer": "Rate Matrix Y has the highest 'COLL/UMPD Pure Premium' at 589.",
+    "evidence_hint": "Compare Pure Premium values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'COLL/UMPD Indicated Relativity' higher for UW Tier 4 C or D?",
+    "answer": "It is higher for UW Tier 4 D, which is 0.9520 compared to C's 0.9035.",
+    "evidence_hint": "Compare Indicated Relativity for UW Tier 4 C and D."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'COLL/UMPD Incurred Loss' for Rate Matrix Y and UW Tier 4 A.",
+    "answer": "The total is 1,467,662.",
+    "evidence_hint": "Add Incurred Loss for Rate Matrix Y (1,368,483) and UW Tier 4 A (99,179)."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 5 row has the highest 'COLL/UMPD Earned Car Years'?",
+    "answer": "UW Tier 5 G has the highest 'COLL/UMPD Earned Car Years' at 11,978.",
+    "evidence_hint": "Compare Earned Car Years values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the lowest 'COLL/UMPD Frequency'?",
+    "answer": "Rate Matrix E has the lowest 'COLL/UMPD Frequency' at 5.94%.",
+    "evidence_hint": "Compare Frequency values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Severity' between UW Tier 4 E and F?",
+    "answer": "The difference is 313.",
+    "evidence_hint": "Subtract Severity of F (5,689) from E (6,002)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in UW Tier 4 has the highest 'COLL/UMPD Pure Premium'?",
+    "answer": "UW Tier 4 S has the highest 'COLL/UMPD Pure Premium' at 637.",
+    "evidence_hint": "Compare Pure Premium values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'COLL/UMPD Proposed Relativity' values for UW Tier 5 H and I both above 0.8900?",
+    "answer": "Yes, H is 0.8911 and I is 0.8931, both of which are above 0.8900.",
+    "evidence_hint": "Check Proposed Relativity for UW Tier 5 H and I."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of 'COLL/UMPD Incurred Count' for Rate Matrix E, F, and G.",
+    "answer": "The sum is 1,791.",
+    "evidence_hint": "Add Incurred Count for E (601), F (565), and G (625)."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 4 row has the lowest 'COLL/UMPD Earned Car Years'?",
+    "answer": "UW Tier 4 Y has the lowest 'COLL/UMPD Earned Car Years' at 261.",
+    "evidence_hint": "Compare Earned Car Years values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 5 row has the highest 'COLL/UMPD Incurred Loss'?",
+    "answer": "UW Tier 5 G has the highest 'COLL/UMPD Incurred Loss' at 4,351,866.",
+    "evidence_hint": "Compare Incurred Loss values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Frequency' between Rate Matrix I and J?",
+    "answer": "The difference is 0.49%.",
+    "evidence_hint": "Subtract Frequency of I (6.44%) from J (6.93%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in the Rate Matrix section (E to Y) has the lowest 'COLL/UMPD Indicated Relativity'?",
+    "answer": "Rate Matrix E has the lowest 'COLL/UMPD Indicated Relativity' at 0.7665.",
+    "evidence_hint": "Compare Indicated Relativity values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'COLL/UMPD Severity' higher for UW Tier 5 A or B?",
+    "answer": "It is higher for UW Tier 5 B, which is 4,757 compared to A's 4,543.",
+    "evidence_hint": "Compare Severity for UW Tier 5 A and B."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'COLL/UMPD Pure Premium' for UW Tier 4 X and Y.",
+    "answer": "The total is 926.",
+    "evidence_hint": "Add Pure Premium for UW Tier 4 X (361) and Y (565)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the highest 'COLL/UMPD Incurred Count'?",
+    "answer": "Rate Matrix G has the highest 'COLL/UMPD Incurred Count' at 625.",
+    "evidence_hint": "Compare Incurred Count values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 4 row has the lowest 'COLL/UMPD Frequency'?",
+    "answer": "UW Tier 4 E has the lowest 'COLL/UMPD Frequency' at 5.54%.",
+    "evidence_hint": "Compare Frequency values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Earned Car Years' between UW Tier 5 E and F?",
+    "answer": "The difference is 194.",
+    "evidence_hint": "Subtract Earned Car Years of E (10,724) from F (10,918)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in UW Tier 5 has the lowest 'COLL/UMPD Pure Premium'?",
+    "answer": "UW Tier 5 A has the lowest 'COLL/UMPD Pure Premium' at 220.",
+    "evidence_hint": "Compare Pure Premium values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'COLL/UMPD Indicated Relativity' values for Rate Matrix K and L both above 0.8000?",
+    "answer": "Yes, K is 0.9084 and L is 0.8242, both of which are above 0.8000.",
+    "evidence_hint": "Check Indicated Relativity for Rate Matrix K and L."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of 'COLL/UMPD Incurred Loss' for UW Tier 4 B and C.",
+    "answer": "The sum is 450,565.",
+    "evidence_hint": "Add Incurred Loss for UW Tier 4 B (221,607) and C (228,958)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the lowest 'COLL/UMPD Severity'?",
+    "answer": "Rate Matrix R has the lowest 'COLL/UMPD Severity' at 4,835.",
+    "evidence_hint": "Compare Severity values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 5 row has the highest 'COLL/UMPD Frequency'?",
+    "answer": "UW Tier 5 H has the highest 'COLL/UMPD Frequency' at 7.36%.",
+    "evidence_hint": "Compare Frequency values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Incurred Count' between Rate Matrix M and N?",
+    "answer": "The difference is 59.",
+    "evidence_hint": "Subtract Incurred Count of N (485) from M (544)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in UW Tier 4 has the highest 'COLL/UMPD Indicated Relativity'?",
+    "answer": "UW Tier 4 W has the highest 'COLL/UMPD Indicated Relativity' at 1.5169.",
+    "evidence_hint": "Compare Indicated Relativity values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'COLL/UMPD Proposed Relativity' higher for UW Tier 5 C or D?",
+    "answer": "It is higher for UW Tier 5 D, which is 0.7471 compared to C's 0.7451.",
+    "evidence_hint": "Compare Proposed Relativity for UW Tier 5 C and D."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'COLL/UMPD Earned Car Years' for Rate Matrix E and UW Tier 5 A.",
+    "answer": "The total is 15,459.",
+    "evidence_hint": "Add Earned Car Years for Rate Matrix E (10,127) and UW Tier 5 A (5,332)."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 4 row has the highest 'COLL/UMPD Severity'?",
+    "answer": "UW Tier 4 B has the highest 'COLL/UMPD Severity' at 6,500.",
+    "evidence_hint": "Compare Severity values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the lowest 'COLL/UMPD Pure Premium'?",
+    "answer": "Rate Matrix E has the lowest 'COLL/UMPD Pure Premium' at 295.",
+    "evidence_hint": "Compare Pure Premium values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Frequency' between UW Tier 5 G and H?",
+    "answer": "The difference is 0.19%.",
+    "evidence_hint": "Subtract Frequency of G (7.17%) from H (7.36%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in UW Tier 5 has the lowest 'COLL/UMPD Incurred Count'?",
+    "answer": "UW Tier 5 A has the lowest 'COLL/UMPD Incurred Count' at 258.",
+    "evidence_hint": "Compare Incurred Count values in the UW Tier 5 section."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'COLL/UMPD Proposed Relativity' values for Rate Matrix X and Y both above 1.0000?",
+    "answer": "Yes, X is 1.0799 and Y is 1.2328, both of which are above 1.0000.",
+    "evidence_hint": "Check Proposed Relativity for Rate Matrix X and Y."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of 'COLL/UMPD Pure Premium' for UW Tier 4 D and E.",
+    "answer": "The sum is 771.",
+    "evidence_hint": "Add Pure Premium for UW Tier 4 D (439) and E (332)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Rate Matrix row (from E to Y) has the highest 'COLL/UMPD Proposed Relativity'?",
+    "answer": "Rate Matrix Y has the highest 'COLL/UMPD Proposed Relativity' at 1.2328.",
+    "evidence_hint": "Compare Proposed Relativity values for rows E through Y."
+  },
+  {
+    "level": "L3",
+    "question": "Which UW Tier 4 row has the lowest 'COLL/UMPD Indicated Relativity'?",
+    "answer": "UW Tier 4 A has the lowest 'COLL/UMPD Indicated Relativity' at 0.6707.",
+    "evidence_hint": "Compare Indicated Relativity values in the UW Tier 4 section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in 'COLL/UMPD Earned Car Years' between Rate Matrix O and P?",
+    "answer": "The difference is 142.",
+    "evidence_hint": "Subtract Earned Car Years of O (6,380) from P (6,522)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row in UW Tier 5 has the highest 'COLL/UMPD Proposed Relativity'?",
+    "answer": "UW Tier 5 I has the highest 'COLL/UMPD Proposed Relativity' at 0.8931.",
+    "evidence_hint": "Compare Proposed Relativity values in the UW Tier 5 section."
+  }
+]

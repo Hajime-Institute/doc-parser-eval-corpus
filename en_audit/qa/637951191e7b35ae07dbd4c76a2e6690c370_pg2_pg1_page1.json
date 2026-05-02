@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 2?",
+    "answer": "Table 2. Control of volunteer RR 2Xtend alfalfa with dicamba, 2,4-D and glufosinate systems in no-till soybean at Rochester, MN in 2018.",
+    "evidence_hint": "Top of the page, table header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the pest name evaluated in the table?",
+    "answer": "VOLUNTEER ALFALFA.",
+    "evidence_hint": "Row labeled 'Pest Name'."
+  },
+  {
+    "level": "L1",
+    "question": "What are the rating dates listed in the table?",
+    "answer": "Jun-14-2018, Jun-22-2018, Jun-27-2018, Jul-6-2018, Jul-11-2018, and Jul-17-2018.",
+    "evidence_hint": "Row labeled 'Rating Date'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the rating dates?",
+    "answer": "PERCENT CONTROL (%).",
+    "evidence_hint": "Row below the rating dates."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate of SONIC in Treatment 1?",
+    "answer": "6.4 oz wt/a.",
+    "evidence_hint": "Treatment 1 row, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the application code for NIS in Treatment 1?",
+    "answer": "C.",
+    "evidence_hint": "Treatment 1, NIS row, Appl column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate of LIBERTY 280 in Treatment 6?",
+    "answer": "32 fl oz/a.",
+    "evidence_hint": "Treatment 6 row, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent control for Treatment 1 on Jun-14-2018?",
+    "answer": "24 d.",
+    "evidence_hint": "Treatment 1 row, Jun-14-2018 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent control for Treatment 2 on Jul-17-2018?",
+    "answer": "99 a.",
+    "evidence_hint": "Treatment 2 row, Jul-17-2018 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LSD P=.10 value for Jun-14-2018?",
+    "answer": "2.7.",
+    "evidence_hint": "Bottom row 'LSD P=.10', Jun-14-2018 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LSD P=.10 value for Jul-17-2018?",
+    "answer": "1.5.",
+    "evidence_hint": "Bottom row 'LSD P=.10', Jul-17-2018 column."
+  },
+  {
+    "level": "L1",
+    "question": "Which treatments are not shown in the table according to the footnote?",
+    "answer": "Treatments 8 and 12, untreated checks, are not shown in table.",
+    "evidence_hint": "First footnote at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What does the footnote say about means followed by the same letter?",
+    "answer": "Means followed by same letter or symbol do not significantly differ (P=.10, LSD).",
+    "evidence_hint": "Second footnote at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate of ENLIST DUO in Treatment 4?",
+    "answer": "75 fl oz/a.",
+    "evidence_hint": "Treatment 4 row, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the application code for EVERPREX in Treatment 4?",
+    "answer": "D.",
+    "evidence_hint": "Treatment 4, EVERPREX row, Appl column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate of FEXAPAN in the first listing of Treatment 9?",
+    "answer": "44 fl oz/a.",
+    "evidence_hint": "Treatment 9, first FEXAPAN row, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate of CLASS ACT RIDION in Treatment 9?",
+    "answer": "1.0 % v/v.",
+    "evidence_hint": "Treatment 9, CLASS ACT RIDION row, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent control for Treatment 5 on Jun-14-2018?",
+    "answer": "0 e.",
+    "evidence_hint": "Treatment 5 row, Jun-14-2018 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent control for Treatment 7 on Jun-22-2018?",
+    "answer": "97 a.",
+    "evidence_hint": "Treatment 7 row, Jun-22-2018 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate of WARRANT in Treatment 11?",
+    "answer": "3 pt/a.",
+    "evidence_hint": "Treatment 11, WARRANT row, Rate column."
+  },
+  {
+    "level": "L2",
+    "question": "Which treatments have the highest percent control on Jun-14-2018?",
+    "answer": "Treatments 9 and 10, both with 94 a.",
+    "evidence_hint": "Compare all values in the Jun-14-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control of Treatment 3 on Jul-6-2018, and what letter follows it?",
+    "answer": "94 bcd.",
+    "evidence_hint": "Locate Treatment 3 and cross-reference with Jul-6-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "In the PRE (6/4/18) / POST II (6/23/18) group, which treatment has the lowest control on Jul-17-2018?",
+    "answer": "Treatment 1, with 58 d.",
+    "evidence_hint": "Filter by the first timing group, check Jul-17-2018 column for minimum value."
+  },
+  {
+    "level": "L2",
+    "question": "What are the components of Treatment 2?",
+    "answer": "SONIC, ENLIST DUO, and N-PAK AMS.",
+    "evidence_hint": "List all items under Treatment 2."
+  },
+  {
+    "level": "L2",
+    "question": "What are the components of Treatment 5?",
+    "answer": "ENLIST DUO, N-PAK AMS, EVERPREX, 2,4-D CHOLINE SALT, LIBERTY 280, and N-PAK AMS.",
+    "evidence_hint": "List all items under Treatment 5."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the percent control of Treatment 1 and Treatment 2 on Jun-27-2018.",
+    "answer": "Treatment 1 has 78 d, while Treatment 2 has 60 e.",
+    "evidence_hint": "Lookup Jun-27-2018 values for Treatments 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the application code for the second listing of LIBERTY 280 in Treatment 6?",
+    "answer": "C.",
+    "evidence_hint": "Locate the second LIBERTY 280 under Treatment 6 and check the Appl column."
+  },
+  {
+    "level": "L2",
+    "question": "Which treatments are in the PRE (6/4/18) / POST III (6/29/18) group?",
+    "answer": "Treatments 3 and 4.",
+    "evidence_hint": "Look under the PRE (6/4/18) / POST III (6/29/18) header."
+  },
+  {
+    "level": "L2",
+    "question": "Which treatments are in the POST I (6/15/18) / POST IV (7/6/18) group?",
+    "answer": "Treatments 5, 7, and 11.",
+    "evidence_hint": "Look under the POST I (6/15/18) / POST IV (7/6/18) header."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 11 on Jul-11-2018?",
+    "answer": "98 a.",
+    "evidence_hint": "Locate Treatment 11 and cross-reference with Jul-11-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate and application code for DRA in the first listing of Treatment 10?",
+    "answer": "0.5 % v/v, Application code A.",
+    "evidence_hint": "Locate first DRA under Treatment 10, check Rate and Appl columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 4 on Jun-27-2018?",
+    "answer": "86 b.",
+    "evidence_hint": "Locate Treatment 4 and cross-reference with Jun-27-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the LSD P=.10 value for Jun-22-2018?",
+    "answer": "2.1.",
+    "evidence_hint": "Bottom row 'LSD P=.10', Jun-22-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the LSD P=.10 value for Jul-6-2018?",
+    "answer": "4.2.",
+    "evidence_hint": "Bottom row 'LSD P=.10', Jul-6-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 9 on Jul-17-2018?",
+    "answer": "97 b.",
+    "evidence_hint": "Locate Treatment 9 and cross-reference with Jul-17-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the application code for 2,4-D CHOLINE SALT in Treatment 4?",
+    "answer": "D.",
+    "evidence_hint": "Locate 2,4-D CHOLINE SALT under Treatment 4, check Appl column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the application code for 2,4-D CHOLINE SALT in Treatment 5?",
+    "answer": "E.",
+    "evidence_hint": "Locate 2,4-D CHOLINE SALT under Treatment 5, check Appl column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate of N-PAK AMS in Treatment 7?",
+    "answer": "2.5 % v/v.",
+    "evidence_hint": "Locate N-PAK AMS under Treatment 7, check Rate column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 6 on Jun-22-2018?",
+    "answer": "80 e.",
+    "evidence_hint": "Locate Treatment 6 and cross-reference with Jun-22-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 10 on Jun-14-2018?",
+    "answer": "94 a.",
+    "evidence_hint": "Locate Treatment 10 and cross-reference with Jun-14-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 5 on Jul-11-2018?",
+    "answer": "99 a.",
+    "evidence_hint": "Locate Treatment 5 and cross-reference with Jul-11-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 7 on Jul-17-2018?",
+    "answer": "99 a.",
+    "evidence_hint": "Locate Treatment 7 and cross-reference with Jul-17-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 11 on Jun-22-2018?",
+    "answer": "70 f.",
+    "evidence_hint": "Locate Treatment 11 and cross-reference with Jun-22-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate of ABUNDIT EDGE in the first listing of Treatment 11?",
+    "answer": "32 fl oz/a.",
+    "evidence_hint": "Locate first ABUNDIT EDGE under Treatment 11, check Rate column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate of ABUNDIT EDGE in the second listing of Treatment 11?",
+    "answer": "32 fl oz/a.",
+    "evidence_hint": "Locate second ABUNDIT EDGE under Treatment 11, check Rate column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the application code for WARRANT ULTRA in Treatment 6?",
+    "answer": "A.",
+    "evidence_hint": "Locate WARRANT ULTRA under Treatment 6, check Appl column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the application code for WARRANT ULTRA in Treatment 7?",
+    "answer": "E.",
+    "evidence_hint": "Locate WARRANT ULTRA under Treatment 7, check Appl column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 3 on Jun-14-2018?",
+    "answer": "87 b.",
+    "evidence_hint": "Locate Treatment 3 and cross-reference with Jun-14-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 4 on Jul-17-2018?",
+    "answer": "99 a.",
+    "evidence_hint": "Locate Treatment 4 and cross-reference with Jul-17-2018 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent control for Treatment 9 on Jun-27-2018?",
+    "answer": "95 a.",
+    "evidence_hint": "Locate Treatment 9 and cross-reference with Jun-27-2018 column."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments are listed under the PRE (6/4/18) / POST II (6/23/18) timing?",
+    "answer": "Three treatments (1, 2, and 6).",
+    "evidence_hint": "Count the numbered treatments under the first timing header."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments are listed under the POST I (6/15/18) / POST IV (7/6/18) timing?",
+    "answer": "Three treatments (5, 7, and 11).",
+    "evidence_hint": "Count the numbered treatments under the last timing header."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments show the greatest increase in percent control from Jun-14-2018 to Jul-17-2018?",
+    "answer": "Treatments 5 and 7, both increasing from 0 to 99 (an increase of 99%).",
+    "evidence_hint": "Calculate the difference between Jul-17 and Jun-14 for all treatments and find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments show a decrease in percent control from Jun-27-2018 to Jul-6-2018?",
+    "answer": "Treatments 1, 6, 7, 9, and 10.",
+    "evidence_hint": "Compare Jun-27 and Jul-6 values for all treatments; identify those where Jul-6 is lower."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average percent control of Treatments 1, 2, and 6 on Jun-14-2018?",
+    "answer": "43.33%.",
+    "evidence_hint": "Sum the values (24 + 24 + 82) and divide by 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 9 and Treatment 10 on Jun-22-2018?",
+    "answer": "1%.",
+    "evidence_hint": "Subtract Treatment 9 (95) from Treatment 10 (96)."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments have a percent control of 0 on Jun-14-2018?",
+    "answer": "Treatments 5, 7, and 11.",
+    "evidence_hint": "Scan the Jun-14-2018 column for the value 0."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the timing groups, why do Treatments 5, 7, and 11 have 0 percent control on Jun-14-2018?",
+    "answer": "They are in the POST I (6/15/18) timing group, meaning the first application occurred after the June 14 rating date.",
+    "evidence_hint": "Correlate the 0 values with the POST I (6/15/18) header above those treatments."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of components listed for Treatment 11?",
+    "answer": "9 components.",
+    "evidence_hint": "Count all rows under Treatment 11."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of components listed for Treatment 10?",
+    "answer": "9 components.",
+    "evidence_hint": "Count all rows under Treatment 10."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatment has the highest percent control on Jul-17-2018 among the PRE (6/4/18) / POST II (6/23/18) group?",
+    "answer": "Treatment 2, with 99%.",
+    "evidence_hint": "Filter by the first timing group, find the maximum value in the Jul-17-2018 column."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatment has the lowest percent control on Jul-17-2018 among all treatments?",
+    "answer": "Treatment 1, with 58%.",
+    "evidence_hint": "Scan the entire Jul-17-2018 column for the minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments achieve 99% control on Jul-17-2018?",
+    "answer": "Five treatments.",
+    "evidence_hint": "Count the occurrences of '99' in the Jul-17-2018 column."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments achieve 99% control on Jul-17-2018?",
+    "answer": "Treatments 2, 3, 4, 5, and 7.",
+    "evidence_hint": "Identify the treatment numbers corresponding to '99' in the Jul-17-2018 column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the LSD P=.10 value between Jun-14-2018 and Jul-17-2018?",
+    "answer": "1.2.",
+    "evidence_hint": "Subtract the Jul-17 LSD (1.5) from the Jun-14 LSD (2.7)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the LSD P=.10 values for all six rating dates?",
+    "answer": "15.5.",
+    "evidence_hint": "Add 2.7 + 2.1 + 2.5 + 4.2 + 2.5 + 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which rating date has the highest LSD P=.10 value?",
+    "answer": "Jul-6-2018, with 4.2.",
+    "evidence_hint": "Find the maximum value in the bottom LSD row."
+  },
+  {
+    "level": "L3",
+    "question": "Which rating date has the lowest LSD P=.10 value?",
+    "answer": "Jul-17-2018, with 1.5.",
+    "evidence_hint": "Find the minimum value in the bottom LSD row."
+  },
+  {
+    "level": "L3",
+    "question": "How many times is N-PAK AMS listed across all treatments?",
+    "answer": "10 times.",
+    "evidence_hint": "Count every occurrence of 'N-PAK AMS' in the Treatment column."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments include ENLIST DUO?",
+    "answer": "Treatments 2, 3, 4, and 5.",
+    "evidence_hint": "Scan the Treatment column for 'ENLIST DUO' and note the corresponding treatment numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments include LIBERTY 280?",
+    "answer": "Treatments 6, 4, 5, and 7.",
+    "evidence_hint": "Scan the Treatment column for 'LIBERTY 280' and note the corresponding treatment numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments include FEXAPAN?",
+    "answer": "Treatments 9, 10, and 11.",
+    "evidence_hint": "Scan the Treatment column for 'FEXAPAN' and note the corresponding treatment numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments include SONIC?",
+    "answer": "Treatments 1, 2, 3, and 10.",
+    "evidence_hint": "Scan the Treatment column for 'SONIC' and note the corresponding treatment numbers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 4 and Treatment 3 on Jun-14-2018?",
+    "answer": "1%.",
+    "evidence_hint": "Subtract Treatment 3 (87) from Treatment 4 (88)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 4 and Treatment 3 on Jun-22-2018?",
+    "answer": "3%.",
+    "evidence_hint": "Subtract Treatment 3 (86) from Treatment 4 (89)."
+  },
+  {
+    "level": "L3",
+    "question": "In Treatment 1, what is the ratio of the rate of N-PAK AMS to NIS?",
+    "answer": "5 to 1.",
+    "evidence_hint": "Divide the rate of N-PAK AMS (2.5) by the rate of NIS (0.5)."
+  },
+  {
+    "level": "L3",
+    "question": "In Treatment 9, what is the total rate of FEXAPAN applied across both applications?",
+    "answer": "66 fl oz/a.",
+    "evidence_hint": "Add the two FEXAPAN rates in Treatment 9: 44 + 22."
+  },
+  {
+    "level": "L3",
+    "question": "In Treatment 10, what is the total rate of FEXAPAN applied across both applications?",
+    "answer": "66 fl oz/a.",
+    "evidence_hint": "Add the two FEXAPAN rates in Treatment 10: 44 + 22."
+  },
+  {
+    "level": "L3",
+    "question": "In Treatment 11, what is the total rate of FEXAPAN applied across both applications?",
+    "answer": "44 fl oz/a.",
+    "evidence_hint": "Add the two FEXAPAN rates in Treatment 11: 22 + 22."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatment in the PRE (6/4/18) / POST IV (7/6/18) group has the highest control on Jul-6-2018?",
+    "answer": "Treatment 10, with 92%.",
+    "evidence_hint": "Compare Jul-6 values for Treatments 9 and 10; 92 > 90."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatment in the POST I (6/15/18) / POST IV (7/6/18) group has the highest control on Jun-22-2018?",
+    "answer": "Treatment 7, with 97%.",
+    "evidence_hint": "Compare Jun-22 values for Treatments 5, 7, and 11; 97 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 7 and Treatment 5 on Jun-22-2018?",
+    "answer": "27%.",
+    "evidence_hint": "Subtract Treatment 5 (70) from Treatment 7 (97)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 7 and Treatment 11 on Jun-22-2018?",
+    "answer": "27%.",
+    "evidence_hint": "Subtract Treatment 11 (70) from Treatment 7 (97)."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments have a percent control of 96 or higher on Jun-27-2018?",
+    "answer": "Four treatments.",
+    "evidence_hint": "Count values >= 96 in the Jun-27-2018 column (Treatments 6, 10, 5, 7)."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments have a percent control of 96 or higher on Jun-27-2018?",
+    "answer": "Treatments 5, 6, 7, and 10.",
+    "evidence_hint": "Identify the treatments with values >= 96 in the Jun-27-2018 column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average percent control for Treatment 4 across all six rating dates?",
+    "answer": "93.33%.",
+    "evidence_hint": "Sum the values (88+89+86+99+99+99) and divide by 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average percent control for Treatment 1 across all six rating dates?",
+    "answer": "50.17%.",
+    "evidence_hint": "Sum the values (24+13+78+68+60+58) and divide by 6."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments have the most components listed?",
+    "answer": "Treatments 10 and 11, each with 9 components.",
+    "evidence_hint": "Count the rows for each treatment; 10 and 11 have the highest count."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatment has the fewest components listed?",
+    "answer": "Treatment 2, with 3 components.",
+    "evidence_hint": "Count the rows for each treatment; Treatment 2 has the lowest count."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments use application code 'A' at least once?",
+    "answer": "Seven treatments (1, 2, 3, 4, 6, 9, 10).",
+    "evidence_hint": "Scan the Appl column for 'A' and count the unique treatments."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments use application code 'B' at least once?",
+    "answer": "Three treatments (5, 7, 11).",
+    "evidence_hint": "Scan the Appl column for 'B' and count the unique treatments."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments use application code 'C' at least once?",
+    "answer": "Three treatments (1, 2, 6).",
+    "evidence_hint": "Scan the Appl column for 'C' and count the unique treatments."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments use application code 'D' at least once?",
+    "answer": "Two treatments (3, 4).",
+    "evidence_hint": "Scan the Appl column for 'D' and count the unique treatments."
+  },
+  {
+    "level": "L3",
+    "question": "How many treatments use application code 'E' at least once?",
+    "answer": "Five treatments (5, 7, 9, 10, 11).",
+    "evidence_hint": "Scan the Appl column for 'E' and count the unique treatments."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 2 and Treatment 1 on Jul-6-2018?",
+    "answer": "27%.",
+    "evidence_hint": "Subtract Treatment 1 (68) from Treatment 2 (95)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 2 and Treatment 1 on Jul-11-2018?",
+    "answer": "38%.",
+    "evidence_hint": "Subtract Treatment 1 (60) from Treatment 2 (98)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent control between Treatment 2 and Treatment 1 on Jul-17-2018?",
+    "answer": "41%.",
+    "evidence_hint": "Subtract Treatment 1 (58) from Treatment 2 (99)."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatments show the smallest absolute change in percent control between Jun-14-2018 and Jun-22-2018?",
+    "answer": "Treatments 3, 4, and 9, each with a change of 1%.",
+    "evidence_hint": "Calculate the absolute difference between Jun-14 and Jun-22 for all treatments and find the minimum."
+  },
+  {
+    "level": "L3",
+    "question": "Which treatment shows the largest change in percent control between Jun-14-2018 and Jun-22-2018?",
+    "answer": "Treatment 7, with an increase of 97%.",
+    "evidence_hint": "Calculate the absolute difference between Jun-14 and Jun-22 for all treatments and find the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Are the means for Treatment 9 and Treatment 10 significantly different on Jun-14-2018?",
+    "answer": "No, because both are followed by the letter 'a'.",
+    "evidence_hint": "Check the letters next to the values (94 a for both) and apply the footnote rule."
+  }
+]

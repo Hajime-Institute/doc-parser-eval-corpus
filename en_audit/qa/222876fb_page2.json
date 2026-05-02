@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Supply Voltage (VDD) absolute maximum rating?",
+    "answer": "4V",
+    "evidence_hint": "Supply Voltage (VDD) ..................................................4V"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Power Dissipation absolute maximum rating?",
+    "answer": "1500mW",
+    "evidence_hint": "Power Dissipation .............................................1500mW"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Storage Temperature Range?",
+    "answer": "-65°C to 125°C",
+    "evidence_hint": "Storage Temperature Range ................... –65°C to 125°C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Operating Temperature Range for LTC2228C?",
+    "answer": "0°C to 70°C",
+    "evidence_hint": "LTC2228C, LTC2227C, LTC2226C............. 0°C to 70°C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Operating Temperature Range for LTC2226I?",
+    "answer": "-40°C to 85°C",
+    "evidence_hint": "LTC2228I, LTC2227I, LTC2226I ............ –40°C to 85°C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the package type shown in the Pin Configuration?",
+    "answer": "UH PACKAGE, 32-LEAD (5mm x 5mm) PLASTIC QFN",
+    "evidence_hint": "UH PACKAGE 32-LEAD (5mm  5mm) PLASTIC QFN"
+  },
+  {
+    "level": "L1",
+    "question": "What is the TJMAX value for the UH package?",
+    "answer": "125°C",
+    "evidence_hint": "TJMAX = 125°C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the θJA value for the UH package?",
+    "answer": "34°C/W",
+    "evidence_hint": "θJA = 34°C/W"
+  },
+  {
+    "level": "L1",
+    "question": "What pin number is AIN+?",
+    "answer": "1",
+    "evidence_hint": "AIN+ 1"
+  },
+  {
+    "level": "L1",
+    "question": "What pin number is SENSE?",
+    "answer": "30",
+    "evidence_hint": "SENSE 30"
+  },
+  {
+    "level": "L1",
+    "question": "What is the part marking for LTC2228CUH#PBF?",
+    "answer": "2228",
+    "evidence_hint": "LTC2228CUH#PBF | LTC2228CUH#TRPBF | 2228"
+  },
+  {
+    "level": "L1",
+    "question": "What is the tape and reel part number for LTC2227IUH#PBF?",
+    "answer": "LTC2227IUH#TRPBF",
+    "evidence_hint": "LTC2227IUH#PBF | LTC2227IUH#TRPBF"
+  },
+  {
+    "level": "L1",
+    "question": "What is the package description for LTC2226CUH?",
+    "answer": "32-Lead (5mm x 5mm) Plastic QFN",
+    "evidence_hint": "LTC2226CUH | LTC2226CUH#TR | 2226 | 32-Lead (5mm × 5mm) Plastic QFN"
+  },
+  {
+    "level": "L1",
+    "question": "What URL is provided for more information on lead free part marking?",
+    "answer": "http://www.linear.com/leadfree/",
+    "evidence_hint": "For more information on lead free part marking, go to: http://www.linear.com/leadfree/"
+  },
+  {
+    "level": "L1",
+    "question": "What URL is provided for tape and reel specifications?",
+    "answer": "http://www.linear.com/tapeandreel/",
+    "evidence_hint": "For more information on tape and reel specifications, go to: http://www.linear.com/tapeandreel/"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Digital Output Ground Voltage (OGND) range?",
+    "answer": "-0.3V to 1V",
+    "evidence_hint": "Digital Output Ground Voltage (OGND) ........ –0.3V to 1V"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Analog Input Voltage range?",
+    "answer": "-0.3V to (VDD + 0.3V)",
+    "evidence_hint": "Analog Input Voltage (Note 3) .......–0.3V to (VDD + 0.3V)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Digital Output Voltage range?",
+    "answer": "-0.3V to (OVDD + 0.3V)",
+    "evidence_hint": "Digital Output Voltage ................ –0.3V to (OVDD + 0.3V)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exposed pad (pin 33) connected to?",
+    "answer": "GND",
+    "evidence_hint": "EXPOSED PAD (PIN 33) IS GND"
+  },
+  {
+    "level": "L1",
+    "question": "How is the temperature grade identified according to the footnote?",
+    "answer": "By a label on the shipping container.",
+    "evidence_hint": "*The temperature grade is identified by a label on the shipping container."
+  },
+  {
+    "level": "L2",
+    "question": "Which pins are labeled as REFH?",
+    "answer": "Pins 3 and 4.",
+    "evidence_hint": "REFH 3, REFH 4"
+  },
+  {
+    "level": "L2",
+    "question": "Which pins are labeled as REFL?",
+    "answer": "Pins 5 and 6.",
+    "evidence_hint": "REFL 5, REFL 6"
+  },
+  {
+    "level": "L2",
+    "question": "Which pins are labeled as VDD?",
+    "answer": "Pins 7 and 32.",
+    "evidence_hint": "VDD 7, VDD 32"
+  },
+  {
+    "level": "L2",
+    "question": "Which pins are labeled as NC?",
+    "answer": "Pins 12 and 13.",
+    "evidence_hint": "NC 12, NC 13"
+  },
+  {
+    "level": "L2",
+    "question": "What is the tape and reel part number for the lead based finish part with part marking 2227 and temperature range 0°C to 70°C?",
+    "answer": "LTC2227CUH#TR",
+    "evidence_hint": "LTC2227CUH | LTC2227CUH#TR | 2227 | 32-Lead (5mm × 5mm) Plastic QFN | 0°C to 70°C"
+  },
+  {
+    "level": "L2",
+    "question": "What is the lead free finish part number for part marking 2226 and temperature range -40°C to 85°C?",
+    "answer": "LTC2226IUH#PBF",
+    "evidence_hint": "LTC2226IUH#PBF | LTC2226IUH#TRPBF | 2226 | 32-Lead (5mm × 5mm) Plastic QFN | –40°C to 85°C"
+  },
+  {
+    "level": "L2",
+    "question": "What is the temperature range for the lead based finish part LTC2228IUH?",
+    "answer": "-40°C to 85°C",
+    "evidence_hint": "LTC2228IUH | LTC2228IUH#TR | 2228 | 32-Lead (5mm × 5mm) Plastic QFN | –40°C to 85°C"
+  },
+  {
+    "level": "L2",
+    "question": "What is the part marking for the lead free finish part with tape and reel LTC2227CUH#TRPBF?",
+    "answer": "2227",
+    "evidence_hint": "LTC2227CUH#PBF | LTC2227CUH#TRPBF | 2227"
+  },
+  {
+    "level": "L2",
+    "question": "What is the package description for the part with tape and reel LTC2228IUH#TR?",
+    "answer": "32-Lead (5mm x 5mm) Plastic QFN",
+    "evidence_hint": "LTC2228IUH | LTC2228IUH#TR | 2228 | 32-Lead (5mm × 5mm) Plastic QFN"
+  },
+  {
+    "level": "L2",
+    "question": "What is the operating temperature range for the part with tape and reel LTC2226CUH#TRPBF?",
+    "answer": "0°C to 70°C",
+    "evidence_hint": "LTC2226CUH#PBF | LTC2226CUH#TRPBF | 2226 | 32-Lead (5mm × 5mm) Plastic QFN | 0°C to 70°C"
+  },
+  {
+    "level": "L2",
+    "question": "What is the tape and reel part number for the lead free finish part LTC2228IUH#PBF?",
+    "answer": "LTC2228IUH#TRPBF",
+    "evidence_hint": "LTC2228IUH#PBF | LTC2228IUH#TRPBF"
+  },
+  {
+    "level": "L2",
+    "question": "What is the lead based finish part number corresponding to tape and reel LTC2226IUH#TR?",
+    "answer": "LTC2226IUH",
+    "evidence_hint": "LTC2226IUH | LTC2226IUH#TR"
+  },
+  {
+    "level": "L2",
+    "question": "What is the part marking for the lead based finish part LTC2227IUH?",
+    "answer": "2227",
+    "evidence_hint": "LTC2227IUH | LTC2227IUH#TR | 2227"
+  },
+  {
+    "level": "L2",
+    "question": "What is the temperature range for the lead free finish part LTC2226CUH#PBF?",
+    "answer": "0°C to 70°C",
+    "evidence_hint": "LTC2226CUH#PBF | LTC2226CUH#TRPBF | 2226 | 32-Lead (5mm × 5mm) Plastic QFN | 0°C to 70°C"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between AIN+ and REFH?",
+    "answer": "AIN- (pin 2).",
+    "evidence_hint": "AIN+ 1, AIN- 2, REFH 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between VDD (pin 7) and CLK?",
+    "answer": "GND (pin 8).",
+    "evidence_hint": "VDD 7, GND 8, CLK 9"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between D2 and D4?",
+    "answer": "D3 (pin 17).",
+    "evidence_hint": "D2 16, D3 17, D4 18"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between D5 and OVDD?",
+    "answer": "OGND (pin 20).",
+    "evidence_hint": "D5 19, OGND 20, OVDD 21"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between D8 and D10?",
+    "answer": "D9 (pin 25).",
+    "evidence_hint": "D8 24, D9 25, D10 26"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between D11 and MODE?",
+    "answer": "OF (pin 28).",
+    "evidence_hint": "D11 27, OF 28, MODE 29"
+  },
+  {
+    "level": "L2",
+    "question": "Which pin is located between SENSE and VDD (pin 32)?",
+    "answer": "VCM (pin 31).",
+    "evidence_hint": "SENSE 30, VCM 31, VDD 32"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 11, located between SHDN and NC?",
+    "answer": "OE (with a bar over it).",
+    "evidence_hint": "SHDN 10, OE 11, NC 12"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 29, located between OF and SENSE?",
+    "answer": "MODE",
+    "evidence_hint": "OF 28, MODE 29, SENSE 30"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 21, located between OGND and D6?",
+    "answer": "OVDD",
+    "evidence_hint": "OGND 20, OVDD 21, D6 22"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 10, located between CLK and OE?",
+    "answer": "SHDN",
+    "evidence_hint": "CLK 9, SHDN 10, OE 11"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 9, located between GND and SHDN?",
+    "answer": "CLK",
+    "evidence_hint": "GND 8, CLK 9, SHDN 10"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 28, located between D11 and MODE?",
+    "answer": "OF",
+    "evidence_hint": "D11 27, OF 28, MODE 29"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 30, located between MODE and VCM?",
+    "answer": "SENSE",
+    "evidence_hint": "MODE 29, SENSE 30, VCM 31"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 31, located between SENSE and VDD?",
+    "answer": "VCM",
+    "evidence_hint": "SENSE 30, VCM 31, VDD 32"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of pin 20, located between D5 and OVDD?",
+    "answer": "OGND",
+    "evidence_hint": "D5 19, OGND 20, OVDD 21"
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are dedicated to data outputs (D0 to D11)?",
+    "answer": "12 pins.",
+    "evidence_hint": "D0 through D11 are listed in the pin configuration."
+  },
+  {
+    "level": "L3",
+    "question": "Which data output pin has the highest index number?",
+    "answer": "D11",
+    "evidence_hint": "D11 is the highest numbered data pin shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which data output pin has the lowest index number?",
+    "answer": "D0",
+    "evidence_hint": "D0 is the lowest numbered data pin shown."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are labeled as NC?",
+    "answer": "2 pins.",
+    "evidence_hint": "Pins 12 and 13 are labeled NC."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are labeled as VDD?",
+    "answer": "2 pins.",
+    "evidence_hint": "Pins 7 and 32 are labeled VDD."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are labeled as REFH?",
+    "answer": "2 pins.",
+    "evidence_hint": "Pins 3 and 4 are labeled REFH."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are labeled as REFL?",
+    "answer": "2 pins.",
+    "evidence_hint": "Pins 5 and 6 are labeled REFL."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pins on the UH package including the exposed pad?",
+    "answer": "33 pins.",
+    "evidence_hint": "32-LEAD package plus EXPOSED PAD (PIN 33)."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more lead free finish parts or lead based finish parts listed in the order information table?",
+    "answer": "They are equal, with 6 of each.",
+    "evidence_hint": "6 rows under LEAD FREE FINISH and 6 rows under LEAD BASED FINISH."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique part markings are listed in the order information table?",
+    "answer": "3 unique markings (2228, 2227, 2226).",
+    "evidence_hint": "PART MARKING* column contains 2228, 2227, and 2226."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the order information table have a temperature range of 0°C to 70°C?",
+    "answer": "6 parts.",
+    "evidence_hint": "Count of rows with '0°C to 70°C' in TEMPERATURE RANGE column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the order information table have a temperature range of -40°C to 85°C?",
+    "answer": "6 parts.",
+    "evidence_hint": "Count of rows with '–40°C to 85°C' in TEMPERATURE RANGE column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum storage temperature and the maximum operating temperature for the LTC2228I?",
+    "answer": "40°C (125°C - 85°C).",
+    "evidence_hint": "Storage max is 125°C, LTC2228I operating max is 85°C."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the minimum storage temperature and the minimum operating temperature for the LTC2228C?",
+    "answer": "65°C (-65°C vs 0°C).",
+    "evidence_hint": "Storage min is -65°C, LTC2228C operating min is 0°C."
+  },
+  {
+    "level": "L3",
+    "question": "Which part marking corresponds to the LTC2228 family of parts?",
+    "answer": "2228",
+    "evidence_hint": "Parts starting with LTC2228 have part marking 2228."
+  },
+  {
+    "level": "L3",
+    "question": "Which part marking corresponds to the LTC2227 family of parts?",
+    "answer": "2227",
+    "evidence_hint": "Parts starting with LTC2227 have part marking 2227."
+  },
+  {
+    "level": "L3",
+    "question": "Which part marking corresponds to the LTC2226 family of parts?",
+    "answer": "2226",
+    "evidence_hint": "Parts starting with LTC2226 have part marking 2226."
+  },
+  {
+    "level": "L3",
+    "question": "Do all parts in the order information table share the same package description?",
+    "answer": "Yes, all are 32-Lead (5mm x 5mm) Plastic QFN.",
+    "evidence_hint": "PACKAGE DESCRIPTION column has identical values for all rows."
+  },
+  {
+    "level": "L3",
+    "question": "What suffix is added to the lead free finish part numbers to indicate tape and reel?",
+    "answer": "#TRPBF",
+    "evidence_hint": "LTC2228CUH#PBF becomes LTC2228CUH#TRPBF."
+  },
+  {
+    "level": "L3",
+    "question": "What suffix is added to the lead based finish part numbers to indicate tape and reel?",
+    "answer": "#TR",
+    "evidence_hint": "LTC2228CUH becomes LTC2228CUH#TR."
+  },
+  {
+    "level": "L3",
+    "question": "What suffix is present on all lead free finish part numbers but absent on lead based finish part numbers?",
+    "answer": "#PBF",
+    "evidence_hint": "Lead free parts end in #PBF, lead based parts do not."
+  },
+  {
+    "level": "L3",
+    "question": "Is the maximum Analog Input Voltage higher or lower than the maximum Digital Input Voltage?",
+    "answer": "They are the same, both are VDD + 0.3V.",
+    "evidence_hint": "Analog Input Voltage max is (VDD + 0.3V), Digital Input Voltage max is (VDD + 0.3V)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the minimum Digital Output Ground Voltage higher or lower than the minimum Analog Input Voltage?",
+    "answer": "They are the same, both are -0.3V.",
+    "evidence_hint": "Both ranges start at -0.3V."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum Digital Output Ground Voltage and the minimum Digital Output Ground Voltage?",
+    "answer": "1.3V (1V - (-0.3V)).",
+    "evidence_hint": "Range is -0.3V to 1V."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are on each side of the 32-lead QFN package?",
+    "answer": "8 pins per side.",
+    "evidence_hint": "Pins 1-8 on left, 9-16 on bottom, 17-24 on right, 25-32 on top."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin number is the highest among the data output pins (D0-D11)?",
+    "answer": "Pin 27 (D11).",
+    "evidence_hint": "D11 is at pin 27, which is the highest pin number among D0-D11."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin number is the lowest among the data output pins (D0-D11)?",
+    "answer": "Pin 14 (D0).",
+    "evidence_hint": "D0 is at pin 14, which is the lowest pin number among D0-D11."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are between D0 (pin 14) and D11 (pin 27) inclusive?",
+    "answer": "14 pins.",
+    "evidence_hint": "27 - 14 + 1 = 14."
+  },
+  {
+    "level": "L3",
+    "question": "Which data pins are located on the right side of the package (pins 17-24)?",
+    "answer": "D3, D4, D5, D6, D7, and D8.",
+    "evidence_hint": "Pins 17-24 correspond to D3, D4, D5, OGND, OVDD, D6, D7, D8."
+  },
+  {
+    "level": "L3",
+    "question": "Which data pins are located on the top side of the package (pins 25-32)?",
+    "answer": "D9, D10, and D11.",
+    "evidence_hint": "Pins 25-32 correspond to D9, D10, D11, OF, MODE, SENSE, VCM, VDD."
+  },
+  {
+    "level": "L3",
+    "question": "Which data pins are located on the bottom side of the package (pins 9-16)?",
+    "answer": "D0, D1, and D2.",
+    "evidence_hint": "Pins 9-16 correspond to CLK, SHDN, OE, NC, NC, D0, D1, D2."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any data pins on the left side of the package (pins 1-8)?",
+    "answer": "No.",
+    "evidence_hint": "Pins 1-8 are AIN+, AIN-, REFH, REFH, REFL, REFL, VDD, GND."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of REFH pins to REFL pins?",
+    "answer": "1:1 (2 of each).",
+    "evidence_hint": "2 REFH pins and 2 REFL pins."
+  },
+  {
+    "level": "L3",
+    "question": "How many VDD pins are there compared to GND pins (excluding exposed pad and OGND)?",
+    "answer": "2 VDD pins and 1 GND pin.",
+    "evidence_hint": "VDD is at pins 7 and 32. GND is at pin 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many total ground pins are there including OGND and the exposed pad?",
+    "answer": "3 pins (GND, OGND, Exposed Pad).",
+    "evidence_hint": "GND (pin 8), OGND (pin 20), EXPOSED PAD (pin 33)."
+  },
+  {
+    "level": "L3",
+    "question": "How many total power supply pins are there including VDD and OVDD?",
+    "answer": "3 pins (two VDD, one OVDD).",
+    "evidence_hint": "VDD (pins 7, 32) and OVDD (pin 21)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the maximum operating temperature of the 'I' grade parts and the 'C' grade parts?",
+    "answer": "15°C (85°C - 70°C).",
+    "evidence_hint": "I grade max is 85°C, C grade max is 70°C."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the minimum operating temperature of the 'I' grade parts and the 'C' grade parts?",
+    "answer": "40°C (0°C - (-40°C)).",
+    "evidence_hint": "I grade min is -40°C, C grade min is 0°C."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the table have a part marking of 2228?",
+    "answer": "4 parts.",
+    "evidence_hint": "Count of rows with '2228' in PART MARKING* column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the table have a part marking of 2227?",
+    "answer": "4 parts.",
+    "evidence_hint": "Count of rows with '2227' in PART MARKING* column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the table have a part marking of 2226?",
+    "answer": "4 parts.",
+    "evidence_hint": "Count of rows with '2226' in PART MARKING* column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of parts listed in the order information table?",
+    "answer": "12 parts.",
+    "evidence_hint": "6 lead free parts + 6 lead based parts = 12 total parts."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the table are available in Lead Free Finish?",
+    "answer": "6 parts.",
+    "evidence_hint": "6 rows under LEAD FREE FINISH."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the table are available in Lead Based Finish?",
+    "answer": "6 parts.",
+    "evidence_hint": "6 rows under LEAD BASED FINISH."
+  },
+  {
+    "level": "L3",
+    "question": "Which part marking has the highest numerical value?",
+    "answer": "2228",
+    "evidence_hint": "Comparing 2228, 2227, 2226."
+  },
+  {
+    "level": "L3",
+    "question": "Which part marking has the lowest numerical value?",
+    "answer": "2226",
+    "evidence_hint": "Comparing 2228, 2227, 2226."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the pin numbers for the two NC pins?",
+    "answer": "25 (12 + 13).",
+    "evidence_hint": "NC pins are 12 and 13."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the pin numbers for the two VDD pins?",
+    "answer": "39 (7 + 32).",
+    "evidence_hint": "VDD pins are 7 and 32."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the pin numbers for the two REFH pins?",
+    "answer": "7 (3 + 4).",
+    "evidence_hint": "REFH pins are 3 and 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the pin numbers for the two REFL pins?",
+    "answer": "11 (5 + 6).",
+    "evidence_hint": "REFL pins are 5 and 6."
+  }
+]

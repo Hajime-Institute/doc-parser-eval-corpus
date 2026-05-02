@@ -1,0 +1,4 @@
+<!-- image -->
+
+| TABLE 4-1: Permitted Uses   | Intended for Rural Areas   | Intended for Urban Areas Eith   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   | Intended for Rural Areas   |
+|-----------------------------|----------------------------|---------------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|

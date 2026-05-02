@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number printed at the top left corner of the document?",
+    "answer": "1318",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What text appears at the top right corner of the page?",
+    "answer": "Answer Key",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value given for item 37?",
+    "answer": "14.3 d",
+    "evidence_hint": "Line starting with '37.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value given for item 39?",
+    "answer": "8.3 x 10^7 s",
+    "evidence_hint": "Line starting with '39.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value given for item 41?",
+    "answer": "0.826 s",
+    "evidence_hint": "Line starting with '41.'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage is stated to remain in item 45?",
+    "answer": "20%",
+    "evidence_hint": "Line starting with '45. 1.67 x 10^3 s ; 20% remains'"
+  },
+  {
+    "level": "L1",
+    "question": "How many days are listed for item 47?",
+    "answer": "252 days",
+    "evidence_hint": "Line starting with '47.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the header of the first column in the table under item 49?",
+    "answer": "[A]0 (M)",
+    "evidence_hint": "First column header in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the header of the second column in the table under item 49?",
+    "answer": "k x 10^3 (s^-1)",
+    "evidence_hint": "Second column header in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first value listed in the [A]0 (M) column of the table?",
+    "answer": "4.88",
+    "evidence_hint": "First row, first column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last value listed in the k x 10^3 (s^-1) column of the table?",
+    "answer": "2.43",
+    "evidence_hint": "Last row, second column of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value given for item 59?",
+    "answer": "3.9 x 10^15 s^-1",
+    "evidence_hint": "Line starting with '59.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value given for item 61?",
+    "answer": "43.0 kJ/mol",
+    "evidence_hint": "Line starting with '61.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value given for item 63?",
+    "answer": "177 kJ/mol",
+    "evidence_hint": "Line starting with '63.'"
+  },
+  {
+    "level": "L1",
+    "question": "In item 65, what is the exact value of Ea?",
+    "answer": "108 kJ",
+    "evidence_hint": "Line starting with '65. Ea = 108 kJ'"
+  },
+  {
+    "level": "L1",
+    "question": "In item 65, what is the exact value of A?",
+    "answer": "2.0 x 10^8 s^-1",
+    "evidence_hint": "Line 'A = 2.0 x 10^8 s^-1' under item 65."
+  },
+  {
+    "level": "L1",
+    "question": "In item 65, what is the exact value of k?",
+    "answer": "3.2 x 10^-10 s^-1",
+    "evidence_hint": "Line 'k = 3.2 x 10^-10 s^-1' under item 65."
+  },
+  {
+    "level": "L1",
+    "question": "What is the URL provided in the footer of the page?",
+    "answer": "http://cnx.org/content/col12012/1.7",
+    "evidence_hint": "Footer text at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unnumbered equation at the very top of the page?",
+    "answer": "k = 50.1 L mol^-1 h^-1",
+    "evidence_hint": "First line of text below the header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first word of the answer for item 69?",
+    "answer": "No.",
+    "evidence_hint": "Line starting with '69. No.'"
+  },
+  {
+    "level": "L2",
+    "question": "In item 43, what is the order of the reaction and its corresponding rate constant k?",
+    "answer": "The reaction is first order, and k = 1.0 x 10^7 L mol^-1 min^-1.",
+    "evidence_hint": "Text under item 43."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what is the value of k x 10^3 (s^-1) when [A]0 (M) is 2.29?",
+    "answer": "2.53",
+    "evidence_hint": "Third row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what is the value of [A]0 (M) when k x 10^3 (s^-1) is 2.36?",
+    "answer": "5.33",
+    "evidence_hint": "Fifth row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "According to item 51, what two factors may prevent a reaction from occurring?",
+    "answer": "Reactants moving too slowly to have enough kinetic energy, or the orientation of the molecules when they collide.",
+    "evidence_hint": "Text under item 51."
+  },
+  {
+    "level": "L2",
+    "question": "According to item 53, how is activation energy usually expressed?",
+    "answer": "As the energy necessary to form one mole of activated complex.",
+    "evidence_hint": "Second sentence of item 53."
+  },
+  {
+    "level": "L2",
+    "question": "In item 55, what is plotted on the axes to determine Ea?",
+    "answer": "A plot of ln k versus 1/T.",
+    "evidence_hint": "Text under item 55."
+  },
+  {
+    "level": "L2",
+    "question": "In item 55, what does the slope of the straight line represent?",
+    "answer": "-Ea / R",
+    "evidence_hint": "Text under item 55."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two answers provided for parts (a) and (b) of item 57?",
+    "answer": "(a) 4-times faster (b) 128-times faster",
+    "evidence_hint": "Text under item 57."
+  },
+  {
+    "level": "L2",
+    "question": "In item 65 part (b), what are the two equivalent time values given?",
+    "answer": "1.81 x 10^8 h or 7.6 x 10^6 day.",
+    "evidence_hint": "Line starting with '(b)' under item 65."
+  },
+  {
+    "level": "L2",
+    "question": "According to item 65 part (c), why does assuming the reaction is irreversible simplify the calculation?",
+    "answer": "Because we do not have to account for any reactant that, having been converted to product, returns to the original state.",
+    "evidence_hint": "Line starting with '(c)' under item 65."
+  },
+  {
+    "level": "L2",
+    "question": "In item 67, what molecule does the A atom bounce off of?",
+    "answer": "BC",
+    "evidence_hint": "Text under item 67."
+  },
+  {
+    "level": "L2",
+    "question": "According to item 69, what happens if the reaction is an elementary reaction and the concentration of A is doubled?",
+    "answer": "Doubling the concentration of A doubles the rate.",
+    "evidence_hint": "Second sentence of item 69."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two rate equations listed in item 71?",
+    "answer": "Rate = k[A][B]^2 and Rate = k[A]^3",
+    "evidence_hint": "Text under item 71."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what is the k x 10^3 (s^-1) value in the row where [A]0 (M) is 4.05?",
+    "answer": "2.47",
+    "evidence_hint": "Sixth row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what is the [A]0 (M) value in the row where k x 10^3 (s^-1) is 2.58?",
+    "answer": "1.81",
+    "evidence_hint": "Fourth row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of k in item 45, and what additional information is provided?",
+    "answer": "1.67 x 10^3 s; 20% remains.",
+    "evidence_hint": "Text under item 45."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what are the values in the second row?",
+    "answer": "[A]0 (M) is 3.52 and k x 10^3 (s^-1) is 2.51.",
+    "evidence_hint": "Second row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what are the values in the seventh row?",
+    "answer": "[A]0 (M) is 2.95 and k x 10^3 (s^-1) is 2.48.",
+    "evidence_hint": "Seventh row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "According to item 69, what is required to predict the effect of changing concentration for an overall reaction?",
+    "answer": "Knowing the rate equation.",
+    "evidence_hint": "First sentence of item 69."
+  },
+  {
+    "level": "L2",
+    "question": "In item 67, what indicates that the orientation of the molecule is an important part of the reaction kinetics?",
+    "answer": "The different angles at which the A atom bounces off of BC without reacting.",
+    "evidence_hint": "Text under item 67."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what is the value of k x 10^3 (s^-1) when [A]0 (M) is 1.72?",
+    "answer": "2.43",
+    "evidence_hint": "Eighth row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "In the table for item 49, what is the value of k x 10^3 (s^-1) when [A]0 (M) is 5.33?",
+    "answer": "2.36",
+    "evidence_hint": "Fifth row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "In item 53, what is the definition of activation energy?",
+    "answer": "The minimum amount of energy necessary to form the activated complex in a reaction.",
+    "evidence_hint": "First sentence of item 53."
+  },
+  {
+    "level": "L2",
+    "question": "What publisher or platform is mentioned in the footer along with the copyright/license note?",
+    "answer": "OpenStax",
+    "evidence_hint": "Footer text."
+  },
+  {
+    "level": "L2",
+    "question": "In item 65, what are the units for the variable A?",
+    "answer": "s^-1",
+    "evidence_hint": "Line 'A = 2.0 x 10^8 s^-1' under item 65."
+  },
+  {
+    "level": "L2",
+    "question": "In item 65, what are the units for the variable Ea?",
+    "answer": "kJ",
+    "evidence_hint": "Line 'Ea = 108 kJ' under item 65."
+  },
+  {
+    "level": "L2",
+    "question": "In item 43, what are the units for the rate constant k?",
+    "answer": "L mol^-1 min^-1",
+    "evidence_hint": "Text under item 43."
+  },
+  {
+    "level": "L2",
+    "question": "In the unnumbered equation at the top, what are the units for k?",
+    "answer": "L mol^-1 h^-1",
+    "evidence_hint": "First line of text below the header."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text of the slope formula in item 55?",
+    "answer": "-Ea / R",
+    "evidence_hint": "Text under item 55."
+  },
+  {
+    "level": "L2",
+    "question": "In item 71, what is the exponent of [B] in the first rate equation?",
+    "answer": "2",
+    "evidence_hint": "First equation under item 71."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data (excluding headers) are in the table for item 49?",
+    "answer": "8 rows.",
+    "evidence_hint": "Counting the data rows in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest value in the [A]0 (M) column of the table?",
+    "answer": "5.33",
+    "evidence_hint": "Comparing values in the first column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest value in the [A]0 (M) column of the table?",
+    "answer": "1.72",
+    "evidence_hint": "Comparing values in the first column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest value in the k x 10^3 (s^-1) column of the table?",
+    "answer": "2.58",
+    "evidence_hint": "Comparing values in the second column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest value in the k x 10^3 (s^-1) column of the table?",
+    "answer": "2.36",
+    "evidence_hint": "Comparing values in the second column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest values in the [A]0 (M) column?",
+    "answer": "3.61",
+    "evidence_hint": "5.33 - 1.72 = 3.61."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest values in the k x 10^3 (s^-1) column?",
+    "answer": "0.22",
+    "evidence_hint": "2.58 - 2.36 = 0.22."
+  },
+  {
+    "level": "L3",
+    "question": "If the rows in the table for item 49 were sorted in ascending order by [A]0 (M), what would be the first value in the k x 10^3 (s^-1) column?",
+    "answer": "2.43",
+    "evidence_hint": "The lowest [A]0 is 1.72, which corresponds to k = 2.43."
+  },
+  {
+    "level": "L3",
+    "question": "If the rows in the table for item 49 were sorted in descending order by [A]0 (M), what would be the first value in the k x 10^3 (s^-1) column?",
+    "answer": "2.36",
+    "evidence_hint": "The highest [A]0 is 5.33, which corresponds to k = 2.36."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the [A]0 (M) values in the first and last rows of the table?",
+    "answer": "6.60",
+    "evidence_hint": "4.88 + 1.72 = 6.60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the k x 10^3 (s^-1) values in the first and last rows of the table?",
+    "answer": "4.88",
+    "evidence_hint": "2.45 + 2.43 = 4.88."
+  },
+  {
+    "level": "L3",
+    "question": "Which item number provides an answer in units of 'days' (excluding 'day' singular)?",
+    "answer": "Item 47",
+    "evidence_hint": "Item 47 is '252 days'."
+  },
+  {
+    "level": "L3",
+    "question": "Between items 61 and 63, which has the higher energy value in kJ/mol?",
+    "answer": "Item 63",
+    "evidence_hint": "Item 63 is 177 kJ/mol, while item 61 is 43.0 kJ/mol."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in energy between item 63 and item 61?",
+    "answer": "134 kJ/mol",
+    "evidence_hint": "177 - 43.0 = 134."
+  },
+  {
+    "level": "L3",
+    "question": "Which items explicitly mention the term 'activation energy'?",
+    "answer": "Items 51 and 53",
+    "evidence_hint": "Scanning the text for 'activation energy'."
+  },
+  {
+    "level": "L3",
+    "question": "Which item contains a variable with a negative exponent of 10?",
+    "answer": "Item 65",
+    "evidence_hint": "Item 65 contains k = 3.2 x 10^-10 s^-1."
+  },
+  {
+    "level": "L3",
+    "question": "In the table for item 49, how many [A]0 (M) values are strictly greater than 4.00?",
+    "answer": "Three",
+    "evidence_hint": "The values are 4.88, 5.33, and 4.05."
+  },
+  {
+    "level": "L3",
+    "question": "In the table for item 49, how many k x 10^3 (s^-1) values are 2.53 or higher?",
+    "answer": "Two",
+    "evidence_hint": "The values are 2.53 and 2.58."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the speed in item 57 part (b) to part (a)?",
+    "answer": "32",
+    "evidence_hint": "128 / 4 = 32."
+  },
+  {
+    "level": "L3",
+    "question": "In item 65 part (b), what is the difference between the exponents of 10 for the hours and days values?",
+    "answer": "2",
+    "evidence_hint": "The exponents are 8 (for hours) and 6 (for days). 8 - 6 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which item number is the only one to include a percentage symbol?",
+    "answer": "Item 45",
+    "evidence_hint": "Item 45 contains '20%'."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct rate equations are presented in item 71?",
+    "answer": "Two",
+    "evidence_hint": "Rate = k[A][B]^2 and Rate = k[A]^3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the first two values in the [A]0 (M) column of the table?",
+    "answer": "4.20",
+    "evidence_hint": "(4.88 + 3.52) / 2 = 4.20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the first two values in the k x 10^3 (s^-1) column of the table?",
+    "answer": "2.48",
+    "evidence_hint": "(2.45 + 2.51) / 2 = 2.48."
+  },
+  {
+    "level": "L3",
+    "question": "If the table for item 49 is read from top to bottom, do the [A]0 (M) values strictly decrease?",
+    "answer": "No, they decrease from 4.88 to 1.81, but then jump up to 5.33.",
+    "evidence_hint": "Observing the sequence of values in the first column."
+  },
+  {
+    "level": "L3",
+    "question": "Which item provides an answer in units of 'd' (abbreviation for days)?",
+    "answer": "Item 37",
+    "evidence_hint": "Item 37 is '14.3 d'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the units of k in the unnumbered top equation and item 43. What is the difference in the time unit?",
+    "answer": "The top equation uses h^-1 (hours), while item 43 uses min^-1 (minutes).",
+    "evidence_hint": "Comparing 'L mol^-1 h^-1' and 'L mol^-1 min^-1'."
+  },
+  {
+    "level": "L3",
+    "question": "Which item has the largest positive exponent for a power of 10?",
+    "answer": "Item 59",
+    "evidence_hint": "Item 59 has 10^15, which is the largest exponent on the page."
+  },
+  {
+    "level": "L3",
+    "question": "Which item number has an answer consisting solely of a decimal number less than 1 and the unit 's'?",
+    "answer": "Item 41",
+    "evidence_hint": "Item 41 is '0.826 s'."
+  },
+  {
+    "level": "L3",
+    "question": "In item 65, which variable or value has the smallest numerical coefficient before its power of 10?",
+    "answer": "The value in hours has the smallest coefficient, which is 1.81.",
+    "evidence_hint": "Comparing 2.0, 3.2, 1.81, and 7.6."
+  },
+  {
+    "level": "L3",
+    "question": "In the table for item 49, what is the difference between the [A]0 (M) values in the first and second rows?",
+    "answer": "1.36",
+    "evidence_hint": "4.88 - 3.52 = 1.36."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of items answered with a value in 'kJ/mol'?",
+    "answer": "Two",
+    "evidence_hint": "Items 61 and 63."
+  },
+  {
+    "level": "L3",
+    "question": "Which item contains a fraction with T in the denominator?",
+    "answer": "Item 55",
+    "evidence_hint": "Item 55 contains '1/T'."
+  },
+  {
+    "level": "L3",
+    "question": "Which item contains a fraction with R in the denominator?",
+    "answer": "Item 55",
+    "evidence_hint": "Item 55 contains '-Ea/R'."
+  },
+  {
+    "level": "L3",
+    "question": "In item 65, how many distinct variables are assigned a value using an equals sign?",
+    "answer": "Three",
+    "evidence_hint": "Ea, A, and k are assigned values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only item that explicitly mentions 'elementary reaction'?",
+    "answer": "Item 69",
+    "evidence_hint": "Scanning text for 'elementary reaction'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only item that explicitly mentions 'activated complex'?",
+    "answer": "Item 53",
+    "evidence_hint": "Scanning text for 'activated complex'."
+  },
+  {
+    "level": "L3",
+    "question": "If you add the k x 10^3 (s^-1) values of the first three rows in the table, what is the total?",
+    "answer": "7.49",
+    "evidence_hint": "2.45 + 2.51 + 2.53 = 7.49."
+  },
+  {
+    "level": "L3",
+    "question": "What is the step size between the consecutive item numbers listed from 37 to 49?",
+    "answer": "2",
+    "evidence_hint": "The numbers are 37, 39, 41, 43, 45, 47, 49."
+  },
+  {
+    "level": "L3",
+    "question": "Are all the item numbers on the page odd or even?",
+    "answer": "Odd",
+    "evidence_hint": "All item numbers (37, 39, 41... 71) are odd."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns does the table in item 49 have?",
+    "answer": "Two",
+    "evidence_hint": "Counting the columns in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Which item describes a plot of a natural logarithm?",
+    "answer": "Item 55",
+    "evidence_hint": "Item 55 mentions 'a plot of ln k'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the numerical values provided for items 41 and 47?",
+    "answer": "252.826",
+    "evidence_hint": "0.826 + 252 = 252.826."
+  },
+  {
+    "level": "L3",
+    "question": "Which item number is the largest on the page?",
+    "answer": "71",
+    "evidence_hint": "The last item listed is 71."
+  },
+  {
+    "level": "L3",
+    "question": "Based on item 69, does doubling the concentration of A always double the rate?",
+    "answer": "No, only if the reaction is an elementary reaction.",
+    "evidence_hint": "Item 69 states 'If the reaction is an elementary reaction, then doubling the concentration of A doubles the rate.'"
+  },
+  {
+    "level": "L3",
+    "question": "In item 71, which reactant concentration is squared in the first rate equation?",
+    "answer": "[B]",
+    "evidence_hint": "The equation is Rate = k[A][B]^2."
+  },
+  {
+    "level": "L3",
+    "question": "In item 71, which reactant concentration is cubed in the second rate equation?",
+    "answer": "[A]",
+    "evidence_hint": "The equation is Rate = k[A]^3."
+  },
+  {
+    "level": "L3",
+    "question": "Which item contains the word 'irreversible'?",
+    "answer": "Item 65",
+    "evidence_hint": "Item 65 part (c) mentions 'irreversible'."
+  },
+  {
+    "level": "L3",
+    "question": "In the table for item 49, which [A]0 (M) value is closest to 3.00?",
+    "answer": "2.95",
+    "evidence_hint": "Comparing the values to 3.00, 2.95 is the closest."
+  },
+  {
+    "level": "L3",
+    "question": "In the table for item 49, how many values in the k x 10^3 (s^-1) column are exactly 2.47?",
+    "answer": "One",
+    "evidence_hint": "Scanning the second column for 2.47."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "Table A-2. Employment status of the civilian population by race, sex, and age — Continued",
+    "evidence_hint": "Found at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What race is the data presented for in this table?",
+    "answer": "ASIAN",
+    "evidence_hint": "Found in the first column under 'Employment status, race, sex, and age'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of the numbers in the table?",
+    "answer": "[Numbers in thousands]",
+    "evidence_hint": "Found below the table title."
+  },
+  {
+    "level": "L1",
+    "question": "What was the not seasonally adjusted civilian noninstitutional population in Feb. 2025?",
+    "answer": "19,097",
+    "evidence_hint": "Found in the 'Not seasonally adjusted' column for Feb. 2025."
+  },
+  {
+    "level": "L1",
+    "question": "What was the seasonally adjusted unemployment rate in Dec. 2025?",
+    "answer": "3.6",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Dec. 2025."
+  },
+  {
+    "level": "L1",
+    "question": "What is the URL provided for additional information?",
+    "answer": "https://www.bls.gov/cps/documentation.htm#pop",
+    "evidence_hint": "Found in the NOTE at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Why were data for October 2025 not collected?",
+    "answer": "Due to the federal government shutdown.",
+    "evidence_hint": "Found in the NOTE at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does footnote 1 state about population figures?",
+    "answer": "The population figures are not adjusted for seasonal variation; therefore, identical numbers appear in the unadjusted and seasonally adjusted columns.",
+    "evidence_hint": "Found in footnote 1 at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What was the not seasonally adjusted participation rate in Jan. 2026?",
+    "answer": "65.9",
+    "evidence_hint": "Found in the 'Not seasonally adjusted' column for Jan. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "How many people were employed (not seasonally adjusted) in Feb. 2026?",
+    "answer": "13,189",
+    "evidence_hint": "Found in the 'Not seasonally adjusted' column for Feb. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "What was the seasonally adjusted civilian labor force in Nov. 2025?",
+    "answer": "13,083",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Nov. 2025."
+  },
+  {
+    "level": "L1",
+    "question": "What was the not seasonally adjusted number of unemployed in Feb. 2025?",
+    "answer": "398",
+    "evidence_hint": "Found in the 'Not seasonally adjusted' column for Feb. 2025."
+  },
+  {
+    "level": "L1",
+    "question": "What was the seasonally adjusted employment-population ratio in Jan. 2026?",
+    "answer": "63.5",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Jan. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "How many people were not in the labor force (seasonally adjusted) in Feb. 2025?",
+    "answer": "6,583",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Feb. 2025."
+  },
+  {
+    "level": "L1",
+    "question": "What was the seasonally adjusted participation rate in Feb. 2026?",
+    "answer": "65.8",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Feb. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "What was the not seasonally adjusted unemployment rate in Feb. 2026?",
+    "answer": "4.9",
+    "evidence_hint": "Found in the 'Not seasonally adjusted' column for Feb. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "What was the seasonally adjusted number of employed in Dec. 2025?",
+    "answer": "12,565",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Dec. 2025."
+  },
+  {
+    "level": "L1",
+    "question": "What was the not seasonally adjusted civilian labor force in Jan. 2026?",
+    "answer": "13,754",
+    "evidence_hint": "Found in the 'Not seasonally adjusted' column for Jan. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "What was the seasonally adjusted number of unemployed in Feb. 2026?",
+    "answer": "670",
+    "evidence_hint": "Found in the 'Seasonally adjusted' column for Feb. 2026."
+  },
+  {
+    "level": "L1",
+    "question": "Why will the estimates for the race groups not sum to totals shown in table A-1?",
+    "answer": "Because data are not presented for all races.",
+    "evidence_hint": "Found in the NOTE at the bottom of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the not seasonally adjusted and seasonally adjusted civilian noninstitutional population for Feb. 2025.",
+    "answer": "Both the not seasonally adjusted and seasonally adjusted civilian noninstitutional population for Feb. 2025 are 19,097.",
+    "evidence_hint": "Look at the 'Civilian noninstitutional population' row for Feb. 2025 in both sections."
+  },
+  {
+    "level": "L2",
+    "question": "What are the not seasonally adjusted unemployment rates for Jan. 2026 and Feb. 2026?",
+    "answer": "The not seasonally adjusted unemployment rate was 4.4 in Jan. 2026 and 4.9 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Unemployment rate' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "Which month has a missing value ('–') in the seasonally adjusted columns, and why?",
+    "answer": "October 2025 has a missing value ('–') because data were not collected due to the federal government shutdown.",
+    "evidence_hint": "Look at the 'Oct. 2025' column and the NOTE at the bottom."
+  },
+  {
+    "level": "L2",
+    "question": "What are the seasonally adjusted unemployment rates for Nov. 2025 and Dec. 2025?",
+    "answer": "The seasonally adjusted unemployment rate was 3.6 for both Nov. 2025 and Dec. 2025.",
+    "evidence_hint": "Look at the 'Unemployment rate' row under 'Seasonally adjusted' for Nov. 2025 and Dec. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "Find the not seasonally adjusted and seasonally adjusted participation rates for Feb. 2026.",
+    "answer": "The not seasonally adjusted participation rate was 65.7, and the seasonally adjusted rate was 65.8.",
+    "evidence_hint": "Look at the 'Participation rate' row for Feb. 2026 in both sections."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted number of employed and unemployed in Feb. 2025?",
+    "answer": "In Feb. 2025, the not seasonally adjusted number of employed was 12,086, and unemployed was 398.",
+    "evidence_hint": "Look at the 'Employed' and 'Unemployed' rows under 'Not seasonally adjusted' for Feb. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted civilian labor force for Jan. 2026 and Feb. 2026?",
+    "answer": "The seasonally adjusted civilian labor force was 13,828 in Jan. 2026 and 13,892 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Civilian labor force' row under 'Seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What are the not seasonally adjusted employment-population ratios for Jan. 2026 and Feb. 2026?",
+    "answer": "The not seasonally adjusted employment-population ratio was 63.0 in Jan. 2026 and 62.5 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Employment-population ratio' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted number of people not in the labor force in Nov. 2025 and Dec. 2025?",
+    "answer": "The seasonally adjusted number of people not in the labor force was 6,753 in Nov. 2025 and 6,752 in Dec. 2025.",
+    "evidence_hint": "Look at the 'Not in labor force' row under 'Seasonally adjusted' for Nov. 2025 and Dec. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "How many people were unemployed in the not seasonally adjusted data for Jan. 2026 and Feb. 2026?",
+    "answer": "There were 611 unemployed in Jan. 2026 and 678 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Unemployed' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted civilian noninstitutional population for Jan. 2026 and Feb. 2026?",
+    "answer": "The seasonally adjusted civilian noninstitutional population was 20,856 in Jan. 2026 and 21,099 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Civilian noninstitutional population' row under 'Seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the seasonally adjusted participation rate in Nov. 2025 to Dec. 2025.",
+    "answer": "The seasonally adjusted participation rate was 66.0 in Nov. 2025 and 65.9 in Dec. 2025.",
+    "evidence_hint": "Look at the 'Participation rate' row under 'Seasonally adjusted' for Nov. 2025 and Dec. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted civilian labor force for Feb. 2025 and Feb. 2026?",
+    "answer": "The not seasonally adjusted civilian labor force was 12,483 in Feb. 2025 and 13,867 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Civilian labor force' row under 'Not seasonally adjusted' for Feb. 2025 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "Look at the seasonally adjusted employed numbers for Jan. 2026 and Feb. 2026.",
+    "answer": "The seasonally adjusted number of employed was 13,241 in Jan. 2026 and 13,222 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Employed' row under 'Seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted participation rate and employment-population ratio in Feb. 2025?",
+    "answer": "In Feb. 2025, the not seasonally adjusted participation rate was 65.4, and the employment-population ratio was 63.3.",
+    "evidence_hint": "Look at the 'Participation rate' and 'Employment-population ratio' rows under 'Not seasonally adjusted' for Feb. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted unemployment rate and participation rate in Feb. 2025?",
+    "answer": "In Feb. 2025, the seasonally adjusted unemployment rate was 3.2, and the participation rate was 65.5.",
+    "evidence_hint": "Look at the 'Unemployment rate' and 'Participation rate' rows under 'Seasonally adjusted' for Feb. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the not seasonally adjusted number of people not in the labor force in Jan. 2026 and Feb. 2026.",
+    "answer": "The not seasonally adjusted number of people not in the labor force was 7,101 in Jan. 2026 and 7,232 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Not in labor force' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted number of unemployed in Nov. 2025 and Dec. 2025?",
+    "answer": "The seasonally adjusted number of unemployed was 466 in Nov. 2025 and 471 in Dec. 2025.",
+    "evidence_hint": "Look at the 'Unemployed' row under 'Seasonally adjusted' for Nov. 2025 and Dec. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted civilian noninstitutional population in Jan. 2026 and Feb. 2026?",
+    "answer": "The not seasonally adjusted civilian noninstitutional population was 20,856 in Jan. 2026 and 21,099 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Civilian noninstitutional population' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the seasonally adjusted employment-population ratio in Nov. 2025 and Dec. 2025.",
+    "answer": "The seasonally adjusted employment-population ratio was 63.6 in Nov. 2025 and 63.5 in Dec. 2025.",
+    "evidence_hint": "Look at the 'Employment-population ratio' row under 'Seasonally adjusted' for Nov. 2025 and Dec. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted unemployment rate in Feb. 2025 and Feb. 2026?",
+    "answer": "The not seasonally adjusted unemployment rate was 3.2 in Feb. 2025 and 4.9 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Unemployment rate' row under 'Not seasonally adjusted' for Feb. 2025 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted civilian labor force in Feb. 2025 and Feb. 2026?",
+    "answer": "The seasonally adjusted civilian labor force was 12,514 in Feb. 2025 and 13,892 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Civilian labor force' row under 'Seasonally adjusted' for Feb. 2025 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted number of employed in Jan. 2026 and Feb. 2026?",
+    "answer": "The not seasonally adjusted number of employed was 13,144 in Jan. 2026 and 13,189 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Employed' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the seasonally adjusted number of people not in the labor force in Jan. 2026 and Feb. 2026.",
+    "answer": "The seasonally adjusted number of people not in the labor force was 7,027 in Jan. 2026 and 7,207 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Not in labor force' row under 'Seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted participation rate in Feb. 2025 and Feb. 2026?",
+    "answer": "The not seasonally adjusted participation rate was 65.4 in Feb. 2025 and 65.7 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Participation rate' row under 'Not seasonally adjusted' for Feb. 2025 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted number of employed in Nov. 2025 and Dec. 2025?",
+    "answer": "The seasonally adjusted number of employed was 12,617 in Nov. 2025 and 12,565 in Dec. 2025.",
+    "evidence_hint": "Look at the 'Employed' row under 'Seasonally adjusted' for Nov. 2025 and Dec. 2025."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the not seasonally adjusted employment-population ratio in Feb. 2025 and Feb. 2026.",
+    "answer": "The not seasonally adjusted employment-population ratio was 63.3 in Feb. 2025 and 62.5 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Employment-population ratio' row under 'Not seasonally adjusted' for Feb. 2025 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted unemployment rate in Jan. 2026 and Feb. 2026?",
+    "answer": "The seasonally adjusted unemployment rate was 4.2 in Jan. 2026 and 4.8 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Unemployment rate' row under 'Seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the not seasonally adjusted civilian labor force in Jan. 2026 and Feb. 2026?",
+    "answer": "The not seasonally adjusted civilian labor force was 13,754 in Jan. 2026 and 13,867 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Civilian labor force' row under 'Not seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L2",
+    "question": "What is the seasonally adjusted participation rate in Jan. 2026 and Feb. 2026?",
+    "answer": "The seasonally adjusted participation rate was 66.3 in Jan. 2026 and 65.8 in Feb. 2026.",
+    "evidence_hint": "Look at the 'Participation rate' row under 'Seasonally adjusted' for Jan. 2026 and Feb. 2026."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the not seasonally adjusted civilian noninstitutional population in Feb. 2026 and Feb. 2025.",
+    "answer": "The difference is 2,002 (21,099 - 19,097).",
+    "evidence_hint": "Subtract the Feb. 2025 value from the Feb. 2026 value in the 'Civilian noninstitutional population' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point change in the not seasonally adjusted unemployment rate from Feb. 2025 to Feb. 2026?",
+    "answer": "It increased by 1.7 percentage points (from 3.2 to 4.9).",
+    "evidence_hint": "Subtract the Feb. 2025 value from the Feb. 2026 value in the 'Unemployment rate' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest seasonally adjusted unemployment rate among the months shown?",
+    "answer": "February 2026 had the highest seasonally adjusted unemployment rate at 4.8.",
+    "evidence_hint": "Compare all values in the 'Unemployment rate' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest not seasonally adjusted participation rate?",
+    "answer": "February 2025 had the lowest not seasonally adjusted participation rate at 65.4.",
+    "evidence_hint": "Compare all values in the 'Participation rate' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total increase in the seasonally adjusted civilian labor force from Feb. 2025 to Feb. 2026.",
+    "answer": "The total increase is 1,378 (13,892 - 12,514).",
+    "evidence_hint": "Subtract the Feb. 2025 value from the Feb. 2026 value in the 'Civilian labor force' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted number of unemployed in Feb. 2026?",
+    "answer": "The difference is 8 (678 not seasonally adjusted vs 670 seasonally adjusted).",
+    "evidence_hint": "Compare the 'Unemployed' values for Feb. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Did the seasonally adjusted employment-population ratio increase or decrease from Jan. 2026 to Feb. 2026, and by how much?",
+    "answer": "It decreased by 0.8 (from 63.5 to 62.7).",
+    "evidence_hint": "Subtract the Feb. 2026 value from the Jan. 2026 value in the 'Employment-population ratio' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the not seasonally adjusted number of employed people between Jan. 2026 and Feb. 2026.",
+    "answer": "The difference is 45 (13,189 - 13,144).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Employed' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest seasonally adjusted number of people not in the labor force?",
+    "answer": "February 2026 had the highest number at 7,207.",
+    "evidence_hint": "Compare all values in the 'Not in labor force' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the not seasonally adjusted and seasonally adjusted participation rate in Jan. 2026?",
+    "answer": "The difference is 0.4 (66.3 seasonally adjusted vs 65.9 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Participation rate' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the growth in the not seasonally adjusted civilian labor force from Feb. 2025 to Feb. 2026.",
+    "answer": "The growth is 1,384 (13,867 - 12,483).",
+    "evidence_hint": "Subtract the Feb. 2025 value from the Feb. 2026 value in the 'Civilian labor force' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest seasonally adjusted number of unemployed?",
+    "answer": "February 2025 had the lowest number at 400.",
+    "evidence_hint": "Compare all values in the 'Unemployed' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted civilian labor force in Feb. 2025?",
+    "answer": "The difference is 31 (12,514 seasonally adjusted vs 12,483 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Civilian labor force' values for Feb. 2025 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the seasonally adjusted number of employed from Dec. 2025 to Jan. 2026.",
+    "answer": "It increased by 676 (from 12,565 to 13,241).",
+    "evidence_hint": "Subtract the Dec. 2025 value from the Jan. 2026 value in the 'Employed' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest not seasonally adjusted employment-population ratio?",
+    "answer": "February 2025 had the highest ratio at 63.3.",
+    "evidence_hint": "Compare all values in the 'Employment-population ratio' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted unemployment rate in Feb. 2026?",
+    "answer": "The difference is 0.1 (4.9 not seasonally adjusted vs 4.8 seasonally adjusted).",
+    "evidence_hint": "Compare the 'Unemployment rate' values for Feb. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in the not seasonally adjusted number of unemployed from Jan. 2026 to Feb. 2026.",
+    "answer": "The increase is 67 (678 - 611).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Unemployed' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest seasonally adjusted participation rate?",
+    "answer": "February 2025 had the lowest rate at 65.5.",
+    "evidence_hint": "Compare all values in the 'Participation rate' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted number of people not in the labor force in Feb. 2026?",
+    "answer": "The difference is 25 (7,232 not seasonally adjusted vs 7,207 seasonally adjusted).",
+    "evidence_hint": "Compare the 'Not in labor force' values for Feb. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the not seasonally adjusted participation rate from Jan. 2026 to Feb. 2026.",
+    "answer": "It decreased by 0.2 (from 65.9 to 65.7).",
+    "evidence_hint": "Subtract the Feb. 2026 value from the Jan. 2026 value in the 'Participation rate' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest seasonally adjusted civilian noninstitutional population?",
+    "answer": "February 2026 had the highest population at 21,099.",
+    "evidence_hint": "Compare all values in the 'Civilian noninstitutional population' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted number of employed in Jan. 2026?",
+    "answer": "The difference is 97 (13,241 seasonally adjusted vs 13,144 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Employed' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in the seasonally adjusted number of unemployed from Jan. 2026 to Feb. 2026.",
+    "answer": "The increase is 82 (670 - 588).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Unemployed' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest not seasonally adjusted unemployment rate?",
+    "answer": "February 2025 had the lowest rate at 3.2.",
+    "evidence_hint": "Compare all values in the 'Unemployment rate' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted employment-population ratio in Feb. 2025?",
+    "answer": "The difference is 0.1 (63.4 seasonally adjusted vs 63.3 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Employment-population ratio' values for Feb. 2025 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the seasonally adjusted participation rate from Dec. 2025 to Jan. 2026.",
+    "answer": "It increased by 0.4 (from 65.9 to 66.3).",
+    "evidence_hint": "Subtract the Dec. 2025 value from the Jan. 2026 value in the 'Participation rate' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest not seasonally adjusted civilian labor force?",
+    "answer": "February 2026 had the highest labor force at 13,867.",
+    "evidence_hint": "Compare all values in the 'Civilian labor force' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted number of unemployed in Jan. 2026?",
+    "answer": "The difference is 23 (611 not seasonally adjusted vs 588 seasonally adjusted).",
+    "evidence_hint": "Compare the 'Unemployed' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in the not seasonally adjusted number of people not in the labor force from Feb. 2025 to Feb. 2026.",
+    "answer": "The increase is 618 (7,232 - 6,614).",
+    "evidence_hint": "Subtract the Feb. 2025 value from the Feb. 2026 value in the 'Not in labor force' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest seasonally adjusted employment-population ratio?",
+    "answer": "February 2026 had the lowest ratio at 62.7.",
+    "evidence_hint": "Compare all values in the 'Employment-population ratio' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted participation rate in Feb. 2025?",
+    "answer": "The difference is 0.1 (65.5 seasonally adjusted vs 65.4 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Participation rate' values for Feb. 2025 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the not seasonally adjusted employment-population ratio from Jan. 2026 to Feb. 2026.",
+    "answer": "It decreased by 0.5 (from 63.0 to 62.5).",
+    "evidence_hint": "Subtract the Feb. 2026 value from the Jan. 2026 value in the 'Employment-population ratio' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest seasonally adjusted number of employed?",
+    "answer": "January 2026 had the highest number at 13,241.",
+    "evidence_hint": "Compare all values in the 'Employed' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted civilian labor force in Jan. 2026?",
+    "answer": "The difference is 74 (13,828 seasonally adjusted vs 13,754 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Civilian labor force' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in the seasonally adjusted number of people not in the labor force from Jan. 2026 to Feb. 2026.",
+    "answer": "The increase is 180 (7,207 - 7,027).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Not in labor force' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest not seasonally adjusted civilian noninstitutional population?",
+    "answer": "February 2025 had the lowest population at 19,097.",
+    "evidence_hint": "Compare all values in the 'Civilian noninstitutional population' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted unemployment rate in Jan. 2026?",
+    "answer": "The difference is 0.2 (4.4 not seasonally adjusted vs 4.2 seasonally adjusted).",
+    "evidence_hint": "Compare the 'Unemployment rate' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the seasonally adjusted unemployment rate from Nov. 2025 to Dec. 2025.",
+    "answer": "There was no change; it remained at 3.6.",
+    "evidence_hint": "Compare the Nov. 2025 and Dec. 2025 values in the 'Unemployment rate' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest not seasonally adjusted number of unemployed?",
+    "answer": "February 2026 had the highest number at 678.",
+    "evidence_hint": "Compare all values in the 'Unemployed' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted number of employed in Feb. 2025?",
+    "answer": "The difference is 28 (12,114 seasonally adjusted vs 12,086 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Employed' values for Feb. 2025 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in the not seasonally adjusted civilian noninstitutional population from Jan. 2026 to Feb. 2026.",
+    "answer": "The increase is 243 (21,099 - 20,856).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Civilian noninstitutional population' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest seasonally adjusted civilian labor force?",
+    "answer": "February 2025 had the lowest labor force at 12,514.",
+    "evidence_hint": "Compare all values in the 'Civilian labor force' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted number of people not in the labor force in Jan. 2026?",
+    "answer": "The difference is 74 (7,101 not seasonally adjusted vs 7,027 seasonally adjusted).",
+    "evidence_hint": "Compare the 'Not in labor force' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the not seasonally adjusted unemployment rate from Jan. 2026 to Feb. 2026.",
+    "answer": "It increased by 0.5 (from 4.4 to 4.9).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Unemployment rate' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the highest seasonally adjusted participation rate?",
+    "answer": "January 2026 had the highest rate at 66.3.",
+    "evidence_hint": "Compare all values in the 'Participation rate' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted employment-population ratio in Jan. 2026?",
+    "answer": "The difference is 0.5 (63.5 seasonally adjusted vs 63.0 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Employment-population ratio' values for Jan. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the increase in the seasonally adjusted civilian labor force from Jan. 2026 to Feb. 2026.",
+    "answer": "The increase is 64 (13,892 - 13,828).",
+    "evidence_hint": "Subtract the Jan. 2026 value from the Feb. 2026 value in the 'Civilian labor force' row under 'Seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "Which month had the lowest not seasonally adjusted number of employed?",
+    "answer": "February 2025 had the lowest number at 12,086.",
+    "evidence_hint": "Compare all values in the 'Employed' row under 'Not seasonally adjusted'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the seasonally adjusted and not seasonally adjusted participation rate in Feb. 2026?",
+    "answer": "The difference is 0.1 (65.8 seasonally adjusted vs 65.7 not seasonally adjusted).",
+    "evidence_hint": "Compare the 'Participation rate' values for Feb. 2026 in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the change in the seasonally adjusted number of employed from Jan. 2026 to Feb. 2026.",
+    "answer": "It decreased by 19 (from 13,241 to 13,222).",
+    "evidence_hint": "Subtract the Feb. 2026 value from the Jan. 2026 value in the 'Employed' row under 'Seasonally adjusted'."
+  }
+]

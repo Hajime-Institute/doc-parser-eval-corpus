@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "54",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the section number and title?",
+    "answer": "3.11 The Optimal Level of Supply",
+    "evidence_hint": "Header text below the page number."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of G(0) according to the text?",
+    "answer": "0",
+    "evidence_hint": "First paragraph: 'G(0) = 0'."
+  },
+  {
+    "level": "L1",
+    "question": "What label is on the y-axis of the chart?",
+    "answer": "Expected gain, G(c)",
+    "evidence_hint": "Vertical axis label of the graph."
+  },
+  {
+    "level": "L1",
+    "question": "What label is on the x-axis of the chart?",
+    "answer": "Amount of milk stocked, c",
+    "evidence_hint": "Horizontal axis label of the graph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the figure number for the chart?",
+    "answer": "Fig. 3.7",
+    "evidence_hint": "Caption below the graph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cost of one unit of milk (b) in the example?",
+    "answer": "1",
+    "evidence_hint": "Caption: 'one unit of milk costs b = 1'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the selling price (s) of one unit of milk in the example?",
+    "answer": "1.50",
+    "evidence_hint": "Caption: 'and is sold for s = 1.50'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the mean of the normally distributed demand?",
+    "answer": "100",
+    "evidence_hint": "Caption: 'normally distributed, with mean 100'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the standard deviation of the demand?",
+    "answer": "20",
+    "evidence_hint": "Caption: 'and standard deviation 20'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the optimal amount the milkman should stock?",
+    "answer": "about 91 units",
+    "evidence_hint": "Caption: 'The optimal amount the milkman should stock is then about 91 units'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the expected net gain at the optimal stock amount?",
+    "answer": "39.1",
+    "evidence_hint": "Caption: 'in which case his expected net gain is 39.1'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the slope of the net gain G for small c?",
+    "answer": "s - b",
+    "evidence_hint": "First paragraph: 'increase linearly with slope s - b'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the slope of the net gain G for large c?",
+    "answer": "-b",
+    "evidence_hint": "First paragraph: 'decrease linearly with slope -b'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the condition for the milkman selling only some of the ordered units?",
+    "answer": "0 <= d <= c",
+    "evidence_hint": "Paragraph b: 'sells only some of them, 0 <= d <= c'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the gain from d units sold?",
+    "answer": "d(s - b)",
+    "evidence_hint": "Paragraph b: 'his gain from the d units sold is d(s - b)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the cost of the remaining c - d nonsold units?",
+    "answer": "(c - d)b",
+    "evidence_hint": "Paragraph b: 'the cost of the remaining c - d nonsold units is (c - d)b'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the conditional expected net gain if d >= c?",
+    "answer": "G(c|D = d) = c(s - b)",
+    "evidence_hint": "Paragraph b: 'if d >= c he will sell all c units, yielding G(c|D = d) = c(s - b)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value marked on the y-axis scale?",
+    "answer": "40",
+    "evidence_hint": "Top tick mark on the y-axis of the graph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value marked on the x-axis scale?",
+    "answer": "160",
+    "evidence_hint": "Rightmost tick mark on the x-axis of the graph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sign of the slope of the net gain G for small c?",
+    "answer": "Positive.",
+    "evidence_hint": "First paragraph states it will 'increase linearly with slope s - b and thus be positive'."
+  },
+  {
+    "level": "L2",
+    "question": "Why does G decrease linearly with slope -b for large c?",
+    "answer": "Because almost surely not all stocked milk will be sold, imposing an additional loss of b per unit.",
+    "evidence_hint": "First paragraph explains the situation for very large c and the resulting additional loss."
+  },
+  {
+    "level": "L2",
+    "question": "What relationship does Fig. 3.7 depict?",
+    "answer": "The typical relation between expected net gain, G(c), and the amount of milk stocked, c.",
+    "evidence_hint": "First sentence of the caption for Fig. 3.7."
+  },
+  {
+    "level": "L2",
+    "question": "What type of distribution does the demand follow in the example?",
+    "answer": "Normally distributed.",
+    "evidence_hint": "Caption states 'The demand is normally distributed'."
+  },
+  {
+    "level": "L2",
+    "question": "Why must G have at least one positive maximum for c > 0?",
+    "answer": "Because it increases linearly for small c and decreases linearly for large c.",
+    "evidence_hint": "First paragraph concludes this based on the positive initial slope and negative final slope."
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula for conditional expected net gain when 0 <= d <= c?",
+    "answer": "G(c|D = d) = d(s - b) - (c - d)b",
+    "evidence_hint": "Paragraph b provides this formula for when he sells only some units."
+  },
+  {
+    "level": "L2",
+    "question": "In the conditional expected net gain formula, what does (c - d)b represent?",
+    "answer": "The cost of the remaining c - d nonsold units.",
+    "evidence_hint": "Paragraph b explicitly defines this term."
+  },
+  {
+    "level": "L2",
+    "question": "What happens to the conditional expected net gain if demand d is greater than or equal to stocked amount c?",
+    "answer": "He sells all c units, yielding G(c|D = d) = c(s - b).",
+    "evidence_hint": "Paragraph b states this outcome for d >= c."
+  },
+  {
+    "level": "L2",
+    "question": "Why is the normal distribution acceptable for demand in this example despite not being strictly positive?",
+    "answer": "Because for the values chosen it practically is positive.",
+    "evidence_hint": "Parenthetical note in the caption for Fig. 3.7."
+  },
+  {
+    "level": "L2",
+    "question": "At what x-coordinate does the peak of the curve occur in Fig. 3.7?",
+    "answer": "About 91 units.",
+    "evidence_hint": "Caption states the optimal amount is about 91 units, which corresponds to the peak."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact y-coordinate of the peak of the curve in Fig. 3.7?",
+    "answer": "39.1",
+    "evidence_hint": "Caption states the expected net gain at the optimal amount is 39.1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the expected gain when the amount of milk stocked is 0?",
+    "answer": "0",
+    "evidence_hint": "Text states G(0) = 0, and the graph starts at the origin (0,0)."
+  },
+  {
+    "level": "L2",
+    "question": "Which variable denotes the cost of milk in the example?",
+    "answer": "b",
+    "evidence_hint": "Caption defines 'costs b = 1'."
+  },
+  {
+    "level": "L2",
+    "question": "Which variable denotes the selling price of milk in the example?",
+    "answer": "s",
+    "evidence_hint": "Caption defines 'sold for s = 1.50'."
+  },
+  {
+    "level": "L2",
+    "question": "Which variable represents the amount of milk stocked?",
+    "answer": "c",
+    "evidence_hint": "Text and x-axis label both use 'c' for amount of milk stocked."
+  },
+  {
+    "level": "L2",
+    "question": "Which variable represents the expected gain?",
+    "answer": "G(c)",
+    "evidence_hint": "Text and y-axis label both use 'G(c)' for expected gain."
+  },
+  {
+    "level": "L2",
+    "question": "What chapter or section context contains 'The Optimal Level of Supply'?",
+    "answer": "Solutions, section 3.11.",
+    "evidence_hint": "Header at the top of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What does the variable 'd' represent in paragraph b?",
+    "answer": "The number of units sold, or demand.",
+    "evidence_hint": "Paragraph b refers to 'd units sold' and 'demand D = d'."
+  },
+  {
+    "level": "L2",
+    "question": "Under what condition will the milkman almost certainly sell his entire lot c?",
+    "answer": "For very small c.",
+    "evidence_hint": "First paragraph states this condition."
+  },
+  {
+    "level": "L2",
+    "question": "Under what condition will the milkman almost surely not sell all stocked milk?",
+    "answer": "For very large c.",
+    "evidence_hint": "First paragraph states this condition."
+  },
+  {
+    "level": "L2",
+    "question": "What is the expression for the gain from selling the entire lot c?",
+    "answer": "c(s - b)",
+    "evidence_hint": "First paragraph states 'thereby gaining c(s - b)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the expression for the additional loss imposed by each additional unit stocked when c is large?",
+    "answer": "b",
+    "evidence_hint": "First paragraph states 'each additional unit stocked will impose an additional loss of b'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest tick mark value on the y-axis?",
+    "answer": "-10",
+    "evidence_hint": "Bottom tick mark on the y-axis of the graph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between tick marks on the x-axis?",
+    "answer": "20",
+    "evidence_hint": "X-axis ticks are 0, 20, 40, etc."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between tick marks on the y-axis?",
+    "answer": "10",
+    "evidence_hint": "Y-axis ticks are -10, 0, 10, 20, etc."
+  },
+  {
+    "level": "L2",
+    "question": "Does the curve in the graph ever go below zero on the y-axis?",
+    "answer": "Yes, it drops below 0 for large values of c.",
+    "evidence_hint": "The right side of the curve crosses the x-axis and goes down to approximately -10."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the section containing Fig. 3.7?",
+    "answer": "3.11 The Optimal Level of Supply",
+    "evidence_hint": "Section header above the text and figure."
+  },
+  {
+    "level": "L2",
+    "question": "What is the last sentence of the provided text?",
+    "answer": "Conditioning on the demand D we get",
+    "evidence_hint": "Final line of text at the bottom of the page."
+  },
+  {
+    "level": "L2",
+    "question": "In the conditional expected net gain formula, what does d(s - b) represent?",
+    "answer": "His gain from the d units sold.",
+    "evidence_hint": "Paragraph b explicitly defines this term."
+  },
+  {
+    "level": "L2",
+    "question": "What is the condition on d for the formula G(c|D = d) = c(s - b) to apply?",
+    "answer": "d >= c",
+    "evidence_hint": "Paragraph b states 'if d >= c he will sell all c units'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the numerical value of the slope of the net gain G for small c.",
+    "answer": "0.50",
+    "evidence_hint": "Slope is s - b. Given s = 1.50 and b = 1, 1.50 - 1 = 0.50."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the numerical value of the slope of the net gain G for large c.",
+    "answer": "-1",
+    "evidence_hint": "Slope is -b. Given b = 1, the slope is -1."
+  },
+  {
+    "level": "L3",
+    "question": "Is the initial increase in expected gain steeper or shallower than the final decrease?",
+    "answer": "Shallower, because the initial slope is 0.50 and the final slope is -1.",
+    "evidence_hint": "Comparing the absolute values of the slopes calculated from the given parameters."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 100 units and sells 80 units, what is the cost of the nonsold units?",
+    "answer": "20",
+    "evidence_hint": "Cost is (c - d)b. (100 - 80) * 1 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 100 units and sells 80 units, what is his gain from the sold units?",
+    "answer": "40",
+    "evidence_hint": "Gain is d(s - b). 80 * (1.50 - 1) = 40."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 100 units and sells 80 units, what is his conditional expected net gain?",
+    "answer": "20",
+    "evidence_hint": "Gain from sold (40) minus cost of nonsold (20) equals 20."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 50 units and the demand is 60 units, what is his conditional expected net gain?",
+    "answer": "25",
+    "evidence_hint": "Since d >= c (60 >= 50), gain is c(s - b) = 50 * (1.50 - 1) = 25."
+  },
+  {
+    "level": "L3",
+    "question": "Approximately at what value of c does the expected gain drop back to zero after reaching its peak?",
+    "answer": "Around c = 150.",
+    "evidence_hint": "Visual interpolation where the curve crosses the x-axis on the right side of the graph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the optimal stock amount compare to the mean demand?",
+    "answer": "The optimal stock amount of 91 is less than the mean demand of 100.",
+    "evidence_hint": "Comparing the values 91 and 100 provided in the caption."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the selling price to the cost of one unit of milk?",
+    "answer": "1.5",
+    "evidence_hint": "Selling price s = 1.50, cost b = 1. Ratio is 1.50 / 1 = 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the profit margin per unit of milk sold?",
+    "answer": "0.50",
+    "evidence_hint": "Calculated as s - b = 1.50 - 1 = 0.50."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks the optimal amount of 91 units and sells all of them, what would his actual net gain be?",
+    "answer": "45.5",
+    "evidence_hint": "Actual gain if all sold is c(s - b) = 91 * 0.50 = 45.5."
+  },
+  {
+    "level": "L3",
+    "question": "How does the expected net gain at the optimal stock amount compare to the actual net gain if all optimal stock is sold?",
+    "answer": "The expected net gain of 39.1 is lower than the actual net gain of 45.5.",
+    "evidence_hint": "Comparing the expected value (39.1) from the caption to the calculated maximum possible gain (45.5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the mean demand and the optimal stock amount?",
+    "answer": "9",
+    "evidence_hint": "Mean demand (100) minus optimal stock (91) equals 9."
+  },
+  {
+    "level": "L3",
+    "question": "How many standard deviations below the mean is the optimal stock amount?",
+    "answer": "0.45 standard deviations.",
+    "evidence_hint": "Difference is 9. Standard deviation is 20. 9 / 20 = 0.45."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman orders 0 units, what is his conditional expected net gain regardless of demand?",
+    "answer": "0",
+    "evidence_hint": "Text states G(0) = 0, meaning no gain and no loss."
+  },
+  {
+    "level": "L3",
+    "question": "Is the curve in the graph symmetric around its peak?",
+    "answer": "No, it rises more gradually and falls more steeply.",
+    "evidence_hint": "Visual analysis of the graph shows a skewed shape."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature of the graph corresponds to 'for c large, G will decrease linearly'?",
+    "answer": "The right side of the curve becomes a straight downward line.",
+    "evidence_hint": "Connecting the text description to the visual shape of the right tail of the graph."
+  },
+  {
+    "level": "L3",
+    "question": "What visual feature of the graph corresponds to 'for small c, the net gain G will increase linearly'?",
+    "answer": "The left side of the curve starting from the origin is a straight upward line.",
+    "evidence_hint": "Connecting the text description to the visual shape of the left tail of the graph."
+  },
+  {
+    "level": "L3",
+    "question": "At c = 160, the graph shows an expected gain of approximately what value?",
+    "answer": "-10",
+    "evidence_hint": "Reading the y-value of the curve at the far right edge of the graph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total range of the x-axis displayed in the graph?",
+    "answer": "160 units.",
+    "evidence_hint": "Calculated from the minimum (0) and maximum (160) tick marks."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total range of the y-axis displayed in the graph?",
+    "answer": "50 units.",
+    "evidence_hint": "Calculated from the minimum (-10) and maximum (40) tick marks."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick intervals are there on the x-axis?",
+    "answer": "8",
+    "evidence_hint": "Counting the spaces between ticks: 0 to 20, 20 to 40, ..., 140 to 160."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick intervals are there on the y-axis?",
+    "answer": "5",
+    "evidence_hint": "Counting the spaces between ticks: -10 to 0, 0 to 10, ..., 30 to 40."
+  },
+  {
+    "level": "L3",
+    "question": "If the cost b were equal to the selling price s, what would the slope for small c be?",
+    "answer": "0",
+    "evidence_hint": "Slope is s - b. If s = b, then s - b = 0."
+  },
+  {
+    "level": "L3",
+    "question": "If the cost b were 0, what would the slope for large c be?",
+    "answer": "0",
+    "evidence_hint": "Slope is -b. If b = 0, then -b = 0."
+  },
+  {
+    "level": "L3",
+    "question": "What algebraic expression results from expanding and simplifying d(s - b) - (c - d)b?",
+    "answer": "ds - cb",
+    "evidence_hint": "Expanding: ds - db - cb + db. The -db and +db cancel out, leaving ds - cb."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the simplified formula ds - cb, what does the conditional expected net gain represent?",
+    "answer": "Total revenue from sold units minus total cost of all stocked units.",
+    "evidence_hint": "Interpreting the algebraic result: ds is revenue from demand, cb is total cost of stock."
+  },
+  {
+    "level": "L3",
+    "question": "If demand D is exactly equal to the stocked amount c, do the two conditional gain formulas yield the same result?",
+    "answer": "Yes, both yield c(s - b).",
+    "evidence_hint": "Substituting d=c into d(s - b) - (c - d)b gives c(s - b) - 0, which matches the second formula."
+  },
+  {
+    "level": "L3",
+    "question": "Does the curve reach the maximum possible expected gain shown on the y-axis scale?",
+    "answer": "No, the scale goes to 40, but the curve peaks at 39.1.",
+    "evidence_hint": "Comparing the peak value in the text (39.1) to the top axis label (40)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the expected gain at c = 40 closer to 10, 20, or 30 based on the graph?",
+    "answer": "20",
+    "evidence_hint": "Visual inspection of the graph at x=40 shows the curve intersecting the grid line for y=20."
+  },
+  {
+    "level": "L3",
+    "question": "Is the expected gain at c = 80 closer to 20, 30, or 40 based on the graph?",
+    "answer": "Closer to 40.",
+    "evidence_hint": "Visual inspection at x=80 shows the curve slightly below the y=40 line, around 36-38."
+  },
+  {
+    "level": "L3",
+    "question": "At what two approximate values of c is the expected gain exactly 20?",
+    "answer": "At c = 40 and around c = 130.",
+    "evidence_hint": "Finding the two points where the curve intersects the horizontal line y=20."
+  },
+  {
+    "level": "L3",
+    "question": "At what two approximate values of c is the expected gain exactly 0?",
+    "answer": "At c = 0 and around c = 150.",
+    "evidence_hint": "Finding the two points where the curve intersects the x-axis (y=0)."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 140 units, is his expected gain positive or negative?",
+    "answer": "Positive.",
+    "evidence_hint": "At x=140, the curve is above the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 160 units, is his expected gain positive or negative?",
+    "answer": "Negative.",
+    "evidence_hint": "At x=160, the curve is below the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the rate of change of the expected gain at the optimal stock amount of 91 units?",
+    "answer": "0",
+    "evidence_hint": "The optimal amount corresponds to the maximum of the curve, where the slope (rate of change) is zero."
+  },
+  {
+    "level": "L3",
+    "question": "How does the slope of the curve change as c increases from 0 to 91?",
+    "answer": "The slope starts positive and gradually decreases to 0.",
+    "evidence_hint": "Visual analysis of the curve's concavity leading up to the peak."
+  },
+  {
+    "level": "L3",
+    "question": "How does the slope of the curve change as c increases from 91 to 160?",
+    "answer": "The slope becomes negative and its absolute value increases until it approaches the linear asymptote -b.",
+    "evidence_hint": "Visual analysis of the curve falling from the peak and becoming a straight line."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the expected gain if c=20, assuming it falls in the linear 'small c' region.",
+    "answer": "10",
+    "evidence_hint": "Using the linear approximation: 20 * (s - b) = 20 * 0.50 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the expected gain if c=40, assuming it falls in the linear 'small c' region.",
+    "answer": "20",
+    "evidence_hint": "Using the linear approximation: 40 * (s - b) = 40 * 0.50 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the expected gain if c=60, assuming it falls in the linear 'small c' region.",
+    "answer": "30",
+    "evidence_hint": "Using the linear approximation: 60 * (s - b) = 60 * 0.50 = 30."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the previous calculations and the graph, at approximately what value of c does the curve start to noticeably deviate from the initial linear slope?",
+    "answer": "Between c=40 and c=60.",
+    "evidence_hint": "At c=40 the graph is exactly at 20, but at c=60 the graph is slightly below the linear prediction of 30."
+  },
+  {
+    "level": "L3",
+    "question": "If the expected gain at c=150 is 0, what is the expected revenue?",
+    "answer": "150",
+    "evidence_hint": "Gain = Revenue - Cost. Cost of 150 units is 150 * 1 = 150. If Gain is 0, Revenue must be 150."
+  },
+  {
+    "level": "L3",
+    "question": "Based on an expected revenue of 150 and a selling price of 1.50, what is the expected number of units sold when c=150?",
+    "answer": "100 units.",
+    "evidence_hint": "Revenue / selling price = 150 / 1.50 = 100. This matches the mean demand."
+  },
+  {
+    "level": "L3",
+    "question": "Why is the penalty for overstocking higher than the penalty for understocking in this example?",
+    "answer": "Because the cost of unsold milk (b=1) is greater than the lost profit margin (s-b=0.50).",
+    "evidence_hint": "Comparing the financial impact of stocking an extra unit that doesn't sell vs. missing a sale."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 10 units, what is his expected gain based on the linear approximation?",
+    "answer": "5",
+    "evidence_hint": "10 * 0.50 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "If the milkman stocks 170 units, what would be the approximate expected gain based on the linear asymptote?",
+    "answer": "Approximately -20.",
+    "evidence_hint": "At c=150, gain is roughly 0. The slope for large c is -1. Extending this linearly to 170 gives 0 - 20 = -20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in expected gain between stocking 0 units and stocking 150 units?",
+    "answer": "0",
+    "evidence_hint": "Both have an expected gain of approximately 0, so the difference is 0."
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the expected gain at the optimal stock level than the expected gain at c=40?",
+    "answer": "19.1",
+    "evidence_hint": "Optimal gain is 39.1. Gain at c=40 is 20. 39.1 - 20 = 19.1."
+  }
+]

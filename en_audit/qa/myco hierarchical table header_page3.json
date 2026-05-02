@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the definition of synergy in terms of FICI?",
+    "answer": "Synergy is defined as FICI ≤ 0.5.",
+    "evidence_hint": "Text in the first paragraph states 'Synergy is defined as FICI ≤ 0.5'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of antagonism in terms of FICI?",
+    "answer": "Antagonism is defined as FICI > 4.",
+    "evidence_hint": "Text in the first paragraph states 'antagonism is defined as FICI > 4'."
+  },
+  {
+    "level": "L1",
+    "question": "What plate reader was used to read OD600?",
+    "answer": "The Tecan Infinite 200 Pro plate reader was used.",
+    "evidence_hint": "Text mentions 'OD600 was read in the plate reader (Tecan Infinite 200 Pro)'."
+  },
+  {
+    "level": "L1",
+    "question": "What strain was used in the Macrolide Resistance Induction Assay?",
+    "answer": "M. abscessus subsp. abscessus (ATCC 19977) was used.",
+    "evidence_hint": "Text under Macrolide Resistance Induction Assay mentions 'M. abscessus subsp. abscessus (ATCC 19977)'."
+  },
+  {
+    "level": "L1",
+    "question": "What sub-inhibitory concentration of clarithromycin was used?",
+    "answer": "A sub-inhibitory concentration of 0.075 µM was used.",
+    "evidence_hint": "Text mentions 'treated with clarithromycin at a sub-inhibitory concentration of 0.075 µM'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the starting inoculum OD600 for the Bactericidal Assay?",
+    "answer": "The starting inoculum OD600 is 0.05.",
+    "evidence_hint": "Text under Bactericidal Assay mentions 'starting inoculum of OD600 0.05'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equivalent cfu/mL for the starting inoculum OD600 0.05?",
+    "answer": "It is equivalent to 10^7 cfu/mL.",
+    "evidence_hint": "Text mentions 'starting inoculum of OD600 0.05 (10^7 cfu/mL)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the final volume in the 14 mL round bottom tubes for the Bactericidal Assay?",
+    "answer": "The final volume is 1 mL.",
+    "evidence_hint": "Text mentions 'in a final volume of 1 mL'."
+  },
+  {
+    "level": "L1",
+    "question": "At what temperature and shaking speed were the tubes incubated in the Bactericidal Assay?",
+    "answer": "They were incubated at 37°C with shaking at 160 rpm.",
+    "evidence_hint": "Text mentions 'incubated for 3 days at 37°C with shaking at 160 rpm'."
+  },
+  {
+    "level": "L1",
+    "question": "How many combinations of β-lactams and β-lactamase inhibitors were screened in Table 1?",
+    "answer": "110 combinations were screened.",
+    "evidence_hint": "Table 1 title states 'Outcome of screening 110 combinations'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation AVI stand for in Table 1?",
+    "answer": "AVI stands for avibactam.",
+    "evidence_hint": "Table 1 footnote states 'AVI, avibactam'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation VAB stand for?",
+    "answer": "VAB stands for vaborbactam.",
+    "evidence_hint": "Table 1 footnote states 'VAB, vaborbactam'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation CLA stand for?",
+    "answer": "CLA stands for clavulanate.",
+    "evidence_hint": "Table 1 footnote states 'CLA, clavulanate'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation SUL stand for?",
+    "answer": "SUL stands for sulbactam.",
+    "evidence_hint": "Table 1 footnote states 'SUL, sulbactam'."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation TZB stand for?",
+    "answer": "TZB stands for tazobactam.",
+    "evidence_hint": "Table 1 footnote states 'TZB, tazobactam'."
+  },
+  {
+    "level": "L1",
+    "question": "What does \"N.D\" stand for in Table 1?",
+    "answer": "N.D stands for not determined.",
+    "evidence_hint": "Table 1 footnote states 'N.D, not determined'."
+  },
+  {
+    "level": "L1",
+    "question": "What does \"S\" stand for in Table 1?",
+    "answer": "S stands for synergistic.",
+    "evidence_hint": "Table 1 footnote states 'S, synergistic'."
+  },
+  {
+    "level": "L1",
+    "question": "What does \"I\" stand for in Table 1?",
+    "answer": "I stands for indifferent.",
+    "evidence_hint": "Table 1 footnote states 'I, indifferent'."
+  },
+  {
+    "level": "L1",
+    "question": "What journal published this article?",
+    "answer": "Frontiers in Microbiology published the article.",
+    "evidence_hint": "Footer mentions 'Frontiers in Microbiology'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the article number of this publication?",
+    "answer": "The article number is 932.",
+    "evidence_hint": "Footer mentions 'Article 932'."
+  },
+  {
+    "level": "L2",
+    "question": "Which β-lactamase inhibitors are classified as Non-β-lactam-based in Table 1?",
+    "answer": "AVI and VAB are classified as Non-β-lactam-based.",
+    "evidence_hint": "Table 1 headers group AVI and VAB under 'Non-β-lactam- based'."
+  },
+  {
+    "level": "L2",
+    "question": "Which β-lactamase inhibitors are classified as β-lactam-based in Table 1?",
+    "answer": "CLA, SUL, and TZB are classified as β-lactam-based.",
+    "evidence_hint": "Table 1 headers group CLA, SUL, and TZB under 'β-lactam-based'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Panipenem and AVI?",
+    "answer": "The outcome is S (synergistic).",
+    "evidence_hint": "Intersection of Panipenem row and AVI column in Table 1 shows 'S'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Tebipenem and VAB?",
+    "answer": "The outcome is S (synergistic).",
+    "evidence_hint": "Intersection of Tebipenem row and VAB column in Table 1 shows 'S'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Biapenem and CLA?",
+    "answer": "The outcome is N.D (not determined).",
+    "evidence_hint": "Intersection of Biapenem row and CLA column in Table 1 shows 'N.D'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Faropenem and VAB?",
+    "answer": "The outcome is N.D (not determined).",
+    "evidence_hint": "Intersection of Faropenem row and VAB column in Table 1 shows 'N.D'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Ampicillin and AVI?",
+    "answer": "The outcome is S (synergistic).",
+    "evidence_hint": "Intersection of Ampicillin row and AVI column in Table 1 shows 'S'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Amoxicillin and AVI?",
+    "answer": "The outcome is S (synergistic).",
+    "evidence_hint": "Intersection of Amoxicillin row and AVI column in Table 1 shows 'S'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of the combination of Methicillin and VAB?",
+    "answer": "The outcome is N.D (not determined).",
+    "evidence_hint": "Intersection of Methicillin row and VAB column in Table 1 shows 'N.D'."
+  },
+  {
+    "level": "L2",
+    "question": "Which Carbapenems have an \"N.D\" outcome with CLA, SUL, and TZB?",
+    "answer": "Biapenem, Ertapenem, and Tebipenem have an \"N.D\" outcome with these inhibitors.",
+    "evidence_hint": "In the Carbapenems section, Biapenem, Ertapenem, and Tebipenem rows show 'N.D' under CLA, SUL, and TZB columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which Cephalosporins have an \"N.D\" outcome with VAB?",
+    "answer": "Cefprozil, Cefdinir, Cefozopran, and Ceftobiprole have an \"N.D\" outcome with VAB.",
+    "evidence_hint": "In the Cephalosporins section, these four drugs show 'N.D' under the VAB column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Cefoxitin combined with all five β-lactamase inhibitors?",
+    "answer": "The outcome is I (indifferent) for all five inhibitors.",
+    "evidence_hint": "The Cefoxitin row shows 'I' across all five columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Imipenem combined with all five β-lactamase inhibitors?",
+    "answer": "The outcome is I (indifferent) for all five inhibitors.",
+    "evidence_hint": "The Imipenem row shows 'I' across all five columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Piperacillin combined with all five β-lactamase inhibitors?",
+    "answer": "The outcome is I (indifferent) for all five inhibitors.",
+    "evidence_hint": "The Piperacillin row shows 'I' across all five columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Cefaclor combined with AVI?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Cefaclor row and AVI column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Doripenem combined with SUL?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Doripenem row and SUL column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Meropenem combined with TZB?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Meropenem row and TZB column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Cefixime combined with CLA?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Cefixime row and CLA column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Ceftiofur combined with VAB?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Ceftiofur row and VAB column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Cloxacillin combined with AVI?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Cloxacillin row and AVI column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Ticarcillin combined with SUL?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Ticarcillin row and SUL column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Cefoperazone combined with TZB?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Cefoperazone row and TZB column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Ceftazidime combined with CLA?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Ceftazidime row and CLA column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Cefditoren combined with VAB?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Cefditoren row and VAB column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Panipenem combined with CLA?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Panipenem row and CLA column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Tebipenem combined with AVI?",
+    "answer": "The outcome is S (synergistic).",
+    "evidence_hint": "Intersection of Tebipenem row and AVI column shows 'S'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Ampicillin combined with VAB?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Ampicillin row and VAB column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Amoxicillin combined with SUL?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Amoxicillin row and SUL column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Faropenem combined with AVI?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Faropenem row and AVI column shows 'I'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the outcome of Ertapenem combined with VAB?",
+    "answer": "The outcome is I (indifferent).",
+    "evidence_hint": "Intersection of Ertapenem row and VAB column shows 'I'."
+  },
+  {
+    "level": "L3",
+    "question": "How many Carbapenems are listed in Table 1?",
+    "answer": "There are 8 Carbapenems listed.",
+    "evidence_hint": "Counting the rows under the Carbapenems category yields 8 drugs."
+  },
+  {
+    "level": "L3",
+    "question": "How many Cephalosporins are listed in Table 1?",
+    "answer": "There are 11 Cephalosporins listed.",
+    "evidence_hint": "Counting the rows under the Cephalosporins category yields 11 drugs."
+  },
+  {
+    "level": "L3",
+    "question": "How many Penicillins are listed in Table 1?",
+    "answer": "There are 6 Penicillins listed.",
+    "evidence_hint": "Counting the rows under the Penicillins category yields 6 drugs."
+  },
+  {
+    "level": "L3",
+    "question": "How many total β-lactams are listed in Table 1?",
+    "answer": "There are 25 total β-lactams listed.",
+    "evidence_hint": "Summing the 8 Carbapenems, 11 Cephalosporins, and 6 Penicillins gives 25."
+  },
+  {
+    "level": "L3",
+    "question": "How many synergistic (S) interactions are observed in the Carbapenems group?",
+    "answer": "There are 4 synergistic interactions in the Carbapenems group.",
+    "evidence_hint": "Panipenem has 2 'S' outcomes and Tebipenem has 2 'S' outcomes, totaling 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many synergistic (S) interactions are observed in the Cephalosporins group?",
+    "answer": "There are 0 synergistic interactions in the Cephalosporins group.",
+    "evidence_hint": "Scanning the Cephalosporins rows reveals no 'S' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "How many synergistic (S) interactions are observed in the Penicillins group?",
+    "answer": "There are 2 synergistic interactions in the Penicillins group.",
+    "evidence_hint": "Ampicillin and Amoxicillin each have 1 'S' outcome, totaling 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many total synergistic (S) interactions are observed in Table 1?",
+    "answer": "There are 6 total synergistic interactions.",
+    "evidence_hint": "Summing the 4 from Carbapenems and 2 from Penicillins gives 6, which matches the '6 two-drug hits' in the title."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactamase inhibitor produces the most synergistic (S) interactions?",
+    "answer": "AVI produces the most synergistic interactions, with 4.",
+    "evidence_hint": "Counting 'S' in the AVI column yields 4 (Panipenem, Tebipenem, Ampicillin, Amoxicillin)."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactamase inhibitor produces the second most synergistic (S) interactions?",
+    "answer": "VAB produces the second most, with 2 synergistic interactions.",
+    "evidence_hint": "Counting 'S' in the VAB column yields 2 (Panipenem, Tebipenem)."
+  },
+  {
+    "level": "L3",
+    "question": "Do any β-lactam-based β-lactamase inhibitors produce synergistic interactions in Table 1?",
+    "answer": "No, all synergistic interactions occur with Non-β-lactam-based inhibitors.",
+    "evidence_hint": "The CLA, SUL, and TZB columns contain no 'S' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "How many \"N.D\" outcomes are there in the Carbapenems group?",
+    "answer": "There are 10 \"N.D\" outcomes in the Carbapenems group.",
+    "evidence_hint": "Biapenem (3), Ertapenem (3), Faropenem (1), and Tebipenem (3) sum to 10 'N.D' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "How many \"N.D\" outcomes are there in the Cephalosporins group?",
+    "answer": "There are 4 \"N.D\" outcomes in the Cephalosporins group.",
+    "evidence_hint": "Cefprozil, Cefdinir, Cefozopran, and Ceftobiprole each have 1 'N.D' outcome."
+  },
+  {
+    "level": "L3",
+    "question": "How many \"N.D\" outcomes are there in the Penicillins group?",
+    "answer": "There is 1 \"N.D\" outcome in the Penicillins group.",
+    "evidence_hint": "Only Methicillin has an 'N.D' outcome in this group."
+  },
+  {
+    "level": "L3",
+    "question": "How many total \"N.D\" outcomes are there in Table 1?",
+    "answer": "There are 15 total \"N.D\" outcomes.",
+    "evidence_hint": "Summing 10 (Carbapenems) + 4 (Cephalosporins) + 1 (Penicillins) gives 15."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactamase inhibitor has the most \"N.D\" outcomes?",
+    "answer": "VAB has the most \"N.D\" outcomes, with 6.",
+    "evidence_hint": "Counting 'N.D' in the VAB column yields 6."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactamase inhibitors have exactly 3 \"N.D\" outcomes each?",
+    "answer": "CLA, SUL, and TZB each have exactly 3 \"N.D\" outcomes.",
+    "evidence_hint": "Counting 'N.D' in the CLA, SUL, and TZB columns yields 3 for each."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactamase inhibitor has zero \"N.D\" outcomes?",
+    "answer": "AVI has zero \"N.D\" outcomes.",
+    "evidence_hint": "The AVI column contains no 'N.D' entries."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 6 two-drug hits (synergistic interactions) involve Penicillins?",
+    "answer": "33.3% (2 out of 6) involve Penicillins.",
+    "evidence_hint": "There are 2 'S' outcomes in Penicillins out of 6 total 'S' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 6 two-drug hits involve Carbapenems?",
+    "answer": "66.7% (4 out of 6) involve Carbapenems.",
+    "evidence_hint": "There are 4 'S' outcomes in Carbapenems out of 6 total 'S' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any synergistic interactions involving Cephalosporins?",
+    "answer": "No, there are zero synergistic interactions involving Cephalosporins.",
+    "evidence_hint": "The Cephalosporins section contains no 'S' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific β-lactams show synergy with both AVI and VAB?",
+    "answer": "Panipenem and Tebipenem show synergy with both.",
+    "evidence_hint": "Both drugs have 'S' in both the AVI and VAB columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific β-lactams show synergy with AVI but not with VAB?",
+    "answer": "Ampicillin and Amoxicillin show synergy with AVI but not VAB.",
+    "evidence_hint": "Both drugs have 'S' in the AVI column and 'I' in the VAB column."
+  },
+  {
+    "level": "L3",
+    "question": "How many β-lactams show indifferent (I) interactions across all five β-lactamase inhibitors?",
+    "answer": "13 β-lactams show indifferent interactions across all five inhibitors.",
+    "evidence_hint": "Counting rows with five 'I's yields 3 Carbapenems, 7 Cephalosporins, and 3 Penicillins, totaling 13."
+  },
+  {
+    "level": "L3",
+    "question": "Which Carbapenems show indifferent (I) interactions across all five β-lactamase inhibitors?",
+    "answer": "Doripenem, Imipenem, and Meropenem show indifferent interactions across all five.",
+    "evidence_hint": "These three rows contain only 'I's."
+  },
+  {
+    "level": "L3",
+    "question": "Which Cephalosporins show indifferent (I) interactions across all five β-lactamase inhibitors?",
+    "answer": "Cefaclor, Cefoxitin, Cefditoren, Cefixime, Ceftiofur, Cefoperazone, and Ceftazidime.",
+    "evidence_hint": "These seven rows contain only 'I's."
+  },
+  {
+    "level": "L3",
+    "question": "Which Penicillins show indifferent (I) interactions across all five β-lactamase inhibitors?",
+    "answer": "Cloxacillin, Piperacillin, and Ticarcillin show indifferent interactions across all five.",
+    "evidence_hint": "These three rows contain only 'I's."
+  },
+  {
+    "level": "L3",
+    "question": "In the Bactericidal Assay, what is the total incubation time from the start of drug exposure to colony counting?",
+    "answer": "The total incubation time is 7 days.",
+    "evidence_hint": "Calculated by adding 3 days of drug exposure and 4 days of incubation after plating."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the volume of culture plated to the volume of 7H10 agar in each well during the Bactericidal Assay?",
+    "answer": "The ratio is 10 µL to 2 mL (or 1:200).",
+    "evidence_hint": "Text states '10 µL of the cultures were plated... in 12 well plates containing 2 mL of 7H10 agar'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times lower is the sub-inhibitory concentration of clarithromycin compared to its MIC50?",
+    "answer": "It is fourfold lower.",
+    "evidence_hint": "Text states '0.075 µM (fourfold lower than clarithromycin MIC50)'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the starting inoculum concentration and final volume in the Bactericidal Assay, what is the total number of colony-forming units (cfu) in the tube?",
+    "answer": "There are 10^7 cfu in the tube.",
+    "evidence_hint": "Calculated from the starting inoculum of 10^7 cfu/mL in a final volume of 1 mL."
+  },
+  {
+    "level": "L3",
+    "question": "According to the footnote, if FICI cannot be calculated, what reduction in concentration defines potentiation/synergy?",
+    "answer": "A fourfold or more reduction in concentration of both drugs when used together defines it.",
+    "evidence_hint": "Footnote states 'potentiation where a fourfold or more reduction in concentration of both drugs... is observed'."
+  },
+  {
+    "level": "L3",
+    "question": "According to the footnote, if FICI cannot be calculated, what defines 'indifferent'?",
+    "answer": "A less than fourfold reduction in concentration of each antibiotic needed to achieve 90% inhibition defines it.",
+    "evidence_hint": "Footnote states 'indifferent' is defined as a less than fourfold in concentration of each antibiotic'."
+  },
+  {
+    "level": "L3",
+    "question": "How many β-lactams have at least one \"N.D\" outcome?",
+    "answer": "9 β-lactams have at least one \"N.D\" outcome.",
+    "evidence_hint": "Counting rows with at least one 'N.D' yields 4 Carbapenems, 4 Cephalosporins, and 1 Penicillin."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactam class has the highest number of tested drugs in Table 1?",
+    "answer": "Cephalosporins have the highest number, with 11 tested drugs.",
+    "evidence_hint": "Comparing the counts: Carbapenems (8), Cephalosporins (11), Penicillins (6)."
+  },
+  {
+    "level": "L3",
+    "question": "Which β-lactam class has the lowest number of tested drugs in Table 1?",
+    "answer": "Penicillins have the lowest number, with 6 tested drugs.",
+    "evidence_hint": "Comparing the counts: Carbapenems (8), Cephalosporins (11), Penicillins (6)."
+  },
+  {
+    "level": "L3",
+    "question": "How many indifferent (I) outcomes are there in the Penicillins group?",
+    "answer": "There are 27 indifferent outcomes in the Penicillins group.",
+    "evidence_hint": "Calculated by taking 30 total cells (6 drugs x 5 inhibitors) and subtracting 2 'S' and 1 'N.D' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "How many indifferent (I) outcomes are there in the Cephalosporins group?",
+    "answer": "There are 51 indifferent outcomes in the Cephalosporins group.",
+    "evidence_hint": "Calculated by taking 55 total cells (11 drugs x 5 inhibitors) and subtracting 4 'N.D' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "How many indifferent (I) outcomes are there in the Carbapenems group?",
+    "answer": "There are 26 indifferent outcomes in the Carbapenems group.",
+    "evidence_hint": "Calculated by taking 40 total cells (8 drugs x 5 inhibitors) and subtracting 4 'S' and 10 'N.D' outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "How many total indifferent (I) outcomes are there in Table 1?",
+    "answer": "There are 104 total indifferent outcomes.",
+    "evidence_hint": "Summing 27 (Penicillins) + 51 (Cephalosporins) + 26 (Carbapenems) gives 104."
+  },
+  {
+    "level": "L3",
+    "question": "How can the \"110 combinations\" mentioned in the title of Table 1 be mathematically derived from the table's grid?",
+    "answer": "By subtracting the 15 \"N.D\" (not determined) outcomes from the 125 total possible combinations (25 β-lactams × 5 inhibitors).",
+    "evidence_hint": "125 total cells minus 15 'N.D' cells equals 110 determined combinations."
+  },
+  {
+    "level": "L3",
+    "question": "Why does Table 1 report screening 110 combinations despite having a 25 by 5 grid of drugs?",
+    "answer": "Because 15 of the 125 possible combinations resulted in \"N.D\" (not determined), leaving exactly 110 combinations with determined outcomes.",
+    "evidence_hint": "The grid has 125 cells, but 15 are marked 'N.D', meaning only 110 were successfully screened/determined."
+  },
+  {
+    "level": "L3",
+    "question": "How many β-lactams have an \"N.D\" outcome exclusively with VAB, while showing \"I\" with all other inhibitors?",
+    "answer": "Six β-lactams show this exact pattern.",
+    "evidence_hint": "Counting rows with the pattern 'I, N.D, I, I, I' yields 6 drugs."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific β-lactams have an \"N.D\" outcome exclusively with VAB, while showing \"I\" with all other inhibitors?",
+    "answer": "Faropenem, Cefprozil, Cefdinir, Cefozopran, Ceftobiprole, and Methicillin.",
+    "evidence_hint": "These six drugs have the exact outcome pattern 'I, N.D, I, I, I'."
+  },
+  {
+    "level": "L3",
+    "question": "How many drugs have the exact outcome pattern of \"I, I, N.D, N.D, N.D\" across the five inhibitors?",
+    "answer": "Two drugs have this exact pattern.",
+    "evidence_hint": "Only Biapenem and Ertapenem have this specific sequence of outcomes."
+  },
+  {
+    "level": "L3",
+    "question": "Which drugs have the outcome pattern \"I, I, N.D, N.D, N.D\"?",
+    "answer": "Biapenem and Ertapenem have this pattern.",
+    "evidence_hint": "Reading across the rows for Biapenem and Ertapenem reveals this exact sequence."
+  },
+  {
+    "level": "L3",
+    "question": "Which drug has the outcome pattern \"S, S, N.D, N.D, N.D\"?",
+    "answer": "Tebipenem has this outcome pattern.",
+    "evidence_hint": "Reading across the row for Tebipenem reveals this exact sequence."
+  },
+  {
+    "level": "L3",
+    "question": "Which drugs have the outcome pattern \"S, I, I, I, I\"?",
+    "answer": "Ampicillin and Amoxicillin have this pattern.",
+    "evidence_hint": "Reading across the rows for Ampicillin and Amoxicillin reveals this exact sequence."
+  },
+  {
+    "level": "L3",
+    "question": "Which drug has the outcome pattern \"S, S, I, I, I\"?",
+    "answer": "Panipenem has this outcome pattern.",
+    "evidence_hint": "Reading across the row for Panipenem reveals this exact sequence."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Non-β-lactam-based inhibitors to β-lactam-based inhibitors tested?",
+    "answer": "The ratio is 2 to 3.",
+    "evidence_hint": "There are 2 Non-β-lactam-based inhibitors (AVI, VAB) and 3 β-lactam-based inhibitors (CLA, SUL, TZB)."
+  }
+]

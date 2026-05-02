@@ -1,0 +1,63 @@
+
+EZ CLASSIFIED ZOne EZ | 2025-1-8 | D 10 | BLACK
+
+# D10 CLASSIFIED
+
+The Washington Post
+
+Prince George's County
+
+Anne Arundel County
+
+Calvert County
+
+Charles County
+
+SUBSTITUTE TRUSTEES' SALE
+
+DISTRICT COURT
+
+540 BRIARWOOD DRIVE
+
+11565 TIMBERBROOK DRIVE
+
+WALDORF, MD 2060
+
+JANUARY 28, 2025 AT 11:17 AM
+
+JANUARY 28, 2025 AT 9:20 AM
+
+Howard N. Bieran, Carrie M. Word, Substitute Trustees
+
+ALEX COOPER, Substitute Trustees
+
+ALEX COOPER LICENSE NOS. A000113, A000176, A000177, A000193, A000424, A000479, A000507, A000508.
+
+Jan 8, 15, 22 2025 0012481454
+
+Jan 8, 15, 22 2025 0012481459
+
+Jan 8, 15, 22 2025 0012481472
+
+OUSTED TRUSTEES
+
+SUBSTITUTE TRUSTEES
+
+JANUARY 28, 2025 AT 11:15 AM
+
+JANUARY 28, 2025 AT 9:20 AM
+
+JANUARY 28, 2025 AT 1:17 PM
+
+Washington Post newsletters deliver more of what you're looking for
+
+Discover and subscribe for free at washingtonpost.com/newsletters
+
+ALEX COOPER
+
+Jan 8, 15, 22 2025 0012481460
+
+Jan 8, 15, 22 2025 0012481458
+
+Z|00
+

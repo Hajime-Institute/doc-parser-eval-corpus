@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the figure?",
+    "answer": "Figure 7.1 Proportion (%) of women among all authors in all fields of R&D, by seniority level, 2018-2022",
+    "evidence_hint": "Read the title text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What years are covered in Figure 7.1?",
+    "answer": "2018-2022.",
+    "evidence_hint": "Look at the end of the title text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data?",
+    "answer": "Scopus.",
+    "evidence_hint": "Read the 'Source:' line below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "For which entity is data noted as not available?",
+    "answer": "XK.",
+    "evidence_hint": "Read the 'Notes:' line below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom?",
+    "answer": "276.",
+    "evidence_hint": "Look at the number at the very bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the range of the x-axis?",
+    "answer": "0% to 100%.",
+    "evidence_hint": "Look at the minimum and maximum values on the horizontal axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the increment of the percentages on the x-axis?",
+    "answer": "10%.",
+    "evidence_hint": "Observe the step between each tick mark on the horizontal axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first region listed on the y-axis?",
+    "answer": "WLD.",
+    "evidence_hint": "Look at the top label on the vertical axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second region listed on the y-axis?",
+    "answer": "EU-27.",
+    "evidence_hint": "Look at the second label from the top on the vertical axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last country listed on the y-axis?",
+    "answer": "US.",
+    "evidence_hint": "Look at the bottom label on the vertical axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the legend label for the top bar in each group?",
+    "answer": "Less than 5 Years.",
+    "evidence_hint": "Read the first item in the legend above the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the legend label for the middle bar in each group?",
+    "answer": "Between 5 and 10 Years.",
+    "evidence_hint": "Read the second item in the legend above the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the legend label for the bottom bar in each group?",
+    "answer": "More than 10 Years.",
+    "evidence_hint": "Read the third item in the legend above the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the shaded vertical band?",
+    "answer": "Gender balance.",
+    "evidence_hint": "Read the text inside the light blue shaded area at the bottom of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "Which country code is listed immediately after FR?",
+    "answer": "HR.",
+    "evidence_hint": "Locate FR on the y-axis and read the next label down."
+  },
+  {
+    "level": "L1",
+    "question": "Which country code is listed immediately before US?",
+    "answer": "KR.",
+    "evidence_hint": "Locate US on the y-axis and read the label directly above it."
+  },
+  {
+    "level": "L1",
+    "question": "Are error bars present on the chart?",
+    "answer": "Yes, error bars are present on the bars.",
+    "evidence_hint": "Observe the thin horizontal lines with caps extending from the ends of the main bars."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement on the x-axis?",
+    "answer": "Percentage (%).",
+    "evidence_hint": "Look at the symbols next to the numbers on the x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "Which country code is listed immediately after WLD?",
+    "answer": "EU-27.",
+    "evidence_hint": "Locate WLD on the y-axis and read the next label down."
+  },
+  {
+    "level": "L1",
+    "question": "Which country code is listed immediately before BE?",
+    "answer": "EU-27.",
+    "evidence_hint": "Locate BE on the y-axis and read the label directly above it."
+  },
+  {
+    "level": "L2",
+    "question": "For WLD, does the 'Less than 5 Years' category fall within the 'Gender balance' zone?",
+    "answer": "Yes, it is approximately 43%, which is within the 40% to 60% zone.",
+    "evidence_hint": "Locate WLD, find the top bar, and check if it ends inside the shaded vertical band."
+  },
+  {
+    "level": "L2",
+    "question": "For EU-27, does the 'More than 10 Years' category fall within the 'Gender balance' zone?",
+    "answer": "No, it is below 40%.",
+    "evidence_hint": "Locate EU-27, find the bottom bar, and check if it reaches the shaded vertical band."
+  },
+  {
+    "level": "L2",
+    "question": "For the US, which seniority level has the highest proportion of women?",
+    "answer": "Less than 5 Years.",
+    "evidence_hint": "Locate US at the bottom of the y-axis and identify which of its three bars is the longest."
+  },
+  {
+    "level": "L2",
+    "question": "Does JP have any seniority level that reaches the 'Gender balance' zone?",
+    "answer": "No, all bars for JP are well below 40%.",
+    "evidence_hint": "Locate JP on the y-axis and see if any of its bars extend into the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate proportion of women for JP in the 'More than 10 Years' category?",
+    "answer": "Approximately 15%.",
+    "evidence_hint": "Locate JP, find the bottom bar, and read its value against the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which country code is listed between CN_X_HK and IN?",
+    "answer": "HK.",
+    "evidence_hint": "Find CN_X_HK and IN on the y-axis and read the label between them."
+  },
+  {
+    "level": "L2",
+    "question": "For FO, which seniority level has the longest error bar?",
+    "answer": "Less than 5 Years.",
+    "evidence_hint": "Locate FO on the y-axis and compare the length of the error lines extending from its three bars."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Less than 5 Years' category, does AL fall within or exceed the 'Gender balance' zone?",
+    "answer": "It exceeds the zone, as the bar is slightly above 60%.",
+    "evidence_hint": "Locate AL, find the top bar, and check if it extends past the right edge of the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed directly above UK?",
+    "answer": "NO.",
+    "evidence_hint": "Find UK on the y-axis and read the label immediately above it."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed directly below UK?",
+    "answer": "BA.",
+    "evidence_hint": "Find UK on the y-axis and read the label immediately below it."
+  },
+  {
+    "level": "L2",
+    "question": "For KR, are all three seniority levels below the 'Gender balance' zone?",
+    "answer": "Yes, all three bars are below 40%.",
+    "evidence_hint": "Locate KR on the y-axis and check if any bars reach the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "For AR, do all three seniority levels fall within the 'Gender balance' zone?",
+    "answer": "Yes, all three bars end between 40% and 60%.",
+    "evidence_hint": "Locate AR on the y-axis and check if all its bars end inside the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "What is the approximate proportion of women for WLD in the 'Less than 5 Years' category?",
+    "answer": "Approximately 43%.",
+    "evidence_hint": "Locate WLD, find the top bar, and read its value against the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'More than 10 Years' category for WLD reach 40%?",
+    "answer": "No, it is approximately 30%.",
+    "evidence_hint": "Locate WLD, find the bottom bar, and check if it reaches the 40% line."
+  },
+  {
+    "level": "L2",
+    "question": "Which country code is listed between ZA and US?",
+    "answer": "KR.",
+    "evidence_hint": "Find ZA and US near the bottom of the y-axis and read the label between them."
+  },
+  {
+    "level": "L2",
+    "question": "For IT, which seniority level has the lowest proportion of women?",
+    "answer": "More than 10 Years.",
+    "evidence_hint": "Locate IT on the y-axis and identify which of its three bars is the shortest."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Less than 5 Years' bar for LV exceed 60%?",
+    "answer": "Yes, it is slightly above 60%.",
+    "evidence_hint": "Locate LV, find the top bar, and check if it crosses the 60% line."
+  },
+  {
+    "level": "L2",
+    "question": "For LT, does the 'Between 5 and 10 Years' bar exceed 50%?",
+    "answer": "Yes, it is approximately 55%.",
+    "evidence_hint": "Locate LT, find the middle bar, and check if it crosses the 50% line."
+  },
+  {
+    "level": "L2",
+    "question": "For MK, do both 'Less than 5 Years' and 'Between 5 and 10 Years' reach the 50% mark?",
+    "answer": "Yes, both are above 50%.",
+    "evidence_hint": "Locate MK, find the top and middle bars, and check if both cross the 50% line."
+  },
+  {
+    "level": "L2",
+    "question": "For RS, does the 'More than 10 Years' category fall below 40%?",
+    "answer": "No, it is approximately 45%, which is above 40%.",
+    "evidence_hint": "Locate RS, find the bottom bar, and check if it is to the right of the 40% line."
+  },
+  {
+    "level": "L2",
+    "question": "For TR, which seniority level is closest to 50%?",
+    "answer": "Less than 5 Years.",
+    "evidence_hint": "Locate TR on the y-axis and see which of its three bars ends closest to the 50% line."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Less than 5 Years' bar for GE exceed the 'Gender balance' zone?",
+    "answer": "Yes, it is above 60%.",
+    "evidence_hint": "Locate GE, find the top bar, and check if it extends past the right edge of the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "For IL, are any of the bars inside the 'Gender balance' zone?",
+    "answer": "Yes, the 'Less than 5 Years' bar is inside the zone at approximately 45%.",
+    "evidence_hint": "Locate IL on the y-axis and check if any of its bars end within the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "For CN_X_HK, does the 'Less than 5 Years' bar reach 50%?",
+    "answer": "No, it is slightly below 50%.",
+    "evidence_hint": "Locate CN_X_HK, find the top bar, and check if it reaches the 50% line."
+  },
+  {
+    "level": "L2",
+    "question": "For IN, is the 'Less than 5 Years' bar above or below 30%?",
+    "answer": "It is slightly above 30%.",
+    "evidence_hint": "Locate IN, find the top bar, and compare its end to the 30% line."
+  },
+  {
+    "level": "L2",
+    "question": "For ID, is the 'Less than 5 Years' bar above or below 40%?",
+    "answer": "It is above 40%.",
+    "evidence_hint": "Locate ID, find the top bar, and compare its end to the 40% line."
+  },
+  {
+    "level": "L2",
+    "question": "For MX, do all three bars fall within the 'Gender balance' zone?",
+    "answer": "No, the 'More than 10 Years' bar is below 40%.",
+    "evidence_hint": "Locate MX on the y-axis and check if all three bars end inside the shaded area."
+  },
+  {
+    "level": "L2",
+    "question": "For RU, does the 'Less than 5 Years' bar exceed 50%?",
+    "answer": "Yes, it is slightly above 50%.",
+    "evidence_hint": "Locate RU, find the top bar, and check if it crosses the 50% line."
+  },
+  {
+    "level": "L2",
+    "question": "For ZA, does the 'More than 10 Years' bar reach 40%?",
+    "answer": "No, it is slightly below 40%.",
+    "evidence_hint": "Locate ZA, find the bottom bar, and check if it reaches the 40% line."
+  },
+  {
+    "level": "L2",
+    "question": "For CA, does the 'Less than 5 Years' bar reach 50%?",
+    "answer": "No, it is approximately 45%.",
+    "evidence_hint": "Locate CA, find the top bar, and check if it reaches the 50% line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare JP and KR: which country has a lower proportion of women in the 'Less than 5 Years' category?",
+    "answer": "JP has a lower proportion.",
+    "evidence_hint": "Locate JP and KR on the y-axis, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Compare WLD and EU-27: which has a higher proportion of women in the 'Less than 5 Years' category?",
+    "answer": "EU-27 has a higher proportion.",
+    "evidence_hint": "Locate WLD and EU-27 at the top of the y-axis, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "What is the general trend across almost all countries regarding the proportion of women as seniority increases from 'Less than 5 Years' to 'More than 10 Years'?",
+    "answer": "The proportion of women decreases as seniority increases.",
+    "evidence_hint": "Observe the relative lengths of the top, middle, and bottom bars for the countries listed."
+  },
+  {
+    "level": "L3",
+    "question": "Name a country where the 'Less than 5 Years' bar visibly exceeds the 60% mark.",
+    "answer": "FO (or LT, LV, HR, MK, AL, GE).",
+    "evidence_hint": "Scan the top bars across all countries to find one that extends past the 60% line."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the most extreme upper error bar, extending past 80%?",
+    "answer": "FO.",
+    "evidence_hint": "Scan the error bars across the entire chart to find the one that reaches furthest to the right."
+  },
+  {
+    "level": "L3",
+    "question": "How many total entities (countries and regions) are listed on the y-axis?",
+    "answer": "59.",
+    "evidence_hint": "Count every label listed vertically on the y-axis from WLD down to US."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any countries where the 'More than 10 Years' category has a higher proportion of women than the 'Less than 5 Years' category?",
+    "answer": "No, the 'Less than 5 Years' category is consistently higher.",
+    "evidence_hint": "Compare the top bar to the bottom bar for every country to see if any bottom bar is longer."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the lowest overall proportion of women across all three seniority levels?",
+    "answer": "JP.",
+    "evidence_hint": "Scan the chart to find the country whose three bars are the shortest overall."
+  },
+  {
+    "level": "L3",
+    "question": "Do all of DE's bars fall within the 'Gender balance' zone?",
+    "answer": "No, only the 'Less than 5 Years' bar is within the zone; the others are below 40%.",
+    "evidence_hint": "Locate DE, check if all three of its bars end inside the shaded vertical band."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the bars for NL and PL. Which country has a higher proportion of women in the 'Less than 5 Years' category?",
+    "answer": "PL has a higher proportion.",
+    "evidence_hint": "Locate NL and PL, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Does the US have any seniority level that achieves 'Gender balance'?",
+    "answer": "Yes, the 'Less than 5 Years' category is within the 40% to 60% zone.",
+    "evidence_hint": "Locate US and check if any of its bars end inside the shaded vertical band."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the following countries has the highest proportion of women in the 'Less than 5 Years' category: FR, IT, or ES?",
+    "answer": "IT has the highest proportion.",
+    "evidence_hint": "Locate FR, IT, and ES, find their top bars, and determine which is the longest."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the error bars for FO and US. Which country has larger uncertainty in its data?",
+    "answer": "FO has much wider error bars, indicating larger uncertainty.",
+    "evidence_hint": "Locate FO and US, and compare the horizontal spread of their error bars."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, is gender parity (50%) more commonly achieved in the 'Less than 5 Years' cohort or the 'More than 10 Years' cohort?",
+    "answer": "It is more commonly achieved in the 'Less than 5 Years' cohort.",
+    "evidence_hint": "Scan the 50% line and count how many top bars cross it versus how many bottom bars cross it."
+  },
+  {
+    "level": "L3",
+    "question": "For the UK, what is the approximate difference between the 'Less than 5 Years' and 'More than 10 Years' categories?",
+    "answer": "Approximately 16 percentage points (44% vs 28%).",
+    "evidence_hint": "Locate UK, read the values for the top and bottom bars, and calculate the difference."
+  },
+  {
+    "level": "L3",
+    "question": "Does the aggregate WLD data show 'Gender balance' for authors with 'More than 10 Years' of seniority?",
+    "answer": "No, it is below 40%.",
+    "evidence_hint": "Locate WLD, find the bottom bar, and check if it reaches the shaded area."
+  },
+  {
+    "level": "L3",
+    "question": "Which country listed between SE and UK has the highest proportion of women in the 'Less than 5 Years' category?",
+    "answer": "IS.",
+    "evidence_hint": "Identify the countries between SE and UK (IS, NO), and compare their top bars."
+  },
+  {
+    "level": "L3",
+    "question": "Compare CN_X_HK and HK. Which has a higher proportion of women in the 'Less than 5 Years' category?",
+    "answer": "CN_X_HK has a higher proportion.",
+    "evidence_hint": "Locate CN_X_HK and HK, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the countries starting with 'B': BE, BG, BA, BR. Which one has the highest proportion of women in the 'Less than 5 Years' category?",
+    "answer": "BA.",
+    "evidence_hint": "Locate BE, BG, BA, and BR, find their top bars, and determine which is the longest."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the countries starting with 'M': MT, MD, ME, MK, MX. Which one has the highest proportion of women in the 'Less than 5 Years' category?",
+    "answer": "MK.",
+    "evidence_hint": "Locate MT, MD, ME, MK, and MX, find their top bars, and determine which is the longest."
+  },
+  {
+    "level": "L3",
+    "question": "Is the proportion of women in the 'Between 5 and 10 Years' category for RO higher or lower than that for PT?",
+    "answer": "It is slightly lower.",
+    "evidence_hint": "Locate RO and PT, find their middle bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Compare FI and SE. Which country has a higher proportion of women in the 'Less than 5 Years' category?",
+    "answer": "FI has a higher proportion.",
+    "evidence_hint": "Locate FI and SE, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Does any country have a 'More than 10 Years' bar that exceeds 60%?",
+    "answer": "No, all 'More than 10 Years' bars are below 60%.",
+    "evidence_hint": "Scan the bottom bars for all countries to see if any cross the 60% line."
+  },
+  {
+    "level": "L3",
+    "question": "How many of the three seniority levels for AR fall within the 40% to 60% 'Gender balance' range?",
+    "answer": "All three levels.",
+    "evidence_hint": "Locate AR and check how many of its bars end inside the shaded vertical band."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the approximate average of the 'Less than 5 Years' bar for JP and KR.",
+    "answer": "Approximately 20% (JP is ~18%, KR is ~22%).",
+    "evidence_hint": "Locate JP and KR, estimate the values of their top bars, and find the midpoint."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's 'Less than 5 Years' bar appears to be exactly on the 50% line?",
+    "answer": "IT.",
+    "evidence_hint": "Scan the top bars across all countries to find the one that aligns perfectly with the 50% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Less than 5 Years' bar for IL and TN. Which is higher?",
+    "answer": "TN is higher.",
+    "evidence_hint": "Locate IL and TN, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "For the EU-27, what is the approximate drop in the proportion of women from 'Less than 5 Years' to 'More than 10 Years'?",
+    "answer": "Approximately 16 percentage points.",
+    "evidence_hint": "Locate EU-27, read the values for the top and bottom bars, and calculate the difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which country listed between UA and IL has the highest proportion of women in the 'Less than 5 Years' category?",
+    "answer": "FO.",
+    "evidence_hint": "Identify the countries between UA and IL (GE, AM, FO), and compare their top bars."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'Gender balance' zone cover the majority of the 'More than 10 Years' bars across all countries?",
+    "answer": "No, the vast majority fall below the 40% threshold.",
+    "evidence_hint": "Scan the bottom bars for all countries and observe that most end to the left of the shaded area."
+  },
+  {
+    "level": "L3",
+    "question": "Compare AU and CA. Which has a higher proportion of women in the 'Less than 5 Years' category?",
+    "answer": "AU has a higher proportion.",
+    "evidence_hint": "Locate AU and CA, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the 'Between 5 and 10 Years' category for WLD and EU-27. Which one is closer to the 'Gender balance' zone?",
+    "answer": "EU-27 is closer, as it falls inside the zone.",
+    "evidence_hint": "Locate WLD and EU-27, find their middle bars, and see which one is nearer to or inside the shaded area."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a smaller difference between its 'Less than 5 Years' and 'More than 10 Years' categories: AR or UK?",
+    "answer": "AR has a smaller difference.",
+    "evidence_hint": "Locate AR and UK, compare the gap between their top and bottom bars."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Less than 5 Years' bar for CZ and SK. Which is higher?",
+    "answer": "SK is higher.",
+    "evidence_hint": "Locate CZ and SK, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Less than 5 Years' bar for EE and LT. Which is higher?",
+    "answer": "LT is higher.",
+    "evidence_hint": "Locate EE and LT, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Is the proportion of women in the 'Less than 5 Years' category for RU above or below the WLD average for the same category?",
+    "answer": "It is above the WLD average.",
+    "evidence_hint": "Locate RU and WLD, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Is the proportion of women in the 'Less than 5 Years' category for US above or below the EU-27 average for the same category?",
+    "answer": "It is below the EU-27 average.",
+    "evidence_hint": "Locate US and EU-27, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'More than 10 Years' bar for IN and ID. Which is lower?",
+    "answer": "IN is lower.",
+    "evidence_hint": "Locate IN and ID, find their bottom bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Which country listed between HR and LU has the highest proportion of women in the 'Less than 5 Years' category?",
+    "answer": "LT.",
+    "evidence_hint": "Identify the countries between HR and LU (IT, CY, LV, LT), and compare their top bars."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'Less than 5 Years' bar for ZA fall within the 'Gender balance' zone?",
+    "answer": "Yes, it is approximately 48%.",
+    "evidence_hint": "Locate ZA, find the top bar, and check if it ends inside the shaded vertical band."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Between 5 and 10 Years' bar for BR and MX. Which is higher?",
+    "answer": "BR is higher.",
+    "evidence_hint": "Locate BR and MX, find their middle bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the error bars for JP. Do any of the error bars for JP reach the 30% mark?",
+    "answer": "No, they all fall short of 30%.",
+    "evidence_hint": "Locate JP and check the rightmost tips of the error lines on all its bars against the 30% line."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the error bars for AL. Do any of the error bars for AL reach the 70% mark?",
+    "answer": "Yes, the upper error bar for 'Less than 5 Years' reaches 70%.",
+    "evidence_hint": "Locate AL and check the rightmost tip of the error line on its top bar against the 70% line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Less than 5 Years' bar for TR and HU. Which is higher?",
+    "answer": "TR is higher.",
+    "evidence_hint": "Locate TR and HU, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'More than 10 Years' bar for PL fall within the 'Gender balance' zone?",
+    "answer": "Yes, it is slightly above 40%.",
+    "evidence_hint": "Locate PL, find the bottom bar, and check if it ends inside the shaded vertical band."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Less than 5 Years' bar for SI and HR. Which is higher?",
+    "answer": "HR is higher.",
+    "evidence_hint": "Locate SI and HR, find their top bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Look at the 'Less than 5 Years' bar for MD. Does it exceed the upper limit of the 'Gender balance' zone?",
+    "answer": "No, it is approximately 58%, which is within the zone.",
+    "evidence_hint": "Locate MD, find the top bar, and check if it crosses the 60% line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Between 5 and 10 Years' bar for IE and DK. Which is higher?",
+    "answer": "IE is higher.",
+    "evidence_hint": "Locate IE and DK, find their middle bars, and compare their lengths."
+  },
+  {
+    "level": "L3",
+    "question": "Is the country code CH listed on the y-axis of this chart?",
+    "answer": "No, CH is not listed.",
+    "evidence_hint": "Scan the entire list of labels on the y-axis to see if CH is present."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 'Less than 5 Years' bar for AT and PT. Which is higher?",
+    "answer": "PT is higher.",
+    "evidence_hint": "Locate AT and PT, find their top bars, and compare their lengths."
+  }
+]

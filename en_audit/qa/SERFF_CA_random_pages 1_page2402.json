@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company at the top of the page?",
+    "answer": "General Casualty Company of Wisconsin.",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exhibit number?",
+    "answer": "Exhibit 8.",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "Complement Loss and DCCE Trend.",
+    "evidence_hint": "Below the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sub-title in blue italics?",
+    "answer": "Complement Coverage4/Form4/Program4.",
+    "evidence_hint": "Below the main title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date in the footer?",
+    "answer": "10/24/2016 Edition.",
+    "evidence_hint": "Bottom left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number?",
+    "answer": "Page 4.8.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the template name in the footer?",
+    "answer": "Standard Exhibits Template.",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first Calendar YYYYQ listed in the table?",
+    "answer": "20074.",
+    "evidence_hint": "First row under Calendar YYYYQ."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last Calendar YYYYQ listed in the table?",
+    "answer": "20142.",
+    "evidence_hint": "Last row under Calendar YYYYQ."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Frequency under Selected Complement Trend?",
+    "answer": "#N/A.",
+    "evidence_hint": "Bottom left section, Frequency row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Severity under Selected Complement Trend?",
+    "answer": "#N/A.",
+    "evidence_hint": "Bottom left section, Severity row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Pure Premium under Selected Complement Trend?",
+    "answer": "#N/A.",
+    "evidence_hint": "Bottom left section, Pure Premium row."
+  },
+  {
+    "level": "L1",
+    "question": "What text is next to Alternate Pure Premium?",
+    "answer": "(Justify in Filing Memorandum).",
+    "evidence_hint": "Bottom left section, next to the blank box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Closed Frequency at 8 pt in the Rolling 4-Quarter Annual Trends?",
+    "answer": "#NUM!.",
+    "evidence_hint": "Bottom right table, 8 pt row, Closed Frequency column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for Paid Severity at 24 pt?",
+    "answer": "#NUM!.",
+    "evidence_hint": "Bottom right table, 24 pt row, Paid Severity column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Reported Frequency per 100 Exposures for 20083?",
+    "answer": "0.00.",
+    "evidence_hint": "Main table, 20083 row, Reported Frequency per 100 Exposures column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Paid Loss Severity for 20142?",
+    "answer": "0.",
+    "evidence_hint": "Main table, 20142 row, Paid Loss Severity column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Earned Exposures for Rolling 4-Quarter Data in 20101?",
+    "answer": "0.",
+    "evidence_hint": "Main table, 20101 row, Earned Exposures column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Closed Claims for Rolling 4-Quarter Data in 20124?",
+    "answer": "0.",
+    "evidence_hint": "Main table, 20124 row, Closed Claims column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Paid Losses including Partial Payments on Prior Calendar Years, on Closed Claims for Rolling 4-Quarter Data in 20133?",
+    "answer": "0.",
+    "evidence_hint": "Main table, 20133 row, corresponding column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "Which Calendar YYYYQ rows have greyed out cells for Rolling 4-Quarter Data?",
+    "answer": "20074, 20081, and 20082.",
+    "evidence_hint": "First three rows of the main table."
+  },
+  {
+    "level": "L2",
+    "question": "How many columns are under the \"Quarterly Data\" section?",
+    "answer": "There are 5 columns.",
+    "evidence_hint": "Count the columns under the Quarterly Data header."
+  },
+  {
+    "level": "L2",
+    "question": "How many columns are under the first \"Rolling 4-Quarter Data\" section?",
+    "answer": "There are 5 columns.",
+    "evidence_hint": "Count the columns under the first Rolling 4-Quarter Data header."
+  },
+  {
+    "level": "L2",
+    "question": "How many columns are under the second \"Rolling 4-Quarter Data\" section?",
+    "answer": "There are 4 columns.",
+    "evidence_hint": "Count the columns under the second Rolling 4-Quarter Data header."
+  },
+  {
+    "level": "L2",
+    "question": "What are the column headers under the Quarterly Data section?",
+    "answer": "Earned Exposures, Closed Claims, Reported Claims, Paid Losses, and Total Paid Losses including Partial Payments on Prior Calendar Years, on Closed Claims.",
+    "evidence_hint": "Read the headers under Quarterly Data."
+  },
+  {
+    "level": "L2",
+    "question": "What are the column headers under the second Rolling 4-Quarter Data section?",
+    "answer": "Closed Frequency per 100 Exposures, Reported Frequency per 100 Exposures, Paid Loss Severity, and Total Paid Loss Severity including Partial Payments on Prior Calendar Years, on Closed Claims.",
+    "evidence_hint": "Read the headers under the second Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reported Frequency per 100 Exposures and Paid Loss Severity for 20094?",
+    "answer": "0.00 and 0, respectively.",
+    "evidence_hint": "Locate 20094 and read the two specified columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for 12 pt across all columns in the Rolling 4-Quarter Annual Trends table?",
+    "answer": "All values are #NUM!.",
+    "evidence_hint": "Locate the 12 pt row in the bottom right table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for 16 pt across all columns in the Rolling 4-Quarter Annual Trends table?",
+    "answer": "All values are #NUM!.",
+    "evidence_hint": "Locate the 16 pt row in the bottom right table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for 20 pt across all columns in the Rolling 4-Quarter Annual Trends table?",
+    "answer": "All values are #NUM!.",
+    "evidence_hint": "Locate the 20 pt row in the bottom right table."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Earned Exposures for Quarterly Data and Rolling 4-Quarter Data for 20111.",
+    "answer": "The Quarterly Data cell is blank, while the Rolling 4-Quarter Data cell is 0.",
+    "evidence_hint": "Locate 20111 and compare the two Earned Exposures columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Closed Frequency per 100 Exposures for the first quarter of 2010 (20101)?",
+    "answer": "0.00.",
+    "evidence_hint": "Locate 20101 and read the Closed Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reported Frequency per 100 Exposures for the second quarter of 2014 (20142)?",
+    "answer": "0.00.",
+    "evidence_hint": "Locate 20142 and read the Reported Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Paid Loss Severity including Partial Payments on Prior Calendar Years, on Closed Claims for 20131?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20131 and read the last column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Paid Losses for Rolling 4-Quarter Data in 20084?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20084 and read the Paid Losses column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reported Claims for Rolling 4-Quarter Data in 20122?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20122 and read the Reported Claims column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Closed Claims for Rolling 4-Quarter Data in 20113?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20113 and read the Closed Claims column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Earned Exposures for Rolling 4-Quarter Data in 20092?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20092 and read the Earned Exposures column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Paid Losses including Partial Payments on Prior Calendar Years, on Closed Claims for Rolling 4-Quarter Data in 20104?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20104 and read the corresponding column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Closed Frequency per 100 Exposures for 20123?",
+    "answer": "0.00.",
+    "evidence_hint": "Locate 20123 and read the Closed Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reported Frequency per 100 Exposures for 20134?",
+    "answer": "0.00.",
+    "evidence_hint": "Locate 20134 and read the Reported Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Paid Loss Severity for 20091?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20091 and read the Paid Loss Severity column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Paid Loss Severity including Partial Payments on Prior Calendar Years, on Closed Claims for 20112?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20112 and read the last column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Paid Losses for Rolling 4-Quarter Data in 20141?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20141 and read the Paid Losses column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reported Claims for Rolling 4-Quarter Data in 20102?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20102 and read the Reported Claims column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Closed Claims for Rolling 4-Quarter Data in 20132?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20132 and read the Closed Claims column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Earned Exposures for Rolling 4-Quarter Data in 20083?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20083 and read the Earned Exposures column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Paid Losses including Partial Payments on Prior Calendar Years, on Closed Claims for Rolling 4-Quarter Data in 20121?",
+    "answer": "0.",
+    "evidence_hint": "Locate 20121 and read the corresponding column under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Closed Frequency per 100 Exposures for 20114?",
+    "answer": "0.00.",
+    "evidence_hint": "Locate 20114 and read the Closed Frequency column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Reported Frequency per 100 Exposures for 20093?",
+    "answer": "0.00.",
+    "evidence_hint": "Locate 20093 and read the Reported Frequency column."
+  },
+  {
+    "level": "L3",
+    "question": "How many total rows of Calendar YYYYQ are listed in the table?",
+    "answer": "There are 27 rows.",
+    "evidence_hint": "Count the rows from 20074 to 20142."
+  },
+  {
+    "level": "L3",
+    "question": "How many Calendar YYYYQ rows have a value of 0 for Earned Exposures in the Rolling 4-Quarter Data?",
+    "answer": "There are 24 rows.",
+    "evidence_hint": "Count the rows from 20083 to 20142."
+  },
+  {
+    "level": "L3",
+    "question": "How many Calendar YYYYQ rows have a value of 0.00 for Closed Frequency per 100 Exposures?",
+    "answer": "There are 24 rows.",
+    "evidence_hint": "Count the rows from 20083 to 20142."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all Earned Exposures in the Rolling 4-Quarter Data column?",
+    "answer": "0.",
+    "evidence_hint": "Add all values in the column, which are all 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all Closed Claims in the Rolling 4-Quarter Data column?",
+    "answer": "0.",
+    "evidence_hint": "Add all values in the column, which are all 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Reported Frequency per 100 Exposures across all listed quarters from 20083 to 20142?",
+    "answer": "0.00.",
+    "evidence_hint": "Average of 24 zeros is 0.00."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any non-zero values in the Rolling 4-Quarter Data sections?",
+    "answer": "No, all values are either 0 or 0.00.",
+    "evidence_hint": "Scan all columns under Rolling 4-Quarter Data."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any numerical values provided in the Quarterly Data section?",
+    "answer": "No, all cells in this section are blank.",
+    "evidence_hint": "Scan all columns under Quarterly Data."
+  },
+  {
+    "level": "L3",
+    "question": "How many #NUM! errors are present in the Rolling 4-Quarter Annual Trends table?",
+    "answer": "There are 20 #NUM! errors.",
+    "evidence_hint": "5 rows multiplied by 4 columns."
+  },
+  {
+    "level": "L3",
+    "question": "How many #N/A errors are present in the Selected Complement Trend section?",
+    "answer": "There are 3 #N/A errors.",
+    "evidence_hint": "Count the errors for Frequency, Severity, and Pure Premium."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Closed Claims to Reported Claims in the Rolling 4-Quarter Data for 20103?",
+    "answer": "The ratio is undefined because both values are 0.",
+    "evidence_hint": "Locate 20103 and divide Closed Claims by Reported Claims (0/0)."
+  },
+  {
+    "level": "L3",
+    "question": "If the Earned Exposures for 20142 were to increase by 100, what would be the new value based on the current table?",
+    "answer": "The new value would be 100.",
+    "evidence_hint": "Current value is 0, plus 100 equals 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Paid Loss Severity in 20142 and 20083?",
+    "answer": "The difference is 0.",
+    "evidence_hint": "Both values are 0, so 0 - 0 = 0."
+  },
+  {
+    "level": "L3",
+    "question": "How many years of data are represented if the data starts at 20074 and ends at 20142?",
+    "answer": "Data from 8 different years are represented (2007 to 2014).",
+    "evidence_hint": "Count the unique years in the Calendar YYYYQ column."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters are listed for the year 2008?",
+    "answer": "There are 4 quarters listed.",
+    "evidence_hint": "Count rows 20081, 20082, 20083, 20084."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters are listed for the year 2013?",
+    "answer": "There are 4 quarters listed.",
+    "evidence_hint": "Count rows 20131, 20132, 20133, 20134."
+  },
+  {
+    "level": "L3",
+    "question": "Which year has the most quarters listed in the table?",
+    "answer": "Years 2008, 2009, 2010, 2011, 2012, and 2013 all have the most quarters listed (4 each).",
+    "evidence_hint": "Compare the number of quarters for each year."
+  },
+  {
+    "level": "L3",
+    "question": "Is the data for 2007 complete for all four quarters?",
+    "answer": "No, only the fourth quarter (20074) is listed.",
+    "evidence_hint": "Check the rows for 2007."
+  },
+  {
+    "level": "L3",
+    "question": "Is the data for 2014 complete for all four quarters?",
+    "answer": "No, only the first and second quarters (20141, 20142) are listed.",
+    "evidence_hint": "Check the rows for 2014."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of columns in the main table, excluding the Calendar YYYYQ column?",
+    "answer": "There are 14 columns.",
+    "evidence_hint": "Count 5 for Quarterly, 5 for first Rolling, and 4 for second Rolling."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain the word \"Severity\" in their header?",
+    "answer": "There are 4 columns.",
+    "evidence_hint": "Two in the main table and two in the bottom right table."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain the word \"Frequency\" in their header?",
+    "answer": "There are 5 columns.",
+    "evidence_hint": "Two in the main table, two in the bottom right table, and one in the bottom left section."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain the word \"Paid\" in their header?",
+    "answer": "There are 8 columns.",
+    "evidence_hint": "Six in the main table and two in the bottom right table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of cells in the Rolling 4-Quarter Annual Trends table containing data (excluding headers and row labels)?",
+    "answer": "There are 20 cells.",
+    "evidence_hint": "5 rows multiplied by 4 columns."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Rolling 4-Quarter Annual Trends table provide any valid numerical trends?",
+    "answer": "No, all cells contain #NUM! errors.",
+    "evidence_hint": "Scan the values in the bottom right table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest value recorded for Paid Loss Severity in the table?",
+    "answer": "The highest value is 0.",
+    "evidence_hint": "Scan the Paid Loss Severity column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest value recorded for Closed Frequency per 100 Exposures in the table?",
+    "answer": "The lowest value is 0.00.",
+    "evidence_hint": "Scan the Closed Frequency column."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in the Rolling 4-Quarter Annual Trends table correspond to a specific \"pt\" value?",
+    "answer": "There are 5 rows.",
+    "evidence_hint": "Count the rows labeled 8 pt, 12 pt, 16 pt, 20 pt, 24 pt."
+  },
+  {
+    "level": "L3",
+    "question": "What is the interval between the \"pt\" values in the Rolling 4-Quarter Annual Trends table?",
+    "answer": "The interval is 4 pt.",
+    "evidence_hint": "Subtract 8 from 12, 12 from 16, etc."
+  },
+  {
+    "level": "L3",
+    "question": "If the \"pt\" values continued with the same interval, what would be the next row label after 24 pt?",
+    "answer": "The next label would be 28 pt.",
+    "evidence_hint": "Add 4 to 24."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns in the main table are entirely blank or greyed out for all rows?",
+    "answer": "There are 5 columns.",
+    "evidence_hint": "The 5 columns under Quarterly Data are entirely blank."
+  },
+  {
+    "level": "L3",
+    "question": "Which section of the main table is completely empty for all Calendar YYYYQ rows?",
+    "answer": "The Quarterly Data section.",
+    "evidence_hint": "Observe that all cells under Quarterly Data are blank."
+  },
+  {
+    "level": "L3",
+    "question": "How many Calendar YYYYQ rows are there between 20091 and 20104 inclusive?",
+    "answer": "There are 8 rows.",
+    "evidence_hint": "Count 4 rows for 2009 and 4 rows for 2010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Paid Losses for all quarters in 2011?",
+    "answer": "0.",
+    "evidence_hint": "Add the Paid Losses for 20111, 20112, 20113, 20114."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Reported Claims for all quarters in 2012?",
+    "answer": "0.",
+    "evidence_hint": "Add the Reported Claims for 20121, 20122, 20123, 20124."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Closed Claims for all quarters in 2009?",
+    "answer": "0.",
+    "evidence_hint": "Add the Closed Claims for 20091, 20092, 20093, 20094."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Earned Exposures for all quarters in 2010?",
+    "answer": "0.",
+    "evidence_hint": "Add the Earned Exposures for 20101, 20102, 20103, 20104."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Total Paid Losses including Partial Payments on Prior Calendar Years, on Closed Claims for all quarters in 2013?",
+    "answer": "0.",
+    "evidence_hint": "Add the values for 20131, 20132, 20133, 20134."
+  },
+  {
+    "level": "L3",
+    "question": "Are the values for Closed Frequency per 100 Exposures and Reported Frequency per 100 Exposures identical for all rows?",
+    "answer": "Yes, both columns contain 0.00 for all populated rows.",
+    "evidence_hint": "Compare the two columns."
+  },
+  {
+    "level": "L3",
+    "question": "Are the values for Paid Loss Severity and Total Paid Loss Severity including Partial Payments on Prior Calendar Years, on Closed Claims identical for all rows?",
+    "answer": "Yes, both columns contain 0 for all populated rows.",
+    "evidence_hint": "Compare the two columns."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns in the main table have a header that spans more than two lines of text?",
+    "answer": "There are 3 columns.",
+    "evidence_hint": "Count the columns with the long 'Total Paid Losses...' and 'Total Paid Loss Severity...' headers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of #NUM! and #N/A errors combined on the page?",
+    "answer": "There are 23 errors combined.",
+    "evidence_hint": "Add 20 #NUM! errors and 3 #N/A errors."
+  },
+  {
+    "level": "L3",
+    "question": "If the Pure Premium is calculated as Frequency multiplied by Severity, can it be calculated from the Selected Complement Trend section?",
+    "answer": "No, because both Frequency and Severity are #N/A.",
+    "evidence_hint": "Check the values for Frequency and Severity in the bottom left section."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters are listed for the year 2009?",
+    "answer": "There are 4 quarters listed.",
+    "evidence_hint": "Count rows 20091, 20092, 20093, 20094."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters are listed for the year 2010?",
+    "answer": "There are 4 quarters listed.",
+    "evidence_hint": "Count rows 20101, 20102, 20103, 20104."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters are listed for the year 2011?",
+    "answer": "There are 4 quarters listed.",
+    "evidence_hint": "Count rows 20111, 20112, 20113, 20114."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters are listed for the year 2012?",
+    "answer": "There are 4 quarters listed.",
+    "evidence_hint": "Count rows 20121, 20122, 20123, 20124."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the main table that contain at least one zero?",
+    "answer": "There are 24 rows.",
+    "evidence_hint": "Count the populated rows from 20083 to 20142."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the main table that contain at least one 0.00?",
+    "answer": "There are 24 rows.",
+    "evidence_hint": "Count the populated rows from 20083 to 20142."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, what is the trend of Earned Exposures from 20083 to 20142?",
+    "answer": "The trend is flat or constant at 0.",
+    "evidence_hint": "Observe that all values for Earned Exposures are 0."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company whose financial statements are presented?",
+    "answer": "NETFLIX, INC.",
+    "evidence_hint": "Top of the page header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document section shown on this page?",
+    "answer": "NOTES TO CONSOLIDATED FINANCIAL STATEMENTS—(Continued)",
+    "evidence_hint": "Header below the company name."
+  },
+  {
+    "level": "L1",
+    "question": "In what units are the financial data presented, unless otherwise noted?",
+    "answer": "in thousands, except share and per share data and percentages",
+    "evidence_hint": "Parenthetical note under the section title."
+  },
+  {
+    "level": "L1",
+    "question": "Which years' financial statements were reclassified to conform to the 2005 presentation?",
+    "answer": "2003 and 2004",
+    "evidence_hint": "First paragraph of the text."
+  },
+  {
+    "level": "L1",
+    "question": "Did the reclassifications impact the previously reported net income?",
+    "answer": "No, the reclassifications did not impact operating income or net income.",
+    "evidence_hint": "Second paragraph of the text."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'As previously reported' Subscription Revenue for the year ended December 31, 2003?",
+    "answer": "$270,410",
+    "evidence_hint": "Table, 2003 As previously reported column, Subscription row under Revenues."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'As Reclassified' Subscription Revenue for the year ended December 31, 2004?",
+    "answer": "$500,611",
+    "evidence_hint": "Table, 2004 As Reclassified column, Subscription row under Revenues."
+  },
+  {
+    "level": "L1",
+    "question": "What was the reclassification amount for Sales Revenues in 2003?",
+    "answer": "(1,833)",
+    "evidence_hint": "Table, 2003 Reclassifications column, Sales row under Revenues."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'As previously reported' Total revenues for 2004?",
+    "answer": "506,228",
+    "evidence_hint": "Table, 2004 As previously reported column, Total revenues row."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'As Reclassified' amount for Fulfillment expenses under Cost of revenues in 2003?",
+    "answer": "31,274",
+    "evidence_hint": "Table, 2003 As Reclassified column, Fulfillment expenses row under Cost of revenues."
+  },
+  {
+    "level": "L1",
+    "question": "What was the reclassification amount for Gross profit in 2004?",
+    "answer": "(59,169)",
+    "evidence_hint": "Table, 2004 Reclassifications column, Gross profit row."
+  },
+  {
+    "level": "L1",
+    "question": "What were the 'As previously reported' Marketing expenses in 2003?",
+    "answer": "49,949",
+    "evidence_hint": "Table, 2003 As previously reported column, Marketing row under Operating expenses."
+  },
+  {
+    "level": "L1",
+    "question": "What were the 'As Reclassified' General and administrative expenses in 2004?",
+    "answer": "16,287",
+    "evidence_hint": "Table, 2004 As Reclassified column, General and administrative row under Operating expenses."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'As previously reported' Operating income in 2003?",
+    "answer": "4,472",
+    "evidence_hint": "Table, 2003 As previously reported column, Operating income row."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 'As Reclassified' Net income in 2004?",
+    "answer": "$ 21,595",
+    "evidence_hint": "Table, 2004 As Reclassified column, Net income row."
+  },
+  {
+    "level": "L1",
+    "question": "On what date did the Company's Board of Directors approve a two-for-one stock split?",
+    "answer": "January 16, 2004",
+    "evidence_hint": "First sentence under the 'Stock Split' heading."
+  },
+  {
+    "level": "L1",
+    "question": "What was the ratio of the approved stock split?",
+    "answer": "two-for-one",
+    "evidence_hint": "First sentence under the 'Stock Split' heading."
+  },
+  {
+    "level": "L1",
+    "question": "What was the record date for the stock split?",
+    "answer": "February 2, 2004",
+    "evidence_hint": "Second sentence under the 'Stock Split' heading."
+  },
+  {
+    "level": "L1",
+    "question": "On what date were the additional shares of common stock distributed?",
+    "answer": "February 11, 2004",
+    "evidence_hint": "Third sentence under the 'Stock Split' heading."
+  },
+  {
+    "level": "L1",
+    "question": "Why does the fair value of the Company's cash approximate its carrying value?",
+    "answer": "due to their short maturity",
+    "evidence_hint": "Sentence under the 'Fair Value of Financial Instruments' heading."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As previously reported' Total revenues for the year ended December 31, 2003, and what was its reclassification amount?",
+    "answer": "The 'As previously reported' amount was 272,243 and the reclassification was (1,833).",
+    "evidence_hint": "Table, 2003 columns, Total revenues row."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the 'As Reclassified' Total cost of revenues for 2003 and 2004.",
+    "answer": "It was 179,010 in 2003 and 330,010 in 2004.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Total cost of revenues row."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As previously reported' Gross profit for 2004 and its corresponding 'As Reclassified' value?",
+    "answer": "The 'As previously reported' value was 229,770 and the 'As Reclassified' value was 170,601.",
+    "evidence_hint": "Table, 2004 columns, Gross profit row."
+  },
+  {
+    "level": "L2",
+    "question": "Which operating expense had a reclassification of (31,274) in 2003?",
+    "answer": "Fulfillment",
+    "evidence_hint": "Table, 2003 Reclassifications column, Operating expenses section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'As Reclassified' value for Gain on disposal of DVDs in 2004?",
+    "answer": "(2,560)",
+    "evidence_hint": "Table, 2004 As Reclassified column, Gain on disposal of DVDs row."
+  },
+  {
+    "level": "L2",
+    "question": "Find the 'As previously reported' Interest and other income for 2003 and 2004.",
+    "answer": "It was 2,457 in 2003 and 2,592 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Interest and other income row."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Provision for (benefit from) income taxes 'As previously reported' in 2003 versus 2004?",
+    "answer": "It was '—' (nil) in 2003 and 181 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Provision for (benefit from) income taxes row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'As Reclassified' Net income for 2003 and 2004?",
+    "answer": "It was $ 6,512 in 2003 and $ 21,595 in 2004.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Net income row."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the two specific revenue categories listed under 'Revenues' before the total.",
+    "answer": "Subscription and Sales.",
+    "evidence_hint": "Table, rows under the Revenues heading."
+  },
+  {
+    "level": "L2",
+    "question": "What are the 'As previously reported' and 'As Reclassified' amounts for Technology and development in 2004?",
+    "answer": "Both amounts are 22,906.",
+    "evidence_hint": "Table, 2004 columns, Technology and development row."
+  },
+  {
+    "level": "L2",
+    "question": "What was the reclassification amount for Sales under Cost of revenues in 2003?",
+    "answer": "(624)",
+    "evidence_hint": "Table, 2003 Reclassifications column, Sales row under Cost of revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What was the reclassification amount for Sales under Cost of revenues in 2004?",
+    "answer": "(3,057)",
+    "evidence_hint": "Table, 2004 Reclassifications column, Sales row under Cost of revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'As previously reported' Total operating expenses for 2003 and 2004?",
+    "answer": "It was 119,411 in 2003 and 210,416 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Total operating expenses row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'As Reclassified' Total operating expenses for 2003 and 2004?",
+    "answer": "It was 86,928 in 2003 and 151,247 in 2004.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Total operating expenses row."
+  },
+  {
+    "level": "L2",
+    "question": "Did the reclassification change the Operating income for 2003?",
+    "answer": "No, it remained 4,472.",
+    "evidence_hint": "Table, 2003 columns, Operating income row shows '—' for reclassifications."
+  },
+  {
+    "level": "L2",
+    "question": "Did the reclassification change the Operating income for 2004?",
+    "answer": "No, it remained 19,354.",
+    "evidence_hint": "Table, 2004 columns, Operating income row shows '—' for reclassifications."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As previously reported' Income before income taxes in 2003 and 2004?",
+    "answer": "It was 6,512 in 2003 and 21,776 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Income before income taxes row."
+  },
+  {
+    "level": "L2",
+    "question": "What financial instruments have a fair value approximating their carrying value?",
+    "answer": "Cash, short-term investments, accounts payable, accrued expenses and capital lease obligations.",
+    "evidence_hint": "Text under 'Fair Value of Financial Instruments'."
+  },
+  {
+    "level": "L2",
+    "question": "What form did the two-for-one stock split take?",
+    "answer": "A stock dividend on all outstanding shares of the Company's common stock.",
+    "evidence_hint": "First sentence under 'Stock Split'."
+  },
+  {
+    "level": "L2",
+    "question": "What happened to stockholders on the record date of February 2, 2004?",
+    "answer": "They received one additional share for each share of common stock held.",
+    "evidence_hint": "Second sentence under 'Stock Split'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the reclassification amount for Fulfillment under Operating expenses in 2004?",
+    "answer": "(56,609)",
+    "evidence_hint": "Table, 2004 Reclassifications column, Fulfillment row under Operating expenses."
+  },
+  {
+    "level": "L2",
+    "question": "What was the reclassification amount for Fulfillment expenses under Cost of revenues in 2004?",
+    "answer": "56,609",
+    "evidence_hint": "Table, 2004 Reclassifications column, Fulfillment expenses row under Cost of revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'As previously reported' Stock-based compensation for 2003 and 2004?",
+    "answer": "It was 10,719 in 2003 and 16,587 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Stock-based compensation row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'As Reclassified' Interest and other expense for 2003 and 2004?",
+    "answer": "It was (417) in 2003 and (170) in 2004.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Interest and other expense row."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As previously reported' Sales revenue in 2003 and 2004?",
+    "answer": "It was 1,833 in 2003 and 5,617 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Sales row under Revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As Reclassified' Sales revenue in 2003 and 2004?",
+    "answer": "It was '—' (nil) for both years.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Sales row under Revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As previously reported' Subscription cost of revenues in 2003 and 2004?",
+    "answer": "It was 147,736 in 2003 and 273,401 in 2004.",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Subscription row under Cost of revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What was the 'As Reclassified' Subscription cost of revenues in 2003 and 2004?",
+    "answer": "It was 147,736 in 2003 and 273,401 in 2004.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Subscription row under Cost of revenues."
+  },
+  {
+    "level": "L2",
+    "question": "What was the reclassification amount for Total revenues in 2003 and 2004?",
+    "answer": "It was (1,833) in 2003 and (5,617) in 2004.",
+    "evidence_hint": "Table, Reclassifications columns for 2003 and 2004, Total revenues row."
+  },
+  {
+    "level": "L2",
+    "question": "What was the reclassification amount for Total cost of revenues in 2003 and 2004?",
+    "answer": "It was 30,650 in 2003 and 53,552 in 2004.",
+    "evidence_hint": "Table, Reclassifications columns for 2003 and 2004, Total cost of revenues row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in 'As previously reported' Total revenues between 2004 and 2003.",
+    "answer": "233,985 (506,228 - 272,243).",
+    "evidence_hint": "Table, As previously reported columns for 2004 and 2003, Total revenues row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in 'As Reclassified' Total revenues between 2004 and 2003.",
+    "answer": "230,201 (500,611 - 270,410).",
+    "evidence_hint": "Table, As Reclassified columns for 2004 and 2003, Total revenues row."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did 'As previously reported' Gross profit increase from 2003 to 2004?",
+    "answer": "105,887 (229,770 - 123,883).",
+    "evidence_hint": "Table, As previously reported columns for 2004 and 2003, Gross profit row."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did 'As Reclassified' Gross profit increase from 2003 to 2004?",
+    "answer": "79,201 (170,601 - 91,400).",
+    "evidence_hint": "Table, As Reclassified columns for 2004 and 2003, Gross profit row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'As previously reported' Marketing expenses for 2003 and 2004?",
+    "answer": "147,976 (49,949 + 98,027).",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Marketing row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'As Reclassified' Technology and development expenses for 2003 and 2004?",
+    "answer": "40,790 (17,884 + 22,906).",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Technology and development row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'As previously reported' Net income for both 2003 and 2004 combined.",
+    "answer": "28,107 (6,512 + 21,595).",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Net income row."
+  },
+  {
+    "level": "L3",
+    "question": "In 2004, what is the difference between 'As previously reported' Total revenues and Total cost of revenues?",
+    "answer": "229,770 (506,228 - 276,458), which equals the Gross profit.",
+    "evidence_hint": "Table, 2004 As previously reported column, Total revenues and Total cost of revenues rows."
+  },
+  {
+    "level": "L3",
+    "question": "In 2003, what is the difference between 'As Reclassified' Total revenues and Total cost of revenues?",
+    "answer": "91,400 (270,410 - 179,010), which equals the Gross profit.",
+    "evidence_hint": "Table, 2003 As Reclassified column, Total revenues and Total cost of revenues rows."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the 'As previously reported' Operating income in 2004 compared to 2003?",
+    "answer": "14,882 (19,354 - 4,472).",
+    "evidence_hint": "Table, As previously reported columns for 2004 and 2003, Operating income row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between 2004 and 2003 'As previously reported' Subscription revenues?",
+    "answer": "230,201 (500,611 - 270,410).",
+    "evidence_hint": "Table, As previously reported columns for 2004 and 2003, Subscription row under Revenues."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had a higher reclassification deduction for Gross profit, 2003 or 2004?",
+    "answer": "2004, with a deduction of (59,169) compared to (32,483) in 2003.",
+    "evidence_hint": "Table, Reclassifications columns for 2003 and 2004, Gross profit row."
+  },
+  {
+    "level": "L3",
+    "question": "Did the reclassification of Sales under Revenues completely eliminate the Sales revenue balance in both years?",
+    "answer": "Yes, the 'As Reclassified' amounts are '—' for both 2003 and 2004.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Sales row under Revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net impact of reclassifications on Operating income for 2004?",
+    "answer": "The net impact is zero ('—'), as Operating income remained 19,354.",
+    "evidence_hint": "Table, 2004 Reclassifications column, Operating income row."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the math for 2003 'As Reclassified' Total operating expenses by summing the individual reclassified operating expenses.",
+    "answer": "86,928 (17,884 + 49,949 + 9,585 + 10,719 - 1,209).",
+    "evidence_hint": "Table, 2003 As Reclassified column, individual rows under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the math for 2004 'As Reclassified' Total operating expenses by summing the individual reclassified operating expenses.",
+    "answer": "151,247 (22,906 + 98,027 + 16,287 + 16,587 - 2,560).",
+    "evidence_hint": "Table, 2004 As Reclassified column, individual rows under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact difference between the reclassification amount for Fulfillment under Operating expenses and Fulfillment expenses under Cost of revenues in 2003?",
+    "answer": "They are equal and opposite: (31,274) and 31,274, netting to zero.",
+    "evidence_hint": "Table, 2003 Reclassifications column, Fulfillment rows under Operating expenses and Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact difference between the reclassification amount for Fulfillment under Operating expenses and Fulfillment expenses under Cost of revenues in 2004?",
+    "answer": "They are equal and opposite: (56,609) and 56,609, netting to zero.",
+    "evidence_hint": "Table, 2004 Reclassifications column, Fulfillment rows under Operating expenses and Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the Board's approval of the stock split and the record date?",
+    "answer": "17 days (from January 16, 2004 to February 2, 2004).",
+    "evidence_hint": "Text under 'Stock Split' detailing the approval and record dates."
+  },
+  {
+    "level": "L3",
+    "question": "How many days passed between the record date and the distribution date of the stock split?",
+    "answer": "9 days (from February 2, 2004 to February 11, 2004).",
+    "evidence_hint": "Text under 'Stock Split' detailing the record and distribution dates."
+  },
+  {
+    "level": "L3",
+    "question": "Which operating expense category had the highest 'As previously reported' value in 2004?",
+    "answer": "Marketing, at 98,027.",
+    "evidence_hint": "Table, 2004 As previously reported column, rows under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "Which operating expense category had the lowest positive 'As previously reported' value in 2003?",
+    "answer": "General and administrative, at 9,585.",
+    "evidence_hint": "Table, 2003 As previously reported column, rows under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'As previously reported' Interest and other income for 2003 and 2004.",
+    "answer": "5,049 (2,457 + 2,592).",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Interest and other income row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total 'As Reclassified' Interest and other expense for 2003 and 2004.",
+    "answer": "(587) (-417 + -170).",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Interest and other expense row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 'As previously reported' Income before income taxes and Net income in 2004?",
+    "answer": "181 (21,776 - 21,595), which is the Provision for income taxes.",
+    "evidence_hint": "Table, 2004 As previously reported column, Income before income taxes and Net income rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 'As previously reported' Income before income taxes and Net income in 2003?",
+    "answer": "0 (6,512 - 6,512), since the Provision for income taxes is '—'.",
+    "evidence_hint": "Table, 2003 As previously reported column, Income before income taxes and Net income rows."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the reclassifications, which line item absorbed the negative reclassification of Sales under Revenues in 2003?",
+    "answer": "It reduced Total revenues by (1,833).",
+    "evidence_hint": "Table, 2003 Reclassifications column, Sales and Total revenues rows."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the reclassifications, which line item absorbed the negative reclassification of Sales under Cost of revenues in 2004?",
+    "answer": "It reduced Total cost of revenues by (3,057), but Fulfillment expenses added 56,609, resulting in a net reclassification of 53,552.",
+    "evidence_hint": "Table, 2004 Reclassifications column, Sales, Fulfillment expenses, and Total cost of revenues rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the net reclassification for Total cost of revenues in 2003.",
+    "answer": "30,650 (31,274 for Fulfillment - 624 for Sales).",
+    "evidence_hint": "Table, 2003 Reclassifications column, rows under Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the net reclassification for Total cost of revenues in 2004.",
+    "answer": "53,552 (56,609 for Fulfillment - 3,057 for Sales).",
+    "evidence_hint": "Table, 2004 Reclassifications column, rows under Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the net reclassification for Total operating expenses in 2003.",
+    "answer": "(32,483) (-31,274 for Fulfillment + -1,209 for Gain on disposal).",
+    "evidence_hint": "Table, 2003 Reclassifications column, rows under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the net reclassification for Total operating expenses in 2004.",
+    "answer": "(59,169) (-56,609 for Fulfillment + -2,560 for Gain on disposal).",
+    "evidence_hint": "Table, 2004 Reclassifications column, rows under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "Does the reclassification of Gross profit in 2003 equal the reclassification of Total operating expenses?",
+    "answer": "Yes, both are (32,483), which is why the Operating income reclassification is zero.",
+    "evidence_hint": "Table, 2003 Reclassifications column, Gross profit and Total operating expenses rows."
+  },
+  {
+    "level": "L3",
+    "question": "Does the reclassification of Gross profit in 2004 equal the reclassification of Total operating expenses?",
+    "answer": "Yes, both are (59,169), which is why the Operating income reclassification is zero.",
+    "evidence_hint": "Table, 2004 Reclassifications column, Gross profit and Total operating expenses rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'As previously reported' Subscription revenues for 2003 and 2004?",
+    "answer": "771,021 (270,410 + 500,611).",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Subscription row under Revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'As previously reported' Sales revenues for 2003 and 2004?",
+    "answer": "7,450 (1,833 + 5,617).",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Sales row under Revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of 'As previously reported' Sales cost of revenues for 2003 and 2004?",
+    "answer": "3,681 (624 + 3,057).",
+    "evidence_hint": "Table, As previously reported columns for 2003 and 2004, Sales row under Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the gross margin on 'As previously reported' Sales in 2003 (Sales revenue minus Sales cost of revenues)?",
+    "answer": "1,209 (1,833 - 624).",
+    "evidence_hint": "Table, 2003 As previously reported column, Sales rows under Revenues and Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the gross margin on 'As previously reported' Sales in 2004 (Sales revenue minus Sales cost of revenues)?",
+    "answer": "2,560 (5,617 - 3,057).",
+    "evidence_hint": "Table, 2004 As previously reported column, Sales rows under Revenues and Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "Does the gross margin on Sales in 2003 match the reclassification for Gain on disposal of DVDs in 2003?",
+    "answer": "Yes, the margin of 1,209 matches the (1,209) reclassification.",
+    "evidence_hint": "Table, 2003 columns, Sales rows and Gain on disposal of DVDs row."
+  },
+  {
+    "level": "L3",
+    "question": "Does the gross margin on Sales in 2004 match the reclassification for Gain on disposal of DVDs in 2004?",
+    "answer": "Yes, the margin of 2,560 matches the (2,560) reclassification.",
+    "evidence_hint": "Table, 2004 columns, Sales rows and Gain on disposal of DVDs row."
+  },
+  {
+    "level": "L3",
+    "question": "What was the total 'As Reclassified' Gross profit for 2003 and 2004 combined?",
+    "answer": "262,001 (91,400 + 170,601).",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Gross profit row."
+  },
+  {
+    "level": "L3",
+    "question": "What was the total 'As Reclassified' Operating income for 2003 and 2004 combined?",
+    "answer": "23,826 (4,472 + 19,354).",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Operating income row."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did 'As Reclassified' Total operating expenses increase from 2003 to 2004?",
+    "answer": "64,319 (151,247 - 86,928).",
+    "evidence_hint": "Table, As Reclassified columns for 2004 and 2003, Total operating expenses row."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did 'As previously reported' Total operating expenses increase from 2003 to 2004?",
+    "answer": "91,005 (210,416 - 119,411).",
+    "evidence_hint": "Table, As previously reported columns for 2004 and 2003, Total operating expenses row."
+  },
+  {
+    "level": "L3",
+    "question": "Which expense category under Operating expenses was completely reclassified to zero in both 2003 and 2004?",
+    "answer": "Fulfillment.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Fulfillment row under Operating expenses."
+  },
+  {
+    "level": "L3",
+    "question": "Which revenue category was completely reclassified to zero in both 2003 and 2004?",
+    "answer": "Sales.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Sales row under Revenues."
+  },
+  {
+    "level": "L3",
+    "question": "Which cost of revenues category was completely reclassified to zero in both 2003 and 2004?",
+    "answer": "Sales.",
+    "evidence_hint": "Table, As Reclassified columns for 2003 and 2004, Sales row under Cost of revenues."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 'As Reclassified' Income before income taxes and 'As Reclassified' Operating income in 2004?",
+    "answer": "2,422 (21,776 - 19,354).",
+    "evidence_hint": "Table, 2004 As Reclassified column, Income before income taxes and Operating income rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 'As Reclassified' Income before income taxes and 'As Reclassified' Operating income in 2003?",
+    "answer": "2,040 (6,512 - 4,472).",
+    "evidence_hint": "Table, 2003 As Reclassified column, Income before income taxes and Operating income rows."
+  }
+]

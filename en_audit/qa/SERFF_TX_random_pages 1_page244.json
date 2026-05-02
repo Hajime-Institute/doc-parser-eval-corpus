@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the state listed at the top of the document?",
+    "answer": "TEXAS",
+    "evidence_hint": "Header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the general topic of the manual exceptions?",
+    "answer": "GENERAL LIABILITY",
+    "evidence_hint": "Header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company at the bottom of the page?",
+    "answer": "ALLSTATE INSURANCE COMPANY",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the code printed above the insurance company name?",
+    "answer": "BR9591",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for the enclosed 'Liquor Liability' page?",
+    "answer": "04/01/19",
+    "evidence_hint": "Enclosed pages table, Liquor Liability row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page identifier for the enclosed 'Loss Cost Multiplier'?",
+    "answer": "TX-CGL-LOSS-1",
+    "evidence_hint": "Enclosed pages table, Loss Cost Multiplier row, Page column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the rule for page 'TX-CGL-RAILR-1' in the enclosed list?",
+    "answer": "Railroad Protective Liability Coverage",
+    "evidence_hint": "Enclosed pages table, TX-CGL-RAILR-1 row, Title of Rule column"
+  },
+  {
+    "level": "L1",
+    "question": "What date is listed for the withdrawn 'Estimated Loss Potentials' page?",
+    "answer": "03/01/17",
+    "evidence_hint": "Withdrawn pages table, Estimated Loss Potentials row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page identifier for the withdrawn 'Experience and Schedule Rating Plan'?",
+    "answer": "TX-CGL-ELR-1",
+    "evidence_hint": "Withdrawn pages table, Experience and Schedule Rating Plan row, Page column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for the enclosed 'Independent Distributors Program – Tool or Hardware'?",
+    "answer": "06/01/18",
+    "evidence_hint": "Enclosed pages table, Tool or Hardware row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page identifier for the enclosed 'Independent Distributors Program – Meat, Fish, Poultry, or Seafood'?",
+    "answer": "CW-CGL-MEAT-1",
+    "evidence_hint": "Enclosed pages table, Meat, Fish, Poultry, or Seafood row, Page column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for the withdrawn 'Independent Distributors Program – Food or Drink – Including Products/Completed Operations'?",
+    "answer": "06/01/11",
+    "evidence_hint": "Withdrawn pages table, Food or Drink – Including Products/Completed Operations row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page identifier for the withdrawn 'Owners and Contractors Protective Liability'?",
+    "answer": "TX-CGL-OWNER-1",
+    "evidence_hint": "Withdrawn pages table, Owners and Contractors Protective Liability row, Page column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the rule for the enclosed page 'TX-CGL-ELPS-1-8'?",
+    "answer": "Estimated Loss Potentials",
+    "evidence_hint": "Enclosed pages table, TX-CGL-ELPS-1-8 row, Title of Rule column"
+  },
+  {
+    "level": "L1",
+    "question": "What date is listed for the enclosed 'Experience and Schedule Rating Plan'?",
+    "answer": "04/01/19",
+    "evidence_hint": "Enclosed pages table, Experience and Schedule Rating Plan row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the rule for the withdrawn page 'CW-CGL-TOOL-1'?",
+    "answer": "Independent Distributors Program – Tool or Hardware",
+    "evidence_hint": "Withdrawn pages table, CW-CGL-TOOL-1 row, Title of Rule column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for the withdrawn 'Liquor Liability' page?",
+    "answer": "03/01/17",
+    "evidence_hint": "Withdrawn pages table, Liquor Liability row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page identifier for the enclosed 'Independent Distributorss Program – Food or Drink – Excluding Products/Completed Operations'?",
+    "answer": "CW-CGL-FOOD.EXCLPRODUCTS-1",
+    "evidence_hint": "Enclosed pages table, Food or Drink – Excluding Products/Completed Operations row, Page column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date for the enclosed 'Owners and Contractors Protective Liability' page?",
+    "answer": "04/01/19",
+    "evidence_hint": "Enclosed pages table, Owners and Contractors Protective Liability row, Dated column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the rule for the withdrawn page 'TX-CGL-LOSS-1'?",
+    "answer": "Loss Cost Multiplier",
+    "evidence_hint": "Withdrawn pages table, TX-CGL-LOSS-1 row, Title of Rule column"
+  },
+  {
+    "level": "L2",
+    "question": "Which enclosed page has the date 06/01/18 and the page identifier CW-CGL-MEAT-1?",
+    "answer": "Independent Distributors Program – Meat, Fish, Poultry, or Seafood",
+    "evidence_hint": "Enclosed pages table, matching date and page identifier to title"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date and page identifier for the withdrawn 'Railroad Protective Liability Coverage'?",
+    "answer": "03/01/17 and TX-CGL-RAILR-1",
+    "evidence_hint": "Withdrawn pages table, Railroad Protective Liability Coverage row, Dated and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "In the enclosed pages table, what is the page identifier for the rule dated 04/01/19 that deals with 'Liquor Liability'?",
+    "answer": "TX-CGL-LIQUOR-1",
+    "evidence_hint": "Enclosed pages table, Liquor Liability row, Page column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule that was withdrawn on 06/01/11 with the page identifier CW-CGL-FOOD.INCLPRODUCTS-1?",
+    "answer": "Independent Distributors Program – Food or Drink – Including Products/Completed Operations",
+    "evidence_hint": "Withdrawn pages table, matching date and page identifier to title"
+  },
+  {
+    "level": "L2",
+    "question": "For the enclosed pages, what are the dates for the rules with page identifiers starting with 'CW-CGL'?",
+    "answer": "06/01/18",
+    "evidence_hint": "Enclosed pages table, checking dates for all CW-CGL prefixed pages"
+  },
+  {
+    "level": "L2",
+    "question": "For the withdrawn pages, what are the dates for the rules with page identifiers starting with 'TX-CGL'?",
+    "answer": "03/01/17",
+    "evidence_hint": "Withdrawn pages table, checking dates for all TX-CGL prefixed pages"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page identifier for the enclosed rule 'Estimated Loss Potentials' and what date is it?",
+    "answer": "TX-CGL-ELPS-1-8, dated 04/01/19",
+    "evidence_hint": "Enclosed pages table, Estimated Loss Potentials row, Page and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and date for the withdrawn page TX-CGL-OWNER-1?",
+    "answer": "Owners and Contractors Protective Liability, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, TX-CGL-OWNER-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which withdrawn page has the date 06/01/11 and deals with 'Tool or Hardware'?",
+    "answer": "CW-CGL-TOOL-1",
+    "evidence_hint": "Withdrawn pages table, Tool or Hardware row, Page column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page identifier and date for the enclosed 'Experience and Schedule Rating Plan'?",
+    "answer": "TX-CGL-ELR-1, dated 04/01/19",
+    "evidence_hint": "Enclosed pages table, Experience and Schedule Rating Plan row, Page and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule for the enclosed page dated 06/01/18 with identifier CW-CGL-FOOD.EXCLPRODUCTS-1?",
+    "answer": "Independent Distributorss Program – Food or Drink – Excluding Products/Completed Operations",
+    "evidence_hint": "Enclosed pages table, matching date and page identifier to title"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page identifier for the withdrawn rule 'Loss Cost Multiplier' and what is its date?",
+    "answer": "TX-CGL-LOSS-1, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, Loss Cost Multiplier row, Page and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which enclosed page has the identifier TX-CGL-RAILR-1 and what is its date?",
+    "answer": "Railroad Protective Liability Coverage, dated 04/01/19",
+    "evidence_hint": "Enclosed pages table, TX-CGL-RAILR-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and page identifier for the withdrawn page dated 03/01/17 concerning 'Liquor Liability'?",
+    "answer": "Liquor Liability, TX-CGL-LIQUOR-1",
+    "evidence_hint": "Withdrawn pages table, Liquor Liability row, Title and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date and page identifier for the enclosed 'Independent Distributors Program – Food or Drink – Including Products/Completed Operations'?",
+    "answer": "06/01/18, CW-CGL-FOOD.INCLPRODUCTS-1",
+    "evidence_hint": "Enclosed pages table, Food or Drink – Including Products/Completed Operations row, Dated and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which withdrawn page has the identifier CW-CGL-MEAT-1 and what is its date?",
+    "answer": "Independent Distributors Program – Meat, Fish, Poultry, or Seafood, dated 06/01/11",
+    "evidence_hint": "Withdrawn pages table, CW-CGL-MEAT-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and date for the enclosed page TX-CGL-OWNER-1?",
+    "answer": "Owners and Contractors Protective Liability, dated 04/01/19",
+    "evidence_hint": "Enclosed pages table, TX-CGL-OWNER-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page identifier for the withdrawn rule 'Estimated Loss Potentials' and what is its date?",
+    "answer": "TX-CGL-ELPS-1-8, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, Estimated Loss Potentials row, Page and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which enclosed page has the date 04/01/19 and deals with 'Loss Cost Multiplier'?",
+    "answer": "TX-CGL-LOSS-1",
+    "evidence_hint": "Enclosed pages table, Loss Cost Multiplier row, Page column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and page identifier for the withdrawn page dated 06/01/11 concerning 'Tool or Hardware'?",
+    "answer": "Independent Distributors Program – Tool or Hardware, CW-CGL-TOOL-1",
+    "evidence_hint": "Withdrawn pages table, Tool or Hardware row, Title and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date and page identifier for the enclosed 'Independent Distributors Program – Tool or Hardware'?",
+    "answer": "06/01/18, CW-CGL-TOOL-1",
+    "evidence_hint": "Enclosed pages table, Tool or Hardware row, Dated and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which withdrawn page has the identifier TX-CGL-ELR-1 and what is its date?",
+    "answer": "Experience and Schedule Rating Plan, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, TX-CGL-ELR-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and date for the enclosed page TX-CGL-LIQUOR-1?",
+    "answer": "Liquor Liability, dated 04/01/19",
+    "evidence_hint": "Enclosed pages table, TX-CGL-LIQUOR-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page identifier for the withdrawn rule 'Railroad Protective Liability Coverage' and what is its date?",
+    "answer": "TX-CGL-RAILR-1, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, Railroad Protective Liability Coverage row, Page and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which enclosed page has the date 06/01/18 and deals with 'Meat, Fish, Poultry, or Seafood'?",
+    "answer": "CW-CGL-MEAT-1",
+    "evidence_hint": "Enclosed pages table, Meat, Fish, Poultry, or Seafood row, Page column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and page identifier for the withdrawn page dated 06/01/11 concerning 'Food or Drink – Excluding Products/Completed Operations'?",
+    "answer": "Independent Distributors Program – Food or Drink – Excluding Products/Completed Operations, CW-CGL-FOOD.EXCLPRODUCTS-1",
+    "evidence_hint": "Withdrawn pages table, Food or Drink – Excluding Products/Completed Operations row, Title and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the date and page identifier for the enclosed 'Owners and Contractors Protective Liability'?",
+    "answer": "04/01/19, TX-CGL-OWNER-1",
+    "evidence_hint": "Enclosed pages table, Owners and Contractors Protective Liability row, Dated and Page columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which withdrawn page has the identifier TX-CGL-LOSS-1 and what is its date?",
+    "answer": "Loss Cost Multiplier, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, TX-CGL-LOSS-1 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the rule and date for the enclosed page TX-CGL-ELPS-1-8?",
+    "answer": "Estimated Loss Potentials, dated 04/01/19",
+    "evidence_hint": "Enclosed pages table, TX-CGL-ELPS-1-8 row, Title and Dated columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page identifier for the withdrawn rule 'Experience and Schedule Rating Plan' and what is its date?",
+    "answer": "TX-CGL-ELR-1, dated 03/01/17",
+    "evidence_hint": "Withdrawn pages table, Experience and Schedule Rating Plan row, Page and Dated columns"
+  },
+  {
+    "level": "L3",
+    "question": "How many total pages are listed as enclosed in the first table?",
+    "answer": "10 pages",
+    "evidence_hint": "Count of rows in the enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many total pages are listed as withdrawn in the second table?",
+    "answer": "10 pages",
+    "evidence_hint": "Count of rows in the withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the date between the enclosed and withdrawn versions of the 'Liquor Liability' page?",
+    "answer": "The enclosed version is dated 04/01/19, while the withdrawn version is dated 03/01/17, a difference of 2 years and 1 month.",
+    "evidence_hint": "Compare Dated columns for Liquor Liability across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule has a typo in its title in the enclosed list but is spelled correctly in the withdrawn list?",
+    "answer": "Independent Distributorss Program – Food or Drink – Excluding Products/Completed Operations has an extra 's' in 'Distributorss' in the enclosed list.",
+    "evidence_hint": "Compare Title of Rule columns for the first row across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Are the page identifiers identical for the enclosed and withdrawn versions of the 'Estimated Loss Potentials' rule?",
+    "answer": "Yes, both use TX-CGL-ELPS-1-8.",
+    "evidence_hint": "Compare Page columns for Estimated Loss Potentials across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "How many enclosed rules have a date of 06/01/18?",
+    "answer": "4 rules",
+    "evidence_hint": "Count rows with 06/01/18 in the enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many withdrawn rules have a date of 03/01/17?",
+    "answer": "6 rules",
+    "evidence_hint": "Count rows with 03/01/17 in the withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What prefix is shared by all page identifiers dated 04/01/19 in the enclosed list?",
+    "answer": "TX-CGL-",
+    "evidence_hint": "Analyze Page column for all rows dated 04/01/19 in the enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What prefix is shared by all page identifiers dated 06/01/11 in the withdrawn list?",
+    "answer": "CW-CGL-",
+    "evidence_hint": "Analyze Page column for all rows dated 06/01/11 in the withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule title appears first in both the enclosed and withdrawn tables?",
+    "answer": "Independent Distributors Program – Food or Drink – Excluding Products/Completed Operations (noting the typo 'Distributorss' in the enclosed list).",
+    "evidence_hint": "Compare the first row of Title of Rule in both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule title appears last in both the enclosed and withdrawn tables?",
+    "answer": "Railroad Protective Liability Coverage",
+    "evidence_hint": "Compare the last row of Title of Rule in both tables"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the enclosed list contain the word 'Liability' in their title?",
+    "answer": "3 rules: Liquor Liability, Owners and Contractors Protective Liability, Railroad Protective Liability Coverage",
+    "evidence_hint": "Count occurrences of 'Liability' in Title of Rule column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the withdrawn list contain the word 'Program' in their title?",
+    "answer": "4 rules",
+    "evidence_hint": "Count occurrences of 'Program' in Title of Rule column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rules listed across both tables?",
+    "answer": "20 rules",
+    "evidence_hint": "Sum the row counts of both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Do any rules in the enclosed list have a date from the year 2017?",
+    "answer": "No, the enclosed list only has dates from 2018 and 2019.",
+    "evidence_hint": "Analyze Dated column in enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Do any rules in the withdrawn list have a date from the year 2018?",
+    "answer": "No, the withdrawn list only has dates from 2011 and 2017.",
+    "evidence_hint": "Analyze Dated column in withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the date difference between the enclosed and withdrawn versions of the 'Independent Distributors Program – Tool or Hardware' page?",
+    "answer": "The enclosed version is dated 06/01/18 and the withdrawn version is dated 06/01/11, a difference of exactly 7 years.",
+    "evidence_hint": "Compare Dated columns for Tool or Hardware across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Which table contains more recent dates overall?",
+    "answer": "The enclosed pages table contains more recent dates, 2018 and 2019, compared to 2011 and 2017 in the withdrawn table.",
+    "evidence_hint": "Compare all dates in both tables"
+  },
+  {
+    "level": "L3",
+    "question": "How many unique dates are present in the enclosed pages table?",
+    "answer": "2 unique dates: 06/01/18 and 04/01/19",
+    "evidence_hint": "Identify distinct values in Dated column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many unique dates are present in the withdrawn pages table?",
+    "answer": "2 unique dates: 06/01/11 and 03/01/17",
+    "evidence_hint": "Identify distinct values in Dated column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Which page identifier in the enclosed list contains the most characters?",
+    "answer": "CW-CGL-FOOD.EXCLPRODUCTS-1 and CW-CGL-FOOD.INCLPRODUCTS-1 both have 26 characters.",
+    "evidence_hint": "Compare lengths of strings in Page column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Which page identifiers in the withdrawn list contain the fewest characters?",
+    "answer": "TX-CGL-ELR-1, TX-CGL-LOSS-1, and TX-CGL-RAILR-1 all have 12 characters.",
+    "evidence_hint": "Compare lengths of strings in Page column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Are the titles of the rules in the enclosed list in the exact same order as the titles in the withdrawn list?",
+    "answer": "Yes, the order of the 10 rules is identical in both tables.",
+    "evidence_hint": "Compare the sequence of Title of Rule columns across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the enclosed list pertain to 'Independent Distributors Program'?",
+    "answer": "4 rules",
+    "evidence_hint": "Count occurrences of 'Independent Distributors Program' in Title of Rule column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the withdrawn list pertain to 'Protective Liability'?",
+    "answer": "2 rules: Owners and Contractors Protective Liability, Railroad Protective Liability Coverage",
+    "evidence_hint": "Count occurrences of 'Protective Liability' in Title of Rule column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of CW-CGL prefixed pages to TX-CGL prefixed pages in the enclosed list?",
+    "answer": "4 to 6, or 2:3",
+    "evidence_hint": "Count CW-CGL and TX-CGL prefixes in Page column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of CW-CGL prefixed pages to TX-CGL prefixed pages in the withdrawn list?",
+    "answer": "4 to 6, or 2:3",
+    "evidence_hint": "Count CW-CGL and TX-CGL prefixes in Page column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule title contains the word 'Excluding' in both tables?",
+    "answer": "Independent Distributors Program – Food or Drink – Excluding Products/Completed Operations",
+    "evidence_hint": "Search for 'Excluding' in Title of Rule columns of both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule title contains the word 'Including' in both tables?",
+    "answer": "Independent Distributors Program – Food or Drink – Including Products/Completed Operations",
+    "evidence_hint": "Search for 'Including' in Title of Rule columns of both tables"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the enclosed list mention specific food items (Meat, Fish, Poultry, or Seafood)?",
+    "answer": "1 rule",
+    "evidence_hint": "Search for food items in Title of Rule column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the date of the enclosed version of the rule that immediately follows 'Estimated Loss Potentials'?",
+    "answer": "04/01/19, for Experience and Schedule Rating Plan",
+    "evidence_hint": "Locate Estimated Loss Potentials in enclosed pages table, check the next row's Dated column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the date of the withdrawn version of the rule that immediately precedes 'Liquor Liability'?",
+    "answer": "03/01/17, for Experience and Schedule Rating Plan",
+    "evidence_hint": "Locate Liquor Liability in withdrawn pages table, check the previous row's Dated column"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule is listed exactly in the middle (5th position) of the enclosed pages table?",
+    "answer": "Estimated Loss Potentials",
+    "evidence_hint": "Count to the 5th row in the enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule is listed exactly in the middle (5th position) of the withdrawn pages table?",
+    "answer": "Estimated Loss Potentials",
+    "evidence_hint": "Count to the 5th row in the withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the enclosed list have a page identifier ending in '-1-8'?",
+    "answer": "1 rule: Estimated Loss Potentials",
+    "evidence_hint": "Search for '-1-8' in Page column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the withdrawn list have a page identifier ending in '-1-8'?",
+    "answer": "1 rule: Estimated Loss Potentials",
+    "evidence_hint": "Search for '-1-8' in Page column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in years between the oldest date in the withdrawn list and the newest date in the enclosed list?",
+    "answer": "The oldest date is 06/01/11 and the newest is 04/01/19, a difference of 7 years and 10 months.",
+    "evidence_hint": "Find min date in withdrawn table and max date in enclosed table, then calculate difference"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule in the enclosed list has a page identifier containing the word 'MEAT'?",
+    "answer": "Independent Distributors Program – Meat, Fish, Poultry, or Seafood",
+    "evidence_hint": "Search for 'MEAT' in Page column of enclosed pages table and map to Title"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule in the withdrawn list has a page identifier containing the word 'TOOL'?",
+    "answer": "Independent Distributors Program – Tool or Hardware",
+    "evidence_hint": "Search for 'TOOL' in Page column of withdrawn pages table and map to Title"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the enclosed list have a page identifier containing the word 'FOOD'?",
+    "answer": "2 rules",
+    "evidence_hint": "Count occurrences of 'FOOD' in Page column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the withdrawn list have a page identifier containing the word 'FOOD'?",
+    "answer": "2 rules",
+    "evidence_hint": "Count occurrences of 'FOOD' in Page column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the date between the enclosed and withdrawn versions of the 'Loss Cost Multiplier' page?",
+    "answer": "The enclosed version is dated 04/01/19, while the withdrawn version is dated 03/01/17, a difference of 2 years and 1 month.",
+    "evidence_hint": "Compare Dated columns for Loss Cost Multiplier across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule has the identifier 'TX-CGL-OWNER-1' and how much time passed between its withdrawn date and enclosed date?",
+    "answer": "Owners and Contractors Protective Liability, with 2 years and 1 month between the withdrawn date of 03/01/17 and enclosed date of 04/01/19.",
+    "evidence_hint": "Locate TX-CGL-OWNER-1 in both tables, extract dates, and calculate difference"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule in the enclosed list has a page identifier containing the word 'OWNER'?",
+    "answer": "Owners and Contractors Protective Liability",
+    "evidence_hint": "Search for 'OWNER' in Page column of enclosed pages table and map to Title"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule in the withdrawn list has a page identifier containing the word 'RAILR'?",
+    "answer": "Railroad Protective Liability Coverage",
+    "evidence_hint": "Search for 'RAILR' in Page column of withdrawn pages table and map to Title"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the enclosed list have a page identifier containing the word 'LIQUOR'?",
+    "answer": "1 rule",
+    "evidence_hint": "Count occurrences of 'LIQUOR' in Page column of enclosed pages table"
+  },
+  {
+    "level": "L3",
+    "question": "How many rules in the withdrawn list have a page identifier containing the word 'ELR'?",
+    "answer": "1 rule (Experience and Schedule Rating Plan)",
+    "evidence_hint": "Count occurrences of 'ELR' in Page column of withdrawn pages table"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the date between the enclosed and withdrawn versions of the 'Estimated Loss Potentials' page?",
+    "answer": "The enclosed version is dated 04/01/19, while the withdrawn version is dated 03/01/17, a difference of 2 years and 1 month.",
+    "evidence_hint": "Compare Dated columns for Estimated Loss Potentials across both tables"
+  },
+  {
+    "level": "L3",
+    "question": "Which rule has the identifier 'CW-CGL-MEAT-1' and how much time passed between its withdrawn date and enclosed date?",
+    "answer": "Independent Distributors Program – Meat, Fish, Poultry, or Seafood, with exactly 7 years between the withdrawn date of 06/01/11 and enclosed date of 06/01/18.",
+    "evidence_hint": "Locate CW-CGL-MEAT-1 in both tables, extract dates, and calculate difference"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any rules listed in the enclosed table that are not listed in the withdrawn table?",
+    "answer": "No, the set of rules is identical in both tables, except for the typo 'Distributorss' in the first enclosed rule.",
+    "evidence_hint": "Compare the sets of Title of Rule across both tables"
+  }
+]

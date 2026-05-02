@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the form presented in the document?",
+    "answer": "The form is named \"Form - All (Wind & Hail)\".",
+    "evidence_hint": "Title section"
+  },
+  {
+    "level": "L1",
+    "question": "What metric is displayed in the first table of the document?",
+    "answer": "The first table displays \"INCURRED LOSSES NET OF SAL & SUB (000's)\".",
+    "evidence_hint": "Subtitle above the first table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for Accident Quarter 2010-1 at 12 months?",
+    "answer": "The incurred loss is 1,665.",
+    "evidence_hint": "Age in Months table, row 2010-1, column 12"
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for Accident Quarter 2011-4 at 3 months?",
+    "answer": "The incurred loss is 3,177.",
+    "evidence_hint": "Age in Months table, row 2011-4, column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Age-to-Age Development factor for Accident Quarter 2009-3 at the 3-6 month interval?",
+    "answer": "The factor is 1.031.",
+    "evidence_hint": "Age-to-Age Development table, row 2009-3, column 3 - 6"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Age-to-Age Development factor for Accident Quarter 2012-4 at the 6-9 month interval?",
+    "answer": "The factor is 1.181.",
+    "evidence_hint": "Age-to-Age Development table, row 2012-4, column 6 - 9"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Method (1) Latest Quarter in the Age-to-Age Method table for the 3-6 month interval?",
+    "answer": "The factor is 1.341.",
+    "evidence_hint": "Age-to-Age Method table, row (1) Latest Quarter, column 3 - 6"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Method (6) High in the Age-to-Age Method table for the 9-12 month interval?",
+    "answer": "The factor is 1.196.",
+    "evidence_hint": "Age-to-Age Method table, row (6) High, column 9 - 12"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Age-to-Age factor for the 12-15 month interval?",
+    "answer": "The Selected factor is 1.014.",
+    "evidence_hint": "Age-to-Age Method table, Selected row, column 12 - 15"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Method (2) Last 5 Quarter Avg in the Age-to-Ultimate Method table for the 3-Ult interval?",
+    "answer": "The factor is 1.485.",
+    "evidence_hint": "Age-to-Ultimate Method table, row (2) Last 5 Quarter Avg, column 3-Ult"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Age-to-Ultimate factor for the 6-Ult interval?",
+    "answer": "The Selected factor is 1.201.",
+    "evidence_hint": "Age-to-Ultimate Method table, Selected row, column 6-Ult"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Inc to Date for Accident Year 2009-4?",
+    "answer": "The Inc to Date is 702.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2009-4, column Inc to Date"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Ult. Loss for Accident Year 2011-2?",
+    "answer": "The Selected Ult. Loss is 2,560.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2011-2, column Selected Ult. Loss"
+  },
+  {
+    "level": "L1",
+    "question": "What is the High Reported and Ultimate Loss for Accident Year 2013-2?",
+    "answer": "The High value is 2,984.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2013-2, column High"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Low Reported and Ultimate Loss for Accident Year 2014-3?",
+    "answer": "The Low value is 1,253.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2014-3, column Low"
+  },
+  {
+    "level": "L1",
+    "question": "What is the incurred loss for Accident Quarter 2016-1 at 6 months?",
+    "answer": "The incurred loss is 1,889.",
+    "evidence_hint": "Age in Months table, row 2016-1, column 6"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Age-to-Age Development factor for Accident Quarter 2015-2 at the 12-15 month interval?",
+    "answer": "The factor is 0.970.",
+    "evidence_hint": "Age-to-Age Development table, row 2015-2, column 12 - 15"
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for Method (7) Low in the Age-to-Ultimate Method table for the 9-Ult interval?",
+    "answer": "The factor is 0.870.",
+    "evidence_hint": "Age-to-Ultimate Method table, row (7) Low, column 9-Ult"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Latest Quarter Reported and Ultimate Loss for Accident Year 2015-4?",
+    "answer": "The Latest Quarter value is 1,460.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2015-4, column Latest Quarter"
+  },
+  {
+    "level": "L1",
+    "question": "What is the All Year Average Reported and Ultimate Loss for Accident Year 2012-3?",
+    "answer": "The All Year Average is 1,082.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2012-3, column All Year Average"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Inc to Date for Accident Years 2010-1 and 2010-2. Which is higher?",
+    "answer": "Accident Year 2010-1 is higher (1,727 compared to 1,210).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-1 and 2010-2, column Inc to Date"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the High and Low Reported and Ultimate Losses for Accident Year 2016-2?",
+    "answer": "The difference is 3,474 (4,324 minus 850).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-2, columns High and Low"
+  },
+  {
+    "level": "L2",
+    "question": "In the Age-to-Age Method table, what is the difference between the High and Low factors for the 3-6 month interval?",
+    "answer": "The difference is 1.138 (2.169 minus 1.031).",
+    "evidence_hint": "Age-to-Age Method table, rows (6) High and (7) Low, column 3 - 6"
+  },
+  {
+    "level": "L2",
+    "question": "Which Accident Quarter in 2011 has the highest Selected Ult. Loss?",
+    "answer": "Accident Quarter 2011-4 has the highest Selected Ult. Loss at 4,876.",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2011-1 through 2011-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Age-to-Age factor for 2013-1 at 3-6 months and the Age-to-Ultimate Selected factor for 3-Ult.",
+    "answer": "The Age-to-Age factor is 1.431 and the Age-to-Ultimate Selected factor is 1.513.",
+    "evidence_hint": "Age-to-Age Development table, row 2013-1, column 3 - 6; Age-to-Ultimate Method table, Selected row, column 3-Ult"
+  },
+  {
+    "level": "L2",
+    "question": "Does the Selected Ult. Loss for Accident Year 2014-1 match its Inc to Date?",
+    "answer": "No, the Selected Ult. Loss is 1,178 while the Inc to Date is 1,163.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2014-1, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L2",
+    "question": "What is the sum of the Inc to Date for Accident Years 2009-3 and 2009-4?",
+    "answer": "The sum is 871 (169 plus 702).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2009-3 and 2009-4, column Inc to Date"
+  },
+  {
+    "level": "L2",
+    "question": "Look at the Age-to-Age Development for 2010-4. What are the factors at the 6-9 month and 9-12 month intervals?",
+    "answer": "The factors are 0.953 and 1.116, respectively.",
+    "evidence_hint": "Age-to-Age Development table, row 2010-4, columns 6 - 9 and 9 - 12"
+  },
+  {
+    "level": "L2",
+    "question": "Which method gives a higher Age-to-Ultimate factor for the 3-Ult interval: Last 5 Quarter Avg or Last 6 Qtr Wt Avg?",
+    "answer": "Method (3) Last 6 Qtr Wt Avg gives a higher factor (1.513 compared to 1.485).",
+    "evidence_hint": "Age-to-Ultimate Method table, rows (2) and (3), column 3-Ult"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Latest Quarter and All Year Average Reported and Ultimate Losses for Accident Year 2015-3?",
+    "answer": "The Latest Quarter value is 1,716 and the All Year Average is 1,779.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2015-3, columns Latest Quarter and All Year Average"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Selected Age-to-Age factor for the 3-6 month and 6-9 month intervals.",
+    "answer": "The Selected factor is 1.260 for 3-6 months and 1.087 for 6-9 months.",
+    "evidence_hint": "Age-to-Age Method table, Selected row, columns 3 - 6 and 6 - 9"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Inc to Date for the earliest and latest Accident Years listed in the Reported and Ultimate Losses table?",
+    "answer": "The Inc to Date is 169 for the earliest (2009-3) and 1,030 for the latest (2016-2).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2009-3 and 2016-2, column Inc to Date"
+  },
+  {
+    "level": "L2",
+    "question": "In the Age-to-Ultimate Method table, what are the values for Method (1) Latest Quarter at the 3-Ult and 72-Ult intervals?",
+    "answer": "The values are 1.506 at 3-Ult and 1.000 at 72-Ult.",
+    "evidence_hint": "Age-to-Ultimate Method table, row (1) Latest Quarter, columns 3-Ult and 72-Ult"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Accident Year with an Inc to Date of 4,876 and state its Selected Ult. Loss.",
+    "answer": "The Accident Year is 2011-4, and its Selected Ult. Loss is also 4,876.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2011-4, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the High and Low Reported and Ultimate Losses for Accident Year 2014-2?",
+    "answer": "The difference is 171 (1,782 minus 1,611).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2014-2, columns High and Low"
+  },
+  {
+    "level": "L2",
+    "question": "Which Accident Year has a higher Inc to Date: 2012-1 or 2013-1?",
+    "answer": "Accident Year 2012-1 has a higher Inc to Date (1,509 compared to 1,195).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2012-1 and 2013-1, column Inc to Date"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Age-to-Age Development factors for Accident Quarter 2014-4 at the 3-6 and 6-9 month intervals?",
+    "answer": "The factors are 1.560 and 1.155, respectively.",
+    "evidence_hint": "Age-to-Age Development table, row 2014-4, columns 3 - 6 and 6 - 9"
+  },
+  {
+    "level": "L2",
+    "question": "In the Age-to-Age Method table, what is the Selected factor for the 24-27 month and 27-30 month intervals?",
+    "answer": "The Selected factors are 0.999 and 1.001, respectively.",
+    "evidence_hint": "Age-to-Age Method table, Selected row, columns 24 - 27 and 27 - 30"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Reported and Ultimate Losses for 2015-1: what is the Last 5 Quarter Avg and the Avg 5Qtrs Ex Min&Max?",
+    "answer": "The Last 5 Quarter Avg is 1,424 and the Avg 5Qtrs Ex Min&Max is 1,393.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2015-1, columns Last 5 Quarter Avg and Avg 5Qtrs Ex Min&Max"
+  },
+  {
+    "level": "L2",
+    "question": "What is the incurred loss for Accident Quarter 2011-2 at 3 months and 6 months?",
+    "answer": "The incurred loss is 2,056 at 3 months and 2,521 at 6 months.",
+    "evidence_hint": "Age in Months table, row 2011-2, columns 3 and 6"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Age-to-Ultimate Selected factor for the 9-Ult and 12-Ult intervals.",
+    "answer": "The Selected factor is 1.106 for 9-Ult and 1.051 for 12-Ult.",
+    "evidence_hint": "Age-to-Ultimate Method table, Selected row, columns 9-Ult and 12-Ult"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the Selected Ult. Loss and Inc to Date for Accident Year 2016-1?",
+    "answer": "The difference is 380 (2,269 minus 1,889).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-1, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L2",
+    "question": "Which method in the Age-to-Age Method table has a factor of 1.279 for the 3-6 month interval?",
+    "answer": "Method (5) All Quarters Avg has a factor of 1.279.",
+    "evidence_hint": "Age-to-Age Method table, column 3 - 6"
+  },
+  {
+    "level": "L2",
+    "question": "What is the High Reported and Ultimate Loss for Accident Years 2010-3 and 2010-4?",
+    "answer": "The High value is 328 for 2010-3 and 1,015 for 2010-4.",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-3 and 2010-4, column High"
+  },
+  {
+    "level": "L2",
+    "question": "In the Age in Months table, what is the incurred loss for Accident Quarter 2013-2 at 9 months and 12 months?",
+    "answer": "The incurred loss is 2,743 at 9 months and 2,790 at 12 months.",
+    "evidence_hint": "Age in Months table, row 2013-2, columns 9 and 12"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the Age-to-Age Selected factor for the 15-18 month and 18-21 month intervals?",
+    "answer": "The difference is 0.007 (1.014 minus 1.007).",
+    "evidence_hint": "Age-to-Age Method table, Selected row, columns 15 - 18 and 18 - 21"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Accident Year with a Selected Ult. Loss of 1,559 and state its Latest Quarter value.",
+    "answer": "The Accident Year is 2016-2, and its Latest Quarter value is 1,552.",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-2, columns Selected Ult. Loss and Latest Quarter"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Age-to-Ultimate factors for Method (6) High at the 6-Ult and 9-Ult intervals?",
+    "answer": "The factors are 1.935 at 6-Ult and 1.638 at 9-Ult.",
+    "evidence_hint": "Age-to-Ultimate Method table, row (6) High, columns 6-Ult and 9-Ult"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Inc to Date for Accident Years 2014-3 and 2014-4.",
+    "answer": "The Inc to Date is 1,294 for 2014-3 and 1,408 for 2014-4.",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2014-3 and 2014-4, column Inc to Date"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the High and Low Reported and Ultimate Losses for Accident Year 2015-2?",
+    "answer": "The difference is 384 (1,539 minus 1,155).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2015-2, columns High and Low"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Inc to Date for all Accident Quarters in the year 2010.",
+    "answer": "The total is 4,280 (1,727 + 1,210 + 328 + 1,015).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-1 through 2010-4, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Selected Ult. Loss for all Accident Quarters in the year 2010.",
+    "answer": "The total is 4,280 (1,727 + 1,210 + 328 + 1,015).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-1 through 2010-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Selected Ult. Loss to Inc to Date for Accident Year 2016-1?",
+    "answer": "The ratio is 1.201 (2,269 divided by 1,889).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-1, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the Accident Quarters of 2011 by their Inc to Date in descending order.",
+    "answer": "2011-4 (4,876), 2011-2 (2,560), 2011-1 (2,146), 2011-3 (1,032).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2011-1 through 2011-4, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Inc to Date for the four quarters of 2012?",
+    "answer": "The average is 1,322.5 ((1,509 + 1,130 + 1,082 + 1,569) / 4).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2012-1 through 2012-4, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "In the Reported and Ultimate Losses table, which Accident Year has the largest absolute difference between its High and Low values?",
+    "answer": "Accident Year 2016-2 has the largest difference, which is 3,474 (4,324 minus 850).",
+    "evidence_hint": "Reported and Ultimate Losses table, columns High and Low"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage increase in incurred losses for Accident Quarter 2011-4 from 3 months to 6 months.",
+    "answer": "The percentage increase is 20.93% ((3,842 - 3,177) / 3,177).",
+    "evidence_hint": "Age in Months table, row 2011-4, columns 3 and 6"
+  },
+  {
+    "level": "L3",
+    "question": "Which Accident Year from 2009-3 to 2016-2 has the highest overall Inc to Date?",
+    "answer": "Accident Year 2011-4 has the highest Inc to Date with 4,876.",
+    "evidence_hint": "Reported and Ultimate Losses table, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Selected Ult. Loss for the year 2013.",
+    "answer": "The total is 6,409 (1,196 + 2,950 + 1,353 + 910).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2013-1 through 2013-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the total Inc to Date for the years 2014 and 2015?",
+    "answer": "The difference is 233 (2015 total is 5,739 and 2014 total is 5,506).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2014-1 to 2014-4 and 2015-1 to 2015-4, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "For the year 2010, do all Accident Quarters have identical Inc to Date and Selected Ult. Loss values?",
+    "answer": "Yes, for all four quarters in 2010, the Inc to Date equals the Selected Ult. Loss.",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-1 through 2010-4, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average Selected Ult. Loss for the year 2014.",
+    "answer": "The average is 1,394.5 ((1,178 + 1,662 + 1,309 + 1,429) / 4).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2014-1 through 2014-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the High to Low Reported and Ultimate Loss for Accident Year 2016-1?",
+    "answer": "The ratio is approximately 2.419 (3,655 divided by 1,511).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-1, columns High and Low"
+  },
+  {
+    "level": "L3",
+    "question": "In the Age-to-Age Method table, what is the average of the factors for Method (1) Latest Quarter from the 3-6 month to the 12-15 month interval?",
+    "answer": "The average is 1.10625 ((1.341 + 1.082 + 1.032 + 0.970) / 4).",
+    "evidence_hint": "Age-to-Age Method table, row (1) Latest Quarter, columns 3 - 6 through 12 - 15"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in the Age-to-Ultimate Method table yields the highest factor at the 3-Ult interval, and what is the value?",
+    "answer": "Method (6) High yields the highest factor, with a value of 4.197.",
+    "evidence_hint": "Age-to-Ultimate Method table, column 3-Ult"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Inc to Date for the first quarters (Q1) of the years 2010 through 2013.",
+    "answer": "The total is 6,577 (1,727 + 2,146 + 1,509 + 1,195).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-1, 2011-1, 2012-1, 2013-1, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in incurred losses for Accident Quarter 2013-2 between 3 months and 24 months?",
+    "answer": "The difference is 765 (2,930 minus 2,165).",
+    "evidence_hint": "Age in Months table, row 2013-2, columns 3 and 24"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the Accident Quarters of 2015 by their Selected Ult. Loss in ascending order.",
+    "answer": "2015-2 (1,291), 2015-1 (1,411), 2015-4 (1,554), 2015-3 (1,792).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2015-1 through 2015-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the High Reported and Ultimate Losses for Accident Years 2016-1 and 2016-2?",
+    "answer": "The sum is 7,979 (3,655 + 4,324).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2016-1 and 2016-2, column High"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage difference between the Selected Ult. Loss and Inc to Date for Accident Year 2015-3.",
+    "answer": "The percentage difference is 5.04% ((1,792 - 1,706) / 1,706).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2015-3, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the Age-to-Age Development factors for Accident Quarter 2012-4 at the 3-6 and 6-9 month intervals?",
+    "answer": "The product is approximately 2.562 (2.169 multiplied by 1.181).",
+    "evidence_hint": "Age-to-Age Development table, row 2012-4, columns 3 - 6 and 6 - 9"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total incurred losses at 3 months for all quarters in the year 2014.",
+    "answer": "The total is 3,313 (788 + 891 + 935 + 699).",
+    "evidence_hint": "Age in Months table, rows 2014-1 through 2014-4, column 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Inc to Date values among all quarters in 2012?",
+    "answer": "The difference is 487 (1,569 for 2012-4 minus 1,082 for 2012-3).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2012-1 through 2012-4, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average of the Selected Age-to-Ultimate factors for the 3-Ult, 6-Ult, and 9-Ult intervals.",
+    "answer": "The average is 1.273 ((1.513 + 1.201 + 1.106) / 3).",
+    "evidence_hint": "Age-to-Ultimate Method table, Selected row, columns 3-Ult, 6-Ult, and 9-Ult"
+  },
+  {
+    "level": "L3",
+    "question": "Which Accident Year has the lowest Selected Ult. Loss, and what is the value?",
+    "answer": "Accident Year 2009-3 has the lowest Selected Ult. Loss, with a value of 169.",
+    "evidence_hint": "Reported and Ultimate Losses table, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Last 5 Quarter Avg Reported and Ultimate Loss for the year 2015.",
+    "answer": "The total is 6,108 (1,424 + 1,308 + 1,811 + 1,565).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2015-1 through 2015-4, column Last 5 Quarter Avg"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the incurred loss at 12 months to the incurred loss at 3 months for Accident Quarter 2010-1?",
+    "answer": "The ratio is 1.207 (1,665 divided by 1,379).",
+    "evidence_hint": "Age in Months table, row 2010-1, columns 3 and 12"
+  },
+  {
+    "level": "L3",
+    "question": "In the Age-to-Age Method table, what is the difference between Method (6) High and Method (7) Low for the 6-9 month interval?",
+    "answer": "The difference is 0.261 (1.181 minus 0.920).",
+    "evidence_hint": "Age-to-Age Method table, rows (6) High and (7) Low, column 6 - 9"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the All Year Average Reported and Ultimate Losses for the year 2016.",
+    "answer": "The sum is 3,718 (2,190 + 1,528).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2016-1 and 2016-2, column All Year Average"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the first three Accident Quarters of 2013 by their incurred losses at 6 months in descending order.",
+    "answer": "2013-2 (2,616), 2013-3 (1,117), 2013-1 (1,024).",
+    "evidence_hint": "Age in Months table, rows 2013-1 through 2013-3, column 6"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Low Reported and Ultimate Losses for the year 2014?",
+    "answer": "The average is 1,335 ((1,142 + 1,611 + 1,253 + 1,334) / 4).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2014-1 through 2014-4, column Low"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage increase in the Selected Ult. Loss from Accident Year 2015-2 to 2015-3.",
+    "answer": "The percentage increase is 38.8% ((1,792 - 1,291) / 1,291).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2015-2 and 2015-3, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in the Age-to-Ultimate Method table has the lowest factor at the 3-Ult interval, and what is its value?",
+    "answer": "Method (7) Low has the lowest factor, with a value of 0.825.",
+    "evidence_hint": "Age-to-Ultimate Method table, column 3-Ult"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total incurred loss at 9 months for the Accident Quarters 2011-1 and 2011-2?",
+    "answer": "The total is 4,709 (2,210 + 2,499).",
+    "evidence_hint": "Age in Months table, rows 2011-1 and 2011-2, column 9"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Selected Ult. Loss and the Latest Quarter Reported and Ultimate Loss for Accident Year 2016-2.",
+    "answer": "The difference is 7 (1,559 minus 1,552).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-2, columns Selected Ult. Loss and Latest Quarter"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the High to Low Reported and Ultimate Loss for Accident Year 2015-3?",
+    "answer": "The ratio is approximately 1.524 (2,336 divided by 1,533).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2015-3, columns High and Low"
+  },
+  {
+    "level": "L3",
+    "question": "In the Age-to-Age Development table, what is the average of the factors for Accident Quarter 2010-2 from the 3-6 month to the 9-12 month interval?",
+    "answer": "The average is approximately 1.240 ((1.665 + 1.030 + 1.024) / 3).",
+    "evidence_hint": "Age-to-Age Development table, row 2010-2, columns 3 - 6 through 9 - 12"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Inc to Date for the fourth quarters (Q4) of the years 2010 through 2013.",
+    "answer": "The total is 8,359 (1,015 + 4,876 + 1,569 + 899).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-4, 2011-4, 2012-4, 2013-4, column Inc to Date"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Selected Ult. Loss values among all quarters in 2014?",
+    "answer": "The difference is 484 (1,662 for 2014-2 minus 1,178 for 2014-1).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2014-1 through 2014-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average of the Selected Age-to-Age factors for the intervals 12-15, 15-18, and 18-21 months.",
+    "answer": "The average is approximately 1.012 ((1.014 + 1.014 + 1.007) / 3).",
+    "evidence_hint": "Age-to-Age Method table, Selected row, columns 12 - 15, 15 - 18, and 18 - 21"
+  },
+  {
+    "level": "L3",
+    "question": "Which Accident Quarter in 2012 had the highest percentage increase in incurred losses from 3 to 6 months?",
+    "answer": "Accident Quarter 2012-4 had the highest increase at 116.8% ((1,121 - 517) / 517).",
+    "evidence_hint": "Age in Months table, rows 2012-1 through 2012-4, columns 3 and 6"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Last 6 Qtr Wt Avg Reported and Ultimate Loss for the year 2014?",
+    "answer": "The total is 5,578 (1,178 + 1,662 + 1,309 + 1,429).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2014-1 through 2014-4, column Last 6 Qtr Wt Avg"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the ratio of the incurred loss at 24 months to the incurred loss at 12 months for Accident Quarter 2011-4.",
+    "answer": "The ratio is 1.048 (4,859 divided by 4,635).",
+    "evidence_hint": "Age in Months table, row 2011-4, columns 12 and 24"
+  },
+  {
+    "level": "L3",
+    "question": "In the Age-to-Ultimate Method table, what is the difference between Method (2) Last 5 Quarter Avg and Method (3) Last 6 Qtr Wt Avg at the 6-Ult interval?",
+    "answer": "The difference is 0.011 (1.212 minus 1.201).",
+    "evidence_hint": "Age-to-Ultimate Method table, rows (2) and (3), column 6-Ult"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Avg 5Qtrs Ex Min&Max Reported and Ultimate Losses for the year 2013.",
+    "answer": "The sum is 6,392 (1,195 + 2,947 + 1,348 + 902).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2013-1 through 2013-4, column Avg 5Qtrs Ex Min&Max"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the Accident Quarters of 2010 by their Selected Ult. Loss in descending order.",
+    "answer": "2010-1 (1,727), 2010-2 (1,210), 2010-4 (1,015), 2010-3 (328).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2010-1 through 2010-4, column Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the High Reported and Ultimate Losses for the year 2015?",
+    "answer": "The average is 1,954.75 ((1,641 + 1,539 + 2,336 + 2,303) / 4).",
+    "evidence_hint": "Reported and Ultimate Losses table, rows 2015-1 through 2015-4, column High"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage difference between the Selected Ult. Loss and Inc to Date for Accident Year 2016-2.",
+    "answer": "The percentage difference is 51.36% ((1,559 - 1,030) / 1,030).",
+    "evidence_hint": "Reported and Ultimate Losses table, row 2016-2, columns Inc to Date and Selected Ult. Loss"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in the Age-to-Age Method table has the highest factor at the 6-9 month interval, and what is its value?",
+    "answer": "Method (6) High has the highest factor, with a value of 1.181.",
+    "evidence_hint": "Age-to-Age Method table, column 6 - 9"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total incurred loss at 15 months for the Accident Quarters 2012-1, 2012-2, and 2012-3?",
+    "answer": "The total is 3,658 (1,496 + 1,116 + 1,046).",
+    "evidence_hint": "Age in Months table, rows 2012-1 through 2012-3, column 15"
+  }
+]

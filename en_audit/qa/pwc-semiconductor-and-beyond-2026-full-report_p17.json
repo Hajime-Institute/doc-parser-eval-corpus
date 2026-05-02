@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document page?",
+    "answer": "Faster, bigger, smarter data centers",
+    "evidence_hint": "Top heading of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What specific AI application was introduced in November 2022?",
+    "answer": "'ChatGPT'",
+    "evidence_hint": "First paragraph, mentions the introduction of 'ChatGPT' in November 2022."
+  },
+  {
+    "level": "L1",
+    "question": "What unit of measurement is used for the 'Global data center power consumption' chart?",
+    "answer": "(Unit: GW)",
+    "evidence_hint": "Chart title area specifies the unit."
+  },
+  {
+    "level": "L1",
+    "question": "What does the orange square in the chart legend represent?",
+    "answer": "AI-driven demand",
+    "evidence_hint": "Chart legend top item."
+  },
+  {
+    "level": "L1",
+    "question": "What does the grey square in the chart legend represent?",
+    "answer": "Conventional demand",
+    "evidence_hint": "Chart legend bottom item."
+  },
+  {
+    "level": "L1",
+    "question": "By what year are global data centers expected to more than double their power consumption?",
+    "answer": "2030",
+    "evidence_hint": "Second paragraph, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the chart data?",
+    "answer": "Source: IEA, PwC analysis",
+    "evidence_hint": "Bottom left of the chart area."
+  },
+  {
+    "level": "L1",
+    "question": "What types of devices are mentioned as being interconnected more than ever before?",
+    "answer": "Cars, home appliances, smartphones, and PCs.",
+    "evidence_hint": "First paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What types of higher-quality entertainment are consumers demanding?",
+    "answer": "AR/VR/XR gaming and seamless video streaming.",
+    "evidence_hint": "First paragraph, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What text is overlaid directly on the chart's shaded area?",
+    "answer": "Rising AI data center power consumption signals growing AI compute demand and chipset needs",
+    "evidence_hint": "Text box placed inside the chart area."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value shown on the y-axis of the chart?",
+    "answer": "180",
+    "evidence_hint": "Top number on the chart's y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum value shown on the y-axis of the chart?",
+    "answer": "0",
+    "evidence_hint": "Bottom number on the chart's y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the increment between numbers on the chart's y-axis?",
+    "answer": "20",
+    "evidence_hint": "Y-axis numbers go 0, 20, 40, 60, etc."
+  },
+  {
+    "level": "L1",
+    "question": "What company's name appears in the bottom left footer?",
+    "answer": "PwC",
+    "evidence_hint": "Bottom left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the report or section title mentioned in the footer?",
+    "answer": "Semiconductor and beyond 2026",
+    "evidence_hint": "Bottom left footer text next to PwC."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed in the bottom right corner?",
+    "answer": "17",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What did data centers used to focus on providing services for?",
+    "answer": "Enterprises.",
+    "evidence_hint": "Third paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What status have data centers achieved with rising demand?",
+    "answer": "Hyperscale status.",
+    "evidence_hint": "Third paragraph, second sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What are data centers evolving into to provide lossless services?",
+    "answer": "AI-data centers.",
+    "evidence_hint": "Third paragraph, third sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first year on the x-axis that includes an 'F' in its label?",
+    "answer": "'25F",
+    "evidence_hint": "X-axis labels transition from '24 to '25F."
+  },
+  {
+    "level": "L2",
+    "question": "Which year shows a total power consumption closest to 60 GW?",
+    "answer": "'22",
+    "evidence_hint": "Looking at the y-axis, the top of the bar for '22 is just below the 60 line."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which demand type is stacked on top of the other?",
+    "answer": "AI-driven demand is stacked on top of Conventional demand.",
+    "evidence_hint": "Legend shows orange is AI and grey is Conventional; bars show orange on top of grey."
+  },
+  {
+    "level": "L2",
+    "question": "According to the chart, does Conventional demand or AI-driven demand account for the majority of power consumption in '19?",
+    "answer": "Conventional demand.",
+    "evidence_hint": "In '19, the grey bar (Conventional) is much larger than the tiny orange sliver (AI)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first year shown on the chart's x-axis, and what is the last year?",
+    "answer": "'19 is the first year, and '30F is the last year.",
+    "evidence_hint": "Scanning the x-axis labels from left to right."
+  },
+  {
+    "level": "L2",
+    "question": "How many years on the x-axis are marked with an 'F'?",
+    "answer": "6 years.",
+    "evidence_hint": "Counting '25F, '26F, '27F, '28F, '29F, '30F."
+  },
+  {
+    "level": "L2",
+    "question": "How many years on the x-axis do NOT have an 'F' suffix?",
+    "answer": "6 years.",
+    "evidence_hint": "Counting '19, '20, '21, '22, '23, '24."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the chart, is the AI-driven demand in '30F larger or smaller than the total power consumption in '19?",
+    "answer": "Larger.",
+    "evidence_hint": "The orange segment in '30F spans roughly 60-70 GW, while the entire bar in '19 is around 20-25 GW."
+  },
+  {
+    "level": "L2",
+    "question": "Which component of power consumption is represented by the bottom section of the bars?",
+    "answer": "Conventional demand.",
+    "evidence_hint": "The bottom section is grey, which the legend identifies as Conventional demand."
+  },
+  {
+    "level": "L2",
+    "question": "Does the chart show any year where AI-driven demand decreases compared to the previous year?",
+    "answer": "No, it appears to grow or stay roughly equal every year.",
+    "evidence_hint": "The orange segments consistently increase in height from left to right."
+  },
+  {
+    "level": "L2",
+    "question": "What visual element connects the tops of the Conventional demand bar segments across the years?",
+    "answer": "A light grey shaded area.",
+    "evidence_hint": "There is a background shading connecting the grey bars to show the trend."
+  },
+  {
+    "level": "L2",
+    "question": "What visual element connects the tops of the AI-driven demand bar segments across the years?",
+    "answer": "A light orange shaded area.",
+    "evidence_hint": "There is a background shading connecting the tops of the orange bars to show the total trend."
+  },
+  {
+    "level": "L2",
+    "question": "In the text, what three factors are cited as driving the expectation that power consumption will more than double by 2030?",
+    "answer": "High demand for gaming, video streaming, and the rising demand of AI.",
+    "evidence_hint": "Second paragraph, second sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What specific event in November 2022 is linked to the rising AI data center power consumption shown in the chart?",
+    "answer": "The introduction of 'ChatGPT'.",
+    "evidence_hint": "Text mentions ChatGPT in Nov 2022 motivated AI use, which aligns with the chart's AI demand growth."
+  },
+  {
+    "level": "L2",
+    "question": "Which year's total power consumption first exceeds the 100 GW mark on the y-axis?",
+    "answer": "'26F",
+    "evidence_hint": "The top of the bar for '25F is below 100, while '26F is above 100."
+  },
+  {
+    "level": "L2",
+    "question": "Which year's total power consumption first exceeds the 160 GW mark?",
+    "answer": "'30F",
+    "evidence_hint": "The top of the bar for '29F is below 160, while '30F is above 160."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, does Conventional demand ever exceed 100 GW?",
+    "answer": "No, the top of the grey bar in '30F is just below the 100 GW line.",
+    "evidence_hint": "Looking at the grey segment of the final bar ('30F), it peaks slightly below the 100 GW grid line."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text mention 'hyperscale status' in relation to AI-driven demand or Conventional demand's historical focus?",
+    "answer": "It mentions it in relation to the historical focus of providing internet as a service, before evolving into AI-data centers.",
+    "evidence_hint": "Third paragraph details the evolution from enterprise -> hyperscale -> AI-data centers."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the text 'more than double their power consumption by 2030' and the chart's data?",
+    "answer": "The chart visually supports this, showing total consumption growing from around 20 GW in '19 to over 160 GW in '30F.",
+    "evidence_hint": "Comparing the text claim in paragraph 2 to the start and end points of the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which year shows the smallest visible orange bar segment?",
+    "answer": "'19",
+    "evidence_hint": "The first bar ('19) has the thinnest orange section."
+  },
+  {
+    "level": "L2",
+    "question": "Which year shows the largest visible orange bar segment?",
+    "answer": "'30F",
+    "evidence_hint": "The final bar ('30F) has the thickest orange section."
+  },
+  {
+    "level": "L2",
+    "question": "Is the total power consumption in '24 above or below 80 GW?",
+    "answer": "It appears to be exactly on or slightly below the 80 GW line.",
+    "evidence_hint": "The top of the bar for '24 aligns with the 80 GW grid line."
+  },
+  {
+    "level": "L2",
+    "question": "Does the chart show historical data, forecasted data, or both?",
+    "answer": "Both, indicated by historical years like '19 and forecasted years marked with an 'F' like '25F.",
+    "evidence_hint": "X-axis labels include both standard years and years with an 'F' suffix."
+  },
+  {
+    "level": "L2",
+    "question": "What color is used to highlight the text 'Rising AI data center power consumption' in the chart area?",
+    "answer": "The text itself is black, but it is placed over the light orange shaded area representing AI demand.",
+    "evidence_hint": "Visual placement of the text box over the orange trend area."
+  },
+  {
+    "level": "L2",
+    "question": "How many total bars are plotted on the 'Global data center power consumption' chart?",
+    "answer": "12 bars.",
+    "evidence_hint": "Counting the stacked bars from '19 to '30F."
+  },
+  {
+    "level": "L2",
+    "question": "In which year does conventional demand first cross the 40 GW line?",
+    "answer": "'22",
+    "evidence_hint": "The grey bar in '21 is below 40, while the grey bar in '22 is above 40."
+  },
+  {
+    "level": "L2",
+    "question": "In which year does the total power consumption first cross the 140 GW line?",
+    "answer": "'28F",
+    "evidence_hint": "The total bar for '27F is below 140, while '28F is above 140."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the x-axis label format between 2024 and 2025?",
+    "answer": "2024 is labeled as '24, while 2025 is labeled as '25F.",
+    "evidence_hint": "Comparing the labels for the 6th and 7th bars."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any years where the total power consumption is exactly 120 GW?",
+    "answer": "No, '26F is below 120 and '27F is above 120.",
+    "evidence_hint": "Looking at the 120 GW grid line, no bar peaks exactly on it."
+  },
+  {
+    "level": "L2",
+    "question": "Which demand type is responsible for the widening gap between the grey area and the top of the bars over time?",
+    "answer": "AI-driven demand.",
+    "evidence_hint": "The orange area (AI-driven demand) gets thicker over time, pushing the total higher."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text 'Semiconductor and beyond 2026' align with the final year of the chart?",
+    "answer": "No, the chart forecasts up to '30F.",
+    "evidence_hint": "Footer says 2026, but chart x-axis goes to '30F."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, approximately how many times larger is the total power consumption in '30F compared to '19?",
+    "answer": "Approximately 7 to 8 times larger.",
+    "evidence_hint": "Total in '19 is ~22 GW, and '30F is ~165 GW. 165 / 22 is roughly 7.5."
+  },
+  {
+    "level": "L3",
+    "question": "Does the conventional demand double between '19 and '30F?",
+    "answer": "Yes, it grows from approximately 20 GW to nearly 100 GW, which is more than double.",
+    "evidence_hint": "Grey bar in '19 is ~20 GW; grey bar in '30F is ~98 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Does the AI-driven demand double between '22 and '30F?",
+    "answer": "Yes, it grows from roughly 13 GW to over 60 GW, which is about 5 times larger.",
+    "evidence_hint": "Orange segment in '22 is ~13 GW; orange segment in '30F is ~67 GW."
+  },
+  {
+    "level": "L3",
+    "question": "In what year does AI-driven demand visually appear to make up roughly one-third of the total power consumption?",
+    "answer": "Around '26F or '27F.",
+    "evidence_hint": "In '26F, total is ~110 and AI is ~42. In '27F, total is ~128 and AI is ~53. Both are close to 1/3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the trend of the ratio between AI-driven demand and Conventional demand from '19 to '30F?",
+    "answer": "The ratio of AI-driven demand to Conventional demand consistently increases.",
+    "evidence_hint": "The orange segment grows at a visibly faster rate than the grey segment over the timeline."
+  },
+  {
+    "level": "L3",
+    "question": "If the y-axis represents GW, what is the approximate average annual growth in total power consumption from '19 to '24?",
+    "answer": "Roughly 11 to 12 GW per year.",
+    "evidence_hint": "Total grows from ~22 GW in '19 to ~80 GW in '24 (a difference of 58 GW over 5 years)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the growth rate of AI-driven demand compare to Conventional demand between '25F and '30F?",
+    "answer": "AI-driven demand grows at a faster rate, as its bar segment thickens significantly more than the conventional segment.",
+    "evidence_hint": "Visual comparison of the slopes of the top of the grey area vs the top of the orange area."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and chart, why is there a noticeable jump in AI-driven demand starting around '23 and '24?",
+    "answer": "The introduction of 'ChatGPT' in November 2022 motivated active utilization of AI services.",
+    "evidence_hint": "Synthesizing the text's timeline of ChatGPT's release with the chart's visual acceleration in orange bar thickness."
+  },
+  {
+    "level": "L3",
+    "question": "True or False: The chart contradicts the text's claim that power consumption will 'more than double' by 2030.",
+    "answer": "False, the chart shows it increasing by much more than double.",
+    "evidence_hint": "Text says 'more than double', chart shows it going from ~22 GW to ~165 GW (over 7x)."
+  },
+  {
+    "level": "L3",
+    "question": "Which consecutive two-year period shows the largest absolute increase in total power consumption?",
+    "answer": "Visually, the jump from '26F to '27F or '27F to '28F appears to be the largest.",
+    "evidence_hint": "Comparing the vertical step differences between adjacent total bars; the steps are largest in the late 2020s."
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the total power consumption in '23 based on the y-axis.",
+    "answer": "Approximately 68 to 70 GW.",
+    "evidence_hint": "The top of the '23 bar is roughly halfway between 60 and 80 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the Conventional demand in '24 based on the y-axis.",
+    "answer": "Approximately 58 to 60 GW.",
+    "evidence_hint": "The top of the grey segment in '24 is just below the 60 GW line."
+  },
+  {
+    "level": "L3",
+    "question": "Is AI-driven demand in '30F greater than total power consumption in '22?",
+    "answer": "Yes, AI demand in '30F is roughly 65-70 GW, while total in '22 is roughly 58 GW.",
+    "evidence_hint": "Comparing the height of the orange segment in '30F to the total height of the bar in '22."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total 180 GW y-axis scale is reached by the maximum projected power consumption in '30F?",
+    "answer": "Approximately 90-92%.",
+    "evidence_hint": "The '30F bar reaches ~165 GW out of the 180 GW maximum (165/180 = 91.6%)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text attribute the hyperscale status of data centers to AI-specific applications?",
+    "answer": "No, it attributes hyperscale status to rising demand for providing internet as a service, prior to the evolution into AI-data centers.",
+    "evidence_hint": "Paragraph 3 sequences the evolution: enterprise -> hyperscale (internet as a service) -> AI-data centers."
+  },
+  {
+    "level": "L3",
+    "question": "How does the visual representation of the background behind the bars emphasize the growth trends?",
+    "answer": "Light grey and orange shaded areas connect the tops of the respective bar segments, creating continuous growth curves.",
+    "evidence_hint": "Observing the structural design of the chart's background shading."
+  },
+  {
+    "level": "L3",
+    "question": "If conventional demand remained flat after '24, approximately what would the total power consumption be in '30F?",
+    "answer": "Approximately 125-130 GW.",
+    "evidence_hint": "Conventional in '24 is ~60 GW. AI in '30F is ~65-70 GW. 60 + 65 = 125 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Which year marks the transition from historical data to forecasted data in the chart?",
+    "answer": "The transition happens between '24 and '25F.",
+    "evidence_hint": "Deducing from the change in x-axis label formatting (addition of 'F')."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the total power consumption in '20 to '21. Is the absolute growth larger or smaller than the growth between '21 and '22?",
+    "answer": "Smaller. Growth from '20 to '21 is ~8 GW, while '21 to '22 is ~18 GW.",
+    "evidence_hint": "Comparing the vertical deltas between the tops of the bars for those years."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of Conventional demand to AI-driven demand in '19?",
+    "answer": "Visually, it is very high, perhaps 20:1.",
+    "evidence_hint": "The grey bar is ~21 GW and the orange sliver is ~1 GW."
+  },
+  {
+    "level": "L3",
+    "question": "By '30F, does AI-driven demand surpass Conventional demand?",
+    "answer": "No, the grey bar segment is still taller than the orange bar segment in '30F.",
+    "evidence_hint": "Comparing the height of the grey and orange sections in the final bar."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, will Conventional demand decrease as AI-driven demand increases?",
+    "answer": "No, Conventional demand is also forecasted to steadily increase through '30F.",
+    "evidence_hint": "The grey bars continue to get taller every year, even as the orange bars grow faster."
+  },
+  {
+    "level": "L3",
+    "question": "What logical connection does the document make between AR/VR/XR gaming and data center power consumption?",
+    "answer": "These applications require astronomical amounts of data, which drives up data center power consumption.",
+    "evidence_hint": "Synthesizing paragraph 1 (demand for AR/VR) with paragraph 2 (these generate astronomical data, driving power consumption)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years does it take for the total power consumption to double from its '21 level?",
+    "answer": "3 years.",
+    "evidence_hint": "Total in '21 is ~40 GW. It reaches ~80 GW in '24. '24 - '21 = 3 years."
+  },
+  {
+    "level": "L3",
+    "question": "How many years does it take for the total power consumption to double from its '24 level?",
+    "answer": "6 years.",
+    "evidence_hint": "Total in '24 is ~80 GW. It reaches ~160+ GW in '30F. '30F - '24 = 6 years."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show exponential, linear, or logarithmic growth for total power consumption?",
+    "answer": "It appears roughly exponential or accelerating linear, curving upwards.",
+    "evidence_hint": "The slope of the top of the bars gets steeper over time."
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary visual evidence that 'chipset needs' are growing?",
+    "answer": "The expanding orange area representing 'AI-driven demand' in the power consumption chart.",
+    "evidence_hint": "Connecting the text overlay 'signals growing AI compute demand and chipset needs' to the orange shaded area it points to."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the y-axis starts at 0, is the total power consumption in '25F more or less than half of the projected consumption in '30F?",
+    "answer": "More than half.",
+    "evidence_hint": "Total in '25F is ~95 GW. Half of '30F (~165) is ~82.5 GW. 95 > 82.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which demand category is responsible for the majority of the absolute growth in total power consumption between '24 and '30F?",
+    "answer": "AI-driven demand.",
+    "evidence_hint": "AI grows from ~22 to ~67 (diff 45). Conventional grows from ~58 to ~98 (diff 40). AI growth is slightly larger."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what was the chronological evolution of data center focus?",
+    "answer": "1. Enterprise services, 2. Hyperscale internet as a service, 3. AI-data centers.",
+    "evidence_hint": "Sequencing the historical progression described in the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference in GW between the total power consumption in '30F and the maximum value on the y-axis?",
+    "answer": "Approximately 15 GW.",
+    "evidence_hint": "Max y-axis is 180. '30F total is ~165. 180 - 165 = 15."
+  },
+  {
+    "level": "L3",
+    "question": "If the trend from '29F to '30F continued, would total power consumption exceed 180 GW in '32F?",
+    "answer": "Yes, definitely.",
+    "evidence_hint": "Growth is ~10-13 GW per year. Adding two years of growth to ~165 GW would put it around 185-190 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Which year's AI-driven demand is closest in value to the total power consumption of '19?",
+    "answer": "'24",
+    "evidence_hint": "AI demand in '24 is ~22 GW, which is roughly equal to the total power consumption in '19 (~22 GW)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text imply that 'lossless services' are a new requirement or an enhanced ability?",
+    "answer": "An enhanced ability.",
+    "evidence_hint": "Text states: 'enhancing managers' ability to provide lossless services'."
+  },
+  {
+    "level": "L3",
+    "question": "How does the chart support the text's claim that we have 'witnessed just the start of it'?",
+    "answer": "The historical years ('19-'24) show relatively small growth compared to the massive forecasted growth in the '25F-'30F period.",
+    "evidence_hint": "Comparing the slope and height of the historical bars to the forecasted bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate percentage increase in total power consumption from '22 to '23?",
+    "answer": "Roughly 17%.",
+    "evidence_hint": "'22 is ~58 GW, '23 is ~68 GW. Increase of 10. 10 / 58 = ~17.2%."
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, which year shows the first significant visible jump in the thickness of the orange AI-driven demand band?",
+    "answer": "'22",
+    "evidence_hint": "The orange band is very thin in '19-'21, but becomes noticeably thicker in '22."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the growth in connected devices the sole reason for increased data demand?",
+    "answer": "No, consumers are also demanding higher-quality entertainment, and AI services are rising.",
+    "evidence_hint": "Synthesizing multiple causes listed in paragraphs 1 and 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'Rising AI data center power consumption...' text box and the chart's data lines?",
+    "answer": "The text box is placed directly over the widening orange shaded area to explain the significance of the AI-driven demand growth.",
+    "evidence_hint": "Spatial analysis of the text box placement relative to the chart's visual elements."
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the total power consumption in '27F.",
+    "answer": "Approximately 128 to 130 GW.",
+    "evidence_hint": "The top of the '27F bar is roughly halfway between 120 and 140 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Estimate the AI-driven demand in '27F.",
+    "answer": "Approximately 50 to 55 GW.",
+    "evidence_hint": "Total is ~128 GW, Conventional is ~75 GW. 128 - 75 = 53 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Conventional demand in '30F more or less than the total power consumption in '25F?",
+    "answer": "It is slightly more.",
+    "evidence_hint": "Conventional in '30F is ~98 GW. Total in '25F is ~95 GW."
+  },
+  {
+    "level": "L3",
+    "question": "Which two consecutive years show the smallest absolute growth in total power consumption?",
+    "answer": "'20 to '21.",
+    "evidence_hint": "Growth from '19 to '20 is ~10 GW. Growth from '20 to '21 is ~8 GW. Subsequent years grow by larger amounts."
+  },
+  {
+    "level": "L3",
+    "question": "How does the introduction of ChatGPT relate chronologically to the data shown in the chart?",
+    "answer": "It was introduced in Nov 2022, which aligns with the noticeable acceleration of AI-driven demand starting in the '23 and '24 data points.",
+    "evidence_hint": "Correlating the text date (Nov 2022) with the visual inflection point in the orange bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between total power consumption in '30F and '20?",
+    "answer": "Approximately 133 GW.",
+    "evidence_hint": "'30F is ~165 GW. '20 is ~32 GW. 165 - 32 = 133."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart indicate that Conventional demand will peak before '30F?",
+    "answer": "No, it continues to rise through '30F.",
+    "evidence_hint": "The grey bars never decrease in height; they keep growing up to the final year shown."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of total power consumption in '26F to '19?",
+    "answer": "Exactly 5:1.",
+    "evidence_hint": "'26F is ~110 GW, '19 is ~22 GW. 110 / 22 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which year does the AI-driven demand first exceed 40 GW?",
+    "answer": "'26F",
+    "evidence_hint": "In '25F, AI is ~33 GW. In '26F, AI is ~42 GW (Total 110 - Conventional 68)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the projected Conventional demand in '30F compared to '19?",
+    "answer": "Nearly 5 times larger.",
+    "evidence_hint": "'30F Conventional is ~98 GW, '19 Conventional is ~21 GW. 98 / 21 = ~4.6."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text suggest that AI data centers are a completely new concept or an evolution of existing infrastructure?",
+    "answer": "An evolution.",
+    "evidence_hint": "Text states: 'Data centers are once again evolving into AI-data centers'."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "The title of the table is \"Utah Property ZC Factors\".",
+    "evidence_hint": "Table header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 1 factor for Zip Code 84001?",
+    "answer": "The Peril 1 factor for Zip Code 84001 is 1.157.",
+    "evidence_hint": "Row 84001, Column Peril 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 8 factor for Zip Code 84002?",
+    "answer": "The Peril 8 factor for Zip Code 84002 is NA.",
+    "evidence_hint": "Row 84002, Column Peril 8"
+  },
+  {
+    "level": "L1",
+    "question": "What date is listed in the footer?",
+    "answer": "The date listed in the footer is 01/23/2025.",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 2 factor for Zip Code 84005?",
+    "answer": "The Peril 2 factor for Zip Code 84005 is 0.825.",
+    "evidence_hint": "Row 84005, Column Peril 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 3 factor for Zip Code 84010?",
+    "answer": "The Peril 3 factor for Zip Code 84010 is 0.982.",
+    "evidence_hint": "Row 84010, Column Peril 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 4 factor for Zip Code 84015?",
+    "answer": "The Peril 4 factor for Zip Code 84015 is 0.946.",
+    "evidence_hint": "Row 84015, Column Peril 4"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 5 factor for Zip Code 84020?",
+    "answer": "The Peril 5 factor for Zip Code 84020 is 0.938.",
+    "evidence_hint": "Row 84020, Column Peril 5"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 6 factor for Zip Code 84025?",
+    "answer": "The Peril 6 factor for Zip Code 84025 is 1.138.",
+    "evidence_hint": "Row 84025, Column Peril 6"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 7 factor for Zip Code 84029?",
+    "answer": "The Peril 7 factor for Zip Code 84029 is 1.064.",
+    "evidence_hint": "Row 84029, Column Peril 7"
+  },
+  {
+    "level": "L1",
+    "question": "What company is listed in the footer?",
+    "answer": "The company listed in the footer is Farm Bureau Property & Casualty Insurance Company (Utah).",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What policy name is mentioned in the footer?",
+    "answer": "The policy name mentioned is FARM BUREAU MEMBER'S CHOICE POLICY.",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 1 factor for Zip Code 84045?",
+    "answer": "The Peril 1 factor for Zip Code 84045 is 4.626.",
+    "evidence_hint": "Row 84045, Column Peril 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 2 factor for Zip Code 84050?",
+    "answer": "The Peril 2 factor for Zip Code 84050 is 1.038.",
+    "evidence_hint": "Row 84050, Column Peril 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 3 factor for Zip Code 84055?",
+    "answer": "The Peril 3 factor for Zip Code 84055 is 0.919.",
+    "evidence_hint": "Row 84055, Column Peril 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 4 factor for Zip Code 84060?",
+    "answer": "The Peril 4 factor for Zip Code 84060 is 1.112.",
+    "evidence_hint": "Row 84060, Column Peril 4"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 5 factor for Zip Code 84065?",
+    "answer": "The Peril 5 factor for Zip Code 84065 is 0.876.",
+    "evidence_hint": "Row 84065, Column Peril 5"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 6 factor for Zip Code 84067?",
+    "answer": "The Peril 6 factor for Zip Code 84067 is 1.208.",
+    "evidence_hint": "Row 84067, Column Peril 6"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 7 factor for Zip Code 84009?",
+    "answer": "The Peril 7 factor for Zip Code 84009 is 1.547.",
+    "evidence_hint": "Row 84009, Column Peril 7"
+  },
+  {
+    "level": "L1",
+    "question": "What document section is indicated at the top of the page?",
+    "answer": "The document section indicated is \"Property Section Rates and Factors\".",
+    "evidence_hint": "Top header text"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84003, what are the factors for Peril 1 and Peril 2?",
+    "answer": "For Zip Code 84003, the Peril 1 factor is 1.463 and the Peril 2 factor is 0.902.",
+    "evidence_hint": "Row 84003, Columns Peril 1 and Peril 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 3.804?",
+    "answer": "Zip Code 84002 has a Peril 1 factor of 3.804.",
+    "evidence_hint": "Column Peril 1, value 3.804"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 factor for the zip code that has a Peril 1 factor of 2.222?",
+    "answer": "The zip code with a Peril 1 factor of 2.222 is 84004, and its Peril 3 factor is 0.919.",
+    "evidence_hint": "Row 84004, Columns Peril 1 and Peril 3"
+  },
+  {
+    "level": "L2",
+    "question": "Find the zip code 84011; what is its Peril 4 factor?",
+    "answer": "The Peril 4 factor for Zip Code 84011 is 1.027.",
+    "evidence_hint": "Row 84011, Column Peril 4"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Peril 5 and Peril 6 factors for Zip Code 84014?",
+    "answer": "For Zip Code 84014, the Peril 5 factor is 1.049 and the Peril 6 factor is 1.084.",
+    "evidence_hint": "Row 84014, Columns Peril 5 and Peril 6"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 2 factor of 1.464 and a Peril 1 factor of 1.154?",
+    "answer": "Zip Code 84010 has a Peril 2 factor of 1.464 and a Peril 1 factor of 1.154.",
+    "evidence_hint": "Row 84010, Columns Peril 1 and Peril 2"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84018, what is the value for Peril 7?",
+    "answer": "The Peril 7 value for Zip Code 84018 is 0.922.",
+    "evidence_hint": "Row 84018, Column Peril 7"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 1 factor for the zip code immediately following 84020 in the table?",
+    "answer": "The zip code immediately following 84020 is 84021, and its Peril 1 factor is 1.245.",
+    "evidence_hint": "Rows 84020 and 84021, Column Peril 1"
+  },
+  {
+    "level": "L2",
+    "question": "Look at Zip Code 84025; what is its Peril 2 factor?",
+    "answer": "The Peril 2 factor for Zip Code 84025 is 1.661.",
+    "evidence_hint": "Row 84025, Column Peril 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 1.667?",
+    "answer": "Zip Code 84027 has a Peril 1 factor of 1.667.",
+    "evidence_hint": "Column Peril 1, value 1.667"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 4 factor for Zip Code 84033?",
+    "answer": "The Peril 4 factor for Zip Code 84033 is 1.189.",
+    "evidence_hint": "Row 84033, Column Peril 4"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84037, what are the factors for Peril 2 and Peril 3?",
+    "answer": "For Zip Code 84037, the Peril 2 factor is 1.661 and the Peril 3 factor is 1.237.",
+    "evidence_hint": "Row 84037, Columns Peril 2 and Peril 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 1.691?",
+    "answer": "Zip Code 84039 has a Peril 1 factor of 1.691.",
+    "evidence_hint": "Column Peril 1, value 1.691"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 5 factor for the zip code with a Peril 1 factor of 1.172?",
+    "answer": "The zip code with a Peril 1 factor of 1.172 is 84041, and its Peril 5 factor is 0.977.",
+    "evidence_hint": "Row 84041, Columns Peril 1 and Peril 5"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84044, what is the Peril 7 factor?",
+    "answer": "The Peril 7 factor for Zip Code 84044 is 2.038.",
+    "evidence_hint": "Row 84044, Column Peril 7"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 6 factor for Zip Code 84047?",
+    "answer": "The Peril 6 factor for Zip Code 84047 is 0.933.",
+    "evidence_hint": "Row 84047, Column Peril 6"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 2.317?",
+    "answer": "Zip Code 84049 has a Peril 1 factor of 2.317.",
+    "evidence_hint": "Column Peril 1, value 2.317"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 2 factor for Zip Code 84051?",
+    "answer": "The Peril 2 factor for Zip Code 84051 is 0.712.",
+    "evidence_hint": "Row 84051, Column Peril 2"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84054, what are the factors for Peril 3 and Peril 4?",
+    "answer": "For Zip Code 84054, the Peril 3 factor is 0.919 and the Peril 4 factor is 0.973.",
+    "evidence_hint": "Row 84054, Columns Peril 3 and Peril 4"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 0.898?",
+    "answer": "Zip Code 84056 has a Peril 1 factor of 0.898.",
+    "evidence_hint": "Column Peril 1, value 0.898"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 5 factor for Zip Code 84058?",
+    "answer": "The Peril 5 factor for Zip Code 84058 is 0.938.",
+    "evidence_hint": "Row 84058, Column Peril 5"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84061, what is the Peril 6 factor?",
+    "answer": "The Peril 6 factor for Zip Code 84061 is 0.961.",
+    "evidence_hint": "Row 84061, Column Peril 6"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 2.372?",
+    "answer": "Zip Code 84062 has a Peril 1 factor of 2.372.",
+    "evidence_hint": "Column Peril 1, value 2.372"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 7 factor for Zip Code 84064?",
+    "answer": "The Peril 7 factor for Zip Code 84064 is 1.064.",
+    "evidence_hint": "Row 84064, Column Peril 7"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84066, what are the factors for Peril 1 and Peril 2?",
+    "answer": "For Zip Code 84066, the Peril 1 factor is 1.246 and the Peril 2 factor is 0.753.",
+    "evidence_hint": "Row 84066, Columns Peril 1 and Peril 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 factor for the zip code that has a Peril 1 factor of 1.018 and is listed last among those with that Peril 1 factor?",
+    "answer": "The last zip code with a Peril 1 factor of 1.018 is 84067, and its Peril 3 factor is 1.060.",
+    "evidence_hint": "Rows 84008, 84009, 84024, 84067; Column Peril 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 2 factor of 1.190?",
+    "answer": "Zip Code 84056 has a Peril 2 factor of 1.190.",
+    "evidence_hint": "Column Peril 2, value 1.190"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 4 factor for Zip Code 84040?",
+    "answer": "The Peril 4 factor for Zip Code 84040 is 1.054.",
+    "evidence_hint": "Row 84040, Column Peril 4"
+  },
+  {
+    "level": "L2",
+    "question": "For Zip Code 84022, what is the Peril 5 factor?",
+    "answer": "The Peril 5 factor for Zip Code 84022 is 0.977.",
+    "evidence_hint": "Row 84022, Column Peril 5"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code has a Peril 1 factor of 4.363?",
+    "answer": "Zip Code 84020 has a Peril 1 factor of 4.363.",
+    "evidence_hint": "Column Peril 1, value 4.363"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 1 factors for Zip Codes 84001 and 84002. Which is higher?",
+    "answer": "Zip Code 84002 is higher with a factor of 3.804, compared to 1.157 for 84001.",
+    "evidence_hint": "Rows 84001 and 84002, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 1 factor and Peril 2 factor for Zip Code 84003?",
+    "answer": "The difference is 0.561 (1.463 - 0.902).",
+    "evidence_hint": "Row 84003, Columns Peril 1 and Peril 2"
+  },
+  {
+    "level": "L3",
+    "question": "Are the Peril 8 factors identical for all zip codes listed on this page?",
+    "answer": "Yes, the Peril 8 factor is \"NA\" for all listed zip codes.",
+    "evidence_hint": "Column Peril 8"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has the highest Peril 1 factor among 84004, 84005, and 84006?",
+    "answer": "Zip Code 84005 has the highest Peril 1 factor at 5.000.",
+    "evidence_hint": "Rows 84004, 84005, 84006, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Peril 2 and Peril 3 factors for Zip Code 84007.",
+    "answer": "The sum is 1.631 (0.712 + 0.919).",
+    "evidence_hint": "Row 84007, Columns Peril 2 and Peril 3"
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater for Zip Code 84008: the Peril 4 factor or the Peril 5 factor?",
+    "answer": "The Peril 4 factor is greater at 1.087, compared to 0.938 for Peril 5.",
+    "evidence_hint": "Row 84008, Columns Peril 4 and Peril 5"
+  },
+  {
+    "level": "L3",
+    "question": "How many zip codes between 84001 and 84010 have a Peril 1 factor greater than 4.000?",
+    "answer": "Two zip codes (84005 and 84006) have a Peril 1 factor greater than 4.000.",
+    "evidence_hint": "Rows 84001 to 84010, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Peril 6 factors for Zip Codes 84010 and 84011?",
+    "answer": "The average is 1.208, as both zip codes have a factor of 1.208.",
+    "evidence_hint": "Rows 84010 and 84011, Column Peril 6"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 7 factors for Zip Codes 84013 and 84014. Which is lower?",
+    "answer": "Zip Code 84013 is lower at 0.866, compared to 1.064 for 84014.",
+    "evidence_hint": "Rows 84013 and 84014, Column Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 1 factors of Zip Code 84015 and 84016?",
+    "answer": "The difference is 0.027 (1.073 - 1.046).",
+    "evidence_hint": "Rows 84015 and 84016, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has a higher Peril 2 factor: 84017 or 84018?",
+    "answer": "Zip Code 84018 has a higher factor at 0.940, compared to 0.862 for 84017.",
+    "evidence_hint": "Rows 84017 and 84018, Column Peril 2"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the product of the Peril 3 and Peril 4 factors for Zip Code 84021.",
+    "answer": "The product is 1.021928 (0.919 * 1.112).",
+    "evidence_hint": "Row 84021, Columns Peril 3 and Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Peril 5 factor for Zip Code 84023 greater than 1.000?",
+    "answer": "No, it is 0.938.",
+    "evidence_hint": "Row 84023, Column Peril 5"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has the lowest Peril 1 factor among 84024, 84025, and 84026?",
+    "answer": "Zip Code 84024 has the lowest Peril 1 factor at 1.018.",
+    "evidence_hint": "Rows 84024, 84025, 84026, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 6 and Peril 7 factors for Zip Code 84027?",
+    "answer": "The sum is 1.835 (0.913 + 0.922).",
+    "evidence_hint": "Row 84027, Columns Peril 6 and Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 1 factor of 84028 to its Peril 7 factor. Which is higher?",
+    "answer": "The Peril 1 factor is higher at 1.481, compared to 1.313 for Peril 7.",
+    "evidence_hint": "Row 84028, Columns Peril 1 and Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "How many zip codes from 84031 to 84035 have a Peril 2 factor less than 0.800?",
+    "answer": "Three zip codes (84031, 84032, and 84035) have a Peril 2 factor less than 0.800.",
+    "evidence_hint": "Rows 84031 to 84035, Column Peril 2"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 4 factors of Zip Codes 84036 and 84037?",
+    "answer": "The difference is 0.166 (1.165 - 0.999).",
+    "evidence_hint": "Rows 84036 and 84037, Column Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has a higher Peril 5 factor: 84038 or 84039?",
+    "answer": "Zip Code 84038 has a higher factor at 1.099, compared to 0.977 for 84039.",
+    "evidence_hint": "Rows 84038 and 84039, Column Peril 5"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Peril 1 factors for Zip Codes 84040 and 84041.",
+    "answer": "The sum is 2.216 (1.044 + 1.172).",
+    "evidence_hint": "Rows 84040 and 84041, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Peril 3 factor for Zip Code 84042 higher or lower than its Peril 4 factor?",
+    "answer": "It is lower, as 0.919 is less than 0.999.",
+    "evidence_hint": "Row 84042, Columns Peril 3 and Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has the highest Peril 7 factor among 84043, 84044, and 84045?",
+    "answer": "Zip Code 84044 has the highest Peril 7 factor at 2.038.",
+    "evidence_hint": "Rows 84043, 84044, 84045, Column Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 2 factor and Peril 3 factor for Zip Code 84046?",
+    "answer": "The difference is 0.243 (1.028 - 0.785).",
+    "evidence_hint": "Row 84046, Columns Peril 2 and Peril 3"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 6 factors for Zip Codes 84047 and 84049. Which is greater?",
+    "answer": "Zip Code 84049 is greater at 1.084, compared to 0.933 for 84047.",
+    "evidence_hint": "Rows 84047 and 84049, Column Peril 6"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 4 and Peril 5 factors for Zip Code 84050?",
+    "answer": "The sum is 2.299 (1.165 + 1.134).",
+    "evidence_hint": "Row 84050, Columns Peril 4 and Peril 5"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has a lower Peril 1 factor: 84051 or 84052?",
+    "answer": "Zip Code 84052 has a lower factor at 1.251, compared to 1.322 for 84051.",
+    "evidence_hint": "Rows 84051 and 84052, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Peril 7 factors of Zip Codes 84053 and 84054.",
+    "answer": "The difference is 0.746 (1.547 - 0.801).",
+    "evidence_hint": "Rows 84053 and 84054, Column Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Peril 2 factor for Zip Code 84055 greater than 0.900?",
+    "answer": "No, it is 0.862.",
+    "evidence_hint": "Row 84055, Column Peril 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has the highest Peril 4 factor among 84056, 84057, and 84058?",
+    "answer": "Zip Codes 84057 and 84058 tie for the highest at 0.973.",
+    "evidence_hint": "Rows 84056, 84057, 84058, Column Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 1 and Peril 6 factors for Zip Code 84059?",
+    "answer": "The sum is 2.427 (1.466 + 0.961).",
+    "evidence_hint": "Row 84059, Columns Peril 1 and Peril 6"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 3 factors for Zip Codes 84060 and 84061. Which is higher?",
+    "answer": "Zip Code 84061 is higher at 0.946, compared to 0.919 for 84060.",
+    "evidence_hint": "Rows 84060 and 84061, Column Peril 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 5 factors of Zip Codes 84062 and 84063?",
+    "answer": "The difference is 0.104 (1.012 - 0.908).",
+    "evidence_hint": "Rows 84062 and 84063, Column Peril 5"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has a higher Peril 7 factor: 84064 or 84065?",
+    "answer": "They are equal, both having a Peril 7 factor of 1.064.",
+    "evidence_hint": "Rows 84064 and 84065, Column Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Peril 2 and Peril 4 factors for Zip Code 84066.",
+    "answer": "The sum is 1.865 (0.753 + 1.112).",
+    "evidence_hint": "Row 84066, Columns Peril 2 and Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Peril 6 factor for Zip Code 84067 greater than its Peril 5 factor?",
+    "answer": "Yes, 1.208 is greater than 1.198.",
+    "evidence_hint": "Row 84067, Columns Peril 5 and Peril 6"
+  },
+  {
+    "level": "L3",
+    "question": "How many zip codes between 84001 and 84005 have a Peril 3 factor of exactly 0.919?",
+    "answer": "Three zip codes (84001, 84003, and 84004) have a Peril 3 factor of 0.919.",
+    "evidence_hint": "Rows 84001 to 84005, Column Peril 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Peril 1 factors among the first five zip codes (84001-84005)?",
+    "answer": "The difference is 3.843 (5.000 - 1.157).",
+    "evidence_hint": "Rows 84001 to 84005, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Does Zip Code 84009 have a higher Peril 2 or Peril 4 factor?",
+    "answer": "It has a higher Peril 2 factor (1.038) compared to its Peril 4 factor (0.946).",
+    "evidence_hint": "Row 84009, Columns Peril 2 and Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of all factors from Peril 2 to Peril 7 for Zip Code 84011.",
+    "answer": "The sum is 7.286 (1.464 + 0.982 + 1.027 + 1.292 + 1.208 + 1.313).",
+    "evidence_hint": "Row 84011, Columns Peril 2 through Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 1 factors of 84013 and 84005. Are they the same?",
+    "answer": "Yes, both zip codes have a Peril 1 factor of 5.000.",
+    "evidence_hint": "Rows 84005 and 84013, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 7 factor of 84044 and 84047?",
+    "answer": "The difference is 0.330 (2.038 - 1.708).",
+    "evidence_hint": "Rows 84044 and 84047, Column Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has the lowest Peril 2 factor among 84001, 84002, and 84007?",
+    "answer": "They all have the same Peril 2 factor of 0.712.",
+    "evidence_hint": "Rows 84001, 84002, 84007, Column Peril 2"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the product of the Peril 5 and Peril 6 factors for Zip Code 84016.",
+    "answer": "The product is 0.93331 (0.938 * 0.995).",
+    "evidence_hint": "Row 84016, Columns Peril 5 and Peril 6"
+  },
+  {
+    "level": "L3",
+    "question": "Is the sum of Peril 2 and Peril 3 factors for Zip Code 84025 greater than 3.000?",
+    "answer": "Yes, the sum is 3.226 (1.661 + 1.565), which is greater than 3.000.",
+    "evidence_hint": "Row 84025, Columns Peril 2 and Peril 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 1 factor of 84045 and 84018?",
+    "answer": "The difference is 0.072 (4.626 - 4.554).",
+    "evidence_hint": "Rows 84018 and 84045, Column Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has a higher Peril 4 factor: 84049 or 84055?",
+    "answer": "They are equal, both having a Peril 4 factor of 1.248.",
+    "evidence_hint": "Rows 84049 and 84055, Column Peril 4"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Peril 6 factors for Zip Codes 84060, 84061, and 84062.",
+    "answer": "The sum is 2.917 (0.961 + 0.961 + 0.995).",
+    "evidence_hint": "Rows 84060, 84061, 84062, Column Peril 6"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 7 factors of 84009 and 84054. Which is higher?",
+    "answer": "They are equal, both having a Peril 7 factor of 1.547.",
+    "evidence_hint": "Rows 84009 and 84054, Column Peril 7"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Peril 2 factor of 84037 and 84040?",
+    "answer": "The difference is 0.000 (1.661 - 1.661).",
+    "evidence_hint": "Rows 84037 and 84040, Column Peril 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which zip code has the highest Peril 1 factor on the entire page?",
+    "answer": "Zip Codes 84005 and 84013 tie for the highest Peril 1 factor at 5.000.",
+    "evidence_hint": "Column Peril 1, all rows"
+  }
+]

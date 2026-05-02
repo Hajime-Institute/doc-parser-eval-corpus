@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "The title of the table is \"Vehicle - Driver Exposure Factor\".",
+    "evidence_hint": "Title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What are the column headers in the table?",
+    "answer": "The column headers are # Vehicles, # Drivers, V / D, ALL, BI, COL, MP, OTC, PD, UIM, and UMBI.",
+    "evidence_hint": "First row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for 0 Vehicles and 1 Driver?",
+    "answer": "The ALL factor for 0 Vehicles and 1 Driver is 1.0000.",
+    "evidence_hint": "Row for 0 Vehicles, 1 Driver, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for 1 Vehicle and 1 Driver?",
+    "answer": "The BI factor for 1 Vehicle and 1 Driver is 1.1026.",
+    "evidence_hint": "Row for 1 Vehicle, 1 Driver, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL factor for 1 Vehicle and 2 Drivers?",
+    "answer": "The COL factor for 1 Vehicle and 2 Drivers is 1.0768.",
+    "evidence_hint": "Row for 1 Vehicle, 2 Drivers, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for 1 Vehicle and 3 Drivers?",
+    "answer": "The MP factor for 1 Vehicle and 3 Drivers is 1.1500.",
+    "evidence_hint": "Row for 1 Vehicle, 3 Drivers, MP column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the OTC factor for 1 Vehicle and 4 Drivers?",
+    "answer": "The OTC factor for 1 Vehicle and 4 Drivers is 1.0404.",
+    "evidence_hint": "Row for 1 Vehicle, 4 Drivers, OTC column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD factor for 1 Vehicle and 5 Drivers?",
+    "answer": "The PD factor for 1 Vehicle and 5 Drivers is 1.2085.",
+    "evidence_hint": "Row for 1 Vehicle, 5 Drivers, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIM factor for 1 Vehicle and 6 Drivers?",
+    "answer": "The UIM factor for 1 Vehicle and 6 Drivers is 1.1500.",
+    "evidence_hint": "Row for 1 Vehicle, 6 Drivers, UIM column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UMBI factor for 1 Vehicle and 7 Drivers?",
+    "answer": "The UMBI factor for 1 Vehicle and 7 Drivers is 1.1500.",
+    "evidence_hint": "Row for 1 Vehicle, 7 Drivers, UMBI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the V / D symbol for 2 Vehicles and 1 Driver?",
+    "answer": "The V / D symbol for 2 Vehicles and 1 Driver is >.",
+    "evidence_hint": "Row for 2 Vehicles, 1 Driver, V / D column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for 2 Vehicles and 2 Drivers?",
+    "answer": "The ALL factor for 2 Vehicles and 2 Drivers is 1.0299.",
+    "evidence_hint": "Row for 2 Vehicles, 2 Drivers, ALL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for 2 Vehicles and 3 Drivers?",
+    "answer": "The BI factor for 2 Vehicles and 3 Drivers is 0.9662.",
+    "evidence_hint": "Row for 2 Vehicles, 3 Drivers, BI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL factor for 3 Vehicles and 1 Driver?",
+    "answer": "The COL factor for 3 Vehicles and 1 Driver is 0.8526.",
+    "evidence_hint": "Row for 3 Vehicles, 1 Driver, COL column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for 3 Vehicles and 2 Drivers?",
+    "answer": "The MP factor for 3 Vehicles and 2 Drivers is 0.8700.",
+    "evidence_hint": "Row for 3 Vehicles, 2 Drivers, MP column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the OTC factor for 3 Vehicles and 3 Drivers?",
+    "answer": "The OTC factor for 3 Vehicles and 3 Drivers is 0.9702.",
+    "evidence_hint": "Row for 3 Vehicles, 3 Drivers, OTC column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD factor for 4 Vehicles and 1 Driver?",
+    "answer": "The PD factor for 4 Vehicles and 1 Driver is 0.7680.",
+    "evidence_hint": "Row for 4 Vehicles, 1 Driver, PD column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIM factor for 4 Vehicles and 2 Drivers?",
+    "answer": "The UIM factor for 4 Vehicles and 2 Drivers is 0.7900.",
+    "evidence_hint": "Row for 4 Vehicles, 2 Drivers, UIM column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UMBI factor for 4 Vehicles and 3 Drivers?",
+    "answer": "The UMBI factor for 4 Vehicles and 3 Drivers is 0.7687.",
+    "evidence_hint": "Row for 4 Vehicles, 3 Drivers, UMBI column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the V / D symbol for 4 Vehicles and 4 Drivers?",
+    "answer": "The V / D symbol for 4 Vehicles and 4 Drivers is =.",
+    "evidence_hint": "Row for 4 Vehicles, 4 Drivers, V / D column."
+  },
+  {
+    "level": "L2",
+    "question": "For 1 Vehicle and 8 Drivers, what are the ALL and BI factors?",
+    "answer": "The ALL factor is 1.0404 and the BI factor is 1.0896.",
+    "evidence_hint": "Row for 1 Vehicle, 8 Drivers, ALL and BI columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the V / D relation and COL factor for 1 Vehicle and 9 Drivers?",
+    "answer": "The V / D relation is < and the COL factor is 1.0500.",
+    "evidence_hint": "Row for 1 Vehicle, 9 Drivers, V / D and COL columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the MP and OTC factors for 1 Vehicle and 10 Drivers.",
+    "answer": "The MP factor is 1.1500 and the OTC factor is 1.0404.",
+    "evidence_hint": "Row for 1 Vehicle, 10 Drivers, MP and OTC columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the PD and UIM factors for 1 Vehicle and 11 Drivers?",
+    "answer": "The PD factor is 1.2085 and the UIM factor is 1.1500.",
+    "evidence_hint": "Row for 1 Vehicle, 11 Drivers, PD and UIM columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 1 Vehicle and 12 Drivers, what is the UMBI factor and V / D relation?",
+    "answer": "The UMBI factor is 1.1500 and the V / D relation is <.",
+    "evidence_hint": "Row for 1 Vehicle, 12 Drivers, UMBI and V / D columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the ALL and COL factors for 2 Vehicles and 4 Drivers?",
+    "answer": "The ALL factor is 1.0710 and the COL factor is 0.9563.",
+    "evidence_hint": "Row for 2 Vehicles, 4 Drivers, ALL and COL columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the BI and MP factors for 2 Vehicles and 5 Drivers.",
+    "answer": "The BI factor is 1.0530 and the MP factor is 1.0679.",
+    "evidence_hint": "Row for 2 Vehicles, 5 Drivers, BI and MP columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the OTC and PD factors for 2 Vehicles and 6 Drivers?",
+    "answer": "The OTC factor is 1.0710 and the PD factor is 0.9310.",
+    "evidence_hint": "Row for 2 Vehicles, 6 Drivers, OTC and PD columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 2 Vehicles and 7 Drivers, what are the UIM and UMBI factors?",
+    "answer": "The UIM factor is 1.0679 and the UMBI factor is 1.0679.",
+    "evidence_hint": "Row for 2 Vehicles, 7 Drivers, UIM and UMBI columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the V / D relation and ALL factor for 2 Vehicles and 8 Drivers?",
+    "answer": "The V / D relation is < and the ALL factor is 1.0710.",
+    "evidence_hint": "Row for 2 Vehicles, 8 Drivers, V / D and ALL columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the BI and COL factors for 3 Vehicles and 4 Drivers.",
+    "answer": "The BI factor is 0.9691 and the COL factor is 0.9563.",
+    "evidence_hint": "Row for 3 Vehicles, 4 Drivers, BI and COL columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the MP and OTC factors for 3 Vehicles and 5 Drivers?",
+    "answer": "The MP factor is 0.9723 and the OTC factor is 0.8428.",
+    "evidence_hint": "Row for 3 Vehicles, 5 Drivers, MP and OTC columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 3 Vehicles and 6 Drivers, what are the PD and UIM factors?",
+    "answer": "The PD factor is 0.9700 and the UIM factor is 0.9723.",
+    "evidence_hint": "Row for 3 Vehicles, 6 Drivers, PD and UIM columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the UMBI factor and V / D relation for 3 Vehicles and 7 Drivers?",
+    "answer": "The UMBI factor is 0.9723 and the V / D relation is <.",
+    "evidence_hint": "Row for 3 Vehicles, 7 Drivers, UMBI and V / D columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the ALL and MP factors for 4 Vehicles and 5 Drivers.",
+    "answer": "The ALL factor is 0.9588 and the MP factor is 0.8399.",
+    "evidence_hint": "Row for 4 Vehicles, 5 Drivers, ALL and MP columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the BI and OTC factors for 4 Vehicles and 6 Drivers?",
+    "answer": "The BI factor is 1.0462 and the OTC factor is 0.9588.",
+    "evidence_hint": "Row for 4 Vehicles, 6 Drivers, BI and OTC columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 4 Vehicles and 7 Drivers, what are the COL and PD factors?",
+    "answer": "The COL factor is 0.8656 and the PD factor is 0.9441.",
+    "evidence_hint": "Row for 4 Vehicles, 7 Drivers, COL and PD columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the UIM and UMBI factors for 4 Vehicles and 8 Drivers?",
+    "answer": "The UIM factor is 0.8399 and the UMBI factor is 0.8399.",
+    "evidence_hint": "Row for 4 Vehicles, 8 Drivers, UIM and UMBI columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the V / D relation and ALL factor for 5 Vehicles and 1 Driver.",
+    "answer": "The V / D relation is > and the ALL factor is 0.9801.",
+    "evidence_hint": "Row for 5 Vehicles, 1 Driver, V / D and ALL columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the BI and COL factors for 5 Vehicles and 2 Drivers?",
+    "answer": "The BI factor is 1.0192 and the COL factor is 0.8959.",
+    "evidence_hint": "Row for 5 Vehicles, 2 Drivers, BI and COL columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 5 Vehicles and 3 Drivers, what are the MP and OTC factors?",
+    "answer": "The MP factor is 0.7687 and the OTC factor is 0.8910.",
+    "evidence_hint": "Row for 5 Vehicles, 3 Drivers, MP and OTC columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the PD and UIM factors for 5 Vehicles and 4 Drivers?",
+    "answer": "The PD factor is 0.9441 and the UIM factor is 0.8399.",
+    "evidence_hint": "Row for 5 Vehicles, 4 Drivers, PD and UIM columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the UMBI factor and V / D relation for 5 Vehicles and 5 Drivers.",
+    "answer": "The UMBI factor is 0.8399 and the V / D relation is =.",
+    "evidence_hint": "Row for 5 Vehicles, 5 Drivers, UMBI and V / D columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the ALL and BI factors for 6 Vehicles and 1 Driver?",
+    "answer": "The ALL factor is 0.9801 and the BI factor is 0.9161.",
+    "evidence_hint": "Row for 6 Vehicles, 1 Driver, ALL and BI columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 6 Vehicles and 2 Drivers, what are the COL and MP factors?",
+    "answer": "The COL factor is 0.8959 and the MP factor is 0.7900.",
+    "evidence_hint": "Row for 6 Vehicles, 2 Drivers, COL and MP columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the OTC and PD factors for 6 Vehicles and 3 Drivers?",
+    "answer": "The OTC factor is 0.8910 and the PD factor is 0.8770.",
+    "evidence_hint": "Row for 6 Vehicles, 3 Drivers, OTC and PD columns."
+  },
+  {
+    "level": "L2",
+    "question": "Find the UIM and UMBI factors for 6 Vehicles and 4 Drivers.",
+    "answer": "The UIM factor is 0.8399 and the UMBI factor is 0.8399.",
+    "evidence_hint": "Row for 6 Vehicles, 4 Drivers, UIM and UMBI columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the V / D relation and ALL factor for 7 Vehicles and 1 Driver?",
+    "answer": "The V / D relation is > and the ALL factor is 0.9801.",
+    "evidence_hint": "Row for 7 Vehicles, 1 Driver, V / D and ALL columns."
+  },
+  {
+    "level": "L2",
+    "question": "For 7 Vehicles and 2 Drivers, what are the BI and COL factors?",
+    "answer": "The BI factor is 1.0192 and the COL factor is 0.8959.",
+    "evidence_hint": "Row for 7 Vehicles, 2 Drivers, BI and COL columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the MP and OTC factors for 8 Vehicles and 1 Driver?",
+    "answer": "The MP factor is 0.7200 and the OTC factor is 0.9801.",
+    "evidence_hint": "Row for 8 Vehicles, 1 Driver, MP and OTC columns."
+  },
+  {
+    "level": "L3",
+    "question": "How does the ALL factor change from 1 Vehicle, 1 Driver to 1 Vehicle, 2 Drivers?",
+    "answer": "It decreases by 0.0379, going from 0.9928 to 0.9549.",
+    "evidence_hint": "Compare ALL column for 1 Vehicle, 1 Driver and 1 Vehicle, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Is the BI factor higher for 1 Vehicle, 1 Driver or 1 Vehicle, 2 Drivers?",
+    "answer": "It is higher for 1 Vehicle, 1 Driver (1.1026) compared to 1 Vehicle, 2 Drivers (1.0538).",
+    "evidence_hint": "Compare BI column for 1 Vehicle, 1 Driver and 1 Vehicle, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the COL factor between 1 Vehicle, 1 Driver and 1 Vehicle, 2 Drivers.",
+    "answer": "The difference is 0.0515 (1.1283 - 1.0768).",
+    "evidence_hint": "Subtract COL for 1 Vehicle, 2 Drivers from 1 Vehicle, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the MP factor for 1 Vehicle, 2 Drivers and 1 Vehicle, 3 Drivers. Which is higher?",
+    "answer": "The MP factor is higher for 1 Vehicle, 2 Drivers (1.1589) than for 1 Vehicle, 3 Drivers (1.1500).",
+    "evidence_hint": "Compare MP column for 1 Vehicle, 2 Drivers and 1 Vehicle, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the ALL factors for 0 Vehicles, 1 Driver and 1 Vehicle, 1 Driver?",
+    "answer": "The sum is 1.9928 (1.0000 + 0.9928).",
+    "evidence_hint": "Add ALL for 0 Vehicles, 1 Driver and 1 Vehicle, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Does the PD factor increase or decrease from 1 Vehicle, 3 Drivers to 1 Vehicle, 4 Drivers?",
+    "answer": "It increases from 1.1475 to 1.2085.",
+    "evidence_hint": "Compare PD column for 1 Vehicle, 3 Drivers and 1 Vehicle, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors identical for 1 Vehicle, 4 Drivers?",
+    "answer": "Yes, both factors are exactly 1.1500.",
+    "evidence_hint": "Check UIM and UMBI columns for 1 Vehicle, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "For 1 Vehicle, do the factors for ALL, BI, COL, MP, OTC, PD, UIM, and UMBI change as the number of drivers increases from 4 to 15?",
+    "answer": "No, they remain constant across all these columns for 4 to 15 drivers.",
+    "evidence_hint": "Observe rows for 1 Vehicle with 4 through 15 drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the ALL factor between 2 Vehicles, 1 Driver and 2 Vehicles, 2 Drivers?",
+    "answer": "The difference is 0.0465 (1.0764 - 1.0299).",
+    "evidence_hint": "Subtract ALL for 2 Vehicles, 2 Drivers from 2 Vehicles, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the BI factor for 2 Vehicles, 1 Driver and 2 Vehicles, 2 Drivers.",
+    "answer": "The BI factor is higher for 2 Vehicles, 2 Drivers (0.9427) than for 2 Vehicles, 1 Driver (0.9100).",
+    "evidence_hint": "Compare BI column for 2 Vehicles, 1 Driver and 2 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the COL factors for 2 Vehicles, 1 Driver and 2 Vehicles, 2 Drivers.",
+    "answer": "The sum is 1.8951 (0.9519 + 0.9432).",
+    "evidence_hint": "Add COL for 2 Vehicles, 1 Driver and 2 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Is the MP factor higher for 2 Vehicles, 2 Drivers or 2 Vehicles, 3 Drivers?",
+    "answer": "It is higher for 2 Vehicles, 3 Drivers (1.0929) compared to 2 Vehicles, 2 Drivers (0.9974).",
+    "evidence_hint": "Compare MP column for 2 Vehicles, 2 Drivers and 2 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "How does the OTC factor change from 2 Vehicles, 2 Drivers to 2 Vehicles, 3 Drivers?",
+    "answer": "It decreases from 1.0299 to 0.9704.",
+    "evidence_hint": "Compare OTC column for 2 Vehicles, 2 Drivers and 2 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the PD factor for 2 Vehicles, 3 Drivers and 2 Vehicles, 4 Drivers.",
+    "answer": "The PD factor is higher for 2 Vehicles, 3 Drivers (0.9911) than for 2 Vehicles, 4 Drivers (0.9310).",
+    "evidence_hint": "Compare PD column for 2 Vehicles, 3 Drivers and 2 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors the same for 2 Vehicles, 4 Drivers?",
+    "answer": "Yes, both factors are 1.0679.",
+    "evidence_hint": "Check UIM and UMBI columns for 2 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "For 2 Vehicles, do the factors change as the number of drivers increases from 4 to 15?",
+    "answer": "No, they remain constant for 4 to 15 drivers.",
+    "evidence_hint": "Observe rows for 2 Vehicles with 4 through 15 drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the ALL factor between 3 Vehicles, 1 Driver and 3 Vehicles, 2 Drivers?",
+    "answer": "The difference is 0.0388 (1.0561 - 1.0173).",
+    "evidence_hint": "Subtract ALL for 3 Vehicles, 2 Drivers from 3 Vehicles, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the BI factor for 3 Vehicles, 1 Driver and 3 Vehicles, 2 Drivers.",
+    "answer": "The BI factor is higher for 3 Vehicles, 1 Driver (0.8874) than for 3 Vehicles, 2 Drivers (0.8857).",
+    "evidence_hint": "Compare BI column for 3 Vehicles, 1 Driver and 3 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the COL factors for 3 Vehicles, 1 Driver and 3 Vehicles, 2 Drivers.",
+    "answer": "The sum is 1.7303 (0.8526 + 0.8777).",
+    "evidence_hint": "Add COL for 3 Vehicles, 1 Driver and 3 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Is the MP factor higher for 3 Vehicles, 2 Drivers or 3 Vehicles, 3 Drivers?",
+    "answer": "It is higher for 3 Vehicles, 3 Drivers (0.9393) compared to 3 Vehicles, 2 Drivers (0.8700).",
+    "evidence_hint": "Compare MP column for 3 Vehicles, 2 Drivers and 3 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "How does the OTC factor change from 3 Vehicles, 2 Drivers to 3 Vehicles, 3 Drivers?",
+    "answer": "It decreases from 1.0173 to 0.9702.",
+    "evidence_hint": "Compare OTC column for 3 Vehicles, 2 Drivers and 3 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the PD factor for 3 Vehicles, 3 Drivers and 3 Vehicles, 4 Drivers.",
+    "answer": "The PD factor is higher for 3 Vehicles, 4 Drivers (0.9700) than for 3 Vehicles, 3 Drivers (0.9598).",
+    "evidence_hint": "Compare PD column for 3 Vehicles, 3 Drivers and 3 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors identical for 3 Vehicles, 4 Drivers?",
+    "answer": "Yes, both factors are 0.9723.",
+    "evidence_hint": "Check UIM and UMBI columns for 3 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "For 3 Vehicles, do the factors change as the number of drivers increases from 4 to 15?",
+    "answer": "No, they remain constant for 4 to 15 drivers.",
+    "evidence_hint": "Observe rows for 3 Vehicles with 4 through 15 drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the ALL factor between 4 Vehicles, 1 Driver and 4 Vehicles, 2 Drivers?",
+    "answer": "The difference is 0.0230 (1.0031 - 0.9801).",
+    "evidence_hint": "Subtract ALL for 4 Vehicles, 1 Driver from 4 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the BI factor for 4 Vehicles, 1 Driver and 4 Vehicles, 2 Drivers.",
+    "answer": "The BI factor is higher for 4 Vehicles, 2 Drivers (1.0192) than for 4 Vehicles, 1 Driver (0.9161).",
+    "evidence_hint": "Compare BI column for 4 Vehicles, 1 Driver and 4 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the COL factors for 4 Vehicles, 1 Driver and 4 Vehicles, 2 Drivers.",
+    "answer": "The sum is 1.7485 (0.8526 + 0.8959).",
+    "evidence_hint": "Add COL for 4 Vehicles, 1 Driver and 4 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Is the MP factor higher for 4 Vehicles, 2 Drivers or 4 Vehicles, 3 Drivers?",
+    "answer": "It is higher for 4 Vehicles, 2 Drivers (0.7900) compared to 4 Vehicles, 3 Drivers (0.7687).",
+    "evidence_hint": "Compare MP column for 4 Vehicles, 2 Drivers and 4 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "How does the OTC factor change from 4 Vehicles, 2 Drivers to 4 Vehicles, 3 Drivers?",
+    "answer": "It decreases from 1.0031 to 0.8910.",
+    "evidence_hint": "Compare OTC column for 4 Vehicles, 2 Drivers and 4 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the PD factor for 4 Vehicles, 3 Drivers and 4 Vehicles, 4 Drivers.",
+    "answer": "The PD factor is higher for 4 Vehicles, 4 Drivers (0.9441) than for 4 Vehicles, 3 Drivers (0.8770).",
+    "evidence_hint": "Compare PD column for 4 Vehicles, 3 Drivers and 4 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors the same for 4 Vehicles, 4 Drivers?",
+    "answer": "Yes, both factors are 0.8399.",
+    "evidence_hint": "Check UIM and UMBI columns for 4 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "For 4 Vehicles, do the factors change as the number of drivers increases from 4 to 15?",
+    "answer": "No, they remain constant for 4 to 15 drivers.",
+    "evidence_hint": "Observe rows for 4 Vehicles with 4 through 15 drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the factors for 4 Vehicles, 1 Driver identical to the factors for 5 Vehicles, 1 Driver?",
+    "answer": "Yes, all factors are identical between these two rows.",
+    "evidence_hint": "Compare all columns for 4 Vehicles, 1 Driver and 5 Vehicles, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "Are the factors for 4 Vehicles, 2 Drivers identical to the factors for 6 Vehicles, 2 Drivers?",
+    "answer": "Yes, all factors are identical between these two rows.",
+    "evidence_hint": "Compare all columns for 4 Vehicles, 2 Drivers and 6 Vehicles, 2 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the factors for 4 Vehicles, 3 Drivers identical to the factors for 7 Vehicles, 3 Drivers?",
+    "answer": "Yes, all factors are identical between these two rows.",
+    "evidence_hint": "Compare all columns for 4 Vehicles, 3 Drivers and 7 Vehicles, 3 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Are the factors for 4 Vehicles, 4 Drivers identical to the factors for 8 Vehicles, 4 Drivers?",
+    "answer": "Yes, all factors are identical between these two rows.",
+    "evidence_hint": "Compare all columns for 4 Vehicles, 4 Drivers and 8 Vehicles, 4 Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the V / D relation for any row where the number of vehicles equals the number of drivers?",
+    "answer": "The relation is always =.",
+    "evidence_hint": "Check V / D column where # Vehicles equals # Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the V / D relation for any row where the number of vehicles is less than the number of drivers?",
+    "answer": "The relation is always <.",
+    "evidence_hint": "Check V / D column where # Vehicles is less than # Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the V / D relation for any row where the number of vehicles is greater than the number of drivers?",
+    "answer": "The relation is always >.",
+    "evidence_hint": "Check V / D column where # Vehicles is greater than # Drivers."
+  },
+  {
+    "level": "L3",
+    "question": "Which combination of 1 Vehicle has the highest PD factor?",
+    "answer": "1 Vehicle with 4 or more drivers has the highest PD factor of 1.2085.",
+    "evidence_hint": "Scan PD column for all 1 Vehicle rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which combination of 2 Vehicles has the highest MP factor?",
+    "answer": "2 Vehicles with 3 Drivers has the highest MP factor of 1.0929.",
+    "evidence_hint": "Scan MP column for all 2 Vehicles rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which combination of 3 Vehicles has the highest ALL factor?",
+    "answer": "3 Vehicles with 1 Driver has the highest ALL factor of 1.0561.",
+    "evidence_hint": "Scan ALL column for all 3 Vehicles rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the ALL factors for 0 Vehicles, 1 Driver and 1 Vehicle, 1 Driver?",
+    "answer": "The average is 0.9964 ((1.0000 + 0.9928) / 2).",
+    "evidence_hint": "Calculate average of ALL for 0 Vehicles, 1 Driver and 1 Vehicle, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows are shown for 8 Vehicles?",
+    "answer": "There are 11 rows shown for 8 Vehicles, ranging from 1 to 11 drivers.",
+    "evidence_hint": "Count the rows where # Vehicles is 8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of drivers listed for 1 Vehicle?",
+    "answer": "The maximum number of drivers listed is 15.",
+    "evidence_hint": "Look at the highest # Drivers value for 1 Vehicle."
+  },
+  {
+    "level": "L3",
+    "question": "Is the ALL factor always equal to the OTC factor across all rows?",
+    "answer": "Yes, the ALL and OTC columns have identical values in every row.",
+    "evidence_hint": "Compare ALL and OTC columns across the table."
+  },
+  {
+    "level": "L3",
+    "question": "Is the UIM factor always equal to the UMBI factor across all rows?",
+    "answer": "Yes, the UIM and UMBI columns have identical values in every row.",
+    "evidence_hint": "Compare UIM and UMBI columns across the table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the product of the ALL and BI factors for 0 Vehicles, 1 Driver.",
+    "answer": "The product is 1.0000 (1.0000 * 1.0000).",
+    "evidence_hint": "Multiply ALL and BI for 0 Vehicles, 1 Driver."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest ALL factor for 1 Vehicle?",
+    "answer": "The difference is 0.0855 (1.0404 - 0.9549).",
+    "evidence_hint": "Find max and min ALL for 1 Vehicle and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "For 2 Vehicles, what is the difference between the highest and lowest BI factor?",
+    "answer": "The difference is 0.1430 (1.0530 - 0.9100).",
+    "evidence_hint": "Find max and min BI for 2 Vehicles and subtract."
+  }
+]

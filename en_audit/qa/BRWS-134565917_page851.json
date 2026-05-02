@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for Symbol 1?",
+    "answer": "0.4588",
+    "evidence_hint": "Row for Symbol 1, ALL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for Symbol 2?",
+    "answer": "0.8306",
+    "evidence_hint": "Row for Symbol 2, BI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the COL factor for Symbol 3?",
+    "answer": "0.7584",
+    "evidence_hint": "Row for Symbol 3, COL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP factor for Symbol 4?",
+    "answer": "0.7549",
+    "evidence_hint": "Row for Symbol 4, MP column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the OTC factor for Symbol 5?",
+    "answer": "1.0715",
+    "evidence_hint": "Row for Symbol 5, OTC column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD factor for Symbol 6?",
+    "answer": "0.9354",
+    "evidence_hint": "Row for Symbol 6, PD column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the UIM factor for Symbol 7?",
+    "answer": "0.8440",
+    "evidence_hint": "Row for Symbol 7, UIM column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the UMBI factor for Symbol 8?",
+    "answer": "0.9656",
+    "evidence_hint": "Row for Symbol 8, UMBI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALL factor for Symbol 9?",
+    "answer": "1.6452",
+    "evidence_hint": "Row for Symbol 9, ALL column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI factor for Symbol 10?",
+    "answer": "1.1116",
+    "evidence_hint": "Row for Symbol 10, BI column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for Symbol 65?",
+    "answer": "Broad Form Named Operator Policy - offered for Liability coverages (BI, PD, MP, UM/UIM) (only available in select states)",
+    "evidence_hint": "Symbol Description table, row 65"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for Symbol 66?",
+    "answer": "Named Operator Policy - offered for Liability coverages (BI, PD, MP, UM/UIM)",
+    "evidence_hint": "Symbol Description table, row 66"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for Symbol 69?",
+    "answer": "This is for vehicles not appearing on symbol list. Physical Damage coverage is not available. (BI, PD, MP, UM/UIM)",
+    "evidence_hint": "Symbol Description table, row 69"
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum stated amount allowed for Conversion Van symbols?",
+    "answer": "$70,000",
+    "evidence_hint": "Symbol Description table, note 4"
+  },
+  {
+    "level": "L1",
+    "question": "What is the dollar range for Symbol 71?",
+    "answer": "$1 - $10,000",
+    "evidence_hint": "Second Symbol Description table, row 71"
+  },
+  {
+    "level": "L1",
+    "question": "What is the dollar range for Symbol 72?",
+    "answer": "$10,001 - $20,000",
+    "evidence_hint": "Second Symbol Description table, row 72"
+  },
+  {
+    "level": "L1",
+    "question": "What is the dollar range for Symbol 73?",
+    "answer": "$20,001 - $30,000",
+    "evidence_hint": "Second Symbol Description table, row 73"
+  },
+  {
+    "level": "L1",
+    "question": "What is the dollar range for Symbol 74?",
+    "answer": "$30,001 - $40,000",
+    "evidence_hint": "Second Symbol Description table, row 74"
+  },
+  {
+    "level": "L1",
+    "question": "What is the dollar range for Symbol 75?",
+    "answer": "$40,001 - $50,000",
+    "evidence_hint": "Second Symbol Description table, row 75"
+  },
+  {
+    "level": "L1",
+    "question": "What is the dollar range for Symbol 76?",
+    "answer": "$50,000 - $70,000",
+    "evidence_hint": "Second Symbol Description table, row 76"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the symbol representing $1 - $10,000?",
+    "answer": "0.970",
+    "evidence_hint": "Lookup Symbol 71 in main table, PD column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for the symbol representing $10,001 - $20,000?",
+    "answer": "0.800",
+    "evidence_hint": "Lookup Symbol 72 in main table, MP column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for the symbol representing $20,001 - $30,000?",
+    "answer": "0.800",
+    "evidence_hint": "Lookup Symbol 73 in main table, UIM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for the symbol representing $30,001 - $40,000?",
+    "answer": "0.800",
+    "evidence_hint": "Lookup Symbol 74 in main table, UMBI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for the symbol representing $40,001 - $50,000?",
+    "answer": "0.970",
+    "evidence_hint": "Lookup Symbol 75 in main table, ALL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the symbol representing $50,000 - $70,000?",
+    "answer": "0.970",
+    "evidence_hint": "Lookup Symbol 76 in main table, BI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the Broad Form Named Operator Policy symbol?",
+    "answer": "0.630",
+    "evidence_hint": "Lookup Symbol 65 in main table, PD column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for the Named Operator Policy symbol?",
+    "answer": "0.812",
+    "evidence_hint": "Lookup Symbol 66 in main table, MP column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for the symbol for vehicles not appearing on the symbol list?",
+    "answer": "0.810",
+    "evidence_hint": "Lookup Symbol 69 in main table, UIM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for the Broad Form Named Operator Policy symbol?",
+    "answer": "0.812",
+    "evidence_hint": "Lookup Symbol 65 in main table, UMBI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for the symbol for vehicles not appearing on the symbol list?",
+    "answer": "0.860",
+    "evidence_hint": "Lookup Symbol 69 in main table, BI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for the Named Operator Policy symbol?",
+    "answer": "0.630",
+    "evidence_hint": "Lookup Symbol 66 in main table, PD column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL factor for Symbol 11?",
+    "answer": "1.0827",
+    "evidence_hint": "Row for Symbol 11, COL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the OTC factor for Symbol 12?",
+    "answer": "1.8263",
+    "evidence_hint": "Row for Symbol 12, OTC column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for Symbol 13?",
+    "answer": "1.1729",
+    "evidence_hint": "Row for Symbol 13, PD column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for Symbol 14?",
+    "answer": "1.2985",
+    "evidence_hint": "Row for Symbol 14, UIM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL factor for Symbol 15?",
+    "answer": "1.5397",
+    "evidence_hint": "Row for Symbol 15, COL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for Symbol 16?",
+    "answer": "1.2985",
+    "evidence_hint": "Row for Symbol 16, MP column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for Symbol 17?",
+    "answer": "1.2985",
+    "evidence_hint": "Row for Symbol 17, UIM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for Symbol 18?",
+    "answer": "1.2985",
+    "evidence_hint": "Row for Symbol 18, UMBI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL factor for Symbol 19?",
+    "answer": "2.5572",
+    "evidence_hint": "Row for Symbol 19, COL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the ALL factor for Symbol 45?",
+    "answer": "5.8298",
+    "evidence_hint": "Row for Symbol 45, ALL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI factor for Symbol 45?",
+    "answer": "2.2426",
+    "evidence_hint": "Row for Symbol 45, BI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the COL factor for Symbol 45?",
+    "answer": "5.1144",
+    "evidence_hint": "Row for Symbol 45, COL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for Symbol 45?",
+    "answer": "2.5970",
+    "evidence_hint": "Row for Symbol 45, MP column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the OTC factor for Symbol 45?",
+    "answer": "6.7896",
+    "evidence_hint": "Row for Symbol 45, OTC column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD factor for Symbol 45?",
+    "answer": "2.7026",
+    "evidence_hint": "Row for Symbol 45, PD column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UIM factor for Symbol 45?",
+    "answer": "2.5970",
+    "evidence_hint": "Row for Symbol 45, UIM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMBI factor for Symbol 45?",
+    "answer": "2.5970",
+    "evidence_hint": "Row for Symbol 45, UMBI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MP factor for Symbol 15?",
+    "answer": "1.2985",
+    "evidence_hint": "Row for Symbol 15, MP column"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the ALL factor for Symbol 2 compared to Symbol 1?",
+    "answer": "0.2158",
+    "evidence_hint": "0.6746 - 0.4588"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI and PD factors for Symbol 3?",
+    "answer": "1.7731",
+    "evidence_hint": "0.9192 + 0.8539"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has a higher COL factor, Symbol 4 or Symbol 5?",
+    "answer": "Symbol 5",
+    "evidence_hint": "Symbol 5 (0.8313) vs Symbol 4 (0.8031)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the OTC factor and the MP factor for Symbol 6?",
+    "answer": "0.2689",
+    "evidence_hint": "1.0908 - 0.8219"
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors identical for Symbol 7?",
+    "answer": "Yes",
+    "evidence_hint": "Both are 0.8440"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the UIM and UMBI factors for Symbol 8?",
+    "answer": "0.9656",
+    "evidence_hint": "(0.9656 + 0.9656) / 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is highest for Symbol 9: ALL, BI, or COL?",
+    "answer": "ALL",
+    "evidence_hint": "ALL (1.6452) > BI (1.0802) and COL (1.0159)"
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the ALL factor for Symbol 10 than its BI factor?",
+    "answer": "0.5549",
+    "evidence_hint": "1.6665 - 1.1116"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of the MP and PD factors for Symbol 11?",
+    "answer": "2.1576",
+    "evidence_hint": "1.0856 + 1.0720"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has a lower OTC factor, Symbol 12 or Symbol 13?",
+    "answer": "Symbol 12",
+    "evidence_hint": "Symbol 12 (1.8263) vs Symbol 13 (2.5046)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the UIM and UMBI factors for Symbol 14?",
+    "answer": "1.68610225",
+    "evidence_hint": "1.2985 * 1.2985"
+  },
+  {
+    "level": "L3",
+    "question": "How many symbols between 1 and 10 have an ALL factor greater than 1.0?",
+    "answer": "6 symbols",
+    "evidence_hint": "Symbols 5, 6, 7, 8, 9, 10"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the COL factor between Symbol 19 and Symbol 18?",
+    "answer": "0.6007",
+    "evidence_hint": "2.5572 - 1.9565"
+  },
+  {
+    "level": "L3",
+    "question": "Is the MP factor for Symbol 15 the same as the MP factor for Symbol 16?",
+    "answer": "Yes",
+    "evidence_hint": "Both are 1.2985"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the ALL factors for Symbols 1, 2, and 3?",
+    "answer": "1.9297",
+    "evidence_hint": "0.4588 + 0.6746 + 0.7963"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has the highest ALL factor shown in the table?",
+    "answer": "Symbol 45",
+    "evidence_hint": "5.8298 is the highest in the ALL column"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has the highest OTC factor shown in the table?",
+    "answer": "Symbol 45",
+    "evidence_hint": "6.7896 is the highest in the OTC column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest ALL factors among Symbols 1 through 5?",
+    "answer": "0.6127",
+    "evidence_hint": "1.0715 (Symbol 5) - 0.4588 (Symbol 1)"
+  },
+  {
+    "level": "L3",
+    "question": "For Symbol 45, how much larger is the OTC factor than the ALL factor?",
+    "answer": "0.9598",
+    "evidence_hint": "6.7896 - 5.8298"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI factors for the symbols representing Named Operator Policy and Broad Form Named Operator Policy?",
+    "answer": "1.260",
+    "evidence_hint": "0.630 (Symbol 66) + 0.630 (Symbol 65)"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the BI factor for vehicles not appearing on the symbol list compared to the Named Operator Policy?",
+    "answer": "0.230",
+    "evidence_hint": "0.860 (Symbol 69) - 0.630 (Symbol 66)"
+  },
+  {
+    "level": "L3",
+    "question": "Do Symbols 71 through 76 have identical ALL factors?",
+    "answer": "Yes",
+    "evidence_hint": "All are 0.970"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the MP factors for Symbols 71, 72, and 73?",
+    "answer": "2.400",
+    "evidence_hint": "0.800 + 0.800 + 0.800"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol range has a higher maximum stated amount: Symbol 73 or Symbol 74?",
+    "answer": "Symbol 74",
+    "evidence_hint": "$40,000 vs $30,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the maximum stated amount between Symbol 76 and Symbol 71?",
+    "answer": "$60,000",
+    "evidence_hint": "$70,000 - $10,000"
+  },
+  {
+    "level": "L3",
+    "question": "How many symbols have a description explicitly mentioning 'Liability coverages'?",
+    "answer": "2",
+    "evidence_hint": "Symbols 65 and 66"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the UIM factor to the UMBI factor for Symbol 45?",
+    "answer": "1",
+    "evidence_hint": "2.5970 / 2.5970"
+  },
+  {
+    "level": "L3",
+    "question": "For Symbol 1, what is the sum of all factors across the 8 columns?",
+    "answer": "4.3867",
+    "evidence_hint": "0.4588+0.7326+0.6353+0.5174+0.4588+0.5490+0.5174+0.5174"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has a BI factor of exactly 1.1116?",
+    "answer": "Symbol 10",
+    "evidence_hint": "Lookup 1.1116 in BI column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the COL factor of Symbol 14 and Symbol 13?",
+    "answer": "0.1411",
+    "evidence_hint": "1.4120 - 1.2709"
+  },
+  {
+    "level": "L3",
+    "question": "Are the UIM and UMBI factors identical for all symbols from 71 to 76?",
+    "answer": "Yes",
+    "evidence_hint": "Both are 0.800 for all these symbols"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of the PD factors for Symbols 65, 66, and 69?",
+    "answer": "2.120",
+    "evidence_hint": "0.630 + 0.630 + 0.860"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has an ALL factor of 3.3948?",
+    "answer": "Symbol 14",
+    "evidence_hint": "Lookup 3.3948 in ALL column"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the MP factor for Symbol 10 than for Symbol 9?",
+    "answer": "0.0193",
+    "evidence_hint": "1.0195 - 1.0002"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the OTC factor for Symbol 14 and Symbol 13?",
+    "answer": "0.8902",
+    "evidence_hint": "3.3948 - 2.5046"
+  },
+  {
+    "level": "L3",
+    "question": "For Symbol 2, is the BI factor greater than the PD factor?",
+    "answer": "Yes",
+    "evidence_hint": "0.8306 > 0.7828"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the maximum stated amounts for Symbols 71 and 72?",
+    "answer": "$30,000",
+    "evidence_hint": "$10,000 + $20,000"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol between 1 and 5 has the lowest PD factor?",
+    "answer": "Symbol 1",
+    "evidence_hint": "0.5490 is the lowest in PD column for rows 1-5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the ALL factor for Symbol 12 and Symbol 11?",
+    "answer": "0.1598",
+    "evidence_hint": "1.8263 - 1.6665"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the COL factor for Symbol 17 and Symbol 16?",
+    "answer": "0.1997",
+    "evidence_hint": "1.8084 - 1.6087"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the UIM factors for Symbols 1, 2, and 3?",
+    "answer": "1.9746",
+    "evidence_hint": "0.5174 + 0.7075 + 0.7497"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has a COL factor of exactly 1.0159?",
+    "answer": "Symbol 9",
+    "evidence_hint": "Lookup 1.0159 in COL column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the BI factor for Symbol 8 and Symbol 7?",
+    "answer": "0.0737",
+    "evidence_hint": "1.0721 - 0.9984"
+  },
+  {
+    "level": "L3",
+    "question": "For Symbol 45, what is the sum of the COL and MP factors?",
+    "answer": "7.7114",
+    "evidence_hint": "5.1144 + 2.5970"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has a PD factor of exactly 1.0409?",
+    "answer": "Symbols 9 and 10",
+    "evidence_hint": "Lookup 1.0409 in PD column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the UMBI factor for Symbol 6 and Symbol 5?",
+    "answer": "0.0286",
+    "evidence_hint": "0.8219 - 0.7933"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the maximum stated amount for Symbol 75 compared to Symbol 74?",
+    "answer": "$10,000",
+    "evidence_hint": "$50,000 - $40,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the MP factors for the symbols representing $10,001 - $20,000 and $20,001 - $30,000?",
+    "answer": "1.600",
+    "evidence_hint": "0.800 (Symbol 72) + 0.800 (Symbol 73)"
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol has an OTC factor of exactly 0.9221?",
+    "answer": "Symbol 4",
+    "evidence_hint": "Lookup 0.9221 in OTC column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the ALL factor for Symbol 76 and the PD factor for Symbol 76?",
+    "answer": "0",
+    "evidence_hint": "0.970 - 0.970"
+  }
+]

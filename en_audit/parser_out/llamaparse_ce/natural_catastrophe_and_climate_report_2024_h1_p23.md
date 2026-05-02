@@ -1,0 +1,21 @@
+Weather / Climate Review
+# El Niño Officially Ends; NOAA Declares a “La Niña Watch” as Expected Transition Looms
+
+NOAA officially declared the end of El Niño in June as ocean waters across the central and eastern Pacific Ocean had sufficiently cooled to mark the arrival of ENSO-neutral conditions. This signaled the end of the strongest El Niño phase since 2015/16. The agency additionally noted the issuance of a “La Niña Watch” as the quick cooling of surface waters in the Pacific’s “Niño–3.4 Region” signaled the pendulum swing back towards La Niña. NOAA noted that there was a 70% likelihood that La Niña conditions would arrive by the August–October timeframe. This would directly coincide with the peak of the Atlantic hurricane season. The agency cited that La Niña would be anticipated to persist into the Northern Hemisphere winter months in 2024/25.
+
+It should be noted that a quick transition to La Niña is common in the immediate aftermath of a strong phase of El Niño. This quick shift also occurred following historical strong El Niño events in 1982/83 and 1997/98. The arrival of La Niña should help moderate the accelerated rate of record land and ocean warmth that was observed during the most recent El Niño. La Niña tends to enhance the odds of drier and milder conditions across the US Southwest which raises concerns of developing drought, decreased snowpack, and strained water resources. This often has links to drier conditions in California that may exacerbate wildfire risk. Further, the impacts of La Niña usually continue into the warm months for Australia. The east coast can experience severe flooding during La Niña summers. According to the Australia Bureau of Meteorology (BoM), 12 out of 18 La Niña events since 1900 have resulted in floods across the country.
+
+For background context, the El Niño-Southern Oscillation (ENSO) is a pivotal seasonal climate phenomenon that affects large-scale atmospheric and ocean circulations. This in turn greatly influences global temperature and precipitation patterns. ENSO is a recurring oscillation involving changes in the temperature of waters in the central and eastern equatorial Pacific Ocean and their subsequent impacts on atmospheric conditions. Warming periods are noted as El Niño cycles and cooling periods are known as La Niña cycles. The ENSO footprint historically has the greatest influence during the Northern Hemisphere winter months (December to March).
+
+Currently, all the international agencies agree on the likelihood of a La Niña to develop in the second half of 2024. For example, the BoM selects its own climate models. Three of its seven surveyed models suggest the possibility of sea surface temperatures at La Niña levels beginning in September. The Philippine Atmospheric, Geophysical and Astronomical Services Administration (PAGASA) said that La Niña would become most likely in the October to December timeframe.
+
+| Value (ONI (1950.. | El Niño | Neutral | La Niña        |
+| ------------------ | ------- | ------- | -------------- |
+| 2                  | 2       | 1       |                |
+| -1                 | -1      | -1      | Niño3.4 Region |
+| -2                 | -2      | -2      |                |
+| -3                 | -3      | -3      |                |
+
+Figure 12: Monthly view of the Oceanic Niño Index (ONI) sea surface temperature anomalies in the Niño 3.4 region  | Data: NOAA | Graphic: Gallagher Re
+
+23

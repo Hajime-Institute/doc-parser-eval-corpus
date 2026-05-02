@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "983",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "Data collection and refinement statistics",
+    "evidence_hint": "Header of Table 1."
+  },
+  {
+    "level": "L1",
+    "question": "How many unique reflections are listed for the Native dataset?",
+    "answer": "42,743",
+    "evidence_hint": "Table 1, 'Unique reflections' row, 'Native' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Completeness (%) for the Xe derivative?",
+    "answer": "98.2 (86.5)",
+    "evidence_hint": "Table 1, 'Completeness (%)' row, 'Xe derivative' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rmerge (%) for the Hg derivative?",
+    "answer": "6.0 (20.5)",
+    "evidence_hint": "Table 1, 'Rmerge (%)' row, 'Hg derivative' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Resolution range (Å) for the Pt derivative?",
+    "answer": "30–3.1 (3.24–3.1)",
+    "evidence_hint": "Table 1, 'Resolution range (Å)' row, 'Pt derivative' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rfree (all data, 20–1.9 Å) (%) for the refined model?",
+    "answer": "26.28",
+    "evidence_hint": "Table 1, 'Refined model' section, 'Rfree' row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rmsd value for Bond lengths (Å)?",
+    "answer": "0.019",
+    "evidence_hint": "Table 1, 'rmsd values' section, 'Bond lengths (Å)' row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rmsd value for Bond angles (deg.)?",
+    "answer": "1.691",
+    "evidence_hint": "Table 1, 'rmsd values' section, 'Bond angles (deg.)' row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the DNA bend angle for the HPV 16 DBD?",
+    "answer": "30(±1)°",
+    "evidence_hint": "First column text: 'DNA bend angles: 30(±1)° for the HPV 16 DBD'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the DNA bend angle for the HPV 6 DBD?",
+    "answer": "27(±3)°",
+    "evidence_hint": "First column text: 'and 27(±3)° for the HPV 6 DBD'."
+  },
+  {
+    "level": "L1",
+    "question": "What DNA bend angle is seen in crystals of the HPV 18 and BPV1 E2 DBD–DNA complexes?",
+    "answer": "43–51°",
+    "evidence_hint": "First column text: 'DNA bend angle of 43–51° seen in crystals of the HPV 18 and BPV1 E2 DBD–DNA complexes'."
+  },
+  {
+    "level": "L1",
+    "question": "What displacement is observed in the structure of the HPV 16 DBD?",
+    "answer": "7 Å",
+    "evidence_hint": "First column text: 'the 7 Å displacement observed in the structure of the HPV 16 DBD'."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three spacer sequences tested in the series of E2 binding sites?",
+    "answer": "AATT, ACGT, or CCGG",
+    "evidence_hint": "Second column text: 'series of E2 binding sites with either AATT, ACGT, or CCGG in the spacer region'."
+  },
+  {
+    "level": "L1",
+    "question": "By what factor does changing the spacer decrease binding for the HPV 16 DBD?",
+    "answer": "around tenfold",
+    "evidence_hint": "Second column text: 'decreases binding by a factor of around tenfold in the case of the HPV 16 DBD'."
+  },
+  {
+    "level": "L1",
+    "question": "By what factor does changing the spacer decrease binding for the HPV 6 DBD?",
+    "answer": "more than 1000-fold",
+    "evidence_hint": "Second column text: 'and by more than 1000-fold in the case of the HPV 6 DBD'."
+  },
+  {
+    "level": "L1",
+    "question": "What color indicates the HPV 6 E2 DBD in the comparison?",
+    "answer": "blue",
+    "evidence_hint": "Footer caption: 'HPV 6 E2 DBD (blue)'."
+  },
+  {
+    "level": "L1",
+    "question": "What color indicates the BPV1 E2 DBD in the comparison?",
+    "answer": "yellow",
+    "evidence_hint": "Footer caption: 'BPV1 E2 DBD (yellow)'."
+  },
+  {
+    "level": "L1",
+    "question": "What color indicates BPV1 E2 Arg370?",
+    "answer": "pink",
+    "evidence_hint": "Footer caption: 'BPV1 E2 Arg370 is indicated in pink'."
+  },
+  {
+    "level": "L1",
+    "question": "Which residue is present in two conformations in the crystal structure?",
+    "answer": "His366",
+    "evidence_hint": "Footer caption: 'His366 is present in two conformations in the crystal structure'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average I/σ(I) for the derivative that has 37,784 unique reflections?",
+    "answer": "33.5 (2.2)",
+    "evidence_hint": "Table 1: 37,784 unique reflections corresponds to the Xe derivative, which has an Average I/σ(I) of 33.5 (2.2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Redundancy for the derivative with the lowest number of unique reflections?",
+    "answer": "2.1 (1.9)",
+    "evidence_hint": "Table 1: Pt derivative has the lowest unique reflections (10,230). Its Redundancy is 2.1 (1.9)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Completeness (%) for the derivative whose resolution range starts at 50 Å?",
+    "answer": "90.1 (77.0)",
+    "evidence_hint": "Table 1: Hg derivative starts at 50 Å. Its Completeness is 90.1 (77.0)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rmerge (%) for the derivative with the highest Average I/σ(I)?",
+    "answer": "7.0 (46.3)",
+    "evidence_hint": "Table 1: Xe derivative has the highest Average I/σ(I) at 33.5. Its Rmerge is 7.0 (46.3)."
+  },
+  {
+    "level": "L2",
+    "question": "Which derivative has a redundancy of 3.4 (2.1)?",
+    "answer": "Hg derivative",
+    "evidence_hint": "Table 1: The 'Redundancy' row shows 3.4 (2.1) under the 'Hg derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rcryst (%) for the model that has an Rfree (%) of 26.28?",
+    "answer": "20.31",
+    "evidence_hint": "Table 1: Under 'Refined model', Rfree is 26.28 and the corresponding Rcryst is 20.31."
+  },
+  {
+    "level": "L2",
+    "question": "Which two proteins bind preferentially to sites with an A:T-rich central spacer, unlike the BPV E2 DBD?",
+    "answer": "HPV 16 and HPV 18 E2 proteins",
+    "evidence_hint": "Second column text: 'Unlike the BPV E2 DBD, the DBD from the HPV 16 and HPV 18 E2 proteins bind preferentially to sites with an A:T-rich central spacer'."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure illustrates the DNase I footprinting results?",
+    "answer": "Figure 4(a)",
+    "evidence_hint": "First column text: 'used DNase I to footprint the resulting complexes (Figure 4(a))'."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure illustrates the DNA bend angles?",
+    "answer": "Figure 4(b)",
+    "evidence_hint": "First column text: 'DNA bend angles: 30(±1)° for the HPV 16 DBD and 27(±3)° for the HPV 6 DBD (Figure 4(b))'."
+  },
+  {
+    "level": "L2",
+    "question": "Which table displays the affinity of the HPV 16 and HPV 6 E2 DBDs?",
+    "answer": "Table 2",
+    "evidence_hint": "Second column text: 'Table 2 shows the affinity of the HPV 16 and HPV 6 E2 DBD for these sites'."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the Resolution range (Å) for the Native dataset?",
+    "answer": "20–1.9 (1.97–1.9)",
+    "evidence_hint": "Table 1: Intersection of 'Resolution range (Å)' row and 'Native' column."
+  },
+  {
+    "level": "L2",
+    "question": "Which derivative in Table 1 has a completeness of 97.3 (91.6)?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Intersection of 'Completeness (%)' row and 'Pt derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average I/σ(I) for the Native dataset in Table 1?",
+    "answer": "28.6 (2.5)",
+    "evidence_hint": "Table 1: Intersection of 'Average I/σ(I)' row and 'Native' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rmerge (%) for the Native dataset in Table 1?",
+    "answer": "4.4 (22.1)",
+    "evidence_hint": "Table 1: Intersection of 'Rmerge (%)' row and 'Native' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the redundancy for the Xe derivative in Table 1?",
+    "answer": "9.2 (3.5)",
+    "evidence_hint": "Table 1: Intersection of 'Redundancy' row and 'Xe derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "How many unique reflections are reported for the Hg derivative in Table 1?",
+    "answer": "12,595",
+    "evidence_hint": "Table 1: Intersection of 'Unique reflections' row and 'Hg derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the resolution range for the Xe derivative in Table 1?",
+    "answer": "30–2.0 (2.07–2.0)",
+    "evidence_hint": "Table 1: Intersection of 'Resolution range (Å)' row and 'Xe derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the completeness for the Native dataset in Table 1?",
+    "answer": "93.2 (58.8)",
+    "evidence_hint": "Table 1: Intersection of 'Completeness (%)' row and 'Native' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average I/σ(I) for the Pt derivative in Table 1?",
+    "answer": "12.7 (1.5)",
+    "evidence_hint": "Table 1: Intersection of 'Average I/σ(I)' row and 'Pt derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rmerge (%) for the Pt derivative in Table 1?",
+    "answer": "8.1 (25.6)",
+    "evidence_hint": "Table 1: Intersection of 'Rmerge (%)' row and 'Pt derivative' column."
+  },
+  {
+    "level": "L2",
+    "question": "Which four residues are indicated in light blue in the caption?",
+    "answer": "Lys327, Lys323, Asp311 and His366",
+    "evidence_hint": "Footer caption: 'HPV 6 E2 Lys327, Lys323, Asp311 and His366 are indicated in light blue'."
+  },
+  {
+    "level": "L2",
+    "question": "Which protein's Arg370 residue is indicated in pink?",
+    "answer": "BPV1 E2",
+    "evidence_hint": "Footer caption: 'BPV1 E2 Arg370 is indicated in pink'."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific loop is being compared in the caption's description?",
+    "answer": "β2/β3 loop",
+    "evidence_hint": "Footer caption: 'A comparison of the β2/β3 loop in the HPV 6 E2 DBD...'"
+  },
+  {
+    "level": "L2",
+    "question": "What type of footprinting revealed no significant differences in the DBD–DNA complexes formed by HPV 16 and HPV 6 DBDs?",
+    "answer": "Hydroxyl-radical footprinting",
+    "evidence_hint": "First column text: 'Hydroxyl-radical footprinting revealed no significant differences in the DBD–DNA complexes'."
+  },
+  {
+    "level": "L2",
+    "question": "What assay was used to investigate the effects of each DBD on DNA bending?",
+    "answer": "Circular permutation assays",
+    "evidence_hint": "First column text: 'Circular permutation assays using a set of DNA fragments... were used to investigate the effects of each DBD on DNA bending'."
+  },
+  {
+    "level": "L2",
+    "question": "What was the previously reported degree of preference for binding to E2 sites with these spacer regions?",
+    "answer": "30-fold",
+    "evidence_hint": "Second column text: 'differ somewhat from the 30-fold degree of preference reported previously'."
+  },
+  {
+    "level": "L2",
+    "question": "What type of oligonucleotides were used in the previous study mentioned in the text?",
+    "answer": "single long oligonucleotides that anneal intramolecularly to form a hairpin of double-stranded DNA",
+    "evidence_hint": "Second column text: 'the previous study made use of single long oligonucleotides that anneal intramolecularly to form a hairpin'."
+  },
+  {
+    "level": "L2",
+    "question": "What type of oligonucleotides were used in the current study?",
+    "answer": "short complementary oligonucleotides",
+    "evidence_hint": "Second column text: 'Whilst we have used pairs of short complementary oligonucleotides'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the heading of the section that discusses the A:T-rich spacer?",
+    "answer": "HPV 6 and HPV 16 E2 bind preferentially to sites with an A:T-rich spacer",
+    "evidence_hint": "Second column heading."
+  },
+  {
+    "level": "L2",
+    "question": "What is the heading of the section that discusses the extended binding site?",
+    "answer": "HPV 16 and HPV 6 E2 recognise an extended binding site",
+    "evidence_hint": "Second column heading."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset in Table 1 has the highest number of unique reflections?",
+    "answer": "Native",
+    "evidence_hint": "Table 1: Native has 42,743, which is higher than Xe (37,784), Hg (12,595), and Pt (10,230)."
+  },
+  {
+    "level": "L3",
+    "question": "Which derivative in Table 1 has the lowest number of unique reflections?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt derivative has 10,230, which is the lowest among the derivatives."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the datasets in Table 1 by overall Redundancy from highest to lowest.",
+    "answer": "Xe derivative, Native, Hg derivative, Pt derivative",
+    "evidence_hint": "Table 1: Xe (9.2), Native (3.0), Hg (3.4), Pt (2.1). Wait, Hg (3.4) is higher than Native (3.0). Correct ranking: Xe derivative, Hg derivative, Native, Pt derivative."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the highest overall Completeness (%)?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Xe derivative has 98.2%, which is higher than Native (93.2%), Hg (90.1%), and Pt (97.3%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the lowest overall Completeness (%)?",
+    "answer": "Hg derivative",
+    "evidence_hint": "Table 1: Hg derivative has 90.1%, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in overall Completeness (%) between the Xe derivative and the Native dataset?",
+    "answer": "5.0%",
+    "evidence_hint": "Table 1: Xe is 98.2%, Native is 93.2%. 98.2 - 93.2 = 5.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the highest overall Average I/σ(I)?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Xe derivative is 33.5, higher than Native (28.6), Hg (17.5), and Pt (12.7)."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the lowest overall Average I/σ(I)?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt derivative is 12.7, the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the highest overall Rmerge (%)?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt derivative is 8.1%, higher than Native (4.4%), Xe (7.0%), and Hg (6.0%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the lowest overall Rmerge (%)?",
+    "answer": "Native",
+    "evidence_hint": "Table 1: Native is 4.4%, the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the decrease in binding for HPV 6 DBD compared to HPV 16 DBD when changing the spacer?",
+    "answer": "More than 100 times greater.",
+    "evidence_hint": "Second column text: HPV 16 DBD decreases by around tenfold (10x), HPV 6 DBD decreases by more than 1000-fold (1000x). 1000 / 10 = 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Rfree and Rcryst values for the refined model?",
+    "answer": "5.97%",
+    "evidence_hint": "Table 1: Rfree is 26.28, Rcryst is 20.31. 26.28 - 20.31 = 5.97."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Native dataset or the Xe derivative have a higher Rmerge in the highest resolution shell?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Highest resolution shell Rmerge is in parentheses. Native is (22.1), Xe is (46.3). Xe is higher."
+  },
+  {
+    "level": "L3",
+    "question": "Which derivative has a higher redundancy in the highest resolution shell: Hg or Pt?",
+    "answer": "Hg derivative",
+    "evidence_hint": "Table 1: Highest resolution shell redundancy is in parentheses. Hg is (2.1), Pt is (1.9). Hg is higher."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the DNA bend angles of HPV 16 DBD and HPV 6 DBD. Which is larger?",
+    "answer": "HPV 16 DBD",
+    "evidence_hint": "First column text: HPV 16 DBD is 30(±1)°, HPV 6 DBD is 27(±3)°. 30 is larger than 27."
+  },
+  {
+    "level": "L3",
+    "question": "Is the DNA bend angle of HPV 16 DBD larger or smaller than that seen in crystals of HPV 18 and BPV1 E2?",
+    "answer": "Smaller",
+    "evidence_hint": "First column text: HPV 16 DBD is 30(±1)°, HPV 18/BPV1 is 43–51°. 30 is smaller than 43-51."
+  },
+  {
+    "level": "L3",
+    "question": "How many total unique reflections are reported across all four datasets in Table 1?",
+    "answer": "103,352",
+    "evidence_hint": "Table 1: 42,743 + 37,784 + 12,595 + 10,230 = 103,352."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has a resolution range that extends to the lowest resolution (highest Å value)?",
+    "answer": "Hg derivative",
+    "evidence_hint": "Table 1: Hg derivative starts at 50 Å, which is the highest Å value (lowest resolution) among 20, 30, 50, and 30."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has a resolution range that extends to the highest resolution (lowest Å value)?",
+    "answer": "Native",
+    "evidence_hint": "Table 1: Native ends at 1.9 Å, which is the lowest Å value (highest resolution) among 1.9, 2.0, 2.8, and 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of unique reflections between the Native dataset and the Pt derivative (rounded to one decimal place)?",
+    "answer": "4.2",
+    "evidence_hint": "Table 1: Native is 42,743, Pt is 10,230. 42,743 / 10,230 = 4.178..."
+  },
+  {
+    "level": "L3",
+    "question": "Which two datasets have an overall completeness above 95%?",
+    "answer": "Xe derivative and Pt derivative",
+    "evidence_hint": "Table 1: Xe is 98.2%, Pt is 97.3%. Native (93.2%) and Hg (90.1%) are below 95%."
+  },
+  {
+    "level": "L3",
+    "question": "Which two datasets have an overall Rmerge below 7.0%?",
+    "answer": "Native and Hg derivative",
+    "evidence_hint": "Table 1: Native is 4.4%, Hg is 6.0%. Xe is exactly 7.0%, Pt is 8.1%."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text suggest that the DNA bend angles of HPV 6 and HPV 16 DBDs are significantly different from each other?",
+    "answer": "No, the text states there is no significant difference.",
+    "evidence_hint": "First column text: 'there is no significant difference in the DNA bend angles: 30(±1)° for the HPV 16 DBD and 27(±3)° for the HPV 6 DBD'."
+  },
+  {
+    "level": "L3",
+    "question": "Why is it difficult to say if the bend angles of HPV 6/16 differ significantly from HPV 18/BPV1?",
+    "answer": "Because of the difficulties inherent in relating DNA bend angles determined using this approach to bend angles observed in protein–DNA co-crystals.",
+    "evidence_hint": "First column text: 'the difficulties inherent in relating DNA bend angles determined using this approach to bend angles observed in protein–DNA co-crystals, make it difficult to say with any certainty...'"
+  },
+  {
+    "level": "L3",
+    "question": "What evidence suggests that HPV 6 and HPV 16 E2 DBDs bind to a consensus E2 site with similar affinity?",
+    "answer": "Data from gel retardation assays and footprinting experiments.",
+    "evidence_hint": "First column text: 'In summary, the data from gel retardation assays and footprinting experiments suggest that the HPV 6 and HPV 16 E2 DBDs bind to a consensus E2 site with similar affinity'."
+  },
+  {
+    "level": "L3",
+    "question": "What structural feature might explain the difference in binding specificity between BPV E2 DBD and HPV 16/18 E2 proteins?",
+    "answer": "The overall conformation or flexibility afforded by the base-pairs to the surrounding DNA.",
+    "evidence_hint": "Second column text: 'Since the spacer region is not contacted directly by the DBD, this difference in binding specificity must be due to the overall conformation or flexibility afforded by these base-pairs to the surrounding DNA'."
+  },
+  {
+    "level": "L3",
+    "question": "How does the binding preference of HPV 16 and HPV 6 E2 DBDs for an A:T-rich spacer compare?",
+    "answer": "Both bind preferentially to an E2 site with an A:T-rich spacer.",
+    "evidence_hint": "Second column text: 'Both proteins bind preferentially to an E2 site with an A:T-rich spacer'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the reported degree of preference for HPV 16 E2 DBD in this study versus the previous study?",
+    "answer": "This study found around a tenfold preference, while the previous study reported a 30-fold degree of preference.",
+    "evidence_hint": "Second column text: 'decreases binding by a factor of around tenfold in the case of the HPV 16 DBD... differ somewhat from the 30-fold degree of preference reported previously'."
+  },
+  {
+    "level": "L3",
+    "question": "What methodological difference might account for the discrepancy in binding preference results between studies?",
+    "answer": "The use of short complementary oligonucleotides in this study versus single long oligonucleotides that form a hairpin in the previous study.",
+    "evidence_hint": "Second column text: 'Whilst we have used pairs of short complementary oligonucleotides, the previous study made use of single long oligonucleotides that anneal intramolecularly to form a hairpin'."
+  },
+  {
+    "level": "L3",
+    "question": "In the caption, how many residues are specifically indicated for HPV 6 E2?",
+    "answer": "Four",
+    "evidence_hint": "Footer caption lists: 'Lys327, Lys323, Asp311 and His366'."
+  },
+  {
+    "level": "L3",
+    "question": "In the caption, how many residues are specifically indicated for BPV1 E2?",
+    "answer": "One",
+    "evidence_hint": "Footer caption lists: 'Arg370'."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the largest difference between overall completeness and highest resolution shell completeness?",
+    "answer": "Native",
+    "evidence_hint": "Table 1: Native (93.2 - 58.8 = 34.4), Xe (98.2 - 86.5 = 11.7), Hg (90.1 - 77.0 = 13.1), Pt (97.3 - 91.6 = 5.7). Native is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the smallest difference between overall completeness and highest resolution shell completeness?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt (97.3 - 91.6 = 5.7), which is the smallest difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the largest difference between overall Rmerge and highest resolution shell Rmerge?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Native (22.1 - 4.4 = 17.7), Xe (46.3 - 7.0 = 39.3), Hg (20.5 - 6.0 = 14.5), Pt (25.6 - 8.1 = 17.5). Xe is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the smallest difference between overall Rmerge and highest resolution shell Rmerge?",
+    "answer": "Hg derivative",
+    "evidence_hint": "Table 1: Hg (20.5 - 6.0 = 14.5), which is the smallest difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the largest difference between overall Average I/σ(I) and highest resolution shell Average I/σ(I)?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Native (28.6 - 2.5 = 26.1), Xe (33.5 - 2.2 = 31.3), Hg (17.5 - 3.8 = 13.7), Pt (12.7 - 1.5 = 11.2). Xe is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the smallest difference between overall Average I/σ(I) and highest resolution shell Average I/σ(I)?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt (12.7 - 1.5 = 11.2), which is the smallest difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the largest difference between overall redundancy and highest resolution shell redundancy?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Native (3.0 - 1.4 = 1.6), Xe (9.2 - 3.5 = 5.7), Hg (3.4 - 2.1 = 1.3), Pt (2.1 - 1.9 = 0.2). Xe is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset has the smallest difference between overall redundancy and highest resolution shell redundancy?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt (2.1 - 1.9 = 0.2), which is the smallest difference."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 1, which derivative was collected to the highest resolution?",
+    "answer": "Xe derivative",
+    "evidence_hint": "Table 1: Xe derivative goes to 2.0 Å, which is higher resolution (lower number) than Hg (2.8 Å) and Pt (3.1 Å)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 1, which derivative was collected to the lowest resolution?",
+    "answer": "Pt derivative",
+    "evidence_hint": "Table 1: Pt derivative goes to 3.1 Å, which is lower resolution (higher number) than Xe (2.0 Å) and Hg (2.8 Å)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Rfree and Rcryst values for the refined model?",
+    "answer": "46.59%",
+    "evidence_hint": "Table 1: 26.28 + 20.31 = 46.59."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the bond lengths rmsd and bond angles rmsd?",
+    "answer": "1.71",
+    "evidence_hint": "Table 1: 0.019 + 1.691 = 1.71."
+  },
+  {
+    "level": "L3",
+    "question": "Are the DNA bend angles for HPV 16 and HPV 6 DBDs within the margin of error of each other?",
+    "answer": "Yes, they overlap at 29-30°.",
+    "evidence_hint": "First column text: HPV 16 is 30(±1)° (range 29-31°), HPV 6 is 27(±3)° (range 24-30°). They overlap."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum possible DNA bend angle for HPV 16 DBD based on the given margin of error?",
+    "answer": "31°",
+    "evidence_hint": "First column text: 30(±1)° means 30 + 1 = 31."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum possible DNA bend angle for HPV 6 DBD based on the given margin of error?",
+    "answer": "24°",
+    "evidence_hint": "First column text: 27(±3)° means 27 - 3 = 24."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum possible DNA bend angle in crystals of HPV 18 and BPV1 E2?",
+    "answer": "51°",
+    "evidence_hint": "First column text: 'DNA bend angle of 43–51°'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum possible DNA bend angle in crystals of HPV 18 and BPV1 E2?",
+    "answer": "43°",
+    "evidence_hint": "First column text: 'DNA bend angle of 43–51°'."
+  },
+  {
+    "level": "L3",
+    "question": "How many different spacer sequences were tested in the series of E2 binding sites?",
+    "answer": "Three",
+    "evidence_hint": "Second column text lists: 'AATT, ACGT, or CCGG'."
+  },
+  {
+    "level": "L3",
+    "question": "How many E2 binding sites are present within the HPV 16 LCR according to the text?",
+    "answer": "Four",
+    "evidence_hint": "Second column text: 'An alignment of the four E2 binding sites present within the HPV 16 LCR'."
+  }
+]

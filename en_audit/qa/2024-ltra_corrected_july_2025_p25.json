@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "2024 Long-Term Reliability Assessment",
+    "evidence_hint": "Found in the footer of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is this document?",
+    "answer": "25",
+    "evidence_hint": "Found at the bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the section title at the top of the page?",
+    "answer": "Resource Mix Changes",
+    "evidence_hint": "Found at the top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the existing offshore wind nameplate capacity in NPCC-New England?",
+    "answer": "A single 29 MW plant.",
+    "evidence_hint": "Found in the first paragraph under the main heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the existing offshore wind nameplate capacity in PJM?",
+    "answer": "A 12 MW plant.",
+    "evidence_hint": "Found in the first paragraph under the main heading."
+  },
+  {
+    "level": "L1",
+    "question": "What figure shows Offshore Wind Capacity Planned through 2034?",
+    "answer": "Figure 11",
+    "evidence_hint": "Found in the title of the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the currently installed capacity of BESS mentioned in the text?",
+    "answer": "Just over 17 GW.",
+    "evidence_hint": "Found in the paragraph under 'Battery Resources'."
+  },
+  {
+    "level": "L1",
+    "question": "How much additional BESS capacity is in planning?",
+    "answer": "306.5 GW",
+    "evidence_hint": "Found in the paragraph under 'Battery Resources'."
+  },
+  {
+    "level": "L1",
+    "question": "What figure shows Battery Resource Capacity Existing and Planned through 2034?",
+    "answer": "Figure 12",
+    "evidence_hint": "Found in the title of the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the joint report mentioned in footnote 18?",
+    "answer": "NERC–WECC 2022 California Battery Energy Storage System Disturbances",
+    "evidence_hint": "Found in footnote 18 at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What does the acronym IBR stand for?",
+    "answer": "Inverter-based resources.",
+    "evidence_hint": "Found in the first paragraph next to Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What does the acronym VERs stand for?",
+    "answer": "Variable energy resources.",
+    "evidence_hint": "Found in the paragraph under 'Battery Resources'."
+  },
+  {
+    "level": "L1",
+    "question": "What table is mentioned as showing the nameplate value and capacity contribution?",
+    "answer": "Table 14",
+    "evidence_hint": "Found in the last paragraph of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the existing battery resource capacity for ERCOT shown in the inset box?",
+    "answer": "7,335 MW",
+    "evidence_hint": "Found in the inset box within Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Tier 1 battery resource capacity for ERCOT?",
+    "answer": "19,923 MW",
+    "evidence_hint": "Found in the inset box within Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Tier 2 battery resource capacity for ERCOT?",
+    "answer": "97,960 MW",
+    "evidence_hint": "Found in the inset box within Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Tier 3 battery resource capacity for ERCOT?",
+    "answer": "47,404 MW",
+    "evidence_hint": "Found in the inset box within Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units for the y-axis in Figure 11?",
+    "answer": "MW",
+    "evidence_hint": "Found on the y-axis label of Figure 11."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units for the y-axis in Figure 12?",
+    "answer": "MW",
+    "evidence_hint": "Found on the y-axis label of Figure 12."
+  },
+  {
+    "level": "L1",
+    "question": "What type of resources have diminished output during evening periods?",
+    "answer": "Solar PV resources.",
+    "evidence_hint": "Found in the last sentence of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment areas are listed on the x-axis of Figure 11?",
+    "answer": "NPCC-New England, NPCC-New York, and PJM.",
+    "evidence_hint": "Found by reading the x-axis labels of Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment areas are listed on the x-axis of Figure 12?",
+    "answer": "MRO-SPP, NPCC-New England, NPCC-New York, NPCC-Ontario, PJM, SERC-FP, WECC-CAMX, WECC-NW, and WECC-SW.",
+    "evidence_hint": "Found by reading the x-axis labels of Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three tiers shown in the legend of Figure 11?",
+    "answer": "Tier 1, Tier 2, and Tier 3.",
+    "evidence_hint": "Found in the legend below Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What are the four categories shown in the legend of Figure 12?",
+    "answer": "Existing, Tier 1, Tier 2, and Tier 3.",
+    "evidence_hint": "Found in the legend below Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 11, which assessment area has the highest total planned offshore wind capacity?",
+    "answer": "PJM",
+    "evidence_hint": "Found by visually comparing the total height of the bars in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 11, which assessment area has the lowest total planned offshore wind capacity?",
+    "answer": "NPCC-New York",
+    "evidence_hint": "Found by visually comparing the total height of the bars in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 12, which assessment area shown on the bar chart has the highest total battery resource capacity?",
+    "answer": "PJM",
+    "evidence_hint": "Found by visually comparing the total height of the bars in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 12, which assessment area shown on the bar chart has the lowest total battery resource capacity?",
+    "answer": "NPCC-Ontario",
+    "evidence_hint": "Found by visually comparing the total height of the bars in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Tier 1 in Figure 11?",
+    "answer": "Dark blue.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Tier 2 in Figure 11?",
+    "answer": "Light blue.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Tier 3 in Figure 11?",
+    "answer": "Gray.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Existing capacity in Figure 12?",
+    "answer": "Blue.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Tier 1 capacity in Figure 12?",
+    "answer": "Orange.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Tier 2 capacity in Figure 12?",
+    "answer": "Gray.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What color represents Tier 3 capacity in Figure 12?",
+    "answer": "Yellow.",
+    "evidence_hint": "Found by matching the legend to the bar colors in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment area in Figure 11 has no visible Tier 3 offshore wind capacity?",
+    "answer": "PJM",
+    "evidence_hint": "Found by observing the absence of the gray segment in the PJM bar in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment area in Figure 12 has the largest visible 'Existing' battery capacity segment?",
+    "answer": "WECC-CAMX",
+    "evidence_hint": "Found by visually comparing the blue segments across all bars in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment areas in Figure 12 have no visible 'Tier 3' battery capacity?",
+    "answer": "NPCC-Ontario, PJM, SERC-FP, and WECC-CAMX.",
+    "evidence_hint": "Found by observing the absence of the yellow segment in these bars in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment area in Figure 12 has the largest visible 'Tier 3' battery capacity segment?",
+    "answer": "WECC-NW",
+    "evidence_hint": "Found by visually comparing the yellow segments across all bars in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment area in Figure 12 has the largest visible 'Tier 2' battery capacity segment?",
+    "answer": "PJM",
+    "evidence_hint": "Found by visually comparing the gray segments across all bars in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why are on-peak capacity contributions less than nameplate capacity for variable energy resources?",
+    "answer": "Because their electrical output depends on weather conditions.",
+    "evidence_hint": "Found in the final paragraph explaining variable energy resources."
+  },
+  {
+    "level": "L2",
+    "question": "What specific event is highlighted by the joint NERC-WECC Staff Report?",
+    "answer": "An event when a BESS failed to properly ride through a normal system fault.",
+    "evidence_hint": "Found in the paragraph discussing BESS reliability and the 2022 California report."
+  },
+  {
+    "level": "L2",
+    "question": "What two types of hybrid plants are mentioned alongside BESS as increasingly important?",
+    "answer": "Hybrid-solar PV and wind plants.",
+    "evidence_hint": "Found in the first sentence under the 'Battery Resources' heading."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total planned offshore wind capacity for PJM in Figure 11 approximately?",
+    "answer": "Slightly over 30,000 MW.",
+    "evidence_hint": "Found by reading the top of the PJM bar against the y-axis in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total planned offshore wind capacity for NPCC-New England in Figure 11 approximately?",
+    "answer": "15,000 MW.",
+    "evidence_hint": "Found by reading the top of the NPCC-New England bar against the y-axis in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total planned offshore wind capacity for NPCC-New York in Figure 11 approximately?",
+    "answer": "Slightly over 5,000 MW.",
+    "evidence_hint": "Found by reading the top of the NPCC-New York bar against the y-axis in Figure 11."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total battery resource capacity for WECC-CAMX in Figure 12 approximately?",
+    "answer": "Around 24,000 MW.",
+    "evidence_hint": "Found by reading the top of the WECC-CAMX bar against the y-axis in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total battery resource capacity for WECC-NW in Figure 12 approximately?",
+    "answer": "Around 19,500 MW.",
+    "evidence_hint": "Found by reading the top of the WECC-NW bar against the y-axis in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total battery resource capacity for WECC-SW in Figure 12 approximately?",
+    "answer": "Around 11,000 MW.",
+    "evidence_hint": "Found by reading the top of the WECC-SW bar against the y-axis in Figure 12."
+  },
+  {
+    "level": "L2",
+    "question": "Which assessment area is explicitly mentioned as 'Not shown' in the main bar chart of Figure 12 but has its data listed in a box?",
+    "answer": "ERCOT",
+    "evidence_hint": "Found in the inset box within Figure 12."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the existing offshore wind plant in NPCC-New England compared to the one in PJM?",
+    "answer": "17 MW larger.",
+    "evidence_hint": "Calculated by subtracting PJM's 12 MW from NPCC-New England's 29 MW."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total existing offshore wind nameplate capacity mentioned in the text?",
+    "answer": "41 MW.",
+    "evidence_hint": "Calculated by adding the 29 MW plant and the 12 MW plant."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total planned BESS capacity in ERCOT across all three tiers?",
+    "answer": "165,287 MW.",
+    "evidence_hint": "Calculated by adding Tier 1 (19,923), Tier 2 (97,960), and Tier 3 (47,404) from the ERCOT inset box."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total BESS capacity (existing + planned) in ERCOT?",
+    "answer": "172,622 MW.",
+    "evidence_hint": "Calculated by adding Existing (7,335) to the total planned tiers (165,287) from the ERCOT inset box."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, does NPCC-New England or NPCC-New York have a higher Tier 2 offshore wind capacity?",
+    "answer": "NPCC-New England.",
+    "evidence_hint": "Determined by visually comparing the light blue segments of the two bars in Figure 11."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, rank the three assessment areas from highest to lowest total planned offshore wind capacity.",
+    "answer": "PJM, NPCC-New England, NPCC-New York.",
+    "evidence_hint": "Determined by comparing the total heights of the three bars in Figure 11."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, which tier makes up the vast majority of PJM's planned offshore wind capacity?",
+    "answer": "Tier 2.",
+    "evidence_hint": "Determined by observing that the light blue segment dominates the PJM bar in Figure 11."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, compare the Tier 2 battery capacity of PJM and WECC-CAMX. Which is larger?",
+    "answer": "PJM's Tier 2 capacity is significantly larger.",
+    "evidence_hint": "Determined by visually comparing the gray segments of the PJM and WECC-CAMX bars in Figure 12."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area has a higher total battery capacity: NPCC-New England or NPCC-New York?",
+    "answer": "NPCC-New England.",
+    "evidence_hint": "Determined by comparing the total heights of their respective bars in Figure 12."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, rank the three WECC assessment areas (CAMX, NW, SW) by total battery capacity from highest to lowest.",
+    "answer": "WECC-CAMX, WECC-NW, WECC-SW.",
+    "evidence_hint": "Determined by comparing the total heights of the three WECC bars in Figure 12."
+  },
+  {
+    "level": "L3",
+    "question": "Which assessment area has the highest Tier 3 battery capacity in the bar chart of Figure 12?",
+    "answer": "WECC-NW.",
+    "evidence_hint": "Determined by finding the largest yellow segment among all bars in Figure 12."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the ERCOT inset box, which tier has the highest planned battery capacity?",
+    "answer": "Tier 2, with 97,960 MW.",
+    "evidence_hint": "Determined by comparing the numerical values for the three tiers in the inset box."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the ERCOT inset box, which tier has the lowest planned battery capacity?",
+    "answer": "Tier 1, with 19,923 MW.",
+    "evidence_hint": "Determined by comparing the numerical values for the three tiers in the inset box."
+  },
+  {
+    "level": "L3",
+    "question": "How does ERCOT's existing battery capacity compare to its Tier 1 planned capacity?",
+    "answer": "Existing capacity (7,335 MW) is less than half of the Tier 1 capacity (19,923 MW).",
+    "evidence_hint": "Calculated by comparing the Existing and Tier 1 values in the ERCOT inset box."
+  },
+  {
+    "level": "L3",
+    "question": "If the total currently installed BESS capacity is just over 17 GW, roughly what percentage of this is in ERCOT?",
+    "answer": "Roughly 43%.",
+    "evidence_hint": "Calculated by dividing ERCOT's existing 7,335 MW (approx 7.3 GW) by the total 17 GW."
+  },
+  {
+    "level": "L3",
+    "question": "The text states an additional 306.5 GW of BESS are in planning. Approximately how much of this is accounted for by ERCOT's planned tiers?",
+    "answer": "More than half, approximately 54%.",
+    "evidence_hint": "Calculated by dividing ERCOT's total planned 165,287 MW (approx 165.3 GW) by 306.5 GW."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, approximately what proportion of NPCC-New York's total planned offshore wind capacity is Tier 1?",
+    "answer": "Roughly 40-50%.",
+    "evidence_hint": "Estimated visually; the dark blue bar is about 2,500 MW out of a total of ~6,000 MW."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area's total battery capacity is closest to 10,000 MW?",
+    "answer": "NPCC-New England.",
+    "evidence_hint": "Determined by finding the bar whose top aligns closest to the 10,000 MW line on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area's total battery capacity is closest to 5,000 MW?",
+    "answer": "NPCC-New York.",
+    "evidence_hint": "Determined by finding the bar whose top aligns closest to the 5,000 MW line on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area's total battery capacity is closest to 45,000 MW?",
+    "answer": "PJM.",
+    "evidence_hint": "Determined by finding the bar whose top aligns closest to the 45,000 MW line on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area has the smallest total battery capacity?",
+    "answer": "NPCC-Ontario.",
+    "evidence_hint": "Determined by finding the shortest bar in Figure 12, which is at roughly 3,000 MW."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, compare the Existing battery capacity of WECC-CAMX to all other assessment areas shown in the bar chart.",
+    "answer": "WECC-CAMX has the largest Existing capacity by a significant margin.",
+    "evidence_hint": "Determined by visually comparing the blue segment of WECC-CAMX to the blue segments of all other bars."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, what is the approximate difference in total planned offshore wind capacity between PJM and NPCC-New England?",
+    "answer": "Approximately 15,000 MW.",
+    "evidence_hint": "Calculated by subtracting NPCC-New England's ~15,000 MW from PJM's ~30,000 MW."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, what is the approximate difference in total battery capacity between PJM and WECC-CAMX?",
+    "answer": "Approximately 21,000 MW.",
+    "evidence_hint": "Calculated by subtracting WECC-CAMX's ~24,000 MW from PJM's ~45,000 MW."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between weather conditions and the capacity contributions of variable energy resources?",
+    "answer": "Because electrical output depends on weather, on-peak capacity contributions are less than nameplate capacity.",
+    "evidence_hint": "Synthesized from the explanation in the final paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Why are additional resources needed during evening periods in U.S. assessment areas in WECC?",
+    "answer": "Because solar PV resource output is diminished during evening periods after peak demand.",
+    "evidence_hint": "Synthesized from the final sentence of the page."
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary reason given for why BESS are improving reliability?",
+    "answer": "They help offset the variability and uncertainty of inverter-based resources.",
+    "evidence_hint": "Synthesized from the first sentence of the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Despite improving reliability, what negative characteristic of BESS is highlighted by the 2022 California event?",
+    "answer": "A BESS failed to properly ride through a normal system fault.",
+    "evidence_hint": "Synthesized from the discussion of the joint NERC-WECC Staff Report."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, which assessment area has the most balanced distribution across all three tiers of planned offshore wind capacity?",
+    "answer": "NPCC-New York.",
+    "evidence_hint": "Determined by observing that NPCC-New York has roughly equal parts Tier 1 and Tier 3, and a visible Tier 2, unlike PJM which lacks Tier 3."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area is composed almost entirely of Tier 2 battery capacity?",
+    "answer": "PJM.",
+    "evidence_hint": "Determined by observing that the gray segment makes up nearly the entire PJM bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area is composed almost entirely of Tier 1 battery capacity?",
+    "answer": "SERC-FP.",
+    "evidence_hint": "Determined by observing that the orange segment makes up nearly the entire SERC-FP bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, which assessment area has the largest proportion of Tier 3 battery capacity relative to its total?",
+    "answer": "WECC-NW.",
+    "evidence_hint": "Determined by observing that the yellow segment dominates the WECC-NW bar compared to others."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between ERCOT's Tier 2 and Tier 3 planned battery capacity.",
+    "answer": "50,556 MW.",
+    "evidence_hint": "Calculated by subtracting 47,404 from 97,960 using the ERCOT inset box."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between ERCOT's Tier 3 and Tier 1 planned battery capacity.",
+    "answer": "27,481 MW.",
+    "evidence_hint": "Calculated by subtracting 19,923 from 47,404 using the ERCOT inset box."
+  },
+  {
+    "level": "L3",
+    "question": "Is ERCOT's Tier 2 battery capacity greater than the combined Tier 1 and Tier 3 capacities?",
+    "answer": "Yes, 97,960 MW is greater than the combined 67,327 MW.",
+    "evidence_hint": "Calculated by adding 19,923 and 47,404, then comparing to 97,960."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, is the combined total planned offshore wind capacity of NPCC-New England and NPCC-New York greater than PJM's total?",
+    "answer": "No, their combined total is roughly 21,000 MW, which is less than PJM's ~30,000 MW.",
+    "evidence_hint": "Calculated by visually adding the heights of the two NPCC bars and comparing to the PJM bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, is the combined total battery capacity of the three NPCC areas (New England, New York, Ontario) greater than WECC-CAMX's total?",
+    "answer": "No, their combined total is roughly 18,000 MW, which is less than WECC-CAMX's ~24,000 MW.",
+    "evidence_hint": "Calculated by visually adding the heights of the three NPCC bars and comparing to the WECC-CAMX bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, is the combined total battery capacity of the three WECC areas (CAMX, NW, SW) greater than PJM's total?",
+    "answer": "Yes, their combined total is roughly 54,500 MW, which is greater than PJM's ~45,000 MW.",
+    "evidence_hint": "Calculated by visually adding the heights of the three WECC bars and comparing to the PJM bar."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what strategy is currently underway regarding BESS?",
+    "answer": "Strategies to address IBR performance issues must include BESS.",
+    "evidence_hint": "Synthesized from the conclusion of the paragraph discussing the 2022 California event."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in MW between the highest y-axis value in Figure 12 and the highest y-axis value in Figure 11?",
+    "answer": "15,000 MW.",
+    "evidence_hint": "Calculated by subtracting 35,000 (Figure 11 max) from 50,000 (Figure 12 max)."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, what is the approximate Tier 1 capacity for NPCC-New England?",
+    "answer": "Approximately 3,500 MW.",
+    "evidence_hint": "Estimated by reading the height of the dark blue segment in the NPCC-New England bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, what is the approximate Tier 2 capacity for PJM?",
+    "answer": "Approximately 28,000 MW.",
+    "evidence_hint": "Estimated by reading the height of the light blue segment in the PJM bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, what is the approximate Tier 1 capacity for WECC-CAMX?",
+    "answer": "Approximately 7,500 MW.",
+    "evidence_hint": "Estimated by reading the height of the orange segment in the WECC-CAMX bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, what is the approximate Tier 2 capacity for WECC-CAMX?",
+    "answer": "Approximately 10,000 MW.",
+    "evidence_hint": "Estimated by reading the height of the gray segment in the WECC-CAMX bar."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 12, what is the approximate Existing capacity for WECC-CAMX?",
+    "answer": "Approximately 6,500 MW.",
+    "evidence_hint": "Estimated by reading the height of the blue segment in the WECC-CAMX bar."
+  },
+  {
+    "level": "L3",
+    "question": "If the total planned BESS capacity is 306.5 GW, how many MW is this?",
+    "answer": "306,500 MW.",
+    "evidence_hint": "Calculated by multiplying 306.5 by 1,000."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the total planned BESS capacity in MW (306,500 MW) to ERCOT's total planned BESS capacity (165,287 MW). What does this indicate?",
+    "answer": "ERCOT accounts for more than half of all planned BESS capacity.",
+    "evidence_hint": "Calculated by comparing 165,287 MW to 306,500 MW."
+  },
+  {
+    "level": "L3",
+    "question": "Which assessment area in Figure 12 has approximately equal Tier 2 and Tier 3 capacities?",
+    "answer": "NPCC-New England.",
+    "evidence_hint": "Determined by visually comparing the gray and yellow segments in the NPCC-New England bar, both of which are roughly 4,000 MW."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 11, which assessment area has approximately equal Tier 1 and Tier 3 capacities?",
+    "answer": "NPCC-New York.",
+    "evidence_hint": "Determined by visually comparing the dark blue and gray segments in the NPCC-New York bar, both of which are roughly 2,500 MW."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what four types of resources are included in Table 14?",
+    "answer": "Wind, solar PV, hydro, and energy storage systems resources.",
+    "evidence_hint": "Synthesized from the sentence describing the contents of Table 14."
+  }
+]

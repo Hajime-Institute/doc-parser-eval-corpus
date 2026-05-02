@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the journal printed at the top of the page?",
+    "answer": "Sensors and Actuators B",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the volume and year of the journal publication?",
+    "answer": "104 (2005)",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page range of the article shown in the header?",
+    "answer": "282-288",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the first author listed in the header?",
+    "answer": "M. Yoshikawa",
+    "evidence_hint": "Header text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the KS,app value given in the caption of Fig. 5?",
+    "answer": "5.5 x 10^3 mol^-1 dm^3",
+    "evidence_hint": "Caption of Fig. 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the KS,app value given in the caption of Fig. 6?",
+    "answer": "5.5 x 10^3 mol^-1 dm^3",
+    "evidence_hint": "Caption of Fig. 6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the KS,app value given in the caption of Fig. 7?",
+    "answer": "1.20 x 10^4 mol^-1 dm^3",
+    "evidence_hint": "Caption of Fig. 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the KS,app value given in the caption of Fig. 8?",
+    "answer": "1.16 x 10^4 mol^-1 dm^3",
+    "evidence_hint": "Caption of Fig. 8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the [(Ac-D-Trp)/(ODMA)] ratio given in the caption of Fig. 5?",
+    "answer": "0.17",
+    "evidence_hint": "Caption of Fig. 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the [(Ac-D-Trp)/(ODMA)] ratio given in the caption of Fig. 7?",
+    "answer": "0.21",
+    "evidence_hint": "Caption of Fig. 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis label for all subplots across the figures?",
+    "answer": "10^3[Ac-Trp]/mol dm^-3",
+    "evidence_hint": "x-axis labels in all figures."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for subplot (a) in all figures?",
+    "answer": "10^3\\Delta\\theta / degree",
+    "evidence_hint": "y-axis label of subplot (a) in all figures."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for subplot (b) in all figures?",
+    "answer": "(\\Delta\\theta)_S / (\\Delta\\theta)_{S,\\infty}",
+    "evidence_hint": "y-axis label of subplot (b) in all figures."
+  },
+  {
+    "level": "L1",
+    "question": "In subplot (a) of the figures, what does the solid circle in the legend represent?",
+    "answer": "Ac-D-Trp",
+    "evidence_hint": "Legend in subplot (a) of the figures."
+  },
+  {
+    "level": "L1",
+    "question": "In subplot (a) of the figures, what does the open circle in the legend represent?",
+    "answer": "Ac-L-Trp",
+    "evidence_hint": "Legend in subplot (a) of the figures."
+  },
+  {
+    "level": "L1",
+    "question": "In subplot (c) of the figures, what does the solid circle in the legend represent?",
+    "answer": "obsd.",
+    "evidence_hint": "Legend in subplot (c) of the figures."
+  },
+  {
+    "level": "L1",
+    "question": "In subplot (c) of the figures, what does the open circle in the legend represent?",
+    "answer": "calcd.",
+    "evidence_hint": "Legend in subplot (c) of the figures."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation provided for \\Delta\\theta of Ac-D-Trp?",
+    "answer": "\\Delta\\theta = f[Ac-D-Trp]_m = fK_{A,app}[Ac-D-Trp]",
+    "evidence_hint": "First equation in the text at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what was the chiral recognition site constructed by?",
+    "answer": "The presence of i-isomer during the molecular imprinting process.",
+    "evidence_hint": "Text block at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the variable used in the text to denote the difference in the shift?",
+    "answer": "(\\Delta\\theta)_S",
+    "evidence_hint": "Text block at the bottom right."
+  },
+  {
+    "level": "L2",
+    "question": "In the figure with KS,app = 1.20 x 10^4 mol^-1 dm^3, what is the maximum value on the y-axis of subplot (a)?",
+    "answer": "30",
+    "evidence_hint": "Match KS,app to Fig 7, then read max y-axis of Fig 7(a)."
+  },
+  {
+    "level": "L2",
+    "question": "In the figure with KS,app = 1.16 x 10^4 mol^-1 dm^3, what is the maximum value on the y-axis of subplot (a)?",
+    "answer": "25",
+    "evidence_hint": "Match KS,app to Fig 8, then read max y-axis of Fig 8(a)."
+  },
+  {
+    "level": "L2",
+    "question": "In the Ac-L-Trp imprinted figure with a ratio of 0.17, what is the maximum value on the y-axis of subplot (a)?",
+    "answer": "20",
+    "evidence_hint": "Match description to Fig 6, then read max y-axis of Fig 6(a)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis label for subplot (c) in the Ac-D-Trp imprinted figure with a ratio of 0.17?",
+    "answer": "SA(D/L)",
+    "evidence_hint": "Match description to Fig 5, then read y-axis label of Fig 5(c)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis label for subplot (c) in the Ac-L-Trp imprinted figure with a ratio of 0.17?",
+    "answer": "SA(L/D)",
+    "evidence_hint": "Match description to Fig 6, then read y-axis label of Fig 6(c)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis label for subplot (c) in the Ac-D-Trp imprinted figure with a ratio of 0.21?",
+    "answer": "SA(D/L)",
+    "evidence_hint": "Match description to Fig 7, then read y-axis label of Fig 7(c)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis label for subplot (c) in the Ac-L-Trp imprinted figure with a ratio of 0.21?",
+    "answer": "SA(L/D)",
+    "evidence_hint": "Match description to Fig 8, then read y-axis label of Fig 8(c)."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows the adsorption selectivity of Ac-L-Trp imprinted ODMAAN-533 with a ratio of 0.17?",
+    "answer": "Fig. 6",
+    "evidence_hint": "Read captions to match the specific parameters."
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows the adsorption selectivity of Ac-D-Trp imprinted ODMAAN-533 with a ratio of 0.21?",
+    "answer": "Fig. 7",
+    "evidence_hint": "Read captions to match the specific parameters."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 5(a), which molecule (solid or open circle) shows higher adsorption at x=2.0?",
+    "answer": "The solid circle (Ac-D-Trp) shows higher adsorption.",
+    "evidence_hint": "Locate x=2.0 in Fig 5(a) and compare the y-values of the two curves."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 6(a), which molecule shows higher adsorption at x=2.0?",
+    "answer": "The open circle (Ac-L-Trp) shows higher adsorption.",
+    "evidence_hint": "Locate x=2.0 in Fig 6(a) and compare the y-values of the two curves."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 7(a), which molecule shows higher adsorption at x=2.0?",
+    "answer": "The solid circle (Ac-D-Trp) shows higher adsorption.",
+    "evidence_hint": "Locate x=2.0 in Fig 7(a) and compare the y-values of the two curves."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 8(a), which molecule shows higher adsorption at x=2.0?",
+    "answer": "The open circle (Ac-L-Trp) shows higher adsorption.",
+    "evidence_hint": "Locate x=2.0 in Fig 8(a) and compare the y-values of the two curves."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum value on the y-axis of subplot (c) in the figure where KS,app = 5.5 x 10^3 mol^-1 dm^3 and Ac-D-Trp is imprinted?",
+    "answer": "2.5",
+    "evidence_hint": "Match parameters to Fig 5, then read max y-axis of Fig 5(c)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum value on the y-axis of subplot (c) in the figure where KS,app = 1.20 x 10^4 mol^-1 dm^3?",
+    "answer": "3.0",
+    "evidence_hint": "Match parameter to Fig 7, then read max y-axis of Fig 7(c)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum value on the y-axis of subplot (c) in the figure where KS,app = 1.16 x 10^4 mol^-1 dm^3?",
+    "answer": "3.0",
+    "evidence_hint": "Match parameter to Fig 8, then read max y-axis of Fig 8(c)."
+  },
+  {
+    "level": "L2",
+    "question": "In the equation for the L-isomer, what term is added to PeA,app[Ac-L-Trp] inside the brackets?",
+    "answer": "KS,app[Site]0[Ac-L-Trp] / (1 + KS,app[Ac-L-Trp])",
+    "evidence_hint": "Locate the second equation in the text and identify the second term in the sum."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what type of adsorption does Ac-j-Trp undergo?",
+    "answer": "It is non-specifically adsorbed.",
+    "evidence_hint": "Locate Ac-j-Trp in the bottom right text block and read its description."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what two regions is Ac-i-Trp adsorbed on?",
+    "answer": "The chiral recognition site toward i-isomer and the non-specific region.",
+    "evidence_hint": "Locate Ac-i-Trp in the bottom right text block and read its description."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio [(Ac-L-Trp)/(ODMA)] in Fig. 8?",
+    "answer": "0.21",
+    "evidence_hint": "Read the caption of Fig. 8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio [(Ac-D-Trp)/(ODMA)] in Fig. 5?",
+    "answer": "0.17",
+    "evidence_hint": "Read the caption of Fig. 5."
+  },
+  {
+    "level": "L2",
+    "question": "In subplot (b) of the Ac-D-Trp imprinted figure with a ratio of 0.17, what is the approximate y-value when x is 1.0?",
+    "answer": "Approximately 0.8.",
+    "evidence_hint": "Match to Fig 5, locate x=1.0 in subplot (b), and read the corresponding y-value."
+  },
+  {
+    "level": "L2",
+    "question": "In subplot (c) of the Ac-D-Trp imprinted figure with a ratio of 0.21, what is the approximate y-value for the highest data point?",
+    "answer": "Approximately 2.5.",
+    "evidence_hint": "Match to Fig 7, locate the highest point in subplot (c), and read its y-value."
+  },
+  {
+    "level": "L2",
+    "question": "In subplot (c) of the Ac-L-Trp imprinted figure with a ratio of 0.21, what is the approximate y-value for the highest data point?",
+    "answer": "Approximately 2.5.",
+    "evidence_hint": "Match to Fig 8, locate the highest point in subplot (c), and read its y-value."
+  },
+  {
+    "level": "L2",
+    "question": "In subplot (c) across all figures, do the open circles represent observed or calculated data?",
+    "answer": "Calculated data (calcd.).",
+    "evidence_hint": "Read the legend in subplot (c) of any figure."
+  },
+  {
+    "level": "L2",
+    "question": "In subplot (a) across all figures, do the solid circles represent Ac-D-Trp or Ac-L-Trp?",
+    "answer": "Ac-D-Trp.",
+    "evidence_hint": "Read the legend in subplot (a) of any figure."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis range for subplot (b) in all four figures?",
+    "answer": "0 to 1.2",
+    "evidence_hint": "Observe the y-axis scale in subplot (b) of Figs 5, 6, 7, and 8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the x-axis range for all subplots in all four figures?",
+    "answer": "0 to 2.5",
+    "evidence_hint": "Observe the x-axis scale in all subplots."
+  },
+  {
+    "level": "L2",
+    "question": "Which two figures share the exact same KS,app value of 5.5 x 10^3 mol^-1 dm^3?",
+    "answer": "Fig. 5 and Fig. 6.",
+    "evidence_hint": "Compare the KS,app values in the captions of all figures."
+  },
+  {
+    "level": "L2",
+    "question": "Which two figures share the exact same [(Ac-Trp)/(ODMA)] ratio of 0.21?",
+    "answer": "Fig. 7 and Fig. 8.",
+    "evidence_hint": "Compare the ratio values in the captions of all figures."
+  },
+  {
+    "level": "L3",
+    "question": "How does the y-axis label of subplot (c) change depending on whether the imprinted molecule is Ac-D-Trp or Ac-L-Trp?",
+    "answer": "For Ac-D-Trp imprinted figures it is SA(D/L), and for Ac-L-Trp imprinted figures it is SA(L/D).",
+    "evidence_hint": "Compare the y-axis labels of subplot (c) between Fig 5/7 and Fig 6/8."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in KS,app between Fig. 7 and Fig. 5.",
+    "answer": "6.5 x 10^3 mol^-1 dm^3 (1.20 x 10^4 - 5.5 x 10^3).",
+    "evidence_hint": "Extract KS,app from Fig 7 and Fig 5 captions and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in KS,app between Fig. 8 and Fig. 6.",
+    "answer": "6.1 x 10^3 mol^-1 dm^3 (1.16 x 10^4 - 5.5 x 10^3).",
+    "evidence_hint": "Extract KS,app from Fig 8 and Fig 6 captions and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the four figures has the highest KS,app value?",
+    "answer": "Fig. 7 (1.20 x 10^4 mol^-1 dm^3).",
+    "evidence_hint": "Compare the KS,app values across all four captions."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the four figures have the lowest KS,app value?",
+    "answer": "Fig. 5 and Fig. 6 (both are 5.5 x 10^3 mol^-1 dm^3).",
+    "evidence_hint": "Compare the KS,app values across all four captions."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the figures by their KS,app values from highest to lowest.",
+    "answer": "Fig. 7, then Fig. 8, then Fig. 5 and Fig. 6 (tied).",
+    "evidence_hint": "Extract and sort the KS,app values from all captions."
+  },
+  {
+    "level": "L3",
+    "question": "In the figures where Ac-D-Trp is imprinted, which molecule consistently shows higher adsorption in subplot (a)?",
+    "answer": "Ac-D-Trp (the solid circles).",
+    "evidence_hint": "Look at Fig 5(a) and Fig 7(a) and compare the curves."
+  },
+  {
+    "level": "L3",
+    "question": "In the figures where Ac-L-Trp is imprinted, which molecule consistently shows higher adsorption in subplot (a)?",
+    "answer": "Ac-L-Trp (the open circles).",
+    "evidence_hint": "Look at Fig 6(a) and Fig 8(a) and compare the curves."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the imprinted molecule and the molecule with higher adsorption in subplot (a)?",
+    "answer": "The molecule that is imprinted always shows higher adsorption than the other isomer.",
+    "evidence_hint": "Synthesize the findings from comparing the imprinted molecule in the caption to the higher curve in subplot (a) across all figures."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the maximum y-axis value of subplot (a) between Fig. 5 and Fig. 7.",
+    "answer": "Fig. 7 has a higher maximum value (30) compared to Fig. 5 (20).",
+    "evidence_hint": "Read and compare the y-axis scales of Fig 5(a) and Fig 7(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the maximum y-axis value of subplot (a) between Fig. 6 and Fig. 8.",
+    "answer": "Fig. 8 has a higher maximum value (25) compared to Fig. 6 (20).",
+    "evidence_hint": "Read and compare the y-axis scales of Fig 6(a) and Fig 8(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Does increasing the [(Ac-Trp)/(ODMA)] ratio from 0.17 to 0.21 increase or decrease the maximum y-axis scale in subplot (a)?",
+    "answer": "It increases the maximum y-axis scale (from 20 to 25 or 30).",
+    "evidence_hint": "Compare the y-axis scales of subplot (a) between the 0.17 ratio figures (5, 6) and the 0.21 ratio figures (7, 8)."
+  },
+  {
+    "level": "L3",
+    "question": "Does increasing the [(Ac-Trp)/(ODMA)] ratio from 0.17 to 0.21 increase or decrease the maximum y-axis scale in subplot (c)?",
+    "answer": "It increases the maximum y-axis scale from 2.5 to 3.0.",
+    "evidence_hint": "Compare the y-axis scales of subplot (c) between the 0.17 ratio figures (5, 6) and the 0.21 ratio figures (7, 8)."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (c) of all figures, does the SA value generally increase or decrease as the concentration of Ac-Trp increases?",
+    "answer": "It generally decreases.",
+    "evidence_hint": "Observe the downward trend of the curves in subplot (c) across all figures."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (b) of all figures, does the value generally increase or decrease as the concentration of Ac-Trp increases?",
+    "answer": "It generally increases and then plateaus.",
+    "evidence_hint": "Observe the asymptotic growth trend of the curves in subplot (b) across all figures."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the [(Ac-Trp)/(ODMA)] ratio between Fig. 7 and Fig. 5?",
+    "answer": "0.04 (0.21 - 0.17).",
+    "evidence_hint": "Extract the ratios from the captions of Fig 7 and Fig 5 and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the [(Ac-Trp)/(ODMA)] ratio between Fig. 8 and Fig. 6?",
+    "answer": "0.04 (0.21 - 0.17).",
+    "evidence_hint": "Extract the ratios from the captions of Fig 8 and Fig 6 and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 5(c), the highest SA(D/L) value occurs at approximately what x-axis value?",
+    "answer": "Close to 0 (approximately 0.1 or 0.2).",
+    "evidence_hint": "Locate the highest point on the curve in Fig 5(c) and read its corresponding x-value."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 6(c), the highest SA(L/D) value occurs at approximately what x-axis value?",
+    "answer": "Close to 0 (approximately 0.1 or 0.2).",
+    "evidence_hint": "Locate the highest point on the curve in Fig 6(c) and read its corresponding x-value."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the equations, is the adsorption of the L-isomer modeled with a single term or multiple terms?",
+    "answer": "Multiple terms; it is represented by the sum of two terms inside the brackets.",
+    "evidence_hint": "Analyze the structure of the second equation provided in the text."
+  },
+  {
+    "level": "L3",
+    "question": "In the equation for the L-isomer, what does the term PeA,app[Ac-L-Trp] likely represent given the text's mention of non-specific adsorption?",
+    "answer": "It represents the non-specific adsorption component.",
+    "evidence_hint": "Correlate the linear term in the equation with the text describing non-specific adsorption."
+  },
+  {
+    "level": "L3",
+    "question": "In the equation for the L-isomer, what does the fractional term likely represent given the text's mention of chiral recognition sites?",
+    "answer": "It represents the specific adsorption on the chiral recognition site.",
+    "evidence_hint": "Correlate the Langmuir-type fractional term in the equation with the text describing specific chiral recognition sites."
+  },
+  {
+    "level": "L3",
+    "question": "How many total subplots are shown across all four figures?",
+    "answer": "12 subplots (3 per figure across 4 figures).",
+    "evidence_hint": "Count the individual graphs labeled (a), (b), and (c) in Figs 5, 6, 7, and 8."
+  },
+  {
+    "level": "L3",
+    "question": "Which figures show data for the polymer ODMAAN-533?",
+    "answer": "All of them (Fig. 5, 6, 7, and 8).",
+    "evidence_hint": "Read the captions of all four figures to confirm the material name."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the maximum y-axis value of subplot (a) between Fig. 7 and Fig. 8?",
+    "answer": "5 units (30 in Fig. 7 minus 25 in Fig. 8).",
+    "evidence_hint": "Extract the max y-axis values from Fig 7(a) and Fig 8(a) and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the maximum y-axis value of subplot (a) between Fig. 5 and Fig. 6?",
+    "answer": "0 units (both have a maximum of 20).",
+    "evidence_hint": "Extract the max y-axis values from Fig 5(a) and Fig 6(a) and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 7(a), at x=2.5, is the value for Ac-D-Trp closer to 20, 25, or 30?",
+    "answer": "Closer to 25.",
+    "evidence_hint": "Visually interpolate the y-value of the solid circle curve at x=2.5 in Fig 7(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 8(a), at x=2.5, is the value for Ac-L-Trp closer to 15, 20, or 25?",
+    "answer": "Closer to 20.",
+    "evidence_hint": "Visually interpolate the y-value of the open circle curve at x=2.5 in Fig 8(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 5(a), at x=2.5, is the value for Ac-D-Trp closer to 10, 15, or 20?",
+    "answer": "Closer to 15.",
+    "evidence_hint": "Visually interpolate the y-value of the solid circle curve at x=2.5 in Fig 5(a)."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 6(a), at x=2.5, is the value for Ac-L-Trp closer to 10, 15, or 20?",
+    "answer": "Closer to 15.",
+    "evidence_hint": "Visually interpolate the y-value of the open circle curve at x=2.5 in Fig 6(a)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the shape of the curves in subplot (b) across all four figures. Are they linear, exponential decay, or asymptotic growth?",
+    "answer": "They show asymptotic growth (Langmuir-type curve).",
+    "evidence_hint": "Observe the shape of the curves in subplot (b) which rise rapidly and then level off."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (c) of Fig. 7, does the curve drop below 1.0?",
+    "answer": "No, the curve remains at or above 1.0.",
+    "evidence_hint": "Observe the lowest point of the curve in Fig 7(c) relative to the y=1.0 line."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (c) of Fig. 5, does the curve drop below 1.0?",
+    "answer": "No, the curve remains at or above 1.0.",
+    "evidence_hint": "Observe the lowest point of the curve in Fig 5(c) relative to the y=1.0 line."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (c) of Fig. 6, does the curve drop below 1.0?",
+    "answer": "No, the curve remains at or above 1.0.",
+    "evidence_hint": "Observe the lowest point of the curve in Fig 6(c) relative to the y=1.0 line."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (c) of Fig. 8, does the curve drop below 1.0?",
+    "answer": "No, the curve remains at or above 1.0.",
+    "evidence_hint": "Observe the lowest point of the curve in Fig 8(c) relative to the y=1.0 line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum y-axis value of subplot (a) in Fig. 7 to that in Fig. 5?",
+    "answer": "1.5 (30 / 20).",
+    "evidence_hint": "Extract the max y-axis values from Fig 7(a) and Fig 5(a) and divide."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum y-axis value of subplot (a) in Fig. 8 to that in Fig. 6?",
+    "answer": "1.25 (25 / 20).",
+    "evidence_hint": "Extract the max y-axis values from Fig 8(a) and Fig 6(a) and divide."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the KS,app values for the two Ac-D-Trp imprinted figures?",
+    "answer": "1.75 x 10^4 mol^-1 dm^3 (5.5 x 10^3 + 1.20 x 10^4).",
+    "evidence_hint": "Identify Figs 5 and 7 as Ac-D-Trp imprinted, extract their KS,app values, and add them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the KS,app values for the two Ac-L-Trp imprinted figures?",
+    "answer": "1.71 x 10^4 mol^-1 dm^3 (5.5 x 10^3 + 1.16 x 10^4).",
+    "evidence_hint": "Identify Figs 6 and 8 as Ac-L-Trp imprinted, extract their KS,app values, and add them."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the KS,app of Fig. 8 from Fig. 7, what is the result?",
+    "answer": "0.04 x 10^4 mol^-1 dm^3 (or 400 mol^-1 dm^3).",
+    "evidence_hint": "Extract KS,app from Fig 7 and Fig 8 captions and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what does (\\Delta\\theta)_S represent?",
+    "answer": "It represents the difference in the shift between Ac-i-Trp (adsorbed on chiral and non-specific regions) and Ac-j-Trp (non-specifically adsorbed).",
+    "evidence_hint": "Read the definition of the variable in the bottom right text block."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if Ac-i-Trp is the imprinted isomer, what role does Ac-j-Trp play?",
+    "answer": "It acts as the isomer that was non-specifically adsorbed, used to determine the difference in shift.",
+    "evidence_hint": "Analyze the relationship between Ac-i-Trp and Ac-j-Trp described in the bottom right text block."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 7(b), at x=0.5, is the y-value greater than or less than 0.6?",
+    "answer": "Greater than 0.6 (it is approximately 0.8).",
+    "evidence_hint": "Locate x=0.5 in Fig 7(b) and visually compare the curve's height to the y=0.6 line."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 8(b), at x=0.5, is the y-value greater than or less than 0.6?",
+    "answer": "Greater than 0.6 (it is approximately 0.8).",
+    "evidence_hint": "Locate x=0.5 in Fig 8(b) and visually compare the curve's height to the y=0.6 line."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 5(b), at x=0.5, is the y-value greater than or less than 0.6?",
+    "answer": "Greater than 0.6 (it is approximately 0.8).",
+    "evidence_hint": "Locate x=0.5 in Fig 5(b) and visually compare the curve's height to the y=0.6 line."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 6(b), at x=0.5, is the y-value greater than or less than 0.6?",
+    "answer": "Greater than 0.6 (it is approximately 0.8).",
+    "evidence_hint": "Locate x=0.5 in Fig 6(b) and visually compare the curve's height to the y=0.6 line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common y-axis intercept for the curves in subplot (a) across all figures?",
+    "answer": "0",
+    "evidence_hint": "Observe where the curves start on the y-axis at x=0 in subplot (a) of all figures."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common y-axis intercept for the curves in subplot (b) across all figures?",
+    "answer": "0",
+    "evidence_hint": "Observe where the curves start on the y-axis at x=0 in subplot (b) of all figures."
+  },
+  {
+    "level": "L3",
+    "question": "In subplot (c) across all figures, is the y-axis intercept 0?",
+    "answer": "No, the curves start at a high value (above 1.5) and trend downwards, not starting at 0.",
+    "evidence_hint": "Observe the starting point of the curves near x=0 in subplot (c) of all figures."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the captions, what is the base material or polymer being imprinted in all figures?",
+    "answer": "ODMAAN-533",
+    "evidence_hint": "Identify the common material name listed in the captions of Figs 5, 6, 7, and 8."
+  }
+]

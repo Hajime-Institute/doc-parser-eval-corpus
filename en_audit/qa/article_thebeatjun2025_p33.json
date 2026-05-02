@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "The main title is \"Dividend Yields and Volatility Analysis\".",
+    "evidence_hint": "Top of the page, large text under EQUITIES."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the publication and the date listed at the bottom left?",
+    "answer": "The publication is \"The BEAT\" and the date is \"June 2025\".",
+    "evidence_hint": "Bottom left corner footer."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown on the document?",
+    "answer": "The page number is 33.",
+    "evidence_hint": "Bottom right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the current yield for the S&P 500?",
+    "answer": "The current yield for the S&P 500 is 1.25.",
+    "evidence_hint": "Current Yields bar chart, first bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the current yield for MSCI World?",
+    "answer": "The current yield for MSCI World is 1.78.",
+    "evidence_hint": "Current Yields bar chart, second bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the current yield for MSCI EM?",
+    "answer": "The current yield for MSCI EM is 2.65.",
+    "evidence_hint": "Current Yields bar chart, third bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the current yield for MSCI EAFE?",
+    "answer": "The current yield for MSCI EAFE is 2.97.",
+    "evidence_hint": "Current Yields bar chart, fourth bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the current yield for the 10 Yr Treasury?",
+    "answer": "The current yield for the 10 Yr Treasury is 4.39.",
+    "evidence_hint": "Current Yields bar chart, fifth bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis range for the \"Historical Yields\" chart?",
+    "answer": "The y-axis ranges from 1.0% to 4.0%.",
+    "evidence_hint": "Historical Yields chart, left axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis range for the \"Current Yields\" chart?",
+    "answer": "The y-axis ranges from 0.0% to 5.0%.",
+    "evidence_hint": "Current Yields chart, left axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis range for the \"Correlation of S&P 500 Stocks\" chart?",
+    "answer": "The y-axis ranges from 0.0 to 1.0.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, left axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis range for the \"CBOE Market Volatility Index (VIX)\" chart?",
+    "answer": "The y-axis ranges from 0.0 to 40.0.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, left axis."
+  },
+  {
+    "level": "L1",
+    "question": "What are the sources listed in the disclosure at the bottom?",
+    "answer": "The sources are FactSet and Ned Davis Research.",
+    "evidence_hint": "Disclosure text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "As of what date is the source data provided?",
+    "answer": "The source data is as of 5/31/25.",
+    "evidence_hint": "Disclosure text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "How is the Correlation of S&P 500 Stocks measured according to the footnote?",
+    "answer": "It is measured by the median 63-day rolling correlation of one day returns data.",
+    "evidence_hint": "Disclosure text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What four indices are tracked in the \"Historical Yields\" chart?",
+    "answer": "The indices are MSCI EAFE, MSCI EM, MSCI World, and S&P 500.",
+    "evidence_hint": "Labels on the lines in the Historical Yields chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis date range for the \"Historical Yields\" chart?",
+    "answer": "The x-axis ranges from '20 to '25.",
+    "evidence_hint": "Historical Yields chart, bottom axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis date range for the \"Correlation of S&P 500 Stocks\" chart?",
+    "answer": "The x-axis ranges from '02 to '24.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, bottom axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis date range for the \"CBOE Market Volatility Index (VIX)\" chart?",
+    "answer": "The x-axis ranges from '20 to '25.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, bottom axis."
+  },
+  {
+    "level": "L1",
+    "question": "What asset class is listed in pink text at the top left of the page?",
+    "answer": "The asset class listed is EQUITIES.",
+    "evidence_hint": "Top left corner, above the main title."
+  },
+  {
+    "level": "L2",
+    "question": "Which index has the lowest current yield, and what is its value?",
+    "answer": "The S&P 500 has the lowest current yield at 1.25.",
+    "evidence_hint": "Current Yields chart, comparing all bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which index has the highest current yield among equities, and what is its value?",
+    "answer": "MSCI EAFE has the highest current yield among equities at 2.97.",
+    "evidence_hint": "Current Yields chart, comparing the first four bars (excluding Treasury)."
+  },
+  {
+    "level": "L2",
+    "question": "How does the current yield of MSCI EM compare to MSCI World?",
+    "answer": "MSCI EM has a higher current yield (2.65) compared to MSCI World (1.78).",
+    "evidence_hint": "Current Yields chart, comparing the second and third bars."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in current yield between the 10 Yr Treasury and the S&P 500?",
+    "answer": "The difference is 3.14 (4.39 - 1.25).",
+    "evidence_hint": "Current Yields chart, subtracting S&P 500 from 10 Yr Treasury."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart covers a longer historical time period: \"Historical Yields\" or \"Correlation of S&P 500 Stocks\"?",
+    "answer": "The \"Correlation of S&P 500 Stocks\" chart covers a longer period ('02 to '24) compared to \"Historical Yields\" ('20 to '25).",
+    "evidence_hint": "Comparing the x-axes of the two charts."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Historical Yields\" chart, which index consistently has the highest yield?",
+    "answer": "MSCI EAFE consistently has the highest yield.",
+    "evidence_hint": "Historical Yields chart, observing the top line."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Historical Yields\" chart, which index consistently has the lowest yield?",
+    "answer": "The S&P 500 consistently has the lowest yield.",
+    "evidence_hint": "Historical Yields chart, observing the bottom line."
+  },
+  {
+    "level": "L2",
+    "question": "What two lines are plotted in the \"CBOE Market Volatility Index (VIX)\" chart?",
+    "answer": "The chart plots a red line labeled \"VIX\" and a grey line labeled \"Average\".",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart labels."
+  },
+  {
+    "level": "L2",
+    "question": "What two lines are plotted or labeled in the \"Correlation of S&P 500 Stocks\" chart?",
+    "answer": "The chart plots a fluctuating red line and a straight grey line labeled \"Average\".",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart labels."
+  },
+  {
+    "level": "L2",
+    "question": "Which two charts share the exact same x-axis time frame?",
+    "answer": "The \"Historical Yields\" and \"CBOE Market Volatility Index (VIX)\" charts both share the '20 to '25 time frame.",
+    "evidence_hint": "Comparing the x-axes of all four charts."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in current yield between MSCI EAFE and MSCI EM?",
+    "answer": "The difference is 0.32 (2.97 - 2.65).",
+    "evidence_hint": "Current Yields chart, subtracting MSCI EM from MSCI EAFE."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in current yield between MSCI World and the S&P 500?",
+    "answer": "The difference is 0.53 (1.78 - 1.25).",
+    "evidence_hint": "Current Yields chart, subtracting S&P 500 from MSCI World."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 10 Yr Treasury yield more or less than the MSCI EAFE, and by how much?",
+    "answer": "The 10 Yr Treasury yields more than the MSCI EAFE by 1.42 (4.39 - 2.97).",
+    "evidence_hint": "Current Yields chart, comparing the last two bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which index is shown in both the \"Historical Yields\" line chart and the \"Correlation of S&P 500 Stocks\" chart title?",
+    "answer": "The S&P 500.",
+    "evidence_hint": "Checking labels in Historical Yields and the title of the Correlation chart."
+  },
+  {
+    "level": "L2",
+    "question": "According to the \"Current Yields\" chart, list the equity indices in order of increasing yield.",
+    "answer": "S&P 500 (1.25), MSCI World (1.78), MSCI EM (2.65), MSCI EAFE (2.97).",
+    "evidence_hint": "Current Yields chart, reading the first four bars from left to right."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sum of the current yields for MSCI EM and MSCI EAFE?",
+    "answer": "The sum is 5.62 (2.65 + 2.97).",
+    "evidence_hint": "Current Yields chart, adding the values for MSCI EM and MSCI EAFE."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sum of the current yields for S&P 500 and MSCI World?",
+    "answer": "The sum is 3.03 (1.25 + 1.78).",
+    "evidence_hint": "Current Yields chart, adding the values for S&P 500 and MSCI World."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Historical Yields\" chart, what color is the line representing the S&P 500?",
+    "answer": "The line representing the S&P 500 is light blue.",
+    "evidence_hint": "Historical Yields chart, matching the label to the line color."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Historical Yields\" chart, what color is the line representing MSCI EAFE?",
+    "answer": "The line representing MSCI EAFE is red.",
+    "evidence_hint": "Historical Yields chart, matching the label to the line color."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Historical Yields\" chart, what color is the line representing MSCI EM?",
+    "answer": "The line representing MSCI EM is grey.",
+    "evidence_hint": "Historical Yields chart, matching the label to the line color."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Historical Yields\" chart, what color is the line representing MSCI World?",
+    "answer": "The line representing MSCI World is dark blue.",
+    "evidence_hint": "Historical Yields chart, matching the label to the line color."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total current yield of all five categories shown in the \"Current Yields\" chart?",
+    "answer": "The total is 13.04 (1.25 + 1.78 + 2.65 + 2.97 + 4.39).",
+    "evidence_hint": "Current Yields chart, adding all five bar values."
+  },
+  {
+    "level": "L2",
+    "question": "How many years are explicitly labeled on the x-axis of the \"Correlation of S&P 500 Stocks\" chart?",
+    "answer": "There are 12 years explicitly labeled ('02, '04, '06, '08, '10, '12, '14, '16, '18, '20, '22, '24).",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, counting the x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "How many years are explicitly labeled on the x-axis of the \"CBOE Market Volatility Index (VIX)\" chart?",
+    "answer": "There are 6 years explicitly labeled ('20, '21, '22, '23, '24, '25).",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, counting the x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart has a y-axis maximum of 40.0, and what does it measure?",
+    "answer": "The \"CBOE Market Volatility Index (VIX)\" chart has a maximum of 40.0, and it measures market volatility.",
+    "evidence_hint": "Checking the y-axis of all charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart has a y-axis maximum of 1.0, and what does it measure?",
+    "answer": "The \"Correlation of S&P 500 Stocks\" chart has a maximum of 1.0, and it measures correlation.",
+    "evidence_hint": "Checking the y-axis of all charts."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of the 10 Yr Treasury current yield to the S&P 500 current yield?",
+    "answer": "The ratio is approximately 3.51 (4.39 / 1.25).",
+    "evidence_hint": "Current Yields chart, dividing the 10 Yr Treasury value by the S&P 500 value."
+  },
+  {
+    "level": "L2",
+    "question": "Is the \"Average\" line in the VIX chart straight or fluctuating?",
+    "answer": "The \"Average\" line in the VIX chart is straight.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, observing the grey line."
+  },
+  {
+    "level": "L2",
+    "question": "Is the \"Average\" line in the Correlation chart straight or fluctuating?",
+    "answer": "The \"Average\" line in the Correlation chart is straight.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, observing the grey line."
+  },
+  {
+    "level": "L2",
+    "question": "Which index has a current yield of 2.65, and what color is its bar?",
+    "answer": "MSCI EM has a current yield of 2.65, and its bar is dark red/maroon.",
+    "evidence_hint": "Current Yields chart, locating the value 2.65."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the \"Current Yields\" chart, how much higher is the 10 Yr Treasury yield compared to the highest yielding equity index?",
+    "answer": "It is 1.42 higher (4.39 for the Treasury minus 2.97 for MSCI EAFE).",
+    "evidence_hint": "Current Yields chart, identifying the highest equity yield and subtracting it from the Treasury yield."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor held equal parts S&P 500 and MSCI World, what would be the average current yield of those two?",
+    "answer": "The average current yield would be 1.515% ((1.25 + 1.78) / 2).",
+    "evidence_hint": "Current Yields chart, calculating the mean of S&P 500 and MSCI World."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor held equal parts MSCI EM and MSCI EAFE, what would be the average current yield of those two?",
+    "answer": "The average current yield would be 2.81% ((2.65 + 2.97) / 2).",
+    "evidence_hint": "Current Yields chart, calculating the mean of MSCI EM and MSCI EAFE."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in current yield from the S&P 500 to MSCI World?",
+    "answer": "The percentage increase is 42.4% ((1.78 - 1.25) / 1.25).",
+    "evidence_hint": "Current Yields chart, calculating the percentage growth between the two values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in current yield from MSCI World to MSCI EM?",
+    "answer": "The percentage increase is approximately 48.9% ((2.65 - 1.78) / 1.78).",
+    "evidence_hint": "Current Yields chart, calculating the percentage growth between the two values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in current yield from MSCI EM to MSCI EAFE?",
+    "answer": "The percentage increase is approximately 12.1% ((2.97 - 2.65) / 2.65).",
+    "evidence_hint": "Current Yields chart, calculating the percentage growth between the two values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in current yield from MSCI EAFE to the 10 Yr Treasury?",
+    "answer": "The percentage increase is approximately 47.8% ((4.39 - 2.97) / 2.97).",
+    "evidence_hint": "Current Yields chart, calculating the percentage growth between the two values."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Historical Yields\" chart, around what year did the MSCI EAFE yield peak?",
+    "answer": "The MSCI EAFE yield peaked around early '22.",
+    "evidence_hint": "Historical Yields chart, locating the highest point on the red line and reading the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Historical Yields\" chart, around what year did the S&P 500 yield hit its lowest point?",
+    "answer": "The S&P 500 yield hit its lowest point around late '21.",
+    "evidence_hint": "Historical Yields chart, locating the lowest point on the light blue line and reading the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Looking at the \"CBOE Market Volatility Index (VIX)\" chart, in which year did the VIX experience its highest spike?",
+    "answer": "The VIX experienced its highest spike in early '20.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, locating the highest peak on the red line."
+  },
+  {
+    "level": "L3",
+    "question": "Looking at the \"CBOE Market Volatility Index (VIX)\" chart, in which year did the VIX hit its lowest point?",
+    "answer": "The VIX hit its lowest point in late '23 or early '24.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, locating the lowest trough on the red line."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Correlation of S&P 500 Stocks\" chart, did the correlation peak above or below 0.8 during the displayed period?",
+    "answer": "The correlation peaked above 0.8.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, observing the highest peaks relative to the 0.8 y-axis line."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Correlation of S&P 500 Stocks\" chart, did the correlation ever drop below 0.2?",
+    "answer": "Yes, the correlation dropped below 0.2 around '17 and '23.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, observing the lowest troughs relative to the 0.2 y-axis line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the volatility of the VIX in '20-'21 versus '23-'24. Which period appears more volatile?",
+    "answer": "The '20-'21 period appears more volatile, showing much larger swings and higher peaks.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, visually comparing the amplitude of the line in both periods."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Historical Yields\" chart, do the yields of the four indices generally move in the same direction or opposite directions?",
+    "answer": "They generally move in the same direction, indicating they are highly correlated.",
+    "evidence_hint": "Historical Yields chart, observing the parallel movement of the four lines."
+  },
+  {
+    "level": "L3",
+    "question": "What is the spread between the highest and lowest current yields shown in the bar chart?",
+    "answer": "The spread is 3.14 (4.39 - 1.25).",
+    "evidence_hint": "Current Yields chart, subtracting the lowest value from the highest value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the spread between the highest and lowest equity current yields shown in the bar chart?",
+    "answer": "The spread is 1.72 (2.97 - 1.25).",
+    "evidence_hint": "Current Yields chart, subtracting the lowest equity value from the highest equity value."
+  },
+  {
+    "level": "L3",
+    "question": "If the S&P 500 current yield doubled, would it be higher or lower than the MSCI EM current yield?",
+    "answer": "It would be lower. Doubling 1.25 gives 2.50, which is less than 2.65.",
+    "evidence_hint": "Current Yields chart, multiplying S&P 500 by 2 and comparing to MSCI EM."
+  },
+  {
+    "level": "L3",
+    "question": "If the MSCI World current yield doubled, would it be higher or lower than the MSCI EAFE current yield?",
+    "answer": "It would be higher. Doubling 1.78 gives 3.56, which is greater than 2.97.",
+    "evidence_hint": "Current Yields chart, multiplying MSCI World by 2 and comparing to MSCI EAFE."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the 10 Yr Treasury yield than the S&P 500 yield?",
+    "answer": "It is approximately 3.5 times larger (4.39 / 1.25).",
+    "evidence_hint": "Current Yields chart, dividing the Treasury yield by the S&P 500 yield."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the MSCI EAFE yield than the S&P 500 yield?",
+    "answer": "It is approximately 2.38 times larger (2.97 / 1.25).",
+    "evidence_hint": "Current Yields chart, dividing the MSCI EAFE yield by the S&P 500 yield."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mean current yield of the four equity indices (S&P 500, MSCI World, MSCI EM, MSCI EAFE)?",
+    "answer": "The mean current yield is 2.1625% ((1.25 + 1.78 + 2.65 + 2.97) / 4).",
+    "evidence_hint": "Current Yields chart, calculating the average of the first four bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mean current yield of all five categories in the \"Current Yields\" chart?",
+    "answer": "The mean current yield is 2.608% ((1.25 + 1.78 + 2.65 + 2.97 + 4.39) / 5).",
+    "evidence_hint": "Current Yields chart, calculating the average of all five bars."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Historical Yields\" chart, the gap between MSCI EAFE and S&P 500 appears to be roughly how large in percentage points throughout most of the chart?",
+    "answer": "The gap is roughly 1.5 to 2.0 percentage points.",
+    "evidence_hint": "Historical Yields chart, visually estimating the vertical distance between the top and bottom lines."
+  },
+  {
+    "level": "L3",
+    "question": "Does the \"Average\" line in the VIX chart sit closer to 10.0, 20.0, or 30.0?",
+    "answer": "The \"Average\" line sits closer to 20.0.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, observing the position of the grey line relative to the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Does the \"Average\" line in the Correlation chart sit closer to 0.2, 0.5, or 0.8?",
+    "answer": "The \"Average\" line sits closer to 0.5.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, observing the position of the grey line relative to the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Which index in the \"Historical Yields\" chart shows a yield crossing the 3.0% mark?",
+    "answer": "MSCI EAFE crosses the 3.0% mark.",
+    "evidence_hint": "Historical Yields chart, observing which line goes above the 3.0% y-axis line."
+  },
+  {
+    "level": "L3",
+    "question": "Which index in the \"Historical Yields\" chart shows a yield crossing below the 1.5% mark?",
+    "answer": "The S&P 500 crosses below the 1.5% mark.",
+    "evidence_hint": "Historical Yields chart, observing which line goes below the 1.5% y-axis line."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Current Yields\" chart, which two adjacent equity indices have the smallest difference in yield?",
+    "answer": "MSCI EM and MSCI EAFE have the smallest difference, which is 0.32.",
+    "evidence_hint": "Current Yields chart, calculating the differences between adjacent bars."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Current Yields\" chart, which two adjacent categories have the largest difference in yield?",
+    "answer": "MSCI EAFE and the 10 Yr Treasury have the largest difference, which is 1.42.",
+    "evidence_hint": "Current Yields chart, calculating the differences between adjacent bars."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the \"Historical Yields\" chart, did the MSCI EM yield ever exceed the MSCI EAFE yield?",
+    "answer": "No, the MSCI EM yield remained below the MSCI EAFE yield throughout the charted period.",
+    "evidence_hint": "Historical Yields chart, observing that the grey line never crosses above the red line."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the \"Historical Yields\" chart, did the MSCI World yield ever exceed the MSCI EM yield?",
+    "answer": "No, the MSCI World yield remained below the MSCI EM yield throughout the charted period.",
+    "evidence_hint": "Historical Yields chart, observing that the dark blue line never crosses above the grey line."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the \"Historical Yields\" chart, did the S&P 500 yield ever exceed the MSCI World yield?",
+    "answer": "No, the S&P 500 yield remained below the MSCI World yield throughout the charted period.",
+    "evidence_hint": "Historical Yields chart, observing that the light blue line never crosses above the dark blue line."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Correlation of S&P 500 Stocks\" chart, how many major peaks approach or touch the 0.8 line?",
+    "answer": "There are about 3 major peaks that approach or touch the 0.8 line.",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, counting the highest spikes near 0.8."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"CBOE Market Volatility Index (VIX)\" chart, how many times does the VIX line cross above 30.0?",
+    "answer": "The VIX line crosses above 30.0 approximately 4 times.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, counting the peaks above the 30.0 y-axis line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median value of the five current yields provided in the bar chart?",
+    "answer": "The median value is 2.65 (MSCI EM).",
+    "evidence_hint": "Current Yields chart, ordering the five values (1.25, 1.78, 2.65, 2.97, 4.39) and finding the middle one."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the S&P 500 current yield from the 10 Yr Treasury current yield, what is the result?",
+    "answer": "The result is 3.14.",
+    "evidence_hint": "Current Yields chart, calculating 4.39 - 1.25."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the MSCI World current yield from the MSCI EAFE current yield, what is the result?",
+    "answer": "The result is 1.19.",
+    "evidence_hint": "Current Yields chart, calculating 2.97 - 1.78."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined current yield of the two highest-yielding equity indices?",
+    "answer": "The combined yield is 5.62 (2.97 for MSCI EAFE + 2.65 for MSCI EM).",
+    "evidence_hint": "Current Yields chart, identifying the two highest equity bars and adding them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined current yield of the two lowest-yielding equity indices?",
+    "answer": "The combined yield is 3.03 (1.25 for S&P 500 + 1.78 for MSCI World).",
+    "evidence_hint": "Current Yields chart, identifying the two lowest equity bars and adding them."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming a $10,000 investment, how much annual income would the 10 Yr Treasury generate based on its current yield?",
+    "answer": "It would generate $439 annually ($10,000 * 4.39%).",
+    "evidence_hint": "Current Yields chart, applying the 4.39% yield to $10,000."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming a $10,000 investment, how much annual income would the S&P 500 generate based on its current yield?",
+    "answer": "It would generate $125 annually ($10,000 * 1.25%).",
+    "evidence_hint": "Current Yields chart, applying the 1.25% yield to $10,000."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming a $10,000 investment, how much more annual income would MSCI EAFE generate compared to MSCI World based on their current yields?",
+    "answer": "MSCI EAFE would generate $119 more ($297 - $178).",
+    "evidence_hint": "Current Yields chart, calculating the difference in yield (1.19%) and applying it to $10,000."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Correlation of S&P 500 Stocks\" chart, the data starts in '02. How many years of data are shown if it ends in '24?",
+    "answer": "There are 22 years of data shown ('24 - '02).",
+    "evidence_hint": "Correlation of S&P 500 Stocks chart, subtracting the start year from the end year."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"Historical Yields\" chart, the data starts in '20 and ends in '25. How many years of data does this represent?",
+    "answer": "This represents 5 years of data ('25 - '20).",
+    "evidence_hint": "Historical Yields chart, subtracting the start year from the end year."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart provides a measure of market fear or volatility, and what is its peak value roughly?",
+    "answer": "The \"CBOE Market Volatility Index (VIX)\" chart measures volatility, and its peak is roughly 38-40.",
+    "evidence_hint": "Identifying the VIX chart and estimating its highest point on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart provides a measure of how similarly stocks move together, and what is its peak value roughly?",
+    "answer": "The \"Correlation of S&P 500 Stocks\" chart measures this, and its peak is roughly 0.85.",
+    "evidence_hint": "Identifying the Correlation chart and estimating its highest point on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the disclosure, what specific rolling period is used to measure the correlation of S&P 500 stocks?",
+    "answer": "A median 63-day rolling correlation is used.",
+    "evidence_hint": "Disclosure text at the bottom, reading the specific methodology."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the disclosure, what type of returns data is used to calculate the correlation?",
+    "answer": "One day returns data is used.",
+    "evidence_hint": "Disclosure text at the bottom, reading the specific methodology."
+  },
+  {
+    "level": "L3",
+    "question": "If the VIX average is around 20.0, did the VIX spend more time above or below average in '23 and '24?",
+    "answer": "The VIX spent more time below average in '23 and '24.",
+    "evidence_hint": "CBOE Market Volatility Index (VIX) chart, observing that the red line is mostly below the grey average line during those years."
+  }
+]

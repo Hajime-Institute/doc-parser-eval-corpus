@@ -1,0 +1,21 @@
+## CHICAGO TITLE INSURANCE COMPANY
+
+| CLTA<br>NO.<br>104A      | DESCRIPTION<br>Assignment of beneficial interest                                             | POLICY<br>FORM<br>Lender: | CHARGE<br>(Percentage<br>of<br>applicable Base Rate<br>unless<br>otherwise<br>indicated)<br>See applicable Part |
+|--------------------------|----------------------------------------------------------------------------------------------|---------------------------|-----------------------------------------------------------------------------------------------------------------|
+|                          |                                                                                              | Standard                  | and Section<br>Residential, C&I<br>Project/Contract                                                             |
+| 104.1                    | Assignment of beneficial interest                                                            | Lender: All<br>Policies   | See applicable Part<br>and Section<br>Residential, C&I<br>Project/Contract                                      |
+| 104.4                    | Collateral assignment of beneficial<br>interest                                              | Lender: All<br>Policies   | See applicable Part<br>and Section<br>Residential, C&I<br>Project/Contract                                      |
+| 104.6                    | Assignment of lessor's interest in<br>lease - no defect in execution, no<br>prior assignment | Lender:<br>Extended       | \$50. On tracts where<br>three or more are<br>issued concurrently,<br>\$25 per issue                            |
+| 104.7                    | No prior assignment of rents                                                                 | Lender: All<br>Policies   | \$50. On tracts where<br>three or more are<br>issued concurrently,<br>\$25 per issue.                           |
+| 104.8                    | Assignment of beneficial interest                                                            | Lender:<br>Extended       | Same as 104                                                                                                     |
+| 104.9                    | Assignment of beneficial interest                                                            | Lender:<br>Standard       | Same as 104A                                                                                                    |
+| 104.12<br>(ALTA<br>10)   | Assignment of beneficial Interest<br>Effective Date: 8-23-02                                 | Lender:<br>Extended       | Same as 104.1                                                                                                   |
+| 104.13<br>(ALTA<br>10.1) | Assignment of beneficial Interest<br>Effective Date: 8-23-02                                 | Lender:<br>Extended       | Same as 104                                                                                                     |
+| 104.10                   | Assignment of beneficial interest                                                            | Lender: All<br>Policies   | Same as 104.1                                                                                                   |
+| 104.11                   | Collateral assignment of beneficial<br>interest                                              | Lender: All<br>Policies   | Same as 104.1                                                                                                   |
+| 105                      | Insuring two or more Deeds of<br>Trust                                                       | Lender: ALTA              | \$25                                                                                                            |
+| 105.1                    | Insuring two or more Deeds of<br>Trust                                                       | Lender: CLTA              | \$25                                                                                                            |
+
+115
+
+**Deleted:** May 29, 2006

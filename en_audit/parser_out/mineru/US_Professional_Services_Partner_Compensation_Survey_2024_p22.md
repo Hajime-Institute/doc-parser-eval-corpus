@@ -1,0 +1,5 @@
+By firm type, though respondents at strategy consulting firms saw the highest average total cash compensation, and most often reported total cash compensation of more than $\$ 1$ million, respondents at management and advisory firms saw the largest increase in total cash compensation from our last survey; $4 9 \%$ reported total cash compensation of more than $\$ 1$ million in our 2024 survey, an 8 percentagepoint increase from the 2022 survey.
+
+![](images/b7f8b46d4be584b9aa75670d29e32f341a06f678f1d85936a899119ea3769710.jpg)  
+Total cash compensation, by firm type $( \% )$   
+Note: Numbers may not sum to $100 \%$ , because of rounding. Source: Heidrick & Struggles US professional services partner compensation survey, 2024, $n { = } 1 5 5$ Source: Heidrick & Struggles US professional services partner compensation survey, 2022, $\mathsf { n } = 1 9 2$

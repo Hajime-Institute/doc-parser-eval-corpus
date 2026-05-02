@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table shown at the top?",
+    "answer": "The title of the table is \"Proposed SR22 Surcharge\".",
+    "evidence_hint": "Top left of the table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the ALL column when SR22 is Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Row Y, Column ALL"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the BI column when SR22 is Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Row Y, Column BI"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the COLL column when SR22 is Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Row Y, Column COLL"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the MP column when SR22 is Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Row Y, Column MP"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the OTC column when SR22 is Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Row Y, Column OTC"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the PD column when SR22 is Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Row Y, Column PD"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the UIM column when SR22 is Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Row Y, Column UIM"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the UMBI column when SR22 is Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Row Y, Column UMBI"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the ALL column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column ALL"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the BI column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column BI"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the COLL column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column COLL"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the MP column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column MP"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the OTC column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column OTC"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the PD column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column PD"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the UIM column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column UIM"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value for the UMBI column when SR22 is N?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Row N, Column UMBI"
+  },
+  {
+    "level": "L1",
+    "question": "What are the two row labels listed under the SR22 column?",
+    "answer": "The row labels are Y and N.",
+    "evidence_hint": "First column, rows 1 and 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first column header immediately following SR22?",
+    "answer": "The first column header is ALL.",
+    "evidence_hint": "Header row, second column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the final column header in the table?",
+    "answer": "The final column header is UMBI.",
+    "evidence_hint": "Header row, last column"
+  },
+  {
+    "level": "L2",
+    "question": "Which specific coverage columns have a surcharge of 0.1139 when SR22 is Y?",
+    "answer": "The columns are ALL, COLL, and OTC.",
+    "evidence_hint": "Scan row Y for 0.1139, map to headers"
+  },
+  {
+    "level": "L2",
+    "question": "Which specific coverage columns have a surcharge of 0.0577 when SR22 is Y?",
+    "answer": "The columns are BI, MP, PD, UIM, and UMBI.",
+    "evidence_hint": "Scan row Y for 0.0577, map to headers"
+  },
+  {
+    "level": "L2",
+    "question": "What is the uniform value across all coverage columns when the SR22 status is N?",
+    "answer": "The uniform value is 0.0000.",
+    "evidence_hint": "Scan row N across all columns"
+  },
+  {
+    "level": "L2",
+    "question": "How many coverage columns show a value greater than zero for the N row?",
+    "answer": "Zero columns show a value greater than zero.",
+    "evidence_hint": "Evaluate all values in row N"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the column located immediately to the right of BI when SR22 is Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Locate BI, move right to COLL, read row Y"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the column located immediately to the left of PD when SR22 is Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Locate PD, move left to OTC, read row Y"
+  },
+  {
+    "level": "L2",
+    "question": "For an SR22 status of Y, what are the respective values for the first three coverage columns (ALL, BI, COLL)?",
+    "answer": "The values are 0.1139, 0.0577, and 0.1139.",
+    "evidence_hint": "Read first three data columns in row Y"
+  },
+  {
+    "level": "L2",
+    "question": "For an SR22 status of Y, what are the respective values for the last three coverage columns (PD, UIM, UMBI)?",
+    "answer": "The values are 0.0577, 0.0577, and 0.0577.",
+    "evidence_hint": "Read last three data columns in row Y"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the MP column when the SR22 status is the opposite of Y?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Determine opposite of Y is N, read MP column for row N"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the OTC column when the SR22 status is the opposite of N?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Determine opposite of N is Y, read OTC column for row Y"
+  },
+  {
+    "level": "L2",
+    "question": "Which row label corresponds to non-zero surcharge values?",
+    "answer": "The row label is Y.",
+    "evidence_hint": "Compare row Y and row N values"
+  },
+  {
+    "level": "L2",
+    "question": "Which row label corresponds entirely to zero surcharge values?",
+    "answer": "The row label is N.",
+    "evidence_hint": "Compare row Y and row N values"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the column situated between MP and PD for an SR22 status of Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Locate column between MP and PD (OTC), read row Y"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the column situated between COLL and OTC for an SR22 status of Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Locate column between COLL and OTC (MP), read row Y"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the column situated between BI and MP for an SR22 status of Y?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Locate column between BI and MP (COLL), read row Y"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the column situated between PD and UMBI for an SR22 status of Y?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Locate column between PD and UMBI (UIM), read row Y"
+  },
+  {
+    "level": "L2",
+    "question": "List all column headers that correspond to a value of 0.0000 in the N row.",
+    "answer": "The headers are ALL, BI, COLL, MP, OTC, PD, UIM, and UMBI.",
+    "evidence_hint": "Scan row N for 0.0000, list all corresponding headers"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the ALL column in the specific row where UMBI is 0.0577?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Find row where UMBI=0.0577 (row Y), read ALL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the BI column in the specific row where OTC is 0.1139?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Find row where OTC=0.1139 (row Y), read BI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the COLL column in the specific row where PD is 0.0577?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Find row where PD=0.0577 (row Y), read COLL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the MP column in the specific row where UIM is 0.0577?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Find row where UIM=0.0577 (row Y), read MP column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the OTC column in the specific row where ALL is 0.1139?",
+    "answer": "The value is 0.1139.",
+    "evidence_hint": "Find row where ALL=0.1139 (row Y), read OTC column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the PD column in the specific row where BI is 0.0577?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Find row where BI=0.0577 (row Y), read PD column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the UIM column in the specific row where COLL is 0.1139?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Find row where COLL=0.1139 (row Y), read UIM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the UMBI column in the specific row where MP is 0.0577?",
+    "answer": "The value is 0.0577.",
+    "evidence_hint": "Find row where MP=0.0577 (row Y), read UMBI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the ALL column in the specific row where UMBI is 0.0000?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Find row where UMBI=0.0000 (row N), read ALL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the BI column in the specific row where OTC is 0.0000?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Find row where OTC=0.0000 (row N), read BI column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the COLL column in the specific row where PD is 0.0000?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Find row where PD=0.0000 (row N), read COLL column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the MP column in the specific row where UIM is 0.0000?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Find row where UIM=0.0000 (row N), read MP column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value for the OTC column in the specific row where ALL is 0.0000?",
+    "answer": "The value is 0.0000.",
+    "evidence_hint": "Find row where ALL=0.0000 (row N), read OTC column"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns in total are shown in the table, including the initial SR22 column?",
+    "answer": "There are 9 columns in total.",
+    "evidence_hint": "Count all columns: SR22, ALL, BI, COLL, MP, OTC, PD, UIM, UMBI"
+  },
+  {
+    "level": "L3",
+    "question": "How many coverage columns (excluding the SR22 label column) are present in the table?",
+    "answer": "There are 8 coverage columns.",
+    "evidence_hint": "Count columns after SR22: ALL, BI, COLL, MP, OTC, PD, UIM, UMBI"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values for ALL and BI when SR22 is Y?",
+    "answer": "The sum is 0.1716.",
+    "evidence_hint": "0.1139 (ALL) + 0.0577 (BI)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values for COLL and MP when SR22 is Y?",
+    "answer": "The sum is 0.1716.",
+    "evidence_hint": "0.1139 (COLL) + 0.0577 (MP)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values for OTC and PD when SR22 is Y?",
+    "answer": "The sum is 0.1716.",
+    "evidence_hint": "0.1139 (OTC) + 0.0577 (PD)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values for UIM and UMBI when SR22 is Y?",
+    "answer": "The sum is 0.1154.",
+    "evidence_hint": "0.0577 (UIM) + 0.0577 (UMBI)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the ALL and BI values when SR22 is Y?",
+    "answer": "The difference is 0.0562.",
+    "evidence_hint": "0.1139 (ALL) - 0.0577 (BI)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the COLL and MP values when SR22 is Y?",
+    "answer": "The difference is 0.0562.",
+    "evidence_hint": "0.1139 (COLL) - 0.0577 (MP)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the OTC and PD values when SR22 is Y?",
+    "answer": "The difference is 0.0562.",
+    "evidence_hint": "0.1139 (OTC) - 0.0577 (PD)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the UIM and UMBI values when SR22 is Y?",
+    "answer": "The difference is 0.0000.",
+    "evidence_hint": "0.0577 (UIM) - 0.0577 (UMBI)"
+  },
+  {
+    "level": "L3",
+    "question": "Are the values for ALL, COLL, and OTC identical when SR22 is Y?",
+    "answer": "Yes, they are all identical at 0.1139.",
+    "evidence_hint": "Compare ALL (0.1139), COLL (0.1139), and OTC (0.1139)"
+  },
+  {
+    "level": "L3",
+    "question": "Are the values for BI, MP, PD, UIM, and UMBI identical when SR22 is Y?",
+    "answer": "Yes, they are all identical at 0.0577.",
+    "evidence_hint": "Compare BI, MP, PD, UIM, UMBI values in row Y"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the ALL value to the BI value when SR22 is Y, rounded to two decimal places?",
+    "answer": "The ratio is 1.97.",
+    "evidence_hint": "0.1139 / 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the COLL value to the MP value when SR22 is Y, rounded to two decimal places?",
+    "answer": "The ratio is 1.97.",
+    "evidence_hint": "0.1139 / 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the OTC value to the PD value when SR22 is Y, rounded to two decimal places?",
+    "answer": "The ratio is 1.97.",
+    "evidence_hint": "0.1139 / 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all values in the Y row across the 8 coverage columns?",
+    "answer": "The total sum is 0.6302.",
+    "evidence_hint": "(3 * 0.1139) + (5 * 0.0577)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all values in the N row across the 8 coverage columns?",
+    "answer": "The total sum is 0.0000.",
+    "evidence_hint": "Sum of eight 0.0000 values"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage columns have the highest value when SR22 is Y?",
+    "answer": "ALL, COLL, and OTC tie for the highest value at 0.1139.",
+    "evidence_hint": "Compare all values in row Y, find maximums"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage columns have the lowest value when SR22 is Y?",
+    "answer": "BI, MP, PD, UIM, and UMBI tie for the lowest value at 0.0577.",
+    "evidence_hint": "Compare all values in row Y, find minimums"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the exact value 0.1139 appear in the table?",
+    "answer": "It appears 3 times.",
+    "evidence_hint": "Count occurrences of 0.1139 in row Y"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the exact value 0.0577 appear in the table?",
+    "answer": "It appears 5 times.",
+    "evidence_hint": "Count occurrences of 0.0577 in row Y"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the exact value 0.0000 appear in the table?",
+    "answer": "It appears 8 times.",
+    "evidence_hint": "Count occurrences of 0.0000 in row N"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average value of the 8 coverage columns when SR22 is Y, rounded to four decimal places?",
+    "answer": "The average is 0.0788.",
+    "evidence_hint": "0.6302 / 8"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average value of the 8 coverage columns when SR22 is N?",
+    "answer": "The average is 0.0000.",
+    "evidence_hint": "0.0000 / 8"
+  },
+  {
+    "level": "L3",
+    "question": "If a policy includes ALL, BI, and PD coverages, what is the total SR22 surcharge when SR22 is Y?",
+    "answer": "The total surcharge is 0.2293.",
+    "evidence_hint": "0.1139 (ALL) + 0.0577 (BI) + 0.0577 (PD)"
+  },
+  {
+    "level": "L3",
+    "question": "If a policy includes COLL, OTC, and UIM coverages, what is the total SR22 surcharge when SR22 is Y?",
+    "answer": "The total surcharge is 0.2855.",
+    "evidence_hint": "0.1139 (COLL) + 0.1139 (OTC) + 0.0577 (UIM)"
+  },
+  {
+    "level": "L3",
+    "question": "If a policy includes MP, UMBI, and ALL coverages, what is the total SR22 surcharge when SR22 is Y?",
+    "answer": "The total surcharge is 0.2293.",
+    "evidence_hint": "0.0577 (MP) + 0.0577 (UMBI) + 0.1139 (ALL)"
+  },
+  {
+    "level": "L3",
+    "question": "Is the surcharge for OTC strictly greater than the surcharge for PD when SR22 is Y?",
+    "answer": "Yes, 0.1139 is greater than 0.0577.",
+    "evidence_hint": "Compare OTC (0.1139) and PD (0.0577)"
+  },
+  {
+    "level": "L3",
+    "question": "Is the surcharge for BI strictly less than the surcharge for COLL when SR22 is Y?",
+    "answer": "Yes, 0.0577 is less than 0.1139.",
+    "evidence_hint": "Compare BI (0.0577) and COLL (0.1139)"
+  },
+  {
+    "level": "L3",
+    "question": "Does the SR22 status 'N' result in any positive surcharge for any coverage?",
+    "answer": "No, all values for status N are 0.0000.",
+    "evidence_hint": "Evaluate all values in row N for > 0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the ALL and BI values when SR22 is Y, rounded to four decimal places?",
+    "answer": "The product is 0.0066.",
+    "evidence_hint": "0.1139 * 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the COLL and MP values when SR22 is Y, rounded to four decimal places?",
+    "answer": "The product is 0.0066.",
+    "evidence_hint": "0.1139 * 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the OTC and PD values when SR22 is Y, rounded to four decimal places?",
+    "answer": "The product is 0.0066.",
+    "evidence_hint": "0.1139 * 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the UIM and UMBI values when SR22 is Y, rounded to four decimal places?",
+    "answer": "The product is 0.0033.",
+    "evidence_hint": "0.0577 * 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the ALL surcharge than the BI surcharge when SR22 is Y, expressed as a percentage of the BI surcharge (rounded to one decimal place)?",
+    "answer": "It is 97.4% larger.",
+    "evidence_hint": "(0.1139 - 0.0577) / 0.0577 * 100"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the COLL surcharge than the MP surcharge when SR22 is Y, expressed as a percentage of the MP surcharge (rounded to one decimal place)?",
+    "answer": "It is 97.4% larger.",
+    "evidence_hint": "(0.1139 - 0.0577) / 0.0577 * 100"
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the OTC surcharge than the PD surcharge when SR22 is Y, expressed as a percentage of the PD surcharge (rounded to one decimal place)?",
+    "answer": "It is 97.4% larger.",
+    "evidence_hint": "(0.1139 - 0.0577) / 0.0577 * 100"
+  },
+  {
+    "level": "L3",
+    "question": "What is the median value of the 8 coverage columns when SR22 is Y?",
+    "answer": "The median value is 0.0577.",
+    "evidence_hint": "Sort values: 0.0577 (x5), 0.1139 (x3). Middle values are 0.0577."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mode of the 8 coverage columns when SR22 is Y?",
+    "answer": "The mode is 0.0577.",
+    "evidence_hint": "0.0577 appears most frequently (5 times)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the values across the 8 coverage columns when SR22 is Y?",
+    "answer": "The range is 0.0562.",
+    "evidence_hint": "Maximum (0.1139) - Minimum (0.0577)"
+  },
+  {
+    "level": "L3",
+    "question": "If the surcharge for ALL was doubled when SR22 is Y, what would the new value be?",
+    "answer": "The new value would be 0.2278.",
+    "evidence_hint": "0.1139 * 2"
+  },
+  {
+    "level": "L3",
+    "question": "If the surcharge for BI was halved when SR22 is Y, what would the new value be?",
+    "answer": "The new value would be 0.02885.",
+    "evidence_hint": "0.0577 / 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage columns have a surcharge exactly equal to the mode of the Y row?",
+    "answer": "The columns are BI, MP, PD, UIM, and UMBI.",
+    "evidence_hint": "Mode is 0.0577. Identify columns with this value."
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage columns have a surcharge strictly greater than the median of the Y row?",
+    "answer": "The columns are ALL, COLL, and OTC.",
+    "evidence_hint": "Median is 0.0577. Identify columns > 0.0577."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer changes their SR22 status from N to Y, how much does their ALL surcharge increase?",
+    "answer": "The surcharge increases by 0.1139.",
+    "evidence_hint": "0.1139 (Y) - 0.0000 (N)"
+  },
+  {
+    "level": "L3",
+    "question": "If a customer changes their SR22 status from N to Y, how much does their BI surcharge increase?",
+    "answer": "The surcharge increases by 0.0577.",
+    "evidence_hint": "0.0577 (Y) - 0.0000 (N)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the surcharges for the first four coverage columns (ALL, BI, COLL, MP) when SR22 is Y?",
+    "answer": "The sum is 0.3432.",
+    "evidence_hint": "0.1139 + 0.0577 + 0.1139 + 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the surcharges for the last four coverage columns (OTC, PD, UIM, UMBI) when SR22 is Y?",
+    "answer": "The sum is 0.2870.",
+    "evidence_hint": "0.1139 + 0.0577 + 0.0577 + 0.0577"
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the sum of the first four coverage columns than the sum of the last four coverage columns when SR22 is Y?",
+    "answer": "It is 0.0562 greater.",
+    "evidence_hint": "0.3432 (first four) - 0.2870 (last four)"
+  },
+  {
+    "level": "L3",
+    "question": "If the values in the Y row were sorted in descending order, what would be the value in the 3rd position?",
+    "answer": "The value would be 0.1139.",
+    "evidence_hint": "Sorted descending: 0.1139, 0.1139, 0.1139, 0.0577... The 3rd is 0.1139."
+  }
+]

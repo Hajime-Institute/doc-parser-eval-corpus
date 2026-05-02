@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "STAR INSURANCE COMPANY",
+    "evidence_hint": "Top center text"
+  },
+  {
+    "level": "L1",
+    "question": "What program is this document providing base rates for?",
+    "answer": "REAL ESTATE APPRAISER PROGRAM - BASE RATES",
+    "evidence_hint": "Title text below company name"
+  },
+  {
+    "level": "L1",
+    "question": "What state is specified in the document?",
+    "answer": "CALIFORNIA",
+    "evidence_hint": "Text below program name"
+  },
+  {
+    "level": "L1",
+    "question": "What type of appraisers is this document for?",
+    "answer": "RESIDENTIAL APPRAISERS",
+    "evidence_hint": "Text below state name"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "TABLE 1 -APPRAISER ONLY",
+    "evidence_hint": "Header of the first table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 2?",
+    "answer": "TABLE 2 – APPRAISER/REALTOR",
+    "evidence_hint": "Header of the second table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum deductible for 1 appraiser in Table 1?",
+    "answer": "$1,000",
+    "evidence_hint": "Table 1, Row 1, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for 1 appraiser with limits of $500,000/$500,000 in Table 1?",
+    "answer": "$ 750",
+    "evidence_hint": "Table 1, Row 1, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for 1 appraiser with limits of $1,000,000/$1,000,000 in Table 1?",
+    "answer": "$ 850",
+    "evidence_hint": "Table 1, Row 1, Column 4"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for 1 appraiser with limits of $300,000/$300,000 in Table 1?",
+    "answer": "$ 550",
+    "evidence_hint": "Table 1, Row 1, Column 5"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum deductible for 5 appraisers in Table 1?",
+    "answer": "$2,500",
+    "evidence_hint": "Table 1, Row 5, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for 1 appraiser with limits of $500,000/$500,000 in Table 2?",
+    "answer": "$ 1,053",
+    "evidence_hint": "Table 2, Row 1, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for 1 appraiser with limits of $1,000,000/$1,000,000 in Table 2?",
+    "answer": "$ 1,188",
+    "evidence_hint": "Table 2, Row 1, Column 4"
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate for 1 appraiser with limits of $300,000/$300,000 in Table 2?",
+    "answer": "N/A",
+    "evidence_hint": "Table 2, Row 1, Column 5"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum deductible for 'EACH ADDITIONAL' appraiser in Table 2?",
+    "answer": "$2,500",
+    "evidence_hint": "Table 2, Row 'EACH ADDITIONAL', Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the document code at the bottom left?",
+    "answer": "Star-CA-REAP-RES-1",
+    "evidence_hint": "Bottom left footer"
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition code at the bottom right?",
+    "answer": "Ed. 0211",
+    "evidence_hint": "Bottom right footer"
+  },
+  {
+    "level": "L1",
+    "question": "How many appraisers are listed in the first row of Table 1?",
+    "answer": "1",
+    "evidence_hint": "Table 1, Row 1, Column 1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first column header in Table 1?",
+    "answer": "NUMBER OF APPRAISERS",
+    "evidence_hint": "Table 1, Column 1 header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the second column header in Table 1?",
+    "answer": "MINIMUM DEDUCTIBLE",
+    "evidence_hint": "Table 1, Column 2 header"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 4 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "3,400",
+    "evidence_hint": "Table 1, Row 4, Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 2 appraisers under the $500,000/$500,000 limits?",
+    "answer": "2,104",
+    "evidence_hint": "Table 2, Row 2, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum deductible for 3 appraisers in Table 1?",
+    "answer": "$1,000",
+    "evidence_hint": "Table 1, Row 3, Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum deductible for 4 appraisers in Table 2?",
+    "answer": "$1,000",
+    "evidence_hint": "Table 2, Row 4, Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "For Table 1, what is the rate for 'EACH ADDITIONAL' appraiser under the $300,000/$300,000 limits?",
+    "answer": "$550",
+    "evidence_hint": "Table 1, Row 'EACH ADDITIONAL', Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "For Table 2, what is the rate for 'EACH ADDITIONAL' appraiser under the $1,000,000/$1,000,000 limits?",
+    "answer": "$1,188",
+    "evidence_hint": "Table 2, Row 'EACH ADDITIONAL', Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 5 appraisers under the $500,000/$500,000 limits?",
+    "answer": "3,750",
+    "evidence_hint": "Table 1, Row 5, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 5 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "5,940",
+    "evidence_hint": "Table 2, Row 5, Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 3 appraisers under the $300,000/$300,000 limits in Table 1?",
+    "answer": "1,650",
+    "evidence_hint": "Table 1, Row 3, Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 4 appraisers under the $500,000/$500,000 limits in Table 2?",
+    "answer": "4,208",
+    "evidence_hint": "Table 2, Row 4, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 2 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "1,700",
+    "evidence_hint": "Table 1, Row 2, Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 3 appraisers under the $500,000/$500,000 limits?",
+    "answer": "3,156",
+    "evidence_hint": "Table 2, Row 3, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 4 appraisers under the $300,000/$300,000 limits in Table 1?",
+    "answer": "2,200",
+    "evidence_hint": "Table 1, Row 4, Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 2 appraisers under the $1,000,000/$1,000,000 limits in Table 2?",
+    "answer": "2,376",
+    "evidence_hint": "Table 2, Row 2, Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 3 appraisers under the $500,000/$500,000 limits?",
+    "answer": "2,250",
+    "evidence_hint": "Table 1, Row 3, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 4 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "4,752",
+    "evidence_hint": "Table 2, Row 4, Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 5 appraisers under the $300,000/$300,000 limits in Table 1?",
+    "answer": "2,750",
+    "evidence_hint": "Table 1, Row 5, Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 5 appraisers under the $500,000/$500,000 limits in Table 2?",
+    "answer": "4,612",
+    "evidence_hint": "Table 2, Row 5, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 'EACH ADDITIONAL' appraiser under the $500,000/$500,000 limits?",
+    "answer": "$750",
+    "evidence_hint": "Table 1, Row 'EACH ADDITIONAL', Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 'EACH ADDITIONAL' appraiser under the $500,000/$500,000 limits?",
+    "answer": "$1053",
+    "evidence_hint": "Table 2, Row 'EACH ADDITIONAL', Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 2 appraisers under the $300,000/$300,000 limits in Table 1?",
+    "answer": "1,100",
+    "evidence_hint": "Table 1, Row 2, Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum deductible for 2 appraisers in Table 1?",
+    "answer": "$1,000",
+    "evidence_hint": "Table 1, Row 2, Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum deductible for 5 appraisers in Table 2?",
+    "answer": "$2,500",
+    "evidence_hint": "Table 2, Row 5, Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 'EACH ADDITIONAL' appraiser under the $1,000,000/$1,000,000 limits?",
+    "answer": "$850",
+    "evidence_hint": "Table 1, Row 'EACH ADDITIONAL', Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 3 appraisers under the $300,000/$300,000 limits?",
+    "answer": "N/A",
+    "evidence_hint": "Table 2, Row 3, Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum deductible for 'EACH ADDITIONAL' appraiser in Table 1?",
+    "answer": "$2,500",
+    "evidence_hint": "Table 1, Row 'EACH ADDITIONAL', Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the minimum deductible for 1 appraiser in Table 2?",
+    "answer": "$1,000",
+    "evidence_hint": "Table 2, Row 1, Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what is the rate for 3 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "2,550",
+    "evidence_hint": "Table 1, Row 3, Column 4"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what is the rate for 5 appraisers under the $300,000/$300,000 limits?",
+    "answer": "N/A",
+    "evidence_hint": "Table 2, Row 5, Column 5"
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 4 appraisers under the $500,000/$500,000 limits in Table 1?",
+    "answer": "3,000",
+    "evidence_hint": "Table 1, Row 4, Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the rate for 2 appraisers than 1 appraiser under the $500,000/$500,000 limits in Table 1?",
+    "answer": "750",
+    "evidence_hint": "Table 1, $500k limits: 1,500 (2 appraisers) - 750 (1 appraiser) = 750"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, is the rate for 3 appraisers exactly three times the rate for 1 appraiser under the $500,000/$500,000 limits?",
+    "answer": "Yes, 3 * 750 = 2,250.",
+    "evidence_hint": "Table 1, $500k limits: 1 appraiser is 750, 3 appraisers is 2,250"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the difference in rate between 4 appraisers and 3 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "1,188",
+    "evidence_hint": "Table 2, $1M limits: 4,752 (4 appraisers) - 3,564 (3 appraisers) = 1,188"
+  },
+  {
+    "level": "L3",
+    "question": "For Table 1, what is the total rate for 5 appraisers under the $1,000,000/$1,000,000 limits plus the minimum deductible?",
+    "answer": "6,750",
+    "evidence_hint": "Table 1, 5 appraisers: 4,250 (rate) + 2,500 (deductible) = 6,750"
+  },
+  {
+    "level": "L3",
+    "question": "Which table has higher rates for 1 appraiser under the $500,000/$500,000 limits, Table 1 or Table 2?",
+    "answer": "Table 2",
+    "evidence_hint": "Table 1 is $750, Table 2 is $1,053"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, at what number of appraisers does the minimum deductible increase from $1,000 to $2,500?",
+    "answer": "At 5 appraisers",
+    "evidence_hint": "Table 1, Column 2: 1-4 is $1,000, 5 is $2,500"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, does the minimum deductible follow the same pattern as Table 1?",
+    "answer": "Yes, it is $1,000 for 1-4 appraisers and $2,500 for 5 and each additional.",
+    "evidence_hint": "Compare Column 2 in both tables"
+  },
+  {
+    "level": "L3",
+    "question": "What is the multiplier from 1 appraiser to 2 appraisers for the $1,000,000/$1,000,000 limits in Table 1?",
+    "answer": "2",
+    "evidence_hint": "Table 1, $1M limits: 1,700 / 850 = 2"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the difference in rate for 1 appraiser between the $1,000,000/$1,000,000 limits and the $500,000/$500,000 limits?",
+    "answer": "135",
+    "evidence_hint": "Table 2, 1 appraiser: 1,188 - 1,053 = 135"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference in rate for 5 appraisers between the $1,000,000/$1,000,000 limits and the $500,000/$500,000 limits?",
+    "answer": "500",
+    "evidence_hint": "Table 1, 5 appraisers: 4,250 - 3,750 = 500"
+  },
+  {
+    "level": "L3",
+    "question": "How much more does an APPRAISER/REALTOR pay for 2 appraisers under the $500,000/$500,000 limits compared to an APPRAISER ONLY?",
+    "answer": "604",
+    "evidence_hint": "Table 2 (2,104) - Table 1 (1,500) = 604"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the cost per appraiser for 4 appraisers under the $300,000/$300,000 limits?",
+    "answer": "550",
+    "evidence_hint": "Table 1, $300k limits: 2,200 / 4 = 550"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the cost per appraiser for 3 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "1,188",
+    "evidence_hint": "Table 2, $1M limits: 3,564 / 3 = 1,188"
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate for 'EACH ADDITIONAL' appraiser in Table 1 the same as the rate for 1 appraiser across all limits?",
+    "answer": "Yes, the rates are identical: $750, $850, and $550.",
+    "evidence_hint": "Compare Row 1 and Row 'EACH ADDITIONAL' in Table 1"
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate for 'EACH ADDITIONAL' appraiser in Table 2 the same as the rate for 1 appraiser across all limits?",
+    "answer": "Yes, the rates are identical: $1,053, $1,188, and N/A.",
+    "evidence_hint": "Compare Row 1 and Row 'EACH ADDITIONAL' in Table 2"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the total rate for 6 appraisers under the $500,000/$500,000 limits?",
+    "answer": "5,665",
+    "evidence_hint": "Table 2, $500k limits: 4,612 (5 appraisers) + 1,053 (each additional) = 5,665"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the total rate for 7 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "5,950",
+    "evidence_hint": "Table 1, $1M limits: 4,250 (5 appraisers) + 2 * 850 (each additional) = 5,950"
+  },
+  {
+    "level": "L3",
+    "question": "Which limits column in Table 2 is completely unavailable?",
+    "answer": "The LIMITS OF $300,000/$300,000 column.",
+    "evidence_hint": "Table 2, Column 5 is filled with N/A"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the rate for 4 appraisers to 2 appraisers under the $500,000/$500,000 limits in Table 1?",
+    "answer": "2",
+    "evidence_hint": "Table 1, $500k limits: 3,000 / 1,500 = 2"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the rate for 4 appraisers to 2 appraisers under the $1,000,000/$1,000,000 limits in Table 2?",
+    "answer": "2",
+    "evidence_hint": "Table 2, $1M limits: 4,752 / 2,376 = 2"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, how much does the rate increase for each additional appraiser added from 1 to 4 under the $300,000/$300,000 limits?",
+    "answer": "It increases by exactly 550 each time.",
+    "evidence_hint": "Table 1, $300k limits: 550, 1100, 1650, 2200"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for 2 appraisers and 1 appraiser under the $500,000/$500,000 limits in Table 2?",
+    "answer": "1,051",
+    "evidence_hint": "Table 2, $500k limits: 2,104 - 1,053 = 1,051"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate for 5 appraisers and 4 appraisers under the $500,000/$500,000 limits in Table 2?",
+    "answer": "404",
+    "evidence_hint": "Table 2, $500k limits: 4,612 - 4,208 = 404"
+  },
+  {
+    "level": "L3",
+    "question": "Is the difference between 5 and 4 appraisers in Table 2 ($500k limits) the same as the 'EACH ADDITIONAL' rate?",
+    "answer": "No, the difference is 404, while the additional rate is 1,053.",
+    "evidence_hint": "Table 2, $500k limits: 4,612 - 4,208 = 404 vs 1,053"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the difference between the rate for 5 appraisers and 4 appraisers under the $500,000/$500,000 limits?",
+    "answer": "750",
+    "evidence_hint": "Table 1, $500k limits: 3,750 - 3,000 = 750"
+  },
+  {
+    "level": "L3",
+    "question": "Is the difference between 5 and 4 appraisers in Table 1 ($500k limits) the same as the 'EACH ADDITIONAL' rate?",
+    "answer": "Yes, both are 750.",
+    "evidence_hint": "Table 1, $500k limits: 3,750 - 3,000 = 750, which matches the EACH ADDITIONAL rate"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the difference between the rate for 5 appraisers and 4 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "1,188",
+    "evidence_hint": "Table 2, $1M limits: 5,940 - 4,752 = 1,188"
+  },
+  {
+    "level": "L3",
+    "question": "Is the difference between 5 and 4 appraisers in Table 2 ($1M limits) the same as the 'EACH ADDITIONAL' rate?",
+    "answer": "Yes, both are 1,188.",
+    "evidence_hint": "Table 2, $1M limits: 5,940 - 4,752 = 1,188, which matches the EACH ADDITIONAL rate"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the minimum deductible for 5 appraisers compared to 4 appraisers in Table 1?",
+    "answer": "$1,500",
+    "evidence_hint": "Table 1, Column 2: $2,500 - $1,000 = $1,500"
+  },
+  {
+    "level": "L3",
+    "question": "If an APPRAISER ONLY firm has 3 appraisers and wants $1,000,000/$1,000,000 limits, what is their total cost including the minimum deductible?",
+    "answer": "$3,550",
+    "evidence_hint": "Table 1, 3 appraisers: 2,550 (rate) + 1,000 (deductible) = 3,550"
+  },
+  {
+    "level": "L3",
+    "question": "If an APPRAISER/REALTOR firm has 2 appraisers and wants $500,000/$500,000 limits, what is their total cost including the minimum deductible?",
+    "answer": "$3,104",
+    "evidence_hint": "Table 2, 2 appraisers: 2,104 (rate) + 1,000 (deductible) = 3,104"
+  },
+  {
+    "level": "L3",
+    "question": "Which table offers a $300,000/$300,000 limit option for 1 appraiser?",
+    "answer": "Table 1 - APPRAISER ONLY",
+    "evidence_hint": "Table 1 has values for $300k limits, Table 2 has N/A"
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest rate listed in Table 1 across all limits and number of appraisers?",
+    "answer": "4,250",
+    "evidence_hint": "Table 1, 5 appraisers, $1M limits"
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest rate listed in Table 2 across all limits and number of appraisers?",
+    "answer": "5,940",
+    "evidence_hint": "Table 2, 5 appraisers, $1M limits"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the highest rate in Table 2 compared to the highest rate in Table 1?",
+    "answer": "1,690",
+    "evidence_hint": "5,940 - 4,250 = 1,690"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the average rate per appraiser for 5 appraisers under the $500,000/$500,000 limits?",
+    "answer": "750",
+    "evidence_hint": "Table 1, $500k limits: 3,750 / 5 = 750"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the average rate per appraiser for 5 appraisers under the $1,000,000/$1,000,000 limits?",
+    "answer": "1,188",
+    "evidence_hint": "Table 2, $1M limits: 5,940 / 5 = 1,188"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the average rate per appraiser for 5 appraisers under the $500,000/$500,000 limits?",
+    "answer": "922.4",
+    "evidence_hint": "Table 2, $500k limits: 4,612 / 5 = 922.4"
+  },
+  {
+    "level": "L3",
+    "question": "Does the average rate per appraiser in Table 2 for $500,000/$500,000 limits drop when reaching 5 appraisers compared to 4 appraisers?",
+    "answer": "Yes, it drops from 1,052 to 922.4.",
+    "evidence_hint": "Table 2, $500k limits: 4,208/4 = 1,052; 4,612/5 = 922.4"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, does the average rate per appraiser change depending on the number of appraisers (from 1 to 5) for the $1,000,000/$1,000,000 limits?",
+    "answer": "No, it is always 850 per appraiser.",
+    "evidence_hint": "Table 1, $1M limits: 850, 1700, 2550, 3400, 4250 are all multiples of 850"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the 'EACH ADDITIONAL' rate between Table 2 and Table 1 for the $1,000,000/$1,000,000 limits?",
+    "answer": "$338",
+    "evidence_hint": "1,188 (Table 2) - 850 (Table 1) = 338"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the 'EACH ADDITIONAL' rate between Table 2 and Table 1 for the $500,000/$500,000 limits?",
+    "answer": "$303",
+    "evidence_hint": "1,053 (Table 2) - 750 (Table 1) = 303"
+  },
+  {
+    "level": "L3",
+    "question": "If a firm has 6 appraisers, what is the minimum deductible in Table 1?",
+    "answer": "$2,500",
+    "evidence_hint": "6 appraisers falls under 'EACH ADDITIONAL', which has a $2,500 deductible"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain monetary values in Table 1?",
+    "answer": "4 columns",
+    "evidence_hint": "MINIMUM DEDUCTIBLE and the three LIMITS columns all contain dollar amounts"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data (excluding headers) are in Table 2?",
+    "answer": "6 rows",
+    "evidence_hint": "Rows for 1, 2, 3, 4, 5, and EACH ADDITIONAL"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the rates for 1 appraiser across all three limits in Table 1?",
+    "answer": "2,150",
+    "evidence_hint": "Table 1, Row 1: 750 + 850 + 550 = 2,150"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the rates for 1 appraiser across the available limits in Table 2?",
+    "answer": "2,241",
+    "evidence_hint": "Table 2, Row 1: 1,053 + 1,188 = 2,241"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the rate for 2 appraisers under $300,000/$300,000 limits minus the rate for 1 appraiser under the same limits?",
+    "answer": "550",
+    "evidence_hint": "Table 1, $300k limits: 1,100 - 550 = 550"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, what is the rate for 3 appraisers under $1,000,000/$1,000,000 limits minus the rate for 2 appraisers under the same limits?",
+    "answer": "1,188",
+    "evidence_hint": "Table 2, $1M limits: 3,564 - 2,376 = 1,188"
+  },
+  {
+    "level": "L3",
+    "question": "Which table has a category that is completely marked as 'N/A'?",
+    "answer": "Table 2 - APPRAISER/REALTOR",
+    "evidence_hint": "Table 2 has N/A for all rows under the $300,000/$300,000 limits"
+  }
+]

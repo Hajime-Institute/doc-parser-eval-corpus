@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Employment and Social Developments in Europe 2024",
+    "evidence_hint": "Header text at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown on this document?",
+    "answer": "32",
+    "evidence_hint": "Page number located at the top right and bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Chart 1.16?",
+    "answer": "Real GDP growth, real GDHI growth and its main components",
+    "evidence_hint": "Title text directly above Chart 1.16."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Chart 1.17?",
+    "answer": "Prices of items continued to increase in 2023 compared to 2022 and 2021",
+    "evidence_hint": "Title text directly above Chart 1.17."
+  },
+  {
+    "level": "L1",
+    "question": "What was the percentage increase for food and beverages in 2023 according to the text?",
+    "answer": "12.6%",
+    "evidence_hint": "Text states: 'such as food and beverages (12.6%)'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the percentage increase for clothing and footwear in 2023?",
+    "answer": "4.4%",
+    "evidence_hint": "Text states: 'clothing and footwear (4.4%)'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the percentage increase for rents in 2023?",
+    "answer": "3.0%",
+    "evidence_hint": "Text states: 'and rents (3.0%)'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the percentage increase for electricity, gas and other fuels in 2023?",
+    "answer": "1.4%",
+    "evidence_hint": "Text states: 'prices grew less substantially for electricity, gas and other fuels (1.4%)'."
+  },
+  {
+    "level": "L1",
+    "question": "At what level did financial distress stagnate from May to December 2023?",
+    "answer": "17.1%",
+    "evidence_hint": "Text states: 'After stagnating at high levels, around 17.1%, from May to December 2023'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage did financial distress reach in July 2024?",
+    "answer": "16.2%",
+    "evidence_hint": "Text states: 'reaching 16.2% in July'."
+  },
+  {
+    "level": "L1",
+    "question": "What share of the population declared they needed to draw on savings in July 2024?",
+    "answer": "12.0%",
+    "evidence_hint": "Text states: 'the share of the population declaring that they needed to draw on savings reached 12.0%'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the population stated they were running into debt in July 2024?",
+    "answer": "4.2%",
+    "evidence_hint": "Text states: 'while 4.2% stated that they were running into debt'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for Chart 1.16?",
+    "answer": "% change on previous year",
+    "evidence_hint": "Vertical label on the left side of Chart 1.16."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source for Chart 1.17?",
+    "answer": "Eurostat data [prc_hicp_aind].",
+    "evidence_hint": "Source note below Chart 1.17."
+  },
+  {
+    "level": "L1",
+    "question": "What does the solid blue line represent in Chart 1.16?",
+    "answer": "Real GDHI",
+    "evidence_hint": "Legend in Chart 1.16 shows a solid blue line for Real GDHI."
+  },
+  {
+    "level": "L1",
+    "question": "What does the dashed dark blue line represent in Chart 1.16?",
+    "answer": "Real GDP",
+    "evidence_hint": "Legend in Chart 1.16 shows a dashed dark blue line for Real GDP."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 2022 in Chart 1.17?",
+    "answer": "Green",
+    "evidence_hint": "Legend in Chart 1.17 shows a green square for 2022."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 2023 in Chart 1.17?",
+    "answer": "Yellow",
+    "evidence_hint": "Legend in Chart 1.17 shows a yellow square for 2023."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents 2021 in Chart 1.17?",
+    "answer": "Blue",
+    "evidence_hint": "Legend in Chart 1.17 shows a blue square for 2021."
+  },
+  {
+    "level": "L1",
+    "question": "Which section is referenced regarding net social benefits stagnating in the second two quarters of 2023?",
+    "answer": "Section 3.6.",
+    "evidence_hint": "Text states: 'stagnated in the second two quarters (see Section 3.6.).'"
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.16, what two variables are represented by lines rather than bars?",
+    "answer": "Real GDHI and Real GDP.",
+    "evidence_hint": "Legend shows lines for Real GDHI and Real GDP, while other components are shown as colored bars."
+  },
+  {
+    "level": "L2",
+    "question": "According to the legend in Chart 1.16, which component is represented by a green bar and is noted as negative?",
+    "answer": "Taxes on income, wealth (negative)",
+    "evidence_hint": "Legend matches the green bar to the label 'Taxes on income, wealth (negative)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full subtitle of Chart 1.16?",
+    "answer": "Real GDHI and real GDP (% change on previous year), and contribution of GDHI components (pp), 2012-2023, EU",
+    "evidence_hint": "Text located immediately below the title of Chart 1.16."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full subtitle of Chart 1.17?",
+    "answer": "Price index of household final consumption expenditure (year-on-year change), by COICOP, HICP annual data, EU",
+    "evidence_hint": "Text located immediately below the title of Chart 1.17."
+  },
+  {
+    "level": "L2",
+    "question": "Which two Eurostat data sets are used for DG EMPL calculations in Chart 1.16?",
+    "answer": "[nasq_10_nf_tr] and [namq_10_gdp]",
+    "evidence_hint": "Source note below Chart 1.16 lists these two datasets."
+  },
+  {
+    "level": "L2",
+    "question": "What deflator is used to convert nominal GDHI into real GDHI in Chart 1.16?",
+    "answer": "The price index of household final consumption expenditure [prc_hicp_aind]",
+    "evidence_hint": "Note below Chart 1.16 explains the deflation method."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.17, which category comes immediately after 'Water supply' on the x-axis?",
+    "answer": "Electricity, gas and other fuels",
+    "evidence_hint": "Reading the x-axis labels from left to right in Chart 1.17."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.17, which category comes immediately before 'Motor cars'?",
+    "answer": "Passenger transport by underground and tram",
+    "evidence_hint": "Reading the x-axis labels from left to right in Chart 1.17."
+  },
+  {
+    "level": "L2",
+    "question": "What is the year-on-year change difference in percentage points for financial distress in July 2024 compared to one year before?",
+    "answer": "-1.0 pp",
+    "evidence_hint": "Text states: 'reaching 16.2% in July (-1.0 pp compared to one year before)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the year-on-year change difference in percentage points for people drawing on savings in July 2024?",
+    "answer": "-0.8 pp",
+    "evidence_hint": "Text states: 'reached 12.0% (-0.8 pp compared to the same month in 2023)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the year-on-year change difference in percentage points for people running into debt in July 2024?",
+    "answer": "-0.2 pp",
+    "evidence_hint": "Text states: 'while 4.2% stated that they were running into debt (-0.2 pp)'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which chart shows that the increase in energy poverty in 2023 was less pronounced compared to 2022?",
+    "answer": "Chart 1.17",
+    "evidence_hint": "End of the second paragraph references '(Chart 1.17)'."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart is referenced for the statistics on financial distress, drawing on savings, and running into debt?",
+    "answer": "Chart 1.18",
+    "evidence_hint": "End of the third paragraph references '(Chart 1.18)'."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.16, what are the minimum and maximum values on the y-axis?",
+    "answer": "-16 and 16",
+    "evidence_hint": "The y-axis scale in Chart 1.16 ranges from -16 at the bottom to 16 at the top."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.17, what are the minimum and maximum values on the y-axis?",
+    "answer": "-10 and 50",
+    "evidence_hint": "The y-axis scale in Chart 1.17 ranges from -10 at the bottom to 50 at the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first and last year shown on the x-axis of Chart 1.16?",
+    "answer": "2012 and 2023",
+    "evidence_hint": "The x-axis labels start at 2012 and end at 2023."
+  },
+  {
+    "level": "L2",
+    "question": "What specific quarters are labeled on the x-axis of Chart 1.16 for each year?",
+    "answer": "Q1 and Q3",
+    "evidence_hint": "The x-axis explicitly labels 'Q1' and 'Q3' above each year."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.17, what classification system is used to select consumption items?",
+    "answer": "Classification of individual consumption by purpose (COICOP)",
+    "evidence_hint": "Note below Chart 1.17 defines the acronym COICOP."
+  },
+  {
+    "level": "L2",
+    "question": "What does HICP provide according to the note in Chart 1.17?",
+    "answer": "Comparable measures of inflation for the countries and country groups for which it is produced.",
+    "evidence_hint": "Note below Chart 1.17 explains the purpose of HICP."
+  },
+  {
+    "level": "L2",
+    "question": "Which two components in Chart 1.16's legend start with the word 'Compensation'?",
+    "answer": "Compensation of employees and Compensation of self-employed",
+    "evidence_hint": "The first two items in the legend of Chart 1.16."
+  },
+  {
+    "level": "L2",
+    "question": "Which three components in Chart 1.16's legend start with the word 'Net'?",
+    "answer": "Net property income, Net other current transfers, Net social benefits",
+    "evidence_hint": "Items 3, 4, and 5 in the legend of Chart 1.16."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what likely eased the financial pressure stemming from energy consumption for lower-income households?",
+    "answer": "Prices grew less substantially for electricity, gas and other fuels (1.4%).",
+    "evidence_hint": "Text states this directly in the second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What specific demographic is mentioned as spending a large share of their income on essential consumption items?",
+    "answer": "Households, especially those with lower incomes",
+    "evidence_hint": "Text states: 'especially those with lower incomes, which spend a large share of their income on essential consumption items'."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.17, how many years of data are compared for each item?",
+    "answer": "Three years (2021, 2022, and 2023)",
+    "evidence_hint": "The legend and title indicate data for 2021, 2022, and 2023."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.16, what color is used for 'Net other current transfers'?",
+    "answer": "Red",
+    "evidence_hint": "Legend matches the red bar to 'Net other current transfers'."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 1.16, what color is used for 'Net property income'?",
+    "answer": "Light blue",
+    "evidence_hint": "Legend matches the light blue bar to 'Net property income'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first item listed in the legend of Chart 1.16?",
+    "answer": "Compensation of employees",
+    "evidence_hint": "Top item in the legend on the right side of Chart 1.16."
+  },
+  {
+    "level": "L2",
+    "question": "What is the last item listed on the x-axis of Chart 1.17?",
+    "answer": "Insurance",
+    "evidence_hint": "Far right label on the x-axis of Chart 1.17."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first item listed on the x-axis of Chart 1.17?",
+    "answer": "All-items HICP",
+    "evidence_hint": "Far left label on the x-axis of Chart 1.17."
+  },
+  {
+    "level": "L2",
+    "question": "In the text about financial distress, what specific months are mentioned for the year 2023?",
+    "answer": "May to December",
+    "evidence_hint": "Text states: 'from May to December 2023, financial distress slightly declined'."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which consumption item had the highest price index increase in 2022?",
+    "answer": "Electricity, gas and other fuels.",
+    "evidence_hint": "Visual comparison shows its green bar is the tallest, reaching near 40 on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which consumption item had the highest price index increase in 2023?",
+    "answer": "Food and non-alcoholic beverages.",
+    "evidence_hint": "Visual comparison shows its yellow bar is the tallest among all 2023 data points."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart 1.16, in which year did Real GDP experience its sharpest decline?",
+    "answer": "2020.",
+    "evidence_hint": "The dashed dark blue line drops sharply to its lowest point (near -14) in the year 2020."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, how does the Real GDP growth compare to Real GDHI growth during the sharp drop in 2020?",
+    "answer": "Real GDP dropped much more significantly (near -14%) compared to Real GDHI, which only dropped slightly below 0.",
+    "evidence_hint": "Comparing the dashed line (GDP) to the solid line (GDHI) during the 2020 trough."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, what component provided the largest positive contribution during the sharp GDP drop in 2020?",
+    "answer": "Net social benefits.",
+    "evidence_hint": "The tall yellow bar is the largest positive component during the 2020 trough."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, for 'Fuels and lubricants for personal transport equipment', how did the price change in 2023 compare to 2022?",
+    "answer": "The price decreased in 2023 (negative yellow bar) compared to a large increase in 2022 (tall green bar).",
+    "evidence_hint": "Comparing the green and yellow bars for this specific category."
+  },
+  {
+    "level": "L3",
+    "question": "Which item in Chart 1.17 shows a negative year-on-year change for 2023?",
+    "answer": "Fuels and lubricants for personal transport equipment.",
+    "evidence_hint": "It is the only category with a yellow bar extending below the zero line."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, compare the 2022 and 2023 inflation for 'Food and non-alcoholic beverages'. Which year was higher?",
+    "answer": "2023 was higher.",
+    "evidence_hint": "The yellow bar (2023) is taller than the green bar (2022) for this category."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, compare the 2022 and 2023 inflation for 'Electricity, gas and other fuels'. Which year was higher?",
+    "answer": "2022 was significantly higher.",
+    "evidence_hint": "The green bar (2022) is near 40, while the yellow bar (2023) is very small."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the total percentage point drop in financial distress from the stagnated level in 2023 to July 2024?",
+    "answer": "0.9 percentage points.",
+    "evidence_hint": "Calculated by subtracting 16.2% (July 2024) from 17.1% (stagnated level in 2023)."
+  },
+  {
+    "level": "L3",
+    "question": "If the share of the population drawing on savings was 12.0% in July 2024 after a -0.8 pp change from the previous year, what was the share in July 2023?",
+    "answer": "12.8%.",
+    "evidence_hint": "Calculated by reversing the change: 12.0% - (-0.8 pp) = 12.8%."
+  },
+  {
+    "level": "L3",
+    "question": "If 4.2% stated they were running into debt in July 2024 after a -0.2 pp change from the previous year, what was the percentage in July 2023?",
+    "answer": "4.4%.",
+    "evidence_hint": "Calculated by reversing the change: 4.2% - (-0.2 pp) = 4.4%."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, during the recovery peak in 2021, which line reached a higher peak: Real GDP or Real GDHI?",
+    "answer": "Real GDP reached a higher peak.",
+    "evidence_hint": "The dashed line (Real GDP) spikes above 12, while the solid line (Real GDHI) remains much lower."
+  },
+  {
+    "level": "L3",
+    "question": "For 'Telephone and telefax services' in Chart 1.17, in which year was the price index change negative?",
+    "answer": "2021.",
+    "evidence_hint": "The blue bar (2021) for this category extends below the zero line."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which two categories have green bars (2022) that exceed 20 on the y-axis?",
+    "answer": "Electricity, gas and other fuels, and Fuels and lubricants for personal transport equipment.",
+    "evidence_hint": "Visual inspection shows only these two categories have green bars taller than the 20 mark."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart 1.16, how many times does the Real GDP growth line cross the zero axis between 2012 and 2019?",
+    "answer": "Once.",
+    "evidence_hint": "It starts below zero in 2012, crosses above zero in late 2013, and stays positive until 2020."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, what is the general trend of 'Taxes on income, wealth (negative)' during periods of high Real GDP growth (e.g., 2021)?",
+    "answer": "The green bars extend further downwards, indicating a larger negative contribution.",
+    "evidence_hint": "Visual correlation between the high dashed line and deep green bars in 2021."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, food and beverages increased by 12.6% and rents by 3.0% in 2023. How much higher was the increase for food and beverages compared to rents?",
+    "answer": "9.6 percentage points.",
+    "evidence_hint": "Calculated as 12.6% - 3.0% = 9.6%."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, does 'Clothing and footwear' show an increasing or decreasing trend in price index growth from 2021 to 2023?",
+    "answer": "Increasing trend.",
+    "evidence_hint": "The bars get progressively taller from blue (2021) to green (2022) to yellow (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, how does the 2023 price index change for 'Household appliances' compare to 'Household furniture'?",
+    "answer": "The increase for Household furniture was higher.",
+    "evidence_hint": "The yellow bar for Household furniture is taller than the yellow bar for Household appliances."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between easing inflation and financial distress?",
+    "answer": "In the context of easing inflation, the proportion of people reporting financial distress experienced a decline.",
+    "evidence_hint": "Direct synthesis of the first sentence in the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, during the period of 2014 to 2019, which component consistently provides the largest positive contribution to GDHI?",
+    "answer": "Compensation of employees.",
+    "evidence_hint": "The purple bars are consistently the tallest positive bars during this timeframe."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which year generally exhibits the lowest price index changes across most items?",
+    "answer": "2021.",
+    "evidence_hint": "The blue bars (2021) are mostly the shortest or negative across the categories."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, what happens to 'Net social benefits' immediately after the sharp spike in 2020?",
+    "answer": "They become negative in 2021.",
+    "evidence_hint": "The yellow bars drop below the zero line in 2021 following the tall positive bars in 2020."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, why did the 1.4% growth in electricity, gas and other fuels likely ease financial pressure?",
+    "answer": "Because prices grew less substantially compared to other essential items, easing the pressure stemming from energy consumption.",
+    "evidence_hint": "Reasoning based on the text comparing the 1.4% growth to higher growth in food and rents."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, compare the 2023 growth of 'Actual rentals paid by tenants' to 'Water supply'. Which is higher?",
+    "answer": "Water supply.",
+    "evidence_hint": "The yellow bar for Water supply is taller than the yellow bar for Actual rentals paid by tenants."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart 1.16, what is the approximate peak value of Real GDP growth in 2021?",
+    "answer": "Approximately 14%.",
+    "evidence_hint": "The dashed line peaks exactly halfway between the 12 and 16 marks on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart 1.16, what is the approximate lowest value of Real GDP growth in 2020?",
+    "answer": "Approximately -14%.",
+    "evidence_hint": "The dashed line drops to a point halfway between -12 and -16 on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which item has the tallest blue bar (highest increase in 2021)?",
+    "answer": "Fuels and lubricants for personal transport equipment.",
+    "evidence_hint": "Visual comparison shows its blue bar is the tallest among all 2021 data points."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which item has the tallest yellow bar (highest increase in 2023)?",
+    "answer": "Food and non-alcoholic beverages.",
+    "evidence_hint": "Visual comparison shows its yellow bar is the tallest among all 2023 data points."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what was the difference in percentage points between the share of the population drawing on savings and those running into debt in July 2024?",
+    "answer": "7.8 percentage points.",
+    "evidence_hint": "Calculated as 12.0% (drawing on savings) - 4.2% (running into debt) = 7.8%."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, during the last two quarters of 2023, what is the visual status of the Real GDHI line?",
+    "answer": "It is relatively flat and close to the zero line.",
+    "evidence_hint": "Visual trend analysis of the solid blue line at the far right of the chart, reflecting the text's statement that it stagnated."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, how does the 2022 price change for 'Motor cars' compare to 2023?",
+    "answer": "The 2022 change was higher than the 2023 change.",
+    "evidence_hint": "The green bar (2022) is taller than the yellow bar (2023) for Motor cars."
+  },
+  {
+    "level": "L3",
+    "question": "For the 'Insurance' category in Chart 1.17, which year had the highest price index change?",
+    "answer": "2023.",
+    "evidence_hint": "The yellow bar (2023) is the tallest of the three bars for the Insurance category."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, what is the relationship between 'Compensation of employees' and 'Taxes on income, wealth (negative)'?",
+    "answer": "They generally mirror each other; when compensation is large and positive, taxes are large and negative.",
+    "evidence_hint": "Visual correlation between the tall purple bars (up) and deep green bars (down)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the combined percentage of the population either drawing on savings or running into debt in July 2024?",
+    "answer": "16.2%.",
+    "evidence_hint": "Calculated as 12.0% + 4.2% = 16.2%."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, for the 'Recreation and culture' category, what is the trend over the three years?",
+    "answer": "The price index change increases each year.",
+    "evidence_hint": "The bars grow progressively taller from 2021 (blue) to 2022 (green) to 2023 (yellow)."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, for the 'Education' category, what is the trend over the three years?",
+    "answer": "The price index change increases each year.",
+    "evidence_hint": "The bars grow progressively taller from 2021 (blue) to 2022 (green) to 2023 (yellow)."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which category shows a yellow bar (2023) that is roughly double the height of its green bar (2022)?",
+    "answer": "Food and non-alcoholic beverages.",
+    "evidence_hint": "Visual ratio estimation: the green bar is around 6, and the yellow bar is above 12."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, how many full years are shown on the x-axis?",
+    "answer": "12 full years.",
+    "evidence_hint": "Counting the years labeled from 2012 to 2023 inclusive."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, what is the frequency of the data points plotted on the x-axis?",
+    "answer": "Quarterly.",
+    "evidence_hint": "Deduction from the axis ticks and labels showing 'Q1' and 'Q3', indicating four data points per year."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if financial distress was 17.1% in December 2023 and 16.2% in July 2024, did it decline more or less than 1 percentage point during this specific 7-month period?",
+    "answer": "It declined by exactly 0.9 percentage points, which is less than 1 percentage point.",
+    "evidence_hint": "Calculation: 17.1 - 16.2 = 0.9, comparing the result to 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, compare 'Child care services' and 'Retirement homes for elderly persons and residences for disabled persons' for 2023. Which had a higher increase?",
+    "answer": "Retirement homes for elderly persons and residences for disabled persons.",
+    "evidence_hint": "The yellow bar for Retirement homes is taller than the yellow bar for Child care services."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, during 2012 and early 2013, what was the state of Real GDP growth?",
+    "answer": "It was negative.",
+    "evidence_hint": "The dashed line representing Real GDP is below the zero axis during this period."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, which category is positioned exactly in the middle of the x-axis?",
+    "answer": "Health.",
+    "evidence_hint": "Counting the 18 categories, 'Health' is the 9th category, placing it in the middle."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of people drawing on savings to people running into debt in July 2024?",
+    "answer": "Approximately 2.86 to 1.",
+    "evidence_hint": "Calculated as 12.0% / 4.2% = 2.857."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, which component's positive contribution is most visually prominent during the 2021 recovery period?",
+    "answer": "Compensation of employees.",
+    "evidence_hint": "The large purple bars are the tallest positive components during 2021."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.17, for 'All-items HICP', how does 2023 compare to 2022?",
+    "answer": "The 2023 increase is lower than the 2022 increase.",
+    "evidence_hint": "The yellow bar (2023) is shorter than the green bar (2022) for All-items HICP."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 1.16, what is the only component that consistently shows a negative contribution during normal growth periods like 2015-2019?",
+    "answer": "Taxes on income, wealth (negative).",
+    "evidence_hint": "The green bars are consistently below the zero line during these years."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and Chart 1.17, why is the yellow bar for 'Electricity, gas and other fuels' so much shorter than its green bar?",
+    "answer": "Because the price grew less substantially in 2023 (1.4%) compared to a massive spike in 2022, easing inflationary pressure.",
+    "evidence_hint": "Synthesis of the text explaining the 1.4% growth and visual comparison of the bars."
+  }
+]

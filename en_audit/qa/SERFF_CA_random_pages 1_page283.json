@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the effective date of the manual?",
+    "answer": "The effective date is February 1, 2009.",
+    "evidence_hint": "Header text 'Effective February 1, 2009'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "The page number is Page R-37.",
+    "evidence_hint": "Header text 'Page R-37'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the reprint number of this manual?",
+    "answer": "It is the 14th Reprint.",
+    "evidence_hint": "Header text '14th Reprint'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the manual?",
+    "answer": "The title is CALIFORNIA WORKERS COMPENSATION AND EMPLOYERS LIABILITY INSURANCE MANUAL.",
+    "evidence_hint": "Top header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the short rate portion of the loss constant?",
+    "answer": "It is Not applicable.",
+    "evidence_hint": "Line f: 'Short rate portion of loss constant = Not applicable.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the short rate portion of the expense constant?",
+    "answer": "It is $140 x $.80 = $112.",
+    "evidence_hint": "Line g: 'Short rate portion of expense constant = $140 x $.80 = $112.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the total premium for the canceled policy?",
+    "answer": "The total premium is $412.",
+    "evidence_hint": "Line h: 'Total premium for canceled policy = $412.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum premium?",
+    "answer": "The minimum premium is $178.",
+    "evidence_hint": "Line i: 'Minimum premium = $178.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table A?",
+    "answer": "The title is A. SHORT RATE CANCELLATION TABLE FOR TERM OF ONE YEAR.",
+    "evidence_hint": "Section A header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 1 day policy in force?",
+    "answer": "The percent is 5%.",
+    "evidence_hint": "Table row '1' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 2 days policy in force?",
+    "answer": "The percent is 6%.",
+    "evidence_hint": "Table row '2' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 3-4 days policy in force?",
+    "answer": "The percent is 7%.",
+    "evidence_hint": "Table row '3 - 4' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 5-6 days policy in force?",
+    "answer": "The percent is 8%.",
+    "evidence_hint": "Table row '5 - 6' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 7-8 days policy in force?",
+    "answer": "The percent is 9%.",
+    "evidence_hint": "Table row '7 - 8' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 9-10 days policy in force?",
+    "answer": "The percent is 10%.",
+    "evidence_hint": "Table row '9 -10' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 11-12 days policy in force?",
+    "answer": "The percent is 11%.",
+    "evidence_hint": "Table row '11 -12' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 13-14 days policy in force?",
+    "answer": "The percent is 12%.",
+    "evidence_hint": "Table row '13 -14' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 15-16 days policy in force?",
+    "answer": "The percent is 13%.",
+    "evidence_hint": "Table row '15 -16' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 17-18 days policy in force?",
+    "answer": "The percent is 14%.",
+    "evidence_hint": "Table row '17 -18' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the percent of one year premium for 19-20 days policy in force?",
+    "answer": "The percent is 15%.",
+    "evidence_hint": "Table row '19 -20' under 'Days Policy In Force'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(1 mo.)'?",
+    "answer": "The day range is 30- 32.",
+    "evidence_hint": "Table entry '30- 32 (1 mo.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(2 mos.)'?",
+    "answer": "The day range is 59- 62.",
+    "evidence_hint": "Table entry '59- 62 (2 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(3 mos.)'?",
+    "answer": "The day range is 88- 91.",
+    "evidence_hint": "Table entry '88- 91 (3 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(4 mos.)'?",
+    "answer": "The day range is 121-124.",
+    "evidence_hint": "Table entry '121-124 (4 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(5 mos.)'?",
+    "answer": "The day range is 150-153.",
+    "evidence_hint": "Table entry '150-153 (5 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(6 mos.)'?",
+    "answer": "The day range is 179-182.",
+    "evidence_hint": "Table entry '179-182 (6 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(7 mos.)'?",
+    "answer": "The day range is 210-214.",
+    "evidence_hint": "Table entry '210-214 (7 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(8 mos.)'?",
+    "answer": "The day range is 242-246.",
+    "evidence_hint": "Table entry '242-246 (8 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(9 mos.)'?",
+    "answer": "The day range is 270-273.",
+    "evidence_hint": "Table entry '270-273 (9 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(10 mos.)'?",
+    "answer": "The day range is 302-305.",
+    "evidence_hint": "Table entry '302-305 (10 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(11 mos.)'?",
+    "answer": "The day range is 333-337.",
+    "evidence_hint": "Table entry '333-337 (11 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "Which day range corresponds to '(12 mos.)'?",
+    "answer": "The day range is 361-365.",
+    "evidence_hint": "Table entry '361-365 (12 mos.)'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(1 mo.)'?",
+    "answer": "The percent is 19%.",
+    "evidence_hint": "Lookup '30- 32 (1 mo.)', corresponding premium is 19"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(2 mos.)'?",
+    "answer": "The percent is 27%.",
+    "evidence_hint": "Lookup '59- 62 (2 mos.)', corresponding premium is 27"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(3 mos.)'?",
+    "answer": "The percent is 35%.",
+    "evidence_hint": "Lookup '88- 91 (3 mos.)', corresponding premium is 35"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(4 mos.)'?",
+    "answer": "The percent is 44%.",
+    "evidence_hint": "Lookup '121-124 (4 mos.)', corresponding premium is 44"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(5 mos.)'?",
+    "answer": "The percent is 52%.",
+    "evidence_hint": "Lookup '150-153 (5 mos.)', corresponding premium is 52"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(6 mos.)'?",
+    "answer": "The percent is 60%.",
+    "evidence_hint": "Lookup '179-182 (6 mos.)', corresponding premium is 60"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(7 mos.)'?",
+    "answer": "The percent is 67%.",
+    "evidence_hint": "Lookup '210-214 (7 mos.)', corresponding premium is 67"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(8 mos.)'?",
+    "answer": "The percent is 74%.",
+    "evidence_hint": "Lookup '242-246 (8 mos.)', corresponding premium is 74"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(9 mos.)'?",
+    "answer": "The percent is 80%.",
+    "evidence_hint": "Lookup '270-273 (9 mos.)', corresponding premium is 80"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(10 mos.)'?",
+    "answer": "The percent is 87%.",
+    "evidence_hint": "Lookup '302-305 (10 mos.)', corresponding premium is 87"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(11 mos.)'?",
+    "answer": "The percent is 94%.",
+    "evidence_hint": "Lookup '333-337 (11 mos.)', corresponding premium is 94"
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of one year premium for the day range corresponding to '(12 mos.)'?",
+    "answer": "The percent is 100%.",
+    "evidence_hint": "Lookup '361-365 (12 mos.)', corresponding premium is 100"
+  },
+  {
+    "level": "L2",
+    "question": "If a policy is in force for exactly 100 days, what is the percent of one year premium?",
+    "answer": "The percent is 38%.",
+    "evidence_hint": "100 falls in the range '99-102', which corresponds to 38"
+  },
+  {
+    "level": "L2",
+    "question": "If a policy is in force for exactly 200 days, what is the percent of one year premium?",
+    "answer": "The percent is 64%.",
+    "evidence_hint": "200 falls in the range '197-200', which corresponds to 64"
+  },
+  {
+    "level": "L2",
+    "question": "If a policy is in force for exactly 300 days, what is the percent of one year premium?",
+    "answer": "The percent is 86%.",
+    "evidence_hint": "300 falls in the range '297-301', which corresponds to 86"
+  },
+  {
+    "level": "L2",
+    "question": "What is the day range for a 50% premium?",
+    "answer": "The day range is 143-146.",
+    "evidence_hint": "Lookup premium 50, corresponding days are 143-146"
+  },
+  {
+    "level": "L2",
+    "question": "What is the day range for a 75% premium?",
+    "answer": "The day range is 247-250.",
+    "evidence_hint": "Lookup premium 75, corresponding days are 247-250"
+  },
+  {
+    "level": "L2",
+    "question": "What is the day range for a 25% premium?",
+    "answer": "The day range is 52- 54.",
+    "evidence_hint": "Lookup premium 25, corresponding days are 52- 54"
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(1 mo.)' range to the '(2 mos.)' range?",
+    "answer": "It increases by 8 percentage points.",
+    "evidence_hint": "1 mo = 19%, 2 mos = 27%. 27 - 19 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(2 mos.)' range to the '(3 mos.)' range?",
+    "answer": "It increases by 8 percentage points.",
+    "evidence_hint": "2 mos = 27%, 3 mos = 35%. 35 - 27 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(3 mos.)' range to the '(4 mos.)' range?",
+    "answer": "It increases by 9 percentage points.",
+    "evidence_hint": "3 mos = 35%, 4 mos = 44%. 44 - 35 = 9."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(4 mos.)' range to the '(5 mos.)' range?",
+    "answer": "It increases by 8 percentage points.",
+    "evidence_hint": "4 mos = 44%, 5 mos = 52%. 52 - 44 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(5 mos.)' range to the '(6 mos.)' range?",
+    "answer": "It increases by 8 percentage points.",
+    "evidence_hint": "5 mos = 52%, 6 mos = 60%. 60 - 52 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(6 mos.)' range to the '(7 mos.)' range?",
+    "answer": "It increases by 7 percentage points.",
+    "evidence_hint": "6 mos = 60%, 7 mos = 67%. 67 - 60 = 7."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(7 mos.)' range to the '(8 mos.)' range?",
+    "answer": "It increases by 7 percentage points.",
+    "evidence_hint": "7 mos = 67%, 8 mos = 74%. 74 - 67 = 7."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(8 mos.)' range to the '(9 mos.)' range?",
+    "answer": "It increases by 6 percentage points.",
+    "evidence_hint": "8 mos = 74%, 9 mos = 80%. 80 - 74 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(9 mos.)' range to the '(10 mos.)' range?",
+    "answer": "It increases by 7 percentage points.",
+    "evidence_hint": "9 mos = 80%, 10 mos = 87%. 87 - 80 = 7."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(10 mos.)' range to the '(11 mos.)' range?",
+    "answer": "It increases by 7 percentage points.",
+    "evidence_hint": "10 mos = 87%, 11 mos = 94%. 94 - 87 = 7."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the premium increase from the '(11 mos.)' range to the '(12 mos.)' range?",
+    "answer": "It increases by 6 percentage points.",
+    "evidence_hint": "11 mos = 94%, 12 mos = 100%. 100 - 94 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the starting day between the '(6 mos.)' range and the '(1 mo.)' range?",
+    "answer": "The difference is 149 days.",
+    "evidence_hint": "6 mos starts at 179. 1 mo starts at 30. 179 - 30 = 149."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the ending day between the '(12 mos.)' range and the '(11 mos.)' range?",
+    "answer": "The difference is 28 days.",
+    "evidence_hint": "12 mos ends at 365. 11 mos ends at 337. 365 - 337 = 28."
+  },
+  {
+    "level": "L3",
+    "question": "If the short rate portion of the expense constant is calculated as $140 x $.80, what would the result be if the multiplier was $.50 instead?",
+    "answer": "The result would be $70.",
+    "evidence_hint": "$140 x $.50 = $70."
+  },
+  {
+    "level": "L3",
+    "question": "The total premium for the canceled policy is $412. If the minimum premium of $178 was applicable and added to it, what would be the sum?",
+    "answer": "The sum would be $590.",
+    "evidence_hint": "$412 + $178 = $590."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct day ranges are listed in the first column of the table (from 1 to 103-105)?",
+    "answer": "There are 35 distinct day ranges.",
+    "evidence_hint": "Counting the rows in the first column yields 35."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct day ranges are listed in the second column of the table (from 106-109 to 242-246)?",
+    "answer": "There are 35 distinct day ranges.",
+    "evidence_hint": "Percentages go from 40 to 74. 74 - 40 + 1 = 35."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct day ranges are listed in the third column of the table (from 247-250 to 361-365)?",
+    "answer": "There are 26 distinct day ranges.",
+    "evidence_hint": "Percentages go from 75 to 100. 100 - 75 + 1 = 26."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of distinct day ranges listed across all three columns of the table?",
+    "answer": "There are 96 distinct day ranges.",
+    "evidence_hint": "35 (col 1) + 35 (col 2) + 26 (col 3) = 96."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three columns contains the day range for '(6 mos.)'?",
+    "answer": "The second column contains it.",
+    "evidence_hint": "179-182 (6 mos.) is located in the middle column."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three columns contains the day range for '(9 mos.)'?",
+    "answer": "The third column contains it.",
+    "evidence_hint": "270-273 (9 mos.) is located in the rightmost column."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three columns contains the day range for '(2 mos.)'?",
+    "answer": "The first column contains it.",
+    "evidence_hint": "59- 62 (2 mos.) is located in the leftmost column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the percent premium for '(6 mos.)' to the percent premium for '(2 mos.)'?",
+    "answer": "The ratio is 60 to 27 (or 20:9).",
+    "evidence_hint": "6 mos is 60%, 2 mos is 27%. 60 / 27."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percent premium between the maximum days (361-365) and the minimum days (1)?",
+    "answer": "The difference is 95 percentage points.",
+    "evidence_hint": "100% (for 361-365) - 5% (for 1) = 95%."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy is in force for exactly half a year (182 days), what is the corresponding percent premium?",
+    "answer": "The corresponding percent premium is 60%.",
+    "evidence_hint": "182 falls in the range 179-182 (6 mos.), which is 60%."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy is in force for exactly one quarter of a year (91 days), what is the corresponding percent premium?",
+    "answer": "The corresponding percent premium is 35%.",
+    "evidence_hint": "91 falls in the range 88-91 (3 mos.), which is 35%."
+  },
+  {
+    "level": "L3",
+    "question": "If a policy is in force for exactly three quarters of a year (273 days), what is the corresponding percent premium?",
+    "answer": "The corresponding percent premium is 80%.",
+    "evidence_hint": "273 falls in the range 270-273 (9 mos.), which is 80%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percent premiums for '(1 mo.)', '(2 mos.)', and '(3 mos.)'?",
+    "answer": "The sum is 81%.",
+    "evidence_hint": "19% + 27% + 35% = 81%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percent premiums for '(4 mos.)', '(5 mos.)', and '(6 mos.)'?",
+    "answer": "The sum is 156%.",
+    "evidence_hint": "44% + 52% + 60% = 156%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percent premiums for '(7 mos.)', '(8 mos.)', and '(9 mos.)'?",
+    "answer": "The sum is 221%.",
+    "evidence_hint": "67% + 74% + 80% = 221%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percent premiums for '(10 mos.)', '(11 mos.)', and '(12 mos.)'?",
+    "answer": "The sum is 281%.",
+    "evidence_hint": "87% + 94% + 100% = 281%."
+  },
+  {
+    "level": "L3",
+    "question": "Is the absolute increase in percent premium from 1 day to 2 days the same as from 2 days to 3-4 days?",
+    "answer": "Yes, both increase by 1 percentage point.",
+    "evidence_hint": "6% - 5% = 1%, and 7% - 6% = 1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of days a policy can be in force to still qualify for a 10% premium?",
+    "answer": "The maximum is 10 days.",
+    "evidence_hint": "The range for 10% is 9-10 days."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum number of days a policy must be in force to reach a 50% premium?",
+    "answer": "The minimum is 143 days.",
+    "evidence_hint": "The range for 50% is 143-146 days."
+  },
+  {
+    "level": "L3",
+    "question": "What is the minimum number of days a policy must be in force to reach a 90% premium?",
+    "answer": "The minimum is 315 days.",
+    "evidence_hint": "The range for 90% is 315-319 days."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 10% premium?",
+    "answer": "There are 2 days included.",
+    "evidence_hint": "Range 9-10 days: 10 - 9 + 1 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 20% premium?",
+    "answer": "There are 4 days included.",
+    "evidence_hint": "Range 33-36 days: 36 - 33 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 30% premium?",
+    "answer": "There are 4 days included.",
+    "evidence_hint": "Range 70-73 days: 73 - 70 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 40% premium?",
+    "answer": "There are 4 days included.",
+    "evidence_hint": "Range 106-109 days: 109 - 106 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 50% premium?",
+    "answer": "There are 4 days included.",
+    "evidence_hint": "Range 143-146 days: 146 - 143 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 60% premium?",
+    "answer": "There are 4 days included.",
+    "evidence_hint": "Range 179-182 days: 182 - 179 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 70% premium?",
+    "answer": "There are 5 days included.",
+    "evidence_hint": "Range 224-228 days: 228 - 224 + 1 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to an 80% premium?",
+    "answer": "There are 4 days included.",
+    "evidence_hint": "Range 270-273 days: 273 - 270 + 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 90% premium?",
+    "answer": "There are 5 days included.",
+    "evidence_hint": "Range 315-319 days: 319 - 315 + 1 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many days are included in the range that corresponds to a 100% premium?",
+    "answer": "There are 5 days included.",
+    "evidence_hint": "Range 361-365 days: 365 - 361 + 1 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the length of the day range for a 5% premium and a 100% premium. What is the difference in the number of days?",
+    "answer": "The difference is 4 days.",
+    "evidence_hint": "5% is 1 day (length 1). 100% is 361-365 (length 5). 5 - 1 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the start and end days for the '(6 mos.)' range?",
+    "answer": "The average is 180.5 days.",
+    "evidence_hint": "Range is 179-182. (179 + 182) / 2 = 180.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the start and end days for the '(12 mos.)' range?",
+    "answer": "The average is 363 days.",
+    "evidence_hint": "Range is 361-365. (361 + 365) / 2 = 363."
+  },
+  {
+    "level": "L3",
+    "question": "If the total premium for a canceled policy is $412 and the short rate portion of the expense constant is $112, what is the difference between them?",
+    "answer": "The difference is $300.",
+    "evidence_hint": "$412 - $112 = $300."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table include a specific month designation for the 15% premium?",
+    "answer": "No, it only lists the days 19-20 without a month designation.",
+    "evidence_hint": "The entry for 15% is '19 -20', with no parentheses indicating months."
+  }
+]

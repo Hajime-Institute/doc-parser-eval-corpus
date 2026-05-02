@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company at the top of the page?",
+    "answer": "CHICAGO TITLE INSURANCE COMPANY",
+    "evidence_hint": "Top header text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the effective date listed at the bottom of the document?",
+    "answer": "November 7, 2007",
+    "evidence_hint": "Bottom left text 'Effective: November 7, 2007'"
+  },
+  {
+    "level": "L1",
+    "question": "What date is marked as 'Deleted' in the bottom right corner?",
+    "answer": "May 29, 2006",
+    "evidence_hint": "Red callout box text 'Deleted: May 29, 2006'"
+  },
+  {
+    "level": "L1",
+    "question": "What state is specified at the bottom left of the page?",
+    "answer": "State of California",
+    "evidence_hint": "Bottom left text 'State of California'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom?",
+    "answer": "115",
+    "evidence_hint": "Bottom center text '115'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact column header for the fourth column?",
+    "answer": "CHARGE (Percentage of applicable Base Rate unless otherwise indicated)",
+    "evidence_hint": "Table header, fourth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for CLTA NO. 104.7?",
+    "answer": "No prior assignment of rents",
+    "evidence_hint": "Row 104.7, DESCRIPTION column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the policy form for CLTA NO. 104A?",
+    "answer": "Lender: Standard",
+    "evidence_hint": "Row 104A, POLICY FORM column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the charge for CLTA NO. 105?",
+    "answer": "$25",
+    "evidence_hint": "Row 105, CHARGE column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for CLTA NO. 105.1?",
+    "answer": "Insuring two or more Deeds of Trust",
+    "evidence_hint": "Row 105.1, DESCRIPTION column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the policy form for CLTA NO. 104.6?",
+    "answer": "Lender: Extended",
+    "evidence_hint": "Row 104.6, POLICY FORM column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALTA number associated with CLTA NO. 104.12?",
+    "answer": "ALTA 10",
+    "evidence_hint": "Row 104.12, CLTA NO. column text '(ALTA 10)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the ALTA number associated with CLTA NO. 104.13?",
+    "answer": "ALTA 10.1",
+    "evidence_hint": "Row 104.13, CLTA NO. column text '(ALTA 10.1)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the charge for CLTA NO. 104.8?",
+    "answer": "Same as 104",
+    "evidence_hint": "Row 104.8, CHARGE column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the charge for CLTA NO. 104.9?",
+    "answer": "Same as 104A",
+    "evidence_hint": "Row 104.9, CHARGE column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for CLTA NO. 104.11?",
+    "answer": "Collateral assignment of beneficial interest",
+    "evidence_hint": "Row 104.11, DESCRIPTION column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the policy form for CLTA NO. 104.10?",
+    "answer": "Lender: All Policies",
+    "evidence_hint": "Row 104.10, POLICY FORM column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the charge for CLTA NO. 104.10?",
+    "answer": "Same as 104.1",
+    "evidence_hint": "Row 104.10, CHARGE column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for CLTA NO. 104.4?",
+    "answer": "Collateral assignment of beneficial interest",
+    "evidence_hint": "Row 104.4, DESCRIPTION column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the policy form for CLTA NO. 105.1?",
+    "answer": "Lender: CLTA",
+    "evidence_hint": "Row 105.1, POLICY FORM column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'No prior assignment of rents' and what is its policy form?",
+    "answer": "104.7, with the policy form 'Lender: All Policies'.",
+    "evidence_hint": "Match description 'No prior assignment of rents' to CLTA NO. and POLICY FORM columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the charge for the CLTA NO. described as 'Assignment of lessor's interest in lease - no defect in execution, no prior assignment'?",
+    "answer": "$50. On tracts where three or more are issued concurrently, $25 per issue",
+    "evidence_hint": "Match description to CHARGE column for 104.6"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the policy form 'Lender: ALTA' and what is its charge?",
+    "answer": "105, with a charge of $25.",
+    "evidence_hint": "Match POLICY FORM 'Lender: ALTA' to CLTA NO. and CHARGE columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the CLTA NO. that lists '(ALTA 10)' below it?",
+    "answer": "Assignment of beneficial Interest Effective Date: 8-23-02",
+    "evidence_hint": "Match CLTA NO. '104.12 (ALTA 10)' to DESCRIPTION column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the policy form for the CLTA NO. that lists '(ALTA 10.1)' below it?",
+    "answer": "Lender: Extended",
+    "evidence_hint": "Match CLTA NO. '104.13 (ALTA 10.1)' to POLICY FORM column"
+  },
+  {
+    "level": "L2",
+    "question": "Which two CLTA numbers have the exact description 'Insuring two or more Deeds of Trust'?",
+    "answer": "105 and 105.1",
+    "evidence_hint": "Match DESCRIPTION 'Insuring two or more Deeds of Trust' to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the charge for the CLTA NO. 104.12 (ALTA 10)?",
+    "answer": "Same as 104.1",
+    "evidence_hint": "Match CLTA NO. '104.12' to CHARGE column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the charge for the CLTA NO. 104.13 (ALTA 10.1)?",
+    "answer": "Same as 104",
+    "evidence_hint": "Match CLTA NO. '104.13' to CHARGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Assignment of beneficial interest' and the policy form 'Lender: Standard' with a charge of 'Same as 104A'?",
+    "answer": "104.9",
+    "evidence_hint": "Match DESCRIPTION, POLICY FORM, and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Assignment of beneficial interest' and the policy form 'Lender: Extended' with a charge of 'Same as 104'?",
+    "answer": "104.8",
+    "evidence_hint": "Match DESCRIPTION, POLICY FORM, and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the policy form for CLTA NO. 104.11, which has a charge of 'Same as 104.1'?",
+    "answer": "Lender: All Policies",
+    "evidence_hint": "Match CLTA NO. '104.11' to POLICY FORM column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for CLTA NO. 104A, which has a policy form of 'Lender: Standard'?",
+    "answer": "Assignment of beneficial interest",
+    "evidence_hint": "Match CLTA NO. '104A' to DESCRIPTION column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Collateral assignment of beneficial interest' and a charge of 'See applicable Part and Section Residential, C&I Project/Contract'?",
+    "answer": "104.4",
+    "evidence_hint": "Match DESCRIPTION and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the charge for CLTA NO. 104.1, which has the policy form 'Lender: All Policies'?",
+    "answer": "See applicable Part and Section Residential, C&I Project/Contract",
+    "evidence_hint": "Match CLTA NO. '104.1' to CHARGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the policy form 'Lender: CLTA' and what is its description?",
+    "answer": "105.1, with the description 'Insuring two or more Deeds of Trust'.",
+    "evidence_hint": "Match POLICY FORM 'Lender: CLTA' to CLTA NO. and DESCRIPTION columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the policy form for the CLTA NO. described as 'No prior assignment of rents'?",
+    "answer": "Lender: All Policies",
+    "evidence_hint": "Match DESCRIPTION 'No prior assignment of rents' to POLICY FORM column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the charge 'Same as 104A'?",
+    "answer": "104.9",
+    "evidence_hint": "Match CHARGE 'Same as 104A' to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the charge 'Same as 104' and the description 'Assignment of beneficial interest'?",
+    "answer": "104.8",
+    "evidence_hint": "Match CHARGE and DESCRIPTION to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the CLTA NO. that has the policy form 'Lender: Extended' and a charge of '$50. On tracts where three or more are issued concurrently, $25 per issue'?",
+    "answer": "Assignment of lessor's interest in lease - no defect in execution, no prior assignment",
+    "evidence_hint": "Match POLICY FORM and CHARGE to DESCRIPTION column for 104.6"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Collateral assignment of beneficial interest' and a charge of 'Same as 104.1'?",
+    "answer": "104.11",
+    "evidence_hint": "Match DESCRIPTION and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the policy form for CLTA NO. 104.10, which has the description 'Assignment of beneficial interest'?",
+    "answer": "Lender: All Policies",
+    "evidence_hint": "Match CLTA NO. '104.10' to POLICY FORM column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Assignment of beneficial Interest Effective Date: 8-23-02' and a charge of 'Same as 104.1'?",
+    "answer": "104.12 (ALTA 10)",
+    "evidence_hint": "Match DESCRIPTION and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Assignment of beneficial Interest Effective Date: 8-23-02' and a charge of 'Same as 104'?",
+    "answer": "104.13 (ALTA 10.1)",
+    "evidence_hint": "Match DESCRIPTION and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the charge for the CLTA NO. described as 'Assignment of beneficial interest' with the policy form 'Lender: Standard' that is NOT 104.9?",
+    "answer": "See applicable Part and Section Residential, C&I Project/Contract",
+    "evidence_hint": "Match DESCRIPTION and POLICY FORM for 104A to CHARGE column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the policy form for the CLTA NO. described as 'Assignment of beneficial interest' with a charge of 'See applicable Part and Section Residential, C&I Project/Contract' that is NOT 104A?",
+    "answer": "Lender: All Policies",
+    "evidence_hint": "Match DESCRIPTION and CHARGE for 104.1 to POLICY FORM column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the charge '$50. On tracts where three or more are issued concurrently, $25 per issue.' and the policy form 'Lender: All Policies'?",
+    "answer": "104.7",
+    "evidence_hint": "Match CHARGE and POLICY FORM to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the description for the CLTA NO. that has the policy form 'Lender: ALTA'?",
+    "answer": "Insuring two or more Deeds of Trust",
+    "evidence_hint": "Match POLICY FORM 'Lender: ALTA' to DESCRIPTION column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the charge '$25' and the policy form 'Lender: CLTA'?",
+    "answer": "105.1",
+    "evidence_hint": "Match CHARGE and POLICY FORM to CLTA NO. column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the charge for the CLTA NO. described as 'Collateral assignment of beneficial interest' with the policy form 'Lender: All Policies' that is NOT 104.11?",
+    "answer": "See applicable Part and Section Residential, C&I Project/Contract",
+    "evidence_hint": "Match DESCRIPTION and POLICY FORM for 104.4 to CHARGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which CLTA NO. has the description 'Assignment of beneficial interest' and a charge of 'Same as 104.1'?",
+    "answer": "104.10",
+    "evidence_hint": "Match DESCRIPTION and CHARGE to CLTA NO. column"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers listed in the table have a charge explicitly stated as '$25'?",
+    "answer": "Two (105 and 105.1).",
+    "evidence_hint": "Count rows where CHARGE is exactly '$25'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a base charge of $50?",
+    "answer": "104.6 and 104.7.",
+    "evidence_hint": "Identify rows where CHARGE starts with '$50.'"
+  },
+  {
+    "level": "L3",
+    "question": "If 4 tracts are issued concurrently under CLTA NO. 104.6, what is the total charge?",
+    "answer": "$100. The charge is $25 per issue when three or more are issued concurrently.",
+    "evidence_hint": "Calculate 4 * $25 based on the rule in 104.6's CHARGE column"
+  },
+  {
+    "level": "L3",
+    "question": "If 2 tracts are issued concurrently under CLTA NO. 104.7, what is the total charge?",
+    "answer": "$100. The $25 per issue rate only applies to three or more, so each of the two issues costs the base $50.",
+    "evidence_hint": "Calculate 2 * $50 based on the rule in 104.7's CHARGE column"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the policy forms of CLTA NO. 105 and 105.1. How do they differ?",
+    "answer": "105 uses 'Lender: ALTA' while 105.1 uses 'Lender: CLTA'.",
+    "evidence_hint": "Compare POLICY FORM column for rows 105 and 105.1"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers have the exact description 'Assignment of beneficial interest' (ignoring case and effective dates)?",
+    "answer": "Five (104A, 104.1, 104.8, 104.9, 104.10).",
+    "evidence_hint": "Count rows with exact DESCRIPTION 'Assignment of beneficial interest'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a charge that references another CLTA number?",
+    "answer": "104.8, 104.9, 104.12, 104.13, 104.10, and 104.11.",
+    "evidence_hint": "Identify rows where CHARGE starts with 'Same as'"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers have the policy form 'Lender: Extended'?",
+    "answer": "Four (104.6, 104.8, 104.12, 104.13).",
+    "evidence_hint": "Count rows with POLICY FORM 'Lender: Extended'"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers have the policy form 'Lender: All Policies'?",
+    "answer": "Five (104.1, 104.4, 104.7, 104.10, 104.11).",
+    "evidence_hint": "Count rows with POLICY FORM 'Lender: All Policies'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have the exact charge 'See applicable Part and Section Residential, C&I Project/Contract'?",
+    "answer": "104A, 104.1, and 104.4.",
+    "evidence_hint": "Identify rows with this exact CHARGE text"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the description between CLTA NO. 104.12 and 104.13?",
+    "answer": "There is no difference; both have the description 'Assignment of beneficial Interest Effective Date: 8-23-02'.",
+    "evidence_hint": "Compare DESCRIPTION column for rows 104.12 and 104.13"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the charge between CLTA NO. 104.12 and 104.13?",
+    "answer": "104.12 is 'Same as 104.1' while 104.13 is 'Same as 104'.",
+    "evidence_hint": "Compare CHARGE column for rows 104.12 and 104.13"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have the description 'Collateral assignment of beneficial interest'?",
+    "answer": "104.4 and 104.11.",
+    "evidence_hint": "Identify rows with this exact DESCRIPTION"
+  },
+  {
+    "level": "L3",
+    "question": "How do the charges for the two CLTA numbers describing 'Collateral assignment of beneficial interest' differ?",
+    "answer": "104.4 charges 'See applicable Part and Section Residential, C&I Project/Contract' while 104.11 charges 'Same as 104.1'.",
+    "evidence_hint": "Compare CHARGE column for rows 104.4 and 104.11"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers reference '104.1' in their charge column?",
+    "answer": "104.12, 104.10, and 104.11.",
+    "evidence_hint": "Identify rows where CHARGE is 'Same as 104.1'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers reference '104' (not 104A or 104.1) in their charge column?",
+    "answer": "104.8 and 104.13.",
+    "evidence_hint": "Identify rows where CHARGE is 'Same as 104'"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers include an ALTA designation in parentheses in the CLTA NO. column?",
+    "answer": "Two (104.12 and 104.13).",
+    "evidence_hint": "Count rows with '(ALTA...)' in the CLTA NO. column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total charge for a single issue under CLTA NO. 104.6 and a single issue under CLTA NO. 105?",
+    "answer": "$75. It is $50 for 104.6 and $25 for 105.",
+    "evidence_hint": "Calculate $50 + $25 based on CHARGE columns"
+  },
+  {
+    "level": "L3",
+    "question": "If 5 tracts are issued concurrently under CLTA NO. 104.7, what is the charge per issue?",
+    "answer": "$25.",
+    "evidence_hint": "Apply the rule '$25 per issue' for three or more concurrent issues in 104.7"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA number has the longest description text?",
+    "answer": "104.6 ('Assignment of lessor's interest in lease - no defect in execution, no prior assignment').",
+    "evidence_hint": "Compare length of text in DESCRIPTION column across all rows"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any CLTA numbers with the policy form 'Lender: Standard' that have a specific dollar amount listed in their charge?",
+    "answer": "No, 104A refers to a section and 104.9 is 'Same as 104A'.",
+    "evidence_hint": "Check CHARGE column for rows with POLICY FORM 'Lender: Standard'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a description containing the word 'Effective'?",
+    "answer": "104.12 and 104.13.",
+    "evidence_hint": "Identify rows with 'Effective' in the DESCRIPTION column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the effective date mentioned in the descriptions of CLTA NO. 104.12 and 104.13?",
+    "answer": "8-23-02.",
+    "evidence_hint": "Extract date from DESCRIPTION of 104.12 and 104.13"
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the effective date in the descriptions of 104.12/104.13 and the effective date of the document?",
+    "answer": "Just over 5 years (from August 23, 2002 to November 7, 2007).",
+    "evidence_hint": "Calculate difference between '8-23-02' and 'November 7, 2007'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA number is the only one to mention 'rents' in its description?",
+    "answer": "104.7.",
+    "evidence_hint": "Search DESCRIPTION column for 'rents'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA number is the only one to mention 'lessor's interest' in its description?",
+    "answer": "104.6.",
+    "evidence_hint": "Search DESCRIPTION column for 'lessor's interest'"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers have a charge that is exactly 'Same as 104.1'?",
+    "answer": "Three (104.12, 104.10, 104.11).",
+    "evidence_hint": "Count rows with CHARGE 'Same as 104.1'"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers have a charge that is exactly 'Same as 104'?",
+    "answer": "Two (104.8, 104.13).",
+    "evidence_hint": "Count rows with CHARGE 'Same as 104'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA number has a charge that is exactly 'Same as 104A'?",
+    "answer": "104.9.",
+    "evidence_hint": "Identify row with CHARGE 'Same as 104A'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the main data table (excluding headers)?",
+    "answer": "13.",
+    "evidence_hint": "Count the data rows in the table"
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct policy forms are listed in the POLICY FORM column?",
+    "answer": "Five (Lender: Standard, Lender: All Policies, Lender: Extended, Lender: ALTA, Lender: CLTA).",
+    "evidence_hint": "Extract unique values from POLICY FORM column"
+  },
+  {
+    "level": "L3",
+    "question": "Which policy form is associated with the most CLTA numbers?",
+    "answer": "Lender: All Policies, with 5 occurrences.",
+    "evidence_hint": "Count occurrences of each unique POLICY FORM"
+  },
+  {
+    "level": "L3",
+    "question": "Which policy form is associated with the fewest CLTA numbers?",
+    "answer": "Lender: ALTA and Lender: CLTA, each with 1 occurrence.",
+    "evidence_hint": "Count occurrences of each unique POLICY FORM"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total charge for 3 concurrent issues under 104.6 and 3 concurrent issues under 104.7?",
+    "answer": "$150. It is $75 for 104.6 (3 * $25) and $75 for 104.7 (3 * $25).",
+    "evidence_hint": "Calculate (3 * $25) + (3 * $25) based on CHARGE rules"
+  },
+  {
+    "level": "L3",
+    "question": "If a customer needs 'Insuring two or more Deeds of Trust' under an ALTA policy form, which CLTA NO. should they use?",
+    "answer": "105.",
+    "evidence_hint": "Match DESCRIPTION and POLICY FORM 'Lender: ALTA' to CLTA NO."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer needs 'Insuring two or more Deeds of Trust' under a CLTA policy form, which CLTA NO. should they use?",
+    "answer": "105.1.",
+    "evidence_hint": "Match DESCRIPTION and POLICY FORM 'Lender: CLTA' to CLTA NO."
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a description that starts with 'Assignment of beneficial'?",
+    "answer": "104A, 104.1, 104.8, 104.9, 104.12, 104.13, and 104.10.",
+    "evidence_hint": "Identify rows where DESCRIPTION begins with 'Assignment of beneficial'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a description that starts with 'Collateral'?",
+    "answer": "104.4 and 104.11.",
+    "evidence_hint": "Identify rows where DESCRIPTION begins with 'Collateral'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a description that starts with 'Insuring'?",
+    "answer": "105 and 105.1.",
+    "evidence_hint": "Identify rows where DESCRIPTION begins with 'Insuring'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only CLTA number that has a description starting with 'No'?",
+    "answer": "104.7.",
+    "evidence_hint": "Identify row where DESCRIPTION begins with 'No'"
+  },
+  {
+    "level": "L3",
+    "question": "Are the charges for 104.6 and 104.7 identical?",
+    "answer": "Except for a period at the end of 104.7's charge, yes. 104.6 ends in '$25 per issue' and 104.7 ends in '$25 per issue.'",
+    "evidence_hint": "Compare CHARGE column text for 104.6 and 104.7 exactly"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA number has a charge that redirects to the charge of 104A?",
+    "answer": "104.9.",
+    "evidence_hint": "Identify row with CHARGE 'Same as 104A'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a charge that redirects to the charge of 104.1?",
+    "answer": "104.12, 104.10, and 104.11.",
+    "evidence_hint": "Identify rows with CHARGE 'Same as 104.1'"
+  },
+  {
+    "level": "L3",
+    "question": "Which CLTA numbers have a charge that redirects to the charge of 104?",
+    "answer": "104.8 and 104.13.",
+    "evidence_hint": "Identify rows with CHARGE 'Same as 104'"
+  },
+  {
+    "level": "L3",
+    "question": "Is there a CLTA NO. 104 listed in the table?",
+    "answer": "No, the table jumps from 104A and 104.1 to 104.4, but 104 is referenced in the charges for 104.8 and 104.13.",
+    "evidence_hint": "Scan CLTA NO. column for '104'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest CLTA number listed in the table?",
+    "answer": "105.1.",
+    "evidence_hint": "Find maximum numerical value in CLTA NO. column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest numerical CLTA number listed in the table (ignoring letters)?",
+    "answer": "104.1.",
+    "evidence_hint": "Find minimum numerical value in CLTA NO. column"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers contain a decimal point?",
+    "answer": "11 (104.1, 104.4, 104.6, 104.7, 104.8, 104.9, 104.12, 104.13, 104.10, 104.11, 105.1).",
+    "evidence_hint": "Count rows where CLTA NO. contains '.'"
+  },
+  {
+    "level": "L3",
+    "question": "How many CLTA numbers contain a letter?",
+    "answer": "One (104A).",
+    "evidence_hint": "Count rows where CLTA NO. contains a letter"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table, if a policy form is 'Lender: Standard', what are the possible charges?",
+    "answer": "'See applicable Part and Section Residential, C&I Project/Contract' or 'Same as 104A'.",
+    "evidence_hint": "Find all CHARGE values for rows with POLICY FORM 'Lender: Standard'"
+  }
+]

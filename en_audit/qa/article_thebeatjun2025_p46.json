@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Local Sovereign Currency Yields",
+    "evidence_hint": "Top of the page, large text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the report at the bottom left?",
+    "answer": "June 2025",
+    "evidence_hint": "Bottom left corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data mentioned in the footnote?",
+    "answer": "Bloomberg as 5/31/25",
+    "evidence_hint": "Footnote at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does the asterisk next to Euro (EUR) refer to?",
+    "answer": "German Rate",
+    "evidence_hint": "Footnote at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the U.S. Dollar (USD)?",
+    "answer": "4.12",
+    "evidence_hint": "Developed Market chart, U.S. Dollar (USD) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Norwegian Krone (NOK)?",
+    "answer": "4.33",
+    "evidence_hint": "Developed Market chart, Norwegian Krone (NOK) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the Turkish New Lira (TRY)?",
+    "answer": "42.67",
+    "evidence_hint": "Emerging Market chart, Turkish New Lira (TRY) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Nigerian Naira (NGN)?",
+    "answer": "20.70",
+    "evidence_hint": "Emerging Market chart, Nigerian Naira (NGN) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the Swiss Franc (CHF)?",
+    "answer": "-0.27",
+    "evidence_hint": "Developed Market chart, Swiss Franc (CHF) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Japanese Yen (JPY)?",
+    "answer": "0.36",
+    "evidence_hint": "Developed Market chart, Japanese Yen (JPY) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the Thai Baht (THB)?",
+    "answer": "1.54",
+    "evidence_hint": "Emerging Market chart, Thai Baht (THB) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Brazilian Real (BRL)?",
+    "answer": "10.49",
+    "evidence_hint": "Emerging Market chart, Brazilian Real (BRL) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the British Pound (GBP)?",
+    "answer": "3.83",
+    "evidence_hint": "Developed Market chart, British Pound (GBP) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Australian Dollar (AUD)?",
+    "answer": "4.29",
+    "evidence_hint": "Developed Market chart, Australian Dollar (AUD) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the Colombian Peso (COP)?",
+    "answer": "8.71",
+    "evidence_hint": "Emerging Market chart, Colombian Peso (COP) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Mexican Peso (MXN)?",
+    "answer": "11.34",
+    "evidence_hint": "Emerging Market chart, Mexican Peso (MXN) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the South African Rand (ZAR)?",
+    "answer": "7.91",
+    "evidence_hint": "Emerging Market chart, South African Rand (ZAR) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Hungarian Forint (HUF)?",
+    "answer": "6.65",
+    "evidence_hint": "Emerging Market chart, Hungarian Forint (HUF) blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current rate for the Indonesian Rupiah (IDR)?",
+    "answer": "6.03",
+    "evidence_hint": "Emerging Market chart, Indonesian Rupiah (IDR) grey bar."
+  },
+  {
+    "level": "L1",
+    "question": "What was the 1 Yr Prior rate for the Philippine Peso (PHP)?",
+    "answer": "6.02",
+    "evidence_hint": "Emerging Market chart, Philippine Peso (PHP) blue bar."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the New Zealand Dollar (NZD)?",
+    "answer": "The Current rate is 3.17 and the 1 Yr Prior rate is 5.02.",
+    "evidence_hint": "Developed Market chart, New Zealand Dollar (NZD) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Canadian Dollar (CAD)?",
+    "answer": "The Current rate is 2.56 and the 1 Yr Prior rate is 4.56.",
+    "evidence_hint": "Developed Market chart, Canadian Dollar (CAD) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Swedish Krona (SEK)?",
+    "answer": "The Current rate is 1.91 and the 1 Yr Prior rate is 3.34.",
+    "evidence_hint": "Developed Market chart, Swedish Krona (SEK) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Euro (EUR)?",
+    "answer": "The Current rate is 1.76 and the 1 Yr Prior rate is 3.42.",
+    "evidence_hint": "Developed Market chart, Euro (EUR) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Danish Krone (DKK)?",
+    "answer": "The Current rate is 1.56 and the 1 Yr Prior rate is 3.29.",
+    "evidence_hint": "Developed Market chart, Danish Krone (DKK) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Chilean Peso (CLP)?",
+    "answer": "The Current rate is 5.03 and the 1 Yr Prior rate is 4.86.",
+    "evidence_hint": "Emerging Market chart, Chilean Peso (CLP) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Polish Zloty (PLN)?",
+    "answer": "The Current rate is 4.26 and the 1 Yr Prior rate is 4.85.",
+    "evidence_hint": "Emerging Market chart, Polish Zloty (PLN) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Peruvian New Sol (PEN)?",
+    "answer": "The Current rate is 3.95 and the 1 Yr Prior rate is 5.38.",
+    "evidence_hint": "Emerging Market chart, Peruvian New Sol (PEN) bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Current and 1 Yr Prior rates for the Malaysian Ringgit (MYR)?",
+    "answer": "The Current rate is 2.86 and the 1 Yr Prior rate is 3.56.",
+    "evidence_hint": "Emerging Market chart, Malaysian Ringgit (MYR) bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a Current rate of 4.12 and a 1 Yr Prior rate of 5.11?",
+    "answer": "U.S. Dollar (USD)",
+    "evidence_hint": "Developed Market chart, matching values to currency."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a Current rate of 42.67 and a 1 Yr Prior rate of 40.18?",
+    "answer": "Turkish New Lira (TRY)",
+    "evidence_hint": "Emerging Market chart, matching values to currency."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a Current rate of -0.27 and a 1 Yr Prior rate of 1.05?",
+    "answer": "Swiss Franc (CHF)",
+    "evidence_hint": "Developed Market chart, matching values to currency."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a Current rate of 1.54 and a 1 Yr Prior rate of 2.36?",
+    "answer": "Thai Baht (THB)",
+    "evidence_hint": "Emerging Market chart, matching values to currency."
+  },
+  {
+    "level": "L2",
+    "question": "In the Developed Market chart, which currency is listed immediately below the British Pound (GBP)?",
+    "answer": "Australian Dollar (AUD)",
+    "evidence_hint": "Developed Market chart, reading order."
+  },
+  {
+    "level": "L2",
+    "question": "In the Emerging Market chart, which currency is listed immediately above the Brazilian Real (BRL)?",
+    "answer": "Nigerian Naira (NGN)",
+    "evidence_hint": "Emerging Market chart, reading order."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current rate for the currency listed at the top of the Developed Market chart?",
+    "answer": "4.12",
+    "evidence_hint": "Developed Market chart, top item (USD)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1 Yr Prior rate for the currency listed at the bottom of the Emerging Market chart?",
+    "answer": "2.36",
+    "evidence_hint": "Emerging Market chart, bottom item (THB)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current rate for the currency listed just above the Euro (EUR)?",
+    "answer": "1.91",
+    "evidence_hint": "Developed Market chart, item above EUR is SEK."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1 Yr Prior rate for the currency listed just below the Mexican Peso (MXN)?",
+    "answer": "9.18",
+    "evidence_hint": "Emerging Market chart, item below MXN is ZAR."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a Current rate of 8.71?",
+    "answer": "Colombian Peso (COP)",
+    "evidence_hint": "Emerging Market chart, matching value to currency."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a 1 Yr Prior rate of 11.34?",
+    "answer": "Mexican Peso (MXN)",
+    "evidence_hint": "Emerging Market chart, matching value to currency."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a Current rate of 0.74?",
+    "answer": "Japanese Yen (JPY)",
+    "evidence_hint": "Developed Market chart, matching value to currency."
+  },
+  {
+    "level": "L2",
+    "question": "Which currency has a 1 Yr Prior rate of 3.29?",
+    "answer": "Danish Krone (DKK)",
+    "evidence_hint": "Developed Market chart, matching value to currency."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current rate for the currency that had a 1 Yr Prior rate of 6.46?",
+    "answer": "6.03",
+    "evidence_hint": "Emerging Market chart, IDR has 1 Yr Prior of 6.46, Current is 6.03."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1 Yr Prior rate for the currency that has a Current rate of 5.62?",
+    "answer": "6.02",
+    "evidence_hint": "Emerging Market chart, PHP has Current of 5.62, 1 Yr Prior is 6.02."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current rate for the currency that had a 1 Yr Prior rate of 4.85?",
+    "answer": "4.26",
+    "evidence_hint": "Emerging Market chart, PLN has 1 Yr Prior of 4.85, Current is 4.26."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1 Yr Prior rate for the currency that has a Current rate of 2.86?",
+    "answer": "3.56",
+    "evidence_hint": "Emerging Market chart, MYR has Current of 2.86, 1 Yr Prior is 3.56."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current rate for the currency that had a 1 Yr Prior rate of 4.56?",
+    "answer": "2.56",
+    "evidence_hint": "Developed Market chart, CAD has 1 Yr Prior of 4.56, Current is 2.56."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1 Yr Prior rate for the currency that has a Current rate of 3.17?",
+    "answer": "5.02",
+    "evidence_hint": "Developed Market chart, NZD has Current of 3.17, 1 Yr Prior is 5.02."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current rate for the currency that had a 1 Yr Prior rate of 4.29?",
+    "answer": "3.40",
+    "evidence_hint": "Developed Market chart, AUD has 1 Yr Prior of 4.29, Current is 3.40."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the U.S. Dollar (USD) rate decrease from 1 Yr Prior to Current?",
+    "answer": "0.99",
+    "evidence_hint": "5.11 - 4.12 = 0.99"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Turkish New Lira (TRY) rate increase from 1 Yr Prior to Current?",
+    "answer": "2.49",
+    "evidence_hint": "42.67 - 40.18 = 2.49"
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market currency had the largest absolute change between 1 Yr Prior and Current?",
+    "answer": "Canadian Dollar (CAD)",
+    "evidence_hint": "CAD changed by 2.00 (4.56 - 2.56), which is the largest difference in the Developed Market chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which Emerging Market currency had the largest absolute change between 1 Yr Prior and Current?",
+    "answer": "Brazilian Real (BRL)",
+    "evidence_hint": "BRL changed by 4.15 (14.64 - 10.49), which is the largest difference in the Emerging Market chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many Developed Market currencies have a Current rate higher than their 1 Yr Prior rate?",
+    "answer": "1",
+    "evidence_hint": "Only the Japanese Yen (JPY) has a Current rate (0.74) higher than its 1 Yr Prior rate (0.36)."
+  },
+  {
+    "level": "L3",
+    "question": "How many Emerging Market currencies have a Current rate higher than their 1 Yr Prior rate?",
+    "answer": "4",
+    "evidence_hint": "TRY, NGN, BRL, and CLP have higher Current rates than 1 Yr Prior rates."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Current rate of the highest and lowest Developed Market currencies?",
+    "answer": "4.39",
+    "evidence_hint": "Highest is USD (4.12), lowest is CHF (-0.27). 4.12 - (-0.27) = 4.39."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Current rate of the highest and lowest Emerging Market currencies?",
+    "answer": "41.13",
+    "evidence_hint": "Highest is TRY (42.67), lowest is THB (1.54). 42.67 - 1.54 = 41.13."
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market currency has a negative Current rate?",
+    "answer": "Swiss Franc (CHF)",
+    "evidence_hint": "CHF Current rate is -0.27."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Current rate of the British Pound (GBP) higher or lower than the Current rate of the Australian Dollar (AUD)?",
+    "answer": "Higher",
+    "evidence_hint": "GBP is 3.83, AUD is 3.40."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 1 Yr Prior rate of the Mexican Peso (MXN) higher or lower than the 1 Yr Prior rate of the Brazilian Real (BRL)?",
+    "answer": "Higher",
+    "evidence_hint": "MXN is 11.34, BRL is 10.49."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Current rates for the U.S. Dollar (USD) and the Canadian Dollar (CAD)?",
+    "answer": "6.68",
+    "evidence_hint": "4.12 + 2.56 = 6.68"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 1 Yr Prior rates for the Euro (EUR) and the British Pound (GBP)?",
+    "answer": "8.20",
+    "evidence_hint": "3.42 + 4.78 = 8.20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Current rates for the top three Emerging Market currencies listed?",
+    "answer": "79.43",
+    "evidence_hint": "TRY (42.67) + NGN (22.12) + BRL (14.64) = 79.43"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 1 Yr Prior rates for the bottom three Developed Market currencies listed?",
+    "answer": "4.70",
+    "evidence_hint": "DKK (3.29) + JPY (0.36) + CHF (1.05) = 4.70"
+  },
+  {
+    "level": "L3",
+    "question": "Which currency experienced a decrease of exactly 0.99 in its rate from 1 Yr Prior to Current?",
+    "answer": "U.S. Dollar (USD)",
+    "evidence_hint": "5.11 - 4.12 = 0.99"
+  },
+  {
+    "level": "L3",
+    "question": "Which currency experienced an increase of exactly 4.15 in its rate from 1 Yr Prior to Current?",
+    "answer": "Brazilian Real (BRL)",
+    "evidence_hint": "14.64 - 10.49 = 4.15"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Current rate of the Turkish New Lira (TRY) to the Current rate of the Nigerian Naira (NGN), rounded to two decimal places?",
+    "answer": "1.93",
+    "evidence_hint": "42.67 / 22.12 = 1.929..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 1 Yr Prior rate of the New Zealand Dollar (NZD) and the Current rate of the Australian Dollar (AUD)?",
+    "answer": "1.62",
+    "evidence_hint": "5.02 - 3.40 = 1.62"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Current rate of the Colombian Peso (COP) compared to the Current rate of the Mexican Peso (MXN)?",
+    "answer": "0.44",
+    "evidence_hint": "8.71 - 8.27 = 0.44"
+  },
+  {
+    "level": "L3",
+    "question": "How much lower is the Current rate of the Swedish Krona (SEK) compared to the Current rate of the Norwegian Krone (NOK)?",
+    "answer": "2.09",
+    "evidence_hint": "4.00 - 1.91 = 2.09"
+  },
+  {
+    "level": "L3",
+    "question": "Which Emerging Market currency has the smallest absolute difference between its Current and 1 Yr Prior rates?",
+    "answer": "Chilean Peso (CLP)",
+    "evidence_hint": "5.03 - 4.86 = 0.17, the smallest difference."
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market currency has the smallest absolute difference between its Current and 1 Yr Prior rates?",
+    "answer": "Norwegian Krone (NOK)",
+    "evidence_hint": "4.33 - 4.00 = 0.33, the smallest difference."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total decrease in the rate for the Euro (EUR) from 1 Yr Prior to Current?",
+    "answer": "1.66",
+    "evidence_hint": "3.42 - 1.76 = 1.66"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total decrease in the rate for the Danish Krone (DKK) from 1 Yr Prior to Current?",
+    "answer": "1.73",
+    "evidence_hint": "3.29 - 1.56 = 1.73"
+  },
+  {
+    "level": "L3",
+    "question": "If you add the Current rates of the Japanese Yen (JPY) and the Swiss Franc (CHF), what is the result?",
+    "answer": "0.47",
+    "evidence_hint": "0.74 + (-0.27) = 0.47"
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the Current rate of the Thai Baht (THB) from the Current rate of the Malaysian Ringgit (MYR), what is the result?",
+    "answer": "1.32",
+    "evidence_hint": "2.86 - 1.54 = 1.32"
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market currency's 1 Yr Prior rate is more than double its positive Current rate?",
+    "answer": "Danish Krone (DKK)",
+    "evidence_hint": "DKK 1 Yr Prior is 3.29, Current is 1.56. 1.56 * 2 = 3.12, which is less than 3.29."
+  },
+  {
+    "level": "L3",
+    "question": "Which Emerging Market currency's 1 Yr Prior rate is more than 1.5 times its Current rate?",
+    "answer": "Thai Baht (THB)",
+    "evidence_hint": "THB 1 Yr Prior is 2.36, Current is 1.54. 1.54 * 1.5 = 2.31, which is less than 2.36."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Current rate of the highest Developed Market currency and the Current rate of the lowest Emerging Market currency?",
+    "answer": "2.58",
+    "evidence_hint": "USD (4.12) - THB (1.54) = 2.58"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 1 Yr Prior rate of the highest Emerging Market currency and the 1 Yr Prior rate of the highest Developed Market currency?",
+    "answer": "35.07",
+    "evidence_hint": "TRY (40.18) - USD (5.11) = 35.07"
+  },
+  {
+    "level": "L3",
+    "question": "How many currencies in the Developed Market chart have a Current rate above 3.00?",
+    "answer": "5",
+    "evidence_hint": "USD, NOK, GBP, AUD, NZD all have Current rates > 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many currencies in the Emerging Market chart have a Current rate below 5.00?",
+    "answer": "4",
+    "evidence_hint": "PLN, PEN, MYR, THB all have Current rates < 5.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined Current rate of all currencies listed with \"Peso\" in their name?",
+    "answer": "27.63",
+    "evidence_hint": "COP (8.71) + MXN (8.27) + PHP (5.62) + CLP (5.03) = 27.63"
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined 1 Yr Prior rate of all currencies listed with \"Dollar\" in their name?",
+    "answer": "18.98",
+    "evidence_hint": "USD (5.11) + AUD (4.29) + NZD (5.02) + CAD (4.56) = 18.98"
+  },
+  {
+    "level": "L3",
+    "question": "Which currency had a larger decrease from 1 Yr Prior to Current: the British Pound (GBP) or the Australian Dollar (AUD)?",
+    "answer": "British Pound (GBP)",
+    "evidence_hint": "GBP decreased by 0.95, AUD decreased by 0.89."
+  },
+  {
+    "level": "L3",
+    "question": "Which currency had a larger increase from 1 Yr Prior to Current: the Turkish New Lira (TRY) or the Nigerian Naira (NGN)?",
+    "answer": "Turkish New Lira (TRY)",
+    "evidence_hint": "TRY increased by 2.49, NGN increased by 1.42."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Current rate of the South African Rand (ZAR) and the Hungarian Forint (HUF)?",
+    "answer": "1.74",
+    "evidence_hint": "7.91 - 6.17 = 1.74"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 1 Yr Prior rate of the Indonesian Rupiah (IDR) and the Philippine Peso (PHP)?",
+    "answer": "0.44",
+    "evidence_hint": "6.46 - 6.02 = 0.44"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the 1 Yr Prior rate of the Polish Zloty (PLN) compared to its Current rate?",
+    "answer": "0.59",
+    "evidence_hint": "4.85 - 4.26 = 0.59"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the 1 Yr Prior rate of the Peruvian New Sol (PEN) compared to its Current rate?",
+    "answer": "1.43",
+    "evidence_hint": "5.38 - 3.95 = 1.43"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Current rates of the two currencies with the lowest Current rates in the Developed Market chart?",
+    "answer": "0.47",
+    "evidence_hint": "JPY (0.74) + CHF (-0.27) = 0.47"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 1 Yr Prior rates of the two currencies with the highest 1 Yr Prior rates in the Emerging Market chart?",
+    "answer": "60.88",
+    "evidence_hint": "TRY (40.18) + NGN (20.70) = 60.88"
+  },
+  {
+    "level": "L3",
+    "question": "Which currency's Current rate is exactly 0.38 higher than its 1 Yr Prior rate?",
+    "answer": "Japanese Yen (JPY)",
+    "evidence_hint": "0.74 - 0.36 = 0.38"
+  },
+  {
+    "level": "L3",
+    "question": "Which currencies' Current rate is exactly 1.43 lower than their 1 Yr Prior rate?",
+    "answer": "Swedish Krona (SEK) and Peruvian New Sol (PEN)",
+    "evidence_hint": "SEK: 3.34 - 1.91 = 1.43. PEN: 5.38 - 3.95 = 1.43."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Current rate of the Euro (EUR) and the Current rate of the Danish Krone (DKK)?",
+    "answer": "0.20",
+    "evidence_hint": "1.76 - 1.56 = 0.20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 1 Yr Prior rate of the Swedish Krona (SEK) and the 1 Yr Prior rate of the Euro (EUR)?",
+    "answer": "0.08",
+    "evidence_hint": "3.42 - 3.34 = 0.08"
+  },
+  {
+    "level": "L3",
+    "question": "If the Current rate of the Brazilian Real (BRL) was doubled, what would it be?",
+    "answer": "29.28",
+    "evidence_hint": "14.64 * 2 = 29.28"
+  },
+  {
+    "level": "L3",
+    "question": "If the 1 Yr Prior rate of the Swiss Franc (CHF) was halved, what would it be?",
+    "answer": "0.525",
+    "evidence_hint": "1.05 / 2 = 0.525"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Current rates for all currencies listed in the Developed Market chart?",
+    "answer": "26.78",
+    "evidence_hint": "4.12 + 4.00 + 3.83 + 3.40 + 3.17 + 2.56 + 1.91 + 1.76 + 1.56 + 0.74 - 0.27 = 26.78"
+  }
+]

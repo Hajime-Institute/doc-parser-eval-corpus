@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "Who is the letter addressed to?",
+    "answer": "Ms. Bonnie Tang.",
+    "evidence_hint": "Top left of the page, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the document?",
+    "answer": "November 20, 2020.",
+    "evidence_hint": "Top left of the page, second line."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the top?",
+    "answer": "Page 2.",
+    "evidence_hint": "Top left of the page, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "Average Annual Premium*.",
+    "evidence_hint": "Centered above the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide Average Annual Premium Before Phase 1?",
+    "answer": "$1,598.51.",
+    "evidence_hint": "Table row 'Before Phase 1', column 'Nationwide'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Pre-Rate Stability premium Before Phase 1?",
+    "answer": "$1,058.65.",
+    "evidence_hint": "Table row 'Before Phase 1', column 'Texas Pre-Rate Stability'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide premium After Phase 1?",
+    "answer": "$1,655.21.",
+    "evidence_hint": "Table row 'After Phase 1', column 'Nationwide'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Pre-Rate Stability premium After Phase 1?",
+    "answer": "$1,360.37.",
+    "evidence_hint": "Table row 'After Phase 1', column 'Texas Pre-Rate Stability'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide premium After Phase 2?",
+    "answer": "$1,727.14.",
+    "evidence_hint": "Table row 'After Phase 2', column 'Nationwide'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Pre-Rate Stability premium After Phase 2?",
+    "answer": "$1,748.08.",
+    "evidence_hint": "Table row 'After Phase 2', column 'Texas Pre-Rate Stability'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nationwide premium After Phase 3?",
+    "answer": "$1,818.44.",
+    "evidence_hint": "Table row 'After Phase 3', column 'Nationwide'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Texas Pre-Rate Stability premium After Phase 3?",
+    "answer": "$2,246.28.",
+    "evidence_hint": "Table row 'After Phase 3', column 'Texas Pre-Rate Stability'."
+  },
+  {
+    "level": "L1",
+    "question": "What type of policies are the averages based on?",
+    "answer": "Pre-Rate Stability Policies with lifetime benefit periods.",
+    "evidence_hint": "Footnote below the table."
+  },
+  {
+    "level": "L1",
+    "question": "What item number is listed for the revision note?",
+    "answer": "4.",
+    "evidence_hint": "Numbered list item below the footnote."
+  },
+  {
+    "level": "L1",
+    "question": "What tab contains the revised Company Rate Information?",
+    "answer": "Rate/Rule tab.",
+    "evidence_hint": "Text in numbered item 4."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the author or signer of the letter?",
+    "answer": "Lynn Manchester.",
+    "evidence_hint": "Signature block at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What credentials are listed after Lynn Manchester's name?",
+    "answer": "FSA, MAAA.",
+    "evidence_hint": "Text below the signature."
+  },
+  {
+    "level": "L1",
+    "question": "What is Lynn Manchester's job title?",
+    "answer": "Principal Consulting Actuary.",
+    "evidence_hint": "Last line of the document."
+  },
+  {
+    "level": "L1",
+    "question": "What is the closing sign-off phrase used before the signature?",
+    "answer": "Sincerely,.",
+    "evidence_hint": "Text above the signature."
+  },
+  {
+    "level": "L1",
+    "question": "What specific action is the author thanking the recipient for?",
+    "answer": "Assistance in reviewing this filing.",
+    "evidence_hint": "Sentence above 'Sincerely,'."
+  },
+  {
+    "level": "L2",
+    "question": "In the table, which phase corresponds to a Nationwide premium of $1,727.14?",
+    "answer": "After Phase 2.",
+    "evidence_hint": "Match $1,727.14 in Nationwide column to the row label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Texas Pre-Rate Stability premium during the phase where Nationwide is $1,818.44?",
+    "answer": "$2,246.28.",
+    "evidence_hint": "Find $1,818.44 in Nationwide column, read adjacent Texas column value."
+  },
+  {
+    "level": "L2",
+    "question": "Which phase shows a Texas Pre-Rate Stability premium of $1,058.65?",
+    "answer": "Before Phase 1.",
+    "evidence_hint": "Match $1,058.65 in Texas column to the row label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium for the phase immediately following Before Phase 1?",
+    "answer": "$1,655.21.",
+    "evidence_hint": "Identify row after 'Before Phase 1' (After Phase 1), read Nationwide value."
+  },
+  {
+    "level": "L2",
+    "question": "According to the footnote, what benefit periods apply to the policies in the Average Annual Premium table?",
+    "answer": "Lifetime benefit periods.",
+    "evidence_hint": "Link table title asterisk to footnote text."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the Principal Consulting Actuary writing to on November 20, 2020?",
+    "answer": "Ms. Bonnie Tang.",
+    "evidence_hint": "Combine sender title at bottom with recipient name at top."
+  },
+  {
+    "level": "L2",
+    "question": "What information was revised on the Rate/Rule tab?",
+    "answer": "Company Rate Information.",
+    "evidence_hint": "Read the subject of the revision in item 4."
+  },
+  {
+    "level": "L2",
+    "question": "During After Phase 1, what are the two premium amounts listed?",
+    "answer": "$1,655.21 for Nationwide and $1,360.37 for Texas Pre-Rate Stability.",
+    "evidence_hint": "Read both values in the 'After Phase 1' row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Texas premium in the row just before After Phase 3?",
+    "answer": "$1,748.08.",
+    "evidence_hint": "Identify row before 'After Phase 3' (After Phase 2), read Texas value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium in the row just after After Phase 1?",
+    "answer": "$1,727.14.",
+    "evidence_hint": "Identify row after 'After Phase 1' (After Phase 2), read Nationwide value."
+  },
+  {
+    "level": "L2",
+    "question": "Which column contains the value $1,360.37?",
+    "answer": "Texas Pre-Rate Stability.",
+    "evidence_hint": "Locate $1,360.37 and check its column header."
+  },
+  {
+    "level": "L2",
+    "question": "Which column contains the value $1,598.51?",
+    "answer": "Nationwide.",
+    "evidence_hint": "Locate $1,598.51 and check its column header."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Texas Pre-Rate Stability premium for the earliest phase listed in the table?",
+    "answer": "$1,058.65.",
+    "evidence_hint": "Identify first row (Before Phase 1), read Texas value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium for the latest phase listed in the table?",
+    "answer": "$1,818.44.",
+    "evidence_hint": "Identify last row (After Phase 3), read Nationwide value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the person who signed the letter on Page 2?",
+    "answer": "Principal Consulting Actuary.",
+    "evidence_hint": "Link page number at top to signature block at bottom."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the person whose signature appears above 'Principal Consulting Actuary'?",
+    "answer": "Lynn Manchester.",
+    "evidence_hint": "Read name directly above the title."
+  },
+  {
+    "level": "L2",
+    "question": "What does the asterisk in the table title 'Average Annual Premium*' refer to?",
+    "answer": "Averages based on Pre-Rate Stability Policies with lifetime benefit periods.",
+    "evidence_hint": "Match asterisk in title to footnote text."
+  },
+  {
+    "level": "L2",
+    "question": "On what date did Lynn Manchester write to Ms. Bonnie Tang?",
+    "answer": "November 20, 2020.",
+    "evidence_hint": "Combine sender name at bottom with date and recipient at top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Texas Pre-Rate Stability premium when the Nationwide premium is at its lowest in the table?",
+    "answer": "$1,058.65.",
+    "evidence_hint": "Find lowest Nationwide value ($1,598.51), read adjacent Texas value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium when the Texas Pre-Rate Stability premium is at its highest?",
+    "answer": "$1,818.44.",
+    "evidence_hint": "Find highest Texas value ($2,246.28), read adjacent Nationwide value."
+  },
+  {
+    "level": "L2",
+    "question": "Which phase has a Texas Pre-Rate Stability premium of $1,748.08?",
+    "answer": "After Phase 2.",
+    "evidence_hint": "Locate $1,748.08 in Texas column, read row label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium in the same row as the Texas premium of $1,360.37?",
+    "answer": "$1,655.21.",
+    "evidence_hint": "Locate $1,360.37, read adjacent Nationwide value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Texas premium in the same row as the Nationwide premium of $1,598.51?",
+    "answer": "$1,058.65.",
+    "evidence_hint": "Locate $1,598.51, read adjacent Texas value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nationwide premium in the same row as the Texas premium of $2,246.28?",
+    "answer": "$1,818.44.",
+    "evidence_hint": "Locate $2,246.28, read adjacent Nationwide value."
+  },
+  {
+    "level": "L2",
+    "question": "What phase is listed directly above After Phase 2?",
+    "answer": "After Phase 1.",
+    "evidence_hint": "Read row label above 'After Phase 2'."
+  },
+  {
+    "level": "L2",
+    "question": "What phase is listed directly below After Phase 2?",
+    "answer": "After Phase 3.",
+    "evidence_hint": "Read row label below 'After Phase 2'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first phase listed in the Average Annual Premium table?",
+    "answer": "Before Phase 1.",
+    "evidence_hint": "Read first row label in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the last phase listed in the Average Annual Premium table?",
+    "answer": "After Phase 3.",
+    "evidence_hint": "Read last row label in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What action was taken regarding the Company Rate Information according to item 4?",
+    "answer": "It was revised on the Rate/Rule tab accordingly.",
+    "evidence_hint": "Read the full sentence for item 4."
+  },
+  {
+    "level": "L2",
+    "question": "Who provided assistance in reviewing the filing?",
+    "answer": "Ms. Bonnie Tang.",
+    "evidence_hint": "Link 'Thank you for your assistance' to the recipient at the top."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Nationwide premium than the Texas Pre-Rate Stability premium Before Phase 1?",
+    "answer": "$539.86.",
+    "evidence_hint": "Calculate $1,598.51 - $1,058.65."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Nationwide premium than the Texas Pre-Rate Stability premium After Phase 1?",
+    "answer": "$294.84.",
+    "evidence_hint": "Calculate $1,655.21 - $1,360.37."
+  },
+  {
+    "level": "L3",
+    "question": "In which phase does the Texas Pre-Rate Stability premium first exceed the Nationwide premium?",
+    "answer": "After Phase 2.",
+    "evidence_hint": "Compare columns row by row; After Phase 2 is the first where Texas ($1,748.08) > Nationwide ($1,727.14)."
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the Texas Pre-Rate Stability premium exceed the Nationwide premium After Phase 2?",
+    "answer": "$20.94.",
+    "evidence_hint": "Calculate $1,748.08 - $1,727.14."
+  },
+  {
+    "level": "L3",
+    "question": "By how much does the Texas Pre-Rate Stability premium exceed the Nationwide premium After Phase 3?",
+    "answer": "$427.84.",
+    "evidence_hint": "Calculate $2,246.28 - $1,818.44."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total increase in the Nationwide premium from Before Phase 1 to After Phase 3?",
+    "answer": "$219.93.",
+    "evidence_hint": "Calculate $1,818.44 - $1,598.51."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total increase in the Texas Pre-Rate Stability premium from Before Phase 1 to After Phase 3?",
+    "answer": "$1,187.63.",
+    "evidence_hint": "Calculate $2,246.28 - $1,058.65."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Nationwide premium increase from Before Phase 1 to After Phase 1?",
+    "answer": "$56.70.",
+    "evidence_hint": "Calculate $1,655.21 - $1,598.51."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Texas Pre-Rate Stability premium increase from Before Phase 1 to After Phase 1?",
+    "answer": "$301.72.",
+    "evidence_hint": "Calculate $1,360.37 - $1,058.65."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Nationwide premium increase from After Phase 1 to After Phase 2?",
+    "answer": "$71.93.",
+    "evidence_hint": "Calculate $1,727.14 - $1,655.21."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Texas Pre-Rate Stability premium increase from After Phase 1 to After Phase 2?",
+    "answer": "$387.71.",
+    "evidence_hint": "Calculate $1,748.08 - $1,360.37."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Nationwide premium increase from After Phase 2 to After Phase 3?",
+    "answer": "$91.30.",
+    "evidence_hint": "Calculate $1,818.44 - $1,727.14."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Texas Pre-Rate Stability premium increase from After Phase 2 to After Phase 3?",
+    "answer": "$498.20.",
+    "evidence_hint": "Calculate $2,246.28 - $1,748.08."
+  },
+  {
+    "level": "L3",
+    "question": "Which region or category experiences a larger total dollar increase from Before Phase 1 to After Phase 3, Nationwide or Texas Pre-Rate Stability?",
+    "answer": "Texas Pre-Rate Stability.",
+    "evidence_hint": "Compare Texas increase ($1,187.63) to Nationwide increase ($219.93)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Nationwide premium increase or decrease across the phases shown?",
+    "answer": "It strictly increases across all phases.",
+    "evidence_hint": "Observe the trend: $1,598.51 < $1,655.21 < $1,727.14 < $1,818.44."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Texas Pre-Rate Stability premium increase or decrease across the phases shown?",
+    "answer": "It strictly increases across all phases.",
+    "evidence_hint": "Observe the trend: $1,058.65 < $1,360.37 < $1,748.08 < $2,246.28."
+  },
+  {
+    "level": "L3",
+    "question": "In how many phases is the Nationwide premium strictly greater than $1,700?",
+    "answer": "Two phases.",
+    "evidence_hint": "Count rows where Nationwide > $1,700 (After Phase 2 and After Phase 3)."
+  },
+  {
+    "level": "L3",
+    "question": "In how many phases is the Texas Pre-Rate Stability premium strictly less than $1,500?",
+    "answer": "Two phases.",
+    "evidence_hint": "Count rows where Texas < $1,500 (Before Phase 1 and After Phase 1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Nationwide premiums for Before Phase 1 and After Phase 1?",
+    "answer": "$3,253.72.",
+    "evidence_hint": "Calculate $1,598.51 + $1,655.21."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Texas Pre-Rate Stability premiums for After Phase 2 and After Phase 3?",
+    "answer": "$3,994.36.",
+    "evidence_hint": "Calculate $1,748.08 + $2,246.28."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined total of the Nationwide and Texas Pre-Rate Stability premiums Before Phase 1?",
+    "answer": "$2,657.16.",
+    "evidence_hint": "Calculate $1,598.51 + $1,058.65."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined total of the Nationwide and Texas Pre-Rate Stability premiums After Phase 3?",
+    "answer": "$4,064.72.",
+    "evidence_hint": "Calculate $1,818.44 + $2,246.28."
+  },
+  {
+    "level": "L3",
+    "question": "Which phase has the smallest difference between the Nationwide and Texas Pre-Rate Stability premiums?",
+    "answer": "After Phase 2.",
+    "evidence_hint": "Compare differences: $539.86, $294.84, $20.94, $427.84. Smallest is $20.94 in After Phase 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which phase has the largest difference between the Nationwide and Texas Pre-Rate Stability premiums?",
+    "answer": "Before Phase 1.",
+    "evidence_hint": "Compare differences: $539.86, $294.84, $20.94, $427.84. Largest is $539.86 in Before Phase 1."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the four phases from lowest to highest based on the Nationwide premium.",
+    "answer": "Before Phase 1, After Phase 1, After Phase 2, After Phase 3.",
+    "evidence_hint": "Sort Nationwide values ascending: $1,598.51, $1,655.21, $1,727.14, $1,818.44."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the four phases from highest to lowest based on the Texas Pre-Rate Stability premium.",
+    "answer": "After Phase 3, After Phase 2, After Phase 1, Before Phase 1.",
+    "evidence_hint": "Sort Texas values descending: $2,246.28, $1,748.08, $1,360.37, $1,058.65."
+  },
+  {
+    "level": "L3",
+    "question": "How many data rows are present in the Average Annual Premium table?",
+    "answer": "Four data rows.",
+    "evidence_hint": "Count the rows containing premium values."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns contain numerical currency values in the table?",
+    "answer": "Two columns.",
+    "evidence_hint": "Count the columns with dollar amounts (Nationwide and Texas Pre-Rate Stability)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Texas Pre-Rate Stability premium ever more than double its Before Phase 1 value?",
+    "answer": "Yes, After Phase 3 it is $2,246.28, which is more than double $1,058.65.",
+    "evidence_hint": "Calculate $1,058.65 * 2 = $2,117.30. Compare to $2,246.28."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Nationwide premium ever more than double its Before Phase 1 value?",
+    "answer": "No, the maximum is $1,818.44, which is less than double $1,598.51.",
+    "evidence_hint": "Calculate $1,598.51 * 2 = $3,197.02. Compare to max value $1,818.44."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Nationwide premiums for Before Phase 1 and After Phase 1?",
+    "answer": "$1,626.86.",
+    "evidence_hint": "Calculate ($1,598.51 + $1,655.21) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Texas Pre-Rate Stability premiums for Before Phase 1 and After Phase 1?",
+    "answer": "$1,209.51.",
+    "evidence_hint": "Calculate ($1,058.65 + $1,360.37) / 2."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder paid the Nationwide premium for all four phases sequentially, what would be their total cost?",
+    "answer": "$6,799.30.",
+    "evidence_hint": "Sum all Nationwide values: $1,598.51 + $1,655.21 + $1,727.14 + $1,818.44."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder paid the Texas Pre-Rate Stability premium for all four phases sequentially, what would be their total cost?",
+    "answer": "$6,413.38.",
+    "evidence_hint": "Sum all Texas values: $1,058.65 + $1,360.37 + $1,748.08 + $2,246.28."
+  },
+  {
+    "level": "L3",
+    "question": "Which column shows a faster rate of absolute dollar growth between consecutive phases, Nationwide or Texas Pre-Rate Stability?",
+    "answer": "Texas Pre-Rate Stability.",
+    "evidence_hint": "Compare phase-to-phase increases; Texas increases are consistently larger ($301+, $387+, $498+) than Nationwide ($56+, $71+, $91+)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the growth amount of the Texas premium from Phase 2 to 3 compared to the growth of the Nationwide premium from Phase 2 to 3?",
+    "answer": "$406.90.",
+    "evidence_hint": "Texas growth ($498.20) minus Nationwide growth ($91.30)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Phase' appear in the first column of the table?",
+    "answer": "Four times.",
+    "evidence_hint": "Count occurrences in row labels: Before Phase 1, After Phase 1, After Phase 2, After Phase 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Texas Pre-Rate Stability premium to the Nationwide premium Before Phase 1, rounded to two decimal places?",
+    "answer": "0.66.",
+    "evidence_hint": "Calculate 1058.65 / 1598.51."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Texas Pre-Rate Stability premium to the Nationwide premium After Phase 3, rounded to two decimal places?",
+    "answer": "1.24.",
+    "evidence_hint": "Calculate 2246.28 / 1818.44."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two consecutive phases does the Nationwide premium increase the most?",
+    "answer": "Between After Phase 2 and After Phase 3.",
+    "evidence_hint": "Compare increases: $56.70, $71.93, $91.30. Largest is $91.30."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two consecutive phases does the Texas Pre-Rate Stability premium increase the most?",
+    "answer": "Between After Phase 2 and After Phase 3.",
+    "evidence_hint": "Compare increases: $301.72, $387.71, $498.20. Largest is $498.20."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two consecutive phases does the Nationwide premium increase the least?",
+    "answer": "Between Before Phase 1 and After Phase 1.",
+    "evidence_hint": "Compare increases: $56.70, $71.93, $91.30. Smallest is $56.70."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two consecutive phases does the Texas Pre-Rate Stability premium increase the least?",
+    "answer": "Between Before Phase 1 and After Phase 1.",
+    "evidence_hint": "Compare increases: $301.72, $387.71, $498.20. Smallest is $301.72."
+  },
+  {
+    "level": "L3",
+    "question": "How many phases show a Nationwide premium below $1,600?",
+    "answer": "One phase.",
+    "evidence_hint": "Only Before Phase 1 ($1,598.51) is below $1,600."
+  },
+  {
+    "level": "L3",
+    "question": "How many phases show a Texas Pre-Rate Stability premium above $2,000?",
+    "answer": "One phase.",
+    "evidence_hint": "Only After Phase 3 ($2,246.28) is above $2,000."
+  },
+  {
+    "level": "L3",
+    "question": "If the Nationwide premium After Phase 3 was reduced by $100, would it still be higher than the After Phase 2 premium?",
+    "answer": "No, $1,818.44 - $100 = $1,718.44, which is lower than the After Phase 2 premium of $1,727.14.",
+    "evidence_hint": "Calculate $1,818.44 - $100 and compare to $1,727.14."
+  },
+  {
+    "level": "L3",
+    "question": "If the Texas Pre-Rate Stability premium After Phase 3 was reduced by $400, would it still be higher than the After Phase 2 premium?",
+    "answer": "Yes, $2,246.28 - $400 = $1,846.28, which is higher than $1,748.08.",
+    "evidence_hint": "Calculate $2,246.28 - $400 and compare to $1,748.08."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Nationwide premiums shown in the table?",
+    "answer": "$219.93.",
+    "evidence_hint": "Calculate max ($1,818.44) minus min ($1,598.51)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Texas Pre-Rate Stability premiums shown in the table?",
+    "answer": "$1,187.63.",
+    "evidence_hint": "Calculate max ($2,246.28) minus min ($1,058.65)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the table structure, how many distinct premium values are presented in total?",
+    "answer": "Eight distinct premium values are presented.",
+    "evidence_hint": "Count the unique dollar amounts in the 4x2 data grid."
+  }
+]

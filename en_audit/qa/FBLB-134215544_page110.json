@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the effective date of the agents manual page changes?",
+    "answer": "The effective date is 01/23/2025.",
+    "evidence_hint": "Header text 'AGENTS MANUAL PAGE CHANGES EFFECTIVE 01/23/2025'"
+  },
+  {
+    "level": "L1",
+    "question": "What insurance company is listed at the top of the document?",
+    "answer": "UTAH – WESTERN AGRICULTURAL INSURANCE COMPANY.",
+    "evidence_hint": "First line of the document header"
+  },
+  {
+    "level": "L1",
+    "question": "What policy is this document for?",
+    "answer": "FARM BUREAU MEMBER’S CHOICE PERSONAL PACKAGE POLICY.",
+    "evidence_hint": "Second line of the document header"
+  },
+  {
+    "level": "L1",
+    "question": "What exhibit is this document labeled as?",
+    "answer": "Exhibit A.",
+    "evidence_hint": "Top right corner above the table"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "Page 1 of 2.",
+    "evidence_hint": "Bottom center footer"
+  },
+  {
+    "level": "L1",
+    "question": "What are the three column headers in the table?",
+    "answer": "SECTION/PART, PAGE(S), and CHANGE.",
+    "evidence_hint": "Table header row"
+  },
+  {
+    "level": "L1",
+    "question": "How is new wording indicated according to the CHANGE column header?",
+    "answer": "New wording is underlined.",
+    "evidence_hint": "Instructions in the CHANGE column header"
+  },
+  {
+    "level": "L1",
+    "question": "How is deleted wording indicated according to the CHANGE column header?",
+    "answer": "Deleted wording is crossed out.",
+    "evidence_hint": "Instructions in the CHANGE column header"
+  },
+  {
+    "level": "L1",
+    "question": "What type of text is italicized in the manual?",
+    "answer": "Instructions and information are italicized.",
+    "evidence_hint": "Instructions in the CHANGE column header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the prior edition date for pages 529W-550W?",
+    "answer": "The prior edition date is 09/30/2024.",
+    "evidence_hint": "PAGE(S) column for the first row"
+  },
+  {
+    "level": "L1",
+    "question": "What change is listed for pages 586W-600W?",
+    "answer": "Updated Rate Capping Factors.",
+    "evidence_hint": "CHANGE column for the second row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the prior edition date for page 603W?",
+    "answer": "The prior edition date is 09/30/2023.",
+    "evidence_hint": "PAGE(S) column for the third row"
+  },
+  {
+    "level": "L1",
+    "question": "What change is listed for page 726W?",
+    "answer": "Updated Property Loss Assessment Coverage Base Rates.",
+    "evidence_hint": "CHANGE column for the 726W row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the prior edition date for page 766W?",
+    "answer": "The prior edition date is 09/30/2022.",
+    "evidence_hint": "PAGE(S) column for the 766W row"
+  },
+  {
+    "level": "L1",
+    "question": "What change is listed for pages 780W thru 786W?",
+    "answer": "Added Roofing Limitation Factor Tables.",
+    "evidence_hint": "CHANGE column for the last row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the prior edition date for pages 780W thru 786W?",
+    "answer": "The prior edition date is 06/23/2015.",
+    "evidence_hint": "PAGE(S) column for the last row"
+  },
+  {
+    "level": "L1",
+    "question": "What section includes pages 529W-550W?",
+    "answer": "LIABILITY SECTION.",
+    "evidence_hint": "SECTION/PART column for the first row"
+  },
+  {
+    "level": "L1",
+    "question": "What section includes page 603W?",
+    "answer": "PROPERTY SECTION.",
+    "evidence_hint": "SECTION/PART column for the third row"
+  },
+  {
+    "level": "L1",
+    "question": "What change is listed for pages 651W thru 656W?",
+    "answer": "Updated Zip Code Factors.",
+    "evidence_hint": "CHANGE column for the 651W thru 656W row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the prior edition date for page 753W?",
+    "answer": "The prior edition date is 09/30/2024.",
+    "evidence_hint": "PAGE(S) column for the 753W row"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages in the LIABILITY SECTION have a prior edition date of 01/23/2024?",
+    "answer": "Pages 586W-600W.",
+    "evidence_hint": "Cross-reference LIABILITY SECTION with prior edition date 01/23/2024"
+  },
+  {
+    "level": "L2",
+    "question": "What are the changes for the pages in the LIABILITY SECTION with a prior edition date of 09/30/2024?",
+    "answer": "Updated Liability Base Rates and Updated Medical Base Rates.",
+    "evidence_hint": "Cross-reference LIABILITY SECTION, prior edition 09/30/2024, and CHANGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages in the PROPERTY SECTION have the change 'Updated Zip Code Factors'?",
+    "answer": "Pages 651W thru 656W, 658W thru 663W, and 665W thru 670W.",
+    "evidence_hint": "Cross-reference PROPERTY SECTION and 'Updated Zip Code Factors'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prior edition date for the pages where 'Adjusted layers for Property Loss Assessment' is the change?",
+    "answer": "The prior edition date is 09/30/2023.",
+    "evidence_hint": "Cross-reference CHANGE column with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "What changes are listed for page 753W in the PROPERTY SECTION?",
+    "answer": "Updated Base Rates and Updated Amount of Insurance Factors.",
+    "evidence_hint": "Cross-reference page 753W with CHANGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which page in the PROPERTY SECTION has a prior edition date of 09/30/2022?",
+    "answer": "Page 766W.",
+    "evidence_hint": "Cross-reference PROPERTY SECTION with prior edition date 09/30/2022"
+  },
+  {
+    "level": "L2",
+    "question": "What changes are listed for page 779W?",
+    "answer": "Updated Base Rates and Updated Roofing Limitation Factors.",
+    "evidence_hint": "Cross-reference page 779W with CHANGE column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prior edition date for the pages that added Roofing Limitation Factor Tables?",
+    "answer": "The prior edition date is 06/23/2015.",
+    "evidence_hint": "Cross-reference 'Added Roofing Limitation Factor Tables' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages have the change 'Updated Account Discount Factors'?",
+    "answer": "Page 766W.",
+    "evidence_hint": "Cross-reference 'Updated Account Discount Factors' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the prior edition dates for the two rows in the LIABILITY SECTION?",
+    "answer": "09/30/2024 and 01/23/2024.",
+    "evidence_hint": "Cross-reference LIABILITY SECTION with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages in the PROPERTY SECTION have a prior edition date of 09/30/2024?",
+    "answer": "Pages 651W thru 656W, 658W thru 663W, 665W thru 670W, 726W, 753W, and 779W.",
+    "evidence_hint": "Cross-reference PROPERTY SECTION with prior edition date 09/30/2024"
+  },
+  {
+    "level": "L2",
+    "question": "What is the change listed for the page with prior edition date 09/30/2023?",
+    "answer": "Adjusted layers for Property Loss Assessment.",
+    "evidence_hint": "Cross-reference prior edition date 09/30/2023 with CHANGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which section contains the change 'Updated Rate Capping Factors'?",
+    "answer": "LIABILITY SECTION.",
+    "evidence_hint": "Cross-reference 'Updated Rate Capping Factors' with SECTION/PART column"
+  },
+  {
+    "level": "L2",
+    "question": "Which section contains the change 'Updated Property Loss Assessment Coverage Base Rates'?",
+    "answer": "PROPERTY SECTION.",
+    "evidence_hint": "Cross-reference 'Updated Property Loss Assessment Coverage Base Rates' with SECTION/PART column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the current edition date for all pages listed in the table?",
+    "answer": "01/23/2025.",
+    "evidence_hint": "Look at the middle date in the PAGE(S) column for all rows"
+  },
+  {
+    "level": "L2",
+    "question": "What changes are associated with the prior edition date 06/23/2015?",
+    "answer": "Added Roofing Limitation Factor Tables.",
+    "evidence_hint": "Cross-reference prior edition date 06/23/2015 with CHANGE column"
+  },
+  {
+    "level": "L2",
+    "question": "What changes are associated with the prior edition date 09/30/2022?",
+    "answer": "Updated Account Discount Factors.",
+    "evidence_hint": "Cross-reference prior edition date 09/30/2022 with CHANGE column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages have the change 'Updated Base Rates' in the PROPERTY SECTION?",
+    "answer": "Pages 753W and 779W.",
+    "evidence_hint": "Cross-reference PROPERTY SECTION and 'Updated Base Rates'"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages have the change 'Updated Liability Base Rates'?",
+    "answer": "Pages 529W-550W.",
+    "evidence_hint": "Cross-reference 'Updated Liability Base Rates' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prior edition date for the pages that updated Medical Base Rates?",
+    "answer": "The prior edition date is 09/30/2024.",
+    "evidence_hint": "Cross-reference 'Updated Medical Base Rates' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages updated the Amount of Insurance Factors?",
+    "answer": "Page 753W.",
+    "evidence_hint": "Cross-reference 'Updated Amount of Insurance Factors' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages updated the Roofing Limitation Factors?",
+    "answer": "Page 779W.",
+    "evidence_hint": "Cross-reference 'Updated Roofing Limitation Factors' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "Which pages added the Roofing Limitation Factor Tables?",
+    "answer": "Pages 780W thru 786W.",
+    "evidence_hint": "Cross-reference 'Added Roofing Limitation Factor Tables' with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prior edition date for pages 665W thru 670W?",
+    "answer": "The prior edition date is 09/30/2024.",
+    "evidence_hint": "Cross-reference pages 665W thru 670W with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prior edition date for pages 658W thru 663W?",
+    "answer": "The prior edition date is 09/30/2024.",
+    "evidence_hint": "Cross-reference pages 658W thru 663W with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the prior edition date for pages 651W thru 656W?",
+    "answer": "The prior edition date is 09/30/2024.",
+    "evidence_hint": "Cross-reference pages 651W thru 656W with PAGE(S) column"
+  },
+  {
+    "level": "L2",
+    "question": "How many rows are listed under the LIABILITY SECTION?",
+    "answer": "Two rows.",
+    "evidence_hint": "Count rows grouped under LIABILITY SECTION"
+  },
+  {
+    "level": "L2",
+    "question": "How many rows are listed under the PROPERTY SECTION?",
+    "answer": "Nine rows.",
+    "evidence_hint": "Count rows grouped under PROPERTY SECTION"
+  },
+  {
+    "level": "L2",
+    "question": "What is the change for the pages immediately following 603W?",
+    "answer": "Updated Zip Code Factors for pages 651W thru 656W.",
+    "evidence_hint": "Look at the row immediately below 603W"
+  },
+  {
+    "level": "L2",
+    "question": "What is the change for the pages immediately preceding 780W thru 786W?",
+    "answer": "Updated Base Rates and Updated Roofing Limitation Factors for page 779W.",
+    "evidence_hint": "Look at the row immediately above 780W thru 786W"
+  },
+  {
+    "level": "L3",
+    "question": "How many total page ranges or single pages are listed in the PAGE(S) column?",
+    "answer": "There are 11 total page ranges or single pages listed.",
+    "evidence_hint": "Count the total number of rows in the table"
+  },
+  {
+    "level": "L3",
+    "question": "Which prior edition date is the oldest among all the rows?",
+    "answer": "06/23/2015.",
+    "evidence_hint": "Compare all prior edition dates in the PAGE(S) column"
+  },
+  {
+    "level": "L3",
+    "question": "Which prior edition date is the most recent among all the rows?",
+    "answer": "09/30/2024.",
+    "evidence_hint": "Compare all prior edition dates in the PAGE(S) column"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a prior edition date of 09/30/2024?",
+    "answer": "7 rows.",
+    "evidence_hint": "Count occurrences of 09/30/2024 in the PAGE(S) column"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a prior edition date in the year 2024?",
+    "answer": "8 rows (seven with 09/30/2024 and one with 01/23/2024).",
+    "evidence_hint": "Count all prior edition dates ending in 2024"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a prior edition date in the year 2023?",
+    "answer": "1 row (09/30/2023).",
+    "evidence_hint": "Count all prior edition dates ending in 2023"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a prior edition date in the year 2022?",
+    "answer": "1 row (09/30/2022).",
+    "evidence_hint": "Count all prior edition dates ending in 2022"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a prior edition date in the year 2015?",
+    "answer": "1 row (06/23/2015).",
+    "evidence_hint": "Count all prior edition dates ending in 2015"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages included in the range 529W-550W?",
+    "answer": "22 pages.",
+    "evidence_hint": "Calculate 550 - 529 + 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages included in the range 586W-600W?",
+    "answer": "15 pages.",
+    "evidence_hint": "Calculate 600 - 586 + 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages included in the range 651W thru 656W?",
+    "answer": "6 pages.",
+    "evidence_hint": "Calculate 656 - 651 + 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages included in the range 658W thru 663W?",
+    "answer": "6 pages.",
+    "evidence_hint": "Calculate 663 - 658 + 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages included in the range 665W thru 670W?",
+    "answer": "6 pages.",
+    "evidence_hint": "Calculate 670 - 665 + 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages included in the range 780W thru 786W?",
+    "answer": "7 pages.",
+    "evidence_hint": "Calculate 786 - 780 + 1"
+  },
+  {
+    "level": "L3",
+    "question": "How many single pages (not ranges) are listed in the PAGE(S) column?",
+    "answer": "5 single pages (603W, 726W, 753W, 766W, 779W).",
+    "evidence_hint": "Count rows with only one page number listed"
+  },
+  {
+    "level": "L3",
+    "question": "Are there more single pages or page ranges listed in the PAGE(S) column?",
+    "answer": "There are more page ranges (6 ranges compared to 5 single pages).",
+    "evidence_hint": "Compare the count of single pages vs page ranges"
+  },
+  {
+    "level": "L3",
+    "question": "Which section has more rows, LIABILITY SECTION or PROPERTY SECTION?",
+    "answer": "PROPERTY SECTION, with 9 rows compared to 2 in LIABILITY SECTION.",
+    "evidence_hint": "Compare the number of rows in each section"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in years between the oldest prior edition date and the effective date of the manual page changes?",
+    "answer": "The difference is nearly 10 years (06/23/2015 to 01/23/2025).",
+    "evidence_hint": "Subtract the year 2015 from 2025"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the phrase 'Updated Zip Code Factors' appear in the CHANGE column?",
+    "answer": "3 times.",
+    "evidence_hint": "Count occurrences of 'Updated Zip Code Factors'"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the phrase 'Updated Base Rates' appear in the CHANGE column?",
+    "answer": "2 times.",
+    "evidence_hint": "Count occurrences of 'Updated Base Rates' exactly as written"
+  },
+  {
+    "level": "L3",
+    "question": "Does the LIABILITY SECTION contain any changes related to 'Base Rates'?",
+    "answer": "Yes, it includes 'Updated Liability Base Rates' and 'Updated Medical Base Rates'.",
+    "evidence_hint": "Search for 'Base Rates' within the LIABILITY SECTION"
+  },
+  {
+    "level": "L3",
+    "question": "Does the PROPERTY SECTION contain any changes related to 'Base Rates'?",
+    "answer": "Yes, it includes 'Updated Property Loss Assessment Coverage Base Rates' and 'Updated Base Rates' twice.",
+    "evidence_hint": "Search for 'Base Rates' within the PROPERTY SECTION"
+  },
+  {
+    "level": "L3",
+    "question": "Which page range has the largest number of pages?",
+    "answer": "529W-550W, with 22 pages.",
+    "evidence_hint": "Compare the calculated page counts for all ranges"
+  },
+  {
+    "level": "L3",
+    "question": "Which page range has the smallest number of pages among the ranges listed?",
+    "answer": "651W thru 656W, 658W thru 663W, and 665W thru 670W, each with 6 pages.",
+    "evidence_hint": "Compare the calculated page counts for all ranges"
+  },
+  {
+    "level": "L3",
+    "question": "Are all the current edition dates in the PAGE(S) column identical?",
+    "answer": "Yes, they are all 01/23/2025.",
+    "evidence_hint": "Check the middle date in every row of the PAGE(S) column"
+  },
+  {
+    "level": "L3",
+    "question": "Does the effective date in the document header match the current edition dates in the table?",
+    "answer": "Yes, both are 01/23/2025.",
+    "evidence_hint": "Compare header effective date with table current edition dates"
+  },
+  {
+    "level": "L3",
+    "question": "What is the chronological order of the unique prior edition dates from oldest to newest?",
+    "answer": "06/23/2015, 09/30/2022, 09/30/2023, 01/23/2024, 09/30/2024.",
+    "evidence_hint": "Extract and sort all unique prior edition dates"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows list multiple changes in the CHANGE column?",
+    "answer": "Three rows (529W-550W, 753W, and 779W).",
+    "evidence_hint": "Count rows with more than one line of text in the CHANGE column"
+  },
+  {
+    "level": "L3",
+    "question": "Which section contains all the rows with multiple changes?",
+    "answer": "Both sections contain rows with multiple changes (LIABILITY SECTION has one, PROPERTY SECTION has two).",
+    "evidence_hint": "Locate rows with multiple changes and identify their sections"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only change in the table that starts with the word 'Adjusted'?",
+    "answer": "Adjusted layers for Property Loss Assessment.",
+    "evidence_hint": "Scan the CHANGE column for the word 'Adjusted'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only change in the table that starts with the word 'Added'?",
+    "answer": "Added Roofing Limitation Factor Tables.",
+    "evidence_hint": "Scan the CHANGE column for the word 'Added'"
+  },
+  {
+    "level": "L3",
+    "question": "How many changes in the table start with the word 'Updated'?",
+    "answer": "12 changes start with 'Updated'.",
+    "evidence_hint": "Count every individual change phrase starting with 'Updated'"
+  },
+  {
+    "level": "L3",
+    "question": "Which page number is missing between the ranges 651W thru 656W and 658W thru 663W?",
+    "answer": "Page 657W.",
+    "evidence_hint": "Identify the gap between 656W and 658W"
+  },
+  {
+    "level": "L3",
+    "question": "Which page number is missing between the ranges 658W thru 663W and 665W thru 670W?",
+    "answer": "Page 664W.",
+    "evidence_hint": "Identify the gap between 663W and 665W"
+  },
+  {
+    "level": "L3",
+    "question": "What is the gap in pages between the end of the LIABILITY SECTION (600W) and the start of the PROPERTY SECTION (603W)?",
+    "answer": "Pages 601W and 602W are not listed.",
+    "evidence_hint": "Identify the gap between 600W and 603W"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any overlapping page ranges in the table?",
+    "answer": "No, all page ranges and single pages are distinct and sequential.",
+    "evidence_hint": "Check all page numbers for overlaps"
+  },
+  {
+    "level": "L3",
+    "question": "Which row has a prior edition date exactly one year before the effective date?",
+    "answer": "The row for 586W-600W has a prior edition date of 01/23/2024, exactly one year before 01/23/2025.",
+    "evidence_hint": "Compare prior edition dates to 01/23/2025"
+  },
+  {
+    "level": "L3",
+    "question": "Which row has a prior edition date exactly two years before the prior edition date of 09/30/2024?",
+    "answer": "The row for 766W has a prior edition date of 09/30/2022.",
+    "evidence_hint": "Subtract two years from 09/30/2024 and find the matching row"
+  },
+  {
+    "level": "L3",
+    "question": "Which row has a prior edition date exactly one year before the prior edition date of 09/30/2024?",
+    "answer": "The row for 603W has a prior edition date of 09/30/2023.",
+    "evidence_hint": "Subtract one year from 09/30/2024 and find the matching row"
+  },
+  {
+    "level": "L3",
+    "question": "How many pages are updated for 'Zip Code Factors' in total?",
+    "answer": "18 pages (651W-656W, 658W-663W, 665W-670W).",
+    "evidence_hint": "Sum the page counts for all rows with 'Updated Zip Code Factors'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of rows in the LIABILITY SECTION to rows in the PROPERTY SECTION?",
+    "answer": "2 to 9.",
+    "evidence_hint": "Compare the row counts of the two sections"
+  },
+  {
+    "level": "L3",
+    "question": "How many unique changes are listed in the CHANGE column across the entire table?",
+    "answer": "11 unique changes.",
+    "evidence_hint": "List and count all distinct phrases in the CHANGE column"
+  },
+  {
+    "level": "L3",
+    "question": "Which section deals with 'Medical Base Rates'?",
+    "answer": "LIABILITY SECTION.",
+    "evidence_hint": "Locate 'Medical Base Rates' and identify its section"
+  },
+  {
+    "level": "L3",
+    "question": "Which section deals with 'Roofing Limitation Factors'?",
+    "answer": "PROPERTY SECTION.",
+    "evidence_hint": "Locate 'Roofing Limitation Factors' and identify its section"
+  },
+  {
+    "level": "L3",
+    "question": "Is there any mention of 'Discount Factors' in the LIABILITY SECTION?",
+    "answer": "No, 'Updated Account Discount Factors' is only in the PROPERTY SECTION.",
+    "evidence_hint": "Search for 'Discount Factors' in both sections"
+  },
+  {
+    "level": "L3",
+    "question": "How many pages are involved in the changes related to 'Roofing Limitation'?",
+    "answer": "8 pages (779W and 780W thru 786W).",
+    "evidence_hint": "Sum the page counts for rows mentioning 'Roofing Limitation'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages listed in the PROPERTY SECTION?",
+    "answer": "30 pages.",
+    "evidence_hint": "Sum all single pages and page ranges in the PROPERTY SECTION"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages listed in the LIABILITY SECTION?",
+    "answer": "37 pages.",
+    "evidence_hint": "Sum all single pages and page ranges in the LIABILITY SECTION"
+  },
+  {
+    "level": "L3",
+    "question": "Which section has more total pages listed, despite having fewer rows?",
+    "answer": "The LIABILITY SECTION has 37 pages across 2 rows, while the PROPERTY SECTION has 30 pages across 9 rows.",
+    "evidence_hint": "Compare total page counts and row counts between sections"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the instructions in the CHANGE header, if a word is crossed out on the manual pages, what does it signify?",
+    "answer": "It signifies deleted wording.",
+    "evidence_hint": "Read the instructional text in the CHANGE column header"
+  }
+]

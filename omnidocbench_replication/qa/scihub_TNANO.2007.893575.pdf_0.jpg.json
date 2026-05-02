@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the journal where this paper was published?",
+    "answer": "IEEE TRANSACTIONS ON NANOTECHNOLOGY",
+    "evidence_hint": "Top right header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What are the volume and issue numbers of this journal publication?",
+    "answer": "VOL. 6, NO. 3",
+    "evidence_hint": "Top right header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication date listed in the header?",
+    "answer": "MAY 2007",
+    "evidence_hint": "Top right header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "352",
+    "evidence_hint": "Top left header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the full title of the paper?",
+    "answer": "A New Capacitorless 1T DRAM Cell: Surrounding Gate MOSFET With Vertical Channel (SGVC Cell)",
+    "evidence_hint": "Main title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does the acronym SGVC stand for?",
+    "answer": "Surrounding Gate MOSFET With Vertical Channel",
+    "evidence_hint": "Main title and abstract."
+  },
+  {
+    "level": "L1",
+    "question": "What cell array size can the SGVC cell readily be made into?",
+    "answer": "4F^2 cell array",
+    "evidence_hint": "Abstract text."
+  },
+  {
+    "level": "L1",
+    "question": "What simulator was used for the 2-D device simulation?",
+    "answer": "ATLAS",
+    "evidence_hint": "Section II. SIMULATION RESULTS."
+  },
+  {
+    "level": "L1",
+    "question": "What is the gate length (L) specified in Table I?",
+    "answer": "0.1 um",
+    "evidence_hint": "Table I, L(gate length) row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the gate oxide thickness (t_OX) specified in Table I?",
+    "answer": "50 Å",
+    "evidence_hint": "Table I, L(gate length) row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the pillar diameter (t_Si) specified in Table I?",
+    "answer": "60 nm",
+    "evidence_hint": "Table I, t_Si row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the body doping (N_body) specified in Table I?",
+    "answer": "10^18 cm^-3",
+    "evidence_hint": "Table I, N_body row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the program time (t_program) specified in Table I?",
+    "answer": "10 ns",
+    "evidence_hint": "Table I, t_program row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source/drain region doping (N_S/D) specified in Table I?",
+    "answer": "10^20 cm^-3",
+    "evidence_hint": "Table I, N_S/D row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Read Gate Voltage specified in Table I?",
+    "answer": "1 V",
+    "evidence_hint": "Table I, Gate Voltage row, Read column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Read Drain Voltage specified in Table I?",
+    "answer": "0.1 V",
+    "evidence_hint": "Table I, Drain Voltage row, Read column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Read Source Voltage specified in Table I?",
+    "answer": "0 V",
+    "evidence_hint": "Table I, Source Voltage row, Read column."
+  },
+  {
+    "level": "L1",
+    "question": "When was the manuscript received?",
+    "answer": "June 18, 2006",
+    "evidence_hint": "First footnote at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "When was the manuscript revised?",
+    "answer": "December 9, 2006",
+    "evidence_hint": "First footnote at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Digital Object Identifier (DOI) for this paper?",
+    "answer": "10.1109/TNANO.2007.893575",
+    "evidence_hint": "Bottom left footnote."
+  },
+  {
+    "level": "L2",
+    "question": "Which authors are affiliated with Seoul National University?",
+    "answer": "H. Jeong, I. H. Park, T.-H. Kim, Y. S. Lee, H. Shin, J. D. Lee and B.-G. Park.",
+    "evidence_hint": "Cross-referencing the author list with the affiliation footnotes."
+  },
+  {
+    "level": "L2",
+    "question": "Which authors are affiliated with Samsung Electronics Co. Ltd.?",
+    "answer": "K.-W. Song, S.-G. Kim, K. Lee, J. Seo, and K. Cho.",
+    "evidence_hint": "Cross-referencing the author list with the affiliation footnotes."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in Drain Voltage between Program (1/0) and Read operations according to Table I?",
+    "answer": "The Program Drain Voltage is 1 V (-1 V), while the Read Drain Voltage is 0.1 V.",
+    "evidence_hint": "Comparing the Program and Read columns for Drain Voltage in Table I."
+  },
+  {
+    "level": "L2",
+    "question": "How do the Gate Voltage and Source Voltage compare between Program and Read operations in Table I?",
+    "answer": "They are identical; Gate Voltage is 1 V and Source Voltage is 0 V for both operations.",
+    "evidence_hint": "Comparing the Program and Read columns for Gate and Source Voltage in Table I."
+  },
+  {
+    "level": "L2",
+    "question": "What are the reference state voltages mentioned for Fig. 2?",
+    "answer": "V_gate = 0, V_source = 0, V_drain = 0.",
+    "evidence_hint": "Section II text describing Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "What physical mechanism generates excess holes in the simulation, and what state does this define?",
+    "answer": "Impact ionization generates excess holes, which defines the \"1\" state.",
+    "evidence_hint": "Section I and II text linking impact ionization to excess holes and the \"1\" state."
+  },
+  {
+    "level": "L2",
+    "question": "How does the threshold voltage (V_th) differ between state \"1\" and state \"0\" in an FBC?",
+    "answer": "State \"1\" has a decreased V_th, while state \"0\" has an increased V_th.",
+    "evidence_hint": "Section I text defining the states based on excess holes."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between excess holes and body potential in the SGVC cell?",
+    "answer": "When excess holes are injected into the body, the body potential increases.",
+    "evidence_hint": "Section II text describing the state of \"1\"."
+  },
+  {
+    "level": "L2",
+    "question": "Why is the drain current of the \"1\" state larger than that of the \"0\" state?",
+    "answer": "The increase in body potential from accumulated holes lowers the threshold voltage, which in turn increases the drain current.",
+    "evidence_hint": "Section II text explaining the I_d - V_g characteristics."
+  },
+  {
+    "level": "L2",
+    "question": "What structural features allow the SGVC cell to be made into a 4F^2 cell array?",
+    "answer": "Its vertical channel structure and common source architecture.",
+    "evidence_hint": "Abstract and Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "Why is there no need for a source contact and line in the SGVC cell?",
+    "answer": "Because of the common source structure.",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "What substrate is the mainstream FBC realized on, and what substrate can the SGVC cell be fabricated on to be more cost-effective?",
+    "answer": "The FBC is realized on PD-SOI, while the SGVC cell can be fabricated on bulk Si substrates.",
+    "evidence_hint": "Section I text comparing FBC and SGVC."
+  },
+  {
+    "level": "L2",
+    "question": "What conference was this work presented at, and who was the Associate Editor?",
+    "answer": "It was presented at the 2006 IEEE Silicon Nanoelectronics Workshop, and the Associate Editor was T. Hiramoto.",
+    "evidence_hint": "Footnotes at the bottom left."
+  },
+  {
+    "level": "L2",
+    "question": "What is the email address provided for the Seoul National University authors?",
+    "answer": "gbhbt@naver.com",
+    "evidence_hint": "Footnote detailing the Seoul National University affiliation."
+  },
+  {
+    "level": "L2",
+    "question": "What are the specific divisions of Samsung Electronics mentioned in the author affiliations?",
+    "answer": "ATD Team, Technology Development Team, and Process Development Team, all within the Semiconductor R&D Division.",
+    "evidence_hint": "Footnotes detailing the Samsung Electronics affiliations."
+  },
+  {
+    "level": "L2",
+    "question": "What is the copyright fee and year listed at the bottom of the page?",
+    "answer": "$25.00 © 2007 IEEE",
+    "evidence_hint": "Bottom center footer."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Index Terms listed for this paper?",
+    "answer": "Memory effect, 1T DRAM cell, sensing margin, surrounding gate, vertical channel.",
+    "evidence_hint": "Index Terms section below the abstract."
+  },
+  {
+    "level": "L2",
+    "question": "Which figures are explicitly referenced in the text of Section II?",
+    "answer": "Fig. 1, Fig. 2, and Fig. 3.",
+    "evidence_hint": "Scanning Section II for figure references."
+  },
+  {
+    "level": "L2",
+    "question": "What does Fig. 2 compare according to the text?",
+    "answer": "It compares the hole potential between the \"1\" state and the reference state.",
+    "evidence_hint": "Section II text describing Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "What does Fig. 3 show according to the text?",
+    "answer": "It shows the I_d - V_g characteristics of the SGVC cell.",
+    "evidence_hint": "Section II text describing Fig. 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the doping profile type for the source/drain region in Table I?",
+    "answer": "Graded doping.",
+    "evidence_hint": "Table I, N_S/D row."
+  },
+  {
+    "level": "L2",
+    "question": "What are the units of measurement for the pillar diameter and the gate length in Table I?",
+    "answer": "The pillar diameter is in nm, and the gate length is in um.",
+    "evidence_hint": "Table I, L and t_Si rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of measurement for the body doping and source/drain doping?",
+    "answer": "cm^-3",
+    "evidence_hint": "Table I, N_S/D and N_body rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit of measurement for the gate oxide thickness?",
+    "answer": "Å (Angstroms)",
+    "evidence_hint": "Table I, L row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the definition of state \"1\" and state \"0\" regarding excess holes?",
+    "answer": "State \"1\" is defined when excess holes exist in the floating body, while state \"0\" is defined when excess holes are swept out.",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "How are excess holes swept out of the floating body?",
+    "answer": "Through forward bias on the body-drain junction.",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "How can one sense whether holes are accumulated in the floating body?",
+    "answer": "By measuring the drain current difference between \"1\" and \"0\" states.",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "Why does the FBC have a simple process and small cell area?",
+    "answer": "Because the floating body is used as the storage node, eliminating the need for a complicated storage capacitor.",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full name of the mainstream 1T DRAM cell?",
+    "answer": "Floating body transistor cell (FBC).",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L2",
+    "question": "What does PD-SOI stand for?",
+    "answer": "Partially depleted silicon-on-insulator.",
+    "evidence_hint": "Section I text."
+  },
+  {
+    "level": "L3",
+    "question": "How many authors are listed for this paper?",
+    "answer": "12 authors.",
+    "evidence_hint": "Counting the names in the author list under the title."
+  },
+  {
+    "level": "L3",
+    "question": "How many authors are listed as IEEE Members?",
+    "answer": "Three authors (Hyungcheol Shin, Jong Duk Lee, Byung-Gook Park).",
+    "evidence_hint": "Counting the occurrences of 'Member, IEEE' in the author list."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Seoul National University authors to Samsung Electronics authors?",
+    "answer": "7 to 5.",
+    "evidence_hint": "Counting the authors assigned to each affiliation in the footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "In Table I, how many orders of magnitude higher is the source/drain region doping compared to the body doping?",
+    "answer": "Two orders of magnitude (10^20 vs 10^18).",
+    "evidence_hint": "Comparing N_S/D and N_body values in Table I."
+  },
+  {
+    "level": "L3",
+    "question": "Convert the gate length to nanometers and compare it to the pillar diameter. Which is larger?",
+    "answer": "The gate length is 100 nm, which is larger than the 60 nm pillar diameter.",
+    "evidence_hint": "Converting 0.1 um from Table I to nm and comparing it to 60 nm."
+  },
+  {
+    "level": "L3",
+    "question": "Convert the gate oxide thickness (50 Å) to nanometers. What is the value?",
+    "answer": "5 nm.",
+    "evidence_hint": "Converting 50 Angstroms from Table I to nanometers."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table I, what is the total voltage difference between the Gate and Source during a Read operation?",
+    "answer": "1 V.",
+    "evidence_hint": "Subtracting Read Source Voltage (0 V) from Read Gate Voltage (1 V)."
+  },
+  {
+    "level": "L3",
+    "question": "During a Program operation, what is the maximum possible absolute voltage difference between the Drain and Source based on Table I?",
+    "answer": "1 V.",
+    "evidence_hint": "Calculating the absolute difference between Drain (1 V or -1 V) and Source (0 V)."
+  },
+  {
+    "level": "L3",
+    "question": "How do the reference state voltages for Fig. 2 compare to the Read operation voltages in Table I?",
+    "answer": "The Read operation has a higher V_gate (1 V vs 0 V) and higher V_drain (0.1 V vs 0 V), while V_source is the same (0 V).",
+    "evidence_hint": "Comparing the reference state voltages in Section II to the Read column in Table I."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, does an increase in body potential cause the threshold voltage to increase or decrease?",
+    "answer": "Decrease.",
+    "evidence_hint": "Deducing from Section II: 'increase of the body potential... hence lowering the threshold voltage'."
+  },
+  {
+    "level": "L3",
+    "question": "Does a decrease in threshold voltage cause the drain current to increase or decrease?",
+    "answer": "Increase.",
+    "evidence_hint": "Deducing from Section II: 'lowering the threshold voltage, which in turn increases the drain current'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical chain linking excess holes to drain current described in Section II?",
+    "answer": "Excess holes accumulate -> body potential increases -> threshold voltage decreases -> drain current increases.",
+    "evidence_hint": "Synthesizing the causal steps explained in Section II."
+  },
+  {
+    "level": "L3",
+    "question": "How many sections are explicitly numbered with Roman numerals on this page, and what are their titles?",
+    "answer": "Two sections: I. INTRODUCTION and II. SIMULATION RESULTS.",
+    "evidence_hint": "Scanning the page for Roman numeral headings."
+  },
+  {
+    "level": "L3",
+    "question": "What is the time elapsed in days between the manuscript being received and revised?",
+    "answer": "174 days.",
+    "evidence_hint": "Calculating the days between June 18, 2006, and December 9, 2006."
+  },
+  {
+    "level": "L3",
+    "question": "Is the SGVC cell proposed in this paper a planar or vertical structure, and what evidence supports this?",
+    "answer": "Vertical, as indicated by the title 'Vertical Channel' and the abstract mentioning a 'vertical channel structure'.",
+    "evidence_hint": "Analyzing the title and abstract for structural descriptors."
+  },
+  {
+    "level": "L3",
+    "question": "Does the SGVC cell require a capacitor?",
+    "answer": "No, the title explicitly calls it a 'Capacitorless 1T DRAM Cell'.",
+    "evidence_hint": "Deducing from the title."
+  },
+  {
+    "level": "L3",
+    "question": "What acts as the storage node in the FBC, eliminating the need for a capacitor?",
+    "answer": "The floating body.",
+    "evidence_hint": "Section I text explaining the FBC's simple process."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the primary advantage of fabricating the SGVC cell on bulk Si substrates instead of SOI substrates?",
+    "answer": "It can be more cost-effective.",
+    "evidence_hint": "Section I text comparing fabrication costs."
+  },
+  {
+    "level": "L3",
+    "question": "In the context of the SGVC cell, what does '1T' stand for based on the introduction?",
+    "answer": "1-transistor.",
+    "evidence_hint": "Deducing from the introduction's mention of '1-transistor/1-capacitor DRAM cells'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times is the term 'impact ionization' mentioned in the text and tables on this page?",
+    "answer": "Three times.",
+    "evidence_hint": "Counting occurrences: twice in Section II text, once in Table I."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of distinct affiliations/teams listed in the footnotes for the Samsung Electronics authors?",
+    "answer": "Three distinct teams (ATD Team, Technology Development Team, Process Development Team).",
+    "evidence_hint": "Counting the unique teams listed in the Samsung Electronics footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "Are all the Samsung Electronics authors located in the same city and zip code?",
+    "answer": "Yes, they are all located in Youngin 449-711, Korea.",
+    "evidence_hint": "Comparing the location data in the Samsung Electronics footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnotes, do the authors from Seoul National University and Samsung Electronics share the same zip code?",
+    "answer": "No, SNU is 151-742 and Samsung is 449-711.",
+    "evidence_hint": "Comparing the zip codes in the affiliation footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "If the article starts on page 352, what page number would a hypothetical 4-page article end on?",
+    "answer": "Page 355.",
+    "evidence_hint": "Calculating 352 + 4 - 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the base cost of the article's copyright fee as a percentage of $100?",
+    "answer": "25%.",
+    "evidence_hint": "Calculating $25.00 / $100.00."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the area of the cell array mentioned in the abstract if F = 50 nm.",
+    "answer": "10,000 nm^2.",
+    "evidence_hint": "Calculating 4 * (50 nm)^2 based on the 4F^2 formula."
+  },
+  {
+    "level": "L3",
+    "question": "In Table I, which parameter has a negative voltage value as an option?",
+    "answer": "Drain Voltage during Program (-1 V).",
+    "evidence_hint": "Scanning Table I for negative values."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the effect of the '1' state on the threshold voltage in both the FBC and the SGVC cell. Are they the same?",
+    "answer": "Yes, in both cells the '1' state corresponds to a decreased threshold voltage.",
+    "evidence_hint": "Comparing the description of state '1' in Section I (FBC) and Section II (SGVC)."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter in Table I dictates the temporal length of the write process, and what is its value?",
+    "answer": "The program time (t_program), which is 10 ns.",
+    "evidence_hint": "Deducing that 'program' refers to the write process and extracting the time value."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Drain Voltage between the Program state (positive value) and the Read state.",
+    "answer": "0.9 V.",
+    "evidence_hint": "Subtracting 0.1 V (Read) from 1 V (Program positive value)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical purpose of using the ATLAS simulator in Section II?",
+    "answer": "To perform a 2-D device simulation to verify the memory cell operation.",
+    "evidence_hint": "Synthesizing the first few sentences of Section II."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what spatial relationship exists between the high field region and the drain?",
+    "answer": "The high field region is located near the drain.",
+    "evidence_hint": "Extracting spatial information from Section II: 'high field region near the drain'."
+  },
+  {
+    "level": "L3",
+    "question": "Synthesize the three main characteristics of the SGVC cell confirmed by the study's results.",
+    "answer": "Memory operation, memory effect, and high scalability.",
+    "evidence_hint": "Aggregating the confirmed traits listed in the abstract."
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the substrate requirements of the mainstream FBC with the proposed SGVC cell.",
+    "answer": "The FBC requires PD-SOI substrates, while the SGVC cell can be fabricated on more cost-effective bulk Si substrates.",
+    "evidence_hint": "Comparing the substrate descriptions in Section I."
+  },
+  {
+    "level": "L3",
+    "question": "Evaluate the sensing margin of the SGVC cell based on the abstract.",
+    "answer": "The SGVC cell has a sufficiently large sensing margin.",
+    "evidence_hint": "Extracting the qualitative evaluation from the abstract."
+  },
+  {
+    "level": "L3",
+    "question": "What structural cause leads to the effect of eliminating the source contact and line?",
+    "answer": "The common source architecture.",
+    "evidence_hint": "Identifying the causal relationship in Section I."
+  },
+  {
+    "level": "L3",
+    "question": "What two historical problems with 1T/1C DRAM cells motivate the development of 1T DRAM cells?",
+    "answer": "Scalability issues and process complexity.",
+    "evidence_hint": "Extracting the motivating factors from the first sentence of Section I."
+  },
+  {
+    "level": "L3",
+    "question": "Is the simulation dimensionality mentioned in Section II sufficient to model a fully 3D surrounding gate structure directly?",
+    "answer": "No, the text specifies a '2-D device simulation' was performed.",
+    "evidence_hint": "Contrasting the 3D nature of a 'surrounding gate' with the '2-D' simulation mentioned."
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the geometric shape of the channel based on the parameter t_Si in Table I.",
+    "answer": "The parameter t_Si is defined as 'Pillar Diameter', implying a cylindrical or pillar-like geometric shape.",
+    "evidence_hint": "Inferring shape from the word 'Diameter' and 'Pillar' in Table I."
+  },
+  {
+    "level": "L3",
+    "question": "If the gate length is 0.1 um and the pillar diameter is 60 nm, what is the ratio of gate length to pillar diameter?",
+    "answer": "1.67 (or 5:3).",
+    "evidence_hint": "Converting 0.1 um to 100 nm and calculating 100 / 60."
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the physical state of the floating body during a '1' state versus a '0' state.",
+    "answer": "In a '1' state, excess holes are accumulated in the floating body, whereas in a '0' state, excess holes are swept out.",
+    "evidence_hint": "Comparing the definitions of state '1' and '0' in Section I."
+  },
+  {
+    "level": "L3",
+    "question": "Predict the behavior of the drain current immediately following the accumulation of holes in the body.",
+    "answer": "The drain current will increase due to the lowered threshold voltage.",
+    "evidence_hint": "Following the logical chain described in Section II."
+  },
+  {
+    "level": "L3",
+    "question": "What electrical condition is required to transition the cell from a '1' state to a '0' state?",
+    "answer": "A forward bias on the body-drain junction is required to sweep out the excess holes.",
+    "evidence_hint": "Deducing the transition mechanism from the definition of state '0' in Section I."
+  },
+  {
+    "level": "L3",
+    "question": "Identify the first and last authors of the paper and determine if they share the same affiliation.",
+    "answer": "The first author is Hoon Jeong and the last is Byung-Gook Park; both are affiliated with Seoul National University.",
+    "evidence_hint": "Cross-referencing the first and last names in the author list with the affiliation footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "Which author serves as the corresponding contact, and what is their email domain?",
+    "answer": "H. Jeong is the contact, and the email domain is naver.com.",
+    "evidence_hint": "Extracting the email address from the SNU footnote."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any authors who share the same last name 'Kim'?",
+    "answer": "Yes, Tae-Hun Kim and Seong-Goo Kim.",
+    "evidence_hint": "Scanning the author list for duplicates of the name 'Kim'."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any authors who share the same last name 'Lee'?",
+    "answer": "Yes, Yeun Seung Lee, Kangyoon Lee, and Jong Duk Lee.",
+    "evidence_hint": "Scanning the author list for duplicates of the name 'Lee'."
+  },
+  {
+    "level": "L3",
+    "question": "Extract the DOI and determine the publisher's prefix number.",
+    "answer": "The DOI is 10.1109/TNANO.2007.893575, making the publisher prefix 10.1109.",
+    "evidence_hint": "Parsing the DOI string from the bottom left footnote."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ultimate causal outcome of implementing a 4F^2 structure?",
+    "answer": "It ultimately leads to superior scalability.",
+    "evidence_hint": "Extracting the causal result from the end of Section I."
+  },
+  {
+    "level": "L3",
+    "question": "Does the paper rely solely on theoretical simulations, or does it include empirical data? Provide evidence.",
+    "answer": "It includes empirical data, as the text states they 'successfully fabricated a highly scalable SGVC cell and the memory effect is measured'.",
+    "evidence_hint": "Contrasting 'simulation' with 'fabricated' and 'measured' in the abstract and Section I."
+  }
+]

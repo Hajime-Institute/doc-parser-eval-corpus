@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the chart provided on the page?",
+    "answer": "The title of the chart is \"Growth of Real GDP\".",
+    "evidence_hint": "Chart title at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of the chart?",
+    "answer": "The subtitle is \"(Quarterly percent change at annual rate)\".",
+    "evidence_hint": "Text immediately below the chart title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label of the chart?",
+    "answer": "The y-axis label is \"Percent\".",
+    "evidence_hint": "Top left of the chart's y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Growth of Real GDP in Q1 of 2022?",
+    "answer": "The Growth of Real GDP in Q1 of 2022 was -1.0 percent.",
+    "evidence_hint": "First bar in the 2022 section of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Growth of Real GDP in Q3 of 2023?",
+    "answer": "The Growth of Real GDP in Q3 of 2023 was 4.4 percent.",
+    "evidence_hint": "Third bar in the 2023 section of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Growth of Real GDP in Q4 of 2024?",
+    "answer": "The Growth of Real GDP in Q4 of 2024 was 2.4 percent.",
+    "evidence_hint": "Fourth bar in the 2024 section of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What was the Growth of Real GDP in Q1 of 2025?",
+    "answer": "The Growth of Real GDP in Q1 of 2025 was -0.3 percent.",
+    "evidence_hint": "Only bar in the 2025 section of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What were the monthly average gains in payroll jobs in 2021?",
+    "answer": "The monthly average gains in 2021 were roughly 600,000 jobs.",
+    "evidence_hint": "First paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What were the monthly average gains in payroll jobs in 2022?",
+    "answer": "The monthly average gains in 2022 were roughly 380,000 jobs.",
+    "evidence_hint": "First paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the average monthly gain in jobs in the fourth quarter of 2024?",
+    "answer": "The average monthly gain was 209,000 jobs.",
+    "evidence_hint": "First paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "How many jobs did payrolls increase by in April 2025?",
+    "answer": "Payrolls increased by 177,000 over the month.",
+    "evidence_hint": "First paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the unemployment rate as of April 2025?",
+    "answer": "The unemployment rate stood at 4.2 percent.",
+    "evidence_hint": "Second paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What range has the unemployment rate hovered in since May 2024?",
+    "answer": "It has hovered in the narrow range of 4.0 and 4.2 percent.",
+    "evidence_hint": "Second paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What did the broader measure of underemployment end the year 2024 at?",
+    "answer": "It ended the year at 7.5 percent.",
+    "evidence_hint": "Second paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the underemployment rate in February 2025?",
+    "answer": "It drifted up to a high of 8.0 percent.",
+    "evidence_hint": "Second paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the underemployment rate in April 2025?",
+    "answer": "It declined to 7.8 percent.",
+    "evidence_hint": "Second paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown on the document?",
+    "answer": "The page number is 3.",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents Q1 in the chart's legend?",
+    "answer": "Q1 is represented by the color blue.",
+    "evidence_hint": "Legend at the bottom of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents Q3 in the chart's legend?",
+    "answer": "Q3 is represented by the color green.",
+    "evidence_hint": "Legend at the bottom of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "As of what week ending date had initial unemployment insurance claims increased only slightly from the end of December 2024?",
+    "answer": "As of the week ending May 10.",
+    "evidence_hint": "Second paragraph under 'Labor Markets and Wages'."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the chart, what are the Growth of Real GDP values for all quarters in 2022?",
+    "answer": "The values are -1.0 for Q1, 0.3 for Q2, 2.7 for Q3, and 3.4 for Q4.",
+    "evidence_hint": "Reading all four bars under the 2022 x-axis label."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the chart, what are the Growth of Real GDP values for all quarters in 2023?",
+    "answer": "The values are 2.8 for Q1, 2.4 for Q2, 4.4 for Q3, and 3.2 for Q4.",
+    "evidence_hint": "Reading all four bars under the 2023 x-axis label."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the chart, what are the Growth of Real GDP values for all quarters in 2024?",
+    "answer": "The values are 1.6 for Q1, 3.0 for Q2, 3.1 for Q3, and 2.4 for Q4.",
+    "evidence_hint": "Reading all four bars under the 2024 x-axis label."
+  },
+  {
+    "level": "L2",
+    "question": "Which two quarters in the chart show a negative Growth of Real GDP?",
+    "answer": "Q1 2022 (-1.0) and Q1 2025 (-0.3) show negative growth.",
+    "evidence_hint": "Scanning the chart for bars extending below the 0.0 line."
+  },
+  {
+    "level": "L2",
+    "question": "How does the average monthly job gain in the first quarter of 2025 compare to the fourth quarter of 2024?",
+    "answer": "It decreased from 209,000 jobs in the fourth quarter of 2024 to 133,000 per month in the first quarter of 2025.",
+    "evidence_hint": "Comparing two statistics in the first paragraph of the text."
+  },
+  {
+    "level": "L2",
+    "question": "What was the underemployment rate in January 2025 and what did it change to in February 2025?",
+    "answer": "It was 7.5 percent in January 2025 and drifted up to 8.0 percent in February 2025.",
+    "evidence_hint": "Cross-referencing the January and February rates in the second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the unemployment rate and the underemployment rate in April 2025?",
+    "answer": "The unemployment rate was 4.2 percent, while the underemployment rate was 7.8 percent.",
+    "evidence_hint": "Locating both April 2025 rates in the second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarters had a Growth of Real GDP exactly equal to 2.4 percent?",
+    "answer": "Q2 2023 and Q4 2024 both had a Growth of Real GDP of 2.4 percent.",
+    "evidence_hint": "Scanning all chart labels for the value 2.4."
+  },
+  {
+    "level": "L2",
+    "question": "What are the dates for the two weekly unemployment claims metrics mentioned at the end of the text?",
+    "answer": "The week ending May 10 for initial claims, and the week ending May 3 for continuing claims.",
+    "evidence_hint": "Finding the two 'week ending' dates in the final sentences."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Growth of Real GDP in the quarter represented by the purple bar in 2022?",
+    "answer": "The Growth of Real GDP was 3.4 percent.",
+    "evidence_hint": "Matching the purple color to Q4 in the legend, then reading the Q4 2022 bar."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Growth of Real GDP in the quarter represented by the green bar in 2024?",
+    "answer": "The Growth of Real GDP was 3.1 percent.",
+    "evidence_hint": "Matching the green color to Q3 in the legend, then reading the Q3 2024 bar."
+  },
+  {
+    "level": "L2",
+    "question": "What was the Growth of Real GDP in the quarter represented by the red/brown bar in 2023?",
+    "answer": "The Growth of Real GDP was 2.4 percent.",
+    "evidence_hint": "Matching the red/brown color to Q2 in the legend, then reading the Q2 2023 bar."
+  },
+  {
+    "level": "L2",
+    "question": "How did the underemployment rate change between February 2025 and April 2025?",
+    "answer": "It declined from a high of 8.0 percent in February to 7.8 percent in April.",
+    "evidence_hint": "Comparing the February and April underemployment rates in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What are the monthly average job gains for 2021 and 2022 respectively?",
+    "answer": "The gains were roughly 600,000 jobs in 2021 and 380,000 jobs in 2022.",
+    "evidence_hint": "Extracting the paired statistics for 2021 and 2022 from the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Growth of Real GDP for the first quarter of 2023 and the first quarter of 2024?",
+    "answer": "It was 2.8 percent in Q1 2023 and 1.6 percent in Q1 2024.",
+    "evidence_hint": "Reading the first (blue) bars for 2023 and 2024."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Growth of Real GDP for the second quarter of 2022 and the second quarter of 2024?",
+    "answer": "It was 0.3 percent in Q2 2022 and 3.0 percent in Q2 2024.",
+    "evidence_hint": "Reading the second (red/brown) bars for 2022 and 2024."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Growth of Real GDP for the third quarter of 2022 and the third quarter of 2023?",
+    "answer": "It was 2.7 percent in Q3 2022 and 4.4 percent in Q3 2023.",
+    "evidence_hint": "Reading the third (green) bars for 2022 and 2023."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Growth of Real GDP for the fourth quarter of 2022 and the fourth quarter of 2023?",
+    "answer": "It was 3.4 percent in Q4 2022 and 3.2 percent in Q4 2023.",
+    "evidence_hint": "Reading the fourth (purple) bars for 2022 and 2023."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what rate is needed to maintain a steady unemployment rate given population growth, and what recent figure aligns with it?",
+    "answer": "The break-even rate is needed, which aligns with the April 2025 payroll increase of 177,000.",
+    "evidence_hint": "Connecting the 177,000 figure to the break-even rate explanation in the first paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What was the underemployment rate at the end of 2024, and how much higher was it in April 2025?",
+    "answer": "It was 7.5 percent at the end of 2024, and the April 2025 rate was 0.3 percentage points higher.",
+    "evidence_hint": "Cross-referencing the end of 2024 rate with the April 2025 comparison in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the blue bar in 2022 compared to the blue bar in 2025?",
+    "answer": "The blue bar (Q1) was -1.0 in 2022 and -0.3 in 2025.",
+    "evidence_hint": "Comparing the Q1 bars for 2022 and 2025."
+  },
+  {
+    "level": "L2",
+    "question": "Which year in the chart has data for only one quarter, and what is the value?",
+    "answer": "The year 2025 has data for only one quarter (Q1), with a value of -0.3.",
+    "evidence_hint": "Observing the 2025 section of the chart which only has a single bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest Growth of Real GDP shown in the chart, and in which quarter/year did it occur?",
+    "answer": "The highest growth is 4.4 percent, which occurred in Q3 2023.",
+    "evidence_hint": "Scanning all bars to find the maximum value and its corresponding label."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest Growth of Real GDP shown in the chart, and in which quarter/year did it occur?",
+    "answer": "The lowest growth is -1.0 percent, which occurred in Q1 2022.",
+    "evidence_hint": "Scanning all bars to find the minimum value and its corresponding label."
+  },
+  {
+    "level": "L2",
+    "question": "What was the underemployment rate in January 2025 and April 2025?",
+    "answer": "It was 7.5 percent in January 2025 and 7.8 percent in April 2025.",
+    "evidence_hint": "Extracting the specific rates for January and April from the second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What was the unemployment rate in April 2025 and how does it relate to the range it has hovered in since May 2024?",
+    "answer": "It was 4.2 percent, which is the top end of the 4.0 to 4.2 percent range it has hovered in.",
+    "evidence_hint": "Connecting the April 2025 rate to the historical range mentioned in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What does the broader measure of the workforce capture, and what was its value in February 2025?",
+    "answer": "It captures underemployment, and its value was 8.0 percent in February 2025.",
+    "evidence_hint": "Linking the definition of the broader measure to its February 2025 value."
+  },
+  {
+    "level": "L2",
+    "question": "How many jobs were gained on average per month in the first quarter of 2025, and how many were gained in April 2025?",
+    "answer": "There were 133,000 jobs gained per month on average in the first quarter of 2025, and 177,000 gained in April 2025.",
+    "evidence_hint": "Extracting the Q1 2025 average and the April 2025 specific figure."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Growth of Real GDP for Q4 2022 and Q1 2023?",
+    "answer": "It was 3.4 percent in Q4 2022 and 2.8 percent in Q1 2023.",
+    "evidence_hint": "Reading adjacent bars across the year boundary."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Growth of Real GDP for Q4 2023 and Q1 2024?",
+    "answer": "It was 3.2 percent in Q4 2023 and 1.6 percent in Q1 2024.",
+    "evidence_hint": "Reading adjacent bars across the year boundary."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Growth of Real GDP for all four quarters of 2022?",
+    "answer": "The total sum is 5.4 percent (-1.0 + 0.3 + 2.7 + 3.4).",
+    "evidence_hint": "Adding the four values shown for 2022."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Growth of Real GDP for all four quarters of 2023?",
+    "answer": "The total sum is 12.8 percent (2.8 + 2.4 + 4.4 + 3.2).",
+    "evidence_hint": "Adding the four values shown for 2023."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Growth of Real GDP for all four quarters of 2024?",
+    "answer": "The total sum is 10.1 percent (1.6 + 3.0 + 3.1 + 2.4).",
+    "evidence_hint": "Adding the four values shown for 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Growth of Real GDP across the four quarters of 2022?",
+    "answer": "The average is 1.35 percent (5.4 divided by 4).",
+    "evidence_hint": "Calculating the mean of the four 2022 values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Growth of Real GDP across the four quarters of 2023?",
+    "answer": "The average is 3.2 percent (12.8 divided by 4).",
+    "evidence_hint": "Calculating the mean of the four 2023 values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Growth of Real GDP across the four quarters of 2024?",
+    "answer": "The average is 2.525 percent (10.1 divided by 4).",
+    "evidence_hint": "Calculating the mean of the four 2024 values."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the Growth of Real GDP in Q3 2023 compared to Q3 2022?",
+    "answer": "It was 1.7 percentage points higher (4.4 minus 2.7).",
+    "evidence_hint": "Subtracting the Q3 2022 value from the Q3 2023 value."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Growth of Real GDP decrease from Q4 2023 to Q1 2024?",
+    "answer": "It decreased by 1.6 percentage points (3.2 minus 1.6).",
+    "evidence_hint": "Subtracting the Q1 2024 value from the Q4 2023 value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Growth of Real GDP recorded in 2022?",
+    "answer": "The difference is 4.4 percentage points (3.4 minus -1.0).",
+    "evidence_hint": "Subtracting the minimum 2022 value from the maximum 2022 value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Growth of Real GDP recorded in 2023?",
+    "answer": "The difference is 2.0 percentage points (4.4 minus 2.4).",
+    "evidence_hint": "Subtracting the minimum 2023 value from the maximum 2023 value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Growth of Real GDP recorded in 2024?",
+    "answer": "The difference is 1.5 percentage points (3.1 minus 1.6).",
+    "evidence_hint": "Subtracting the minimum 2024 value from the maximum 2024 value."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the quarters of 2022 from lowest to highest Growth of Real GDP.",
+    "answer": "The ranking is Q1 (-1.0), Q2 (0.3), Q3 (2.7), and Q4 (3.4).",
+    "evidence_hint": "Ordering the four 2022 values in ascending order."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the quarters of 2023 from highest to lowest Growth of Real GDP.",
+    "answer": "The ranking is Q3 (4.4), Q4 (3.2), Q1 (2.8), and Q2 (2.4).",
+    "evidence_hint": "Ordering the four 2023 values in descending order."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the quarters of 2024 from lowest to highest Growth of Real GDP.",
+    "answer": "The ranking is Q1 (1.6), Q4 (2.4), Q2 (3.0), and Q3 (3.1).",
+    "evidence_hint": "Ordering the four 2024 values in ascending order."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters shown in the chart had a Growth of Real GDP of 3.0 percent or higher?",
+    "answer": "Five quarters had a growth of 3.0 percent or higher (Q4 2022, Q3 2023, Q4 2023, Q2 2024, Q3 2024).",
+    "evidence_hint": "Counting all bars with a value >= 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters shown in the chart had a Growth of Real GDP of less than 2.0 percent?",
+    "answer": "Four quarters had a growth of less than 2.0 percent (Q1 2022, Q2 2022, Q1 2024, Q1 2025).",
+    "evidence_hint": "Counting all bars with a value < 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in Growth of Real GDP between Q1 2022 and Q1 2025?",
+    "answer": "The absolute difference is 0.7 percentage points (|-1.0 - (-0.3)|).",
+    "evidence_hint": "Calculating the absolute difference between the two negative Q1 values."
+  },
+  {
+    "level": "L3",
+    "question": "By how many jobs did the monthly average gains decrease from 2021 to 2022?",
+    "answer": "The monthly average gains decreased by 220,000 jobs (600,000 minus 380,000).",
+    "evidence_hint": "Subtracting the 2022 job gains from the 2021 job gains."
+  },
+  {
+    "level": "L3",
+    "question": "By how many jobs did the monthly average gains decrease from 2022 to the fourth quarter of 2024?",
+    "answer": "They decreased by 171,000 jobs (380,000 minus 209,000).",
+    "evidence_hint": "Subtracting the Q4 2024 job gains from the 2022 job gains."
+  },
+  {
+    "level": "L3",
+    "question": "By how many jobs did the monthly average gains decrease from the fourth quarter of 2024 to the first quarter of 2025?",
+    "answer": "They decreased by 76,000 jobs (209,000 minus 133,000).",
+    "evidence_hint": "Subtracting the Q1 2025 job gains from the Q4 2024 job gains."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total drop in average monthly job gains from 2021 to the first quarter of 2025?",
+    "answer": "The total drop is 467,000 jobs (600,000 minus 133,000).",
+    "evidence_hint": "Subtracting the Q1 2025 job gains from the 2021 job gains."
+  },
+  {
+    "level": "L3",
+    "question": "If the average monthly gain in Q1 2025 was 133,000, what was the approximate total job gain for that entire quarter?",
+    "answer": "The approximate total job gain was 399,000 jobs (133,000 multiplied by 3 months).",
+    "evidence_hint": "Multiplying the monthly average by the 3 months in a quarter."
+  },
+  {
+    "level": "L3",
+    "question": "If the average monthly gain in Q4 2024 was 209,000, what was the approximate total job gain for that entire quarter?",
+    "answer": "The approximate total job gain was 627,000 jobs (209,000 multiplied by 3 months).",
+    "evidence_hint": "Multiplying the monthly average by the 3 months in a quarter."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the April 2025 payroll increase compared to the average monthly gain in the first quarter of 2025?",
+    "answer": "It was 44,000 jobs higher (177,000 minus 133,000).",
+    "evidence_hint": "Subtracting the Q1 2025 average from the April 2025 figure."
+  },
+  {
+    "level": "L3",
+    "question": "How much lower was the April 2025 payroll increase compared to the average monthly gain in the fourth quarter of 2024?",
+    "answer": "It was 32,000 jobs lower (209,000 minus 177,000).",
+    "evidence_hint": "Subtracting the April 2025 figure from the Q4 2024 average."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest underemployment rate mentioned in 2025 and the rate at the end of 2024?",
+    "answer": "The difference is 0.5 percentage points (8.0 percent minus 7.5 percent).",
+    "evidence_hint": "Subtracting the end of 2024 rate from the February 2025 high."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest underemployment rate mentioned in 2025 and the rate in April 2025?",
+    "answer": "The difference is 0.2 percentage points (8.0 percent minus 7.8 percent).",
+    "evidence_hint": "Subtracting the April 2025 rate from the February 2025 high."
+  },
+  {
+    "level": "L3",
+    "question": "The text states the April 2025 underemployment rate is 0.3 percentage points above the level at the end of last year. What calculation proves this?",
+    "answer": "Subtracting the end of 2024 rate (7.5 percent) from the April 2025 rate (7.8 percent) equals 0.3 percentage points.",
+    "evidence_hint": "Verifying the math stated in the text using the provided data points."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the highest Growth of Real GDP in 2023 to the highest Growth of Real GDP in 2022?",
+    "answer": "The ratio is approximately 1.29 (4.4 divided by 3.4).",
+    "evidence_hint": "Dividing the maximum 2023 value by the maximum 2022 value."
+  },
+  {
+    "level": "L3",
+    "question": "Which year experienced continuous quarter-over-quarter increases in the Growth of Real GDP?",
+    "answer": "The year 2022 experienced continuous increases, going from -1.0 to 0.3 to 2.7 to 3.4.",
+    "evidence_hint": "Analyzing the trend of the bars within each year."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did the Growth of Real GDP alternate between increasing and decreasing each quarter?",
+    "answer": "In 2023, it alternated: Q1 (2.8), Q2 decreased (2.4), Q3 increased (4.4), and Q4 decreased (3.2).",
+    "evidence_hint": "Analyzing the up-and-down trend of the bars in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "What was the quarter-over-quarter change in Growth of Real GDP from Q2 2024 to Q3 2024?",
+    "answer": "It increased by 0.1 percentage points, from 3.0 to 3.1.",
+    "evidence_hint": "Subtracting the Q2 2024 value from the Q3 2024 value."
+  },
+  {
+    "level": "L3",
+    "question": "What was the quarter-over-quarter change in Growth of Real GDP from Q3 2024 to Q4 2024?",
+    "answer": "It decreased by 0.7 percentage points, from 3.1 to 2.4.",
+    "evidence_hint": "Subtracting the Q4 2024 value from the Q3 2024 value."
+  },
+  {
+    "level": "L3",
+    "question": "What was the quarter-over-quarter change in Growth of Real GDP from Q4 2024 to Q1 2025?",
+    "answer": "It decreased by 2.7 percentage points, from 2.4 to -0.3.",
+    "evidence_hint": "Subtracting the Q1 2025 value from the Q4 2024 value."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the largest quarter-over-quarter percentage point increase in Growth of Real GDP, and what was the increase?",
+    "answer": "Q3 2022 had the largest increase, rising by 2.4 percentage points from 0.3 to 2.7.",
+    "evidence_hint": "Calculating all positive QoQ changes and finding the maximum."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the largest quarter-over-quarter percentage point decrease in Growth of Real GDP, and what was the decrease?",
+    "answer": "Q1 2025 had the largest decrease, dropping by 2.7 percentage points from 2.4 to -0.3.",
+    "evidence_hint": "Calculating all negative QoQ changes and finding the maximum drop."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median Growth of Real GDP for the four quarters of 2024?",
+    "answer": "The median is 2.7 percent (the average of the middle values 2.4 and 3.0).",
+    "evidence_hint": "Ordering the 2024 values (1.6, 2.4, 3.0, 3.1) and finding the middle."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median Growth of Real GDP for the four quarters of 2023?",
+    "answer": "The median is 3.0 percent (the average of the middle values 2.8 and 3.2).",
+    "evidence_hint": "Ordering the 2023 values (2.4, 2.8, 3.2, 4.4) and finding the middle."
+  },
+  {
+    "level": "L3",
+    "question": "How many times did the Growth of Real GDP drop below zero in the provided chart?",
+    "answer": "It dropped below zero twice: in Q1 2022 (-1.0) and Q1 2025 (-0.3).",
+    "evidence_hint": "Counting the number of negative bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the April 2025 underemployment rate and the April 2025 unemployment rate?",
+    "answer": "The difference is 3.6 percentage points (7.8 percent minus 4.2 percent).",
+    "evidence_hint": "Subtracting the unemployment rate from the underemployment rate for April 2025."
+  },
+  {
+    "level": "L3",
+    "question": "If the underemployment rate was 7.5 percent in January 2025 and 8.0 percent in February 2025, what was the percentage point increase over that single month?",
+    "answer": "The increase was 0.5 percentage points.",
+    "evidence_hint": "Subtracting the January rate from the February rate."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what is the sum of all Q1 Growth of Real GDP values across the four years?",
+    "answer": "The sum is 3.1 percent (-1.0 + 2.8 + 1.6 - 0.3).",
+    "evidence_hint": "Adding all the blue bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what is the sum of all Q2 Growth of Real GDP values across the years shown?",
+    "answer": "The sum is 5.7 percent (0.3 + 2.4 + 3.0).",
+    "evidence_hint": "Adding all the red/brown bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what is the sum of all Q3 Growth of Real GDP values across the years shown?",
+    "answer": "The sum is 10.2 percent (2.7 + 4.4 + 3.1).",
+    "evidence_hint": "Adding all the green bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what is the sum of all Q4 Growth of Real GDP values across the years shown?",
+    "answer": "The sum is 9.0 percent (3.4 + 3.2 + 2.4).",
+    "evidence_hint": "Adding all the purple bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter (Q1, Q2, Q3, or Q4) had the highest aggregate Growth of Real GDP across the years 2022-2024?",
+    "answer": "Q3 had the highest aggregate growth, totaling 10.2 percent.",
+    "evidence_hint": "Comparing the sums of Q1, Q2, Q3, and Q4 for the years 2022-2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter (Q1, Q2, Q3, or Q4) had the lowest aggregate Growth of Real GDP across the years 2022-2024?",
+    "answer": "Q1 had the lowest aggregate growth, totaling 3.4 percent (-1.0 + 2.8 + 1.6).",
+    "evidence_hint": "Comparing the sums of Q1, Q2, Q3, and Q4 for the years 2022-2024."
+  },
+  {
+    "level": "L3",
+    "question": "How much greater was the average monthly job gain in 2021 compared to the combined average monthly gains of Q4 2024 and Q1 2025?",
+    "answer": "It was 258,000 jobs greater (600,000 minus the sum of 209,000 and 133,000).",
+    "evidence_hint": "Adding the Q4 2024 and Q1 2025 averages, then subtracting from the 2021 average."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point difference between the upper and lower bounds of the narrow range in which the unemployment rate hovered since May 2024?",
+    "answer": "The difference is 0.2 percentage points (4.2 minus 4.0).",
+    "evidence_hint": "Subtracting the lower bound from the upper bound of the stated range."
+  },
+  {
+    "level": "L3",
+    "question": "If the April 2025 payroll increased by 177,000, how does this compare to the average monthly gain of 380,000 in 2022?",
+    "answer": "It is 203,000 jobs lower than the 2022 average.",
+    "evidence_hint": "Subtracting the April 2025 figure from the 2022 average."
+  }
+]

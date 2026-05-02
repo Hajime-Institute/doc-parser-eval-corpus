@@ -1,0 +1,20 @@
+
+# 3.6. Correlation between catalytic activity and acidity
+
+As mentioned above, the active site responsible for dimerization is suggested to consist of a low valent nickel ion and an acid, as observed in the nickel-containing catalyst [4,17,18]. The term 'low valent nickel' originated from the fact that the NiOSiO2 catalyst was drastically poisoned by carbon monoxide, since a low valent nickel is favorable to chemisorb carbon monoxide [47,48]. Previously, from the results of IR of CO adsorbed on NiSO4/γ-Al2O3 and XPS to identify low valent nickel species, we reported that the active sites responsible for ethylene dimerization consist of a low-valent nickel, Ni+ and an acid [47]. Also, it was reported that the adsorption site of CO, that is, a low-valent nickel is responsible for the adsorption site of ethylene. Therefore, it is concluded that a low-valent nickel, Ni+, plays the role of an adsorption site for ethylene, while acidic sites are responsible for the formation of reaction intermediates, such as ethyl cations [4,47]. Kazansky et al. concluded that Ni+ ions in NiCa-Y zeolite are responsible for the catalytic activity, using EPR spectroscopy to identify low valent nickel species [15]. Therefore, the nickel species should be active sites for ethylene dimerization. In fact, TiO2-ZrO2 without NiSO4 is inactive for ethylene dimerization, as shown in Fig. 10.
+
+It is known that for ethylene dimerization the variations in catalytic activities are closely correlated to the acidity values of catalyst [3,35]. The acidity values of several samples after evacuation at 400 °C are listed in Table 2 together with their surface areas. Table 2 shows that the catalytic activities substantially run parallel to the acidity values. The catalytic activities of 20NiSO4/TiO2, 20NiSO4/ZrO2, and NiSO4/TiO2−ZrO2 were examined; the results are shown as a function of acidity in Fig. 11, where catalysts were evacuated at 500 °C for 1 h before reaction. It is confirmed that the catalytic activity gives a maximum at 20NiSO4/50TiO2−ZrO2. This seems to be correlated to the specific surface area and to the acidity of the catalysts. The acidity of catalysts calcined at 500 °C was determined by the amount of NH3 irreversibly adsorbed at 230 °C [3,4,6,9,38]. As shown in Fig. 11, the higher the acidity, the higher the catalytic activity. In this way it is demonstrated that the catalytic activity of supported NiSO4 catalysts essentially runs parallel to the acidity. Good correlations have been found in many cases between the acidity and the catalytic activities of solid acids. It has been reported that the catalytic activity values of nickel-containing catalysts in ethylene dimerization as well as in butene isomerization are closely correlated with the acidity of the catalysts [3,4,6,35]. Up to now, a correlation between catalytic activity for ethylene dimerization and acidity has been studied using supported NiSO4 [9,35,47], where only one kind of support material such as Al2O3, TiO2-ZrO2, and Al2O3-ZrO2 was used. However, in this work we used different supports: TiO2, ZrO2 and three kinds of TiO2-ZrO2.
+
+In this case of NiSO4 supported on different materials, there was also a correlation between catalytic activity for ethylene dimerization and acidity, regardless of the kind of support (TiO2, ZrO2, and TiO2ZrO2).
+
+| Reaction Time, min    | 0.0 | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 | 6.0 |
+| --------------------- | --- | --- | --- | --- | --- | --- | --- |
+| 20NiSO4/50TiO2−50ZrO2 | 10  | 20  | 30  | 40  | 50  | 60  |     |
+| 20NiSO4/75TiO2−25ZrO2 |     |     |     |     |     |     |     |
+| 20NiSO4/25TiO2−75ZrO2 |     |     |     |     |     |     |     |
+| 20NiSO4/ZrO2          |     |     |     |     |     |     |     |
+| 20NiSO4/TiO2          |     |     |     |     |     |     |     |
+| TiO2−ZrO2             |     |     |     |     |     |     |     |
+
+Fig. 10. Catalytic activities of several catalysts against reaction time: ( ) 20NiSO4/50TiO2−50ZrO2; ( ) 20NiSO4/75TiO2−25ZrO2; ( ) 20NiSO4/25TiO2−75ZrO2; (●) 20NiSO4/ZrO2; ( ) 20NiSO4/TiO2; ( ) TiO2−ZrO2
+

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "230",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication year of the OECD Employment Outlook?",
+    "answer": "2024",
+    "evidence_hint": "Top right corner: 'OECD EMPLOYMENT OUTLOOK 2024 © OECD 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 5.1?",
+    "answer": "Support for climate policies hinges on perceived gains and losses",
+    "evidence_hint": "Section header for the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of Figure 5.1?",
+    "answer": "Correlation between beliefs (as listed) and support for a carbon tax package with cash transfers",
+    "evidence_hint": "Text immediately below the Figure 5.1 title."
+  },
+  {
+    "level": "L1",
+    "question": "What globally weighted implicit price is mentioned in the text?",
+    "answer": "EUR 600 per tonne of CO2",
+    "evidence_hint": "First sentence of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source for the EUR 600 price?",
+    "answer": "Network for Greening the Finanical System, 2023[10]",
+    "evidence_hint": "Citation in the first sentence."
+  },
+  {
+    "level": "L1",
+    "question": "How many countries account for 80% of global GHG emissions?",
+    "answer": "72 OECD and non-OECD countries",
+    "evidence_hint": "Third sentence of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What year is given for the carbon pricing measure coverage?",
+    "answer": "2021",
+    "evidence_hint": "Third sentence of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What price threshold is mentioned for a small share of emissions in OECD countries?",
+    "answer": "EUR 60 per tonne of CO2",
+    "evidence_hint": "Fourth sentence of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What reduces effective carbon prices globally?",
+    "answer": "sizeable fossil-fuel subsidies",
+    "evidence_hint": "Fifth sentence of the main text."
+  },
+  {
+    "level": "L1",
+    "question": "What does 'CC' stand for in the chart note?",
+    "answer": "climate change",
+    "evidence_hint": "End of the Note section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample size (N) in the chart note?",
+    "answer": "N=40 680",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the R2 value in the chart note?",
+    "answer": "R2=0.378",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does dark green indicate in the chart?",
+    "answer": "variables measuring expected gains and losses",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the dependent variable in the regressions?",
+    "answer": "an indicator variable equal to 1 if the respondent (somewhat or strongly) supports each of the main climate policies",
+    "evidence_hint": "Note section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the source paper by Dechezleprêtre, A. et al.?",
+    "answer": "\"Fighting climate change: International attitudes toward climate policies\"",
+    "evidence_hint": "Source section below the chart note."
+  },
+  {
+    "level": "L1",
+    "question": "What is the StatLink URL provided?",
+    "answer": "https://stat.link/fknrvx",
+    "evidence_hint": "Bottom right of the chart area."
+  },
+  {
+    "level": "L1",
+    "question": "What is the DOI URL provided?",
+    "answer": "https://doi.org/10.1787/3406f29a-en",
+    "evidence_hint": "Source section below the chart note."
+  },
+  {
+    "level": "L1",
+    "question": "What is the X-axis label of the chart?",
+    "answer": "Correlation (%)",
+    "evidence_hint": "Bottom right of the chart's X-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What proxy is used for all climate policies in the Network for Greening the Finanical System study?",
+    "answer": "carbon prices",
+    "evidence_hint": "First sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "Which belief has the highest positive correlation in Figure 5.1?",
+    "answer": "Policies would reduce emissions",
+    "evidence_hint": "Top bar in the chart, extending furthest to the right."
+  },
+  {
+    "level": "L2",
+    "question": "Which belief has the strongest negative correlation in Figure 5.1?",
+    "answer": "Own household would lose",
+    "evidence_hint": "Bottom bar in the chart, extending furthest to the left."
+  },
+  {
+    "level": "L2",
+    "question": "What is the correlation significance level for 'Inequality is an important problem'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the second bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the correlation significance level for 'Understands emission across activities/regions'?",
+    "answer": "**",
+    "evidence_hint": "Stars next to the tenth bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "Name the two beliefs in the chart that have no significance stars shown.",
+    "answer": "Worries about the consequences of CC, Net-zero is technically feasible",
+    "evidence_hint": "The 11th and 12th bars from the top have no stars next to them."
+  },
+  {
+    "level": "L2",
+    "question": "Which belief is listed immediately below 'Trusts the governement'?",
+    "answer": "Policies would reduce pollution",
+    "evidence_hint": "Fourth label from the top on the Y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which belief is listed immediately above 'Low-income earners will lose'?",
+    "answer": "Understands impacts of CC",
+    "evidence_hint": "Third label from the bottom on the Y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Is the correlation for 'Own household would lose' positive or negative?",
+    "answer": "Negative",
+    "evidence_hint": "The bar extends to the left of the 0 line."
+  },
+  {
+    "level": "L2",
+    "question": "How many beliefs in the chart have a negative correlation?",
+    "answer": "Three",
+    "evidence_hint": "The bottom three bars extend to the left of the 0 line."
+  },
+  {
+    "level": "L2",
+    "question": "How many beliefs in the chart have a positive correlation?",
+    "answer": "Twelve",
+    "evidence_hint": "The top twelve bars extend to the right of the 0 line."
+  },
+  {
+    "level": "L2",
+    "question": "What citation is given for the warning that carbon prices of EUR 600 might not suffice?",
+    "answer": "D’Arcangelo et al., 2022[11]",
+    "evidence_hint": "Second sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What percentage of global GHG emissions do the 72 mentioned countries account for?",
+    "answer": "80%",
+    "evidence_hint": "Third sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What was the carbon pricing coverage in 2021 for the 72 countries?",
+    "answer": "less than half of all emissions",
+    "evidence_hint": "Third sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What happens to effective carbon prices in countries with little or no carbon pricing measures due to subsidies?",
+    "answer": "They are sometimes turned negative",
+    "evidence_hint": "Fifth sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What citation is given for fossil-fuel subsidies turning effective carbon prices negative?",
+    "answer": "OECD, 2022[12]",
+    "evidence_hint": "End of the fifth sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What citation is given for the 2021 carbon pricing measure coverage?",
+    "answer": "OECD, 2023[8]",
+    "evidence_hint": "Middle of the third sentence of the main text."
+  },
+  {
+    "level": "L2",
+    "question": "What type of variables are used in the regressions for Figure 5.1?",
+    "answer": "standardised variables measuring respondents’ beliefs and perceptions",
+    "evidence_hint": "First sentence of the chart note."
+  },
+  {
+    "level": "L2",
+    "question": "What characteristics are included but not displayed in the Figure 5.1 regressions?",
+    "answer": "Country fixed effects, treatment indicators, and individual socio-economic characteristics",
+    "evidence_hint": "Third sentence of the chart note."
+  },
+  {
+    "level": "L2",
+    "question": "Does 'High-income earners will lose' have a positive or negative correlation?",
+    "answer": "Positive",
+    "evidence_hint": "The bar extends to the right of the 0 line."
+  },
+  {
+    "level": "L2",
+    "question": "Does 'Low-income earners will lose' have a positive or negative correlation?",
+    "answer": "Negative",
+    "evidence_hint": "The bar extends to the left of the 0 line."
+  },
+  {
+    "level": "L2",
+    "question": "Which 'earners will lose' belief has a positive correlation?",
+    "answer": "High-income earners will lose",
+    "evidence_hint": "Comparing the 'earners will lose' labels, only 'High-income' extends to the right."
+  },
+  {
+    "level": "L2",
+    "question": "Which 'earners will lose' belief has a negative correlation?",
+    "answer": "Low-income earners will lose",
+    "evidence_hint": "Comparing the 'earners will lose' labels, 'Low-income' extends to the left."
+  },
+  {
+    "level": "L2",
+    "question": "Are 'Policies entail positive economic effects' positively or negatively correlated with support?",
+    "answer": "Positively",
+    "evidence_hint": "The bar extends to the right of the 0 line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'Understands impacts of CC'?",
+    "answer": "**",
+    "evidence_hint": "Stars next to the 13th bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'CC is real and caused by human'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the 9th bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'Knows which gases cause CC'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the 6th bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'Will suffer from climate change'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the 8th bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'Trusts the governement'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the 3rd bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'Policies would reduce emissions'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the 1st bar from the top."
+  },
+  {
+    "level": "L2",
+    "question": "What is the significance level for 'Own household would lose'?",
+    "answer": "***",
+    "evidence_hint": "Stars next to the 15th bar from the top (bottom bar)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the correlation of 'Policies would reduce emissions' and 'Policies would reduce pollution'. Which is stronger?",
+    "answer": "'Policies would reduce emissions' is much stronger, extending past 10%.",
+    "evidence_hint": "Visual comparison of the 1st and 4th bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief has a stronger negative impact on support: 'Low-income earners will lose' or 'Own household would lose'?",
+    "answer": "'Own household would lose' has a stronger negative impact.",
+    "evidence_hint": "Visual comparison of the bottom two bars; the bottom one extends further left."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top three beliefs with the strongest positive correlation.",
+    "answer": "1. Policies would reduce emissions, 2. Inequality is an important problem, 3. Trusts the governement.",
+    "evidence_hint": "Visual ranking of the top three bars extending to the right."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three beliefs with negative correlations from weakest to strongest negative.",
+    "answer": "1. Understands impacts of CC, 2. Low-income earners will lose, 3. Own household would lose.",
+    "evidence_hint": "Visual ranking of the bottom three bars extending to the left."
+  },
+  {
+    "level": "L3",
+    "question": "Is the correlation for 'Inequality is an important problem' greater or less than 5%?",
+    "answer": "Less than 5%.",
+    "evidence_hint": "The second bar ends before the 5 mark on the X-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Is the correlation for 'Policies would reduce emissions' greater or less than 10%?",
+    "answer": "Greater than 10%.",
+    "evidence_hint": "The top bar extends past the 10 mark on the X-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Is the correlation for 'Own household would lose' greater or less than -10%?",
+    "answer": "More negative than -10%.",
+    "evidence_hint": "The bottom bar extends past the -10 mark to the left."
+  },
+  {
+    "level": "L3",
+    "question": "Is the correlation for 'Low-income earners will lose' more or less negative than -5%?",
+    "answer": "Less negative than -5%, it is between 0 and -5%.",
+    "evidence_hint": "The second bar from the bottom ends before the -5 mark."
+  },
+  {
+    "level": "L3",
+    "question": "How many beliefs show a correlation magnitude greater than 5% (positive or negative)?",
+    "answer": "Two: 'Policies would reduce emissions' and 'Own household would lose'.",
+    "evidence_hint": "Only the top bar and bottom bar extend past the 5 or -5 marks."
+  },
+  {
+    "level": "L3",
+    "question": "How many beliefs show a correlation magnitude between 0 and 5% (positive or negative)?",
+    "answer": "Thirteen beliefs.",
+    "evidence_hint": "All bars except the top and bottom ones fall between -5 and 5."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the correlation of 'High-income earners will lose' and 'Low-income earners will lose'.",
+    "answer": "High-income is positively correlated, while Low-income is negatively correlated.",
+    "evidence_hint": "The 'High-income' bar extends right, while the 'Low-income' bar extends left."
+  },
+  {
+    "level": "L3",
+    "question": "Which 'Understands...' belief has a positive correlation?",
+    "answer": "Understands emission across activities/regions.",
+    "evidence_hint": "Looking at labels starting with 'Understands', this one extends right."
+  },
+  {
+    "level": "L3",
+    "question": "Which 'Understands...' belief has a negative correlation?",
+    "answer": "Understands impacts of CC.",
+    "evidence_hint": "Looking at labels starting with 'Understands', this one extends left."
+  },
+  {
+    "level": "L3",
+    "question": "Do respondents who believe 'CC is real and caused by human' tend to support or oppose the carbon tax package?",
+    "answer": "Support, as it has a positive correlation.",
+    "evidence_hint": "The bar for this belief extends to the right (positive correlation)."
+  },
+  {
+    "level": "L3",
+    "question": "Do respondents who believe 'Own household would lose' tend to support or oppose the carbon tax package?",
+    "answer": "Oppose, as it has a strong negative correlation.",
+    "evidence_hint": "The bar for this belief extends far to the left (negative correlation)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ratio of emissions covered by carbon pricing in the 72 countries in 2021?",
+    "answer": "Less than half.",
+    "evidence_hint": "Third sentence states 'less than half of all emissions were covered'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the price thresholds mentioned for the globally weighted implicit price vs the small share of emissions in OECD countries?",
+    "answer": "The globally weighted implicit price is EUR 600 per tonne, while the OECD small share threshold is EUR 60 per tonne.",
+    "evidence_hint": "Comparing the first sentence (EUR 600) and the fourth sentence (EUR 60)."
+  },
+  {
+    "level": "L3",
+    "question": "Why might a carbon price of EUR 600 per tonne not suffice to meet net-zero targets?",
+    "answer": "Because it may lack accompanying policies to markedly raise the responsiveness of emissions to carbon pricing, such as regulations or clean tech support.",
+    "evidence_hint": "Second sentence of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart note state that individual socio-economic characteristics are displayed in the chart?",
+    "answer": "No, they are included in the regressions but not displayed.",
+    "evidence_hint": "Third sentence of the chart note."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of beliefs listed in Figure 5.1?",
+    "answer": "15 beliefs.",
+    "evidence_hint": "Counting the labels on the Y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How many beliefs have a significance level of ***?",
+    "answer": "11 beliefs.",
+    "evidence_hint": "Counting the bars with '***' next to them."
+  },
+  {
+    "level": "L3",
+    "question": "How many beliefs have a significance level of **?",
+    "answer": "2 beliefs.",
+    "evidence_hint": "Counting the bars with '**' next to them."
+  },
+  {
+    "level": "L3",
+    "question": "How many beliefs have no significance stars?",
+    "answer": "2 beliefs.",
+    "evidence_hint": "Counting the bars with no stars next to them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of beliefs with either ** or *** significance?",
+    "answer": "13 beliefs.",
+    "evidence_hint": "Adding 11 (***) and 2 (**)."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief is more positively correlated: 'Trusts the governement' or 'Policies would reduce pollution'?",
+    "answer": "'Trusts the governement'.",
+    "evidence_hint": "Visual comparison of the 3rd and 4th bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief is more positively correlated: 'Knows which gases cause CC' or 'Will suffer from climate change'?",
+    "answer": "'Knows which gases cause CC'.",
+    "evidence_hint": "Visual comparison of the 6th and 8th bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief is more positively correlated: 'CC is real and caused by human' or 'Worries about the consequences of CC'?",
+    "answer": "'CC is real and caused by human'.",
+    "evidence_hint": "Visual comparison of the 9th and 11th bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief is more negatively correlated: 'Understands impacts of CC' or 'Low-income earners will lose'?",
+    "answer": "'Low-income earners will lose'.",
+    "evidence_hint": "Visual comparison of the 13th and 14th bars."
+  },
+  {
+    "level": "L3",
+    "question": "Are there more beliefs with positive correlations or negative correlations?",
+    "answer": "More beliefs with positive correlations (12 positive vs 3 negative).",
+    "evidence_hint": "Counting bars extending right vs left."
+  },
+  {
+    "level": "L3",
+    "question": "What is the R-squared value expressed as a percentage?",
+    "answer": "37.8%.",
+    "evidence_hint": "Converting R2=0.378 from the chart note to a percentage."
+  },
+  {
+    "level": "L3",
+    "question": "If a respondent strongly supports the main climate policies, what value does the dependent variable take?",
+    "answer": "1.",
+    "evidence_hint": "Chart note states dependent variable is 1 if respondent (somewhat or strongly) supports."
+  },
+  {
+    "level": "L3",
+    "question": "If a respondent somewhat supports the main climate policies, what value does the dependent variable take?",
+    "answer": "1.",
+    "evidence_hint": "Chart note states dependent variable is 1 if respondent (somewhat or strongly) supports."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between fossil-fuel subsidies and effective carbon prices?",
+    "answer": "Fossil-fuel subsidies reduce effective carbon prices.",
+    "evidence_hint": "Fifth sentence of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "In what situation can effective carbon prices turn negative?",
+    "answer": "In countries with little or no carbon pricing measures in place, due to sizeable fossil-fuel subsidies.",
+    "evidence_hint": "Fifth sentence of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of global GHG emissions is NOT accounted for by the 72 OECD and non-OECD countries mentioned?",
+    "answer": "20%.",
+    "evidence_hint": "Calculated from 100% - 80% (the share they do account for)."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief regarding 'earners' has the strongest correlation magnitude?",
+    "answer": "'Low-income earners will lose', with a negative correlation.",
+    "evidence_hint": "Comparing 'High-income earners will lose' and 'Low-income earners will lose'."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief regarding 'policies' has the weakest positive correlation?",
+    "answer": "'Policies entail positive economic effects'.",
+    "evidence_hint": "Comparing the three labels starting with 'Policies'."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief regarding 'CC' (climate change) has the strongest positive correlation?",
+    "answer": "'Knows which gases cause CC'.",
+    "evidence_hint": "Comparing all labels containing 'CC' that extend to the right."
+  },
+  {
+    "level": "L3",
+    "question": "Which belief regarding 'CC' has the strongest negative correlation?",
+    "answer": "'Understands impacts of CC'.",
+    "evidence_hint": "Comparing all labels containing 'CC' that extend to the left."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the correlation of 'Net-zero is technically feasible' and 'Worries about the consequences of CC'. Which is stronger?",
+    "answer": "'Worries about the consequences of CC' is slightly stronger positively.",
+    "evidence_hint": "Visual comparison of the 11th and 12th bars."
+  },
+  {
+    "level": "L3",
+    "question": "Is the correlation for 'Policies would reduce emissions' more than double the correlation for 'Inequality is an important problem'?",
+    "answer": "Yes, it is over 10%, while Inequality is around 2.5%.",
+    "evidence_hint": "Visual comparison of the 1st and 2nd bars against the X-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Is the correlation for 'Own household would lose' more than triple the correlation for 'Low-income earners will lose'?",
+    "answer": "Yes, it is around -12%, while Low-income is around -3.5%.",
+    "evidence_hint": "Visual comparison of the bottom two bars against the X-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the general trend of support when respondents believe policies will have positive economic effects?",
+    "answer": "Support increases, as shown by the positive correlation.",
+    "evidence_hint": "The bar for 'Policies entail positive economic effects' extends to the right."
+  },
+  {
+    "level": "L3",
+    "question": "What is the general trend of support when respondents believe their own household will lose?",
+    "answer": "Support strongly decreases, as shown by the large negative correlation.",
+    "evidence_hint": "The bar for 'Own household would lose' extends far to the left."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, are prevailing carbon price levels generally sufficient to incentivise deep emission cuts?",
+    "answer": "No, they are mostly much too low.",
+    "evidence_hint": "Third sentence of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the EUR 600 and EUR 60 carbon prices mentioned in the text?",
+    "answer": "EUR 600 is the globally weighted implicit price on all emissions, while EUR 60 is the price at or above which only a small share of emissions in OECD countries is priced.",
+    "evidence_hint": "Comparing the first and fourth sentences of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the dependent variable in the regressions an indicator of?",
+    "answer": "Whether the respondent somewhat or strongly supports each of the main climate policies.",
+    "evidence_hint": "Chart note definition of the dependent variable."
+  },
+  {
+    "level": "L3",
+    "question": "What is the independent variable type in the regressions?",
+    "answer": "Standardised variables measuring respondents’ beliefs and perceptions.",
+    "evidence_hint": "Chart note definition of the regression inputs."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text describe the share of emissions priced at or above EUR 60 per tonne of CO2 in OECD countries?",
+    "answer": "Only a small share.",
+    "evidence_hint": "Fourth sentence of the main text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the purpose of the cash transfers mentioned in the chart subtitle?",
+    "answer": "They are part of a 'carbon tax package with cash transfers' that respondents are asked to support.",
+    "evidence_hint": "Chart subtitle context."
+  }
+]

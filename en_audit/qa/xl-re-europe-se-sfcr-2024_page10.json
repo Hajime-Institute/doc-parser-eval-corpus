@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date in the chart title?",
+    "answer": "31 December 2023",
+    "evidence_hint": "Chart title reads 'Solvency Capital Requirement (SCR) 31 December 2023'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement on the chart's y-axis?",
+    "answer": "€'000",
+    "evidence_hint": "Y-axis label on the left side of the chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Market risk shown in the chart?",
+    "answer": "170,024",
+    "evidence_hint": "First green bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Counterparty default risk in the chart?",
+    "answer": "79,487",
+    "evidence_hint": "Second green bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Life & Health underwriting risk in the chart?",
+    "answer": "6,091",
+    "evidence_hint": "Third green bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Non-life underwriting risk in the chart?",
+    "answer": "699,352",
+    "evidence_hint": "Fourth green bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Diversification in the chart?",
+    "answer": "(150,648)",
+    "evidence_hint": "First red bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Operational risk in the chart?",
+    "answer": "66,541",
+    "evidence_hint": "Fifth green bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Loss-absorbing capacity of deferred taxes in the chart?",
+    "answer": "(108,856)",
+    "evidence_hint": "Second red bar in the waterfall chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the total SCR value shown at the end of the chart?",
+    "answer": "761,992",
+    "evidence_hint": "Final green bar in the waterfall chart labeled 'SCR'"
+  },
+  {
+    "level": "L1",
+    "question": "By how much has the SCR increased since 2023 according to the text?",
+    "answer": "€105m",
+    "evidence_hint": "First sentence of the text block below the chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is the main driver of the SCR increase mentioned in the text?",
+    "answer": "Non-life underwriting risk",
+    "evidence_hint": "Second sentence of the text block below the chart"
+  },
+  {
+    "level": "L1",
+    "question": "What is used to calculate the SCR according to the text?",
+    "answer": "the SF",
+    "evidence_hint": "Text states 'SCR which is calculated using the SF'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 SCR value in the table?",
+    "answer": "867,007",
+    "evidence_hint": "First row of the table, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2023 MCR value in the table?",
+    "answer": "190,498",
+    "evidence_hint": "Second row of the table, 2023 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2024 Total Eligible Own Funds to meet the SCR?",
+    "answer": "1,138,189",
+    "evidence_hint": "Third row of the table, 2024 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 2023 Ratio of Eligible Own Funds to MCR?",
+    "answer": "544.8%",
+    "evidence_hint": "Last row of the table, 2023 column"
+  },
+  {
+    "level": "L1",
+    "question": "What does 'BEL' stand for in the text?",
+    "answer": "Best Estimate Liability",
+    "evidence_hint": "Text block below the table defines BEL"
+  },
+  {
+    "level": "L1",
+    "question": "Who granted approval to use volatility adjustments?",
+    "answer": "the CBI",
+    "evidence_hint": "Text states 'The Company has been granted approval by the CBI'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the document?",
+    "answer": "10",
+    "evidence_hint": "Footer of the page"
+  },
+  {
+    "level": "L2",
+    "question": "Does the total SCR in the chart match the 2023 or 2024 SCR in the table?",
+    "answer": "It matches the 2023 SCR in the table (761,992 €'000).",
+    "evidence_hint": "Chart SCR is 761,992; Table 2023 SCR is 761,992."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the two negative values in the waterfall chart.",
+    "answer": "Diversification (150,648) and Loss-absorbing capacity of deferred taxes (108,856).",
+    "evidence_hint": "The two red bars in the chart with values in parentheses."
+  },
+  {
+    "level": "L2",
+    "question": "What offset the increase in non-life underwriting risk according to the text?",
+    "answer": "A decrease in the non-life CAT risk module.",
+    "evidence_hint": "Text states 'partially offset by a decrease in non-life CAT risk module.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two ratios provided for 2024 in the table?",
+    "answer": "Ratio of Eligible Own Funds to SCR (131.3%) and Ratio of Eligible Own Funds to MCR (482.2%).",
+    "evidence_hint": "Bottom two rows of the table under the 2024 column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two ratios provided for 2023 in the table?",
+    "answer": "Ratio of Eligible Own Funds to SCR (144.9%) and Ratio of Eligible Own Funds to MCR (544.8%).",
+    "evidence_hint": "Bottom two rows of the table under the 2023 column."
+  },
+  {
+    "level": "L2",
+    "question": "What two types of technical provisions are mentioned in the text?",
+    "answer": "Non-proportional ('non-prop') casualty technical provisions and transitional measures on technical provisions.",
+    "evidence_hint": "Found in the first text block and the text block below the table."
+  },
+  {
+    "level": "L2",
+    "question": "What two capital requirements must the company hold sufficient capital to cover?",
+    "answer": "Solvency Capital Requirement (SCR) and Minimum Capital Requirement (MCR).",
+    "evidence_hint": "Second paragraph of the first text block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Eligible Own Funds to meet the MCR in 2024 and 2023?",
+    "answer": "1,051,693 €'000 in 2024 and 1,037,867 €'000 in 2023.",
+    "evidence_hint": "Fourth row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for Diversification and Operational risk in the chart?",
+    "answer": "Diversification is (150,648) and Operational risk is 66,541.",
+    "evidence_hint": "Labels above the respective bars in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for Market risk and Counterparty default risk in the chart?",
+    "answer": "Market risk is 170,024 and Counterparty default risk is 79,487.",
+    "evidence_hint": "Labels above the first two bars in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which year has a higher Ratio of Eligible Own Funds to SCR?",
+    "answer": "2023, with 144.9% compared to 131.3% in 2024.",
+    "evidence_hint": "Comparing the 2024 and 2023 columns for the Ratio of Eligible Own Funds to SCR row."
+  },
+  {
+    "level": "L2",
+    "question": "Which year has a higher Ratio of Eligible Own Funds to MCR?",
+    "answer": "2023, with 544.8% compared to 482.2% in 2024.",
+    "evidence_hint": "Comparing the 2024 and 2023 columns for the Ratio of Eligible Own Funds to MCR row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in units between the top and bottom halves of the table?",
+    "answer": "The top half uses €'000, while the bottom half uses percentages (%).",
+    "evidence_hint": "Column headers show €'000 for the top rows and % for the bottom rows."
+  },
+  {
+    "level": "L2",
+    "question": "What caused the higher reserve risk mentioned in the text?",
+    "answer": "Increases in non-proportional ('non-prop') casualty technical provisions.",
+    "evidence_hint": "First paragraph states 'higher reserve risk caused by increases in non-proportional...'"
+  },
+  {
+    "level": "L2",
+    "question": "What caused the increased premium risk mentioned in the text?",
+    "answer": "Higher premium volume on credit and surety business.",
+    "evidence_hint": "First paragraph states 'increased premium risk due to higher premium volume on credit and surety business'"
+  },
+  {
+    "level": "L2",
+    "question": "What adjustments does the company explicitly state it does not use?",
+    "answer": "Matching adjustment and transitional adjustments to the relevant risk-free interest rate term structure or transitional measures on technical provisions.",
+    "evidence_hint": "First sentence of the text block below the table."
+  },
+  {
+    "level": "L2",
+    "question": "What adjustment does the company use, and who approved it?",
+    "answer": "Volatility adjustments, approved by the CBI.",
+    "evidence_hint": "Second sentence of the text block below the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the objective of the capital management strategy?",
+    "answer": "To maintain sufficient own funds to cover the SCR and MCR with an appropriate buffer.",
+    "evidence_hint": "Last paragraph of the document."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the values of Life & Health underwriting risk and Operational risk in the chart.",
+    "answer": "Life & Health underwriting risk is 6,091, while Operational risk is 66,541.",
+    "evidence_hint": "Labels above the respective bars in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2024 MCR and SCR values in the table?",
+    "answer": "MCR is 218,083 €'000 and SCR is 867,007 €'000.",
+    "evidence_hint": "First two rows of the table under the 2024 column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the 2023 Total Eligible Own Funds to meet the SCR and MCR?",
+    "answer": "1,104,407 €'000 for SCR and 1,037,867 €'000 for MCR.",
+    "evidence_hint": "Third and fourth rows of the table under the 2023 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated increase in SCR since 2023 in the text, and what is the 2024 SCR in the table?",
+    "answer": "The stated increase is €105m, and the 2024 SCR is 867,007 €'000.",
+    "evidence_hint": "First sentence of the text and first row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which risk module decreased according to the text?",
+    "answer": "The non-life CAT risk module.",
+    "evidence_hint": "First paragraph states 'partially offset by a decrease in non-life CAT risk module.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which risk module is the main driver of the SCR increase?",
+    "answer": "Non-life underwriting risk.",
+    "evidence_hint": "First paragraph states 'Non-life underwriting risk is the main driver of the increase'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of Loss-absorbing capacity of deferred taxes and Diversification?",
+    "answer": "(108,856) and (150,648) respectively.",
+    "evidence_hint": "Labels above the red bars in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total SCR in the waterfall chart and which year does it match in the table?",
+    "answer": "The total SCR is 761,992, which matches the 2023 SCR in the table.",
+    "evidence_hint": "Final bar in the chart and first row, 2023 column in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What does the company regularly review as part of its risk monitoring?",
+    "answer": "The solvency ratio.",
+    "evidence_hint": "Last sentence of the document."
+  },
+  {
+    "level": "L2",
+    "question": "What is the purpose of the volatility adjustments according to the text?",
+    "answer": "To value the Best Estimate Liability ('BEL').",
+    "evidence_hint": "Text states 'use volatility adjustments to value the Best Estimate Liability ('BEL').'"
+  },
+  {
+    "level": "L2",
+    "question": "Did the company's capital exceed the MCR and SCR throughout the reporting period?",
+    "answer": "Yes, the capital exceeded both throughout the reporting period.",
+    "evidence_hint": "Second to last paragraph states 'The Company's capital has exceeded throughout the reporting period on both the MCR and the SCR.'"
+  },
+  {
+    "level": "L2",
+    "question": "What unit is shared by the chart's y-axis and the table's top section?",
+    "answer": "€'000.",
+    "evidence_hint": "Y-axis label and table column headers."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total of all positive risk components in the chart before diversification and taxes.",
+    "answer": "1,021,495 €'000 (170,024 + 79,487 + 6,091 + 699,352 + 66,541).",
+    "evidence_hint": "Sum of all green bars except the final SCR total."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total of the negative (reducing) components in the chart.",
+    "answer": "(259,504) €'000 (-150,648 + -108,856).",
+    "evidence_hint": "Sum of the two red bars."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the SCR total by subtracting the negative components from the positive components in the chart.",
+    "answer": "1,021,495 - 259,504 = 761,991 €'000 (differs by 1 from the stated 761,992 due to rounding).",
+    "evidence_hint": "Calculation based on all individual bar values in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the positive risk components in the chart from largest to smallest.",
+    "answer": "Non-life underwriting risk (699,352), Market risk (170,024), Counterparty default risk (79,487), Operational risk (66,541), Life & Health underwriting risk (6,091).",
+    "evidence_hint": "Comparing the values of the five positive green bars."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the negative components in the chart by absolute magnitude, largest to smallest.",
+    "answer": "Diversification (150,648), Loss-absorbing capacity of deferred taxes (108,856).",
+    "evidence_hint": "Comparing the absolute values of the two red bars."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the percentage increase in SCR from 2023 to 2024 based on the table.",
+    "answer": "Approximately 13.78% ((867,007 - 761,992) / 761,992).",
+    "evidence_hint": "Using the SCR row values for 2024 and 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute increase in SCR from 2023 to 2024 based on the table.",
+    "answer": "105,015 €'000 (867,007 - 761,992).",
+    "evidence_hint": "Subtracting 2023 SCR from 2024 SCR in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute increase in MCR from 2023 to 2024.",
+    "answer": "27,585 €'000 (218,083 - 190,498).",
+    "evidence_hint": "Subtracting 2023 MCR from 2024 MCR in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute increase in Total Eligible Own Funds to meet the SCR from 2023 to 2024.",
+    "answer": "33,782 €'000 (1,138,189 - 1,104,407).",
+    "evidence_hint": "Subtracting 2023 value from 2024 value in the third row of the table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute increase in Total Eligible Own Funds to meet the MCR from 2023 to 2024.",
+    "answer": "13,826 €'000 (1,051,693 - 1,037,867).",
+    "evidence_hint": "Subtracting 2023 value from 2024 value in the fourth row of the table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the drop in the Ratio of Eligible Own Funds to SCR from 2023 to 2024.",
+    "answer": "13.6 percentage points (144.9% - 131.3%).",
+    "evidence_hint": "Subtracting 2024 ratio from 2023 ratio in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the drop in the Ratio of Eligible Own Funds to MCR from 2023 to 2024.",
+    "answer": "62.6 percentage points (544.8% - 482.2%).",
+    "evidence_hint": "Subtracting 2024 ratio from 2023 ratio in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 2024 SCR to 2024 MCR?",
+    "answer": "Approximately 3.98 (867,007 / 218,083).",
+    "evidence_hint": "Dividing 2024 SCR by 2024 MCR from the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 2023 SCR to 2023 MCR?",
+    "answer": "Approximately 4.00 (761,992 / 190,498).",
+    "evidence_hint": "Dividing 2023 SCR by 2023 MCR from the table."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the Non-life underwriting risk than the Market risk in the chart?",
+    "answer": "529,328 €'000 (699,352 - 170,024).",
+    "evidence_hint": "Subtracting Market risk from Non-life underwriting risk."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the Market risk than the Counterparty default risk?",
+    "answer": "90,537 €'000 (170,024 - 79,487).",
+    "evidence_hint": "Subtracting Counterparty default risk from Market risk."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Market risk, Counterparty default risk, and Life & Health underwriting risk?",
+    "answer": "255,602 €'000 (170,024 + 79,487 + 6,091).",
+    "evidence_hint": "Adding the first three bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 2023 SCR is the Non-life underwriting risk?",
+    "answer": "Approximately 91.78% (699,352 / 761,992).",
+    "evidence_hint": "Dividing Non-life underwriting risk by the total SCR in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 2023 SCR is the Market risk?",
+    "answer": "Approximately 22.31% (170,024 / 761,992).",
+    "evidence_hint": "Dividing Market risk by the total SCR in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Total Eligible Own Funds to meet the SCR and Total Eligible Own Funds to meet the MCR in 2024?",
+    "answer": "86,496 €'000 (1,138,189 - 1,051,693).",
+    "evidence_hint": "Subtracting the two 2024 Own Funds values in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Total Eligible Own Funds to meet the SCR and Total Eligible Own Funds to meet the MCR in 2023?",
+    "answer": "66,540 €'000 (1,104,407 - 1,037,867).",
+    "evidence_hint": "Subtracting the two 2023 Own Funds values in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the 2024 Ratio of Eligible Own Funds to SCR using the table values.",
+    "answer": "1,138,189 / 867,007 ≈ 1.3127, which matches the 131.3% shown.",
+    "evidence_hint": "Dividing 2024 Total Eligible Own Funds to meet the SCR by 2024 SCR."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the 2023 Ratio of Eligible Own Funds to SCR using the table values.",
+    "answer": "1,104,407 / 761,992 ≈ 1.4493, which matches the 144.9% shown.",
+    "evidence_hint": "Dividing 2023 Total Eligible Own Funds to meet the SCR by 2023 SCR."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the 2024 Ratio of Eligible Own Funds to MCR using the table values.",
+    "answer": "1,051,693 / 218,083 ≈ 4.8224, which matches the 482.2% shown.",
+    "evidence_hint": "Dividing 2024 Total Eligible Own Funds to meet the MCR by 2024 MCR."
+  },
+  {
+    "level": "L3",
+    "question": "Verify the 2023 Ratio of Eligible Own Funds to MCR using the table values.",
+    "answer": "1,037,867 / 190,498 ≈ 5.4481, which matches the 544.8% shown.",
+    "evidence_hint": "Dividing 2023 Total Eligible Own Funds to meet the MCR by 2023 MCR."
+  },
+  {
+    "level": "L3",
+    "question": "Which risk category in the chart is the smallest positive contributor?",
+    "answer": "Life & Health underwriting risk at 6,091 €'000.",
+    "evidence_hint": "Comparing all positive green bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which risk category in the chart is the largest positive contributor?",
+    "answer": "Non-life underwriting risk at 699,352 €'000.",
+    "evidence_hint": "Comparing all positive green bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which negative contributor in the chart has a larger absolute impact?",
+    "answer": "Diversification at (150,648) €'000.",
+    "evidence_hint": "Comparing the absolute values of the two red bars."
+  },
+  {
+    "level": "L3",
+    "question": "How much greater is the absolute value of Diversification compared to Loss-absorbing capacity of deferred taxes?",
+    "answer": "41,792 €'000 (150,648 - 108,856).",
+    "evidence_hint": "Subtracting the absolute values of the two red bars."
+  },
+  {
+    "level": "L3",
+    "question": "If Diversification was 0, what would the SCR be (assuming other values remain constant)?",
+    "answer": "912,640 €'000 (761,992 + 150,648).",
+    "evidence_hint": "Adding the absolute value of Diversification back to the total SCR."
+  },
+  {
+    "level": "L3",
+    "question": "If Loss-absorbing capacity of deferred taxes was 0, what would the SCR be?",
+    "answer": "870,848 €'000 (761,992 + 108,856).",
+    "evidence_hint": "Adding the absolute value of deferred taxes back to the total SCR."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the two underwriting risks (Life & Health + Non-life)?",
+    "answer": "705,443 €'000 (6,091 + 699,352).",
+    "evidence_hint": "Adding the values of the two underwriting risk bars in the chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Non-life underwriting risk compared to the Life & Health underwriting risk?",
+    "answer": "Approximately 114.8 times larger (699,352 / 6,091).",
+    "evidence_hint": "Dividing Non-life underwriting risk by Life & Health underwriting risk."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Market risk compared to the Operational risk?",
+    "answer": "Approximately 2.55 times larger (170,024 / 66,541).",
+    "evidence_hint": "Dividing Market risk by Operational risk."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all risks before any negative offsets (Diversification and Deferred taxes)?",
+    "answer": "1,021,495 €'000.",
+    "evidence_hint": "Sum of Market, Counterparty, Life & Health, Non-life, and Operational risks."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 2024 SCR and the 2023 Total Eligible Own Funds to meet the SCR?",
+    "answer": "237,400 €'000 (1,104,407 - 867,007).",
+    "evidence_hint": "Subtracting 2024 SCR from 2023 Total Eligible Own Funds to meet the SCR."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 2024 MCR and the 2023 MCR?",
+    "answer": "27,585 €'000 (218,083 - 190,498).",
+    "evidence_hint": "Subtracting 2023 MCR from 2024 MCR."
+  },
+  {
+    "level": "L3",
+    "question": "Did the Total Eligible Own Funds to meet the SCR grow at a faster or slower percentage rate than the SCR itself from 2023 to 2024?",
+    "answer": "Slower. Own funds grew by ~3.06%, while SCR grew by ~13.78%.",
+    "evidence_hint": "Comparing the percentage growth of Own Funds (33,782/1,104,407) to SCR (105,015/761,992)."
+  },
+  {
+    "level": "L3",
+    "question": "Did the Total Eligible Own Funds to meet the MCR grow at a faster or slower percentage rate than the MCR itself from 2023 to 2024?",
+    "answer": "Slower. Own funds grew by ~1.33%, while MCR grew by ~14.48%.",
+    "evidence_hint": "Comparing the percentage growth of Own Funds (13,826/1,037,867) to MCR (27,585/190,498)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2023 and 2024 SCR values?",
+    "answer": "814,499.5 €'000 ((867,007 + 761,992) / 2).",
+    "evidence_hint": "Averaging the two SCR values in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 2023 and 2024 MCR values?",
+    "answer": "204,290.5 €'000 ((218,083 + 190,498) / 2).",
+    "evidence_hint": "Averaging the two MCR values in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2024 SCR and 2024 MCR?",
+    "answer": "1,085,090 €'000 (867,007 + 218,083).",
+    "evidence_hint": "Adding the 2024 SCR and 2024 MCR values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 2023 SCR and 2023 MCR?",
+    "answer": "952,490 €'000 (761,992 + 190,498).",
+    "evidence_hint": "Adding the 2023 SCR and 2023 MCR values."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the 2024 Ratio of Eligible Own Funds to MCR than the 2024 Ratio of Eligible Own Funds to SCR?",
+    "answer": "350.9 percentage points (482.2% - 131.3%).",
+    "evidence_hint": "Subtracting the 2024 SCR ratio from the 2024 MCR ratio."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the 2023 Ratio of Eligible Own Funds to MCR than the 2023 Ratio of Eligible Own Funds to SCR?",
+    "answer": "399.9 percentage points (544.8% - 144.9%).",
+    "evidence_hint": "Subtracting the 2023 SCR ratio from the 2023 MCR ratio."
+  },
+  {
+    "level": "L3",
+    "question": "If the SCR increased by €105m as stated in the text, what is this value in €'000?",
+    "answer": "105,000 €'000.",
+    "evidence_hint": "Converting €105 million to thousands."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the calculated SCR increase from the table to the text's stated increase (€105m). What is the difference?",
+    "answer": "The table increase is 105,015 €'000, which is 15 €'000 more than the stated 105,000 €'000 (€105m).",
+    "evidence_hint": "Subtracting 105,000 from 105,015."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Diversification to Operational risk in absolute terms?",
+    "answer": "Approximately 2.26 (150,648 / 66,541).",
+    "evidence_hint": "Dividing the absolute value of Diversification by Operational risk."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Loss-absorbing capacity of deferred taxes to Market risk in absolute terms?",
+    "answer": "Approximately 0.64 (108,856 / 170,024).",
+    "evidence_hint": "Dividing the absolute value of deferred taxes by Market risk."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total capital buffer (Eligible Own Funds minus Requirement) for the SCR in 2024.",
+    "answer": "271,182 €'000 (1,138,189 - 867,007).",
+    "evidence_hint": "Subtracting 2024 SCR from 2024 Total Eligible Own Funds to meet the SCR."
+  }
+]

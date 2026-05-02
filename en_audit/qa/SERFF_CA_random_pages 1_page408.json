@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the edition date printed at the bottom left of the page?",
+    "answer": "2/21/2025 Edition",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number listed in the bottom right corner?",
+    "answer": "Page 9.2",
+    "evidence_hint": "Bottom right footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document title centered at the bottom of the page?",
+    "answer": "Prior Approval Rate Application",
+    "evidence_hint": "Bottom center footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the proposed endorsement name listed in the top row of section (2)?",
+    "answer": "OEM Parts Replacement Endorsement",
+    "evidence_hint": "Top table, Proposed row, fourth column."
+  },
+  {
+    "level": "L1",
+    "question": "What code or identifier is listed immediately to the left of 'OEM Parts Replacement Endorsement'?",
+    "answer": "1975 CA",
+    "evidence_hint": "Top table, Proposed row, third column."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage is listed at the far right of the Proposed row in section (2)?",
+    "answer": "0%",
+    "evidence_hint": "Top table, Proposed row, last column."
+  },
+  {
+    "level": "L1",
+    "question": "What three letters are listed just before the 0% in the Proposed row?",
+    "answer": "N, N, N",
+    "evidence_hint": "Top table, Proposed row, columns 8, 9, and 10."
+  },
+  {
+    "level": "L1",
+    "question": "What numbers are listed between the endorsement name and the 'N's in the Proposed row?",
+    "answer": "2, 3, 3",
+    "evidence_hint": "Top table, Proposed row, columns 5, 6, and 7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the surcharge percentage proposed in the Premium Determination section?",
+    "answer": "10%",
+    "evidence_hint": "Premium Determination text field."
+  },
+  {
+    "level": "L1",
+    "question": "Which company's factors is the proposed surcharge patterned after?",
+    "answer": "CSAA",
+    "evidence_hint": "Premium Determination text field."
+  },
+  {
+    "level": "L1",
+    "question": "In what state is CSAA referenced as currently using these factors?",
+    "answer": "California",
+    "evidence_hint": "Premium Determination text field."
+  },
+  {
+    "level": "L1",
+    "question": "What specific rule is mentioned in the Rule section of (2)?",
+    "answer": "Rule V08",
+    "evidence_hint": "Rule text field."
+  },
+  {
+    "level": "L1",
+    "question": "What exhibit number is referenced for details on charges?",
+    "answer": "exhibit 21",
+    "evidence_hint": "Explain Revision/New Form text field."
+  },
+  {
+    "level": "L1",
+    "question": "What specific coverages are subject to the additional premium charge?",
+    "answer": "Collision and Comprehensive coverages",
+    "evidence_hint": "Explain Revision/New Form text field."
+  },
+  {
+    "level": "L1",
+    "question": "What type of splits are the factors filed with?",
+    "answer": "age-based splits",
+    "evidence_hint": "Premium Determination text field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text entered in the Rate Impact field of section (2)?",
+    "answer": "Additional premium is offset by the additional coverage provided.",
+    "evidence_hint": "Rate Impact text field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading for the first column describing the revision?",
+    "answer": "Explain Revision/New Form",
+    "evidence_hint": "Left column, first prompt heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading for the section discussing factors or charges?",
+    "answer": "Premium Determination",
+    "evidence_hint": "Left column, second prompt heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading for the section explaining why there is or isn't a rate impact?",
+    "answer": "Rate Impact",
+    "evidence_hint": "Left column, third prompt heading."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main heading for the section specifying applicable manual pages?",
+    "answer": "Rule",
+    "evidence_hint": "Left column, fourth prompt heading."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table of section (2), which row contains data: Proposed or Current?",
+    "answer": "Proposed",
+    "evidence_hint": "Compare the 'Proposed' and 'Current' rows in section (2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the 'Explain Revision/New Form' prompt and the 'OEM Parts Replacement Endorsement'?",
+    "answer": "The prompt asks for a summary of the revision, and the provided text explains that the new endorsement gives customers the option to purchase OEM coverage.",
+    "evidence_hint": "Read the prompt and the corresponding filled text."
+  },
+  {
+    "level": "L2",
+    "question": "Which section, (2) or (3), contains a filled-out 'Premium Determination'?",
+    "answer": "Section (2)",
+    "evidence_hint": "Compare the Premium Determination fields in sections (2) and (3)."
+  },
+  {
+    "level": "L2",
+    "question": "According to the prompt for 'Premium Determination', what must be submitted if additional space is needed?",
+    "answer": "A supplemental exhibit.",
+    "evidence_hint": "Read the sub-text under the Premium Determination heading."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text in section (2) justify the endorsement as 'not broadening coverage'?",
+    "answer": "Because the endorsement is optional and is offset by the additional premium charge on the Collision and Comprehensive coverages.",
+    "evidence_hint": "Read the Explain Revision/New Form text."
+  },
+  {
+    "level": "L2",
+    "question": "What two coverages are explicitly mentioned in both the 'Explain Revision/New Form' and 'Premium Determination' sections?",
+    "answer": "Collision and Comprehensive",
+    "evidence_hint": "Cross-reference the text in both sections."
+  },
+  {
+    "level": "L2",
+    "question": "According to the 'Rule' prompt, what two things must be specified if applicable?",
+    "answer": "The applicable rule(s) and manual page number(s).",
+    "evidence_hint": "Read the sub-text under the Rule heading."
+  },
+  {
+    "level": "L2",
+    "question": "Does the response for 'Rule' in section (2) provide a manual page number as requested by the prompt?",
+    "answer": "No, it only specifies 'Rule V08'.",
+    "evidence_hint": "Compare the Rule prompt requirements to the provided answer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in content between the 'Current' row in section (2) and the 'Current' row in section (3)?",
+    "answer": "Both are empty of text, but the section (3) row has four gray-shaded cells on the right.",
+    "evidence_hint": "Visually compare the Current rows in both sections."
+  },
+  {
+    "level": "L2",
+    "question": "In section (2), what is the proposed value in the column immediately to the right of '1975 CA'?",
+    "answer": "OEM Parts Replacement Endorsement",
+    "evidence_hint": "Locate '1975 CA' and look one cell to the right."
+  },
+  {
+    "level": "L2",
+    "question": "What is the proposed value in the last column of the top table in section (2)?",
+    "answer": "0%",
+    "evidence_hint": "Locate the far right cell in the Proposed row."
+  },
+  {
+    "level": "L2",
+    "question": "How many 'N's are present in the Proposed row of section (2)?",
+    "answer": "Three",
+    "evidence_hint": "Count the 'N's in the Proposed row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact prompt text under the 'Rate Impact' heading?",
+    "answer": "Explain why there is or isn't a rate impact.",
+    "evidence_hint": "Read the sub-text under Rate Impact."
+  },
+  {
+    "level": "L2",
+    "question": "How does the applicant answer the 'Rate Impact' prompt in section (2)?",
+    "answer": "By stating 'Additional premium is offset by the additional coverage provided.'",
+    "evidence_hint": "Read the text field next to Rate Impact."
+  },
+  {
+    "level": "L2",
+    "question": "What is the prompt text under 'Explain Revision/New Form'?",
+    "answer": "Provide a summary - when does it attach, how does it broaden or restrict coverage, and why are you seeking to revise or adopt it.",
+    "evidence_hint": "Read the sub-text under Explain Revision/New Form."
+  },
+  {
+    "level": "L2",
+    "question": "Does the explanation in section (2) state that the coverage is broadened or restricted?",
+    "answer": "It states that they have listed the endorsement as 'not broadening coverage'.",
+    "evidence_hint": "Read the Explain Revision/New Form text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the prompt text under 'Premium Determination'?",
+    "answer": "(Factor or Charge - $, %, or description) - Any changes or introduction of rates/premium charge must be justified and supported. If additional space is needed submit a supplemental exhibit.",
+    "evidence_hint": "Read the sub-text under Premium Determination."
+  },
+  {
+    "level": "L2",
+    "question": "What specific factor or charge is provided in response to the Premium Determination prompt?",
+    "answer": "A 10% surcharge.",
+    "evidence_hint": "Read the Premium Determination text field."
+  },
+  {
+    "level": "L2",
+    "question": "Why are the factors filed with age-based splits according to the Premium Determination text?",
+    "answer": "Because they expect to be able to support such distinctions over time.",
+    "evidence_hint": "Read the second sentence of the Premium Determination text."
+  },
+  {
+    "level": "L2",
+    "question": "Where can details on the charges for Collision and Comprehensive coverages be found?",
+    "answer": "In exhibit 21 of the filed rate manual.",
+    "evidence_hint": "Read the last sentence of the Explain Revision/New Form text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the section number for the blank form at the bottom of the page?",
+    "answer": "(3)",
+    "evidence_hint": "Look at the number in the top left cell of the bottom section."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any proposed values filled in for section (3)?",
+    "answer": "No, the Proposed row and all text fields are completely blank.",
+    "evidence_hint": "Inspect section (3) for any filled data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the document edition date and where is it located?",
+    "answer": "2/21/2025 Edition, located in the bottom left corner.",
+    "evidence_hint": "Locate the date and its position on the page."
+  },
+  {
+    "level": "L2",
+    "question": "What is the page number and where is it located?",
+    "answer": "Page 9.2, located in the bottom right corner.",
+    "evidence_hint": "Locate the page number and its position."
+  },
+  {
+    "level": "L2",
+    "question": "What is the text centered at the bottom of the page?",
+    "answer": "Prior Approval Rate Application",
+    "evidence_hint": "Locate the centered footer text."
+  },
+  {
+    "level": "L2",
+    "question": "In the top table of section (2), what values are in the columns between 'OEM Parts Replacement Endorsement' and the first 'N'?",
+    "answer": "2, 3, and 3",
+    "evidence_hint": "Read the values in columns 5, 6, and 7 of the Proposed row."
+  },
+  {
+    "level": "L2",
+    "question": "Is the 'Current' row in section (2) filled out or blank?",
+    "answer": "Blank",
+    "evidence_hint": "Inspect the Current row in section (2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first sentence of the 'Explain Revision/New Form' response in section (2)?",
+    "answer": "This new endorsement gives customers the option to purchase OEM coverage.",
+    "evidence_hint": "Read the first sentence in the Explain Revision text field."
+  },
+  {
+    "level": "L2",
+    "question": "What is the first sentence of the 'Premium Determination' response in section (2)?",
+    "answer": "We propose using a 10% surcharge on Collision and Comprehensive premium, patterned after the factors currently in use for this endorsement by CSAA in California.",
+    "evidence_hint": "Read the first sentence in the Premium Determination text field."
+  },
+  {
+    "level": "L2",
+    "question": "What rule is newly filed according to the document?",
+    "answer": "Rule V08",
+    "evidence_hint": "Read the Rule text field."
+  },
+  {
+    "level": "L3",
+    "question": "How many main numbered sections are visible on this page?",
+    "answer": "Two, labeled (2) and (3).",
+    "evidence_hint": "Count the numbered sections in the left margin."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the structure of section (2) and section (3). What is the primary difference in their content?",
+    "answer": "Section (2) contains proposed data and text explanations, while section (3) is completely blank except for the standard prompts.",
+    "evidence_hint": "Analyze the filled vs. empty state of both sections."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are there in the top data row (Proposed) of section (2), including the section number column?",
+    "answer": "11 columns.",
+    "evidence_hint": "Count the vertical dividers in the top row of section (2)."
+  },
+  {
+    "level": "L3",
+    "question": "In the Proposed row of section (2), how many columns contain numerical digits (excluding the section number)?",
+    "answer": "Five columns (1975 CA, 2, 3, 3, 0%).",
+    "evidence_hint": "Identify and count cells containing numbers in the Proposed row."
+  },
+  {
+    "level": "L3",
+    "question": "In the Proposed row of section (2), how many columns contain the exact single character 'N'?",
+    "answer": "Three columns.",
+    "evidence_hint": "Count the cells containing only 'N'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of filled text boxes to empty text boxes in the explanation fields (Explain Revision, Premium Determination, Rate Impact, Rule) across both sections (2) and (3)?",
+    "answer": "1:1 (4 filled in section 2, 4 empty in section 3).",
+    "evidence_hint": "Count filled vs empty text fields and calculate the ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Does the applicant provide a manual page number in section (2) as requested by the Rule prompt?",
+    "answer": "No, they only provide the rule name 'Rule V08' without a page number.",
+    "evidence_hint": "Evaluate the Rule response against the prompt's requirements."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Explain Revision/New Form' text, is the OEM Parts Replacement Endorsement mandatory for customers?",
+    "answer": "No, it is described as an 'option to purchase' and 'optional'.",
+    "evidence_hint": "Infer mandatory vs optional status from the text."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of times the word 'coverage' or 'coverages' appears in the filled text of section (2).",
+    "answer": "Four times.",
+    "evidence_hint": "Count occurrences in Explain Revision (3) and Rate Impact (1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the logical connection between the 10% surcharge and the rate impact explanation?",
+    "answer": "The 10% surcharge is the 'additional premium' that is 'offset by the additional coverage provided', resulting in the stated rate impact.",
+    "evidence_hint": "Synthesize the Premium Determination and Rate Impact texts."
+  },
+  {
+    "level": "L3",
+    "question": "How does the applicant justify the 10% surcharge in the Premium Determination section?",
+    "answer": "By stating it is patterned after factors currently used by CSAA in California.",
+    "evidence_hint": "Analyze the reasoning provided in the Premium Determination text."
+  },
+  {
+    "level": "L3",
+    "question": "What future capability does the applicant anticipate regarding age-based splits?",
+    "answer": "They expect to be able to support such distinctions over time.",
+    "evidence_hint": "Read the justification for age-based splits in the Premium Determination text."
+  },
+  {
+    "level": "L3",
+    "question": "Is there any indication in the document of what the current rate or rule was before this proposal?",
+    "answer": "No, the 'Current' rows are blank and the text only discusses the 'new endorsement' and 'newly filed Rule'.",
+    "evidence_hint": "Look for historical data in the Current rows or text."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'premium' appear in the filled text responses of section (2)?",
+    "answer": "Three times.",
+    "evidence_hint": "Count occurrences in Explain Revision (1), Premium Determination (1), and Rate Impact (1)."
+  },
+  {
+    "level": "L3",
+    "question": "What specific document is referenced for further details on the charges?",
+    "answer": "The 'filed rate manual', specifically 'exhibit 21'.",
+    "evidence_hint": "Locate the document reference in the Explain Revision text."
+  },
+  {
+    "level": "L3",
+    "question": "Are the prompts in the left column of section (3) identical to those in section (2)?",
+    "answer": "Yes, they are exactly the same.",
+    "evidence_hint": "Compare the prompt text in both sections."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table of section (3), how many columns are shaded gray in the 'Current' row?",
+    "answer": "Four columns on the right side are shaded gray.",
+    "evidence_hint": "Count the gray-shaded cells in section (3)."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table of section (2), are any columns shaded gray in the 'Current' row?",
+    "answer": "No, they appear to be unshaded.",
+    "evidence_hint": "Inspect the Current row in section (2) for shading."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between '1975 CA' and 'OEM Parts Replacement Endorsement'?",
+    "answer": "'1975 CA' appears to be the form number or code corresponding to the endorsement name 'OEM Parts Replacement Endorsement' in the adjacent column.",
+    "evidence_hint": "Analyze the layout of the Proposed row."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, does the OEM Parts Replacement Endorsement broaden coverage?",
+    "answer": "The text explicitly states they have listed it as 'not broadening coverage' because it is optional and offset by a premium charge.",
+    "evidence_hint": "Read the explanation in the Explain Revision text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only percentage mentioned in the text fields of section (2)?",
+    "answer": "10%",
+    "evidence_hint": "Scan the text fields for the '%' symbol."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only percentage mentioned in the top data row of section (2)?",
+    "answer": "0%",
+    "evidence_hint": "Scan the Proposed row for the '%' symbol."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct exhibits are referenced by number in the text?",
+    "answer": "One, exhibit 21.",
+    "evidence_hint": "Scan the text for the word 'exhibit' followed by a number."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct rules are referenced by number in the text?",
+    "answer": "One, Rule V08.",
+    "evidence_hint": "Scan the text for the word 'Rule' followed by an identifier."
+  },
+  {
+    "level": "L3",
+    "question": "Which section takes up more vertical space on the page, (2) or (3)?",
+    "answer": "Section (2) takes up more space because its text boxes are expanded to fit the filled-in text.",
+    "evidence_hint": "Visually compare the height of sections (2) and (3)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the top data table of section (2)?",
+    "answer": "Two rows: Proposed and Current.",
+    "evidence_hint": "Count the rows in the table above the text fields."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'Premium Determination' prompt ask for a justification of rate changes?",
+    "answer": "Yes, it states 'Any changes or introduction of rates/premium charge must be justified and supported.'",
+    "evidence_hint": "Read the prompt text for Premium Determination."
+  },
+  {
+    "level": "L3",
+    "question": "How does the applicant fulfill the requirement to justify the premium charge?",
+    "answer": "By patterning it after CSAA's factors in California and filing with age-based splits.",
+    "evidence_hint": "Analyze how the Premium Determination text answers the prompt."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact phrase used to describe the type of splits for the factors?",
+    "answer": "age-based splits",
+    "evidence_hint": "Locate the phrase describing splits in the Premium Determination text."
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'California' used in relation to the applicant's own filing or a competitor's filing?",
+    "answer": "A competitor's filing, specifically CSAA in California.",
+    "evidence_hint": "Analyze the context of 'California' in the Premium Determination text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the text '2/21/2025 Edition' in the footer?",
+    "answer": "Left-aligned.",
+    "evidence_hint": "Observe the position of the text in the footer."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the text 'Page 9.2' in the footer?",
+    "answer": "Right-aligned.",
+    "evidence_hint": "Observe the position of the text in the footer."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the text 'Prior Approval Rate Application' in the footer?",
+    "answer": "Center-aligned.",
+    "evidence_hint": "Observe the position of the text in the footer."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any checkboxes visible on this form?",
+    "answer": "No, there are no checkboxes.",
+    "evidence_hint": "Scan the entire page for checkbox elements."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark ends the 'Rate Impact' response in section (2)?",
+    "answer": "A period.",
+    "evidence_hint": "Look at the end of the Rate Impact text."
+  },
+  {
+    "level": "L3",
+    "question": "How many sentences make up the 'Explain Revision/New Form' response in section (2)?",
+    "answer": "Three sentences.",
+    "evidence_hint": "Count the periods/sentences in the Explain Revision text."
+  },
+  {
+    "level": "L3",
+    "question": "How many sentences make up the 'Premium Determination' response in section (2)?",
+    "answer": "Two sentences.",
+    "evidence_hint": "Count the periods/sentences in the Premium Determination text."
+  },
+  {
+    "level": "L3",
+    "question": "How many sentences make up the 'Rate Impact' response in section (2)?",
+    "answer": "One sentence.",
+    "evidence_hint": "Count the periods/sentences in the Rate Impact text."
+  },
+  {
+    "level": "L3",
+    "question": "How many sentences make up the 'Rule' response in section (2)?",
+    "answer": "One sentence.",
+    "evidence_hint": "Count the periods/sentences in the Rule text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of sentences provided by the applicant across all text fields in section (2)?",
+    "answer": "Seven sentences.",
+    "evidence_hint": "Sum the sentences across all four text fields (3+2+1+1)."
+  },
+  {
+    "level": "L3",
+    "question": "In the prompt '(Factor or Charge - $, %, or description)', what three types of inputs are suggested?",
+    "answer": "$, %, or description.",
+    "evidence_hint": "Read the specific characters in the prompt."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three suggested inputs ($, %, or description) does the applicant use in their Premium Determination response?",
+    "answer": "They use a percentage '%' (10%) and a description.",
+    "evidence_hint": "Analyze the Premium Determination text against the prompt suggestions."
+  },
+  {
+    "level": "L3",
+    "question": "Is the 'OEM Parts Replacement Endorsement' a mandatory addition to all policies?",
+    "answer": "No, the text states it 'gives customers the option to purchase' and is 'optional'.",
+    "evidence_hint": "Infer policy requirements from the Explain Revision text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the implication of the phrase 'offset by the additional coverage provided' in the Rate Impact section?",
+    "answer": "It implies that the overall rate impact is considered neutral or justified because the extra cost is directly tied to extra coverage.",
+    "evidence_hint": "Analyze the logical meaning of the Rate Impact text."
+  },
+  {
+    "level": "L3",
+    "question": "Why might the applicant have left section (3) blank?",
+    "answer": "Because this page of the application only required one endorsement/revision to be detailed, leaving the subsequent template section unused.",
+    "evidence_hint": "Deduce the reason for a blank section on a standardized form."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table of section (2), what is the sequence of the three numbers following the endorsement name?",
+    "answer": "2, 3, 3.",
+    "evidence_hint": "Read the sequence of numbers in the Proposed row."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table of section (2), what is the sequence of the three letters following the numbers?",
+    "answer": "N, N, N.",
+    "evidence_hint": "Read the sequence of letters in the Proposed row."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide the actual dollar amount of the premium charge?",
+    "answer": "No, it only provides the surcharge percentage of 10%.",
+    "evidence_hint": "Scan the text for dollar amounts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the '0%' in the top row and the '10%' in the Premium Determination?",
+    "answer": "The 0% likely represents the overall base rate impact, while the 10% is a specific surcharge for the optional endorsement.",
+    "evidence_hint": "Synthesize the data in the table with the text explanation."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer does not opt to purchase the OEM coverage, will they pay the 10% surcharge?",
+    "answer": "No, because the endorsement is 'optional'.",
+    "evidence_hint": "Deduce the outcome based on the 'optional' nature of the endorsement."
+  }
+]

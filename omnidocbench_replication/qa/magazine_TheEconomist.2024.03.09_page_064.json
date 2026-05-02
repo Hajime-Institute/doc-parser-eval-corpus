@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number and section name at the top of the document?",
+    "answer": "The page number is 62 and the section is Business.",
+    "evidence_hint": "Top left corner: '62 Business'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication date of this issue of The Economist?",
+    "answer": "March 9th 2024.",
+    "evidence_hint": "Top right corner: 'The Economist March 9th 2024'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the article?",
+    "answer": "Schumpeter | Something's Cooking",
+    "evidence_hint": "Large bold text at the top: 'Schumpeter | Something's Cooking'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of the article?",
+    "answer": "Apple is right not to rush headlong into the generative-AI hypefest",
+    "evidence_hint": "Italicized text below the title: 'Apple is right not to rush headlong into the generative-AI hypefest'"
+  },
+  {
+    "level": "L1",
+    "question": "In what year did Steve Jobs die according to the text?",
+    "answer": "2011.",
+    "evidence_hint": "First column, first paragraph: 'The years straight after the death of Steve Jobs in 2011...'"
+  },
+  {
+    "level": "L1",
+    "question": "Who sued Apple for conspiring to fix e-book prices?",
+    "answer": "America's Department of Justice (DOJ).",
+    "evidence_hint": "First column, first paragraph: 'America's Department of Justice (DOJ) sued Apple for conspiring to fix e-book prices.'"
+  },
+  {
+    "level": "L1",
+    "question": "What landmark did Apple Maps mistakenly relocate to the Potomac river?",
+    "answer": "The Washington Monument.",
+    "evidence_hint": "First column, first paragraph: 'Ditto Apple Maps, which went as far as relocating the Washington Monument to the Potomac river.'"
+  },
+  {
+    "level": "L1",
+    "question": "On what date did the EU demand compliance with rules breaching the 'walled garden'?",
+    "answer": "March 7th.",
+    "evidence_hint": "First column, second paragraph: 'Competition watchdogs in the EU are demanding compliance from March 7th...'"
+  },
+  {
+    "level": "L1",
+    "question": "How much was Apple fined by the EU on March 4th?",
+    "answer": "€1.8bn ($2bn).",
+    "evidence_hint": "First column, second paragraph: 'On March 4th they fined the company €1.8bn ($2bn)...'"
+  },
+  {
+    "level": "L1",
+    "question": "Which company vaulted past Apple to become the world's most valuable company?",
+    "answer": "Microsoft.",
+    "evidence_hint": "First column, third paragraph: '...Microsoft, thanks to gen AI, vaulting past it to become the world's most valuable company...'"
+  },
+  {
+    "level": "L1",
+    "question": "By what percentage has Apple's market value dropped since mid-December?",
+    "answer": "10%.",
+    "evidence_hint": "First column, third paragraph: 'In short, with its market value down by 10% since mid-December...'"
+  },
+  {
+    "level": "L1",
+    "question": "In what month is Apple's annual developer conference held?",
+    "answer": "June.",
+    "evidence_hint": "First column, third paragraph: '...the company's annual developer conference in June...'"
+  },
+  {
+    "level": "L1",
+    "question": "What year did Apple launch the iPhone 6?",
+    "answer": "2014.",
+    "evidence_hint": "Second column, first paragraph: 'It wasn't until the launch of the iPhone 6 in 2014...'"
+  },
+  {
+    "level": "L1",
+    "question": "Who is quoted as saying 'They are features, not products'?",
+    "answer": "Horace Dediu.",
+    "evidence_hint": "Second column, second paragraph: '\"They are features, not products,\" as Horace Dediu, an expert on Apple, puts it.'"
+  },
+  {
+    "level": "L1",
+    "question": "Since what year has Apple been using homemade chip technology called neural engines?",
+    "answer": "2017.",
+    "evidence_hint": "Second column, second paragraph: 'Since 2017 it has been using homemade chip technology called neural engines...'"
+  },
+  {
+    "level": "L1",
+    "question": "What ten-year project did Apple scrap in late February?",
+    "answer": "A project to build an Apple car.",
+    "evidence_hint": "Second column, third paragraph: 'In late February it emerged that it was scrapping its ten-year project to build an Apple car...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of OpenAI's text-to-video model mentioned in the text?",
+    "answer": "Sora.",
+    "evidence_hint": "Second column, third paragraph: 'The most recent gen-AI launches, such as OpenAI's Sora, which converts text to video...'"
+  },
+  {
+    "level": "L1",
+    "question": "Which AI model speaks at humanlike speed in response to questions?",
+    "answer": "Groq.",
+    "evidence_hint": "Second column, third paragraph: '...and Groq, which speaks at humanlike speed in response to questions...'"
+  },
+  {
+    "level": "L1",
+    "question": "What EU act forces Apple to allow third-party app marketplaces?",
+    "answer": "The Digital Markets Act.",
+    "evidence_hint": "Second column, fourth paragraph: '...the regulatory onslaught in the EU via the Digital Markets Act...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the 'domestic mastodon' seizing market share in China?",
+    "answer": "Huawei.",
+    "evidence_hint": "First column, second paragraph: 'In China, Huawei, a domestic mastodon, is seizing market share.'"
+  },
+  {
+    "level": "L2",
+    "question": "What three tech giants does Apple explicitly not compete with to run cloud-computing platforms with AI models?",
+    "answer": "Microsoft, Amazon, and Alphabet.",
+    "evidence_hint": "Second column, second paragraph: 'Nor does Apple compete with other tech giants, such as Microsoft, Amazon and Alphabet, to run cloud-computing platforms with AI models...'"
+  },
+  {
+    "level": "L2",
+    "question": "What two specific dates in March are mentioned regarding EU regulatory actions against Apple?",
+    "answer": "March 4th and March 7th.",
+    "evidence_hint": "First column, second paragraph mentions 'compliance from March 7th' and 'On March 4th they fined the company'."
+  },
+  {
+    "level": "L2",
+    "question": "What device does the article suggest is hiding in plain sight as a gateway to gen AI, contrasting with text-based models like Sora and Groq?",
+    "answer": "The Vision Pro.",
+    "evidence_hint": "Second column, third paragraph: 'One of the options it has is hiding in plain sight: the Vision Pro. The most recent gen-AI launches, such as OpenAI's Sora... and Groq... suggests that eventually something other than written words could be the main gateway to gen AI.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three counts of déjà vu Mr Cook may be feeling according to the text?",
+    "answer": "Antitrust, Asian competition, and the existential question of innovation and growth.",
+    "evidence_hint": "First column, second paragraph: 'On all three counts—antitrust, Asian competition, the existential question of innovation and growth—there are parallels between then and now.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two Asian competitors are mentioned as either going to war with the iPhone or seizing market share from Apple?",
+    "answer": "Samsung and Huawei.",
+    "evidence_hint": "First column mentions 'Samsung, a South Korean rival, went to war with the iPhone' and 'In China, Huawei, a domestic mastodon, is seizing market share.'"
+  },
+  {
+    "level": "L2",
+    "question": "What two features of the iPhone 6 made it a 'smash hit' according to the text?",
+    "answer": "It was launched in 2014 and was a 'large-screen device'.",
+    "evidence_hint": "Second column, first paragraph: 'It wasn't until the launch of the iPhone 6 in 2014 that it produced a large-screen device. When it came, it was a smash hit.'"
+  },
+  {
+    "level": "L2",
+    "question": "What did Apple redirect its engineers to after scrapping the Apple car project?",
+    "answer": "They were redirected towards gen AI.",
+    "evidence_hint": "Second column, third paragraph: '...scrapping its ten-year project to build an Apple car and redirecting the engineers towards gen AI.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the visual description of the Apple logo in the illustration?",
+    "answer": "It is a rainbow-colored Apple logo wearing a purple wizard hat with stars and holding a magic wand.",
+    "evidence_hint": "Illustration in the center of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What defiant phrase is quoted twice in the article, once from 2013 and once at the very end?",
+    "answer": "\"Can't innovate anymore, my ass!\"",
+    "evidence_hint": "First column, first paragraph and second column, last paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What two reasons are given for developers likely sticking with the status quo despite Apple's new fees in Europe?",
+    "answer": "Inertia means many will stick with the status quo, and Apple introduced complex new fees for those who bypass its protective walls.",
+    "evidence_hint": "Second column, fourth paragraph: '...Apple introduced complex new fees for those who dare bypass its protective walls... inertia means that many will probably stick with the status quo.'"
+  },
+  {
+    "level": "L2",
+    "question": "How does the article describe the Vision Pro's pricing and appearance?",
+    "answer": "It is described as a 'snazzy—though lavishly priced—mixed-reality headset'.",
+    "evidence_hint": "First column, third paragraph: '...the buzz about the Vision Pro, Apple's snazzy—though lavishly priced—mixed-reality headset.'"
+  },
+  {
+    "level": "L2",
+    "question": "What specific technology has Apple used since 2017 to handle machine-learning and AI functions?",
+    "answer": "Homemade chip technology called neural engines.",
+    "evidence_hint": "Second column, second paragraph: 'Since 2017 it has been using homemade chip technology called neural engines to handle machine-learning and AI functions...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated reason for the €1.8bn fine levied by the EU?",
+    "answer": "For allegedly stifling competition in music streaming.",
+    "evidence_hint": "First column, second paragraph: '...fined the company €1.8bn ($2bn) for allegedly stifling competition in music streaming.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'nagging concern' hanging over everything for Apple?",
+    "answer": "Amid a levelling off in iPhone sales, the concern is that Mr Cook is missing the chance to pull another rabbit out of the hat with generative artificial intelligence.",
+    "evidence_hint": "First column, second paragraph: 'Hanging over everything is the nagging concern, amid a levelling off in iPhone sales, that Mr Cook is missing the chance to pull another rabbit out of the hat with generative artificial intelligence (gen AI).'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the bolded section that discusses the Digital Markets Act and China?",
+    "answer": "Known unknowns.",
+    "evidence_hint": "Second column, bold header: 'Known unknowns'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the American-led ban and Huawei's future?",
+    "answer": "The ban on sales of high-end chips to Huawei may constrain the company in the long run.",
+    "evidence_hint": "Second column, fifth paragraph: '...though in the long run it may be constrained by an America-led ban on sales to it of high-end chips.'"
+  },
+  {
+    "level": "L2",
+    "question": "What does the article say Apple seeks to do instead of being first with a product?",
+    "answer": "It seeks to improve what is already out there, learning from others' mistakes and eventually trouncing the competition.",
+    "evidence_hint": "Second column, first paragraph: 'It seeks to improve what is already out there, learning from others' mistakes and eventually trouncing the competition.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the risk of Apple's strategy of taking its time?",
+    "answer": "A scrappy upstart may produce new technology products cheaper and faster, pulling the rug from under the market leader.",
+    "evidence_hint": "Second column, first paragraph: 'Of course, that poses a risk. In theory, a scrappy upstart may produce new technology products cheaper and faster, pulling the rug from under the market leader.'"
+  },
+  {
+    "level": "L2",
+    "question": "What does Apple do instead of relying on the cloud for AI?",
+    "answer": "It seems to be working on ways to embed gen AI in its own devices, bolstering its ecosystem.",
+    "evidence_hint": "Second column, second paragraph: 'Instead of relying on the cloud, it seems to be working on ways to embed gen AI in its own devices, bolstering its ecosystem.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two examples of Apple's early 'rookie errors' mentioned in the first paragraph?",
+    "answer": "Siri and Apple Maps.",
+    "evidence_hint": "First column, first paragraph: 'Apple's new voice assistant, Siri, made rookie errors. Ditto Apple Maps...'"
+  },
+  {
+    "level": "L2",
+    "question": "What did investors pester Apple to come up with back in Mr Cook's early days?",
+    "answer": "A bigger phone, to match Samsung's models.",
+    "evidence_hint": "First column, last paragraph continuing to second column: 'Back then investors pestered Apple to come up with a bigger phone, just as now they want it to match Samsung's models...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 'biggest growth engine' that the regulatory onslaught in the EU could potentially crimp?",
+    "answer": "Services.",
+    "evidence_hint": "Second column, fourth paragraph: '...could potentially crimp its biggest growth engine, services.'"
+  },
+  {
+    "level": "L2",
+    "question": "What two things will Apple be forced to allow for the first time in Europe?",
+    "answer": "Third-party app marketplaces and alternative payment systems outside its App Store.",
+    "evidence_hint": "Second column, fourth paragraph: 'For the first time Apple will be forced to allow third-party app marketplaces and alternative payment systems outside its App Store on devices in Europe.'"
+  },
+  {
+    "level": "L2",
+    "question": "How does Apple view the EU rules according to the text?",
+    "answer": "It has made no secret of its disdain for the rules, calling them a threat to safety and privacy.",
+    "evidence_hint": "Second column, fourth paragraph: 'It has made no secret of its disdain for the rules. It calls them a threat to safety and privacy...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the geopolitical risk mentioned regarding Apple and China?",
+    "answer": "Apple and China are so co-dependent that they may be stuck with one another.",
+    "evidence_hint": "Second column, fifth paragraph: 'However big the geopolitical risks, Apple and China are so co-dependent that they may be stuck with one another.'"
+  },
+  {
+    "level": "L2",
+    "question": "Why do the vast sums needed to train AI models favor incumbents over startups?",
+    "answer": "Because incumbents are 'deep-pocketed' while startups are 'scrappy'.",
+    "evidence_hint": "Second column, last paragraph: '...the vast sums needed to train AI models favour deep-pocketed incumbents over scrappy upstarts...'"
+  },
+  {
+    "level": "L2",
+    "question": "What does the article say Apple's gen-AI products will not do when they eventually launch?",
+    "answer": "They will not leave egg on its face, as Apple does not test in the open.",
+    "evidence_hint": "Second column, last paragraph: 'Apple is bound to be working on gen-AI products that do not leave egg on its face—just, as is its way, not in the open.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the main gateway to gen AI that the Vision Pro is well-suited for, according to the text?",
+    "answer": "Sounds and images, rather than written words.",
+    "evidence_hint": "Second column, third paragraph: '...suggests that eventually something other than written words could be the main gateway to gen AI. The Vision Pro is all about sounds and images.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between Apple's approach to AI and chatbots?",
+    "answer": "Chatbots are just a better way of putting in a query and getting an answer, which is not Apple's forte; Apple embeds AI in devices as features.",
+    "evidence_hint": "Second column, second paragraph: '...so far they are just a better (and accident-prone) way of putting in a query and getting an answer. That is not Apple's forte. \"They are features, not products\"...'"
+  },
+  {
+    "level": "L2",
+    "question": "What event in June are hopes pinned on for Apple to announce gen-AI upgrades?",
+    "answer": "The company's annual developer conference.",
+    "evidence_hint": "First column, third paragraph: 'What hopes they have are pinned on the company's annual developer conference in June...'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, how many years passed between the death of Steve Jobs and the launch of the iPhone 6?",
+    "answer": "Three years. Steve Jobs died in 2011, and the iPhone 6 launched in 2014.",
+    "evidence_hint": "First column mentions 'death of Steve Jobs in 2011'; second column mentions 'launch of the iPhone 6 in 2014'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the equivalent of the €1.8bn fine in US dollars as provided in the text.",
+    "answer": "The equivalent is $2bn.",
+    "evidence_hint": "First column, second paragraph: '...fined the company €1.8bn ($2bn)...'"
+  },
+  {
+    "level": "L3",
+    "question": "What metaphor in the text directly connects to the illustration of the Apple logo wearing a wizard hat and holding a wand?",
+    "answer": "The text mentions Mr Cook 'missing the chance to pull another rabbit out of the hat with generative artificial intelligence'.",
+    "evidence_hint": "Illustration shows a wizard hat/wand; text in first column says 'pull another rabbit out of the hat'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare Apple's market value trajectory to Microsoft's since mid-December.",
+    "answer": "Apple's market value went down by 10%, while Microsoft vaulted past it to become the world's most valuable company.",
+    "evidence_hint": "First column, third paragraph: '...with its market value down by 10% since mid-December, and Microsoft, thanks to gen AI, vaulting past it...'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article contrast Apple's historical approach to product launches with the current gen-AI hype?",
+    "answer": "Apple rarely rushes to be first, preferring to learn from mistakes and improve existing tech, which justifies its slow approach to gen-AI despite the hype.",
+    "evidence_hint": "Second column, first paragraph: 'It is rarely first with a product. It seeks to improve what is already out there...'"
+  },
+  {
+    "level": "L3",
+    "question": "What structural parallel does the author draw between Mr Cook's early days and the current situation?",
+    "answer": "The author notes a 'déjà vu' on three counts: antitrust issues, Asian competition, and existential questions of innovation and growth are present both then and now.",
+    "evidence_hint": "First column, second paragraph: 'On all three counts—antitrust, Asian competition, the existential question of innovation and growth—there are parallels between then and now.'"
+  },
+  {
+    "level": "L3",
+    "question": "Which competitor is mentioned as both a past rival that 'went to war' with the iPhone and a current benchmark for gen-AI 'bells and whistles'?",
+    "answer": "Samsung.",
+    "evidence_hint": "First column mentions 'Samsung... went to war with the iPhone'; second column mentions matching 'Samsung's models with gen-AI bells and whistles'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the article, categorize the three AI models mentioned (Sora, Groq, Vision Pro) by their primary input/output modality.",
+    "answer": "Sora converts text to video, Groq speaks at humanlike speed, and Vision Pro is about sounds and images.",
+    "evidence_hint": "Second column, third paragraph: '...Sora, which converts text to video, and Groq, which speaks at humanlike speed... The Vision Pro is all about sounds and images.'"
+  },
+  {
+    "level": "L3",
+    "question": "What cause-and-effect relationship is suggested between the scrapped Apple car project and Apple's AI efforts?",
+    "answer": "Scrapping the ten-year car project allowed Apple to redirect its engineers towards gen AI, moving its AI efforts 'up a gear'.",
+    "evidence_hint": "Second column, third paragraph: '...scrapping its ten-year project to build an Apple car and redirecting the engineers towards gen AI. No doubt it is moving up a gear...'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the author use the quote 'Can't innovate anymore, my ass!' to frame the article?",
+    "answer": "It is used at the beginning to highlight past defiance against criticism, and at the end to predict Apple's future success in AI, bringing the argument full circle.",
+    "evidence_hint": "Quote appears in first column, first paragraph and second column, last paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What contradiction exists between Apple's compliance with the EU Digital Markets Act and its actual business practices?",
+    "answer": "While forced to allow third-party marketplaces, Apple introduced complex new fees for bypassing its walls, making developers likely to stick with the status quo.",
+    "evidence_hint": "Second column, fourth paragraph: '...forced to allow third-party app marketplaces... introduced complex new fees... inertia means that many will probably stick with the status quo.'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article evaluate the threat of a DOJ antitrust case compared to the EU's actions?",
+    "answer": "The DOJ case would be a headache, but its scope is not yet clear, whereas the EU has already levied a €1.8bn fine and enforced the Digital Markets Act.",
+    "evidence_hint": "Second column, fourth paragraph: 'As for a possible DOJ antitrust case, it would be a headache. But its scope is not yet clear.' First column mentions the EU fine and compliance."
+  },
+  {
+    "level": "L3",
+    "question": "What reasoning is given for why Huawei might not completely dominate Apple in the long run despite seizing market share?",
+    "answer": "Huawei may be constrained by an American-led ban on sales of high-end chips to it.",
+    "evidence_hint": "Second column, fifth paragraph: '...though in the long run it may be constrained by an America-led ban on sales to it of high-end chips.'"
+  },
+  {
+    "level": "L3",
+    "question": "Synthesize the reasons why Apple is not currently leading the gen-AI chatbot race.",
+    "answer": "Apple views AI as features rather than standalone products, prefers embedding AI in devices rather than cloud platforms, and deliberately takes its time to avoid public mistakes.",
+    "evidence_hint": "Second column, second paragraph: 'They are features, not products... Instead of relying on the cloud, it seems to be working on ways to embed gen AI in its own devices... rarely first with a product.'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article justify the claim that Apple is already working on AI despite the lack of a flagship chatbot?",
+    "answer": "It cites Apple's use of neural engines since 2017, the redirection of car project engineers to AI, and the capabilities of the Vision Pro.",
+    "evidence_hint": "Second column mentions 'neural engines' since 2017, 'redirecting the engineers towards gen AI', and 'Vision Pro' hiding in plain sight."
+  },
+  {
+    "level": "L3",
+    "question": "What is the implied financial advantage Apple has in the AI race according to the final paragraph?",
+    "answer": "The vast sums needed to train AI models favor 'deep-pocketed incumbents' like Apple over scrappy startups.",
+    "evidence_hint": "Second column, last paragraph: '...the vast sums needed to train AI models favour deep-pocketed incumbents over scrappy upstarts...'"
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the descriptions of Apple's Vision Pro and the hypothetical 'scrappy upstart' products.",
+    "answer": "The Vision Pro is 'snazzy—though lavishly priced', while upstarts may produce technology 'cheaper and faster'.",
+    "evidence_hint": "First column calls Vision Pro 'lavishly priced'; second column says upstarts may produce products 'cheaper and faster'."
+  },
+  {
+    "level": "L3",
+    "question": "What evidence in the text suggests that Apple's 'walled garden' is highly profitable?",
+    "answer": "The text notes that the EU regulatory onslaught breaching the walled garden could 'crimp its biggest growth engine, services'.",
+    "evidence_hint": "Second column, fourth paragraph: '...could potentially crimp its biggest growth engine, services.'"
+  },
+  {
+    "level": "L3",
+    "question": "How many years has Apple been using 'neural engines' as of the publication date of this article?",
+    "answer": "Seven years. The article is from 2024, and Apple has used them since 2017.",
+    "evidence_hint": "Publication date is 2024; text says 'Since 2017 it has been using homemade chip technology called neural engines'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'existential question' of 2013 and the 'nagging concern' of today?",
+    "answer": "Both question whether Apple has lost its creative spark and ability to innovate new hit products after a period of success.",
+    "evidence_hint": "First column mentions 'could Apple's creative spark survive' in 2013, and today's 'nagging concern... that Mr Cook is missing the chance to pull another rabbit out of the hat'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary difference between how Microsoft/Amazon/Alphabet handle AI models versus Apple?",
+    "answer": "The others run cloud-computing platforms with AI models, while Apple embeds gen AI directly in its own devices.",
+    "evidence_hint": "Second column, second paragraph: 'Nor does Apple compete with other tech giants... to run cloud-computing platforms with AI models... it seems to be working on ways to embed gen AI in its own devices...'"
+  },
+  {
+    "level": "L3",
+    "question": "What geographical locations are mentioned in relation to Apple Maps' rookie error?",
+    "answer": "The Washington Monument and the Potomac river.",
+    "evidence_hint": "First column, first paragraph: '...relocating the Washington Monument to the Potomac river.'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article characterize the current state of iPhone sales?",
+    "answer": "There is a 'levelling off in iPhone sales'.",
+    "evidence_hint": "First column, second paragraph: '...amid a levelling off in iPhone sales...'"
+  },
+  {
+    "level": "L3",
+    "question": "What specific phrase indicates that Apple's gen-AI strategy is accelerating?",
+    "answer": "The phrase 'it is moving up a gear'.",
+    "evidence_hint": "Second column, third paragraph: 'No doubt it is moving up a gear...'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the dual nature of the relationship between Apple and China described in the text?",
+    "answer": "China is a bigger problem with formidable competitor Huawei, but Apple and China are also 'so co-dependent that they may be stuck with one another'.",
+    "evidence_hint": "Second column, fifth paragraph: 'China is a bigger problem... However big the geopolitical risks, Apple and China are so co-dependent...'"
+  },
+  {
+    "level": "L3",
+    "question": "Why might developers experience 'inertia' regarding Apple's App Store in Europe?",
+    "answer": "Because Apple introduced complex new fees for alternative systems, making it easier to just stick with the existing App Store.",
+    "evidence_hint": "Second column, fourth paragraph: '...introduced complex new fees... inertia means that many will probably stick with the status quo.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the significance of the month of June in the context of Apple's AI timeline?",
+    "answer": "It is when the annual developer conference occurs, where hopes are pinned on Mr Cook announcing 'whizzy gen-AI upgrades'.",
+    "evidence_hint": "First column, third paragraph: 'What hopes they have are pinned on the company's annual developer conference in June, when they want Mr Cook to announce whizzy gen-AI upgrades...'"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the fines and legal actions taken by the EU and the US DOJ as mentioned in the text.",
+    "answer": "The EU fined Apple €1.8bn and enforced the Digital Markets Act; the US DOJ previously sued over e-book prices and 'may soon launch a case' but hasn't yet.",
+    "evidence_hint": "First column mentions EU fined €1.8bn and DOJ 'may soon launch a case'. Second column mentions DOJ case 'scope is not yet clear'."
+  },
+  {
+    "level": "L3",
+    "question": "What does the author imply about the longevity of the 'gen-AI hypefest'?",
+    "answer": "By calling it a 'hypefest' and noting Apple is right not to rush into it, the author implies it may be a passing frenzy that requires careful, rather than immediate, navigation.",
+    "evidence_hint": "Subtitle: 'Apple is right not to rush headlong into the generative-AI hypefest'."
+  },
+  {
+    "level": "L3",
+    "question": "How does the article connect the Vision Pro to the future of generative AI?",
+    "answer": "It suggests that sounds and images, which the Vision Pro focuses on, could become the main gateway to gen AI, moving beyond written words.",
+    "evidence_hint": "Second column, third paragraph: '...suggests that eventually something other than written words could be the main gateway to gen AI. The Vision Pro is all about sounds and images.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total time span covered by the historical references in the first paragraph?",
+    "answer": "From Steve Jobs' death in 2011 to the lieutenant's quote in 2013, covering about two years.",
+    "evidence_hint": "First column, first paragraph mentions 'death of Steve Jobs in 2011' and 'publicly retorted in 2013'."
+  },
+  {
+    "level": "L3",
+    "question": "What specific term is used to describe tech giants like Apple under the new EU rules?",
+    "answer": "They are referred to as 'gatekeepers'.",
+    "evidence_hint": "Second column, fourth paragraph: '...which will henceforth apply to big-tech \"gatekeepers\" including Apple...'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article describe the potential impact of a 'killer gadget' from a young company?",
+    "answer": "It could 'pull the rug from under the market leader'.",
+    "evidence_hint": "Second column, first paragraph: '...pulling the rug from under the market leader. Perhaps a young company building a killer gadget...'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the author's assessment of current chatbots?",
+    "answer": "They appear revolutionary but so far are just a 'better (and accident-prone) way of putting in a query and getting an answer'.",
+    "evidence_hint": "Second column, second paragraph: 'They appear revolutionary. But so far they are just a better (and accident-prone) way of putting in a query and getting an answer.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary reason Apple claims the EU rules are detrimental?",
+    "answer": "Apple calls them a 'threat to safety and privacy'.",
+    "evidence_hint": "Second column, fourth paragraph: 'It calls them a threat to safety and privacy...'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article describe the transition of Apple's engineering resources in late February?",
+    "answer": "Engineers were redirected from a ten-year project building an Apple car to working on gen AI.",
+    "evidence_hint": "Second column, third paragraph: '...scrapping its ten-year project to build an Apple car and redirecting the engineers towards gen AI.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the implied meaning of 'leave egg on its face' in the context of Apple's product launches?",
+    "answer": "It means suffering public embarrassment from a flawed product, which Apple avoids by not testing 'in the open'.",
+    "evidence_hint": "Second column, last paragraph: '...products that do not leave egg on its face—just, as is its way, not in the open.'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the primary function of the 'neural engines'?",
+    "answer": "To handle machine-learning and AI functions on Apple's gadgets behind the scenes.",
+    "evidence_hint": "Second column, second paragraph: '...called neural engines to handle machine-learning and AI functions its gadgets use behind the scenes.'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article contrast the financial requirements of AI with the capabilities of startups?",
+    "answer": "Training AI requires 'vast sums' favoring deep-pocketed incumbents, making it harder for scrappy startups despite their speed.",
+    "evidence_hint": "Second column, last paragraph: '...the vast sums needed to train AI models favour deep-pocketed incumbents over scrappy upstarts...'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the significance of the €1.8bn fine in relation to Apple's overall market position?",
+    "answer": "It is part of a broader regulatory onslaught and antitrust déjà vu that is contributing to skepticism about Apple's dominance.",
+    "evidence_hint": "First column mentions the fine as part of 'antitrust' déjà vu and notes 'sceptics wonder if Apple is now so dominant it has lost its mojo'."
+  },
+  {
+    "level": "L3",
+    "question": "How does the article use the example of the iPhone 6 to illustrate Apple's strategy?",
+    "answer": "It shows Apple waited until 2014 to release a large-screen device, learning from Samsung, and it became a 'smash hit', proving patience works.",
+    "evidence_hint": "Second column, first paragraph: 'It wasn't until the launch of the iPhone 6 in 2014 that it produced a large-screen device. When it came, it was a smash hit. Its modus operandi remains the same.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the 'walled garden' and Apple's services revenue?",
+    "answer": "The walled garden keeps users and developers bound within Apple's ecosystem, driving its biggest growth engine, services, which the EU rules threaten.",
+    "evidence_hint": "First column mentions '\"walled garden\" which keeps users and developers bound within Apple's playpen'; second column says breaching it 'could potentially crimp its biggest growth engine, services'."
+  },
+  {
+    "level": "L3",
+    "question": "How does the article describe the speed of Groq's responses?",
+    "answer": "It speaks at 'humanlike speed'.",
+    "evidence_hint": "Second column, third paragraph: '...and Groq, which speaks at humanlike speed in response to questions...'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the author's overall conclusion about Apple's current lack of a flagship gen-AI product?",
+    "answer": "The author believes Apple is 'bound to be working on gen-AI products' and its deep pockets give it an advantage, so it shouldn't be counted out.",
+    "evidence_hint": "Second column, last paragraph: 'Still, don't give up on Mr Cook yet. Apple is bound to be working on gen-AI products... vast sums needed to train AI models favour deep-pocketed incumbents...'"
+  },
+  {
+    "level": "L3",
+    "question": "What specific phrase does the author use to describe the skepticism surrounding Apple's market dominance?",
+    "answer": "The author notes that 'sceptics wonder if Apple is now so dominant it has lost its mojo'.",
+    "evidence_hint": "First column, third paragraph: '...sceptics wonder if Apple is now so dominant it has lost its mojo.'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article connect the concept of 'inertia' to Apple's protective walls?",
+    "answer": "Apple's complex new fees create inertia, meaning developers will likely stay within the protective walls rather than bypass them.",
+    "evidence_hint": "Second column, fourth paragraph: '...introduced complex new fees for those who dare bypass its protective walls... inertia means that many will probably stick with the status quo.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary difference in the competitive threat posed by Samsung in the past versus Huawei now?",
+    "answer": "Samsung 'went to war' with the iPhone globally, while Huawei is described as a 'domestic mastodon' seizing market share specifically in China.",
+    "evidence_hint": "First column mentions 'Samsung, a South Korean rival, went to war with the iPhone' and 'In China, Huawei, a domestic mastodon, is seizing market share.'"
+  },
+  {
+    "level": "L3",
+    "question": "How does the article characterize the DOJ's past action regarding e-books?",
+    "answer": "As a 'trial by fire' where they sued Apple for 'conspiring to fix e-book prices'.",
+    "evidence_hint": "First column, first paragraph: 'The years straight after the death of Steve Jobs in 2011 were a trial by fire. First there was antitrust: America's Department of Justice (DOJ) sued Apple for conspiring to fix e-book prices.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the significance of the phrase 'hiding in plain sight' regarding the Vision Pro?",
+    "answer": "It implies that while critics say Apple lacks gen-AI products, the hardware gateway for future gen-AI is already visible in the Vision Pro.",
+    "evidence_hint": "Second column, third paragraph: 'One of the options it has is hiding in plain sight: the Vision Pro... suggests that eventually something other than written words could be the main gateway to gen AI.'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the ultimate advantage Apple has over 'scrappy upstarts' in the AI era?",
+    "answer": "The 'vast sums needed to train AI models' favor Apple's deep pockets.",
+    "evidence_hint": "Second column, last paragraph: '...the vast sums needed to train AI models favour deep-pocketed incumbents over scrappy upstarts...'"
+  }
+]

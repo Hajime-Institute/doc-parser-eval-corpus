@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document at the top of the page?",
+    "answer": "Employment and Social Developments in Europe 2024",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the page?",
+    "answer": "44",
+    "evidence_hint": "Bottom center page number."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Chart 2?",
+    "answer": "Median net wealth grew across the income distribution between 2010 and 2021",
+    "evidence_hint": "Title text above Chart 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of Chart 2?",
+    "answer": "Median household net wealth by income quintile, euro area average, 2021 USD PPP, 14 EU countries",
+    "evidence_hint": "Subtitle text below Chart 2 title."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three income quintiles listed in the legend of Chart 2?",
+    "answer": "Lowest quintile, Middle quintile, Top quintile",
+    "evidence_hint": "Legend at the top of Chart 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of Chart 2?",
+    "answer": "€ 450 000",
+    "evidence_hint": "Topmost label on the y-axis of Chart 2."
+  },
+  {
+    "level": "L1",
+    "question": "What years are labeled on the x-axis of Chart 2?",
+    "answer": "2010, 2014, 2017, 2021",
+    "evidence_hint": "X-axis labels of Chart 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source listed for Chart 2?",
+    "answer": "OECD calculations based on the HFCS, https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html",
+    "evidence_hint": "Source note below Chart 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Chart 3?",
+    "answer": "Wealth concentration increased after the financial crisis but decreased during COVID-19",
+    "evidence_hint": "Title text above Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of Chart 3?",
+    "answer": "Average and standard deviation of wealth share of top 10% and bottom 50%, 2010-2021",
+    "evidence_hint": "Subtitle text below Chart 3 title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Panel A in Chart 3?",
+    "answer": "Panel A: Wealth share of the top 10%",
+    "evidence_hint": "Title above the top-left panel in Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Panel B in Chart 3?",
+    "answer": "Panel B: Dispersion - wealth share of top 10%",
+    "evidence_hint": "Title above the top-right panel in Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Panel C in Chart 3?",
+    "answer": "Panel C: Wealth share of the bottom 50%",
+    "evidence_hint": "Title above the bottom-left panel in Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Panel D in Chart 3?",
+    "answer": "Panel D: Dispersion - wealth share of the bottom 50%",
+    "evidence_hint": "Title above the bottom-right panel in Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three country groups listed in the legends of Chart 3?",
+    "answer": "14 countries, 19 countries, 21 countries",
+    "evidence_hint": "Legends below the panels in Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum percentage on the y-axis of Panel A?",
+    "answer": "46.0%",
+    "evidence_hint": "Bottommost label on the y-axis of Panel A."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum percentage on the y-axis of Panel C?",
+    "answer": "6.0%",
+    "evidence_hint": "Bottommost label on the y-axis of Panel C."
+  },
+  {
+    "level": "L1",
+    "question": "How is dispersion measured according to the note in Chart 3?",
+    "answer": "Dispersion measured as standard deviation of wealth share by country.",
+    "evidence_hint": "Note text below Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What does a higher standard deviation indicate according to the note in Chart 3?",
+    "answer": "The higher the standard deviation, the higher the cross-country variation.",
+    "evidence_hint": "Note text below Chart 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source listed for Chart 3?",
+    "answer": "OECD calculations based on the HFCS.",
+    "evidence_hint": "Source note below Chart 3."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 2, which quintile line is positioned highest on the graph?",
+    "answer": "Top quintile",
+    "evidence_hint": "Visual position of the lines in Chart 2 matched with the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 2, which quintile line is positioned lowest on the graph?",
+    "answer": "Lowest quintile",
+    "evidence_hint": "Visual position of the lines in Chart 2 matched with the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel A, what is the highest percentage value labeled on the y-axis?",
+    "answer": "51.0%",
+    "evidence_hint": "Topmost label on the y-axis of Panel A."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel B, what is the lowest value labeled on the y-axis?",
+    "answer": "0.05",
+    "evidence_hint": "Bottommost label on the y-axis of Panel B."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel C, what is the highest percentage value labeled on the y-axis?",
+    "answer": "11.0%",
+    "evidence_hint": "Topmost label on the y-axis of Panel C."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel D, what is the lowest value labeled on the y-axis?",
+    "answer": "0.02",
+    "evidence_hint": "Bottommost label on the y-axis of Panel D."
+  },
+  {
+    "level": "L2",
+    "question": "Which panel in Chart 3 displays the dispersion of the wealth share of the top 10%?",
+    "answer": "Panel B",
+    "evidence_hint": "Matching panel title to the question."
+  },
+  {
+    "level": "L2",
+    "question": "Which panel in Chart 3 displays the wealth share of the bottom 50%?",
+    "answer": "Panel C",
+    "evidence_hint": "Matching panel title to the question."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 2, what is the approximate median net wealth for the top quintile in 2010?",
+    "answer": "Approximately € 400 000",
+    "evidence_hint": "Reading the y-axis value for the top quintile line at the year 2010."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 2, what is the approximate median net wealth for the middle quintile in 2010?",
+    "answer": "Approximately € 150 000",
+    "evidence_hint": "Reading the y-axis value for the middle quintile line at the year 2010."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 2, what is the approximate median net wealth for the lowest quintile in 2010?",
+    "answer": "Approximately € 50 000",
+    "evidence_hint": "Reading the y-axis value for the lowest quintile line at the year 2010."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel A, which year shows the peak wealth share for the top 10% across all country groups?",
+    "answer": "2017",
+    "evidence_hint": "Identifying the highest point on the lines in Panel A and reading the corresponding x-axis year."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel C, which year shows the lowest wealth share for the bottom 50% across all country groups?",
+    "answer": "2017",
+    "evidence_hint": "Identifying the lowest point on the lines in Panel C and reading the corresponding x-axis year."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel B, does the dispersion for 14 countries increase or decrease from 2010 to 2014?",
+    "answer": "It decreases.",
+    "evidence_hint": "Observing the downward slope of the 14 countries line between 2010 and 2014 in Panel B."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel D, does the dispersion for 14 countries increase or decrease from 2010 to 2014?",
+    "answer": "It decreases.",
+    "evidence_hint": "Observing the downward slope of the 14 countries line between 2010 and 2014 in Panel D."
+  },
+  {
+    "level": "L2",
+    "question": "What is the URL provided in the source note for Chart 2?",
+    "answer": "https://www.ecb.europa.eu/stats/ecb_surveys/hfcs/html/index.en.html",
+    "evidence_hint": "Extracting the URL from the source note of Chart 2."
+  },
+  {
+    "level": "L2",
+    "question": "According to the note in Chart 2, what group of people does the \"lowest quintile\" represent?",
+    "answer": "People in the bottom fifth of income earners.",
+    "evidence_hint": "Reading the definition in the note below Chart 2."
+  },
+  {
+    "level": "L2",
+    "question": "According to the note in Chart 2, what group of people does the \"top quintile\" represent?",
+    "answer": "People in the top fifth of income earners.",
+    "evidence_hint": "Reading the definition in the note below Chart 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel A, what is the approximate wealth share of the top 10% for 14 countries in 2010?",
+    "answer": "Approximately 47.5%",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2010 in Panel A."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel C, what is the approximate wealth share of the bottom 50% for 14 countries in 2010?",
+    "answer": "Approximately 8.5%",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2010 in Panel C."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel B, what is the approximate dispersion for 14 countries in 2010?",
+    "answer": "Approximately 0.08",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2010 in Panel B."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel D, what is the approximate dispersion for 14 countries in 2010?",
+    "answer": "Approximately 0.05",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2010 in Panel D."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel A, what is the approximate wealth share of the top 10% for 14 countries in 2021?",
+    "answer": "Approximately 47.5%",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2021 in Panel A."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel C, what is the approximate wealth share of the bottom 50% for 14 countries in 2021?",
+    "answer": "Approximately 8.5%",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2021 in Panel C."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel B, what is the approximate dispersion for 14 countries in 2021?",
+    "answer": "Approximately 0.065",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2021 in Panel B."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart 3, Panel D, what is the approximate dispersion for 14 countries in 2021?",
+    "answer": "Approximately 0.045",
+    "evidence_hint": "Reading the y-axis value for the 14 countries line at 2021 in Panel D."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart's subtitle mentions \"2021 USD PPP\"?",
+    "answer": "Chart 2",
+    "evidence_hint": "Scanning subtitles for the specific phrase."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart's subtitle mentions \"14 EU countries\"?",
+    "answer": "Chart 2",
+    "evidence_hint": "Scanning subtitles for the specific phrase."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart's legends mention \"14 countries\", \"19 countries\", and \"21 countries\"?",
+    "answer": "Chart 3",
+    "evidence_hint": "Scanning legends across charts."
+  },
+  {
+    "level": "L2",
+    "question": "What currency symbol is used on the y-axis of Chart 2?",
+    "answer": "€",
+    "evidence_hint": "Observing the y-axis labels in Chart 2."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, did the median net wealth for the top quintile increase or decrease between 2010 and 2014?",
+    "answer": "It decreased.",
+    "evidence_hint": "Comparing the y-axis values of the top quintile line between 2010 and 2014."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, did the median net wealth for the top quintile increase or decrease between 2014 and 2021?",
+    "answer": "It increased.",
+    "evidence_hint": "Comparing the y-axis values of the top quintile line between 2014 and 2021."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, how does the trajectory of the top quintile from 2010 to 2014 compare to its trajectory from 2014 to 2021?",
+    "answer": "It decreased from 2010 to 2014, then increased from 2014 to 2021.",
+    "evidence_hint": "Synthesizing the trend of the top quintile line across the two periods."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, does the gap between the top quintile and the middle quintile close completely by 2021?",
+    "answer": "No, the gap remains large.",
+    "evidence_hint": "Visually assessing the distance between the top and middle quintile lines in 2021."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, how does the wealth share of the top 10% change from 2014 to 2017 for the 14 countries?",
+    "answer": "It increases.",
+    "evidence_hint": "Observing the upward slope of the 14 countries line between 2014 and 2017 in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, how does the wealth share of the bottom 50% change from 2014 to 2017 for the 14 countries?",
+    "answer": "It decreases.",
+    "evidence_hint": "Observing the downward slope of the 14 countries line between 2014 and 2017 in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing Panel A and Panel C in Chart 3, what is the relationship between the wealth share of the top 10% and the bottom 50% between 2014 and 2017?",
+    "answer": "They have an inverse relationship; as the top 10% share increased, the bottom 50% share decreased.",
+    "evidence_hint": "Comparing the trends of the 14 countries lines in Panels A and C during the same period."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, how does the wealth share of the top 10% change from 2017 to 2021?",
+    "answer": "It decreases.",
+    "evidence_hint": "Observing the downward slope of the lines between 2017 and 2021 in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, how does the wealth share of the bottom 50% change from 2017 to 2021?",
+    "answer": "It increases.",
+    "evidence_hint": "Observing the upward slope of the lines between 2017 and 2021 in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing Panel A and Panel C in Chart 3, what is the relationship between the wealth share of the top 10% and the bottom 50% between 2017 and 2021?",
+    "answer": "They have an inverse relationship; as the top 10% share decreased, the bottom 50% share increased.",
+    "evidence_hint": "Comparing the trends of the lines in Panels A and C during the same period."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, what is the overall trend of dispersion for the 14 countries from 2010 to 2017?",
+    "answer": "It shows a decreasing trend.",
+    "evidence_hint": "Observing the continuous downward slope of the 14 countries line from 2010 to 2017 in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, what is the overall trend of dispersion for the 14 countries from 2010 to 2017?",
+    "answer": "It shows a decreasing trend.",
+    "evidence_hint": "Observing the continuous downward slope of the 14 countries line from 2010 to 2017 in Panel D."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, does the dispersion for the 14 countries increase or decrease from 2017 to 2021?",
+    "answer": "It decreases slightly.",
+    "evidence_hint": "Observing the slight downward slope of the 14 countries line between 2017 and 2021 in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, does the dispersion for the 14 countries increase or decrease from 2017 to 2021?",
+    "answer": "It increases.",
+    "evidence_hint": "Observing the upward slope of the 14 countries line between 2017 and 2021 in Panel D."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, which country groups have the highest wealth share for the top 10% in 2017?",
+    "answer": "19 countries and 21 countries.",
+    "evidence_hint": "Comparing the peak values of the three lines in 2017 in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, which country group has the lowest wealth share for the bottom 50% in 2017?",
+    "answer": "14 countries.",
+    "evidence_hint": "Comparing the trough values of the three lines in 2017 in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, is the wealth share of the top 10% for 14 countries higher or lower than that of 19 countries in 2014?",
+    "answer": "It is lower.",
+    "evidence_hint": "Comparing the y-axis positions of the 14 countries and 19 countries lines in 2014 in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, is the wealth share of the bottom 50% for 14 countries higher or lower than that of 19 countries in 2014?",
+    "answer": "It is higher.",
+    "evidence_hint": "Comparing the y-axis positions of the 14 countries and 19 countries lines in 2014 in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, which country group has the lowest dispersion in 2017?",
+    "answer": "19 countries.",
+    "evidence_hint": "Identifying the lowest point among the lines in 2017 in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, which country group has the lowest dispersion in 2017?",
+    "answer": "19 countries and 21 countries.",
+    "evidence_hint": "Identifying the lowest points among the lines in 2017 in Panel D (they overlap)."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, roughly how many times larger is the median net wealth of the top quintile compared to the middle quintile in 2021?",
+    "answer": "Approximately 2.5 to 3 times larger.",
+    "evidence_hint": "Calculating the ratio of the top quintile (~€ 400 000) to the middle quintile (~€ 150 000) in 2021."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, roughly how many times larger is the median net wealth of the middle quintile compared to the lowest quintile in 2021?",
+    "answer": "Approximately 3 times larger.",
+    "evidence_hint": "Calculating the ratio of the middle quintile (~€ 150 000) to the lowest quintile (~€ 50 000) in 2021."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, the peak wealth share for the top 10% occurs in which year?",
+    "answer": "2017",
+    "evidence_hint": "Identifying the global maximum across all lines in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, the trough (lowest point) wealth share for the bottom 50% occurs in which year?",
+    "answer": "2017",
+    "evidence_hint": "Identifying the global minimum across all lines in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart 3's title and Panel A, did wealth concentration increase or decrease during COVID-19 (ending in 2021)?",
+    "answer": "It decreased.",
+    "evidence_hint": "Connecting the title's statement about COVID-19 to the downward trend in Panel A leading up to 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart 3's title and Panel A, did wealth concentration increase or decrease after the financial crisis (leading up to 2017)?",
+    "answer": "It increased.",
+    "evidence_hint": "Connecting the title's statement about the financial crisis to the upward trend in Panel A leading up to 2017."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, what is the approximate difference in dispersion for 14 countries between 2010 and 2021?",
+    "answer": "Approximately 0.015 decrease.",
+    "evidence_hint": "Subtracting the 2021 value (~0.065) from the 2010 value (~0.08) for 14 countries in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, what is the approximate difference in dispersion for 14 countries between 2010 and 2021?",
+    "answer": "Approximately 0.005 decrease.",
+    "evidence_hint": "Subtracting the 2021 value (~0.045) from the 2010 value (~0.05) for 14 countries in Panel D."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, what is the approximate difference in wealth share for the top 10% (14 countries) between 2014 and 2017?",
+    "answer": "Approximately 2.5 percentage points increase.",
+    "evidence_hint": "Subtracting the 2014 value (~48.0%) from the 2017 value (~50.5%) for 14 countries in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, what is the approximate difference in wealth share for the bottom 50% (14 countries) between 2014 and 2017?",
+    "answer": "Approximately 0.5 percentage points decrease.",
+    "evidence_hint": "Subtracting the 2017 value (~7.5%) from the 2014 value (~8.0%) for 14 countries in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, which quintile's median net wealth line is closest to the € 0 mark?",
+    "answer": "The lowest quintile.",
+    "evidence_hint": "Observing the spatial relationship of the lines to the x-axis in Chart 2."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, which quintile's median net wealth line is closest to the € 400 000 mark in 2021?",
+    "answer": "The top quintile.",
+    "evidence_hint": "Observing the spatial relationship of the lines to the € 400 000 mark in 2021."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, are the lines for 19 countries and 21 countries mostly overlapping or widely separated?",
+    "answer": "They are mostly overlapping.",
+    "evidence_hint": "Visually assessing the structural relationship between the 19 and 21 countries lines in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, are the lines for 19 countries and 21 countries mostly overlapping or widely separated?",
+    "answer": "They are mostly overlapping.",
+    "evidence_hint": "Visually assessing the structural relationship between the 19 and 21 countries lines in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, are the lines for 19 countries and 21 countries mostly overlapping or widely separated?",
+    "answer": "They are mostly overlapping.",
+    "evidence_hint": "Visually assessing the structural relationship between the 19 and 21 countries lines in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, are the lines for 19 countries and 21 countries mostly overlapping or widely separated?",
+    "answer": "They are mostly overlapping.",
+    "evidence_hint": "Visually assessing the structural relationship between the 19 and 21 countries lines in Panel D."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, how does the wealth share of the top 10% for 14 countries in 2021 compare to its value in 2010?",
+    "answer": "It is approximately the same.",
+    "evidence_hint": "Comparing the y-axis values of the 14 countries line at the start (2010) and end (2021) of the period in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, how does the wealth share of the bottom 50% for 14 countries in 2021 compare to its value in 2010?",
+    "answer": "It is approximately the same.",
+    "evidence_hint": "Comparing the y-axis values of the 14 countries line at the start (2010) and end (2021) of the period in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, how does the dispersion for 14 countries in 2021 compare to its value in 2010?",
+    "answer": "It is lower in 2021 than in 2010.",
+    "evidence_hint": "Comparing the y-axis values of the 14 countries line at the start (2010) and end (2021) of the period in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, how does the dispersion for 14 countries in 2021 compare to its value in 2010?",
+    "answer": "It is lower in 2021 than in 2010.",
+    "evidence_hint": "Comparing the y-axis values of the 14 countries line at the start (2010) and end (2021) of the period in Panel D."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, does the lowest quintile show high volatility (large ups and downs) or relative stability between 2010 and 2021?",
+    "answer": "It shows relative stability.",
+    "evidence_hint": "Observing the flatness of the lowest quintile line in Chart 2."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 2, does the top quintile show more or less absolute variation in median net wealth compared to the lowest quintile?",
+    "answer": "The top quintile shows more absolute variation.",
+    "evidence_hint": "Comparing the vertical movement of the top quintile line to the lowest quintile line in Chart 2."
+  },
+  {
+    "level": "L3",
+    "question": "According to the note in Chart 3, if country A has a higher standard deviation of wealth share than country B, what does this imply about cross-country variation?",
+    "answer": "It implies country A has higher cross-country variation.",
+    "evidence_hint": "Applying the logical rule stated in the note: 'the higher the standard deviation, the higher the cross-country variation.'"
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, is the wealth share of the top 10% for 19 countries in 2017 greater than 50.0%?",
+    "answer": "Yes, it is approximately 50.5%.",
+    "evidence_hint": "Reading the y-axis value for 19 countries in 2017 and comparing it to the 50.0% threshold."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, is the wealth share of the bottom 50% for 19 countries in 2017 less than 8.0%?",
+    "answer": "Yes, it is approximately 7.5%.",
+    "evidence_hint": "Reading the y-axis value for 19 countries in 2017 and comparing it to the 8.0% threshold."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, how does the dispersion for 19 countries in 2017 compare to its dispersion in 2014?",
+    "answer": "It decreased.",
+    "evidence_hint": "Comparing the y-axis values of the 19 countries line between 2014 and 2017 in Panel B."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel D, how does the dispersion for 19 countries in 2017 compare to its dispersion in 2014?",
+    "answer": "It decreased.",
+    "evidence_hint": "Comparing the y-axis values of the 19 countries line between 2014 and 2017 in Panel D."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel A, what is the difference in wealth share of the top 10% for 21 countries between 2017 and 2021?",
+    "answer": "Approximately 2.0 percentage points decrease.",
+    "evidence_hint": "Subtracting the 2021 value (~48.5%) from the 2017 value (~50.5%) for 21 countries in Panel A."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel C, what is the difference in wealth share of the bottom 50% for 21 countries between 2017 and 2021?",
+    "answer": "Approximately 1.5 percentage points increase.",
+    "evidence_hint": "Subtracting the 2017 value (~7.5%) from the 2021 value (~9.0%) for 21 countries in Panel C."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart 3, Panel B, what is the difference in dispersion for 21 countries between 2017 and 2021?",
+    "answer": "It remained relatively stable.",
+    "evidence_hint": "Comparing the 2017 and 2021 values for 21 countries in Panel B, which are both approximately 0.06."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "Sovereign Bond Yields.",
+    "evidence_hint": "Large text at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What company and division produced this document?",
+    "answer": "Morgan Stanley | INVESTMENT MANAGEMENT.",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication name and date located at the bottom left?",
+    "answer": "The BEAT | June 2025.",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "20.",
+    "evidence_hint": "Bottom right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What asset class is indicated in teal text above the main title?",
+    "answer": "BONDS.",
+    "evidence_hint": "Teal text at the top left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the chart on the left?",
+    "answer": "Developed Markets.",
+    "evidence_hint": "Title above the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the chart on the right?",
+    "answer": "Emerging Markets.",
+    "evidence_hint": "Title above the right chart."
+  },
+  {
+    "level": "L1",
+    "question": "What maturity period is specified for the bond yields in both charts?",
+    "answer": "(10 yr. Yield).",
+    "evidence_hint": "Text directly under the chart titles."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum percentage shown on the y-axis of both charts?",
+    "answer": "16%.",
+    "evidence_hint": "Top label on the y-axis of both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What shape and color represents '1 Mo. Ago' in the legend?",
+    "answer": "A blue circle.",
+    "evidence_hint": "Legend in the top right of both chart areas."
+  },
+  {
+    "level": "L1",
+    "question": "What shape and color represents '12 Mo. Ago' in the legend?",
+    "answer": "A grey square.",
+    "evidence_hint": "Legend in the top right of both chart areas."
+  },
+  {
+    "level": "L1",
+    "question": "What time period do the main bars represent?",
+    "answer": "May '25.",
+    "evidence_hint": "Vertical text inside the first bar of each chart."
+  },
+  {
+    "level": "L1",
+    "question": "Name the first country listed on the x-axis of the Developed Markets chart.",
+    "answer": "U.K.",
+    "evidence_hint": "First label on the x-axis of the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "Name the last country listed on the x-axis of the Emerging Markets chart.",
+    "answer": "China.",
+    "evidence_hint": "Last label on the x-axis of the right chart."
+  },
+  {
+    "level": "L1",
+    "question": "What data source is cited in the footnote?",
+    "answer": "Factset.",
+    "evidence_hint": "Footnote text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'as of' date for the Factset data?",
+    "answer": "5/31/25.",
+    "evidence_hint": "Footnote text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "According to the footnote, is it possible to invest directly in an index?",
+    "answer": "No, it is not possible to invest directly in an index.",
+    "evidence_hint": "Footnote text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What does the footnote say about past performance?",
+    "answer": "Past performance is no guarantee of future results.",
+    "evidence_hint": "Bold footnote text at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage labeled on the y-axis?",
+    "answer": "0%.",
+    "evidence_hint": "Bottom label on the y-axis of both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the increment between the labeled percentages on the y-axis?",
+    "answer": "4%.",
+    "evidence_hint": "Y-axis labels progress as 0%, 4%, 8%, 12%, 16%."
+  },
+  {
+    "level": "L2",
+    "question": "In the Developed Markets chart, which country is listed between Australia and Greece?",
+    "answer": "Italy.",
+    "evidence_hint": "X-axis labels on the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the Emerging Markets chart, which country is listed immediately before Mexico?",
+    "answer": "South Africa.",
+    "evidence_hint": "X-axis labels on the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart contains the country 'Hungary'?",
+    "answer": "The Emerging Markets chart.",
+    "evidence_hint": "Scan of x-axis labels across both charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which chart contains the country 'Ireland'?",
+    "answer": "The Developed Markets chart.",
+    "evidence_hint": "Scan of x-axis labels across both charts."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for the 12 Mo. Ago yield in the Emerging Markets chart?",
+    "answer": "A grey square.",
+    "evidence_hint": "Legend in the Emerging Markets chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed fifth on the x-axis of the Developed Markets chart?",
+    "answer": "Italy.",
+    "evidence_hint": "Counting from left to right on the left chart's x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed fifth on the x-axis of the Emerging Markets chart?",
+    "answer": "Hungary.",
+    "evidence_hint": "Counting from left to right on the right chart's x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed immediately to the right of Germany?",
+    "answer": "Japan.",
+    "evidence_hint": "X-axis labels on the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the Developed Markets chart, which country is listed third from the right?",
+    "answer": "Ireland.",
+    "evidence_hint": "Counting from right to left on the left chart's x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In the Emerging Markets chart, which country is listed third from the left?",
+    "answer": "South Africa.",
+    "evidence_hint": "Counting from left to right on the right chart's x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis range for the Developed Markets chart?",
+    "answer": "0% to 16%.",
+    "evidence_hint": "Top and bottom labels of the left chart's y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis range for the Emerging Markets chart?",
+    "answer": "0% to 16%.",
+    "evidence_hint": "Top and bottom labels of the right chart's y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed directly to the right of Canada?",
+    "answer": "France.",
+    "evidence_hint": "X-axis labels on the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed directly to the left of Poland?",
+    "answer": "Philippines.",
+    "evidence_hint": "X-axis labels on the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "Does the document provide data for 5-year yields?",
+    "answer": "No, it only provides data for 10 yr. Yields.",
+    "evidence_hint": "Subtitles under both chart headers."
+  },
+  {
+    "level": "L2",
+    "question": "What color are the bars representing May '25 data?",
+    "answer": "Teal/Green.",
+    "evidence_hint": "Visual match between the 'May '25' label and the bar color."
+  },
+  {
+    "level": "L2",
+    "question": "Are the countries in the Developed Markets chart ordered alphabetically?",
+    "answer": "No.",
+    "evidence_hint": "Observation of the x-axis order (U.K., New Zealand, U.S., etc.)."
+  },
+  {
+    "level": "L2",
+    "question": "Are the countries in the Emerging Markets chart ordered alphabetically?",
+    "answer": "No.",
+    "evidence_hint": "Observation of the x-axis order (Brazil, Colombia, South Africa, etc.)."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed first in the Emerging Markets chart?",
+    "answer": "Brazil.",
+    "evidence_hint": "First label on the x-axis of the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is listed last in the Developed Markets chart?",
+    "answer": "Japan.",
+    "evidence_hint": "Last label on the x-axis of the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the text written vertically inside the first bar of each chart?",
+    "answer": "May '25.",
+    "evidence_hint": "Vertical text inside the bars for U.K. and Brazil."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is positioned exactly in the middle of the Emerging Markets x-axis (6th out of 11)?",
+    "answer": "Indonesia.",
+    "evidence_hint": "Counting to the 6th position on the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which country is positioned exactly in the middle of the Developed Markets x-axis (7th out of 13)?",
+    "answer": "Canada.",
+    "evidence_hint": "Counting to the 7th position on the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date of the report compared to the data source date?",
+    "answer": "The report is dated June 2025, while the data is as of 5/31/25.",
+    "evidence_hint": "Comparison of bottom left footer and bottom footnote."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries are adjacent to Spain on the x-axis?",
+    "answer": "France and Portugal.",
+    "evidence_hint": "X-axis labels on the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries are adjacent to India on the x-axis?",
+    "answer": "Indonesia and Philippines.",
+    "evidence_hint": "X-axis labels on the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "Is the U.S. classified as a Developed or Emerging Market in this document?",
+    "answer": "Developed Market.",
+    "evidence_hint": "The U.S. is located in the left chart titled 'Developed Markets'."
+  },
+  {
+    "level": "L2",
+    "question": "Is China classified as a Developed or Emerging Market in this document?",
+    "answer": "Emerging Market.",
+    "evidence_hint": "China is located in the right chart titled 'Emerging Markets'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the second country listed in the Developed Markets chart?",
+    "answer": "New Zealand.",
+    "evidence_hint": "Second label on the x-axis of the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the second country listed in the Emerging Markets chart?",
+    "answer": "Colombia.",
+    "evidence_hint": "Second label on the x-axis of the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the Developed Markets chart, which country has the lowest May '25 yield?",
+    "answer": "Japan.",
+    "evidence_hint": "Japan has the shortest bar in the left chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the Emerging Markets chart, which country has the highest May '25 yield?",
+    "answer": "Brazil.",
+    "evidence_hint": "Brazil has the tallest bar in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual height of the bars, are the yields in Developed Markets generally ordered from highest to lowest?",
+    "answer": "Yes.",
+    "evidence_hint": "The bars in the left chart descend in height from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual height of the bars, are the yields in Emerging Markets generally ordered from highest to lowest?",
+    "answer": "Yes.",
+    "evidence_hint": "The bars in the right chart descend in height from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "In the Developed Markets chart, for which country is the 12 Mo. Ago yield (grey square) visibly lower than the May '25 yield (bar)?",
+    "answer": "Japan.",
+    "evidence_hint": "Japan is the only country in the left chart where the grey square is placed inside (below the top of) the bar."
+  },
+  {
+    "level": "L3",
+    "question": "In the Emerging Markets chart, for which two countries is the 12 Mo. Ago yield visibly lower than the May '25 yield?",
+    "answer": "Brazil and Colombia.",
+    "evidence_hint": "Brazil and Colombia have their grey squares placed inside (below the top of) their respective bars."
+  },
+  {
+    "level": "L3",
+    "question": "In the Emerging Markets chart, which country has a May '25 yield closest to 10%?",
+    "answer": "South Africa.",
+    "evidence_hint": "South Africa's bar ends exactly at the midpoint between the 8% and 12% grid lines."
+  },
+  {
+    "level": "L3",
+    "question": "Which four Developed Markets have May '25 yields visibly above the 4% mark?",
+    "answer": "U.K., New Zealand, U.S., and Australia.",
+    "evidence_hint": "The bars for these four countries extend above the 4% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "How many Emerging Markets have a May '25 yield visibly above 8%?",
+    "answer": "Four (Brazil, Colombia, South Africa, Mexico).",
+    "evidence_hint": "The bars for these four countries extend above the 8% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "How many Developed Markets have a May '25 yield visibly above 8%?",
+    "answer": "Zero.",
+    "evidence_hint": "No bars in the left chart reach the 8% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 12 Mo. Ago yield to the May '25 yield for South Africa. Which was higher?",
+    "answer": "The 12 Mo. Ago yield was higher.",
+    "evidence_hint": "The grey square for South Africa is positioned above its bar."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the 12 Mo. Ago yield to the May '25 yield for Japan. Which was higher?",
+    "answer": "The May '25 yield was higher.",
+    "evidence_hint": "The grey square for Japan is positioned below the top of its bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which Emerging Market has the lowest May '25 yield?",
+    "answer": "China.",
+    "evidence_hint": "China has the shortest bar in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market has the highest May '25 yield?",
+    "answer": "U.K.",
+    "evidence_hint": "U.K. has the tallest bar in the left chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the Emerging Markets chart, which country's 1 Mo. Ago yield (blue circle) is visibly higher than its May '25 yield bar?",
+    "answer": "South Africa.",
+    "evidence_hint": "The blue circle for South Africa is positioned slightly above the top of its bar."
+  },
+  {
+    "level": "L3",
+    "question": "For New Zealand, is the 12 Mo. Ago yield higher or lower than the May '25 yield?",
+    "answer": "Higher.",
+    "evidence_hint": "The grey square for New Zealand is positioned above its bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which countries in the Emerging Markets chart have a May '25 yield that is roughly half of Brazil's May '25 yield?",
+    "answer": "Hungary and Indonesia.",
+    "evidence_hint": "Brazil's bar is near 14%, while Hungary and Indonesia's bars are near 7%."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Developed Markets with a May '25 yield above 12%?",
+    "answer": "No.",
+    "evidence_hint": "The highest bar in the Developed Markets chart is well below 8%."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any Emerging Markets with a May '25 yield above 12%?",
+    "answer": "Yes, Brazil.",
+    "evidence_hint": "Brazil's bar extends above the 12% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart shows a wider range of May '25 yields between its highest and lowest country?",
+    "answer": "The Emerging Markets chart.",
+    "evidence_hint": "Emerging Markets range from ~2% to ~14%, while Developed Markets range from ~1.5% to ~4.5%."
+  },
+  {
+    "level": "L3",
+    "question": "In the Developed Markets chart, which country's May '25 yield is closest to 0%?",
+    "answer": "Japan.",
+    "evidence_hint": "Japan's bar is the shortest and closest to the 0% baseline."
+  },
+  {
+    "level": "L3",
+    "question": "In the Emerging Markets chart, which country's May '25 yield is closest to 0%?",
+    "answer": "China.",
+    "evidence_hint": "China's bar is the shortest and closest to the 0% baseline."
+  },
+  {
+    "level": "L3",
+    "question": "For China, is the 12 Mo. Ago yield higher or lower than the May '25 yield?",
+    "answer": "Higher.",
+    "evidence_hint": "The grey square for China is positioned above its bar."
+  },
+  {
+    "level": "L3",
+    "question": "For Germany, is the 12 Mo. Ago yield higher or lower than the May '25 yield?",
+    "answer": "Higher.",
+    "evidence_hint": "The grey square for Germany is positioned above its bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which three Emerging Markets have May '25 yields visibly below 6%?",
+    "answer": "Poland, Malaysia, and China.",
+    "evidence_hint": "The bars for these three countries are below the midpoint between 4% and 8%."
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market is the only one where the 12 Mo. Ago marker is placed inside the May '25 bar?",
+    "answer": "Japan.",
+    "evidence_hint": "Japan's grey square is physically drawn within the teal bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which two Emerging Markets are the only ones where the 12 Mo. Ago marker is placed inside the May '25 bar?",
+    "answer": "Brazil and Colombia.",
+    "evidence_hint": "Brazil and Colombia's grey squares are physically drawn within their teal bars."
+  },
+  {
+    "level": "L3",
+    "question": "Name the top three countries with the highest May '25 yields in the Developed Markets chart.",
+    "answer": "U.K., New Zealand, and U.S.",
+    "evidence_hint": "These are the first three bars from the left in the descending chart."
+  },
+  {
+    "level": "L3",
+    "question": "Name the top three countries with the highest May '25 yields in the Emerging Markets chart.",
+    "answer": "Brazil, Colombia, and South Africa.",
+    "evidence_hint": "These are the first three bars from the left in the descending chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a higher May '25 yield: Greece or Italy?",
+    "answer": "Italy.",
+    "evidence_hint": "Italy's bar is taller and positioned to the left of Greece."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a higher May '25 yield: India or Indonesia?",
+    "answer": "Indonesia.",
+    "evidence_hint": "Indonesia's bar is taller and positioned to the left of India."
+  },
+  {
+    "level": "L3",
+    "question": "In the Emerging Markets chart, which two adjacent countries appear to have nearly identical May '25 yields?",
+    "answer": "Hungary and Indonesia.",
+    "evidence_hint": "The bars for Hungary and Indonesia are visually the same height."
+  },
+  {
+    "level": "L3",
+    "question": "Do Greece and Canada have visually similar May '25 yields?",
+    "answer": "Yes.",
+    "evidence_hint": "The bars for Greece and Canada are visually the same height."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries in the Developed Markets chart have a May '25 yield visibly below 4%?",
+    "answer": "Nine.",
+    "evidence_hint": "Italy through Japan all have bars below the 4% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries in the Emerging Markets chart have a May '25 yield visibly below 4%?",
+    "answer": "Two.",
+    "evidence_hint": "Malaysia and China have bars below the 4% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's May '25 yield is higher: Mexico or South Africa?",
+    "answer": "South Africa.",
+    "evidence_hint": "South Africa's bar is taller and positioned to the left of Mexico."
+  },
+  {
+    "level": "L3",
+    "question": "Which country's May '25 yield is higher: Australia or U.S.?",
+    "answer": "U.S.",
+    "evidence_hint": "The U.S. bar is taller and positioned to the left of Australia."
+  },
+  {
+    "level": "L3",
+    "question": "For the U.K., is the 1 Mo. Ago yield visibly different from the May '25 yield?",
+    "answer": "No, they appear identical.",
+    "evidence_hint": "The blue circle is placed exactly at the top edge of the bar."
+  },
+  {
+    "level": "L3",
+    "question": "For South Africa, is the 1 Mo. Ago yield visibly different from the May '25 yield?",
+    "answer": "Yes, it is slightly higher.",
+    "evidence_hint": "The blue circle is placed slightly above the top edge of the bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which Emerging Market has a May '25 yield closest to the 12% line?",
+    "answer": "Colombia.",
+    "evidence_hint": "Colombia's bar ends exactly at the 12% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Which Emerging Market has a May '25 yield closest to the 16% line?",
+    "answer": "Brazil.",
+    "evidence_hint": "Brazil has the tallest bar, reaching closest to the 16% top line."
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market has a May '25 yield closest to the 4% line from below?",
+    "answer": "Italy.",
+    "evidence_hint": "Italy's bar is the tallest one that remains under the 4% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Which Developed Market has a May '25 yield closest to the 4% line from above?",
+    "answer": "Australia.",
+    "evidence_hint": "Australia's bar is the shortest one that remains above the 4% grid line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the overall trend of 12 Mo. Ago yields vs May '25 yields across most Developed Markets (excluding Japan). Are they generally higher or lower?",
+    "answer": "Generally higher.",
+    "evidence_hint": "For all countries except Japan, the grey square is above the bar."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the overall trend of 12 Mo. Ago yields vs May '25 yields across most Emerging Markets (excluding Brazil and Colombia). Are they generally higher or lower?",
+    "answer": "Generally higher.",
+    "evidence_hint": "For most countries except Brazil and Colombia, the grey square is above or equal to the bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the Emerging Markets chart has its 12 Mo. Ago yield marker highest on the y-axis?",
+    "answer": "South Africa.",
+    "evidence_hint": "South Africa's grey square is slightly above the 12% line, while Brazil's is slightly below it."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the Developed Markets chart has its 12 Mo. Ago yield marker highest on the y-axis?",
+    "answer": "New Zealand.",
+    "evidence_hint": "New Zealand's grey square is the highest point plotted in the left chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the Emerging Markets chart has its 12 Mo. Ago yield marker lowest on the y-axis?",
+    "answer": "China.",
+    "evidence_hint": "China's grey square is the lowest point plotted in the right chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the Developed Markets chart has its 12 Mo. Ago yield marker lowest on the y-axis?",
+    "answer": "Japan.",
+    "evidence_hint": "Japan's grey square is the lowest point plotted in the left chart."
+  },
+  {
+    "level": "L3",
+    "question": "If an investor is looking for the highest yielding 10 yr. sovereign bond in May '25 among all listed countries, which country should they choose?",
+    "answer": "Brazil.",
+    "evidence_hint": "Brazil has the tallest bar across both charts, indicating the highest yield."
+  }
+]

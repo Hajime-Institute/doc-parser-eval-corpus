@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What are the three categories of automation technologies listed in the document?",
+    "answer": "The three categories are Robotic Process Automation (RPA), Machine learning, and Cognitive augmentation.",
+    "evidence_hint": "Found in the left column under the heading 'Automation technologies can be broadly grouped into three categories:'."
+  },
+  {
+    "level": "L1",
+    "question": "What does RPA stand for?",
+    "answer": "RPA stands for Robotic Process Automation.",
+    "evidence_hint": "Found in the left column, item number 1."
+  },
+  {
+    "level": "L1",
+    "question": "Which technology is described as the simplest form of automation?",
+    "answer": "Robotic Process Automation (RPA) is described as the simplest form of automation.",
+    "evidence_hint": "Found in the description of category 1, Robotic Process Automation."
+  },
+  {
+    "level": "L1",
+    "question": "What is given as a good example of machine learning being used today in the financial sector?",
+    "answer": "Chat-bots are given as a good example.",
+    "evidence_hint": "Found in the description of category 2, Machine learning."
+  },
+  {
+    "level": "L1",
+    "question": "What does NLP stand for in the context of machine learning?",
+    "answer": "NLP stands for natural language processing.",
+    "evidence_hint": "Found in the description of category 2, Machine learning."
+  },
+  {
+    "level": "L1",
+    "question": "Which category is described as the closest we currently have to true artificial intelligence?",
+    "answer": "Cognitive augmentation is described as the closest we currently have to true artificial intelligence.",
+    "evidence_hint": "Found in the description of category 3, Cognitive augmentation."
+  },
+  {
+    "level": "L1",
+    "question": "What specific example of a cognitive computer is mentioned in the text?",
+    "answer": "IBM's Watson is mentioned as an example of a cognitive computer.",
+    "evidence_hint": "Found in the description of category 3, Cognitive augmentation."
+  },
+  {
+    "level": "L1",
+    "question": "Who made the 2014 prediction about jobs being converted to software?",
+    "answer": "Gartner research director Peter Sondergaard made the prediction.",
+    "evidence_hint": "Found in the middle column under the heading 'Jobs changing, not necessarily replaced'."
+  },
+  {
+    "level": "L1",
+    "question": "What proportion of jobs did Peter Sondergaard predict would be converted to software, robots and smart machines by 2025?",
+    "answer": "He predicted that one in three jobs would be converted.",
+    "evidence_hint": "Found in the quote by Peter Sondergaard in the middle column."
+  },
+  {
+    "level": "L1",
+    "question": "What do generous estimates put the average rate of automation at?",
+    "answer": "Generous estimates put the average rate of automation above 5 percent.",
+    "evidence_hint": "Found in the middle column under 'Jobs changing, not necessarily replaced'."
+  },
+  {
+    "level": "L1",
+    "question": "What does IA stand for?",
+    "answer": "IA stands for Intelligent automation.",
+    "evidence_hint": "Found in the last paragraph of the left column and the large pull quote on the right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the section discussing concerns about job loss?",
+    "answer": "The title is 'Jobs changing, not necessarily replaced'.",
+    "evidence_hint": "Found as a heading in the middle column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source cited at the bottom of the page?",
+    "answer": "The source is 'Robotics Revolution, 2018, KPMG in Luxembourg'.",
+    "evidence_hint": "Found at the bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom right of the document?",
+    "answer": "The page number is 37.",
+    "evidence_hint": "Found in the bottom right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication name listed next to the page number?",
+    "answer": "The publication name is 'Frontiers in Finance'.",
+    "evidence_hint": "Found in the bottom right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the infographic containing the speech bubbles?",
+    "answer": "The heading is 'Today's organizational challenges'.",
+    "evidence_hint": "Found above the infographic in the middle column."
+  },
+  {
+    "level": "L1",
+    "question": "What color is the speech bubble containing the text 'What will our future workforce look like?'?",
+    "answer": "The speech bubble is purple.",
+    "evidence_hint": "Found in the infographic, middle right side."
+  },
+  {
+    "level": "L1",
+    "question": "What color is the speech bubble containing the text 'How do we innovate to create new product and service offerings?'?",
+    "answer": "The speech bubble is blue.",
+    "evidence_hint": "Found in the infographic, top right side."
+  },
+  {
+    "level": "L1",
+    "question": "What concept is the large pull quote on the right side of the page defining?",
+    "answer": "It is defining Intelligent automation (IA).",
+    "evidence_hint": "Found in the large text on the right side of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What specific type of insurance claims are mentioned as an example for IA?",
+    "answer": "The text mentions 'high-volume, low-complexity insurance claims'.",
+    "evidence_hint": "Found in the last paragraph of the left column."
+  },
+  {
+    "level": "L2",
+    "question": "How does the document contrast RPA's capabilities with Machine learning's capabilities regarding decision making?",
+    "answer": "RPA cannot learn, adapt or make decisions, whereas machine learning uses data to understand and predict the desired course of action.",
+    "evidence_hint": "Cross-referencing the descriptions of category 1 (RPA) and category 2 (Machine learning)."
+  },
+  {
+    "level": "L2",
+    "question": "Which two automation technologies are explicitly mentioned in the text as utilizing natural language processing (NLP)?",
+    "answer": "Machine learning uses NLP for chat-bots, and Intelligent automation (IA) combines RPA with machine learning, NLP, and digital character recognition.",
+    "evidence_hint": "Cross-referencing the Machine learning section and the final paragraph on IA."
+  },
+  {
+    "level": "L2",
+    "question": "What specific combination of technologies is used to address regulatory compliance and process insurance claims?",
+    "answer": "Organizations combine RPA with machine learning, NLP and digital character recognition.",
+    "evidence_hint": "Found in the last paragraph of the left column detailing IA examples."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Today's organizational challenges' graphic, which bubble asks about integrating different types of labor, and what color is it?",
+    "answer": "The blue bubble on the middle left asks 'How can we successfully integrate digital and human labor?'.",
+    "evidence_hint": "Cross-referencing the text and color of the specific speech bubble in the infographic."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the large pull quote on the right and the main text on the left?",
+    "answer": "The pull quote is an exact excerpt of the first sentence from the last paragraph in the left column defining Intelligent automation.",
+    "evidence_hint": "Comparing the text of the pull quote with the final paragraph of the left column."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why shouldn't the three categories of automation be thought of as stages to progress through?",
+    "answer": "Because each technology is best suited to particular types of work and they may be used in concert to achieve larger goals.",
+    "evidence_hint": "Found in the paragraph immediately following the three numbered categories."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the initial predictions about automation and what is actually being seen, according to the 'Jobs changing' section?",
+    "answer": "Initial predictions were for wholesale replacement of human workers, but currently, technologies are being used to enhance or support human employees.",
+    "evidence_hint": "Cross-referencing the first and second paragraphs under the 'Jobs changing, not necessarily replaced' heading."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the infographic, what are the two questions asked in the purple bubbles on the left side of the figures?",
+    "answer": "The questions are 'How will our operating model evolve to remain relevant and competitive?' and 'What does digital labor mean for my business?'.",
+    "evidence_hint": "Locating the purple bubbles on the left side of the infographic and extracting their text."
+  },
+  {
+    "level": "L2",
+    "question": "Which organizational challenge bubble specifically mentions 'new product and service offerings'?",
+    "answer": "The blue bubble in the top right asks 'How do we innovate to create new product and service offerings?'.",
+    "evidence_hint": "Scanning the infographic bubbles for the specific phrase."
+  },
+  {
+    "level": "L2",
+    "question": "How does the document link IBM's Watson to human tasks?",
+    "answer": "It states that cognitive computers like Watson can complete tasks that could once only be performed by humans.",
+    "evidence_hint": "Found in the description of category 3, Cognitive augmentation."
+  },
+  {
+    "level": "L2",
+    "question": "What specific year is associated with Peter Sondergaard's prediction, and what year is the target of his prediction?",
+    "answer": "The prediction was made in 2014, and it targets the year 2025.",
+    "evidence_hint": "Found in the quote in the middle column: 'in 2014 Gartner research director... by 2025'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated purpose of using data from past interactions in machine learning?",
+    "answer": "The purpose is to understand the nature of the customer's query and provide the desired information or response.",
+    "evidence_hint": "Found in the description of category 2, Machine learning."
+  },
+  {
+    "level": "L2",
+    "question": "Which two sections of the document explicitly define 'Intelligent automation (IA)'?",
+    "answer": "It is defined in the final paragraph of the left column and in the large pull quote on the right side of the page.",
+    "evidence_hint": "Locating the term 'Intelligent automation (IA)' in both the main body text and the pull quote."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Today's organizational challenges' graphic, how many speech bubbles are blue and how many are purple?",
+    "answer": "There are 3 blue speech bubbles and 3 purple speech bubbles.",
+    "evidence_hint": "Counting the bubbles by color in the infographic."
+  },
+  {
+    "level": "L2",
+    "question": "What is the connection between the 'Jobs changing' section and the 'Today's organizational challenges' graphic regarding labor?",
+    "answer": "Both sections discuss the integration and impact of digital labor and automation on the human workforce.",
+    "evidence_hint": "Synthesizing the theme of the middle text column with the questions asked in the infographic bubbles."
+  },
+  {
+    "level": "L2",
+    "question": "Which automation category handles 'unstructured data' and which handles 'rule-based processes'?",
+    "answer": "Cognitive augmentation handles unstructured data, while Robotic Process Automation (RPA) handles rule-based processes.",
+    "evidence_hint": "Cross-referencing the descriptions of category 3 and category 1."
+  },
+  {
+    "level": "L2",
+    "question": "What does the document say about the rate required to achieve replacement of a full third of the workforce in 7 years compared to current estimates?",
+    "answer": "The generous estimate of above 5 percent is significantly behind the rate required to replace a third of the workforce in 7 years.",
+    "evidence_hint": "Found in the first paragraph under 'Jobs changing, not necessarily replaced'."
+  },
+  {
+    "level": "L2",
+    "question": "Which organizational challenge bubble is positioned highest on the page?",
+    "answer": "The purple bubble asking 'How will our operating model evolve to remain relevant and competitive?' is positioned highest.",
+    "evidence_hint": "Visually scanning the infographic to find the topmost bubble."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two benefits mentioned of removing the burden of repetitive administrative work?",
+    "answer": "It provides information to help individuals make better decisions and allows employees to focus on other things.",
+    "evidence_hint": "Found in the last sentence of the middle column."
+  },
+  {
+    "level": "L2",
+    "question": "Which technology is described as applying a 'consistent set of rules' to deliver outcomes?",
+    "answer": "An RPA bot (Robotic Process Automation) applies a consistent set of rules.",
+    "evidence_hint": "Found in the description of category 1, Robotic Process Automation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the source document's title and publication year?",
+    "answer": "The source title is 'Robotics Revolution' and it was published in 2018.",
+    "evidence_hint": "Found in the source citation at the bottom of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Which organizational challenge asks about exploiting technologies for 'an optimal benefit'?",
+    "answer": "The blue bubble in the bottom right asks 'How can we exploit digital labor technologies for an optimal benefit?'.",
+    "evidence_hint": "Scanning the infographic bubbles for the specific phrase."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the evolution of performance in machine learning?",
+    "answer": "Performance improves over time as the computer uses large volumes of data to understand and predict actions.",
+    "evidence_hint": "Found in the description of category 2, Machine learning."
+  },
+  {
+    "level": "L2",
+    "question": "What specific type of data does Cognitive augmentation handle, according to the text?",
+    "answer": "Cognitive augmentation handles unstructured data.",
+    "evidence_hint": "Found in the description of category 3, Cognitive augmentation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the role of NLP in chat-bots as described in the text?",
+    "answer": "NLP allows chat-bots to communicate in real time with human customers.",
+    "evidence_hint": "Found in the description of category 2, Machine learning."
+  },
+  {
+    "level": "L2",
+    "question": "Which organizational challenge bubble is located directly below the one asking about innovating new products?",
+    "answer": "The purple bubble asking 'What will our future workforce look like?' is located directly below it.",
+    "evidence_hint": "Visually tracking the layout of the bubbles on the right side of the infographic."
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated goal of using automation technologies 'in concert'?",
+    "answer": "The goal is to achieve larger goals.",
+    "evidence_hint": "Found in the paragraph immediately following the three numbered categories."
+  },
+  {
+    "level": "L2",
+    "question": "According to Peter Sondergaard, what three things will one in three jobs be converted to?",
+    "answer": "Jobs will be converted to software, robots and smart machines.",
+    "evidence_hint": "Found in the quote by Peter Sondergaard in the middle column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the overarching theme of the three categories listed on the left?",
+    "answer": "The theme is automation technologies and their varying levels of complexity.",
+    "evidence_hint": "Synthesizing the main heading and the paragraph following the list."
+  },
+  {
+    "level": "L2",
+    "question": "Which organizational challenge bubble is positioned lowest on the page?",
+    "answer": "The purple bubble asking 'What does digital labor mean for my business?' is positioned lowest.",
+    "evidence_hint": "Visually scanning the infographic to find the bottommost bubble."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the descriptions, rank the three automation categories from least to most complex.",
+    "answer": "1. Robotic Process Automation (simplest), 2. Machine learning (next level), 3. Cognitive augmentation (closest to true AI).",
+    "evidence_hint": "Reasoning based on the hierarchical language used in the descriptions ('simplest form', 'next level', 'closest we currently have')."
+  },
+  {
+    "level": "L3",
+    "question": "If a company needs to process a high volume of simple, rule-based forms without any decision-making, which of the three categories is most appropriate?",
+    "answer": "Robotic Process Automation (RPA) is most appropriate.",
+    "evidence_hint": "Deducing the best fit based on RPA's description as handling repetitive rule-based processes without making decisions."
+  },
+  {
+    "level": "L3",
+    "question": "Why would RPA be insufficient for a customer service chat-bot that needs to understand natural language?",
+    "answer": "Because RPA cannot learn, adapt, or make decisions, whereas a chat-bot requires NLP and the ability to understand data, which falls under Machine learning.",
+    "evidence_hint": "Comparing the limitations of RPA with the required capabilities of chat-bots described under Machine learning."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of years between Peter Sondergaard's prediction and its target year.",
+    "answer": "There are 11 years between the prediction (2014) and the target year (2025).",
+    "evidence_hint": "Calculating the difference between the two years mentioned in the Gartner quote."
+  },
+  {
+    "level": "L3",
+    "question": "The text mentions a rate required to replace a third of the workforce in '7 years'. Based on the publication year of the source (2018), what target year does this 7-year timeframe point to?",
+    "answer": "The 7-year timeframe points to the year 2025.",
+    "evidence_hint": "Adding 7 years to the source publication year (2018) to match the 2025 target mentioned earlier in the paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the visual arrangement of the 'Today's organizational challenges' graphic reflect a dialogue?",
+    "answer": "It shows two human figures facing each other with speech bubbles pointing towards them, simulating a conversation about business challenges.",
+    "evidence_hint": "Analyzing the structural relations between the illustrated figures and the speech bubbles."
+  },
+  {
+    "level": "L3",
+    "question": "Categorize the six speech bubbles in the infographic by color and count them.",
+    "answer": "There are 3 purple bubbles and 3 blue bubbles, totaling 6.",
+    "evidence_hint": "Aggregating and categorizing the visual elements in the infographic."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three automation categories would be most suitable for analyzing a completely new, unstructured legal document to answer a complex query?",
+    "answer": "Cognitive augmentation would be most suitable.",
+    "evidence_hint": "Applying the definition of Cognitive augmentation (handles unstructured data, answers complex queries) to a hypothetical scenario."
+  },
+  {
+    "level": "L3",
+    "question": "What logical contradiction does the text point out regarding the 'Doomsday predictions' of job loss?",
+    "answer": "The generous estimate of a 5% automation rate is mathematically too low to achieve the predicted replacement of one-third of the workforce within the 7-year timeframe.",
+    "evidence_hint": "Reasoning through the comparison made in the text between the 5% rate and the rate required for the 7-year replacement."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is Intelligent Automation (IA) a fourth distinct category of automation?",
+    "answer": "No, it is a concept of combining multiple existing automation technologies like RPA, machine learning, and NLP.",
+    "evidence_hint": "Deducing the nature of IA based on its definition as a combination of technologies rather than a standalone category."
+  },
+  {
+    "level": "L3",
+    "question": "What structural element is used to emphasize the definition of Intelligent Automation on the page?",
+    "answer": "A large pull quote with oversized blue quotation marks on the right side of the page emphasizes the definition.",
+    "evidence_hint": "Analyzing the visual layout and formatting choices of the document."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the primary function of RPA with that of Cognitive augmentation based on the text.",
+    "answer": "RPA automates repetitive, rule-based administrative tasks, while Cognitive augmentation handles unstructured data and complex queries previously requiring humans.",
+    "evidence_hint": "Contrasting the specific capabilities listed in category 1 and category 3."
+  },
+  {
+    "level": "L3",
+    "question": "If an insurance company uses IA to process claims, what specific role does digital character recognition likely play based on the context of the technologies mentioned?",
+    "answer": "It likely extracts text from the claim documents so that RPA and machine learning can process the data.",
+    "evidence_hint": "Inferring the function of digital character recognition within the combined IA workflow described in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Analyze the speech bubbles: How many of the challenges explicitly use the word 'labor'?",
+    "answer": "Three bubbles use the word 'labor': 'integrate digital and human labor', 'What does digital labor mean', and 'exploit digital labor technologies'.",
+    "evidence_hint": "Scanning and aggregating specific text across all six bubbles in the infographic."
+  },
+  {
+    "level": "L3",
+    "question": "What common theme connects the blue speech bubbles in the infographic?",
+    "answer": "They all start with 'How' and focus on action or strategy: innovating, integrating labor, and exploiting technologies.",
+    "evidence_hint": "Analyzing the linguistic structure and content of the blue bubbles to find a common pattern."
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the tone of the 'Doomsday predictions' with the current reality described in the 'Jobs changing' section.",
+    "answer": "The predictions were pessimistic about wholesale job replacement, while the current reality is more optimistic, focusing on technology enhancing and supporting human employees.",
+    "evidence_hint": "Evaluating the shift in perspective between the first and second paragraphs of the middle column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the document, if a technology can 'understand and predict the desired course of action' but cannot handle 'unstructured data' to answer 'complex queries' like true AI, which category does it belong to?",
+    "answer": "It belongs to Machine learning.",
+    "evidence_hint": "Deducing the category by matching capabilities and limitations to the definitions provided."
+  },
+  {
+    "level": "L3",
+    "question": "What implies that the list of three automation categories is hierarchical in terms of capability?",
+    "answer": "The text uses phrases like 'The simplest form', 'At the next level', and 'the closest we currently have to true artificial intelligence'.",
+    "evidence_hint": "Analyzing the transitional phrases used to introduce each numbered category."
+  },
+  {
+    "level": "L3",
+    "question": "Evaluate the statement: 'Organizations must progress from RPA to Machine Learning to Cognitive Augmentation.' Is this supported by the text?",
+    "answer": "No, the text explicitly states it is better not to think of them as stages to progress through, but rather to use them in concert.",
+    "evidence_hint": "Evaluating a hypothetical statement against the explicit instructions in the paragraph following the categories."
+  },
+  {
+    "level": "L3",
+    "question": "In the infographic, how are the speech bubbles distributed between the two human figures?",
+    "answer": "There are three bubbles with tails pointing to the woman on the left, and three bubbles with tails pointing to the man on the right.",
+    "evidence_hint": "Visually analyzing the structural relationship between the bubble tails and the illustrated figures."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of purple to blue speech bubbles in the infographic?",
+    "answer": "The ratio is 1:1, as there are 3 purple and 3 blue bubbles.",
+    "evidence_hint": "Calculating the ratio based on the count of each color."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the prerequisite for machine learning to improve its performance over time?",
+    "answer": "It requires 'large volumes of data' to understand and predict actions.",
+    "evidence_hint": "Identifying the necessary condition for machine learning improvement as stated in category 2."
+  },
+  {
+    "level": "L3",
+    "question": "How does the document use the financial sector to illustrate a technological concept?",
+    "answer": "It uses chat-bots in the financial sector as a real-world example of machine learning and NLP in action.",
+    "evidence_hint": "Connecting the abstract concept of machine learning to the specific industry example provided."
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the main reason why 'wholesale replacement of human workers' is not happening in immediate timeframes.",
+    "answer": "Because technologies are currently being used to enhance or support human employees and remove repetitive burdens, rather than fully replacing them.",
+    "evidence_hint": "Inferring the cause from the explanation provided in the second paragraph of the 'Jobs changing' section."
+  },
+  {
+    "level": "L3",
+    "question": "Which automation category would be least effective in a highly dynamic environment where rules constantly change?",
+    "answer": "Robotic Process Automation (RPA) would be least effective because it applies a consistent set of rules and cannot learn or adapt.",
+    "evidence_hint": "Applying the limitations of RPA to a hypothetical dynamic scenario."
+  },
+  {
+    "level": "L3",
+    "question": "What visual cue links the pull quote on the right to the main text?",
+    "answer": "The text of the pull quote is an exact duplicate of the first sentence of the last paragraph in the left column.",
+    "evidence_hint": "Comparing the content of the visual pull quote with the body text to establish their relationship."
+  },
+  {
+    "level": "L3",
+    "question": "If a business wants to know 'What will our future workforce look like?', which section of the text provides the most direct insight into this challenge?",
+    "answer": "The 'Jobs changing, not necessarily replaced' section provides the most direct insight by discussing how automation will enhance rather than replace human workers.",
+    "evidence_hint": "Linking a specific question from the infographic to the relevant thematic section in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Synthesize the definition of 'digital labor' based on the examples in the text.",
+    "answer": "Digital labor refers to software, robots, smart machines, and automation technologies like RPA and AI that perform tasks traditionally done by humans.",
+    "evidence_hint": "Combining various terms and examples (software, robots, RPA, AI) used throughout the text to define the concept."
+  },
+  {
+    "level": "L3",
+    "question": "Why is IBM's Watson categorized under Cognitive augmentation rather than Machine learning?",
+    "answer": "Because it can handle unstructured data and provide answers to complex queries, tasks once only performed by humans, making it closer to true AI.",
+    "evidence_hint": "Differentiating Watson's capabilities from standard machine learning based on the text's definitions."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical relationship between the 'one in three jobs' prediction and the 'full third of the workforce' mentioned later in the text?",
+    "answer": "They represent the exact same proportion; one in three is mathematically equivalent to a third.",
+    "evidence_hint": "Recognizing the mathematical equivalence of the two phrases used in the middle column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Jobs changing' section, what is the ultimate benefit to employees when automation removes repetitive administrative work?",
+    "answer": "It allows employees to focus on other things, presumably higher-value tasks, by providing them with information to make better decisions.",
+    "evidence_hint": "Extracting the final outcome for employees described at the end of the middle column."
+  },
+  {
+    "level": "L3",
+    "question": "How does the infographic visually represent the concept of 'integration' mentioned in one of its bubbles?",
+    "answer": "By showing human figures actively discussing digital labor and operating models, symbolizing the intersection of human strategy and technological implementation.",
+    "evidence_hint": "Interpreting the visual metaphor of the illustration in relation to the text in the bubbles."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three automation categories is explicitly described as having a limitation in its learning capacity?",
+    "answer": "Robotic Process Automation (RPA) is explicitly described as having this limitation, as it 'cannot learn, adapt or make decisions'.",
+    "evidence_hint": "Identifying the specific category that lists a negative capability regarding learning."
+  },
+  {
+    "level": "L3",
+    "question": "What evidence in the text suggests that Intelligent Automation (IA) is a customizable solution rather than a fixed product?",
+    "answer": "The text states IA is a 'concept of combining multiple automation technologies' and gives an example of organizations choosing specific tools (RPA, ML, NLP) for a specific use case.",
+    "evidence_hint": "Inferring the flexible nature of IA from its definition as a combination of various technologies."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the speech bubble 'How will our operating model evolve...' with 'What does digital labor mean for my business?'. What is the difference in their scope?",
+    "answer": "The first is a broad strategic question about the entire operating model, while the second is specifically focused on the impact of digital labor.",
+    "evidence_hint": "Analyzing and contrasting the semantic scope of two different questions in the infographic."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, why is the prediction of replacing a third of the workforce in 7 years unlikely to happen?",
+    "answer": "Because even generous estimates put the automation rate above 5 percent, which is significantly behind the rate required to achieve that level of replacement.",
+    "evidence_hint": "Reasoning through the logical argument presented against the doomsday predictions in the middle column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary difference between the data used by Machine learning and Cognitive augmentation?",
+    "answer": "Machine learning uses 'large volumes of data' from past interactions, while Cognitive augmentation is specifically noted for handling 'unstructured data'.",
+    "evidence_hint": "Contrasting the specific types of data mentioned in the descriptions of category 2 and category 3."
+  },
+  {
+    "level": "L3",
+    "question": "In the context of the document, what does the phrase 'used in concert' mean regarding automation technologies?",
+    "answer": "It means combining different technologies, like RPA and machine learning, to work together to solve complex business issues, as seen in Intelligent Automation.",
+    "evidence_hint": "Interpreting the phrase 'used in concert' by linking it to the subsequent explanation of Intelligent Automation."
+  },
+  {
+    "level": "L3",
+    "question": "Which speech bubble question directly addresses the creation of new value for customers?",
+    "answer": "The blue bubble asking 'How do we innovate to create new product and service offerings?' addresses this.",
+    "evidence_hint": "Connecting the concept of customer value creation to the specific wording of the top right bubble."
+  },
+  {
+    "level": "L3",
+    "question": "How does the document structure the explanation of automation technologies?",
+    "answer": "It uses a numbered list to define three distinct categories of increasing complexity, followed by an explanation of how they can be combined as Intelligent Automation.",
+    "evidence_hint": "Analyzing the overall structural layout and flow of the left column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if an employee is freed from repetitive administrative work, what new capability do they gain?",
+    "answer": "They are provided with information to help them make better decisions.",
+    "evidence_hint": "Identifying the cause-and-effect relationship described at the end of the middle column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between 'natural language processing (NLP)' and 'chat-bots' in the text?",
+    "answer": "NLP is the specific underlying technology that enables chat-bots to communicate in real time with human customers.",
+    "evidence_hint": "Connecting the technology (NLP) to its application (chat-bots) within the Machine learning section."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three automation categories relies most heavily on historical data to function?",
+    "answer": "Machine learning relies most heavily on it, as it uses 'data from past interactions' to understand queries.",
+    "evidence_hint": "Deducing the reliance on historical data from the specific description of Machine learning."
+  },
+  {
+    "level": "L3",
+    "question": "Analyze the visual hierarchy of the page: What element is designed to catch the reader's eye first on the right side?",
+    "answer": "The large pull quote about Intelligent automation, indicated by its massive blue quotation marks and larger text size.",
+    "evidence_hint": "Evaluating the visual weight and formatting of elements on the right side of the page."
+  },
+  {
+    "level": "L3",
+    "question": "What common goal unites the three categories of automation despite their different complexity levels?",
+    "answer": "They are all used to streamline processes, solve business issues, and achieve larger organizational goals.",
+    "evidence_hint": "Synthesizing the overarching purpose of the technologies described in the left column."
+  },
+  {
+    "level": "L3",
+    "question": "Which speech bubble question is most closely related to the 'Jobs changing, not necessarily replaced' section?",
+    "answer": "The purple bubble asking 'What will our future workforce look like?' is most closely related.",
+    "evidence_hint": "Matching the thematic content of the middle column to the most relevant question in the infographic."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text characterize the complexity of the insurance claims processed by IA?",
+    "answer": "They are characterized as 'high-volume, low-complexity' claims.",
+    "evidence_hint": "Extracting the specific adjectives used to describe the insurance claims in the final paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the implication of the phrase 'closest we currently have' when describing Cognitive augmentation?",
+    "answer": "It implies that true artificial intelligence does not yet fully exist, and Cognitive augmentation is merely the current peak of technological progress toward it.",
+    "evidence_hint": "Interpreting the nuanced meaning of the phrase used in the introduction of category 3."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the infographic, what is the overarching theme of the six questions presented?",
+    "answer": "They represent 'Today's organizational challenges' regarding the integration, impact, and optimization of digital labor and new technologies in business.",
+    "evidence_hint": "Synthesizing the individual questions in the bubbles under the provided heading."
+  },
+  {
+    "level": "L3",
+    "question": "If a company implements RPA but finds it cannot handle exceptions or variations in the forms it processes, which technology does the text suggest they should add to their system?",
+    "answer": "They should add Machine learning or Cognitive augmentation, as they can adapt, understand data, and handle unstructured information, unlike RPA.",
+    "evidence_hint": "Applying the limitations of RPA and the capabilities of the other categories to a hypothetical problem-solving scenario."
+  }
+]

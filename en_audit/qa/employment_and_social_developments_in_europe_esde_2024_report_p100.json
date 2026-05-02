@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Chart A3.1?",
+    "answer": "Employment increases for regions not receiving ESF+ investment due to spillover effects",
+    "evidence_hint": "Chart A3.1 title"
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of Chart A3.1?",
+    "answer": "Absolute change in employment following ESF+ investment in skills",
+    "evidence_hint": "Chart A3.1 subtitle"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data for Chart A3.1?",
+    "answer": "JRC calculations based on RHOMOLO model.",
+    "evidence_hint": "Source note below Chart A3.1"
+  },
+  {
+    "level": "L1",
+    "question": "What model are the JRC calculations based on?",
+    "answer": "RHOMOLO model.",
+    "evidence_hint": "Source note below Chart A3.1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label of Chart A3.1?",
+    "answer": "Absolute change in employment",
+    "evidence_hint": "Y-axis label of Chart A3.1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of Chart A3.1?",
+    "answer": "40000",
+    "evidence_hint": "Top value on the y-axis of Chart A3.1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum value on the y-axis of Chart A3.1?",
+    "answer": "-20000",
+    "evidence_hint": "Bottom value on the y-axis of Chart A3.1"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Box A3.3?",
+    "answer": "Calculating Income Stabilisation Coefficients",
+    "evidence_hint": "Title of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What model is used to study the stabilisation properties of the tax-benefit systems of the EU-27?",
+    "answer": "EUROMOD",
+    "evidence_hint": "First paragraph of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does ISC stand for?",
+    "answer": "income stabilisation coefficient",
+    "evidence_hint": "First paragraph of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the reform scenario considered for the calculation of the ISC?",
+    "answer": "a 5% reduction in gross income, uniformly applied to any form of market income.",
+    "evidence_hint": "Second paragraph of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the underlying data source for EUROMOD mentioned in the text?",
+    "answer": "EU-SILC.",
+    "evidence_hint": "Second paragraph of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does Y_h represent in the ISC formula?",
+    "answer": "household h disposable income",
+    "evidence_hint": "Variable definitions below the formula in Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does M_h represent in the ISC formula?",
+    "answer": "gross market income",
+    "evidence_hint": "Variable definitions below the formula in Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does B_h represent in the ISC formula?",
+    "answer": "social benefits received",
+    "evidence_hint": "Variable definitions below the formula in Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does T_h represent in the ISC formula?",
+    "answer": "taxes and social insurance contributions (SICs) paid",
+    "evidence_hint": "Variable definitions below the formula in Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does an ISC of 100% mean?",
+    "answer": "no change in disposable income is observed following the shock (i.e. fiscal policies fully absorb the shock)",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What does an ISC of 0% mean?",
+    "answer": "the change in market income is fully transmitted to disposable income.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the document title at the top of the page?",
+    "answer": "Employment and Social Developments in Europe 2024",
+    "evidence_hint": "Header text at the top of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number?",
+    "answer": "104",
+    "evidence_hint": "Page number at the bottom of the page"
+  },
+  {
+    "level": "L2",
+    "question": "In Chart A3.1, which legend category corresponds to the dark blue line?",
+    "answer": "Net contributors",
+    "evidence_hint": "Legend of Chart A3.1"
+  },
+  {
+    "level": "L2",
+    "question": "In Chart A3.1, which legend category corresponds to the light green line?",
+    "answer": "Net receivers",
+    "evidence_hint": "Legend of Chart A3.1"
+  },
+  {
+    "level": "L2",
+    "question": "Around what year does the 'Net receivers' line experience a sharp drop below zero?",
+    "answer": "Around 2029.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L2",
+    "question": "Between which two labeled years does the 'Net receivers' line reach its highest peak?",
+    "answer": "Between 2025 and 2027.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the 'Net contributors' line around 2029?",
+    "answer": "It dips slightly below 0.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L2",
+    "question": "According to Box A3.3, what does a coefficient of 30% indicate about the shock transmission?",
+    "answer": "It indicates that 30% of a shock to market income is absorbed by the public budget and only 70% of the shock is transmitted into disposable income.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "How is the change in variable X (\\Delta X_h) defined in the text?",
+    "answer": "\\Delta X_h = X_{hR} - X_{hB}",
+    "evidence_hint": "Variable definitions below the formula in Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What are the policy instruments that will react to the changes in the reform scenario?",
+    "answer": "Taxes, SICs, and all benefits except unemployment benefits.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "Why are unemployment benefits excluded from the reacting policy instruments?",
+    "answer": "Given the nature of the analysis and the type of shock considered (income decrease rather than a change in labour market status).",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "How is the contribution of discretionary policies reduced in the convergence analysis?",
+    "answer": "By considering average ISCs across two years.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What are the latest years for which data are available in the convergence analysis?",
+    "answer": "2022-2023 average.",
+    "evidence_hint": "Footnote 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which references are cited for the use of EUROMOD to study stabilisation properties?",
+    "answer": "(Coady et al., 2023); (Dolls, Fuest and Peichl, 2012); (Dolls et al., 2022).",
+    "evidence_hint": "Footnote 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the public budget absorption and transmission to disposable income for an ISC of 30%?",
+    "answer": "They sum to 100%; 30% is absorbed by the public budget and 70% is transmitted to disposable income.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "In Chart A3.1, do both lines end up positive or negative by 2039?",
+    "answer": "Both lines end up positive.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L2",
+    "question": "Which group has a higher absolute change in employment in 2025, Net contributors or Net receivers?",
+    "answer": "Net receivers.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L2",
+    "question": "In Chart A3.1, around which year do the two lines intersect after the sharp drop?",
+    "answer": "Around 2037.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L2",
+    "question": "What is the definition of the income stabilisation coefficient (ISC)?",
+    "answer": "The percentage of a market income shock absorbed by the country's tax-benefit system.",
+    "evidence_hint": "First paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What does the comparison of the baseline and reform scenarios provide an estimate of?",
+    "answer": "The stabilisation capacity of the tax and benefit systems.",
+    "evidence_hint": "Second paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula for ISC_h in terms of Y_h and M_h?",
+    "answer": "ISC_h = 1 - \\Delta Y_h / \\Delta M_h",
+    "evidence_hint": "Formula in Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the formula for ISC_h in terms of T_h, B_h, and M_h?",
+    "answer": "ISC_h = \\Delta T_h / \\Delta M_h - \\Delta B_h / \\Delta M_h",
+    "evidence_hint": "Formula in Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What does the variable X represent in the definition of \\Delta X_h?",
+    "answer": "X being either gross market income, social benefits received, taxes or social insurance contributions paid and household disposable income.",
+    "evidence_hint": "Variable definitions below the formula in Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the condition for fiscal policies to fully absorb the shock?",
+    "answer": "ISC_h is equal to 100%.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the condition for the change in market income to be fully transmitted to disposable income?",
+    "answer": "ISC_h is equal to 0%.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What type of shock is considered in the analysis?",
+    "answer": "An income decrease rather than a change in labour market status.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the purpose of considering average ISCs across two years?",
+    "answer": "To analyse convergence of ISCs among Member States and reduce the contribution of discretionary policies.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference between the baseline and reform scenarios in EUROMOD?",
+    "answer": "The reform scenario considers a 5% reduction in gross income, uniformly applied to any form of market income.",
+    "evidence_hint": "Second paragraph of Box A3.3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between the years labeled on the x-axis of Chart A3.1?",
+    "answer": "2 years.",
+    "evidence_hint": "X-axis of Chart A3.1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the first and last year labeled on the x-axis of Chart A3.1?",
+    "answer": "2021 and 2039.",
+    "evidence_hint": "X-axis of Chart A3.1"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two periods compared in the convergence analysis?",
+    "answer": "Before the COVID-19 pandemic (2014-2015 average) and the latest years for which data are available (2022-2023 average).",
+    "evidence_hint": "Footnote 2"
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say about the higher the coefficient?",
+    "answer": "The higher the coefficient, the stronger the stabilisation effect.",
+    "evidence_hint": "Third paragraph of Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Chart A3.1, calculate the approximate difference in absolute change in employment between Net receivers and Net contributors at the peak in 2025.",
+    "answer": "Net receivers is approximately 35,000 and Net contributors is approximately 5,000, making the difference around 30,000.",
+    "evidence_hint": "Chart A3.1 visual comparison"
+  },
+  {
+    "level": "L3",
+    "question": "In Chart A3.1, describe the trend of the Net receivers line from 2027 to 2029.",
+    "answer": "It drops sharply from a positive value near 30,000 to a negative value below -10,000.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "How does the volatility of the Net receivers line compare to the Net contributors line between 2021 and 2031?",
+    "answer": "The Net receivers line is highly volatile with a large peak and deep trough, while the Net contributors line is relatively stable near zero.",
+    "evidence_hint": "Chart A3.1 visual comparison"
+  },
+  {
+    "level": "L3",
+    "question": "At the end of the projected period (2039), which group shows a higher absolute change in employment?",
+    "answer": "Net receivers shows a slightly higher absolute change in employment than Net contributors.",
+    "evidence_hint": "Chart A3.1 visual comparison at 2039"
+  },
+  {
+    "level": "L3",
+    "question": "If a country has an ISC of 45%, what percentage of the market income shock is transmitted into disposable income?",
+    "answer": "55%.",
+    "evidence_hint": "Derived from the definition of ISC in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If a country's tax-benefit system absorbs 60% of a market income shock, what is its ISC?",
+    "answer": "60%.",
+    "evidence_hint": "Derived from the definition of ISC in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the transmission to disposable income if the ISC is 0%.",
+    "answer": "100%.",
+    "evidence_hint": "Derived from the definition of ISC in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If \\Delta Y_h is 0, what is the value of ISC_h according to the formula?",
+    "answer": "100%, since 1 - 0 = 1.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If \\Delta Y_h equals \\Delta M_h, what is the value of ISC_h?",
+    "answer": "0%, since 1 - 1 = 0.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the formula, if \\Delta T_h / \\Delta M_h is 0.2 and \\Delta B_h / \\Delta M_h is -0.1, what is the ISC?",
+    "answer": "0.3 or 30%.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "In the reform scenario, if a household's gross market income was 40,000 EUR, what is the simulated reduction in gross income?",
+    "answer": "2,000 EUR, which is 5% of 40,000.",
+    "evidence_hint": "Derived from the 5% reduction scenario in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "In Chart A3.1, approximately how many years does the Net receivers line stay below zero?",
+    "answer": "From around 2028 to 2033, so about 5 years.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall trend of the Net contributors line from 2021 to 2039?",
+    "answer": "It remains relatively flat near zero until 2029, then steadily increases to over 10,000 by 2039.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the absolute change in employment for Net receivers in 2029 versus 2039.",
+    "answer": "In 2029 it is negative (around -15,000), while in 2039 it is positive (over 10,000).",
+    "evidence_hint": "Chart A3.1 visual comparison"
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate value of the Net receivers line at its lowest point?",
+    "answer": "Around -15,000.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate value of the Net receivers line at its highest point?",
+    "answer": "Around 35,000.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the Net receivers line cross the zero axis?",
+    "answer": "Twice: once going down around 2028, and once going up around 2033.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the Net contributors line cross the zero axis?",
+    "answer": "Twice: dipping slightly below zero around 2029 and rising above it shortly after.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "In what year does the Net contributors line reach its lowest point?",
+    "answer": "Around 2029.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "Is the absolute change in employment for Net contributors ever negative?",
+    "answer": "Yes, it dips slightly below zero around 2029.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in years between the start of the pre-COVID-19 period and the end of the latest years used for the convergence analysis?",
+    "answer": "From 2014 to 2023 is 9 years.",
+    "evidence_hint": "Derived from Footnote 2"
+  },
+  {
+    "level": "L3",
+    "question": "If a household experiences a 5% reduction in gross income, and their disposable income decreases by 2%, what is the implied ISC?",
+    "answer": "60%, since the transmission is 2/5 = 40%.",
+    "evidence_hint": "Derived from the definition of ISC in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, if the policy instruments reacting to the shock included unemployment benefits, how would the nature of the shock have to change?",
+    "answer": "It would have to be a change in labour market status rather than just an income decrease.",
+    "evidence_hint": "Derived from the third paragraph of Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, which group benefits more in terms of employment in the short term (2021-2027)?",
+    "answer": "Net receivers.",
+    "evidence_hint": "Chart A3.1 visual comparison"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, which group experiences a severe negative employment impact around 2029?",
+    "answer": "Net receivers.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "What does the intersection of the two lines around 2037 imply about the absolute change in employment for both groups?",
+    "answer": "Both groups have the same absolute change in employment at that point, around 10,000.",
+    "evidence_hint": "Chart A3.1 visual intersection"
+  },
+  {
+    "level": "L3",
+    "question": "If the absolute change in employment for Net receivers is roughly 35,000 in 2025 and -15,000 in 2029, what is the total drop between these two years?",
+    "answer": "50,000.",
+    "evidence_hint": "Derived from Chart A3.1 values"
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the y-axis represents individuals, approximately how many more jobs were created for Net receivers than Net contributors in 2025?",
+    "answer": "Around 30,000 more jobs.",
+    "evidence_hint": "Derived from Chart A3.1 values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the peak value of Net receivers to the peak value of Net contributors around 2025?",
+    "answer": "Approximately 35,000 to 5,000, or 7:1.",
+    "evidence_hint": "Derived from Chart A3.1 values"
+  },
+  {
+    "level": "L3",
+    "question": "If the ISC is 100%, what is the relationship between \\Delta Y_h and \\Delta M_h?",
+    "answer": "\\Delta Y_h must be 0, meaning no change in disposable income despite the change in market income.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If the ISC is 0%, what is the relationship between \\Delta Y_h and \\Delta M_h?",
+    "answer": "\\Delta Y_h must equal \\Delta M_h, meaning the market income change is fully transmitted.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "How does the text justify the exclusion of unemployment benefits from the reacting policy instruments?",
+    "answer": "Because the shock considered is an income decrease rather than a change in labour market status.",
+    "evidence_hint": "Derived from the third paragraph of Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If the baseline gross market income is M_h, what is the gross market income in the reform scenario?",
+    "answer": "0.95 M_h, due to the 5% reduction.",
+    "evidence_hint": "Derived from the 5% reduction scenario in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "In the convergence analysis, why are the years 2014-2015 and 2022-2023 chosen?",
+    "answer": "To compare ISCs before the COVID-19 pandemic with the latest years for which data are available.",
+    "evidence_hint": "Derived from Footnote 2"
+  },
+  {
+    "level": "L3",
+    "question": "If a household's gross market income drops by 1000 EUR (\\Delta M_h = -1000), and their taxes drop by 200 EUR (\\Delta T_h = -200) with no change in benefits (\\Delta B_h = 0), what is the ISC?",
+    "answer": "20%.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If a household's gross market income drops by 1000 EUR (\\Delta M_h = -1000), and their benefits increase by 300 EUR (\\Delta B_h = 300) with no change in taxes, what is the ISC?",
+    "answer": "30%.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "Combine the previous two scenarios: \\Delta M_h = -1000, \\Delta T_h = -200, \\Delta B_h = 300. What is the ISC?",
+    "answer": "50%.",
+    "evidence_hint": "Derived from the formula in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "In Chart A3.1, what is the average absolute change in employment for Net contributors between 2021 and 2027?",
+    "answer": "It remains relatively constant at approximately 5,000.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "Does the Net receivers line show a V-shaped or U-shaped recovery after 2029?",
+    "answer": "It shows a V-shaped recovery, bouncing back sharply after the trough in 2029.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "What is the slope of the Net receivers line between 2027 and 2029 (positive or negative)?",
+    "answer": "Negative, as it drops sharply.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "What is the slope of the Net receivers line between 2029 and 2035 (positive or negative)?",
+    "answer": "Positive, as it recovers steadily.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "How does the recovery rate (slope) of Net receivers from 2029 to 2033 compare to its decline rate from 2027 to 2029?",
+    "answer": "The decline is steeper than the recovery, taking 2 years to drop and about 4 years to recover to zero.",
+    "evidence_hint": "Chart A3.1 visual comparison"
+  },
+  {
+    "level": "L3",
+    "question": "In the formula ISC_h = 1 - \\Delta Y_h / \\Delta M_h, what does the term \\Delta Y_h / \\Delta M_h represent conceptually?",
+    "answer": "The proportion of the market income shock that is transmitted to disposable income.",
+    "evidence_hint": "Derived from the formula and text in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "If the public budget absorbs 80% of a shock to market income, what percentage is transmitted to disposable income?",
+    "answer": "20%.",
+    "evidence_hint": "Derived from the definition of ISC in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the net effect on employment for Net receivers over the entire period 2021-2039, considering the areas above and below zero?",
+    "answer": "The net effect is positive, as the area above zero is much larger than the area below zero.",
+    "evidence_hint": "Chart A3.1 visual area comparison"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the absolute change in employment for Net contributors in 2021 and 2029. Does it increase or decrease?",
+    "answer": "It decreases, going from around 5,000 in 2021 to slightly below 0 in 2029.",
+    "evidence_hint": "Chart A3.1 visual comparison"
+  },
+  {
+    "level": "L3",
+    "question": "If the convergence analysis compared single years instead of two-year averages, what issue might arise according to the text?",
+    "answer": "The contribution of discretionary policies to the stabilisation of incomes would not be reduced as effectively.",
+    "evidence_hint": "Derived from the third paragraph of Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "In the formula for \\Delta X_h, if the baseline value X_{hB} is greater than the reform value X_{hR}, is \\Delta X_h positive or negative?",
+    "answer": "Negative, because \\Delta X_h = X_{hR} - X_{hB}.",
+    "evidence_hint": "Derived from the variable definitions in Box A3.3"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, by what year do Net receivers fully recover from the employment drop and return to positive absolute change?",
+    "answer": "Around 2033.",
+    "evidence_hint": "Chart A3.1 visual trend"
+  },
+  {
+    "level": "L3",
+    "question": "If the absolute change in employment for Net contributors is roughly 5,000 in 2021 and 10,000 in 2039, what is the percentage increase over this period?",
+    "answer": "100%.",
+    "evidence_hint": "Derived from Chart A3.1 values"
+  }
+]

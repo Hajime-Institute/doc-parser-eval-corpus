@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Plan name?",
+    "answer": "The Plan name is 20Pay.",
+    "evidence_hint": "Top left corner, 'Plan' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Face Amount?",
+    "answer": "The Face Amount is 100,000.",
+    "evidence_hint": "Top left corner, 'Face Amount' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the NF Interest Rate?",
+    "answer": "The NF Interest Rate is 3.75%.",
+    "evidence_hint": "Top right corner, 'NF Interest Rate' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Issue Age?",
+    "answer": "The Issue Age is 35.",
+    "evidence_hint": "Top left corner, 'Issue Age' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Sex?",
+    "answer": "The Sex is M.",
+    "evidence_hint": "Top left corner, 'Sex' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Class?",
+    "answer": "The Class is SN.",
+    "evidence_hint": "Top left corner, 'Class' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the # of Prem Payments (n)?",
+    "answer": "The # of Prem Payments (n) is 20.",
+    "evidence_hint": "Top right corner, '# of Prem Payments (n)' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PVFB value at the top right?",
+    "answer": "The PVFB value is 212.2229.",
+    "evidence_hint": "Top right corner, 'PVFB' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the NLP value?",
+    "answer": "The NLP value is 14.7039.",
+    "evidence_hint": "Top right corner, 'NLP' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pa value?",
+    "answer": "The Pa value is 16.9809.",
+    "evidence_hint": "Top right corner, 'Pa' field."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Policy Form number?",
+    "answer": "The Policy Form number is ICC18(WL).",
+    "evidence_hint": "Top center, under the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "The name is Country Life Insurance Company.",
+    "evidence_hint": "Top center title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Age for Beginning of Year 1?",
+    "answer": "The Age is 35.",
+    "evidence_hint": "Row 1, 'Age' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 1000*qx value for Year 1?",
+    "answer": "The 1000*qx value is 1.41.",
+    "evidence_hint": "Row 1, '1000*qx' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Lx value for Year 1?",
+    "answer": "The Lx value is 1,000.0000.",
+    "evidence_hint": "Row 1, 'Lx' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the tCVx value for Year 3?",
+    "answer": "The tCVx value is 228.00.",
+    "evidence_hint": "Row 3, 'tCVx' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the tRPUx value for Year 3?",
+    "answer": "The tRPUx value is 1,008.64.",
+    "evidence_hint": "Row 3, 'tRPUx' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PVFBx+t value for Year 31?",
+    "answer": "The PVFBx+t value is 525.6979.",
+    "evidence_hint": "Row 31, 'PVFBx+t' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Nx value for Year 1?",
+    "answer": "The Nx value is 21,902.5797.",
+    "evidence_hint": "Row 1, 'Nx' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the tpx value for Year 2?",
+    "answer": "The tpx value is 0.9985900.",
+    "evidence_hint": "Row 2, 'tpx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tCVx value when the Age is 40?",
+    "answer": "The tCVx value is 5,180.00.",
+    "evidence_hint": "Find Age 40 (Year 6), then read the 'tCVx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tRPUx value for Beginning of Year 10?",
+    "answer": "The tRPUx value is 44,842.84.",
+    "evidence_hint": "Find Year 10, then read the 'tRPUx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PVFPa x+t value for Age 54?",
+    "answer": "The PVFPa x+t value is 16.9809.",
+    "evidence_hint": "Find Age 54 (Year 20), then read the 'PVFPa x+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nx value when the Age is 65?",
+    "answer": "The Nx value is 3,942.8734.",
+    "evidence_hint": "Find Age 65 (Year 31), then read the 'Nx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1000*Ax+t value for Beginning of Year 15?",
+    "answer": "The 1000*Ax+t value is 320.5627.",
+    "evidence_hint": "Find Year 15, then read the '1000*Ax+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mbarx value for Age 45?",
+    "answer": "The Mbarx value is 195.7986.",
+    "evidence_hint": "Find Age 45 (Year 11), then read the 'Mbarx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Dx value for Beginning of Year 20?",
+    "answer": "The Dx value is 474.0241.",
+    "evidence_hint": "Find Year 20, then read the 'Dx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cx value for Age 60?",
+    "answer": "The Cx value is 2.3729.",
+    "evidence_hint": "Find Age 60 (Year 26), then read the 'Cx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Lx value for Beginning of Year 30?",
+    "answer": "The Lx value is 897.7350.",
+    "evidence_hint": "Find Year 30, then read the 'Lx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tpx value for Age 50?",
+    "answer": "The tpx value is 0.9667749.",
+    "evidence_hint": "Find Age 50 (Year 16), then read the 'tpx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1000*qx value for Beginning of Year 25?",
+    "answer": "The 1000*qx value is 6.04.",
+    "evidence_hint": "Find Year 25, then read the '1000*qx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the annuity factor (äx+t:n|) for Age 38?",
+    "answer": "The annuity factor is 12.6561.",
+    "evidence_hint": "Find Age 38 (Year 4), then read the 'äx+t:n|' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PVFBx+t value for Beginning of Year 5?",
+    "answer": "The PVFBx+t value is 240.5181.",
+    "evidence_hint": "Find Year 5, then read the 'PVFBx+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1000*ABarx+t value for Age 42?",
+    "answer": "The 1000*ABarx+t value is 263.5613.",
+    "evidence_hint": "Find Age 42 (Year 8), then read the '1000*ABarx+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mx value for Beginning of Year 12?",
+    "answer": "The Mx value is 190.5368.",
+    "evidence_hint": "Find Year 12, then read the 'Mx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tCVx value for Age 62?",
+    "answer": "The tCVx value is 48,364.00.",
+    "evidence_hint": "Find Age 62 (Year 28), then read the 'tCVx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tRPUx value for Beginning of Year 21?",
+    "answer": "The tRPUx value is 100,000.00.",
+    "evidence_hint": "Find Year 21, then read the 'tRPUx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PVFPa x+t value for Age 48?",
+    "answer": "The PVFPa x+t value is 105.8194.",
+    "evidence_hint": "Find Age 48 (Year 14), then read the 'PVFPa x+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Nx value for Beginning of Year 8?",
+    "answer": "The Nx value is 15,646.7764.",
+    "evidence_hint": "Find Year 8, then read the 'Nx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1000*Ax+t value for Age 55?",
+    "answer": "The 1000*Ax+t value is 385.8051.",
+    "evidence_hint": "Find Age 55 (Year 21), then read the '1000*Ax+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mbarx value for Beginning of Year 28?",
+    "answer": "The Mbarx value is 163.5162.",
+    "evidence_hint": "Find Year 28, then read the 'Mbarx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Dx value for Age 36?",
+    "answer": "The Dx value is 962.4964.",
+    "evidence_hint": "Find Age 36 (Year 2), then read the 'Dx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Cx value for Beginning of Year 18?",
+    "answer": "The Cx value is 1.6790.",
+    "evidence_hint": "Find Year 18, then read the 'Cx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Lx value for Age 47?",
+    "answer": "The Lx value is 974.8927.",
+    "evidence_hint": "Find Age 47 (Year 13), then read the 'Lx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the tpx value for Beginning of Year 22?",
+    "answer": "The tpx value is 0.9463261.",
+    "evidence_hint": "Find Year 22, then read the 'tpx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1000*qx value for Age 53?",
+    "answer": "The 1000*qx value is 3.63.",
+    "evidence_hint": "Find Age 53 (Year 19), then read the '1000*qx' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the annuity factor (äx+t:n|) for Beginning of Year 16?",
+    "answer": "The annuity factor is 4.6228.",
+    "evidence_hint": "Find Year 16, then read the 'äx+t:n|' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PVFBx+t value for Age 64?",
+    "answer": "The PVFBx+t value is 511.5098.",
+    "evidence_hint": "Find Age 64 (Year 30), then read the 'PVFBx+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the 1000*ABarx+t value for Beginning of Year 26?",
+    "answer": "The 1000*ABarx+t value is 456.5120.",
+    "evidence_hint": "Find Year 26, then read the '1000*ABarx+t' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Mx value for Age 39?",
+    "answer": "The Mx value is 202.4719.",
+    "evidence_hint": "Find Age 39 (Year 5), then read the 'Mx' column."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the tCVx value increase from Year 3 to Year 4?",
+    "answer": "The tCVx value increases by 1,601.00.",
+    "evidence_hint": "Subtract Year 3 tCVx (228.00) from Year 4 tCVx (1,829.00)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in tRPUx between Age 40 and Age 41?",
+    "answer": "The difference is 6,232.97.",
+    "evidence_hint": "Subtract Age 40 tRPUx (20,886.11) from Age 41 tRPUx (27,119.08)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 1000*qx value increase or decrease as Age increases from 35 to 65?",
+    "answer": "The 1000*qx value strictly increases from 1.41 to 11.18.",
+    "evidence_hint": "Observe the trend in the '1000*qx' column from Year 1 to Year 31."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest value of tpx shown in the table?",
+    "answer": "The highest value of tpx is 1.0000000, which occurs in Year 1.",
+    "evidence_hint": "Scan the 'tpx' column for the maximum value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest value of Lx shown in the table?",
+    "answer": "The lowest value of Lx is 888.6409, which occurs in Year 31.",
+    "evidence_hint": "Scan the 'Lx' column for the minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between PVFBx+t and PVFPa x+t for Year 1.",
+    "answer": "The difference is 28.3799.",
+    "evidence_hint": "Subtract PVFBx+t (212.2229) from PVFPa x+t (240.6028) for Year 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Face Amount and the PVFB value at the top right?",
+    "answer": "The difference is 99,787.7771.",
+    "evidence_hint": "Subtract the PVFB value (212.2229) from the Face Amount (100,000)."
+  },
+  {
+    "level": "L3",
+    "question": "How many years have a tRPUx value of exactly 100,000.00?",
+    "answer": "There are 11 years with a tRPUx value of 100,000.00.",
+    "evidence_hint": "Count the rows in the 'tRPUx' column that equal 100,000.00 (Years 21 through 31)."
+  },
+  {
+    "level": "L3",
+    "question": "At what Beginning of Year does the tRPUx first reach 100,000.00?",
+    "answer": "The tRPUx first reaches 100,000.00 at Beginning of Year 21.",
+    "evidence_hint": "Scan the 'tRPUx' column from top to bottom for the first occurrence of 100,000.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Age between the first and last rows of the table?",
+    "answer": "The difference in Age is 30 years.",
+    "evidence_hint": "Subtract the first row Age (35) from the last row Age (65)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Beginning of Year has a 1000*qx value of exactly 5.00?",
+    "answer": "Beginning of Year 23 has a 1000*qx value of 5.00.",
+    "evidence_hint": "Scan the '1000*qx' column for the value 5.00 and read the corresponding Year."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the tCVx values for Years 3 and 4?",
+    "answer": "The sum is 2,057.00.",
+    "evidence_hint": "Add Year 3 tCVx (228.00) and Year 4 tCVx (1,829.00)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Nx value decrease from Year 1 to Year 2?",
+    "answer": "The Nx value decreases by 1,000.0000.",
+    "evidence_hint": "Subtract Year 2 Nx (20,902.5797) from Year 1 Nx (21,902.5797)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Mx value higher in Year 1 or Year 31?",
+    "answer": "The Mx value is higher in Year 1 (208.3405) than in Year 31 (151.9850).",
+    "evidence_hint": "Compare the Mx value for Year 1 and Year 31."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between 1000*ABarx+t and 1000*Ax+t for Year 10?",
+    "answer": "The difference is 5.1232.",
+    "evidence_hint": "Subtract 1000*Ax+t (274.9215) from 1000*ABarx+t (280.0447) for Year 10."
+  },
+  {
+    "level": "L3",
+    "question": "At what Age does the annuity factor (äx+t:n|) drop below 10.0000?",
+    "answer": "The annuity factor drops below 10.0000 at Age 43.",
+    "evidence_hint": "Scan the 'äx+t:n|' column from top to bottom until a value less than 10.0000 is found (Year 9, Age 43)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the last Beginning of Year that has a non-zero PVFPa x+t value?",
+    "answer": "Beginning of Year 20 is the last year with a non-zero PVFPa x+t value.",
+    "evidence_hint": "Scan the 'PVFPa x+t' column from bottom to top to find the last numeric value before the hyphens."
+  },
+  {
+    "level": "L3",
+    "question": "How many Beginning of Years have a blank or hyphen for the tCVx value?",
+    "answer": "There are 2 Beginning of Years (Years 1 and 2) with a hyphen for the tCVx value.",
+    "evidence_hint": "Count the rows in the 'tCVx' column that contain a hyphen."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Dx between Age 35 and Age 36?",
+    "answer": "The difference is 37.5036.",
+    "evidence_hint": "Subtract Age 36 Dx (962.4964) from Age 35 Dx (1,000.0000)."
+  },
+  {
+    "level": "L3",
+    "question": "Which is greater for Year 20: PVFBx+t or 1000*ABarx+t?",
+    "answer": "They are exactly equal (381.1418).",
+    "evidence_hint": "Compare the PVFBx+t and 1000*ABarx+t values for Year 20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the 1000*qx values for Years 1 and 2?",
+    "answer": "The average is 1.475.",
+    "evidence_hint": "Add Year 1 (1.41) and Year 2 (1.54), then divide by 2."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the tCVx value grow from Age 50 to Age 60?",
+    "answer": "The tCVx value grows by 19,819.00.",
+    "evidence_hint": "Subtract Age 50 tCVx (25,833.00) from Age 60 tCVx (45,652.00)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest tRPUx values shown (excluding hyphens)?",
+    "answer": "The difference is 98,991.36.",
+    "evidence_hint": "Subtract the lowest tRPUx (1,008.64) from the highest tRPUx (100,000.00)."
+  },
+  {
+    "level": "L3",
+    "question": "At what Age does the tCVx value first exceed 10,000.00?",
+    "answer": "The tCVx value first exceeds 10,000.00 at Age 43.",
+    "evidence_hint": "Scan the 'tCVx' column from top to bottom until a value greater than 10,000.00 is found."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the NLP and Pa values?",
+    "answer": "The difference is 2.2770.",
+    "evidence_hint": "Subtract the NLP value (14.7039) from the Pa value (16.9809)."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows show an Age in the 40s?",
+    "answer": "There are 10 rows that show an Age in the 40s.",
+    "evidence_hint": "Count the rows where the 'Age' column is between 40 and 49 inclusive."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the table?",
+    "answer": "There are 31 rows in the main data table.",
+    "evidence_hint": "Count the total number of numbered rows in the 'Beginning Of Year' column."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Dx value strictly decrease from Year 1 to Year 31?",
+    "answer": "Yes, the Dx value strictly decreases from 1,000.0000 to 294.4985.",
+    "evidence_hint": "Observe the trend in the 'Dx' column from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Cx between Year 30 and Year 31?",
+    "answer": "The difference is 0.1597.",
+    "evidence_hint": "Subtract Year 30 Cx (3.0138) from Year 31 Cx (3.1735)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Beginning of Year corresponds to a Dx value of 513.8434?",
+    "answer": "Beginning of Year 18 corresponds to a Dx value of 513.8434.",
+    "evidence_hint": "Scan the 'Dx' column for the value 513.8434 and read the corresponding Year."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the tpx value for Year 1 and Year 31?",
+    "answer": "The difference is 0.1113591.",
+    "evidence_hint": "Subtract Year 31 tpx (0.8886409) from Year 1 tpx (1.0000000)."
+  },
+  {
+    "level": "L3",
+    "question": "At what Age does the PVFBx+t value first exceed 300.0000?",
+    "answer": "The PVFBx+t value first exceeds 300.0000 at Age 47.",
+    "evidence_hint": "Scan the 'PVFBx+t' column from top to bottom until a value greater than 300.0000 is found."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Mbarx value for Year 1 and Year 2?",
+    "answer": "The difference is 1.3844.",
+    "evidence_hint": "Subtract Year 2 Mbarx (210.8385) from Year 1 Mbarx (212.2229)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the 1000*Ax+t value increase from Age 64 to Age 65?",
+    "answer": "The 1000*Ax+t value increases by 13.9286.",
+    "evidence_hint": "Subtract Age 64 1000*Ax+t (502.1522) from Age 65 1000*Ax+t (516.0808)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the tCVx value for Year 31 and Year 30?",
+    "answer": "The difference is 1,419.00.",
+    "evidence_hint": "Subtract Year 30 tCVx (51,151.00) from Year 31 tCVx (52,570.00)."
+  },
+  {
+    "level": "L3",
+    "question": "Which column has the value 14.1690 for Year 1?",
+    "answer": "The annuity factor column (äx+t:n|) has the value 14.1690 for Year 1.",
+    "evidence_hint": "Scan the row for Year 1 to find the value 14.1690 and identify its column header."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PVFBx+t value for Year 31 and the PVFB value at the top right?",
+    "answer": "The difference is 313.4750.",
+    "evidence_hint": "Subtract the top right PVFB (212.2229) from Year 31 PVFBx+t (525.6979)."
+  },
+  {
+    "level": "L3",
+    "question": "At what Beginning of Year does the 1000*qx value first exceed 10.00?",
+    "answer": "The 1000*qx value first exceeds 10.00 at Beginning of Year 30.",
+    "evidence_hint": "Scan the '1000*qx' column from top to bottom until a value greater than 10.00 is found."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Nx value for Age 35 and Age 65?",
+    "answer": "The difference is 17,959.7063.",
+    "evidence_hint": "Subtract Age 65 Nx (3,942.8734) from Age 35 Nx (21,902.5797)."
+  },
+  {
+    "level": "L3",
+    "question": "How many Beginning of Years have a PVFPa x+t value listed as a hyphen?",
+    "answer": "There are 11 Beginning of Years with a hyphen for the PVFPa x+t value.",
+    "evidence_hint": "Count the rows in the 'PVFPa x+t' column that contain a hyphen (Years 21 through 31)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the tRPUx value for Year 20 and Year 19?",
+    "answer": "The difference is 4,553.18.",
+    "evidence_hint": "Subtract Year 19 tRPUx (90,993.95) from Year 20 tRPUx (95,547.13)."
+  },
+  {
+    "level": "L3",
+    "question": "At what Age does the tRPUx value first exceed 50,000.00?",
+    "answer": "The tRPUx value first exceeds 50,000.00 at Age 45.",
+    "evidence_hint": "Scan the 'tRPUx' column from top to bottom until a value greater than 50,000.00 is found."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 1000*ABarx+t value for Year 31 and Year 1?",
+    "answer": "The difference is 313.4750.",
+    "evidence_hint": "Subtract Year 1 1000*ABarx+t (212.2229) from Year 31 1000*ABarx+t (525.6979)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Beginning of Year has a tCVx value of 25,833.00?",
+    "answer": "Beginning of Year 16 has a tCVx value of 25,833.00.",
+    "evidence_hint": "Scan the 'tCVx' column for the value 25,833.00 and read the corresponding Year."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Mx value for Age 35 and Age 65?",
+    "answer": "The difference is 56.3555.",
+    "evidence_hint": "Subtract Age 65 Mx (151.9850) from Age 35 Mx (208.3405)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the annuity factor (äx+t:n|) decrease from Year 1 to Year 20?",
+    "answer": "The annuity factor decreases by 13.1690.",
+    "evidence_hint": "Subtract Year 20 äx+t:n| (1.0000) from Year 1 äx+t:n| (14.1690)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Lx value for Year 10 and Year 20?",
+    "answer": "The difference is 28.4004.",
+    "evidence_hint": "Subtract Year 20 Lx (954.0573) from Year 10 Lx (982.4577)."
+  },
+  {
+    "level": "L3",
+    "question": "At what Beginning of Year does the tCVx value first exceed 50,000.00?",
+    "answer": "The tCVx value first exceeds 50,000.00 at Beginning of Year 30.",
+    "evidence_hint": "Scan the 'tCVx' column from top to bottom until a value greater than 50,000.00 is found."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Dx value for Year 15 and Year 16?",
+    "answer": "The difference is 22.5326.",
+    "evidence_hint": "Subtract Year 16 Dx (556.5495) from Year 15 Dx (579.0821)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Beginning of Year corresponds to an Age of 55 and a tRPUx of 100,000.00?",
+    "answer": "Beginning of Year 21 corresponds to an Age of 55 and a tRPUx of 100,000.00.",
+    "evidence_hint": "Find the row where Age is 55 and tRPUx is 100,000.00, then read the Year."
+  }
+]

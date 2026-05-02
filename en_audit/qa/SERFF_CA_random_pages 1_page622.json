@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "Optional Personal Property",
+    "evidence_hint": "Top left corner above the table."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three column headers in the table?",
+    "answer": "Form, ProtectionClass, and Rate per thousand.",
+    "evidence_hint": "First row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL1-Basic Protected?",
+    "answer": "3.00",
+    "evidence_hint": "Row 1, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL1-Basic Partial?",
+    "answer": "4.70",
+    "evidence_hint": "Row 2, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL1-Basic Unprotected?",
+    "answer": "10.00",
+    "evidence_hint": "Row 3, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL1-Vacant Protected?",
+    "answer": "NA",
+    "evidence_hint": "Row 4, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL1-Vacant Partial?",
+    "answer": "NA",
+    "evidence_hint": "Row 5, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL1-Vacant Unprotected?",
+    "answer": "NA",
+    "evidence_hint": "Row 6, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL2-Broad Protected?",
+    "answer": "3.00",
+    "evidence_hint": "Row 7, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL2-Broad Partial?",
+    "answer": "4.70",
+    "evidence_hint": "Row 8, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL2-Broad Unprotected?",
+    "answer": "10.00",
+    "evidence_hint": "Row 9, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL3-Special Protected?",
+    "answer": "3.00",
+    "evidence_hint": "Row 10, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL3-Special Partial?",
+    "answer": "4.70",
+    "evidence_hint": "Row 11, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the rate per thousand for FL3-Special Unprotected?",
+    "answer": "10.00",
+    "evidence_hint": "Row 12, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "Name the first form listed in the table.",
+    "answer": "FL1-Basic",
+    "evidence_hint": "Row 1, column 1."
+  },
+  {
+    "level": "L1",
+    "question": "Name the last form listed in the table.",
+    "answer": "FL3-Special",
+    "evidence_hint": "Row 12, column 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first ProtectionClass listed?",
+    "answer": "Protected",
+    "evidence_hint": "Row 1, column 2."
+  },
+  {
+    "level": "L1",
+    "question": "How many rows of data are in the table, excluding the header row?",
+    "answer": "12",
+    "evidence_hint": "Count of rows below the header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text in the top left corner above the table?",
+    "answer": "Optional Personal Property",
+    "evidence_hint": "Text above the table."
+  },
+  {
+    "level": "L1",
+    "question": "Which column is positioned between Form and Rate per thousand?",
+    "answer": "ProtectionClass",
+    "evidence_hint": "Header row, middle column."
+  },
+  {
+    "level": "L2",
+    "question": "Which form has a rate of 'NA' for the Protected class?",
+    "answer": "FL1-Vacant",
+    "evidence_hint": "Cross-reference Form and ProtectionClass where Rate is NA."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ProtectionClass for FL2-Broad when the rate is 10.00?",
+    "answer": "Unprotected",
+    "evidence_hint": "Lookup FL2-Broad with rate 10.00 to find ProtectionClass."
+  },
+  {
+    "level": "L2",
+    "question": "List all ProtectionClasses available for the FL3-Special form.",
+    "answer": "Protected, Partial, and Unprotected.",
+    "evidence_hint": "Lookup all ProtectionClass entries for FL3-Special."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Partial class under the FL1-Basic form?",
+    "answer": "4.70",
+    "evidence_hint": "Cross-reference FL1-Basic and Partial."
+  },
+  {
+    "level": "L2",
+    "question": "Which form and class combination yields a rate of 10.00 at the bottom of the table?",
+    "answer": "FL3-Special Unprotected",
+    "evidence_hint": "Last row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Unprotected class under the FL2-Broad form?",
+    "answer": "10.00",
+    "evidence_hint": "Cross-reference FL2-Broad and Unprotected."
+  },
+  {
+    "level": "L2",
+    "question": "Which form has 'NA' for all its ProtectionClass rates?",
+    "answer": "FL1-Vacant",
+    "evidence_hint": "Scan rates for all forms to find the one with only NA."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for FL3-Special when the ProtectionClass is Protected?",
+    "answer": "3.00",
+    "evidence_hint": "Cross-reference FL3-Special and Protected."
+  },
+  {
+    "level": "L2",
+    "question": "If the form is FL1-Basic and the rate is 3.00, what is the ProtectionClass?",
+    "answer": "Protected",
+    "evidence_hint": "Lookup FL1-Basic with rate 3.00."
+  },
+  {
+    "level": "L2",
+    "question": "What ProtectionClass corresponds to a 4.70 rate for FL2-Broad?",
+    "answer": "Partial",
+    "evidence_hint": "Lookup FL2-Broad with rate 4.70."
+  },
+  {
+    "level": "L2",
+    "question": "Which forms share the exact same rates for Protected, Partial, and Unprotected classes?",
+    "answer": "FL1-Basic, FL2-Broad, and FL3-Special.",
+    "evidence_hint": "Compare the rate sets for all forms."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for FL1-Vacant when the ProtectionClass is Unprotected?",
+    "answer": "NA",
+    "evidence_hint": "Cross-reference FL1-Vacant and Unprotected."
+  },
+  {
+    "level": "L2",
+    "question": "Find the rate for the Partial class under FL3-Special.",
+    "answer": "4.70",
+    "evidence_hint": "Cross-reference FL3-Special and Partial."
+  },
+  {
+    "level": "L2",
+    "question": "What ProtectionClass is listed immediately after FL1-Basic Partial?",
+    "answer": "Unprotected",
+    "evidence_hint": "Look at the row following FL1-Basic Partial."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is listed immediately before FL2-Broad Protected?",
+    "answer": "FL1-Vacant Unprotected",
+    "evidence_hint": "Look at the row preceding FL2-Broad Protected."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Protected class under the FL2-Broad form?",
+    "answer": "3.00",
+    "evidence_hint": "Cross-reference FL2-Broad and Protected."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the ProtectionClass for FL1-Basic that has a rate of 10.00.",
+    "answer": "Unprotected",
+    "evidence_hint": "Lookup FL1-Basic with rate 10.00."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for FL1-Vacant Partial?",
+    "answer": "NA",
+    "evidence_hint": "Cross-reference FL1-Vacant and Partial."
+  },
+  {
+    "level": "L2",
+    "question": "Which form has a rate of 4.70 for the Partial class, listed right after FL1-Vacant?",
+    "answer": "FL2-Broad",
+    "evidence_hint": "Scan for Partial 4.70 following the FL1-Vacant block."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ProtectionClass for FL3-Special with a rate of 10.00?",
+    "answer": "Unprotected",
+    "evidence_hint": "Lookup FL3-Special with rate 10.00."
+  },
+  {
+    "level": "L2",
+    "question": "What rate is given for the Protected class of the FL1-Basic form?",
+    "answer": "3.00",
+    "evidence_hint": "Cross-reference FL1-Basic and Protected."
+  },
+  {
+    "level": "L2",
+    "question": "Which form and class combination is listed in the 8th data row?",
+    "answer": "FL2-Broad Partial",
+    "evidence_hint": "Count down to the 8th row of data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Unprotected class of the FL1-Basic form?",
+    "answer": "10.00",
+    "evidence_hint": "Cross-reference FL1-Basic and Unprotected."
+  },
+  {
+    "level": "L2",
+    "question": "What ProtectionClass corresponds to the 'NA' rate in the 5th data row?",
+    "answer": "Partial",
+    "evidence_hint": "Look at the 5th row of data."
+  },
+  {
+    "level": "L2",
+    "question": "Which form is associated with the first instance of a 10.00 rate?",
+    "answer": "FL1-Basic",
+    "evidence_hint": "Scan down the rate column for the first 10.00."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Protected class of the FL3-Special form?",
+    "answer": "3.00",
+    "evidence_hint": "Cross-reference FL3-Special and Protected."
+  },
+  {
+    "level": "L2",
+    "question": "What ProtectionClass is associated with the last 'NA' rate in the table?",
+    "answer": "Unprotected",
+    "evidence_hint": "Find the last NA in the rate column and check its class."
+  },
+  {
+    "level": "L2",
+    "question": "Which form and class combination is listed in the 2nd data row?",
+    "answer": "FL1-Basic Partial",
+    "evidence_hint": "Look at the 2nd row of data."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Partial class of the FL2-Broad form?",
+    "answer": "4.70",
+    "evidence_hint": "Cross-reference FL2-Broad and Partial."
+  },
+  {
+    "level": "L2",
+    "question": "What ProtectionClass corresponds to the 3.00 rate for FL2-Broad?",
+    "answer": "Protected",
+    "evidence_hint": "Lookup FL2-Broad with rate 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the rate '3.00' appear in the table?",
+    "answer": "3 times.",
+    "evidence_hint": "Count occurrences of 3.00 in the rate column."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the rate '4.70' appear in the table?",
+    "answer": "3 times.",
+    "evidence_hint": "Count occurrences of 4.70 in the rate column."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the rate '10.00' appear in the table?",
+    "answer": "3 times.",
+    "evidence_hint": "Count occurrences of 10.00 in the rate column."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the rate 'NA' appear in the table?",
+    "answer": "3 times.",
+    "evidence_hint": "Count occurrences of NA in the rate column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest numerical rate per thousand listed in the table?",
+    "answer": "10.00",
+    "evidence_hint": "Compare all numerical values in the rate column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest numerical rate per thousand listed in the table?",
+    "answer": "3.00",
+    "evidence_hint": "Compare all numerical values in the rate column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in rate between Unprotected and Protected classes for FL1-Basic?",
+    "answer": "7.00",
+    "evidence_hint": "Subtract 3.00 (Protected) from 10.00 (Unprotected)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in rate between Partial and Protected classes for FL2-Broad?",
+    "answer": "1.70",
+    "evidence_hint": "Subtract 3.00 (Protected) from 4.70 (Partial)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in rate between Unprotected and Partial classes for FL3-Special?",
+    "answer": "5.30",
+    "evidence_hint": "Subtract 4.70 (Partial) from 10.00 (Unprotected)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of all numerical rates for the FL1-Basic form.",
+    "answer": "17.70",
+    "evidence_hint": "Add 3.00 + 4.70 + 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of all numerical rates for the FL2-Broad form.",
+    "answer": "17.70",
+    "evidence_hint": "Add 3.00 + 4.70 + 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of all numerical rates for the FL3-Special form.",
+    "answer": "17.70",
+    "evidence_hint": "Add 3.00 + 4.70 + 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all numerical rates in the Protected class across all forms?",
+    "answer": "9.00",
+    "evidence_hint": "Add 3.00 + 3.00 + 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all numerical rates in the Partial class across all forms?",
+    "answer": "14.10",
+    "evidence_hint": "Add 4.70 + 4.70 + 4.70."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all numerical rates in the Unprotected class across all forms?",
+    "answer": "30.00",
+    "evidence_hint": "Add 10.00 + 10.00 + 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Which ProtectionClass consistently has the highest numerical rate across FL1-Basic, FL2-Broad, and FL3-Special?",
+    "answer": "Unprotected",
+    "evidence_hint": "Compare rates within each form; Unprotected is always 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Which ProtectionClass consistently has the lowest numerical rate across FL1-Basic, FL2-Broad, and FL3-Special?",
+    "answer": "Protected",
+    "evidence_hint": "Compare rates within each form; Protected is always 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct forms are listed in the 'Form' column?",
+    "answer": "4 distinct forms (FL1-Basic, FL1-Vacant, FL2-Broad, FL3-Special).",
+    "evidence_hint": "Count unique values in the Form column."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct ProtectionClasses are listed in the table?",
+    "answer": "3 distinct classes (Protected, Partial, Unprotected).",
+    "evidence_hint": "Count unique values in the ProtectionClass column."
+  },
+  {
+    "level": "L3",
+    "question": "Are the rates for FL1-Basic and FL2-Broad identical for all corresponding ProtectionClasses?",
+    "answer": "Yes.",
+    "evidence_hint": "Compare the rate values for both forms."
+  },
+  {
+    "level": "L3",
+    "question": "Are the rates for FL2-Broad and FL3-Special identical for all corresponding ProtectionClasses?",
+    "answer": "Yes.",
+    "evidence_hint": "Compare the rate values for both forms."
+  },
+  {
+    "level": "L3",
+    "question": "Which form does not have numerical rates assigned to any of its ProtectionClasses?",
+    "answer": "FL1-Vacant",
+    "evidence_hint": "Identify the form where all rates are NA."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the numerical rates for the FL3-Special form?",
+    "answer": "5.90",
+    "evidence_hint": "Calculate (3.00 + 4.70 + 10.00) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the numerical rates for the Protected class?",
+    "answer": "3.00",
+    "evidence_hint": "Calculate (3.00 + 3.00 + 3.00) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the numerical rates for the Partial class?",
+    "answer": "4.70",
+    "evidence_hint": "Calculate (4.70 + 4.70 + 4.70) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the numerical rates for the Unprotected class?",
+    "answer": "10.00",
+    "evidence_hint": "Calculate (10.00 + 10.00 + 10.00) / 3."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer upgrades from Partial to Protected under FL2-Broad, how much does their rate per thousand decrease?",
+    "answer": "1.70",
+    "evidence_hint": "Subtract 3.00 from 4.70."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer downgrades from Protected to Unprotected under FL3-Special, how much does their rate per thousand increase?",
+    "answer": "7.00",
+    "evidence_hint": "Subtract 3.00 from 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain a rate greater than 4.00 but less than 9.00?",
+    "answer": "3 rows.",
+    "evidence_hint": "Count the occurrences of 4.70."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain a rate of exactly 10.00?",
+    "answer": "3 rows.",
+    "evidence_hint": "Count the occurrences of 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the ProtectionClasses from lowest to highest rate for the FL1-Basic form.",
+    "answer": "Protected, Partial, Unprotected.",
+    "evidence_hint": "Order the classes based on rates 3.00, 4.70, 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the numerical rates for FL2-Broad in descending order.",
+    "answer": "10.00, 4.70, 3.00.",
+    "evidence_hint": "Order the rates for FL2-Broad from highest to lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Unprotected rate to the Protected rate for FL3-Special?",
+    "answer": "10.00 to 3.00 (or 10/3).",
+    "evidence_hint": "Compare 10.00 and 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate for FL1-Basic Partial higher or lower than FL2-Broad Protected?",
+    "answer": "Higher.",
+    "evidence_hint": "Compare 4.70 to 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate for FL3-Special Unprotected higher or lower than FL1-Basic Partial?",
+    "answer": "Higher.",
+    "evidence_hint": "Compare 10.00 to 4.70."
+  },
+  {
+    "level": "L3",
+    "question": "How many total data cells are in the table, excluding headers?",
+    "answer": "36 cells.",
+    "evidence_hint": "Multiply 12 rows by 3 columns."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the forms listed have 'NA' for their rates?",
+    "answer": "25% (1 out of 4 forms).",
+    "evidence_hint": "Calculate 1 (FL1-Vacant) divided by 4 total forms."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the forms listed have numerical rates?",
+    "answer": "75% (3 out of 4 forms).",
+    "evidence_hint": "Calculate 3 divided by 4 total forms."
+  },
+  {
+    "level": "L3",
+    "question": "Which form name contains the word 'Vacant'?",
+    "answer": "FL1-Vacant",
+    "evidence_hint": "Search the Form column for 'Vacant'."
+  },
+  {
+    "level": "L3",
+    "question": "Which form names contain the number '1'?",
+    "answer": "FL1-Basic and FL1-Vacant.",
+    "evidence_hint": "Search the Form column for '1'."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a ProtectionClass starting with the letter 'P'?",
+    "answer": "8 rows.",
+    "evidence_hint": "Count rows with Protected (4) and Partial (4)."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a ProtectionClass starting with the letter 'U'?",
+    "answer": "4 rows.",
+    "evidence_hint": "Count rows with Unprotected."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the rates for FL1-Basic Protected and FL2-Broad Partial?",
+    "answer": "7.70",
+    "evidence_hint": "Add 3.00 and 4.70."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the rates for FL3-Special Unprotected and FL1-Basic Unprotected?",
+    "answer": "20.00",
+    "evidence_hint": "Add 10.00 and 10.00."
+  },
+  {
+    "level": "L3",
+    "question": "If you multiply the FL2-Broad Protected rate by 2, is it greater than the FL2-Broad Partial rate?",
+    "answer": "Yes (6.00 is greater than 4.70).",
+    "evidence_hint": "Multiply 3.00 by 2, compare to 4.70."
+  },
+  {
+    "level": "L3",
+    "question": "Does any form have a different rate structure than FL1-Basic, excluding FL1-Vacant?",
+    "answer": "No, FL2-Broad and FL3-Special have the exact same rate structure.",
+    "evidence_hint": "Compare the rates of FL1-Basic, FL2-Broad, and FL3-Special."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the numerical rates for the Protected class across all forms?",
+    "answer": "27.00",
+    "evidence_hint": "Multiply 3.00 * 3.00 * 3.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters are in the longest ProtectionClass name?",
+    "answer": "11 characters (in 'Unprotected').",
+    "evidence_hint": "Count characters in Protected, Partial, Unprotected."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters are in the shortest ProtectionClass name?",
+    "answer": "7 characters (in 'Partial').",
+    "evidence_hint": "Count characters in Protected, Partial, Unprotected."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all numerical rates presented in the entire table?",
+    "answer": "53.10",
+    "evidence_hint": "Add all numerical values: (3.00+4.70+10.00) * 3."
+  }
+]

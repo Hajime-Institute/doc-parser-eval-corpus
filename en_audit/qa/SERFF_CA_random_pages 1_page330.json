@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Current Base Rate for an asset size of 'Up to 50'?",
+    "answer": "2,000",
+    "evidence_hint": "Row 'Up to 50', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Find the Proposed Base Rate for the '50-60' asset bracket.",
+    "answer": "2,365",
+    "evidence_hint": "Row '50-60', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Current Base Rate associated with the '900-1,000' asset size.",
+    "answer": "10,000",
+    "evidence_hint": "Row '900-1,000', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the table, what is the Proposed Base Rate for '9,000-10,000'?",
+    "answer": "18,275",
+    "evidence_hint": "Row '9,000-10,000', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "What unit of measurement is specified for the 'Asset or revenue size'?",
+    "answer": "in Millions",
+    "evidence_hint": "Column header 'Asset or revenue size in Millions'"
+  },
+  {
+    "level": "L1",
+    "question": "State the Current Base Rate for the '150-160' asset size.",
+    "answer": "4,200",
+    "evidence_hint": "Row '150-160', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "For an asset size of '200-225', what is the Proposed Base Rate?",
+    "answer": "5,644",
+    "evidence_hint": "Row '200-225', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current Base Rate listed for the '400-425' bracket?",
+    "answer": "7,250",
+    "evidence_hint": "Row '400-425', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Find the Proposed Base Rate for the '500-600' asset size.",
+    "answer": "9,030",
+    "evidence_hint": "Row '500-600', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Current Base Rate for the '1,000-1,500' asset bracket.",
+    "answer": "10,500",
+    "evidence_hint": "Row '1,000-1,500', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Proposed Base Rate for an asset size of '2,500-3,000'?",
+    "answer": "14,513",
+    "evidence_hint": "Row '2,500-3,000', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "State the Current Base Rate for the '6,000-7,000' asset size.",
+    "answer": "15,500",
+    "evidence_hint": "Row '6,000-7,000', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the document, what is the Proposed Base Rate for '8,000-9,000'?",
+    "answer": "17,738",
+    "evidence_hint": "Row '8,000-9,000', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current Base Rate for the '190-200' asset size?",
+    "answer": "5,000",
+    "evidence_hint": "Row '190-200', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Find the Proposed Base Rate for the '375-400' bracket.",
+    "answer": "7,525",
+    "evidence_hint": "Row '375-400', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Current Base Rate for the '70-80' asset size.",
+    "answer": "2,600",
+    "evidence_hint": "Row '70-80', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Proposed Base Rate for the '120-130' asset bracket?",
+    "answer": "3,870",
+    "evidence_hint": "Row '120-130', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "State the Current Base Rate for the '275-300' asset size.",
+    "answer": "6,000",
+    "evidence_hint": "Row '275-300', column 'Current Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "For an asset size of '450-475', what is the Proposed Base Rate?",
+    "answer": "8,331",
+    "evidence_hint": "Row '450-475', column 'Proposed Base Rate'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Current Base Rate listed for the '700-800' bracket?",
+    "answer": "9,200",
+    "evidence_hint": "Row '700-800', column 'Current Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "For an asset size of '100-110', what are the Current and Proposed Base Rates?",
+    "answer": "3,200 and 3,440",
+    "evidence_hint": "Row '100-110', columns 'Current Base Rate' and 'Proposed Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "Which asset size bracket corresponds to a Current Base Rate of 4,800?",
+    "answer": "180-190",
+    "evidence_hint": "Column 'Current Base Rate' value 4,800, corresponding row '180-190'"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the asset size that has a Proposed Base Rate of 6,181.",
+    "answer": "250-275",
+    "evidence_hint": "Column 'Proposed Base Rate' value 6,181, corresponding row '250-275'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed Base Rate for the asset size that currently has a Base Rate of 8,800?",
+    "answer": "9,460",
+    "evidence_hint": "Find Current Base Rate 8,800 (row 600-700), then Proposed Base Rate is 9,460"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Current Base Rate for the bracket that has a Proposed Base Rate of 12,363.",
+    "answer": "11,500",
+    "evidence_hint": "Find Proposed Base Rate 12,363 (row 1,500-2,000), then Current Base Rate is 11,500"
+  },
+  {
+    "level": "L2",
+    "question": "State both the Current and Proposed Base Rates for the '3,000-4,000' asset size.",
+    "answer": "14,000 and 15,050",
+    "evidence_hint": "Row '3,000-4,000', columns 'Current Base Rate' and 'Proposed Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "Which asset size bracket is associated with a Current Base Rate of 16,000?",
+    "answer": "7,000-8,000",
+    "evidence_hint": "Column 'Current Base Rate' value 16,000, corresponding row '7,000-8,000'"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the asset size corresponding to a Proposed Base Rate of 4,945.",
+    "answer": "170-180",
+    "evidence_hint": "Column 'Proposed Base Rate' value 4,945, corresponding row '170-180'"
+  },
+  {
+    "level": "L2",
+    "question": "If a bracket has a Current Base Rate of 3,800, what is its Proposed Base Rate?",
+    "answer": "4,085",
+    "evidence_hint": "Find Current Base Rate 3,800 (row 130-140), then Proposed Base Rate is 4,085"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current Base Rate for the asset size that proposes a rate of 7,256?",
+    "answer": "6,750",
+    "evidence_hint": "Find Proposed Base Rate 7,256 (row 350-375), then Current Base Rate is 6,750"
+  },
+  {
+    "level": "L2",
+    "question": "For the '80-90' asset bracket, list the Current and Proposed Base Rates.",
+    "answer": "2,800 and 3,010",
+    "evidence_hint": "Row '80-90', columns 'Current Base Rate' and 'Proposed Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "Which asset size corresponds to a Current Base Rate of 13,500?",
+    "answer": "2,500-3,000",
+    "evidence_hint": "Column 'Current Base Rate' value 13,500, corresponding row '2,500-3,000'"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the asset bracket that has a Proposed Base Rate of 16,125.",
+    "answer": "5,000-6,000",
+    "evidence_hint": "Column 'Proposed Base Rate' value 16,125, corresponding row '5,000-6,000'"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Proposed Base Rate for the asset size currently rated at 2,400.",
+    "answer": "2,580",
+    "evidence_hint": "Find Current Base Rate 2,400 (row 60-70), then Proposed Base Rate is 2,580"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current Base Rate for the bracket proposing a rate of 10,320?",
+    "answer": "9,600",
+    "evidence_hint": "Find Proposed Base Rate 10,320 (row 800-900), then Current Base Rate is 9,600"
+  },
+  {
+    "level": "L2",
+    "question": "State the Current and Proposed Base Rates for the '325-350' asset size.",
+    "answer": "6,500 and 6,988",
+    "evidence_hint": "Row '325-350', columns 'Current Base Rate' and 'Proposed Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "Which asset size bracket has a Current Base Rate of 7,500?",
+    "answer": "425-450",
+    "evidence_hint": "Column 'Current Base Rate' value 7,500, corresponding row '425-450'"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the asset size corresponding to a Proposed Base Rate of 4,300.",
+    "answer": "140-150",
+    "evidence_hint": "Column 'Proposed Base Rate' value 4,300, corresponding row '140-150'"
+  },
+  {
+    "level": "L2",
+    "question": "If the Current Base Rate is 5,500, what is the corresponding Proposed Base Rate?",
+    "answer": "5,913",
+    "evidence_hint": "Find Current Base Rate 5,500 (row 225-250), then Proposed Base Rate is 5,913"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current Base Rate for the asset size that proposes a rate of 8,600?",
+    "answer": "8,000",
+    "evidence_hint": "Find Proposed Base Rate 8,600 (row 475-500), then Current Base Rate is 8,000"
+  },
+  {
+    "level": "L2",
+    "question": "For the '60-70' asset bracket, what are the Current and Proposed Base Rates?",
+    "answer": "2,400 and 2,580",
+    "evidence_hint": "Row '60-70', columns 'Current Base Rate' and 'Proposed Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "Which asset size corresponds to a Current Base Rate of 14,500?",
+    "answer": "4,000-5,000",
+    "evidence_hint": "Column 'Current Base Rate' value 14,500, corresponding row '4,000-5,000'"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the asset bracket that has a Proposed Base Rate of 3,655.",
+    "answer": "110-120",
+    "evidence_hint": "Column 'Proposed Base Rate' value 3,655, corresponding row '110-120'"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Proposed Base Rate for the asset size currently rated at 6,250.",
+    "answer": "6,719",
+    "evidence_hint": "Find Current Base Rate 6,250 (row 300-325), then Proposed Base Rate is 6,719"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current Base Rate for the bracket proposing a rate of 9,890?",
+    "answer": "9,200",
+    "evidence_hint": "Find Proposed Base Rate 9,890 (row 700-800), then Current Base Rate is 9,200"
+  },
+  {
+    "level": "L2",
+    "question": "State the Current and Proposed Base Rates for the '225-250' asset size.",
+    "answer": "5,500 and 5,913",
+    "evidence_hint": "Row '225-250', columns 'Current Base Rate' and 'Proposed Base Rate'"
+  },
+  {
+    "level": "L2",
+    "question": "Which asset size bracket has a Current Base Rate of 4,400?",
+    "answer": "160-170",
+    "evidence_hint": "Column 'Current Base Rate' value 4,400, corresponding row '160-170'"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the asset size corresponding to a Proposed Base Rate of 7,794.",
+    "answer": "400-425",
+    "evidence_hint": "Column 'Proposed Base Rate' value 7,794, corresponding row '400-425'"
+  },
+  {
+    "level": "L2",
+    "question": "If the Current Base Rate is 12,500, what is the corresponding Proposed Base Rate?",
+    "answer": "13,438",
+    "evidence_hint": "Find Current Base Rate 12,500 (row 2,000-2,500), then Proposed Base Rate is 13,438"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Current Base Rate for the asset size that proposes a rate of 15,588?",
+    "answer": "14,500",
+    "evidence_hint": "Find Proposed Base Rate 15,588 (row 4,000-5,000), then Current Base Rate is 14,500"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Proposed and Current Base Rates for the 'Up to 50' asset size.",
+    "answer": "150",
+    "evidence_hint": "2,150 (Proposed) - 2,000 (Current) = 150"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Current Base Rate increase when moving from the '50-60' to the '60-70' asset bracket?",
+    "answer": "200",
+    "evidence_hint": "2,400 (60-70) - 2,200 (50-60) = 200"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase from the Current to the Proposed Base Rate for the '100-110' asset size?",
+    "answer": "7.5%",
+    "evidence_hint": "3,440 / 3,200 = 1.075, which is a 7.5% increase"
+  },
+  {
+    "level": "L3",
+    "question": "For the '9,000-10,000' asset size, determine the difference between the Proposed and Current Base Rates.",
+    "answer": "1,275",
+    "evidence_hint": "18,275 (Proposed) - 17,000 (Current) = 1,275"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Proposed Base Rate for '200-225' compared to '190-200'?",
+    "answer": "269",
+    "evidence_hint": "5,644 (200-225) - 5,375 (190-200) = 269"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total combined Current Base Rate for two entities, one in the '70-80' bracket and one in the '120-130' bracket?",
+    "answer": "6,200",
+    "evidence_hint": "2,600 (70-80) + 3,600 (120-130) = 6,200"
+  },
+  {
+    "level": "L3",
+    "question": "If an entity's asset size grows from '400-425' to '425-450', by how much does its Proposed Base Rate increase?",
+    "answer": "269",
+    "evidence_hint": "8,063 (425-450) - 7,794 (400-425) = 269"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the ratio of the Current Base Rate for '900-1,000' to the Current Base Rate for '190-200'.",
+    "answer": "2",
+    "evidence_hint": "10,000 (900-1,000) / 5,000 (190-200) = 2"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Proposed Base Rate increase when moving from the '1,000-1,500' bracket to the '1,500-2,000' bracket?",
+    "answer": "1,075",
+    "evidence_hint": "12,363 (1,500-2,000) - 11,288 (1,000-1,500) = 1,075"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the Current Base Rate between the '8,000-9,000' and '7,000-8,000' asset sizes.",
+    "answer": "500",
+    "evidence_hint": "16,500 (8,000-9,000) - 16,000 (7,000-8,000) = 500"
+  },
+  {
+    "level": "L3",
+    "question": "For asset sizes between 50 and 200, what is the constant increment in the Current Base Rate for each step?",
+    "answer": "200",
+    "evidence_hint": "The Current Base Rate increases by 200 for each step between 50 and 200 (e.g., 2,200 to 2,400)"
+  },
+  {
+    "level": "L3",
+    "question": "For asset sizes between 200 and 500, what is the constant increment in the Current Base Rate for each step?",
+    "answer": "250",
+    "evidence_hint": "The Current Base Rate increases by 250 for each step between 200 and 500 (e.g., 5,250 to 5,500)"
+  },
+  {
+    "level": "L3",
+    "question": "For asset sizes between 500 and 1,000, what is the constant increment in the Current Base Rate for each step?",
+    "answer": "400",
+    "evidence_hint": "The Current Base Rate increases by 400 for each step between 500 and 1,000 (e.g., 8,400 to 8,800)"
+  },
+  {
+    "level": "L3",
+    "question": "For asset sizes between 1,000 and 3,000, what is the constant increment in the Current Base Rate for each step?",
+    "answer": "1,000",
+    "evidence_hint": "The Current Base Rate increases by 1,000 for each step between 1,000 and 3,000 (e.g., 10,500 to 11,500)"
+  },
+  {
+    "level": "L3",
+    "question": "For asset sizes between 3,000 and 10,000, what is the constant increment in the Current Base Rate for each step?",
+    "answer": "500",
+    "evidence_hint": "The Current Base Rate increases by 500 for each step between 3,000 and 10,000 (e.g., 14,000 to 14,500)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Proposed and Current Base Rates for the '500-600' asset size?",
+    "answer": "630",
+    "evidence_hint": "9,030 (Proposed) - 8,400 (Current) = 630"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Proposed Base Rate for '900-1,000' compared to '800-900'?",
+    "answer": "430",
+    "evidence_hint": "10,750 (900-1,000) - 10,320 (800-900) = 430"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Proposed Base Rates for the 'Up to 50' and '50-60' asset sizes.",
+    "answer": "4,515",
+    "evidence_hint": "2,150 (Up to 50) + 2,365 (50-60) = 4,515"
+  },
+  {
+    "level": "L3",
+    "question": "If an entity has an asset size of >10,000, what is the additional charge for each billion in assets?",
+    "answer": "250",
+    "evidence_hint": "The note at the bottom states '>10,000 an additional 250 for each billion in assets'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Proposed Base Rate for '2,500-3,000' and the Current Base Rate for '3,000-4,000'?",
+    "answer": "513",
+    "evidence_hint": "14,513 (Proposed 2,500-3,000) - 14,000 (Current 3,000-4,000) = 513"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Proposed Base Rate increase from '3,000-4,000' to '4,000-5,000'?",
+    "answer": "538",
+    "evidence_hint": "15,588 (4,000-5,000) - 15,050 (3,000-4,000) = 538"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the Proposed Base Rate between the '6,000-7,000' and '5,000-6,000' asset sizes.",
+    "answer": "538",
+    "evidence_hint": "16,663 (6,000-7,000) - 16,125 (5,000-6,000) = 538"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Proposed Base Rate between the '7,000-8,000' and '6,000-7,000' asset sizes?",
+    "answer": "537",
+    "evidence_hint": "17,200 (7,000-8,000) - 16,663 (6,000-7,000) = 537"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the Proposed Base Rate between the '8,000-9,000' and '7,000-8,000' asset sizes.",
+    "answer": "538",
+    "evidence_hint": "17,738 (8,000-9,000) - 17,200 (7,000-8,000) = 538"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Proposed Base Rate between the '9,000-10,000' and '8,000-9,000' asset sizes?",
+    "answer": "537",
+    "evidence_hint": "18,275 (9,000-10,000) - 17,738 (8,000-9,000) = 537"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the percentage increase from Current to Proposed Base Rate for the 'Up to 50' asset size.",
+    "answer": "7.5%",
+    "evidence_hint": "2,150 / 2,000 = 1.075, which is a 7.5% increase"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase from Current to Proposed Base Rate for the '9,000-10,000' asset size?",
+    "answer": "7.5%",
+    "evidence_hint": "18,275 / 17,000 = 1.075, which is a 7.5% increase"
+  },
+  {
+    "level": "L3",
+    "question": "Is the percentage increase from Current to Proposed Base Rate consistent at 7.5% across all asset sizes?",
+    "answer": "Yes",
+    "evidence_hint": "The Proposed Base Rate is consistently 1.075 times the Current Base Rate across all brackets"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Proposed and Current Base Rates for the '1,500-2,000' asset size.",
+    "answer": "863",
+    "evidence_hint": "12,363 (Proposed) - 11,500 (Current) = 863"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Proposed and Current Base Rates for the '2,000-2,500' asset size?",
+    "answer": "938",
+    "evidence_hint": "13,438 (Proposed) - 12,500 (Current) = 938"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Current Base Rate for '475-500' compared to '450-475'?",
+    "answer": "250",
+    "evidence_hint": "8,000 (475-500) - 7,750 (450-475) = 250"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Proposed Base Rate for '475-500' compared to '450-475'?",
+    "answer": "269",
+    "evidence_hint": "8,600 (475-500) - 8,331 (450-475) = 269"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Current Base Rates for the '100-110' and '200-225' asset sizes.",
+    "answer": "8,450",
+    "evidence_hint": "3,200 (100-110) + 5,250 (200-225) = 8,450"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Proposed Base Rates for the '300-325' and '400-425' asset sizes?",
+    "answer": "14,513",
+    "evidence_hint": "6,719 (300-325) + 7,794 (400-425) = 14,513"
+  },
+  {
+    "level": "L3",
+    "question": "If an entity's asset size decreases from '700-800' to '600-700', how much does its Current Base Rate decrease?",
+    "answer": "400",
+    "evidence_hint": "9,200 (700-800) - 8,800 (600-700) = 400"
+  },
+  {
+    "level": "L3",
+    "question": "If an entity's asset size decreases from '2,500-3,000' to '2,000-2,500', how much does its Proposed Base Rate decrease?",
+    "answer": "1,075",
+    "evidence_hint": "14,513 (2,500-3,000) - 13,438 (2,000-2,500) = 1,075"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Proposed Base Rate for '190-200' and the Current Base Rate for '200-225'?",
+    "answer": "125",
+    "evidence_hint": "5,375 (Proposed 190-200) - 5,250 (Current 200-225) = 125"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Proposed Base Rate for '475-500' and the Current Base Rate for '500-600'.",
+    "answer": "200",
+    "evidence_hint": "8,600 (Proposed 475-500) - 8,400 (Current 500-600) = 200"
+  },
+  {
+    "level": "L3",
+    "question": "How many asset size brackets have a Current Base Rate strictly less than 5,000?",
+    "answer": "15",
+    "evidence_hint": "The brackets from 'Up to 50' (2,000) through '180-190' (4,800) have Current Base Rates strictly less than 5,000"
+  },
+  {
+    "level": "L3",
+    "question": "How many asset size brackets have a Proposed Base Rate strictly greater than 15,000?",
+    "answer": "7",
+    "evidence_hint": "The 7 brackets from '3,000-4,000' (15,050) through '9,000-10,000' (18,275) have Proposed Base Rates strictly greater than 15,000"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Current Base Rates for the '50-60' and '60-70' asset sizes?",
+    "answer": "2,300",
+    "evidence_hint": "(2,200 + 2,400) / 2 = 2,300"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average of the Proposed Base Rates for the '70-80' and '80-90' asset sizes.",
+    "answer": "2,902.5",
+    "evidence_hint": "(2,795 + 3,010) / 2 = 2,902.5"
+  },
+  {
+    "level": "L3",
+    "question": "Which asset size bracket has a Proposed Base Rate that is exactly double the Proposed Base Rate of the '60-70' bracket?",
+    "answer": "180-190",
+    "evidence_hint": "The Proposed Base Rate for '60-70' is 2,580. 2,580 * 2 = 5,160, which is the Proposed Base Rate for '180-190'"
+  },
+  {
+    "level": "L3",
+    "question": "Which asset size bracket has a Current Base Rate that is exactly double the Current Base Rate of the '140-150' bracket?",
+    "answer": "475-500",
+    "evidence_hint": "The Current Base Rate for '140-150' is 4,000. 4,000 * 2 = 8,000, which is the Current Base Rate for '475-500'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Proposed Base Rate for '90-100' and the Current Base Rate for '100-110'?",
+    "answer": "25",
+    "evidence_hint": "3,225 (Proposed 90-100) - 3,200 (Current 100-110) = 25"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the Proposed Base Rate for '140-150' and the Current Base Rate for '150-160'.",
+    "answer": "100",
+    "evidence_hint": "4,300 (Proposed 140-150) - 4,200 (Current 150-160) = 100"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Current Base Rate increase from the lowest bracket ('Up to 50') to the highest bracket ('9,000-10,000')?",
+    "answer": "15,000",
+    "evidence_hint": "17,000 (9,000-10,000) - 2,000 (Up to 50) = 15,000"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Proposed Base Rate increase from the lowest bracket ('Up to 50') to the highest bracket ('9,000-10,000')?",
+    "answer": "16,125",
+    "evidence_hint": "18,275 (9,000-10,000) - 2,150 (Up to 50) = 16,125"
+  },
+  {
+    "level": "L3",
+    "question": "If an entity has 12 billion in assets, what is the additional charge on top of the >10,000 base rate?",
+    "answer": "500",
+    "evidence_hint": "12 billion is 2 billion over the 10 billion threshold. 2 * 250 = 500"
+  },
+  {
+    "level": "L3",
+    "question": "Determine the ratio of the Proposed Base Rate for '4,000-5,000' to the Proposed Base Rate for '400-425'.",
+    "answer": "2",
+    "evidence_hint": "15,588 (4,000-5,000) / 7,794 (400-425) = 2"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the first study listed in the table?",
+    "answer": "The title is \"Untreated Patients With Chronic Lymphocytic Leukemia (CLL)90\".",
+    "evidence_hint": "First row, Study Title column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the identifier for the study \"PD-1 blockade with nivolumab in relapsed/refractory primary central nervous system and testicular lymphoma99\"?",
+    "answer": "The identifier is \"Case series\".",
+    "evidence_hint": "Second row, Identifier column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the planned enrollment for the \"PD-1 blockade with nivolumab...\" study?",
+    "answer": "The planned enrollment is 5.",
+    "evidence_hint": "Second row, Planned enrollment column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ORR n (%) for the \"CLL with PR on ibrutinib (3)\" population?",
+    "answer": "The ORR n (%) is \"3/3 (100%)\".",
+    "evidence_hint": "First row, ORR n (%) column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the CR n (%) for the \"CLL with PR on ibrutinib (3)\" population?",
+    "answer": "The CR n (%) is \"0/3 (0%)\".",
+    "evidence_hint": "First row, CR n (%) column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the SD n (%) for the \"CLL with PR on ibrutinib (3)\" population?",
+    "answer": "The SD n (%) is \"0/3 (0%)\".",
+    "evidence_hint": "First row, SD n (%) column."
+  },
+  {
+    "level": "L1",
+    "question": "What adverse event (AE) is listed for the CLL study?",
+    "answer": "The listed AE is \"Tumor flare 1 (8%)\".",
+    "evidence_hint": "First row, AEs n (%) column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the intervention for the \"NCT01953692 Phase 1b\" study?",
+    "answer": "The intervention is \"Pembrolizumab 10 mg/kg q 2 weeks\".",
+    "evidence_hint": "Fourth row, Intervention column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the planned enrollment for the \"NCT01953692 Phase 1b\" study?",
+    "answer": "The planned enrollment is 222.",
+    "evidence_hint": "Fourth row, Planned enrollment column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the OS for the \"rr cHL (after BV) (31)\" population?",
+    "answer": "The OS is \"100% (24 wk)\".",
+    "evidence_hint": "Fourth row, OS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PFS for the \"rr cHL (after BV) (31)\" population?",
+    "answer": "The PFS is \"69% (24 wk)\".",
+    "evidence_hint": "Fourth row, PFS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the identifier for the KEYNOTE-087 study?",
+    "answer": "The identifier is \"NCT02453594 Phase 2\".",
+    "evidence_hint": "Sixth row, Identifier column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the planned enrollment for the KEYNOTE-087 study?",
+    "answer": "The planned enrollment is 210.",
+    "evidence_hint": "Sixth row, Planned enrollment column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the intervention for the KEYNOTE-087 study?",
+    "answer": "The intervention is \"Pembrolizumab 200 mg q 3 weeks\".",
+    "evidence_hint": "Sixth row, Intervention column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PFS for the KEYNOTE-087 study?",
+    "answer": "The PFS is \"63.4% (9 mo)\".",
+    "evidence_hint": "Sixth row, PFS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the OS for the KEYNOTE-087 study?",
+    "answer": "The OS is \"97.5% (9 mo)\".",
+    "evidence_hint": "Sixth row, OS column."
+  },
+  {
+    "level": "L1",
+    "question": "What journal is mentioned in the footer of the page?",
+    "answer": "The journal is \"Expert Opin Investig Drugs.\"",
+    "evidence_hint": "Page footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the top right of the document?",
+    "answer": "The page number is \"Page 26\".",
+    "evidence_hint": "Top right header."
+  },
+  {
+    "level": "L1",
+    "question": "Who are the authors listed at the top left of the document?",
+    "answer": "The authors are \"Chang et al.\"",
+    "evidence_hint": "Top left header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the section header located above the KEYNOTE-013 study?",
+    "answer": "The section header is \"Pembrolizumab\".",
+    "evidence_hint": "Third row, spanning the table."
+  },
+  {
+    "level": "L2",
+    "question": "In the \"Case series\" study, what is the PFS for the listed populations?",
+    "answer": "The PFS is \"13+ to 17+ mo\".",
+    "evidence_hint": "Cross-reference Identifier 'Case series' with the PFS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ORR n (%) for the \"rr cHL (after BV) (31)\" population in the NCT01953692 Phase 1b study?",
+    "answer": "The ORR n (%) is \"20/31 (65%)\".",
+    "evidence_hint": "Cross-reference Population 'rr cHL (after BV) (31)' with the ORR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CR n (%) for the \"rrPMBCL (19)\" population?",
+    "answer": "The CR n (%) is \"2/17 (12%)\".",
+    "evidence_hint": "Cross-reference Population 'rrPMBCL (19)' with the CR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the SD n (%) for the \"rrPMBCL (19)\" population?",
+    "answer": "The SD n (%) is \"6/17 (35%)\".",
+    "evidence_hint": "Cross-reference Population 'rrPMBCL (19)' with the SD n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "In the KEYNOTE-087 study, what is the ORR n (%) for the \"ASCT+BV (69)\" population?",
+    "answer": "The ORR n (%) is \"51/69 (73.9%)\".",
+    "evidence_hint": "Cross-reference Population 'ASCT+BV (69)' with the ORR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "In the KEYNOTE-087 study, what is the CR n (%) for the \"Salvage +BV (81)\" population?",
+    "answer": "The CR n (%) is \"20/81 (25%)\".",
+    "evidence_hint": "Cross-reference Population 'Salvage +BV (81)' with the CR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "In the KEYNOTE-087 study, what is the SD n (%) for the \"ASCT (60)\" population?",
+    "answer": "The SD n (%) is \"10 (17%)\".",
+    "evidence_hint": "Cross-reference Population 'ASCT (60)' with the SD n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What Grade ≥3 AE occurred in 5 (2%) of patients in the KEYNOTE-087 study?",
+    "answer": "The AE is \"Neutropenia\".",
+    "evidence_hint": "Cross-reference KEYNOTE-087 AEs column with the value '5 (2%)'."
+  },
+  {
+    "level": "L2",
+    "question": "Name the two Grade ≥3 AEs listed for the \"rrPMBCL (19)\" population.",
+    "answer": "The AEs are \"Neutropenia 1 (6%)\" and \"VOD 1 (6%)\".",
+    "evidence_hint": "Cross-reference Population 'rrPMBCL (19)' with the AEs n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the intervention for the population \"rrPMBCL (19)\"?",
+    "answer": "The intervention is \"Pembrolizumab 200 mg q 3 weeks\".",
+    "evidence_hint": "Cross-reference Population 'rrPMBCL (19)' with the Intervention column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the planned enrollment for the study evaluating \"Pembrolizumab 10 mg/kg q 2 weeks\"?",
+    "answer": "The planned enrollment is 222.",
+    "evidence_hint": "Cross-reference Intervention 'Pembrolizumab 10 mg/kg q 2 weeks' with the Planned enrollment column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ORR n (%) for the \"Case series\" study?",
+    "answer": "The ORR n (%) is \"5/5 (100%) [radiographic response]\".",
+    "evidence_hint": "Cross-reference Identifier 'Case series' with the ORR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CR n (%) for the \"Case series\" study?",
+    "answer": "The CR n (%) is \"4/5 (80%) [radiographic response]\".",
+    "evidence_hint": "Cross-reference Identifier 'Case series' with the CR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the All Grades AEs for the \"Case series\" study?",
+    "answer": "The AEs are \"Pruritus - G2 (1)\", \"Fatigue - G2 (1)\", and \"Worsened baseline renal insufficiency - G4 (1)\".",
+    "evidence_hint": "Cross-reference Identifier 'Case series' with the AEs n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the OS for the study with identifier \"NCT02453594 Phase 2\"?",
+    "answer": "The OS is \"97.5% (9 mo)\".",
+    "evidence_hint": "Cross-reference Identifier 'NCT02453594 Phase 2' with the OS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PFS for the study with identifier \"NCT01953692 Phase 1b\"?",
+    "answer": "The PFS is \"69% (24 wk)\".",
+    "evidence_hint": "Cross-reference Identifier 'NCT01953692 Phase 1b' with the PFS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the SD n (%) for the \"rr cHL (after BV) (31)\" population?",
+    "answer": "The SD n (%) is \"7/31 (23%)\".",
+    "evidence_hint": "Cross-reference Population 'rr cHL (after BV) (31)' with the SD n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CR n (%) for the \"rr cHL (after BV) (31)\" population?",
+    "answer": "The CR n (%) is \"5/31 (16%)\".",
+    "evidence_hint": "Cross-reference Population 'rr cHL (after BV) (31)' with the CR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ORR n (%) for the \"rr cHL (210)\" population?",
+    "answer": "The ORR n (%) is \"145/210 (69%)\".",
+    "evidence_hint": "Cross-reference Population 'rr cHL (210)' with the ORR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CR n (%) for the \"rr cHL (210)\" population?",
+    "answer": "The CR n (%) is \"47 (22%)\".",
+    "evidence_hint": "Cross-reference Population 'rr cHL (210)' with the CR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the SD n (%) for the \"rr cHL (210)\" population?",
+    "answer": "The SD n (%) is \"31 (15%)\".",
+    "evidence_hint": "Cross-reference Population 'rr cHL (210)' with the SD n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ORR n (%) for the \"Salvage +BV (81)\" population?",
+    "answer": "The ORR n (%) is \"52/81 (64.2%)\".",
+    "evidence_hint": "Cross-reference Population 'Salvage +BV (81)' with the ORR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the SD n (%) for the \"Salvage +BV (81)\" population?",
+    "answer": "The SD n (%) is \"10 (12%)\".",
+    "evidence_hint": "Cross-reference Population 'Salvage +BV (81)' with the SD n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the ORR n (%) for the \"ASCT (60)\" population?",
+    "answer": "The ORR n (%) is \"42/60 (70%)\".",
+    "evidence_hint": "Cross-reference Population 'ASCT (60)' with the ORR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the CR n (%) for the \"ASCT (60)\" population?",
+    "answer": "The CR n (%) is \"12/60 (20%)\".",
+    "evidence_hint": "Cross-reference Population 'ASCT (60)' with the CR n (%) column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the planned enrollment for the study with the intervention \"Nivolumab 3 mg/kg q 2 weeks ± rituximab or radiation\"?",
+    "answer": "The planned enrollment is 5.",
+    "evidence_hint": "Cross-reference Intervention 'Nivolumab 3 mg/kg q 2 weeks ± rituximab or radiation' with the Planned enrollment column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the identifier for the study with the intervention \"Pembrolizumab 10 mg/kg q 2 weeks\"?",
+    "answer": "The identifier is \"NCT01953692 Phase 1b\".",
+    "evidence_hint": "Cross-reference Intervention 'Pembrolizumab 10 mg/kg q 2 weeks' with the Identifier column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the identifier for the study with the intervention \"Pembrolizumab 200 mg q 3 weeks\" and a planned enrollment of 210?",
+    "answer": "The identifier is \"NCT02453594 Phase 2\".",
+    "evidence_hint": "Cross-reference Intervention and Planned enrollment with the Identifier column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the OS for the \"rrPMBCL (19)\" population?",
+    "answer": "The OS is \"--\" (not reported).",
+    "evidence_hint": "Cross-reference Population 'rrPMBCL (19)' with the OS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the PFS for the \"rrPMBCL (19)\" population?",
+    "answer": "The PFS is \"--\" (not reported).",
+    "evidence_hint": "Cross-reference Population 'rrPMBCL (19)' with the PFS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many total populations are listed under the \"Case series\" study?",
+    "answer": "There are 4 populations listed: Primary refractory, PCNSL, Recurrent PCNSL, and CNS recurrence of PTL.",
+    "evidence_hint": "Count the distinct populations listed in the Population(s) (n) column for the Case series row."
+  },
+  {
+    "level": "L3",
+    "question": "Which study has the highest planned enrollment?",
+    "answer": "The \"A Trial of Pembrolizumab (MK-3475) in Participants With Classic Hodgkin Lymphoma...\" study has the highest planned enrollment at 222.",
+    "evidence_hint": "Compare the values in the Planned enrollment column (5, 222, 210)."
+  },
+  {
+    "level": "L3",
+    "question": "Which study has the lowest planned enrollment?",
+    "answer": "The \"PD-1 blockade with nivolumab...\" study has the lowest planned enrollment at 5.",
+    "evidence_hint": "Compare the values in the Planned enrollment column (5, 222, 210)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the ORR percentage of the \"rr cHL (after BV) (31)\" population and the \"rrPMBCL (19)\" population. Which is higher?",
+    "answer": "The \"rr cHL (after BV) (31)\" population is higher at 65%, compared to 41% for \"rrPMBCL (19)\".",
+    "evidence_hint": "Extract and compare ORR percentages: 65% vs 41%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in planned enrollment between the NCT01953692 Phase 1b study and the NCT02453594 Phase 2 study?",
+    "answer": "The difference is 12 (222 minus 210).",
+    "evidence_hint": "Subtract 210 from 222."
+  },
+  {
+    "level": "L3",
+    "question": "Which population in the KEYNOTE-087 study has the highest ORR percentage?",
+    "answer": "The \"ASCT+BV (69)\" population has the highest ORR percentage at 73.9%.",
+    "evidence_hint": "Compare ORR percentages in KEYNOTE-087: 69%, 73.9%, 64.2%, 70%."
+  },
+  {
+    "level": "L3",
+    "question": "Which population in the KEYNOTE-087 study has the lowest ORR percentage?",
+    "answer": "The \"Salvage +BV (81)\" population has the lowest ORR percentage at 64.2%.",
+    "evidence_hint": "Compare ORR percentages in KEYNOTE-087: 69%, 73.9%, 64.2%, 70%."
+  },
+  {
+    "level": "L3",
+    "question": "Which population in the KEYNOTE-087 study has the highest CR percentage?",
+    "answer": "The \"Salvage +BV (81)\" population has the highest CR percentage at 25%.",
+    "evidence_hint": "Compare CR percentages in KEYNOTE-087: 22%, 22%, 25%, 20%."
+  },
+  {
+    "level": "L3",
+    "question": "Which population in the KEYNOTE-087 study has the lowest CR percentage?",
+    "answer": "The \"ASCT (60)\" population has the lowest CR percentage at 20%.",
+    "evidence_hint": "Compare CR percentages in KEYNOTE-087: 22%, 22%, 25%, 20%."
+  },
+  {
+    "level": "L3",
+    "question": "Which population in the KEYNOTE-087 study has the highest SD percentage?",
+    "answer": "The \"ASCT (60)\" population has the highest SD percentage at 17%.",
+    "evidence_hint": "Compare SD percentages in KEYNOTE-087: 15%, 16%, 12%, 17%."
+  },
+  {
+    "level": "L3",
+    "question": "Which population in the KEYNOTE-087 study has the lowest SD percentage?",
+    "answer": "The \"Salvage +BV (81)\" population has the lowest SD percentage at 12%.",
+    "evidence_hint": "Compare SD percentages in KEYNOTE-087: 15%, 16%, 12%, 17%."
+  },
+  {
+    "level": "L3",
+    "question": "How many Grade ≥3 AEs are listed for the \"Pembrolizumab 10 mg/kg q 2 weeks\" intervention?",
+    "answer": "There are 6 Grade ≥3 AEs listed: AST/ALT increased, Axillary pain, Back pain, Colitis, Joint swelling, and Nephrotic syndrome.",
+    "evidence_hint": "Count the AEs listed under Grade ≥3 for the NCT01953692 Phase 1b row."
+  },
+  {
+    "level": "L3",
+    "question": "How many Grade ≥3 AEs are listed for the KEYNOTE-087 study?",
+    "answer": "There are 7 Grade ≥3 AEs listed: Neutropenia, Vomiting, Dyspnea, Hypothyroidism, Pyrexia, Cough, and Fatigue.",
+    "evidence_hint": "Count the AEs listed under Grade ≥3 for the KEYNOTE-087 row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of patients experiencing Grade ≥3 Neutropenia across all Pembrolizumab studies listed?",
+    "answer": "A total of 6 patients experienced it (1 in the rrPMBCL population and 5 in the KEYNOTE-087 study).",
+    "evidence_hint": "Sum the patient counts for Neutropenia: 1 + 5."
+  },
+  {
+    "level": "L3",
+    "question": "Which adverse event is reported in both the \"Case series\" study and the KEYNOTE-087 study?",
+    "answer": "Fatigue is reported in both studies.",
+    "evidence_hint": "Cross-reference the AEs lists for both studies to find the common term."
+  },
+  {
+    "level": "L3",
+    "question": "What is the grade of Fatigue reported in the \"Case series\" study versus the KEYNOTE-087 study?",
+    "answer": "It is reported as G2 in the Case series and Grade ≥3 in the KEYNOTE-087 study.",
+    "evidence_hint": "Compare the AE grade headers/labels for Fatigue in both rows."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any studies that report a 100% ORR? If so, which ones?",
+    "answer": "Yes, the CLL study and the Case series study both report a 100% ORR.",
+    "evidence_hint": "Scan the ORR n (%) column for '100%'."
+  },
+  {
+    "level": "L3",
+    "question": "Which study reports a 0% CR?",
+    "answer": "The \"Untreated Patients With Chronic Lymphocytic Leukemia (CLL)90\" study reports a 0% CR.",
+    "evidence_hint": "Scan the CR n (%) column for '0%'."
+  },
+  {
+    "level": "L3",
+    "question": "Which study reports a 0% SD?",
+    "answer": "The \"Untreated Patients With Chronic Lymphocytic Leukemia (CLL)90\" study reports a 0% SD.",
+    "evidence_hint": "Scan the SD n (%) column for '0%'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of patients in the populations listed for the \"Case series\" study?",
+    "answer": "The total is 6 patients (1 + 1 + 3 + 1).",
+    "evidence_hint": "Sum the numbers in parentheses for the populations: Primary refractory (1), PCNSL (1), Recurrent PCNSL (3), CNS recurrence of PTL (1)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the total number of patients in the populations for the \"Case series\" study match its planned enrollment?",
+    "answer": "No, the populations total 6 patients, while the planned enrollment is 5.",
+    "evidence_hint": "Compare the sum of population sizes (6) to the Planned enrollment (5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of patients in the sub-populations (ASCT+BV, Salvage +BV, ASCT) for the KEYNOTE-087 study?",
+    "answer": "The total is 210 patients (69 + 81 + 60).",
+    "evidence_hint": "Sum the numbers in parentheses for the sub-populations: 69 + 81 + 60."
+  },
+  {
+    "level": "L3",
+    "question": "Does the sum of the sub-populations in the KEYNOTE-087 study match the rr cHL population size?",
+    "answer": "Yes, the sum of the sub-populations (69 + 81 + 60) equals the rr cHL population size of 210.",
+    "evidence_hint": "Compare the sum (210) to the 'rr cHL (210)' value."
+  },
+  {
+    "level": "L3",
+    "question": "In the KEYNOTE-087 study, does the sum of ORR n for the sub-populations match the ORR n for the rr cHL population?",
+    "answer": "Yes, the sum (51 + 52 + 42) equals 145, which matches the ORR n for the rr cHL population.",
+    "evidence_hint": "Sum the numerators in the ORR column for the sub-populations and compare to 145."
+  },
+  {
+    "level": "L3",
+    "question": "In the KEYNOTE-087 study, does the sum of CR n for the sub-populations match the CR n for the rr cHL population?",
+    "answer": "Yes, the sum (15 + 20 + 12) equals 47, which matches the CR n for the rr cHL population.",
+    "evidence_hint": "Sum the values in the CR column for the sub-populations and compare to 47."
+  },
+  {
+    "level": "L3",
+    "question": "In the KEYNOTE-087 study, does the sum of SD n for the sub-populations match the SD n for the rr cHL population?",
+    "answer": "Yes, the sum (11 + 10 + 10) equals 31, which matches the SD n for the rr cHL population.",
+    "evidence_hint": "Sum the values in the SD column for the sub-populations and compare to 31."
+  },
+  {
+    "level": "L3",
+    "question": "Which Pembrolizumab intervention has a higher dosing frequency: 10 mg/kg q 2 weeks or 200 mg q 3 weeks?",
+    "answer": "The \"10 mg/kg q 2 weeks\" intervention has a higher dosing frequency.",
+    "evidence_hint": "Compare 'q 2 weeks' (every 2 weeks) to 'q 3 weeks' (every 3 weeks)."
+  },
+  {
+    "level": "L3",
+    "question": "Which study reports OS at 24 weeks?",
+    "answer": "The \"NCT01953692 Phase 1b\" study reports OS at 24 weeks.",
+    "evidence_hint": "Scan the OS column for '24 wk'."
+  },
+  {
+    "level": "L3",
+    "question": "Which study reports OS at 9 months?",
+    "answer": "The \"NCT02453594 Phase 2\" study reports OS at 9 months.",
+    "evidence_hint": "Scan the OS column for '9 mo'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in OS percentage between the NCT01953692 Phase 1b study and the NCT02453594 Phase 2 study?",
+    "answer": "The difference is 2.5% (100% minus 97.5%).",
+    "evidence_hint": "Subtract 97.5% from 100%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in PFS percentage between the NCT01953692 Phase 1b study and the NCT02453594 Phase 2 study?",
+    "answer": "The difference is 5.6% (69% minus 63.4%).",
+    "evidence_hint": "Subtract 63.4% from 69%."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct study identifiers use Pembrolizumab as an intervention?",
+    "answer": "Two distinct identifiers use it: NCT01953692 Phase 1b and NCT02453594 Phase 2.",
+    "evidence_hint": "Count the unique identifiers in the rows under the 'Pembrolizumab' header."
+  },
+  {
+    "level": "L3",
+    "question": "Which study includes \"rituximab or radiation\" as part of the intervention?",
+    "answer": "The \"Case series\" study includes it.",
+    "evidence_hint": "Scan the Intervention column for 'rituximab or radiation'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only adverse event listed that is Grade 4?",
+    "answer": "The only Grade 4 AE is \"Worsened baseline renal insufficiency - G4\".",
+    "evidence_hint": "Scan the AEs column for 'G4' or 'Grade 4'."
+  },
+  {
+    "level": "L3",
+    "question": "Which population has a higher SD percentage: \"rr cHL (after BV) (31)\" or \"rrPMBCL (19)\"?",
+    "answer": "The \"rrPMBCL (19)\" population has a higher SD percentage (35% vs 23%).",
+    "evidence_hint": "Compare SD percentages: 35% vs 23%."
+  },
+  {
+    "level": "L3",
+    "question": "Which population has a higher CR percentage: \"rr cHL (after BV) (31)\" or \"rrPMBCL (19)\"?",
+    "answer": "The \"rr cHL (after BV) (31)\" population has a higher CR percentage (16% vs 12%).",
+    "evidence_hint": "Compare CR percentages: 16% vs 12%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of ORR n to Population n for the \"CLL with PR on ibrutinib (3)\" population?",
+    "answer": "The ratio is 1 (3 out of 3).",
+    "evidence_hint": "Divide ORR n (3) by Population n (3)."
+  },
+  {
+    "level": "L3",
+    "question": "How many adverse events are listed for the \"Untreated Patients With Chronic Lymphocytic Leukemia (CLL)90\" study?",
+    "answer": "Only 1 adverse event is listed (Tumor flare).",
+    "evidence_hint": "Count the AEs in the first row."
+  },
+  {
+    "level": "L3",
+    "question": "Which study has the most adverse events listed?",
+    "answer": "The KEYNOTE-087 study has the most, with 7 adverse events listed.",
+    "evidence_hint": "Count and compare the number of AEs listed for each study."
+  },
+  {
+    "level": "L3",
+    "question": "Is the \"rr cHL (after BV) (31)\" population size equal to the planned enrollment of 222?",
+    "answer": "No, the population size of 31 is much less than the planned enrollment of 222.",
+    "evidence_hint": "Compare the population size (31) to the planned enrollment (222)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the \"rrPMBCL (19)\" population size equal to the planned enrollment of 222?",
+    "answer": "No, the population size of 19 is much less than the planned enrollment of 222.",
+    "evidence_hint": "Compare the population size (19) to the planned enrollment (222)."
+  },
+  {
+    "level": "L3",
+    "question": "Which study has a population size exactly equal to its planned enrollment?",
+    "answer": "The KEYNOTE-087 study, where the \"rr cHL (210)\" population matches the planned enrollment of 210.",
+    "evidence_hint": "Find a row where the number in parentheses in the Population column matches the Planned enrollment column."
+  },
+  {
+    "level": "L3",
+    "question": "How many populations have an ORR of exactly 100%?",
+    "answer": "Two populations/groups have a 100% ORR: \"CLL with PR on ibrutinib\" and the combined populations in the Case series.",
+    "evidence_hint": "Count the occurrences of '100%' in the ORR n (%) column."
+  },
+  {
+    "level": "L3",
+    "question": "Which adverse event in the KEYNOTE-087 study has the highest incidence rate?",
+    "answer": "Neutropenia has the highest incidence rate at 5 (2%).",
+    "evidence_hint": "Compare the patient counts/percentages for AEs in the KEYNOTE-087 study."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any adverse events in the KEYNOTE-087 study with an incidence rate of less than 1%?",
+    "answer": "Yes, Hypothyroidism, Pyrexia, Cough, and Fatigue all have an incidence rate of 0.5%.",
+    "evidence_hint": "Scan the AEs column for KEYNOTE-087 for percentages less than 1%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of patients experiencing Grade ≥3 AEs in the NCT01953692 Phase 1b study (Pembrolizumab 10 mg/kg q 2 weeks)?",
+    "answer": "A total of 6 patients experienced Grade ≥3 AEs.",
+    "evidence_hint": "Sum the patient counts for all AEs listed in that row: 1+1+1+1+1+1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of patients experiencing Grade ≥3 AEs in the KEYNOTE-087 study?",
+    "answer": "A total of 13 patients experienced Grade ≥3 AEs.",
+    "evidence_hint": "Sum the patient counts for all AEs listed in that row: 5+2+2+1+1+1+1."
+  },
+  {
+    "level": "L3",
+    "question": "Which study reports a PFS range in months rather than a single percentage or week value?",
+    "answer": "The \"Case series\" study reports a PFS of \"13+ to 17+ mo\".",
+    "evidence_hint": "Scan the PFS column for a range format in months."
+  },
+  {
+    "level": "L3",
+    "question": "Which study reports an OS of exactly 100%?",
+    "answer": "The \"NCT01953692 Phase 1b\" study reports an OS of 100% for the rr cHL (after BV) population.",
+    "evidence_hint": "Scan the OS column for '100%'."
+  },
+  {
+    "level": "L3",
+    "question": "Which population has a denominator of 17 for ORR despite a listed population size of 19?",
+    "answer": "The \"rrPMBCL (19)\" population has an ORR of 7/17.",
+    "evidence_hint": "Compare the population size (n) to the denominator in the ORR n (%) column."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Property Section Rates and Factors",
+    "evidence_hint": "Top of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the date listed at the bottom of the page?",
+    "answer": "01/23/2025",
+    "evidence_hint": "Bottom center of the page"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for Building Type 1?",
+    "answer": "Detached Garages",
+    "evidence_hint": "Row for Type 1, Description column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 1 factor for Type 2 One Story Barn?",
+    "answer": "1.398",
+    "evidence_hint": "Row for Type 2, Peril 1 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 2 factor for Type 3 Two Story Barn (sidewalls >=16)?",
+    "answer": "1.020",
+    "evidence_hint": "Row for Type 3, Peril 2 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Farm factor for Peril 3 for Type 4?",
+    "answer": "0.854",
+    "evidence_hint": "Row for Type 4, Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Farm w/ Restriction factor for Peril 3 for Type 5?",
+    "answer": "0.319",
+    "evidence_hint": "Row for Type 5, Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Farm w/o Restriction factor for Peril 3 for Type 6?",
+    "answer": "1.467",
+    "evidence_hint": "Row for Type 6, Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 4 factor for Type 7?",
+    "answer": "2.129",
+    "evidence_hint": "Row for Type 7, Peril 4 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 5 factor for Type 8?",
+    "answer": "0.900",
+    "evidence_hint": "Row for Type 8, Peril 5 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Perils 6-8 factor for Type 9?",
+    "answer": "NA",
+    "evidence_hint": "Row for Type 9, Perils 6-8 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the description for Type 10?",
+    "answer": "Pole Shed, Fully Enclosed",
+    "evidence_hint": "Row for Type 10, Description column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 1 factor for Type 11?",
+    "answer": "0.414",
+    "evidence_hint": "Row for Type 11, Peril 1 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 2 factor for Type 12?",
+    "answer": "0.550",
+    "evidence_hint": "Row for Type 12, Peril 2 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Non-Farm factor for Peril 3 for Type 13?",
+    "answer": "0.201",
+    "evidence_hint": "Row for Type 13, Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Farm w/ Restriction factor for Peril 3 for Type 14?",
+    "answer": "0.201",
+    "evidence_hint": "Row for Type 14, Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Farm w/o Restriction factor for Peril 3 for Type 15?",
+    "answer": "1.886",
+    "evidence_hint": "Row for Type 15, Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 4 factor for Type 16?",
+    "answer": "2.600",
+    "evidence_hint": "Row for Type 16, Peril 4 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Peril 5 factor for Type 17?",
+    "answer": "0.400",
+    "evidence_hint": "Row for Type 17, Peril 5 column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the footnote regarding the 'Cosmetic Damage Buyback' endorsement?",
+    "answer": "*When the 'Cosmetic Damage Buyback' endorsement is added to an outbuilding at a farm location, use the Peril 3 'Farm w/o Restriction' factors.",
+    "evidence_hint": "Footnote at the bottom of the table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 1 factor for the building type described as 'All Metal Building'?",
+    "answer": "1.250",
+    "evidence_hint": "Find 'All Metal Building' (Type 18), look at Peril 1 column"
+  },
+  {
+    "level": "L2",
+    "question": "For 'Concrete Building', what is the Peril 2 factor?",
+    "answer": "0.900",
+    "evidence_hint": "Find 'Concrete Building' (Type 19), look at Peril 2 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Non-Farm factor for 'Swine Confinement Pkg, Turn-Key'?",
+    "answer": "0.541",
+    "evidence_hint": "Find 'Swine Confinement Pkg, Turn-Key' (Type 20), look at Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Farm w/ Restriction factor for 'Pole Swine Finishing Barn, Single-Pole Roof'?",
+    "answer": "0.289",
+    "evidence_hint": "Find 'Pole Swine Finishing Barn, Single-Pole Roof' (Type 21), look at Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Farm w/o Restriction factor for 'Pole Cage Laying House'?",
+    "answer": "1.244",
+    "evidence_hint": "Find 'Pole Cage Laying House' (Type 22), look at Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 4 factor for 'Concrete Block Dairy Parlors'?",
+    "answer": "2.250",
+    "evidence_hint": "Find 'Concrete Block Dairy Parlors' (Type 23), look at Peril 4 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 5 factor for 'Metal Bulk Bins'?",
+    "answer": "0.479",
+    "evidence_hint": "Find 'Metal Bulk Bins' (Type 24), look at Peril 5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Perils 6-8 factor for 'Ag Fences & Corrals'?",
+    "answer": "NA",
+    "evidence_hint": "Find 'Ag Fences & Corrals' (Type 25), look at Perils 6-8 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 1 factor for 'Power Poles'?",
+    "answer": "0.334",
+    "evidence_hint": "Find 'Power Poles' (Type 26), look at Peril 1 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 2 factor for 'Misc. Building'?",
+    "answer": "2.000",
+    "evidence_hint": "Find 'Misc. Building' (Type 27), look at Peril 2 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Non-Farm factor for 'Swimming Pools, Patios, Driveways, Sidewalks'?",
+    "answer": "0.300",
+    "evidence_hint": "Find 'Swimming Pools, Patios, Driveways, Sidewalks' (Type 28), look at Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Farm w/ Restriction factor for 'Appurtenant Structures'?",
+    "answer": "NA",
+    "evidence_hint": "Find 'Appurtenant Structures' (Type 29), look at Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Farm w/o Restriction factor for 'Turkey Buildings'?",
+    "answer": "1.244",
+    "evidence_hint": "Find 'Turkey Buildings' (Type 30), look at Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 4 factor for 'All Other Poultry Buildings'?",
+    "answer": "2.492",
+    "evidence_hint": "Find 'All Other Poultry Buildings' (Type 31), look at Peril 4 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 5 factor for 'Hoop Building'?",
+    "answer": "1.000",
+    "evidence_hint": "Find 'Hoop Building' (Type 32), look at Peril 5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Perils 6-8 factor for 'Greenhouse'?",
+    "answer": "NA",
+    "evidence_hint": "Find 'Greenhouse' (Type 33), look at Perils 6-8 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 1 factor for 'Permanently Mounted Tanks'?",
+    "answer": "0.150",
+    "evidence_hint": "Find 'Permanently Mounted Tanks' (Type 34), look at Peril 1 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 2 factor for 'Residential Fence'?",
+    "answer": "0.750",
+    "evidence_hint": "Find 'Residential Fence' (Type 35), look at Peril 2 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Non-Farm factor for 'Buildings without a Permanent Foundation'?",
+    "answer": "1.100",
+    "evidence_hint": "Find 'Buildings without a Permanent Foundation' (Type 36), look at Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Farm w/ Restriction factor for 'Generators & Solar Panels'?",
+    "answer": "0.900",
+    "evidence_hint": "Find 'Generators & Solar Panels' (Type 37), look at Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L2",
+    "question": "Which building type has a description of 'Detached Garages' and what is its Peril 4 factor?",
+    "answer": "Type 1, with a factor of 3.036.",
+    "evidence_hint": "Find 'Detached Garages', identify as Type 1, look at Peril 4 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the description of Type 13 and its Peril 5 factor?",
+    "answer": "Steel Glass-Lined Silos, with a factor of 0.127.",
+    "evidence_hint": "Find Type 13, look at Description and Peril 5 columns"
+  },
+  {
+    "level": "L2",
+    "question": "For Type 27, what is the description and the Peril 1 factor?",
+    "answer": "Misc. Building, with a factor of 1.160.",
+    "evidence_hint": "Find Type 27, look at Description and Peril 1 columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 2 factor for Type 33 Greenhouse?",
+    "answer": "1.900",
+    "evidence_hint": "Find Type 33 Greenhouse, look at Peril 2 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 3 Farm w/o Restriction factor for Type 37 Generators & Solar Panels?",
+    "answer": "0.990",
+    "evidence_hint": "Find Type 37 Generators & Solar Panels, look at Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 4 factor for Type 29 Appurtenant Structures?",
+    "answer": "NA",
+    "evidence_hint": "Find Type 29 Appurtenant Structures, look at Peril 4 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 5 factor for Type 30 Turkey Buildings?",
+    "answer": "1.047",
+    "evidence_hint": "Find Type 30 Turkey Buildings, look at Peril 5 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Perils 6-8 factor for Type 31 All Other Poultry Buildings?",
+    "answer": "NA",
+    "evidence_hint": "Find Type 31 All Other Poultry Buildings, look at Perils 6-8 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 1 factor for Type 32 Hoop Building?",
+    "answer": "1.000",
+    "evidence_hint": "Find Type 32 Hoop Building, look at Peril 1 column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Peril 2 factor for Type 34 Permanently Mounted Tanks?",
+    "answer": "1.000",
+    "evidence_hint": "Find Type 34 Permanently Mounted Tanks, look at Peril 2 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 1 factor, and what is the value?",
+    "answer": "Type 9, with a factor of 1.510.",
+    "evidence_hint": "Compare all values in the Peril 1 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the lowest Peril 1 factor (excluding NA), and what is the value?",
+    "answer": "Type 28, with a factor of 0.082.",
+    "evidence_hint": "Compare all values in the Peril 1 column"
+  },
+  {
+    "level": "L3",
+    "question": "How many building types have a Peril 1 factor greater than or equal to 1.400?",
+    "answer": "Three building types (Type 3, Type 9, and Type 10).",
+    "evidence_hint": "Count values >= 1.400 in the Peril 1 column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Peril 1 factor between Type 2 One Story Barn and Type 3 Two Story Barn (sidewalls >=16)?",
+    "answer": "0.085 (1.483 - 1.398).",
+    "evidence_hint": "Subtract Type 2 Peril 1 from Type 3 Peril 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 2 factor, and what is the value?",
+    "answer": "Type 32, with a factor of 2.500.",
+    "evidence_hint": "Compare all values in the Peril 2 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have the lowest Peril 2 factor (excluding NA), and what is the value?",
+    "answer": "Type 20, Type 30, and Type 31, with a factor of 0.225.",
+    "evidence_hint": "Compare all values in the Peril 2 column"
+  },
+  {
+    "level": "L3",
+    "question": "Are the Peril 2 factors for Type 30 Turkey Buildings and Type 31 All Other Poultry Buildings the same?",
+    "answer": "Yes, both have a Peril 2 factor of 0.225.",
+    "evidence_hint": "Compare Peril 2 values for Type 30 and Type 31"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 1 and Peril 2 factors for Type 1 Detached Garages?",
+    "answer": "1.400 (0.750 + 0.650).",
+    "evidence_hint": "Add Peril 1 and Peril 2 values for Type 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 3 Non-Farm factor?",
+    "answer": "Type 33, with a factor of 2.500.",
+    "evidence_hint": "Compare all values in the Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have the lowest Peril 3 Non-Farm factor (excluding NA)?",
+    "answer": "Type 13 and Type 14, with a factor of 0.201.",
+    "evidence_hint": "Compare all values in the Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L3",
+    "question": "How many building types have a Peril 3 Non-Farm factor of exactly 1.000?",
+    "answer": "Two building types (Type 10 and Type 27).",
+    "evidence_hint": "Count values equal to 1.000 in the Peril 3 Non-Farm column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Peril 3 Non-Farm factor between Type 36 and Type 37?",
+    "answer": "0.200 (1.100 - 0.900).",
+    "evidence_hint": "Subtract Type 37 Peril 3 Non-Farm from Type 36 Peril 3 Non-Farm"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 3 Farm w/ Restriction factor?",
+    "answer": "Type 33, with a factor of 2.500.",
+    "evidence_hint": "Compare all values in the Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the lowest Peril 3 Farm w/ Restriction factor (excluding NA)?",
+    "answer": "Type 24, with a factor of 0.176.",
+    "evidence_hint": "Compare all values in the Peril 3 Farm w/ Restriction column"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Peril 3 Farm w/ Restriction factor for Type 1 Detached Garages higher or lower than for Type 27 Misc. Building?",
+    "answer": "Higher (1.800 vs 0.800).",
+    "evidence_hint": "Compare Peril 3 Farm w/ Restriction values for Type 1 and Type 27"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 3 Farm w/ Restriction factors for Type 11 and Type 12?",
+    "answer": "0.709 (0.282 + 0.427).",
+    "evidence_hint": "Add Peril 3 Farm w/ Restriction values for Type 11 and Type 12"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 3 Farm w/o Restriction factor?",
+    "answer": "Type 1, with a factor of 3.300.",
+    "evidence_hint": "Compare all values in the Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the lowest Peril 3 Farm w/o Restriction factor (excluding NA)?",
+    "answer": "Type 13, with a factor of 0.221.",
+    "evidence_hint": "Compare all values in the Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L3",
+    "question": "How many building types have a Peril 3 Farm w/o Restriction factor greater than 2.000?",
+    "answer": "Seven building types (Type 1, 9, 10, 18, 27, 33, 36).",
+    "evidence_hint": "Count values > 2.000 in the Peril 3 Farm w/o Restriction column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Peril 3 Farm w/o Restriction factor between Type 32 and Type 33?",
+    "answer": "1.980 (2.750 - 0.770).",
+    "evidence_hint": "Subtract Type 32 Peril 3 Farm w/o Restriction from Type 33 Peril 3 Farm w/o Restriction"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 4 factor?",
+    "answer": "Type 1, with a factor of 3.036.",
+    "evidence_hint": "Compare all values in the Peril 4 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the lowest Peril 4 factor (excluding NA)?",
+    "answer": "Type 37, with a factor of 0.150.",
+    "evidence_hint": "Compare all values in the Peril 4 column"
+  },
+  {
+    "level": "L3",
+    "question": "Are the Peril 4 factors for Type 12 Wood Frame Corn Crib and Type 16 Frame Grainary the same?",
+    "answer": "Yes, both have a factor of 2.600.",
+    "evidence_hint": "Compare Peril 4 values for Type 12 and Type 16"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 4 factors for Type 25 and Type 26?",
+    "answer": "3.770 (1.885 + 1.885).",
+    "evidence_hint": "Add Peril 4 values for Type 25 and Type 26"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the highest Peril 5 factor?",
+    "answer": "Type 34, with a factor of 2.000.",
+    "evidence_hint": "Compare all values in the Peril 5 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has the lowest Peril 5 factor (excluding NA)?",
+    "answer": "Type 14, with a factor of 0.016.",
+    "evidence_hint": "Compare all values in the Peril 5 column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Peril 5 factor between Type 18 All Metal Building and Type 19 Concrete Building?",
+    "answer": "0.151 (1.050 - 0.899).",
+    "evidence_hint": "Subtract Type 19 Peril 5 from Type 18 Peril 5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the Perils 6-8 factor for all building types listed?",
+    "answer": "NA.",
+    "evidence_hint": "Observe the Perils 6-8 column for all rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has NA for all factors?",
+    "answer": "Type 29 Appurtenant Structures.",
+    "evidence_hint": "Scan all rows for one with NA in every factor column"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Peril 1 factor of Type 5 and Type 6. Which is higher?",
+    "answer": "Type 5 is higher (0.705 vs 0.475).",
+    "evidence_hint": "Compare Peril 1 values for Type 5 and Type 6"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 1 factors for Type 2, Type 3, and Type 4?",
+    "answer": "4.279 (1.398 + 1.483 + 1.398).",
+    "evidence_hint": "Add Peril 1 values for Type 2, Type 3, and Type 4"
+  },
+  {
+    "level": "L3",
+    "question": "Which factor is higher for Type 10 Pole Shed, Fully Enclosed: Peril 1 or Peril 2?",
+    "answer": "Peril 1 is higher (1.500 vs 1.200).",
+    "evidence_hint": "Compare Peril 1 and Peril 2 values for Type 10"
+  },
+  {
+    "level": "L3",
+    "question": "For Type 13 Steel Glass-Lined Silos, are the Peril 3 Non-Farm and Farm w/ Restriction factors identical?",
+    "answer": "Yes, both are 0.201.",
+    "evidence_hint": "Compare Peril 3 Non-Farm and Farm w/ Restriction values for Type 13"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Peril 3 Farm w/o Restriction factor to the Peril 3 Farm w/ Restriction factor for Type 28?",
+    "answer": "1 (0.300 / 0.300).",
+    "evidence_hint": "Divide Peril 3 Farm w/o Restriction by Peril 3 Farm w/ Restriction for Type 28"
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the Peril 1 and Peril 2 factors for Type 32 Hoop Building?",
+    "answer": "2.500 (1.000 * 2.500).",
+    "evidence_hint": "Multiply Peril 1 and Peril 2 values for Type 32"
+  },
+  {
+    "level": "L3",
+    "question": "How many building types have the word 'Barn' in their description?",
+    "answer": "Four building types (Type 2, 3, 4, 21).",
+    "evidence_hint": "Count occurrences of 'Barn' in the Description column"
+  },
+  {
+    "level": "L3",
+    "question": "How many building types have the word 'Pole' in their description?",
+    "answer": "Seven building types (Type 5, 7, 9, 10, 21, 22, 26).",
+    "evidence_hint": "Count occurrences of 'Pole' in the Description column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of building types listed in the table?",
+    "answer": "37 building types.",
+    "evidence_hint": "Count the number of rows in the Building Type column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have a Peril 4 factor of 2.129?",
+    "answer": "Type 5, Type 6, and Type 7.",
+    "evidence_hint": "Find all rows with 2.129 in the Peril 4 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have a Peril 5 factor of 1.895?",
+    "answer": "Type 5, Type 6, and Type 7.",
+    "evidence_hint": "Find all rows with 1.895 in the Peril 5 column"
+  },
+  {
+    "level": "L3",
+    "question": "For Type 33 Greenhouse, which Peril has the highest factor?",
+    "answer": "Peril 3 Farm w/o Restriction, with a factor of 2.750.",
+    "evidence_hint": "Compare all factor columns for Type 33"
+  },
+  {
+    "level": "L3",
+    "question": "For Type 1 Detached Garages, which Peril has the lowest numerical factor?",
+    "answer": "Peril 5, with a factor of 0.458.",
+    "evidence_hint": "Compare all factor columns for Type 1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Peril 1 factors among all building types (excluding NA)?",
+    "answer": "1.428 (1.510 - 0.082).",
+    "evidence_hint": "Subtract the lowest Peril 1 value from the highest Peril 1 value"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Peril 2 factors among all building types (excluding NA)?",
+    "answer": "2.275 (2.500 - 0.225).",
+    "evidence_hint": "Subtract the lowest Peril 2 value from the highest Peril 2 value"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have the same factor (0.318) for Peril 3 Non-Farm, Farm w/ Restriction, and Farm w/o Restriction?",
+    "answer": "Type 25 and Type 26.",
+    "evidence_hint": "Find rows where all three Peril 3 columns equal 0.318"
+  },
+  {
+    "level": "L3",
+    "question": "For Type 14 Concrete Stave Silos, what is the difference between the Peril 1 and Peril 5 factors?",
+    "answer": "1.132 (1.148 - 0.016).",
+    "evidence_hint": "Subtract Peril 5 from Peril 1 for Type 14"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have a Peril 2 factor of 0.900?",
+    "answer": "Type 2, Type 19, and Type 37.",
+    "evidence_hint": "Find all rows with 0.900 in the Peril 2 column"
+  },
+  {
+    "level": "L3",
+    "question": "Which building types have a Peril 1 factor of 0.746?",
+    "answer": "Type 20, Type 21, Type 22, Type 30, and Type 31.",
+    "evidence_hint": "Find all rows with 0.746 in the Peril 1 column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Peril 5 factors for all 'Swine' related buildings (Types 5, 6, 7, 20, 21)?",
+    "answer": "7.779 (1.895 + 1.895 + 1.895 + 1.047 + 1.047).",
+    "evidence_hint": "Identify rows with 'Swine' in description, add their Peril 5 values"
+  },
+  {
+    "level": "L3",
+    "question": "Which building type has a Peril 1 factor of 0.082?",
+    "answer": "Type 28 Swimming Pools, Patios, Driveways, Sidewalks.",
+    "evidence_hint": "Find the row with 0.082 in the Peril 1 column"
+  }
+]

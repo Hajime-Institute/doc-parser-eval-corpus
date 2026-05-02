@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "548",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who are the authors listed at the top right of the page?",
+    "answer": "P. DHAR and G. KAUR.",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What does TABLE 2 measure?",
+    "answer": "Enzyme and specific activity of Metarhizium anisopliae isolates in the four different media on day 2.",
+    "evidence_hint": "Title of TABLE 2."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units used for Enzyme activity in the tables?",
+    "answer": "U/ml",
+    "evidence_hint": "Subheading under Enzyme activity in all tables."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units used for Specific activity in the tables?",
+    "answer": "U/mg",
+    "evidence_hint": "Subheading under Specific activity in all tables."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Enzyme activity of UM1 in medium MI on day 2?",
+    "answer": "2.71bF",
+    "evidence_hint": "TABLE 2, Enzyme activity, row MI, column UM1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Specific activity of UM2 in medium MII on day 2?",
+    "answer": "0.02bI",
+    "evidence_hint": "TABLE 2, Specific activity, row MII, column UM2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Enzyme activity of UM13 in medium MIII on day 4?",
+    "answer": "7.33bE",
+    "evidence_hint": "TABLE 3, Enzyme activity, row MIII, column UM13."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Specific activity of AR1 in medium MIV on day 6?",
+    "answer": "0.06cI",
+    "evidence_hint": "TABLE 4, Specific activity, row MIV, column AR1."
+  },
+  {
+    "level": "L1",
+    "question": "What statistical test is used to determine equivalent values in the tables?",
+    "answer": "Tukey's test",
+    "evidence_hint": "Footnotes below each table."
+  },
+  {
+    "level": "L1",
+    "question": "What do lower case alphabets in the columns indicate?",
+    "answer": "Values followed by the same lower case alphabets in the column are statistically equivalent.",
+    "evidence_hint": "Footnotes below each table."
+  },
+  {
+    "level": "L1",
+    "question": "What do upper case alphabets in a row indicate?",
+    "answer": "Values followed by the same upper case alphabets in a row are statistically equivalent.",
+    "evidence_hint": "Footnotes below each table."
+  },
+  {
+    "level": "L1",
+    "question": "Which fungus is mentioned in relation to the study by Sandhya et al. (2004)?",
+    "answer": "Trichoderma harzianum",
+    "evidence_hint": "Text paragraph at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "Which medium constituted colloidal chitin as a carbon source and yeast extract as a nitrogen source?",
+    "answer": "Medium III",
+    "evidence_hint": "Text paragraph at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What does GlcNAc do according to the text?",
+    "answer": "It can directly induce the chitinase gene.",
+    "evidence_hint": "Text paragraph at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Enzyme activity of UM7 in medium MIV on day 6?",
+    "answer": "8.31bB",
+    "evidence_hint": "TABLE 4, Enzyme activity, row MIV, column UM7."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Specific activity of UM11 in medium MI on day 4?",
+    "answer": "0.09dD",
+    "evidence_hint": "TABLE 3, Specific activity, row MI, column UM11."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Enzyme activity of UM5 in medium MII on day 2?",
+    "answer": "1.09cF",
+    "evidence_hint": "TABLE 2, Enzyme activity, row MII, column UM5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Specific activity of UM9 in medium MIII on day 6?",
+    "answer": "1.36bB",
+    "evidence_hint": "TABLE 4, Specific activity, row MIII, column UM9."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Enzyme activity of AR1 in medium MI on day 4?",
+    "answer": "5.43aD",
+    "evidence_hint": "TABLE 3, Enzyme activity, row MI, column AR1."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Enzyme activity of UM1 in MI on day 2 and day 4.",
+    "answer": "On day 2 it is 2.71bF, and on day 4 it is 3.6bF.",
+    "evidence_hint": "TABLE 2 and TABLE 3, Enzyme activity, row MI, column UM1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Specific activity for UM3 in MIII across days 2, 4, and 6?",
+    "answer": "Day 2 is 0.05aG, day 4 is 0.08aH, and day 6 is 0.09bG.",
+    "evidence_hint": "TABLE 2, 3, and 4, Specific activity, row MIII, column UM3."
+  },
+  {
+    "level": "L2",
+    "question": "Which isolate has an Enzyme activity of 15.74aA in MIII on day 2?",
+    "answer": "UM12",
+    "evidence_hint": "TABLE 2, Enzyme activity, row MIII."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Specific activity of UM10 in MII on day 4 and day 6.",
+    "answer": "On day 4 it is 0.75bED, and on day 6 it is 1.32aE.",
+    "evidence_hint": "TABLE 3 and TABLE 4, Specific activity, row MII, column UM10."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what are the Enzyme activity and Specific activity for AR1 in medium MIII?",
+    "answer": "The Enzyme activity is 7.06aB and the Specific activity is 0.15bF.",
+    "evidence_hint": "TABLE 4, row MIII, column AR1 for both sections."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Enzyme activity of UM6 in MI on day 2, and what is its Specific activity on the same day?",
+    "answer": "The Enzyme activity is 4.30aE and the Specific activity is 0.67aA.",
+    "evidence_hint": "TABLE 2, row MI, column UM6 for both sections."
+  },
+  {
+    "level": "L2",
+    "question": "Look at Table 3, medium MIV. What is the Enzyme activity for UM8 and UM9?",
+    "answer": "UM8 is 3.64aGH and UM9 is 12.43aA.",
+    "evidence_hint": "TABLE 3, Enzyme activity, row MIV, columns UM8 and UM9."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what supports mycelial growth and enhances initial growth leading to more chitinase production?",
+    "answer": "Either Yeast extract or the presence of oligomers of GlcNAc.",
+    "evidence_hint": "Text paragraph at the bottom right."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, which medium and isolate combination yields a Specific activity of 5.90aA?",
+    "answer": "Medium MII with isolate UM11.",
+    "evidence_hint": "TABLE 2, Specific activity section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Enzyme activity of UM12 in MII on day 2 and day 6?",
+    "answer": "On day 2 it is 7.98bA, and on day 6 it is 8.88aB.",
+    "evidence_hint": "TABLE 2 and TABLE 4, Enzyme activity, row MII, column UM12."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Specific activity of UM4 in MI for day 2 and day 6.",
+    "answer": "On day 2 it is 0.12bC, and on day 6 it is 0.11bB.",
+    "evidence_hint": "TABLE 2 and TABLE 4, Specific activity, row MI, column UM4."
+  },
+  {
+    "level": "L2",
+    "question": "For isolate UM7, what is the Enzyme activity in MIII on day 4 versus day 6?",
+    "answer": "On day 4 it is 13.03aB, and on day 6 it is 14.86aA.",
+    "evidence_hint": "TABLE 3 and TABLE 4, Enzyme activity, row MIII, column UM7."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Enzyme activities for UM11 in MIV on day 2, 4, and 6?",
+    "answer": "Day 2 is 2.71bD, day 4 is 7.00bB, and day 6 is 8.34bB.",
+    "evidence_hint": "TABLE 2, 3, and 4, Enzyme activity, row MIV, column UM11."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what is the Specific activity for UM5 in MI and MII?",
+    "answer": "In MI it is 0.09bB, and in MII it is 1.06aF.",
+    "evidence_hint": "TABLE 4, Specific activity, rows MI and MII, column UM5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Enzyme activity of AR1 in MII on day 2 and day 4?",
+    "answer": "On day 2 it is 2.40bC, and on day 4 it is 3.26aFG.",
+    "evidence_hint": "TABLE 2 and TABLE 3, Enzyme activity, row MII, column AR1."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Specific activity of UM8 in MIII on day 2 and day 4.",
+    "answer": "On day 2 it is 0.13bE, and on day 4 it is 0.25cF.",
+    "evidence_hint": "TABLE 2 and TABLE 3, Specific activity, row MIII, column UM8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Enzyme activity of UM2 in MI on day 4 and day 6?",
+    "answer": "On day 4 it is 5.97bC, and on day 6 it is 5.43bB.",
+    "evidence_hint": "TABLE 3 and TABLE 4, Enzyme activity, row MI, column UM2."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what are the Specific activities for UM13 in MI and MIV?",
+    "answer": "In MI it is 0.18bB, and in MIV it is 0.18bDE.",
+    "evidence_hint": "TABLE 2, Specific activity, rows MI and MIV, column UM13."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Enzyme activity of UM10 in MIII on day 2 and day 6?",
+    "answer": "On day 2 it is 15.20aA, and on day 6 it is 13.06aA.",
+    "evidence_hint": "TABLE 2 and TABLE 4, Enzyme activity, row MIII, column UM10."
+  },
+  {
+    "level": "L2",
+    "question": "Look at Table 3, medium MI. What are the Specific activities for UM1 and UM2?",
+    "answer": "UM1 is 0.33aA and UM2 is 0.10aC.",
+    "evidence_hint": "TABLE 3, Specific activity, row MI, columns UM1 and UM2."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what is the Enzyme activity for UM4 in MIII and MIV?",
+    "answer": "In MIII it is 5.43aC, and in MIV it is 4.80aD.",
+    "evidence_hint": "TABLE 4, Enzyme activity, rows MIII and MIV, column UM4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Specific activity of UM6 in MII on day 2 and day 6?",
+    "answer": "On day 2 it is 0.42aG, and on day 6 it is 0.90aD.",
+    "evidence_hint": "TABLE 2 and TABLE 4, Specific activity, row MII, column UM6."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Enzyme activity of UM9 in MI on day 4 and day 6.",
+    "answer": "On day 4 it is 4.32bE, and on day 6 it is 5.59cB.",
+    "evidence_hint": "TABLE 3 and TABLE 4, Enzyme activity, row MI, column UM9."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Specific activity of UM12 in MIV on day 2 and day 4?",
+    "answer": "On day 2 it is 0.65bA, and on day 4 it is 0.71bB.",
+    "evidence_hint": "TABLE 2 and TABLE 3, Specific activity, row MIV, column UM12."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 2, what are the Enzyme activities for UM3 in MII and MIII?",
+    "answer": "In MII it is 1.09cF, and in MIII it is 2.17bI.",
+    "evidence_hint": "TABLE 2, Enzyme activity, rows MII and MIII, column UM3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Specific activity of AR1 in MI on day 2 and day 6?",
+    "answer": "On day 2 it is 0.11aC, and on day 6 it is 0.06cD.",
+    "evidence_hint": "TABLE 2 and TABLE 4, Specific activity, row MI, column AR1."
+  },
+  {
+    "level": "L2",
+    "question": "Find the Enzyme activity of UM5 in MIV on day 4 and day 6.",
+    "answer": "On day 4 it is 3.26bH, and on day 6 it is 2.70aE.",
+    "evidence_hint": "TABLE 3 and TABLE 4, Enzyme activity, row MIV, column UM5."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 3, what is the Specific activity for UM7 in MIII and MIV?",
+    "answer": "In MIII it is 1.62aB, and in MIV it is 1.15aA.",
+    "evidence_hint": "TABLE 3, Specific activity, rows MIII and MIV, column UM7."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Enzyme activity of UM13 in MI on day 2 and day 6?",
+    "answer": "On day 2 it is 5.29cC, and on day 6 it is 7.48dA.",
+    "evidence_hint": "TABLE 2 and TABLE 4, Enzyme activity, row MI, column UM13."
+  },
+  {
+    "level": "L2",
+    "question": "Look at Table 4, medium MII. What are the Specific activities for UM8 and UM9?",
+    "answer": "UM8 is 1.38aE and UM9 is 3.71aB.",
+    "evidence_hint": "TABLE 4, Specific activity, row MII, columns UM8 and UM9."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, which isolate has the highest Enzyme activity in medium MIII?",
+    "answer": "UM12, with a value of 15.74aA.",
+    "evidence_hint": "Compare all values in TABLE 2, Enzyme activity, row MIII."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which isolate has the highest Specific activity in medium MII?",
+    "answer": "UM13, with a value of 23.93aA.",
+    "evidence_hint": "Compare all values in TABLE 4, Specific activity, row MII."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Enzyme activity for UM1 in MI between day 6 and day 2.",
+    "answer": "The difference is 0.55 U/ml (3.26bc - 2.71bF).",
+    "evidence_hint": "TABLE 4 (3.26) minus TABLE 2 (2.71) for MI, UM1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MIV, which isolate has the lowest Enzyme activity?",
+    "answer": "UM6, with a value of 2.17aI.",
+    "evidence_hint": "Compare all values in TABLE 3, Enzyme activity, row MIV."
+  },
+  {
+    "level": "L3",
+    "question": "Across all days (2, 4, 6), does the Enzyme activity of UM1 in MIV strictly increase, strictly decrease, or fluctuate?",
+    "answer": "It strictly increases (from 5.90aAB to 6.50aC to 10.31aA).",
+    "evidence_hint": "TABLE 2, 3, 4, Enzyme activity, row MIV, column UM1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MI, how many isolates have an Enzyme activity greater than 5.00 U/ml?",
+    "answer": "Five isolates (UM2, UM7, UM12, UM13, AR1).",
+    "evidence_hint": "Count values > 5.00 in TABLE 2, Enzyme activity, row MI."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, compare the Specific activity of UM13 across the four media. Which medium yields the highest value?",
+    "answer": "Medium MII yields the highest value (23.93aA).",
+    "evidence_hint": "Compare MI, MII, MIII, MIV for UM13 in TABLE 4 Specific activity."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Enzyme activity of UM1 across the four media on day 2?",
+    "answer": "The average is 2.83 U/ml.",
+    "evidence_hint": "Sum of MI(2.71), MII(0.54), MIII(2.17), MIV(5.90) divided by 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, which medium shows the highest Enzyme activity for UM10?",
+    "answer": "Medium MIII, with a value of 17.92aA.",
+    "evidence_hint": "Compare MI, MII, MIII, MIV for UM10 in TABLE 3 Enzyme activity."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, why might Medium III show maximum chitinase activity?",
+    "answer": "Because it constitutes colloidal chitin as a carbon source and yeast extract as a nitrogen source.",
+    "evidence_hint": "Text paragraph at the bottom left."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, Specific activity, which isolate in MII has a significantly higher value than all others in that row?",
+    "answer": "UM11, with a value of 5.90aA.",
+    "evidence_hint": "Compare all values in TABLE 2, Specific activity, row MII."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Enzyme activity of AR1 across all four media on day 6.",
+    "answer": "The total is 22.19 U/ml.",
+    "evidence_hint": "Sum of MI(4.89), MII(5.90), MIII(7.06), MIV(4.34) in TABLE 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MIII, rank the top three isolates by Enzyme activity from highest to lowest.",
+    "answer": "UM7 (14.86aA), UM10 (13.06aA), UM11 (12.22aA).",
+    "evidence_hint": "Sort values in TABLE 4, Enzyme activity, row MIII."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Specific activity of UM7 in MIII change from day 2 to day 6?",
+    "answer": "It increases by 0.88 U/mg (from 0.18bE to 1.06aB).",
+    "evidence_hint": "TABLE 4 (1.06) minus TABLE 2 (0.18) for MIII, UM7."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MI, which isolate has the lowest Specific activity?",
+    "answer": "UM9, with a value of 0.04cE.",
+    "evidence_hint": "Compare all values in TABLE 3, Specific activity, row MI."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Enzyme activity of UM12 in MIII on day 2, day 4, and day 6. When is it highest?",
+    "answer": "It is highest on day 2 (15.74aA).",
+    "evidence_hint": "Compare 15.74 (day 2), 14.60 (day 4), 7.53 (day 6)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MIV, which isolates have a Specific activity of exactly 0.13 U/mg?",
+    "answer": "UM4 and UM5.",
+    "evidence_hint": "Find values equal to 0.13 in TABLE 2, Specific activity, row MIV."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Enzyme activity of UM10 in MIII to MII on day 4?",
+    "answer": "Approximately 3.06 (17.92 / 5.86).",
+    "evidence_hint": "Divide MIII (17.92) by MII (5.86) for UM10 in TABLE 3."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which isolate has the highest Enzyme activity in medium MI?",
+    "answer": "UM10, with a value of 7.87bA.",
+    "evidence_hint": "Compare all values in TABLE 4, Enzyme activity, row MI."
+  },
+  {
+    "level": "L3",
+    "question": "Across all tables, what is the absolute highest Specific activity recorded, and for which isolate/medium/day?",
+    "answer": "23.93aA for UM13 in medium MII on day 6.",
+    "evidence_hint": "Scan all Specific activity sections across all three tables."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MI, what is the difference between the highest and lowest Enzyme activity?",
+    "answer": "The difference is 5.19 U/ml (7.05 - 1.86).",
+    "evidence_hint": "Max (UM2: 7.05) minus Min (UM9: 1.86) in TABLE 2 MI."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MII, which isolates have an Enzyme activity below 2.00 U/ml?",
+    "answer": "UM1, UM2, and UM3.",
+    "evidence_hint": "Find values < 2.00 in TABLE 3, Enzyme activity, row MII."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of Specific activities for UM1 across all four media on day 4.",
+    "answer": "The sum is 0.74 U/mg.",
+    "evidence_hint": "Sum of MI(0.33), MII(0.09), MIII(0.13), MIV(0.19) in TABLE 3."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MIV, which isolate has the lowest Specific activity?",
+    "answer": "UM6, with a value of 0.04bI.",
+    "evidence_hint": "Compare all values in TABLE 4, Specific activity, row MIV."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Enzyme activity of UM8 in MI across days 2, 4, and 6. Does it strictly increase, strictly decrease, or fluctuate?",
+    "answer": "It strictly increases (2.31 to 4.57 to 5.55).",
+    "evidence_hint": "TABLE 2, 3, 4, Enzyme activity, row MI, column UM8."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MIII, which isolate has the lowest Specific activity?",
+    "answer": "UM1, with a value of 0.07cG.",
+    "evidence_hint": "Compare all values in TABLE 2, Specific activity, row MIII."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Specific activity between UM11 and UM12 in MII on day 2?",
+    "answer": "The difference is 4.23 U/mg (5.90 - 1.67).",
+    "evidence_hint": "TABLE 2, Specific activity, row MII, UM11 (5.90) minus UM12 (1.67)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MIV, rank the isolates UM1, UM2, and UM3 by Enzyme activity from highest to lowest.",
+    "answer": "UM2 (7.60bB), UM1 (6.50aC), UM3 (2.71aI).",
+    "evidence_hint": "Sort values for UM1, UM2, UM3 in TABLE 3, Enzyme activity, row MIV."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Enzyme activity for UM5 across days 2, 4, and 6 in medium MI.",
+    "answer": "The total is 11.90 U/ml.",
+    "evidence_hint": "Sum of Day 2(4.30), Day 4(3.80), Day 6(3.80) in MI."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MIII, how many isolates have a Specific activity greater than 1.00 U/mg?",
+    "answer": "Five isolates (UM7, UM9, UM10, UM11, UM13).",
+    "evidence_hint": "Count values > 1.00 in TABLE 4, Specific activity, row MIII."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MIV, which isolate has the highest Enzyme activity?",
+    "answer": "UM2, with a value of 6.50aA.",
+    "evidence_hint": "Compare all values in TABLE 2, Enzyme activity, row MIV."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Specific activity of AR1 in MIII across days 2, 4, and 6. What is the trend?",
+    "answer": "It fluctuates (decreases from 0.15 to 0.10, then increases back to 0.15).",
+    "evidence_hint": "TABLE 2, 3, 4, Specific activity, row MIII, column AR1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MI, what is the difference between the Enzyme activity of UM12 and UM13?",
+    "answer": "The difference is 2.33 U/ml (8.92 - 6.59).",
+    "evidence_hint": "TABLE 3, Enzyme activity, row MI, UM12 (8.92) minus UM13 (6.59)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average Specific activity of UM2 across the four media on day 6.",
+    "answer": "The average is 0.1575 U/mg.",
+    "evidence_hint": "Sum of MI(0.10), MII(0.29), MIII(0.13), MIV(0.11) divided by 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MII, which isolate has the lowest Enzyme activity?",
+    "answer": "UM1 and UM2, both with a value of 1.09cF.",
+    "evidence_hint": "Compare all values in TABLE 4, Enzyme activity, row MII."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MI, which isolates have a Specific activity of exactly 0.11 U/mg?",
+    "answer": "UM2, UM10, and AR1.",
+    "evidence_hint": "Find values equal to 0.11 in TABLE 2, Specific activity, row MI."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Enzyme activity of UM7 in MIII to MI on day 6?",
+    "answer": "Approximately 1.96 (14.86 / 7.59).",
+    "evidence_hint": "Divide MIII (14.86) by MI (7.59) for UM7 in TABLE 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MIII, which isolate has the highest Specific activity?",
+    "answer": "UM9, with a value of 1.81bA.",
+    "evidence_hint": "Compare all values in TABLE 3, Specific activity, row MIII."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Enzyme activity of UM4 in MII across days 2, 4, and 6. Does it strictly increase, strictly decrease, or fluctuate?",
+    "answer": "It strictly increases (3.26 to 3.80 to 4.34).",
+    "evidence_hint": "TABLE 2, 3, 4, Enzyme activity, row MII, column UM4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MIV, what is the difference between the highest and lowest Enzyme activity?",
+    "answer": "The difference is 10.02 U/ml (12.19 - 2.17).",
+    "evidence_hint": "Max (UM9: 12.19) minus Min (UM6: 2.17) in TABLE 4 MIV."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of Enzyme activities for AR1 across all three days in medium MIII.",
+    "answer": "The sum is 16.79 U/ml.",
+    "evidence_hint": "Sum of Day 2(4.30), Day 4(5.43), Day 6(7.06) in MIII."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MII, how many isolates have a Specific activity less than 0.10 U/mg?",
+    "answer": "Two isolates (UM2 and UM3).",
+    "evidence_hint": "Count values < 0.10 in TABLE 2, Specific activity, row MII."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 3, medium MIV, which isolate has the highest Specific activity?",
+    "answer": "UM9, with a value of 1.25bA.",
+    "evidence_hint": "Compare all values in TABLE 3, Specific activity, row MIV."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Specific activity of UM6 in MI across days 2, 4, and 6. Does it strictly increase, strictly decrease, or fluctuate?",
+    "answer": "It strictly decreases (0.67 to 0.07 to 0.04).",
+    "evidence_hint": "TABLE 2, 3, 4, Specific activity, row MI, column UM6."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MI, rank the isolates UM11, UM12, and UM13 by Specific activity from highest to lowest.",
+    "answer": "UM13 (0.12cD), UM11 (0.11bD), UM12 (0.06cCD).",
+    "evidence_hint": "Sort values for UM11, UM12, UM13 in TABLE 4, Specific activity, row MI."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Specific activity for UM10 across days 2, 4, and 6 in medium MIII.",
+    "answer": "The total is 3.80 U/mg.",
+    "evidence_hint": "Sum of Day 2(1.29), Day 4(1.48), Day 6(1.03) in MIII."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 2, medium MIII, which isolate has the highest Enzyme activity?",
+    "answer": "UM12, with a value of 15.74aA.",
+    "evidence_hint": "Compare all values in TABLE 2, Enzyme activity, row MIII."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Enzyme activity between UM9 and UM10 in MIV on day 4?",
+    "answer": "The difference is 6.24 U/ml (12.43 - 6.19).",
+    "evidence_hint": "TABLE 3, Enzyme activity, row MIV, UM9 (12.43) minus UM10 (6.19)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, medium MII, which isolates have a Specific activity greater than 2.00 U/mg?",
+    "answer": "UM7, UM9, and UM13.",
+    "evidence_hint": "Find values > 2.00 in TABLE 4, Specific activity, row MII."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Enzyme activity of UM3 in MI across days 2, 4, and 6. Does it strictly increase, strictly decrease, or fluctuate?",
+    "answer": "It strictly decreases (4.80 to 3.26 to 2.71).",
+    "evidence_hint": "TABLE 2, 3, 4, Enzyme activity, row MI, column UM3."
+  }
+]

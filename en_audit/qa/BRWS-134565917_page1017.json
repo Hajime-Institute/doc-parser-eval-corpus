@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What state is listed at the top of the document?",
+    "answer": "Missouri",
+    "evidence_hint": "State of: Missouri"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Bristol West Insurance Company",
+    "evidence_hint": "Bristol West Insurance Company"
+  },
+  {
+    "level": "L1",
+    "question": "What type of insurance is covered in this document?",
+    "answer": "Private Passenger Automobile Insurance",
+    "evidence_hint": "Private Passenger Automobile Insurance"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom right?",
+    "answer": "Page 85",
+    "evidence_hint": "Page 85"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the relativity support table?",
+    "answer": "Relativity Support - EFT by Tenure",
+    "evidence_hint": "Relativity Support - EFT by Tenure"
+  },
+  {
+    "level": "L1",
+    "question": "What text appears in the bottom left footer?",
+    "answer": "Proprietary",
+    "evidence_hint": "Proprietary"
+  },
+  {
+    "level": "L1",
+    "question": "State the Earned Car Years for the N||00-06M category.",
+    "answer": "108,985",
+    "evidence_hint": "Row N||00-06M, Earned Car Years column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Incurred Loss for Y||00-06M?",
+    "answer": "160,848,153",
+    "evidence_hint": "Row Y||00-06M, Incurred Loss column"
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Incurred Count for N||12-24M.",
+    "answer": "6,438",
+    "evidence_hint": "Row N||12-24M, Incurred Count column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Frequency for Y||>=24+M?",
+    "answer": "6.38%",
+    "evidence_hint": "Row Y||>=24+M, Frequency column"
+  },
+  {
+    "level": "L1",
+    "question": "State the Severity for N||06-12M.",
+    "answer": "4,850",
+    "evidence_hint": "Row N||06-12M, Severity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pure Premium for Y||12-24M?",
+    "answer": "413",
+    "evidence_hint": "Row Y||12-24M, Pure Premium column"
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Indicated Relativity for N||>=24+M.",
+    "answer": "0.9140",
+    "evidence_hint": "Row N||>=24+M, Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Proposed Relativity for Y||06-12M?",
+    "answer": "0.9776",
+    "evidence_hint": "Row Y||06-12M, Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "State the Earned Car Years for Y||06-12M.",
+    "answer": "100,618",
+    "evidence_hint": "Row Y||06-12M, Earned Car Years column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Incurred Loss for N||06-12M?",
+    "answer": "17,830,757",
+    "evidence_hint": "Row N||06-12M, Incurred Loss column"
+  },
+  {
+    "level": "L1",
+    "question": "Identify the Incurred Count for Y||12-24M.",
+    "answer": "14,223",
+    "evidence_hint": "Row Y||12-24M, Incurred Count column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Frequency for N||00-06M?",
+    "answer": "9.77%",
+    "evidence_hint": "Row N||00-06M, Frequency column"
+  },
+  {
+    "level": "L1",
+    "question": "State the Severity for Y||00-06M.",
+    "answer": "5,223",
+    "evidence_hint": "Row Y||00-06M, Severity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Pure Premium for N||00-06M?",
+    "answer": "504",
+    "evidence_hint": "Row N||00-06M, Pure Premium column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed Relativity for the EFT||Tenure category with 108,985 Earned Car Years?",
+    "answer": "1.0000",
+    "evidence_hint": "Match 108,985 to N||00-06M, then find Proposed Relativity"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure has an Incurred Loss of 73,202,583?",
+    "answer": "Y||12-24M",
+    "evidence_hint": "Match 73,202,583 in Incurred Loss column to row Y||12-24M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Frequency for the row with an Incurred Count of 3,676?",
+    "answer": "8.26%",
+    "evidence_hint": "Match 3,676 to N||06-12M, then find Frequency"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Severity for the category that has a Pure Premium of 243.",
+    "answer": "4,696",
+    "evidence_hint": "Match 243 to N||>=24+M, then find Severity"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Indicated Relativity for the EFT||Tenure category Y||>=24+M?",
+    "answer": "0.9554",
+    "evidence_hint": "Row Y||>=24+M, Indicated Relativity column"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure category has a Proposed Relativity of 0.9746?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Match 0.9746 in Proposed Relativity column to row Y||00-06M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Loss for the category with 8.88% Frequency?",
+    "answer": "45,767,819",
+    "evidence_hint": "Match 8.88% to Y||06-12M, then find Incurred Loss"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Earned Car Years for the row where Severity is 4,753.",
+    "answer": "93,895",
+    "evidence_hint": "Match 4,753 to N||12-24M, then find Earned Car Years"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Pure Premium for the category with an Indicated Relativity of 1.0880?",
+    "answer": "401",
+    "evidence_hint": "Match 1.0880 to N||06-12M, then find Pure Premium"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure has 15,737 Incurred Count?",
+    "answer": "Y||>=24+M",
+    "evidence_hint": "Match 15,737 in Incurred Count column to row Y||>=24+M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed Relativity for the row with 32,738,028 Incurred Loss?",
+    "answer": "1.0000",
+    "evidence_hint": "Match 32,738,028 to N||>=24+M, then find Proposed Relativity"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Frequency for the category with 177,397 Earned Car Years.",
+    "answer": "8.02%",
+    "evidence_hint": "Match 177,397 to Y||12-24M, then find Frequency"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Severity for the row with an Incurred Count of 30,797?",
+    "answer": "5,223",
+    "evidence_hint": "Match 30,797 to Y||00-06M, then find Severity"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure category has a Pure Premium of 326?",
+    "answer": "N||12-24M",
+    "evidence_hint": "Match 326 in Pure Premium column to row N||12-24M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Indicated Relativity for the category with 100,618 Earned Car Years?",
+    "answer": "1.0231",
+    "evidence_hint": "Match 100,618 to Y||06-12M, then find Indicated Relativity"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Incurred Loss for the row where Proposed Relativity is 0.9882.",
+    "answer": "79,039,252",
+    "evidence_hint": "Match 0.9882 to Y||>=24+M, then find Incurred Loss"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Count for the category with 5.17% Frequency?",
+    "answer": "6,972",
+    "evidence_hint": "Match 5.17% to N||>=24+M, then find Incurred Count"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Earned Car Years for the row with a Severity of 5,160.",
+    "answer": "108,985",
+    "evidence_hint": "Match 5,160 to N||00-06M, then find Earned Car Years"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Pure Premium for the category with 17,830,757 Incurred Loss?",
+    "answer": "401",
+    "evidence_hint": "Match 17,830,757 to N||06-12M, then find Pure Premium"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure has an Indicated Relativity of 0.9776?",
+    "answer": "Y||12-24M",
+    "evidence_hint": "Match 0.9776 in Indicated Relativity column to row Y||12-24M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Proposed Relativity for the category with 8.26% Frequency?",
+    "answer": "1.0000",
+    "evidence_hint": "Match 8.26% to N||06-12M, then find Proposed Relativity"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Incurred Loss for the row with a Pure Premium of 563.",
+    "answer": "160,848,153",
+    "evidence_hint": "Match 563 to Y||00-06M, then find Incurred Loss"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Count for the category with 246,818 Earned Car Years?",
+    "answer": "15,737",
+    "evidence_hint": "Match 246,818 to Y||>=24+M, then find Incurred Count"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure category has a Severity of 5,121?",
+    "answer": "Y||06-12M",
+    "evidence_hint": "Match 5,121 in Severity column to row Y||06-12M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Frequency for the row with an Indicated Relativity of 1.0331?",
+    "answer": "6.86%",
+    "evidence_hint": "Match 1.0331 to N||12-24M, then find Frequency"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the Earned Car Years for the category with a Proposed Relativity of 0.9821.",
+    "answer": "177,397",
+    "evidence_hint": "Match 0.9821 to Y||12-24M, then find Earned Car Years"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Pure Premium for the row with 30,601,301 Incurred Loss?",
+    "answer": "326",
+    "evidence_hint": "Match 30,601,301 to N||12-24M, then find Pure Premium"
+  },
+  {
+    "level": "L2",
+    "question": "Which EFT||Tenure has an Incurred Count of 10,649?",
+    "answer": "N||00-06M",
+    "evidence_hint": "Match 10,649 in Incurred Count column to row N||00-06M"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Severity for the category with 6.38% Frequency?",
+    "answer": "5,023",
+    "evidence_hint": "Match 6.38% to Y||>=24+M, then find Severity"
+  },
+  {
+    "level": "L2",
+    "question": "Find the Indicated Relativity for the row with 134,943 Earned Car Years.",
+    "answer": "0.9140",
+    "evidence_hint": "Match 134,943 to N||>=24+M, then find Indicated Relativity"
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Earned Car Years?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Earned Car Years: Y||00-06M has 285,847, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Earned Car Years?",
+    "answer": "N||06-12M",
+    "evidence_hint": "Compare Earned Car Years: N||06-12M has 44,501, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Earned Car Years for all 'N' EFT categories combined?",
+    "answer": "382,324",
+    "evidence_hint": "108,985 + 44,501 + 93,895 + 134,943 = 382,324"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Earned Car Years for all 'Y' EFT categories combined?",
+    "answer": "810,680",
+    "evidence_hint": "285,847 + 100,618 + 177,397 + 246,818 = 810,680"
+  },
+  {
+    "level": "L3",
+    "question": "How many more Earned Car Years does Y||00-06M have compared to N||00-06M?",
+    "answer": "176,862",
+    "evidence_hint": "285,847 - 108,985 = 176,862"
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Incurred Loss?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Incurred Loss: Y||00-06M has 160,848,153, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Incurred Loss?",
+    "answer": "N||06-12M",
+    "evidence_hint": "Compare Incurred Loss: N||06-12M has 17,830,757, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Incurred Loss for the 00-06M tenure across both N and Y?",
+    "answer": "215,796,497",
+    "evidence_hint": "54,948,344 (N||00-06M) + 160,848,153 (Y||00-06M) = 215,796,497"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Incurred Loss between Y||12-24M and N||12-24M?",
+    "answer": "42,601,282",
+    "evidence_hint": "73,202,583 - 30,601,301 = 42,601,282"
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Incurred Count?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Incurred Count: Y||00-06M has 30,797, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Incurred Count?",
+    "answer": "N||06-12M",
+    "evidence_hint": "Compare Incurred Count: N||06-12M has 3,676, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Incurred Count for the >=24+M tenure across both N and Y?",
+    "answer": "22,709",
+    "evidence_hint": "6,972 (N||>=24+M) + 15,737 (Y||>=24+M) = 22,709"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Incurred Count for Y||06-12M than N||06-12M?",
+    "answer": "5,261",
+    "evidence_hint": "8,937 - 3,676 = 5,261"
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Frequency?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Frequency: Y||00-06M has 10.77%, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Frequency?",
+    "answer": "N||>=24+M",
+    "evidence_hint": "Compare Frequency: N||>=24+M has 5.17%, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Does Frequency generally increase or decrease as tenure increases from 00-06M to >=24+M for the 'N' group?",
+    "answer": "It decreases.",
+    "evidence_hint": "N group frequencies: 9.77% -> 8.26% -> 6.86% -> 5.17%"
+  },
+  {
+    "level": "L3",
+    "question": "Does Frequency generally increase or decrease as tenure increases from 00-06M to >=24+M for the 'Y' group?",
+    "answer": "It decreases.",
+    "evidence_hint": "Y group frequencies: 10.77% -> 8.88% -> 8.02% -> 6.38%"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Frequency between Y||00-06M and N||00-06M?",
+    "answer": "1.00%",
+    "evidence_hint": "10.77% - 9.77% = 1.00%"
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Severity?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Severity: Y||00-06M has 5,223, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Severity?",
+    "answer": "N||>=24+M",
+    "evidence_hint": "Compare Severity: N||>=24+M has 4,696, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Severity between N||00-06M and N||06-12M?",
+    "answer": "310",
+    "evidence_hint": "5,160 - 4,850 = 310"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Severity for Y||12-24M higher or lower than N||12-24M?",
+    "answer": "Higher",
+    "evidence_hint": "Y||12-24M is 5,147; N||12-24M is 4,753."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Pure Premium?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Pure Premium: Y||00-06M has 563, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Pure Premium?",
+    "answer": "N||>=24+M",
+    "evidence_hint": "Compare Pure Premium: N||>=24+M has 243, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Pure Premium between Y||06-12M and N||06-12M?",
+    "answer": "54",
+    "evidence_hint": "455 - 401 = 54"
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the highest Indicated Relativity?",
+    "answer": "N||06-12M",
+    "evidence_hint": "Compare Indicated Relativity: N||06-12M has 1.0880, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Indicated Relativity?",
+    "answer": "N||>=24+M",
+    "evidence_hint": "Compare Indicated Relativity: N||>=24+M has 0.9140, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many categories have an Indicated Relativity greater than 1.0000?",
+    "answer": "5",
+    "evidence_hint": "N||00-06M (1.0778), N||06-12M (1.0880), N||12-24M (1.0331), Y||00-06M (1.0306), Y||06-12M (1.0231)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Indicated Relativity between N||00-06M and Y||00-06M?",
+    "answer": "0.0472",
+    "evidence_hint": "1.0778 - 1.0306 = 0.0472"
+  },
+  {
+    "level": "L3",
+    "question": "Are all Proposed Relativities for the 'N' group the same?",
+    "answer": "Yes, they are all 1.0000.",
+    "evidence_hint": "Check Proposed Relativity for all N rows: 1.0000, 1.0000, 1.0000, 1.0000."
+  },
+  {
+    "level": "L3",
+    "question": "Which EFT||Tenure category has the lowest Proposed Relativity?",
+    "answer": "Y||00-06M",
+    "evidence_hint": "Compare Proposed Relativity: Y||00-06M has 0.9746, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How many categories have a Proposed Relativity less than 1.0000?",
+    "answer": "4",
+    "evidence_hint": "All four Y group rows have Proposed Relativity < 1.0000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Indicated Relativity and Proposed Relativity for N||00-06M?",
+    "answer": "0.0778",
+    "evidence_hint": "1.0778 - 1.0000 = 0.0778"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Proposed Relativity and Indicated Relativity for Y||>=24+M?",
+    "answer": "0.0328",
+    "evidence_hint": "0.9882 (Proposed) - 0.9554 (Indicated) = 0.0328"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the 'N' group categories by Earned Car Years from highest to lowest.",
+    "answer": "N||>=24+M, N||00-06M, N||12-24M, N||06-12M",
+    "evidence_hint": "134,943 > 108,985 > 93,895 > 44,501"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the 'Y' group categories by Incurred Loss from highest to lowest.",
+    "answer": "Y||00-06M, Y||>=24+M, Y||12-24M, Y||06-12M",
+    "evidence_hint": "160,848,153 > 79,039,252 > 73,202,583 > 45,767,819"
+  },
+  {
+    "level": "L3",
+    "question": "Which group, 'N' or 'Y', has a higher total Incurred Count for the 12-24M tenure?",
+    "answer": "The 'Y' group",
+    "evidence_hint": "Y||12-24M has 14,223; N||12-24M has 6,438."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Proposed Relativity higher or lower than the Indicated Relativity for N||12-24M?",
+    "answer": "Lower",
+    "evidence_hint": "Proposed is 1.0000, Indicated is 1.0331."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Proposed Relativity higher or lower than the Indicated Relativity for Y||12-24M?",
+    "answer": "Higher",
+    "evidence_hint": "Proposed is 0.9821, Indicated is 0.9776."
+  },
+  {
+    "level": "L3",
+    "question": "Which tenure band within the 'Y' group has the highest Proposed Relativity?",
+    "answer": "Y||>=24+M",
+    "evidence_hint": "Compare Y group Proposed Relativities: 0.9882 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total Pure Premium for the 06-12M tenure across both N and Y groups.",
+    "answer": "856",
+    "evidence_hint": "401 (N||06-12M) + 455 (Y||06-12M) = 856"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Severities for all 'N' group categories?",
+    "answer": "19,459",
+    "evidence_hint": "5,160 + 4,850 + 4,753 + 4,696 = 19,459"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Severities for all 'Y' group categories?",
+    "answer": "20,514",
+    "evidence_hint": "5,223 + 5,121 + 5,147 + 5,023 = 20,514"
+  },
+  {
+    "level": "L3",
+    "question": "Which tenure band has the largest absolute difference in Frequency between the N and Y groups?",
+    "answer": ">=24+M",
+    "evidence_hint": "Differences: 00-06M (1.00%), 06-12M (0.62%), 12-24M (1.16%), >=24+M (1.21%). The largest is >=24+M."
+  },
+  {
+    "level": "L3",
+    "question": "Which category has the second highest Pure Premium overall?",
+    "answer": "N||00-06M",
+    "evidence_hint": "Highest is Y||00-06M (563), second highest is N||00-06M (504)."
+  },
+  {
+    "level": "L3",
+    "question": "Which category has the second lowest Frequency overall?",
+    "answer": "Y||>=24+M",
+    "evidence_hint": "Lowest is N||>=24+M (5.17%), second lowest is Y||>=24+M (6.38%)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Incurred Loss of N||00-06M and Y||06-12M. Which is greater?",
+    "answer": "N||00-06M",
+    "evidence_hint": "N||00-06M is 54,948,344; Y||06-12M is 45,767,819."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Incurred Count for the entire table?",
+    "answer": "97,429",
+    "evidence_hint": "10,649 + 3,676 + 6,438 + 6,972 + 30,797 + 8,937 + 14,223 + 15,737 = 97,429"
+  },
+  {
+    "level": "L3",
+    "question": "How many categories have a Severity strictly greater than 5,000?",
+    "answer": "5",
+    "evidence_hint": "N||00-06M, Y||00-06M, Y||06-12M, Y||12-24M, Y||>=24+M all have Severity > 5,000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Proposed Relativity for the 'N' group?",
+    "answer": "1.0000",
+    "evidence_hint": "All four values are 1.0000, so the average is 1.0000."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the slide?",
+    "answer": "Partial Derivatives",
+    "evidence_hint": "Top center text of the slide."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation provided as an example at the bottom of the slide?",
+    "answer": "C(x,y) = x⁴ + y³ + xy",
+    "evidence_hint": "Second bullet point text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the text of the first bullet point?",
+    "answer": "Functions of more than one variable",
+    "evidence_hint": "First bullet point text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest numerical value labeled on the vertical axis of the 3D plot?",
+    "answer": "3",
+    "evidence_hint": "Topmost tick mark on the vertical axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the bottom-left axis of the 3D plot?",
+    "answer": "X",
+    "evidence_hint": "Axis label below the numbers 1 through 19."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the bottom-right axis of the 3D plot?",
+    "answer": "Y",
+    "evidence_hint": "Axis label next to the S1 through S19 tick marks."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest numerical value labeled on the vertical axis?",
+    "answer": "-1.5",
+    "evidence_hint": "Bottommost tick mark on the vertical axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest numerical value labeled on the X axis?",
+    "answer": "19",
+    "evidence_hint": "Rightmost tick mark on the X axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest numerical value labeled on the X axis?",
+    "answer": "1",
+    "evidence_hint": "Leftmost tick mark on the X axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first tick mark label on the Y axis?",
+    "answer": "S1",
+    "evidence_hint": "First tick mark on the Y axis, closest to the front."
+  },
+  {
+    "level": "L1",
+    "question": "What numerical range does the dark blue color represent in the legend?",
+    "answer": "2.5-3",
+    "evidence_hint": "Top item in the legend."
+  },
+  {
+    "level": "L1",
+    "question": "What numerical range does the light purple color at the bottom of the legend represent?",
+    "answer": "-1.5--1",
+    "evidence_hint": "Bottom item in the legend."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the function in the example equation?",
+    "answer": "C(x,y)",
+    "evidence_hint": "Left side of the equation in the second bullet."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest value shown in the legend's ranges?",
+    "answer": "3",
+    "evidence_hint": "Upper bound of the top legend item."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest value shown in the legend's ranges?",
+    "answer": "-1.5",
+    "evidence_hint": "Lower bound of the bottom legend item."
+  },
+  {
+    "level": "L1",
+    "question": "How many variables are explicitly passed to the function C in the example?",
+    "answer": "Two (x and y)",
+    "evidence_hint": "The function is written as C(x,y)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exponent of x in the first term of the example equation?",
+    "answer": "4",
+    "evidence_hint": "The first term is x⁴."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exponent of y in the second term of the example equation?",
+    "answer": "3",
+    "evidence_hint": "The second term is y³."
+  },
+  {
+    "level": "L1",
+    "question": "What is the third term in the example equation?",
+    "answer": "xy",
+    "evidence_hint": "The last term in C(x,y) = x⁴ + y³ + xy."
+  },
+  {
+    "level": "L1",
+    "question": "How many bullet points are present at the bottom of the slide?",
+    "answer": "2",
+    "evidence_hint": "There are two distinct bulleted lines of text."
+  },
+  {
+    "level": "L2",
+    "question": "Which axis has tick marks labeled with an 'S' prefix?",
+    "answer": "The Y axis",
+    "evidence_hint": "The Y axis has labels S1, S7, S13, S19."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range 0-0.5 in the legend?",
+    "answer": "Light yellow/greenish",
+    "evidence_hint": "The 6th color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range -0.5-0 in the legend?",
+    "answer": "Light yellow",
+    "evidence_hint": "The 7th color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range 1.5-2 in the legend?",
+    "answer": "Cyan/Teal",
+    "evidence_hint": "The 3rd color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range 1-1.5 in the legend?",
+    "answer": "Light Red/Pink",
+    "evidence_hint": "The 4th color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range 0.5-1 in the legend?",
+    "answer": "Dark Purple/Magenta",
+    "evidence_hint": "The 5th color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range -1--0.5 in the legend?",
+    "answer": "Dark Red/Maroon",
+    "evidence_hint": "The 8th color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What color corresponds to the range 2-2.5 in the legend?",
+    "answer": "Light Blue",
+    "evidence_hint": "The 2nd color box from the top in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Which axis has numerical tick marks increasing by increments of 3?",
+    "answer": "The X axis",
+    "evidence_hint": "The X axis labels are 1, 4, 7, 10, 13, 16, 19."
+  },
+  {
+    "level": "L2",
+    "question": "Which axis has tick marks where the numerical portion increases by increments of 6?",
+    "answer": "The Y axis",
+    "evidence_hint": "The Y axis labels are S1, S7, S13, S19."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical difference between the highest and lowest labeled values on the vertical axis?",
+    "answer": "4.5",
+    "evidence_hint": "Highest is 3, lowest is -1.5. 3 - (-1.5) = 4.5."
+  },
+  {
+    "level": "L2",
+    "question": "How many distinct color categories are defined in the legend?",
+    "answer": "9",
+    "evidence_hint": "Counting the individual colored squares in the legend box."
+  },
+  {
+    "level": "L2",
+    "question": "Which color represents the highest values on the plotted 3D surface?",
+    "answer": "Dark blue",
+    "evidence_hint": "Dark blue corresponds to 2.5-3, the highest range in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Which color represents the lowest values on the plotted 3D surface?",
+    "answer": "Light purple",
+    "evidence_hint": "Light purple corresponds to -1.5--1, the lowest range in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In the legend, which numerical range is positioned immediately below 2-2.5?",
+    "answer": "1.5-2",
+    "evidence_hint": "Looking at the order of items in the legend box."
+  },
+  {
+    "level": "L2",
+    "question": "In the legend, which numerical range is positioned immediately above 0-0.5?",
+    "answer": "0.5-1",
+    "evidence_hint": "Looking at the order of items in the legend box."
+  },
+  {
+    "level": "L2",
+    "question": "What is the step size between consecutive tick marks on the vertical axis?",
+    "answer": "0.5",
+    "evidence_hint": "The labels go 0, 0.5, 1, 1.5, etc."
+  },
+  {
+    "level": "L2",
+    "question": "What is the step size between the numerical parts of the Y axis labels?",
+    "answer": "6",
+    "evidence_hint": "The labels go S1, S7, S13, S19. 7-1=6, 13-7=6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the step size between consecutive tick marks on the X axis?",
+    "answer": "3",
+    "evidence_hint": "The labels go 1, 4, 7, 10, etc. 4-1=3, 7-4=3."
+  },
+  {
+    "level": "L2",
+    "question": "Which variable in the example equation is raised to the power of 4?",
+    "answer": "x",
+    "evidence_hint": "The equation contains the term x⁴."
+  },
+  {
+    "level": "L2",
+    "question": "Which variable in the example equation is raised to the power of 3?",
+    "answer": "y",
+    "evidence_hint": "The equation contains the term y³."
+  },
+  {
+    "level": "L2",
+    "question": "Does the example equation contain a term where x and y are multiplied together?",
+    "answer": "Yes, the term 'xy'",
+    "evidence_hint": "The third term in the equation is xy."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the surface at the highest peak shown in the back right of the plot?",
+    "answer": "Dark blue",
+    "evidence_hint": "The peak at high X and high Y is colored dark blue."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the surface at the lowest dip shown in the front center of the plot?",
+    "answer": "Light purple",
+    "evidence_hint": "The lowest point near the front edge is colored light purple."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any negative values labeled on the X axis?",
+    "answer": "No",
+    "evidence_hint": "The X axis labels range from 1 to 19."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any negative values labeled on the vertical axis?",
+    "answer": "Yes",
+    "evidence_hint": "The vertical axis includes -0.5, -1, and -1.5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the numerical range of the dark red/maroon color in the legend?",
+    "answer": "-1--0.5",
+    "evidence_hint": "The 8th item in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Which two legend ranges cover the values from -0.5 to 0.5?",
+    "answer": "-0.5-0 and 0-0.5",
+    "evidence_hint": "These are the 6th and 7th items in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the slide and what concept does it illustrate an example of?",
+    "answer": "Title: 'Partial Derivatives', Concept: 'Functions of more than one variable'",
+    "evidence_hint": "Combines the main title and the first bullet point."
+  },
+  {
+    "level": "L2",
+    "question": "How many terms are added together in the example polynomial C(x,y)?",
+    "answer": "Three",
+    "evidence_hint": "The terms are x⁴, y³, and xy."
+  },
+  {
+    "level": "L3",
+    "question": "How many major horizontal grid lines are visible on the vertical back-left wall of the plot?",
+    "answer": "10",
+    "evidence_hint": "Counting the lines corresponding to the vertical axis ticks from 3 down to -1.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are explicitly labeled with numbers on the X axis?",
+    "answer": "7",
+    "evidence_hint": "Counting the labels: 1, 4, 7, 10, 13, 16, 19."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are explicitly labeled on the Y axis?",
+    "answer": "4",
+    "evidence_hint": "Counting the labels: S1, S7, S13, S19."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are explicitly labeled on the vertical axis?",
+    "answer": "10",
+    "evidence_hint": "Counting the labels from 3 down to -1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of labeled tick marks across all three axes combined?",
+    "answer": "21",
+    "evidence_hint": "7 (X) + 4 (Y) + 10 (Vertical) = 21."
+  },
+  {
+    "level": "L3",
+    "question": "If the X axis step size remained constant, what would be the value of the next tick mark after 19?",
+    "answer": "22",
+    "evidence_hint": "The step size is 3. 19 + 3 = 22."
+  },
+  {
+    "level": "L3",
+    "question": "If the Y axis step size remained constant, what would be the label of the next tick mark after S19?",
+    "answer": "S25",
+    "evidence_hint": "The numerical step size is 6. 19 + 6 = 25, so S25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the highest and lowest values labeled on the vertical axis?",
+    "answer": "1.5",
+    "evidence_hint": "Highest is 3, lowest is -1.5. 3 + (-1.5) = 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the highest and lowest labeled values on the X axis?",
+    "answer": "20",
+    "evidence_hint": "Highest is 19, lowest is 1. 19 + 1 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three axes has the fewest labeled tick marks?",
+    "answer": "The Y axis",
+    "evidence_hint": "Y has 4, X has 7, Vertical has 10."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three axes has the most labeled tick marks?",
+    "answer": "The vertical axis",
+    "evidence_hint": "Vertical has 10, X has 7, Y has 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many legend items represent strictly positive ranges (excluding 0)?",
+    "answer": "5",
+    "evidence_hint": "The top 5 items: 2.5-3, 2-2.5, 1.5-2, 1-1.5, 0.5-1."
+  },
+  {
+    "level": "L3",
+    "question": "How many legend items represent strictly negative ranges (excluding 0)?",
+    "answer": "2",
+    "evidence_hint": "The bottom 2 items: -1--0.5, -1.5--1."
+  },
+  {
+    "level": "L3",
+    "question": "How many legend items include the value 0 in their range?",
+    "answer": "2",
+    "evidence_hint": "The ranges 0-0.5 and -0.5-0 both touch 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median value of the labeled tick marks on the X axis?",
+    "answer": "10",
+    "evidence_hint": "The values are 1, 4, 7, 10, 13, 16, 19. The middle value is 10."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the numerical parts of the Y axis labels?",
+    "answer": "10",
+    "evidence_hint": "(1 + 7 + 13 + 19) / 4 = 40 / 4 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "Is the plotted surface generally higher at the back right (high X, high Y) or the front (low X, low Y)?",
+    "answer": "Back right",
+    "evidence_hint": "The back right reaches the dark blue range (2.5-3), while the front dips into light purple (-1.5--1)."
+  },
+  {
+    "level": "L3",
+    "question": "What color is the surface near the coordinates X=10, Y=S1?",
+    "answer": "Light purple",
+    "evidence_hint": "Looking at the front edge near X=10, the surface dips into the lowest range (-1.5--1)."
+  },
+  {
+    "level": "L3",
+    "question": "What color is the surface near the coordinates X=1, Y=S19?",
+    "answer": "Dark purple/magenta",
+    "evidence_hint": "Looking at the back-left corner, the surface is in the 0.5-1 range."
+  },
+  {
+    "level": "L3",
+    "question": "What color is the surface near the coordinates X=19, Y=S19?",
+    "answer": "Dark blue",
+    "evidence_hint": "Looking at the back-right corner, the surface is in the highest range (2.5-3)."
+  },
+  {
+    "level": "L3",
+    "question": "What color is the surface near the coordinates X=1, Y=S1?",
+    "answer": "Light red/pink",
+    "evidence_hint": "Looking at the front-left corner, the surface is in the 1-1.5 range."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct local peaks (maxima) are clearly visible at the edges of the plotted surface?",
+    "answer": "3",
+    "evidence_hint": "There is a peak at the back right, back left, and front left."
+  },
+  {
+    "level": "L3",
+    "question": "Which color family covers the largest continuous area in the center saddle/basin of the plot?",
+    "answer": "Light yellow/greenish",
+    "evidence_hint": "The central area is mostly covered by the 0-0.5 and -0.5-0 ranges."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total range of values covered by the entire legend?",
+    "answer": "4.5",
+    "evidence_hint": "From a minimum of -1.5 to a maximum of 3. 3 - (-1.5) = 4.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many colors in the legend represent a range of exactly 0.5?",
+    "answer": "9",
+    "evidence_hint": "Every single item in the legend covers a range of 0.5."
+  },
+  {
+    "level": "L3",
+    "question": "If you evaluate the example function C(x,y) at x=1, y=1, what is the result?",
+    "answer": "3",
+    "evidence_hint": "C(1,1) = 1⁴ + 1³ + (1)(1) = 1 + 1 + 1 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "If you evaluate the example function C(x,y) at x=0, y=0, what is the result?",
+    "answer": "0",
+    "evidence_hint": "C(0,0) = 0⁴ + 0³ + (0)(0) = 0."
+  },
+  {
+    "level": "L3",
+    "question": "If you evaluate the example function C(x,y) at x=-1, y=1, what is the result?",
+    "answer": "1",
+    "evidence_hint": "C(-1,1) = (-1)⁴ + 1³ + (-1)(1) = 1 + 1 - 1 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "If you evaluate the example function C(x,y) at x=1, y=-1, what is the result?",
+    "answer": "-1",
+    "evidence_hint": "C(1,-1) = 1⁴ + (-1)³ + (1)(-1) = 1 - 1 - 1 = -1."
+  },
+  {
+    "level": "L3",
+    "question": "If you evaluate the example function C(x,y) at x=2, y=0, what is the result?",
+    "answer": "16",
+    "evidence_hint": "C(2,0) = 2⁴ + 0³ + (2)(0) = 16 + 0 + 0 = 16."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the legend, what color would a Z value of 1.25 be?",
+    "answer": "Light Red/Pink",
+    "evidence_hint": "1.25 falls in the 1-1.5 range."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the legend, what color would a Z value of -0.75 be?",
+    "answer": "Dark Red/Maroon",
+    "evidence_hint": "-0.75 falls in the -1--0.5 range."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the legend, what color would a Z value of 2.8 be?",
+    "answer": "Dark Blue",
+    "evidence_hint": "2.8 falls in the 2.5-3 range."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the legend, what color would a Z value of 0.25 be?",
+    "answer": "Light Yellow/Greenish",
+    "evidence_hint": "0.25 falls in the 0-0.5 range."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the legend, what color would a Z value of -1.25 be?",
+    "answer": "Light Purple/Lavender",
+    "evidence_hint": "-1.25 falls in the -1.5--1 range."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum Z value to the maximum X value shown on the axes?",
+    "answer": "3/19",
+    "evidence_hint": "Max Z is 3, Max X is 19."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the minimum Z value to the minimum X value shown on the axes?",
+    "answer": "-1.5",
+    "evidence_hint": "Min Z is -1.5, Min X is 1. -1.5 / 1 = -1.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters (including spaces and symbols) are in the example equation text?",
+    "answer": "21",
+    "evidence_hint": "Counting characters in 'C(x,y) = x⁴ + y³ + xy'."
+  },
+  {
+    "level": "L3",
+    "question": "Which color in the legend is exactly in the middle (the 5th item out of 9)?",
+    "answer": "Dark Purple/Magenta",
+    "evidence_hint": "The 5th item from the top represents 0.5-1."
+  },
+  {
+    "level": "L3",
+    "question": "If the legend colors were assigned numerical indices from 1 (top) to 9 (bottom), what is the index of the color representing -0.5-0?",
+    "answer": "7",
+    "evidence_hint": "Counting down from the top, -0.5-0 is the 7th item."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the upper bounds of all the ranges in the legend?",
+    "answer": "9",
+    "evidence_hint": "3 + 2.5 + 2 + 1.5 + 1 + 0.5 + 0 + (-0.5) + (-1) = 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the lower bounds of all the ranges in the legend?",
+    "answer": "4.5",
+    "evidence_hint": "2.5 + 2 + 1.5 + 1 + 0.5 + 0 + (-0.5) + (-1) + (-1.5) = 4.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the letter 'x' appear in the example equation?",
+    "answer": "3",
+    "evidence_hint": "It appears in C(x,y), x⁴, and xy."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the letter 'y' appear in the example equation?",
+    "answer": "3",
+    "evidence_hint": "It appears in C(x,y), y³, and xy."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of tick marks on the vertical axis and the X axis?",
+    "answer": "3",
+    "evidence_hint": "Vertical has 10, X has 7. 10 - 7 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "In the 3D plot, are the quadrilaterals formed by the grid lines uniform in size across the entire surface?",
+    "answer": "No",
+    "evidence_hint": "They appear distorted due to the 3D perspective and the curvature of the surface."
+  },
+  {
+    "level": "L3",
+    "question": "Which axis label is positioned closest to the bottom edge of the image?",
+    "answer": "X",
+    "evidence_hint": "The 'X' label is physically the lowest text element related to the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Which axis label is positioned furthest to the right?",
+    "answer": "Y",
+    "evidence_hint": "The 'Y' label is on the far right side of the chart base."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the title of the slide?",
+    "answer": "2",
+    "evidence_hint": "The title is 'Partial Derivatives'."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the first bullet point?",
+    "answer": "6",
+    "evidence_hint": "The text is 'Functions of more than one variable'."
+  }
+]

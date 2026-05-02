@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the exhibit?",
+    "answer": "Exhibit 2",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What state is the rate level history for?",
+    "answer": "CALIFORNIA",
+    "evidence_hint": "Header text below the company names."
+  },
+  {
+    "level": "L1",
+    "question": "What type of automobile is this for?",
+    "answer": "PRIVATE PASSENGER AUTOMOBILE",
+    "evidence_hint": "Header text below the company names."
+  },
+  {
+    "level": "L1",
+    "question": "Name one of the insurance companies listed at the top.",
+    "answer": "GOVERNMENT EMPLOYEES INSURANCE COMPANY",
+    "evidence_hint": "First line of the header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI value for the Standard Group on 08/15/11?",
+    "answer": "-13.0",
+    "evidence_hint": "Standard Group table, BI column, 08/15/11 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Combined value for the Affinity Group on 10/01/13?",
+    "answer": "-5.1",
+    "evidence_hint": "Affinity Group table, Combined column, 10/01/13 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD value for the Professional Group on 04/03/17?",
+    "answer": "12.0",
+    "evidence_hint": "Professional Group table, PD column, 04/03/17 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COLL value for the Sponsored Marketing Group on 08/15/11?",
+    "answer": "-17.7",
+    "evidence_hint": "Sponsored Marketing Group table, COLL column, 08/15/11 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COMP value for the Skilled Artisans & Technicians Group on 10/01/13?",
+    "answer": "-15.2",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, COMP column, 10/01/13 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UM value for All Groups Combined on 04/03/17?",
+    "answer": "25.0",
+    "evidence_hint": "All Groups Combined table, UM column, 04/03/17 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MP value for the Standard Group on 10/01/13?",
+    "answer": "9.2",
+    "evidence_hint": "Standard Group table, MP column, 10/01/13 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the UMPD value for the Affinity Group on 08/15/11?",
+    "answer": "-23.4",
+    "evidence_hint": "Affinity Group table, UMPD column, 08/15/11 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ERS value for the Professional Group on 04/03/17?",
+    "answer": "1.0",
+    "evidence_hint": "Professional Group table, ERS column, 04/03/17 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RR value for the Sponsored Marketing Group on 08/15/11?",
+    "answer": "21.0",
+    "evidence_hint": "Sponsored Marketing Group table, RR column, 08/15/11 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Combined value for the Skilled Artisans & Technicians Group on 04/03/17?",
+    "answer": "8.9",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, Combined column, 04/03/17 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI value for All Groups Combined on 10/01/13?",
+    "answer": "1.0",
+    "evidence_hint": "All Groups Combined table, BI column, 10/01/13 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Effective Date for the first row in the Standard Group?",
+    "answer": "08/15/11",
+    "evidence_hint": "Standard Group table, first row under Effective Date."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Effective Date for the last row in the Affinity Group?",
+    "answer": "04/03/17",
+    "evidence_hint": "Affinity Group table, last row under Effective Date."
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD value for All Groups Combined on 08/15/11?",
+    "answer": "0.7",
+    "evidence_hint": "All Groups Combined table, PD column, 08/15/11 row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the COLL value for the Standard Group on 04/03/17?",
+    "answer": "4.2",
+    "evidence_hint": "Standard Group table, COLL column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Standard Group, what are the BI and PD values on 10/01/13?",
+    "answer": "-0.8 and 10.1",
+    "evidence_hint": "Standard Group table, BI and PD columns, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "Which group has a Combined value of -8.1 on 08/15/11?",
+    "answer": "Affinity Group",
+    "evidence_hint": "Scan Combined column for 08/15/11 across all groups."
+  },
+  {
+    "level": "L2",
+    "question": "In the Professional Group, what is the UM value on the effective date where BI is 2.8?",
+    "answer": "-3.5",
+    "evidence_hint": "Professional Group table, find BI=2.8 (10/01/13), then read UM column."
+  },
+  {
+    "level": "L2",
+    "question": "For the Sponsored Marketing Group, what is the UMPD value on the effective date of 04/03/17?",
+    "answer": "-4.3",
+    "evidence_hint": "Sponsored Marketing Group table, UMPD column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the RR value for the Skilled Artisans & Technicians Group on 08/15/11 and 10/01/13?",
+    "answer": "21.0 and 0.0",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, RR column, 08/15/11 and 10/01/13 rows."
+  },
+  {
+    "level": "L2",
+    "question": "For All Groups Combined, what are the COMP and UM values on 04/03/17?",
+    "answer": "-24.2 and 25.0",
+    "evidence_hint": "All Groups Combined table, COMP and UM columns, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Standard Group, what is the MP value when the Combined value is 7.3?",
+    "answer": "-11.8",
+    "evidence_hint": "Standard Group table, find Combined=7.3 (04/03/17), then read MP column."
+  },
+  {
+    "level": "L2",
+    "question": "Which effective date in the Affinity Group shows a COLL value of -12.1?",
+    "answer": "10/01/13",
+    "evidence_hint": "Affinity Group table, scan COLL column for -12.1."
+  },
+  {
+    "level": "L2",
+    "question": "For the Professional Group, what is the ERS value on 08/15/11?",
+    "answer": "0.0",
+    "evidence_hint": "Professional Group table, ERS column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Sponsored Marketing Group, what is the Combined value on the date when PD is 12.4?",
+    "answer": "-1.8",
+    "evidence_hint": "Sponsored Marketing Group table, find PD=12.4 (10/01/13), then read Combined column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI value for the Skilled Artisans & Technicians Group on the date when UMPD is -6.4?",
+    "answer": "24.3",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, find UMPD=-6.4 (04/03/17), then read BI column."
+  },
+  {
+    "level": "L2",
+    "question": "For All Groups Combined, what is the RR value on 10/01/13?",
+    "answer": "0.0",
+    "evidence_hint": "All Groups Combined table, RR column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Standard Group, what is the COMP value on 08/15/11?",
+    "answer": "-9.0",
+    "evidence_hint": "Standard Group table, COMP column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Affinity Group, what is the MP value on 04/03/17?",
+    "answer": "-12.8",
+    "evidence_hint": "Affinity Group table, MP column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COLL value for the Professional Group on 10/01/13?",
+    "answer": "-0.2",
+    "evidence_hint": "Professional Group table, COLL column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Sponsored Marketing Group, what is the UM value on 08/15/11?",
+    "answer": "-15.0",
+    "evidence_hint": "Sponsored Marketing Group table, UM column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Skilled Artisans & Technicians Group, what is the PD value on 04/03/17?",
+    "answer": "11.9",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, PD column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UMPD value for All Groups Combined on 08/15/11?",
+    "answer": "-24.1",
+    "evidence_hint": "All Groups Combined table, UMPD column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Standard Group, what is the ERS value on 10/01/13?",
+    "answer": "0.0",
+    "evidence_hint": "Standard Group table, ERS column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Affinity Group, what is the RR value on 08/15/11?",
+    "answer": "21.0",
+    "evidence_hint": "Affinity Group table, RR column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Combined value for the Professional Group on 04/03/17?",
+    "answer": "5.7",
+    "evidence_hint": "Professional Group table, Combined column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Sponsored Marketing Group, what is the BI value on 10/01/13?",
+    "answer": "1.3",
+    "evidence_hint": "Sponsored Marketing Group table, BI column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Skilled Artisans & Technicians Group, what is the COMP value on 08/15/11?",
+    "answer": "-15.8",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, COMP column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the UM value for All Groups Combined on 10/01/13?",
+    "answer": "0.0",
+    "evidence_hint": "All Groups Combined table, UM column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Standard Group, what is the UMPD value on 04/03/17?",
+    "answer": "-6.4",
+    "evidence_hint": "Standard Group table, UMPD column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Affinity Group, what is the PD value on 10/01/13?",
+    "answer": "9.0",
+    "evidence_hint": "Affinity Group table, PD column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the COLL value for the Professional Group on 08/15/11?",
+    "answer": "-18.8",
+    "evidence_hint": "Professional Group table, COLL column, 08/15/11 row."
+  },
+  {
+    "level": "L2",
+    "question": "In the Sponsored Marketing Group, what is the MP value on 04/03/17?",
+    "answer": "-9.8",
+    "evidence_hint": "Sponsored Marketing Group table, MP column, 04/03/17 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the Skilled Artisans & Technicians Group, what is the ERS value on 10/01/13?",
+    "answer": "0.0",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, ERS column, 10/01/13 row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the RR value for All Groups Combined on 04/03/17?",
+    "answer": "1.9",
+    "evidence_hint": "All Groups Combined table, RR column, 04/03/17 row."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the lowest Combined value on 08/15/11?",
+    "answer": "Skilled Artisans & Technicians Group at -16.7",
+    "evidence_hint": "Compare Combined column for 08/15/11 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest Combined value on 04/03/17?",
+    "answer": "Skilled Artisans & Technicians Group at 8.9",
+    "evidence_hint": "Compare Combined column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "Across all groups, what is the RR value on 08/15/11?",
+    "answer": "21.0",
+    "evidence_hint": "Check RR column for 08/15/11 in all group tables."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the BI value for the Standard Group change from 08/15/11 to 04/03/17?",
+    "answer": "It increased by 34.7 (from -13.0 to 21.7).",
+    "evidence_hint": "Standard Group table, calculate difference between BI on 04/03/17 and 08/15/11."
+  },
+  {
+    "level": "L3",
+    "question": "Which group has the highest BI value on 04/03/17?",
+    "answer": "Professional Group at 24.5",
+    "evidence_hint": "Compare BI column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "Which group has the lowest COMP value on 04/03/17?",
+    "answer": "Professional Group at -27.8",
+    "evidence_hint": "Compare COMP column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Affinity Group, did the Combined value increase or decrease from 10/01/13 to 04/03/17?",
+    "answer": "It increased from -5.1 to 4.6.",
+    "evidence_hint": "Affinity Group table, compare Combined values for 10/01/13 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Combined value between the Standard Group and the Affinity Group on 04/03/17?",
+    "answer": "2.7 (7.3 - 4.6)",
+    "evidence_hint": "Subtract Affinity Group Combined (4.6) from Standard Group Combined (7.3) on 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which effective dates show a 0.0 value for ERS across all groups?",
+    "answer": "08/15/11 and 10/01/13",
+    "evidence_hint": "Check ERS column for all groups and dates."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest PD value on 10/01/13?",
+    "answer": "Professional Group at 14.1",
+    "evidence_hint": "Compare PD column for 10/01/13 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "In the Sponsored Marketing Group, which coverage had the largest negative value on 08/15/11?",
+    "answer": "UMPD at -25.0",
+    "evidence_hint": "Sponsored Marketing Group table, 08/15/11 row, find the lowest number."
+  },
+  {
+    "level": "L3",
+    "question": "For All Groups Combined, what is the sum of the BI values across the three effective dates?",
+    "answer": "12.1 (-12.3 + 1.0 + 23.4)",
+    "evidence_hint": "All Groups Combined table, sum the BI column."
+  },
+  {
+    "level": "L3",
+    "question": "Which groups had a positive Combined value on 10/01/13?",
+    "answer": "Standard Group (1.5), Professional Group (1.9), and All Groups Combined (1.1)",
+    "evidence_hint": "Check Combined column for 10/01/13 across all groups for values > 0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the UM value for the Standard Group between 10/01/13 and 04/03/17?",
+    "answer": "19.0 (27.2 - 8.2)",
+    "evidence_hint": "Standard Group table, subtract UM on 10/01/13 from UM on 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which group has the lowest COLL value on 08/15/11?",
+    "answer": "Skilled Artisans & Technicians Group at -27.9",
+    "evidence_hint": "Compare COLL column for 08/15/11 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Professional Group, which effective date had the highest UM value?",
+    "answer": "04/03/17 at 22.0",
+    "evidence_hint": "Professional Group table, compare UM values across dates."
+  },
+  {
+    "level": "L3",
+    "question": "Across all groups, what is the UMPD value on 08/15/11 for the Standard, Sponsored Marketing, and Skilled Artisans & Technicians Groups?",
+    "answer": "-25.0",
+    "evidence_hint": "Check UMPD column for 08/15/11 in the specified groups."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest MP value on 10/01/13?",
+    "answer": "Standard Group at 9.2",
+    "evidence_hint": "Compare MP column for 10/01/13 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Skilled Artisans & Technicians Group, did the PD value increase or decrease from 08/15/11 to 10/01/13?",
+    "answer": "It increased from -6.2 to 10.1.",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, compare PD values for 08/15/11 and 10/01/13."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the RR value for All Groups Combined between 08/15/11 and 04/03/17?",
+    "answer": "It decreased by 19.1 (from 21.0 to 1.9).",
+    "evidence_hint": "All Groups Combined table, calculate difference between RR on 08/15/11 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the lowest BI value on 08/15/11?",
+    "answer": "Skilled Artisans & Technicians Group at -18.4",
+    "evidence_hint": "Compare BI column for 08/15/11 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Affinity Group, which coverage had the highest positive value on 04/03/17?",
+    "answer": "UM at 25.7",
+    "evidence_hint": "Affinity Group table, 04/03/17 row, find the highest number."
+  },
+  {
+    "level": "L3",
+    "question": "In the Standard Group, what is the sum of the Combined values for all three dates?",
+    "answer": "-2.3 (-11.1 + 1.5 + 7.3)",
+    "evidence_hint": "Standard Group table, sum the Combined column."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest UM value on 04/03/17?",
+    "answer": "Sponsored Marketing Group at 30.1",
+    "evidence_hint": "Compare UM column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Professional Group, what is the difference in the COMP value between 08/15/11 and 04/03/17?",
+    "answer": "It decreased by 22.5 (from -5.3 to -27.8).",
+    "evidence_hint": "Professional Group table, calculate difference between COMP on 08/15/11 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the lowest UMPD value on 04/03/17?",
+    "answer": "Professional Group at -10.2",
+    "evidence_hint": "Compare UMPD column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For All Groups Combined, which effective date had the highest Combined value?",
+    "answer": "04/03/17 at 6.9",
+    "evidence_hint": "All Groups Combined table, compare Combined values across dates."
+  },
+  {
+    "level": "L3",
+    "question": "In the Sponsored Marketing Group, did the COLL value increase or decrease from 10/01/13 to 04/03/17?",
+    "answer": "It increased from -7.2 to 4.2.",
+    "evidence_hint": "Sponsored Marketing Group table, compare COLL values for 10/01/13 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest ERS value on 04/03/17?",
+    "answer": "Skilled Artisans & Technicians Group at 1.5",
+    "evidence_hint": "Compare ERS column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Skilled Artisans & Technicians Group, what is the sum of the RR values across the three dates?",
+    "answer": "24.3 (21.0 + 0.0 + 3.3)",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, sum the RR column."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the lowest MP value on 04/03/17?",
+    "answer": "Professional Group at -15.4",
+    "evidence_hint": "Compare MP column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Standard Group, which coverage had the largest negative value on 04/03/17?",
+    "answer": "COMP at -21.9",
+    "evidence_hint": "Standard Group table, 04/03/17 row, find the lowest number."
+  },
+  {
+    "level": "L3",
+    "question": "In the Affinity Group, what is the difference in the PD value between 08/15/11 and 10/01/13?",
+    "answer": "It increased by 6.9 (from 2.1 to 9.0).",
+    "evidence_hint": "Affinity Group table, calculate difference between PD on 08/15/11 and 10/01/13."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest COLL value on 04/03/17?",
+    "answer": "Skilled Artisans & Technicians Group at 5.4",
+    "evidence_hint": "Compare COLL column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Professional Group, did the BI value increase or decrease from 10/01/13 to 04/03/17?",
+    "answer": "It increased from 2.8 to 24.5.",
+    "evidence_hint": "Professional Group table, compare BI values for 10/01/13 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which groups had the lowest UM value on 08/15/11?",
+    "answer": "Standard, Sponsored Marketing, and Skilled Artisans & Technicians Groups all had -15.0.",
+    "evidence_hint": "Compare UM column for 08/15/11 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For All Groups Combined, what is the difference in the UMPD value between 10/01/13 and 04/03/17?",
+    "answer": "It decreased by 7.4 (from 0.0 to -7.4).",
+    "evidence_hint": "All Groups Combined table, calculate difference between UMPD on 10/01/13 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "In the Sponsored Marketing Group, which effective date had the lowest Combined value?",
+    "answer": "08/15/11 at -9.9",
+    "evidence_hint": "Sponsored Marketing Group table, compare Combined values across dates."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest COMP value on 10/01/13?",
+    "answer": "Standard Group at -2.8",
+    "evidence_hint": "Compare COMP column for 10/01/13 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Skilled Artisans & Technicians Group, what is the difference in the Combined value between 08/15/11 and 04/03/17?",
+    "answer": "It increased by 25.6 (from -16.7 to 8.9).",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, calculate difference between Combined on 08/15/11 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the lowest PD value on 08/15/11?",
+    "answer": "Skilled Artisans & Technicians Group at -6.2",
+    "evidence_hint": "Compare PD column for 08/15/11 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Standard Group, did the UMPD value increase or decrease from 08/15/11 to 10/01/13?",
+    "answer": "It increased from -25.0 to 6.3.",
+    "evidence_hint": "Standard Group table, compare UMPD values for 08/15/11 and 10/01/13."
+  },
+  {
+    "level": "L3",
+    "question": "In the Affinity Group, what is the sum of the UM values across the three dates?",
+    "answer": "10.7 (-13.2 - 1.8 + 25.7)",
+    "evidence_hint": "Affinity Group table, sum the UM column."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest RR value on 04/03/17?",
+    "answer": "Skilled Artisans & Technicians Group at 3.3",
+    "evidence_hint": "Compare RR column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Professional Group, which coverage had the largest positive value on 10/01/13?",
+    "answer": "PD at 14.1",
+    "evidence_hint": "Professional Group table, 10/01/13 row, find the highest number."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the lowest ERS value on 04/03/17?",
+    "answer": "Affinity Group at -2.8",
+    "evidence_hint": "Compare ERS column for 04/03/17 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For All Groups Combined, did the COMP value increase or decrease from 08/15/11 to 10/01/13?",
+    "answer": "It decreased from -7.7 to -13.2.",
+    "evidence_hint": "All Groups Combined table, compare COMP values for 08/15/11 and 10/01/13."
+  },
+  {
+    "level": "L3",
+    "question": "In the Sponsored Marketing Group, what is the difference in the MP value between 10/01/13 and 04/03/17?",
+    "answer": "It decreased by 10.9 (from 1.1 to -9.8).",
+    "evidence_hint": "Sponsored Marketing Group table, calculate difference between MP on 10/01/13 and 04/03/17."
+  },
+  {
+    "level": "L3",
+    "question": "Which group had the highest BI value on 10/01/13?",
+    "answer": "Professional Group at 2.8",
+    "evidence_hint": "Compare BI column for 10/01/13 across all groups."
+  },
+  {
+    "level": "L3",
+    "question": "For the Skilled Artisans & Technicians Group, which effective date had the highest PD value?",
+    "answer": "04/03/17 at 11.9",
+    "evidence_hint": "Skilled Artisans & Technicians Group table, compare PD values across dates."
+  }
+]

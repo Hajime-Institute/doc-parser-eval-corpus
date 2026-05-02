@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date printed at the top of the newspaper page?",
+    "answer": "Wednesday, January 8, 2025.",
+    "evidence_hint": "Header text: 'THE BOSTON GLOBE WEDNESDAY, JANUARY 8, 2025'"
+  },
+  {
+    "level": "L1",
+    "question": "Who wrote the article titled 'Norovirus cases in Mass. surged in 2024'?",
+    "answer": "Camilo Fonseca.",
+    "evidence_hint": "Byline under the norovirus headline: 'By Camilo Fonseca'"
+  },
+  {
+    "level": "L1",
+    "question": "How many laboratory-confirmed cases of norovirus were reported in Massachusetts in 2024?",
+    "answer": "2,080 cases.",
+    "evidence_hint": "Text: 'The state reported 2,080 laboratory-confirmed cases of the virus in 2024'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the percentage jump in norovirus cases in a year according to the article's subtitle?",
+    "answer": "66%.",
+    "evidence_hint": "Subtitle: 'Officials say 66% jump in a year reflects US trend'"
+  },
+  {
+    "level": "L1",
+    "question": "Who wrote the article about the population rise in Massachusetts?",
+    "answer": "Sam Drysdale.",
+    "evidence_hint": "Byline under the population headline: 'By Sam Drysdale'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the population of Massachusetts on July 1, 2024?",
+    "answer": "7,136,171.",
+    "evidence_hint": "Text: 'state's population increased 69,603 from 7,066,568 to 7,136,171'"
+  },
+  {
+    "level": "L1",
+    "question": "How many incoming immigrants came to Massachusetts between 2023 and 2024?",
+    "answer": "90,217.",
+    "evidence_hint": "Callout box and text: '90,217 The estimated number of immigrants that came to Massachusetts between 2023 and 2024'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data for the estimated number of immigrants?",
+    "answer": "US Census data.",
+    "evidence_hint": "Callout box: 'SOURCE: US Census data'"
+  },
+  {
+    "level": "L1",
+    "question": "Who took the photograph titled 'CHILLIN' OUT'?",
+    "answer": "DAVID L. RYAN.",
+    "evidence_hint": "Photo credit: 'DAVID L. RYAN/GLOBE STAFF'"
+  },
+  {
+    "level": "L1",
+    "question": "Who wrote the article about Boston traffic?",
+    "answer": "Shannon Larson.",
+    "evidence_hint": "Byline under the traffic headline: 'By Shannon Larson'"
+  },
+  {
+    "level": "L1",
+    "question": "How many hours did the average motorist traversing Boston spend stuck in traffic in 2024?",
+    "answer": "79 hours.",
+    "evidence_hint": "Subtitle: 'Study finds drivers here spent an average 79 hours stuck in traffic last year'"
+  },
+  {
+    "level": "L1",
+    "question": "What transportation analytics company conducted the traffic study?",
+    "answer": "INRIX.",
+    "evidence_hint": "Text: 'according to an annual study from INRIX, a transportation analytics company.'"
+  },
+  {
+    "level": "L1",
+    "question": "How much did lost time due to traffic cost nationwide?",
+    "answer": "$74 billion.",
+    "evidence_hint": "Text: 'which determined that $74 billion was lost to congestion nationwide.'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the average speed of a downtown trip in Boston?",
+    "answer": "13 miles per hour.",
+    "evidence_hint": "Text: 'the average speed of a downtown trip crawling along at 13 miles per hour'"
+  },
+  {
+    "level": "L1",
+    "question": "Who wrote the obituary for Alison Field?",
+    "answer": "Bryan Marquard.",
+    "evidence_hint": "Byline under Alison Field headline: 'By Bryan Marquard'"
+  },
+  {
+    "level": "L1",
+    "question": "What were Alison Field's birth and death years?",
+    "answer": "1966-2024.",
+    "evidence_hint": "Header above her name: 'ALISON FIELD 1966-2024'"
+  },
+  {
+    "level": "L1",
+    "question": "Where did Alison Field die?",
+    "answer": "In her home in the Newton section of Chestnut Hill.",
+    "evidence_hint": "Text: 'died Oct. 10 in her home in the Newton section of Chestnut Hill.'"
+  },
+  {
+    "level": "L1",
+    "question": "What page is the article about transgender youths located on?",
+    "answer": "Page B2.",
+    "evidence_hint": "INSIDE section: 'Transgender youths... B2'"
+  },
+  {
+    "level": "L1",
+    "question": "What page is the article about broker fees located on?",
+    "answer": "Page B2.",
+    "evidence_hint": "INSIDE section: 'Broker fees... B2'"
+  },
+  {
+    "level": "L1",
+    "question": "At which hospital is the nurses union requesting state monitors?",
+    "answer": "Saint Vincent Hospital.",
+    "evidence_hint": "Top banner: 'Nurses union requests state monitors at Saint Vincent Hospital'"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the number of norovirus cases reported in November 2024 to November 2023.",
+    "answer": "There were 134 cases in November 2024 compared to 52 cases in November 2023.",
+    "evidence_hint": "Text: '134 cases reported in November... In 2023, there were 52 cases reported in November'"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the number of norovirus cases reported in December 2024 to December 2023.",
+    "answer": "There were 279 cases in December 2024 compared to 112 cases in December 2023.",
+    "evidence_hint": "Text: '279 reported in December. In 2023... 112 in December.'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the increase in the number of national norovirus outbreaks from the last week of November to the week of Dec. 5?",
+    "answer": "Outbreaks increased from 69 to 91.",
+    "evidence_hint": "Text: 'there were 91 outbreaks reported during the week of Dec. 5, up from 69 outbreaks the last week of November.'"
+  },
+  {
+    "level": "L2",
+    "question": "What liquids are recommended for norovirus rehydration, and which should be avoided?",
+    "answer": "Drinking water and other clear liquids are recommended, while coffee, tea, and alcohol should be avoided.",
+    "evidence_hint": "Text: 'Rehydration is recommended by drinking water and other liquids, with the exception of coffee, tea, and alcohol.'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the exact population increase in Massachusetts between July 1, 2023, and July 1, 2024, and what percentage does this represent?",
+    "answer": "The population increased by 69,603, which represents a 0.985 percent increase.",
+    "evidence_hint": "Text: 'state's population increased 69,603... an increase of just under 1 percent (0.985 percent).'"
+  },
+  {
+    "level": "L2",
+    "question": "How many births and deaths occurred in Massachusetts, and what was the net population growth from them?",
+    "answer": "There were 67,851 births and 61,133 deaths, contributing to a net population growth of 6,718.",
+    "evidence_hint": "Text: 'more births (67,851) than deaths (61,133), contributing 6,718, on net, to the population growth'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two states are mentioned as the fastest-growing in the Northeast?",
+    "answer": "New Jersey is the fastest-growing, and Massachusetts is the second-fastest.",
+    "evidence_hint": "Text: 'the second-fastest growing state in the Northeast after New Jersey'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two main factors cited by conservatives for domestic outmigration from Massachusetts?",
+    "answer": "High taxes and lower tax burdens in other states.",
+    "evidence_hint": "Text: 'Conservatives point to high taxes as the reason for domestic outmigration, calling on Democrats to lower tax burdens to keep Bay Staters from moving.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the three main factors cited by progressives for domestic outmigration?",
+    "answer": "High housing costs, high child care costs, and a need for more state investment in programs.",
+    "evidence_hint": "Text: 'Progressives, on the other hand, have pointed to high housing and child care costs, and called for more state investment in programs'"
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did the average driver in Boston lose to traffic in 2023 versus 2024?",
+    "answer": "Drivers lost 88 hours in 2023 and 79 hours in 2024.",
+    "evidence_hint": "Text: 'spent 79 hours stuck in traffic in 2024... In 2023, that average driver lost 88 hours.'"
+  },
+  {
+    "level": "L2",
+    "question": "What four international cities are listed among the most congested in the study?",
+    "answer": "Istanbul, Mexico City, London, and Paris.",
+    "evidence_hint": "Text: 'Istanbul, Mexico City, London, and Paris were among the most congested cities'"
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did the average US worker lose to traffic jams, and what is this equivalent to?",
+    "answer": "The average US worker lost 43 hours, which is equivalent to a work week.",
+    "evidence_hint": "Text: 'the average worker lost 43 hours to traffic jams, the equivalent of a work week'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two US cities had drivers losing exactly 102 hours to traffic?",
+    "answer": "New York and Chicago.",
+    "evidence_hint": "Text: 'New York was the most congested city... commuter losing 102 hours, followed by Chicago drivers who also lost 102 hours'"
+  },
+  {
+    "level": "L2",
+    "question": "Compare the hours lost by drivers in Los Angeles to those in Boston.",
+    "answer": "Los Angeles drivers lost 88 hours, while Boston drivers lost 79 hours.",
+    "evidence_hint": "Text: 'Los Angeles motorists, who lost 88 hours. People behind the wheel in Boston came in fourth nationwide' (79 hours mentioned earlier)."
+  },
+  {
+    "level": "L2",
+    "question": "What rank was Boston for traffic congestion nationwide in 2023 and 2024?",
+    "answer": "Boston ranked fourth nationwide in both 2023 and 2024.",
+    "evidence_hint": "Text: 'Boston came in fourth nationwide, the same position it was ranked by INRIX in 2023.'"
+  },
+  {
+    "level": "L2",
+    "question": "What two universities did Dr. Alison Field teach at according to the text and photo caption?",
+    "answer": "Brown University and Harvard Medical School.",
+    "evidence_hint": "Text: 'professor and associate dean... at the Brown University School of Public Health' and Caption: 'Dr. Field, who also taught at Harvard Medical School'"
+  },
+  {
+    "level": "L2",
+    "question": "What was Dr. Field's title at the Brown University School of Public Health?",
+    "answer": "Epidemiology professor and associate dean for faculty affairs.",
+    "evidence_hint": "Text: 'Dr. Field, an epidemiology professor and associate dean for faculty affairs at the Brown University School of Public Health'"
+  },
+  {
+    "level": "L2",
+    "question": "In what year was Dr. Field the lead author of a paper in The Journal of Obesity, and what did it analyze?",
+    "answer": "In 2018, analyzing data from more than 2,400 patients who had undergone bariatric weight-loss surgery.",
+    "evidence_hint": "Text: 'lead author of a paper published in 2018 in The Journal of Obesity that analyzed data from more than 2,400 patients who had undergone bariatric weight-loss surgery.'"
+  },
+  {
+    "level": "L2",
+    "question": "How old was Dr. Field when she died, and what disease had she survived three times?",
+    "answer": "She was 58 and had survived cancer three times.",
+    "evidence_hint": "Text: 'She was 58 and had survived cancer three times'"
+  },
+  {
+    "level": "L2",
+    "question": "What weight loss clinic did Dr. Field consult at while in college?",
+    "answer": "Jenny Craig weight loss clinic.",
+    "evidence_hint": "Text: 'While attending college in California, she was a consultant to a Jenny Craig weight loss clinic'"
+  },
+  {
+    "level": "L2",
+    "question": "What page does the norovirus article continue on?",
+    "answer": "Page B3.",
+    "evidence_hint": "Bottom of norovirus article: 'NOROVIRUS, Page B3'"
+  },
+  {
+    "level": "L2",
+    "question": "What page does the population article continue on?",
+    "answer": "Page B4.",
+    "evidence_hint": "Bottom of population article: 'POPULATION, Page B4'"
+  },
+  {
+    "level": "L2",
+    "question": "What page does the traffic article continue on?",
+    "answer": "Page B4.",
+    "evidence_hint": "Bottom of traffic article: 'TRAFFIC, Page B4'"
+  },
+  {
+    "level": "L2",
+    "question": "What page does the Alison Field obituary continue on?",
+    "answer": "Page B3.",
+    "evidence_hint": "Bottom of Alison Field article: 'FIELD, Page B3'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the ratio of adolescents receiving gender-affirming drugs according to the INSIDE section?",
+    "answer": "Fewer than 1 in 1,000.",
+    "evidence_hint": "INSIDE section: 'number of adolescents receiving gender-affirming drugs is fewer than 1 in 1,000.'"
+  },
+  {
+    "level": "L2",
+    "question": "Who is the governor mentioned in the 'Broker fees' section, and what do they want to abolish?",
+    "answer": "Governor Healey wants to abolish real estate broker fees that renters typically pay.",
+    "evidence_hint": "INSIDE section: 'Governor Healey said that the state should abolish real estate broker fees that renters typically pay'"
+  },
+  {
+    "level": "L2",
+    "question": "What section of the Boston Globe is this page from, and what is the specific page number?",
+    "answer": "It is from the Business section, PAGE B5.",
+    "evidence_hint": "Top left header: 'Business PAGE B5'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the symptoms of norovirus listed by state health officials?",
+    "answer": "Nausea, vomiting, diarrhea, and abdominal cramps.",
+    "evidence_hint": "Text: 'Norovirus symptoms include nausea, vomiting, diarrhea, and abdominal cramps'"
+  },
+  {
+    "level": "L2",
+    "question": "What groups of people are at most risk from norovirus dehydration?",
+    "answer": "Young children, older people, and those with weakened immune systems.",
+    "evidence_hint": "Text: 'Young children, older people, and those with weakened immune systems are at most risk, with dehydration from vomiting and diarrhea the top concern.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the URL provided for the Metro section of the Boston Globe?",
+    "answer": "BOSTONGLOBE.COM/METRO.",
+    "evidence_hint": "Header text: 'BOSTONGLOBE.COM/METRO'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in laboratory-confirmed norovirus cases between 2024 and the previous year.",
+    "answer": "There were 828 more cases in 2024.",
+    "evidence_hint": "2,080 cases in 2024 minus 1,252 cases in the previous year equals 828."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of norovirus cases reported in November and December combined for the year 2024?",
+    "answer": "413 cases.",
+    "evidence_hint": "134 cases in November + 279 cases in December = 413."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of norovirus cases reported in November and December combined for the year 2023?",
+    "answer": "164 cases.",
+    "evidence_hint": "52 cases in November + 112 cases in December = 164."
+  },
+  {
+    "level": "L3",
+    "question": "How many more norovirus cases were reported in December 2024 than in November 2024?",
+    "answer": "145 more cases.",
+    "evidence_hint": "279 cases in December minus 134 cases in November equals 145."
+  },
+  {
+    "level": "L3",
+    "question": "How many more norovirus cases were reported in December 2023 than in November 2023?",
+    "answer": "60 more cases.",
+    "evidence_hint": "112 cases in December minus 52 cases in November equals 60."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in norovirus cases between November 2024 and November 2023.",
+    "answer": "82 cases.",
+    "evidence_hint": "134 cases in Nov 2024 minus 52 cases in Nov 2023 equals 82."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the absolute difference in national norovirus outbreaks between the week of Dec. 5 and the last week of November.",
+    "answer": "22 outbreaks.",
+    "evidence_hint": "91 outbreaks minus 69 outbreaks equals 22."
+  },
+  {
+    "level": "L3",
+    "question": "How many more outbreaks were reported in the week of Dec. 5 compared to the maximum reported during the first week of December in the past few years?",
+    "answer": "26 more outbreaks.",
+    "evidence_hint": "91 outbreaks minus the maximum of 65 equals 26."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the population article, what was the population of Massachusetts on July 1, 2023?",
+    "answer": "7,066,568.",
+    "evidence_hint": "Text states population increased 'from 7,066,568 to 7,136,171' between July 1, 2023 and July 1, 2024."
+  },
+  {
+    "level": "L3",
+    "question": "If the net population growth from births and deaths was 6,718, and the total population increased by 69,603, how much of the population increase was due to other factors like immigration?",
+    "answer": "62,885 people.",
+    "evidence_hint": "69,603 total increase minus 6,718 net birth/death growth equals 62,885."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of incoming immigrants and the total population increase in Massachusetts?",
+    "answer": "20,614 people.",
+    "evidence_hint": "90,217 immigrants minus 69,603 total population increase equals 20,614."
+  },
+  {
+    "level": "L3",
+    "question": "How many more births than deaths were there in Massachusetts between 2023 and 2024?",
+    "answer": "6,718.",
+    "evidence_hint": "67,851 births minus 61,133 deaths equals 6,718 (also explicitly stated as the net contribution)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top four most congested cities in the US by hours lost, from highest to lowest, based on the traffic article.",
+    "answer": "New York (102), Chicago (102), Los Angeles (88), and Boston (79).",
+    "evidence_hint": "Text lists New York (102), Chicago (102), Los Angeles (88), and Boston (79)."
+  },
+  {
+    "level": "L3",
+    "question": "How many fewer hours did a Boston driver lose in 2024 compared to a New York driver?",
+    "answer": "23 hours.",
+    "evidence_hint": "102 hours (New York) minus 79 hours (Boston) equals 23."
+  },
+  {
+    "level": "L3",
+    "question": "How many fewer hours did a Boston driver lose in 2024 compared to a Los Angeles driver?",
+    "answer": "9 hours.",
+    "evidence_hint": "88 hours (Los Angeles) minus 79 hours (Boston) equals 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical difference in hours lost for Boston drivers between 2023 and 2024, which the article describes as a 10 percent drop?",
+    "answer": "9 hours.",
+    "evidence_hint": "88 hours in 2023 minus 79 hours in 2024 equals 9 hours."
+  },
+  {
+    "level": "L3",
+    "question": "How many more hours did the average Boston driver lose to traffic in 2024 compared to the average US worker?",
+    "answer": "36 hours.",
+    "evidence_hint": "79 hours (Boston) minus 43 hours (US worker) equals 36."
+  },
+  {
+    "level": "L3",
+    "question": "If the average US worker lost 43 hours to traffic jams, and this is equivalent to a work week, how many hours are in the standard work week referenced?",
+    "answer": "43 hours.",
+    "evidence_hint": "Text states '43 hours to traffic jams, the equivalent of a work week'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in hours lost between Boston in 2023 and Los Angeles in 2024?",
+    "answer": "0 hours (they are the same).",
+    "evidence_hint": "Boston lost 88 hours in 2023, and Los Angeles lost 88 hours in 2024. 88 - 88 = 0."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the traffic article, what is the ranking of Boston's downtown trip speed in the US?",
+    "answer": "Second-slowest.",
+    "evidence_hint": "Text: 'crawling along at 13 miles per hour — the second-slowest in the US'."
+  },
+  {
+    "level": "L3",
+    "question": "How many years did Alison Field live?",
+    "answer": "58 years.",
+    "evidence_hint": "Header '1966-2024' and text 'She was 58'."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the publication of Dr. Field's paper in The Journal of Obesity and her death?",
+    "answer": "6 years.",
+    "evidence_hint": "Paper published in 2018, death in 2024. 2024 - 2018 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "Which article discusses an illness that takes 12 to 48 hours to develop symptoms?",
+    "answer": "The article titled 'Norovirus cases in Mass. surged in 2024'.",
+    "evidence_hint": "Norovirus article text: 'symptoms developing 12 to 48 hours following exposure'."
+  },
+  {
+    "level": "L3",
+    "question": "Which article mentions a nationwide cost of $74 billion?",
+    "answer": "The article titled 'Boston traffic ranked fourth worst in nation'.",
+    "evidence_hint": "Traffic article text: '$74 billion was lost to congestion nationwide'."
+  },
+  {
+    "level": "L3",
+    "question": "Which article features a callout box highlighting a figure of 90,217?",
+    "answer": "The article titled 'Population rise in Mass. is largest in 60 years'.",
+    "evidence_hint": "Callout box '90,217' is embedded in the population article."
+  },
+  {
+    "level": "L3",
+    "question": "Which article serves as an obituary for a three-time cancer survivor?",
+    "answer": "The article titled 'Brown professor conducted groundbreaking research into eating disorders and obesity'.",
+    "evidence_hint": "Alison Field article text: 'survived cancer three times'."
+  },
+  {
+    "level": "L3",
+    "question": "What page number do both articles teased in the INSIDE section appear on?",
+    "answer": "Page B2.",
+    "evidence_hint": "Both 'Transgender youths' and 'Broker fees' end with 'B2'."
+  },
+  {
+    "level": "L3",
+    "question": "Which author wrote the article detailing a 10 percent drop in a specific metric?",
+    "answer": "Shannon Larson.",
+    "evidence_hint": "Traffic article by Shannon Larson mentions 'That 10 percent drop'."
+  },
+  {
+    "level": "L3",
+    "question": "Which author wrote the article detailing an increase from 1,252 to 2,080 cases?",
+    "answer": "Camilo Fonseca.",
+    "evidence_hint": "Norovirus article by Camilo Fonseca contains these numbers."
+  },
+  {
+    "level": "L3",
+    "question": "Which author wrote the article detailing an increase from 7,066,568 to 7,136,171?",
+    "answer": "Sam Drysdale.",
+    "evidence_hint": "Population article by Sam Drysdale contains these numbers."
+  },
+  {
+    "level": "L3",
+    "question": "What is the name of the photographer who captured the image of pedestrians in winter gear?",
+    "answer": "DAVID L. RYAN.",
+    "evidence_hint": "Photo credit under 'CHILLIN' OUT' image."
+  },
+  {
+    "level": "L3",
+    "question": "What is the name of the photographer who captured the image of Dr. Field?",
+    "answer": "ERIC SENUNAS.",
+    "evidence_hint": "Photo credit under Dr. Field's image."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of norovirus cases in December 2024 to the total cases in November and December 2023 combined.",
+    "answer": "There were 115 more cases in December 2024.",
+    "evidence_hint": "279 in Dec 2024 minus (52 + 112 = 164 in Nov/Dec 2023) equals 115."
+  },
+  {
+    "level": "L3",
+    "question": "If the population of Massachusetts increased by 0.985 percent, what was the absolute number of people added?",
+    "answer": "69,603 people.",
+    "evidence_hint": "Text: 'increased 69,603... an increase of just under 1 percent (0.985 percent)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of incoming immigrants and the number of births in Massachusetts between 2023 and 2024?",
+    "answer": "22,366.",
+    "evidence_hint": "90,217 immigrants minus 67,851 births equals 22,366."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the number of incoming immigrants and the number of deaths in Massachusetts between 2023 and 2024?",
+    "answer": "29,084.",
+    "evidence_hint": "90,217 immigrants minus 61,133 deaths equals 29,084."
+  },
+  {
+    "level": "L3",
+    "question": "How many more hours did a driver in Chicago lose compared to a driver in Los Angeles?",
+    "answer": "14 hours.",
+    "evidence_hint": "102 hours (Chicago) minus 88 hours (Los Angeles) equals 14."
+  },
+  {
+    "level": "L3",
+    "question": "How many more hours did a driver in New York lose compared to the average US worker?",
+    "answer": "59 hours.",
+    "evidence_hint": "102 hours (New York) minus 43 hours (US worker) equals 59."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours lost by drivers in the top 4 most congested US cities combined?",
+    "answer": "371 hours.",
+    "evidence_hint": "102 (NY) + 102 (Chicago) + 88 (LA) + 79 (Boston) = 371."
+  },
+  {
+    "level": "L3",
+    "question": "If Boston's traffic congestion rank remained the same from 2023 to 2024, what was its rank in 2023?",
+    "answer": "Fourth.",
+    "evidence_hint": "Text: 'ranked fourth worst in nation... the same position it was ranked by INRIX in 2023'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total number of norovirus cases reported in November for both 2023 and 2024 combined.",
+    "answer": "186 cases.",
+    "evidence_hint": "52 cases in Nov 2023 + 134 cases in Nov 2024 = 186."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the population article stating Massachusetts is the 'second-fastest growing state in the Northeast after New Jersey', which state is the fastest growing?",
+    "answer": "New Jersey.",
+    "evidence_hint": "Inferred from 'second-fastest... after New Jersey'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of patients analyzed in Dr. Field's 2018 paper?",
+    "answer": "More than 2,400.",
+    "evidence_hint": "Text: 'analyzed data from more than 2,400 patients'."
+  },
+  {
+    "level": "L3",
+    "question": "How many years after the end of the baby boom in 1964 did Massachusetts experience its largest annual population increase?",
+    "answer": "60 years.",
+    "evidence_hint": "2024 (the year of the increase) minus 1964 equals 60. Also supported by the headline 'largest in 60 years'."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between the 2013 population increase mentioned and the publication year of this newspaper?",
+    "answer": "12 years.",
+    "evidence_hint": "Newspaper date is 2025. 2025 minus 2013 equals 12."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of norovirus cases between the entire year of 2023 and the single month of December 2024?",
+    "answer": "973 cases.",
+    "evidence_hint": "1,252 total cases in 2023 minus 279 cases in Dec 2024 equals 973."
+  },
+  {
+    "level": "L3",
+    "question": "How many more incoming immigrants were there than the net population growth from births and deaths?",
+    "answer": "83,499.",
+    "evidence_hint": "90,217 immigrants minus 6,718 net birth/death growth equals 83,499."
+  },
+  {
+    "level": "L3",
+    "question": "If a driver spent their entire 79 hours of lost traffic time traveling at the downtown Boston speed of 13 miles per hour, how many miles would they cover?",
+    "answer": "1,027 miles.",
+    "evidence_hint": "13 miles per hour multiplied by 79 hours equals 1,027 miles."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the INSIDE section stating 'fewer than 1 in 1,000', what is the maximum number of adolescents receiving gender-affirming drugs in a hypothetical group of 3,000?",
+    "answer": "Fewer than 3.",
+    "evidence_hint": "If the rate is <1 per 1,000, then for 3,000 it is <3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in hours lost to traffic between a driver in New York and a driver in Chicago?",
+    "answer": "0 hours.",
+    "evidence_hint": "New York lost 102 hours, and Chicago lost 102 hours. 102 - 102 = 0."
+  }
+]

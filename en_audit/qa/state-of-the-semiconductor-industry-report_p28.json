@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Exhibit 15?",
+    "answer": "The title is \"AI processors market for cloud and data center, 2021–2029 ($bn)\".",
+    "evidence_hint": "Found in the chart title for Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "Which company's model set the record for parameters in 2021?",
+    "answer": "Google's Switch-C model set the record.",
+    "evidence_hint": "Found in the first paragraph: 'Google’s 1.6 trillion parameter Switch-C setting the record back in 2021.'"
+  },
+  {
+    "level": "L1",
+    "question": "How many parameters does Google's Switch-C model have?",
+    "answer": "It has 1.6 trillion parameters.",
+    "evidence_hint": "Found in the first paragraph describing Google's Switch-C model."
+  },
+  {
+    "level": "L1",
+    "question": "In what month and year did Meta's LLaMa model leak occur?",
+    "answer": "The leak occurred in February 2023.",
+    "evidence_hint": "Found in the first paragraph: 'Since Meta’s LLaMa model leak in February 2023...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the parameter range for the 'missing middle' category of AI models?",
+    "answer": "The range is five to 70 billion parameters.",
+    "evidence_hint": "Found in the first paragraph describing the proliferation of smaller AI models."
+  },
+  {
+    "level": "L1",
+    "question": "What weight class is YOLO-v5 categorized in?",
+    "answer": "YOLO-v5 is categorized in the sub-500M weight class.",
+    "evidence_hint": "Found in the second paragraph: 'smaller neural networks in the sub-500M weight class, such as YOLO-v5...'"
+  },
+  {
+    "level": "L1",
+    "question": "Name three models mentioned in the 5B–70B weight class.",
+    "answer": "The models are Phi, Gemma, and Mistral-7B.",
+    "evidence_hint": "Found in the second paragraph listing examples of larger models."
+  },
+  {
+    "level": "L1",
+    "question": "How much revenue is NVIDIA's data center business expected to generate this year?",
+    "answer": "It is expected to generate more than $80 billion this year.",
+    "evidence_hint": "Found in the second paragraph discussing NVIDIA's data center business."
+  },
+  {
+    "level": "L1",
+    "question": "What specific quarter's results are described as 'standout' for NVIDIA?",
+    "answer": "The standout results were from 2Q23.",
+    "evidence_hint": "Found in the second paragraph: 'prior to its standout 2Q23 results...'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the pink bar represent in Exhibit 15?",
+    "answer": "The pink bar represents 'AI processor revenue'.",
+    "evidence_hint": "Found in the legend of Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What does the grey triangle represent in Exhibit 15?",
+    "answer": "The grey triangle represents '% of data center TAM'.",
+    "evidence_hint": "Found in the legend of Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the AI processor revenue for 2021 in Exhibit 15?",
+    "answer": "The AI processor revenue for 2021 is 6.",
+    "evidence_hint": "Found in the first bar of the chart in Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the AI processor revenue for 2022 in Exhibit 15?",
+    "answer": "The AI processor revenue for 2022 is 10.",
+    "evidence_hint": "Found in the second bar of the chart in Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the projected AI processor revenue for 2029F?",
+    "answer": "The projected AI processor revenue for 2029F is 152.",
+    "evidence_hint": "Found in the last bar of the chart in Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the % of data center TAM for 2023?",
+    "answer": "The % of data center TAM for 2023 is 50%.",
+    "evidence_hint": "Found above the grey triangle for the year 2023 in Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the % of data center TAM for 2028F?",
+    "answer": "The % of data center TAM for 2028F is 85%.",
+    "evidence_hint": "Found above the grey triangle for the year 2028F in Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the source for the data in Exhibit 15?",
+    "answer": "The source is Omdia Q3 2024.",
+    "evidence_hint": "Found in the source note below Exhibit 15."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "The page number is 28.",
+    "evidence_hint": "Found in the bottom right corner of the page footer."
+  },
+  {
+    "level": "L1",
+    "question": "What report is this page from, according to the footer?",
+    "answer": "It is from the 'State of the Semiconductor Industry' report by PwC.",
+    "evidence_hint": "Found in the bottom right footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What type of memory is experiencing burgeoning demand alongside AI accelerators?",
+    "answer": "High-bandwidth memory (HBM) is experiencing burgeoning demand.",
+    "evidence_hint": "Found in the second paragraph discussing semiconductor demand."
+  },
+  {
+    "level": "L2",
+    "question": "Based on Exhibit 15, what is the AI processor revenue and % of data center TAM for 2024F?",
+    "answer": "The AI processor revenue is 93 and the % of data center TAM is 74%.",
+    "evidence_hint": "Requires looking at both the bar value and triangle value for the year 2024F in Exhibit 15."
+  },
+  {
+    "level": "L2",
+    "question": "Which year has an AI processor revenue of 116 and what is its corresponding % of data center TAM?",
+    "answer": "The year is 2025F, and its corresponding % of data center TAM is 80%.",
+    "evidence_hint": "Requires finding the bar labeled 116, identifying the year (2025F), and reading the triangle value above it."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AI processor revenue in the year where the % of data center TAM peaks at 85%?",
+    "answer": "The AI processor revenue is 150.",
+    "evidence_hint": "Requires finding the highest triangle value (85%), identifying the year (2028F), and reading the corresponding bar value."
+  },
+  {
+    "level": "L2",
+    "question": "In Exhibit 15, what are the revenue and % TAM values for 2026F?",
+    "answer": "The revenue is 130 and the % TAM is 84%.",
+    "evidence_hint": "Requires reading both data points for the year 2026F in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "In Exhibit 15, what are the revenue and % TAM values for 2027F?",
+    "answer": "The revenue is 141 and the % TAM is 84%.",
+    "evidence_hint": "Requires reading both data points for the year 2027F in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which two consecutive forecast years share the exact same % of data center TAM, and what is that percentage?",
+    "answer": "The years 2026F and 2027F share the same percentage, which is 84%.",
+    "evidence_hint": "Requires scanning the triangle values to find consecutive identical numbers and identifying their years."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AI processor revenue for the year prior to the first forecast year (2024F)?",
+    "answer": "The AI processor revenue for 2023 is 35.",
+    "evidence_hint": "Requires identifying 2024F as the first forecast year, finding the preceding year (2023), and reading its bar value."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the models that are replacing the sub-500M weight class models like YOLO-v5?",
+    "answer": "They are described as larger models in the 5B–70B weight class, such as Phi, Gemma, and Mistral-7B.",
+    "evidence_hint": "Requires linking the mention of YOLO-v5 to the subsequent description of its replacements in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What hardware are researchers and individuals using to explore the 'missing middle' category of models?",
+    "answer": "They are using high-end personal hardware.",
+    "evidence_hint": "Requires finding the 'missing middle' term and reading the end of that sentence regarding hardware."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what are CPUs increasingly acting as orchestrators for?",
+    "answer": "They are acting as orchestrators for a diverse range of specialized accelerators.",
+    "evidence_hint": "Requires locating the discussion on CPUs and reading their new role as orchestrators."
+  },
+  {
+    "level": "L2",
+    "question": "What specific shift in AI adoption is leading to burgeoning demand for semiconductors?",
+    "answer": "The shift from predictive to generative AI is leading to this demand.",
+    "evidence_hint": "Requires finding the phrase 'burgeoning demand for semiconductors' and reading the preceding clause about AI adoption."
+  },
+  {
+    "level": "L2",
+    "question": "What was NVIDIA's total revenue prior to its standout 2Q23 results compared to its current data center projection?",
+    "answer": "It was less than half of the projected $80 billion figure.",
+    "evidence_hint": "Requires linking the $80 billion projection to the subsequent sentence about revenue prior to 2Q23."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AI processor revenue in the final year shown in Exhibit 15, and what is its % of data center TAM?",
+    "answer": "The revenue is 152 and the % of data center TAM is 81%.",
+    "evidence_hint": "Requires identifying the last year on the x-axis (2029F) and reading both its bar and triangle values."
+  },
+  {
+    "level": "L2",
+    "question": "Which year in Exhibit 15 shows a revenue of 35, and what is its % of data center TAM?",
+    "answer": "The year is 2023, and its % of data center TAM is 50%.",
+    "evidence_hint": "Requires finding the bar labeled 35, identifying the year, and reading the corresponding triangle value."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two earliest years shown in Exhibit 15 that do not have a % of data center TAM triangle?",
+    "answer": "The years are 2021 and 2022.",
+    "evidence_hint": "Requires scanning the chart to identify which years lack the grey triangle data points."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AI processor revenue for the year Meta's LLaMa model leaked?",
+    "answer": "The revenue is 35 (for the year 2023).",
+    "evidence_hint": "Requires finding the leak year in the text (2023) and looking up its revenue in Exhibit 15."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AI processor revenue for the year Google's Switch-C set the record?",
+    "answer": "The revenue is 6 (for the year 2021).",
+    "evidence_hint": "Requires finding the record year in the text (2021) and looking up its revenue in Exhibit 15."
+  },
+  {
+    "level": "L2",
+    "question": "What are the AI processor revenues for the year Google's Switch-C set the record and the year Meta's LLaMa leaked?",
+    "answer": "The revenues are 6 in 2021 and 35 in 2023.",
+    "evidence_hint": "Requires finding both years in the text (2021 and 2023) and looking up their respective revenues in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the projected AI processor revenue for the year following 2024F?",
+    "answer": "The projected revenue is 116 (for the year 2025F).",
+    "evidence_hint": "Requires identifying the year after 2024F on the x-axis and reading its bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the % of data center TAM for the year preceding 2029F?",
+    "answer": "The % of data center TAM is 85% (for the year 2028F).",
+    "evidence_hint": "Requires identifying the year before 2029F on the x-axis and reading its triangle value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the AI processor revenue in the year that the % of data center TAM drops from its peak?",
+    "answer": "The revenue is 152 in 2029F.",
+    "evidence_hint": "Requires identifying the peak TAM (85% in 2028F), finding the subsequent year where it drops (81% in 2029F), and reading its revenue."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the first forecast year (marked with 'F') in Exhibit 15?",
+    "answer": "The revenue is 93 (for the year 2024F).",
+    "evidence_hint": "Requires identifying the first year on the x-axis with an 'F' suffix and reading its bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the % of data center TAM for the first forecast year (marked with 'F') in Exhibit 15?",
+    "answer": "The % of data center TAM is 74% (for the year 2024F).",
+    "evidence_hint": "Requires identifying the first year on the x-axis with an 'F' suffix and reading its triangle value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the last historical year (not marked with 'F') in Exhibit 15?",
+    "answer": "The revenue is 35 (for the year 2023).",
+    "evidence_hint": "Requires identifying the last year on the x-axis without an 'F' suffix and reading its bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the % of data center TAM for the last historical year (not marked with 'F') in Exhibit 15?",
+    "answer": "The % of data center TAM is 50% (for the year 2023).",
+    "evidence_hint": "Requires identifying the last year on the x-axis without an 'F' suffix and reading its triangle value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the year with the lowest recorded % of data center TAM in Exhibit 15?",
+    "answer": "The revenue is 35 (in 2023, which has 50% TAM).",
+    "evidence_hint": "Requires finding the lowest triangle value (50%) and reading its corresponding bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the year with the highest recorded % of data center TAM in Exhibit 15?",
+    "answer": "The revenue is 150 (in 2028F, which has 85% TAM).",
+    "evidence_hint": "Requires finding the highest triangle value (85%) and reading its corresponding bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the year with the second highest recorded % of data center TAM in Exhibit 15?",
+    "answer": "The revenue is 130 and 141 (in 2026F and 2027F, which both have 84% TAM).",
+    "evidence_hint": "Requires ranking the TAM percentages, finding the second highest (84%), and reading the corresponding bar values."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the year with the third highest recorded % of data center TAM in Exhibit 15?",
+    "answer": "The revenue is 152 (in 2029F, which has 81% TAM).",
+    "evidence_hint": "Requires ranking the TAM percentages (85, 84, 81), finding the third highest (81%), and reading the corresponding bar value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the revenue for the year with the fourth highest recorded % of data center TAM in Exhibit 15?",
+    "answer": "The revenue is 116 (in 2025F, which has 80% TAM).",
+    "evidence_hint": "Requires ranking the TAM percentages (85, 84, 81, 80), finding the fourth highest (80%), and reading the corresponding bar value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total AI processor revenue for the historical years (2021-2023) shown in Exhibit 15?",
+    "answer": "The total is 51.",
+    "evidence_hint": "Requires identifying the historical years (2021, 2022, 2023) and summing their revenues: 6 + 10 + 35 = 51."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total projected AI processor revenue for the forecast years (2024F-2029F) shown in Exhibit 15?",
+    "answer": "The total is 782.",
+    "evidence_hint": "Requires summing the revenues for years marked 'F': 93 + 116 + 130 + 141 + 150 + 152 = 782."
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall total AI processor revenue for all years shown in Exhibit 15?",
+    "answer": "The overall total is 833.",
+    "evidence_hint": "Requires summing all bar values in the chart: 6 + 10 + 35 + 93 + 116 + 130 + 141 + 150 + 152 = 833."
+  },
+  {
+    "level": "L3",
+    "question": "How much did AI processor revenue grow in absolute terms from 2021 to 2022?",
+    "answer": "It grew by 4.",
+    "evidence_hint": "Requires subtracting the 2021 revenue from the 2022 revenue: 10 - 6 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "How much did AI processor revenue grow in absolute terms from 2022 to 2023?",
+    "answer": "It grew by 25.",
+    "evidence_hint": "Requires subtracting the 2022 revenue from the 2023 revenue: 35 - 10 = 25."
+  },
+  {
+    "level": "L3",
+    "question": "How much is AI processor revenue projected to grow in absolute terms from 2023 to 2024F?",
+    "answer": "It is projected to grow by 58.",
+    "evidence_hint": "Requires subtracting the 2023 revenue from the 2024F revenue: 93 - 35 = 58."
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected absolute growth in AI processor revenue from 2024F to 2025F?",
+    "answer": "The projected growth is 23.",
+    "evidence_hint": "Requires subtracting the 2024F revenue from the 2025F revenue: 116 - 93 = 23."
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected absolute growth in AI processor revenue from 2025F to 2026F?",
+    "answer": "The projected growth is 14.",
+    "evidence_hint": "Requires subtracting the 2025F revenue from the 2026F revenue: 130 - 116 = 14."
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected absolute growth in AI processor revenue from 2026F to 2027F?",
+    "answer": "The projected growth is 11.",
+    "evidence_hint": "Requires subtracting the 2026F revenue from the 2027F revenue: 141 - 130 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected absolute growth in AI processor revenue from 2027F to 2028F?",
+    "answer": "The projected growth is 9.",
+    "evidence_hint": "Requires subtracting the 2027F revenue from the 2028F revenue: 150 - 141 = 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected absolute growth in AI processor revenue from 2028F to 2029F?",
+    "answer": "The projected growth is 2.",
+    "evidence_hint": "Requires subtracting the 2028F revenue from the 2029F revenue: 152 - 150 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "Which year-over-year period shows the largest absolute increase in AI processor revenue?",
+    "answer": "The period from 2023 to 2024F shows the largest increase, with a growth of 58.",
+    "evidence_hint": "Requires calculating the year-over-year differences for all bars and identifying the maximum value (93 - 35 = 58)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year-over-year period shows the smallest absolute increase in AI processor revenue?",
+    "answer": "The period from 2028F to 2029F shows the smallest increase, with a growth of 2.",
+    "evidence_hint": "Requires calculating the year-over-year differences for all bars and identifying the minimum value (152 - 150 = 2)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in AI processor revenue from 2021 to 2022?",
+    "answer": "The percentage increase is approximately 66.7%.",
+    "evidence_hint": "Requires calculating ((10 - 6) / 6) * 100 = 66.67%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in AI processor revenue from 2022 to 2023?",
+    "answer": "The percentage increase is 250%.",
+    "evidence_hint": "Requires calculating ((35 - 10) / 10) * 100 = 250%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in AI processor revenue from 2023 to 2024F?",
+    "answer": "The percentage increase is approximately 165.7%.",
+    "evidence_hint": "Requires calculating ((93 - 35) / 35) * 100 = 165.71%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the projected AI processor revenue in 2029F to the revenue in 2021?",
+    "answer": "The ratio is 152 to 6, or approximately 25.3 to 1.",
+    "evidence_hint": "Requires dividing the 2029F revenue by the 2021 revenue: 152 / 6 = 25.33."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average AI processor revenue for the historical years (2021-2023)?",
+    "answer": "The average is 17.",
+    "evidence_hint": "Requires summing the revenues for 2021-2023 (6+10+35=51) and dividing by 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average projected AI processor revenue for the forecast years (2024F-2029F)?",
+    "answer": "The average is approximately 130.33.",
+    "evidence_hint": "Requires summing the revenues for 2024F-2029F (782) and dividing by 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average AI processor revenue for all years shown in Exhibit 15?",
+    "answer": "The average is approximately 92.56.",
+    "evidence_hint": "Requires summing all revenues (833) and dividing by the total number of years (9)."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the % of data center TAM increase from 2023 to 2024F?",
+    "answer": "It increases by 24 percentage points.",
+    "evidence_hint": "Requires subtracting the 2023 TAM from the 2024F TAM: 74% - 50% = 24%."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the % of data center TAM increase from 2024F to 2025F?",
+    "answer": "It increases by 6 percentage points.",
+    "evidence_hint": "Requires subtracting the 2024F TAM from the 2025F TAM: 80% - 74% = 6%."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the % of data center TAM increase from 2025F to 2026F?",
+    "answer": "It increases by 4 percentage points.",
+    "evidence_hint": "Requires subtracting the 2025F TAM from the 2026F TAM: 84% - 80% = 4%."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the % of data center TAM change from 2026F to 2027F?",
+    "answer": "It changes by 0 percentage points.",
+    "evidence_hint": "Requires subtracting the 2026F TAM from the 2027F TAM: 84% - 84% = 0%."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the % of data center TAM increase from 2027F to 2028F?",
+    "answer": "It increases by 1 percentage point.",
+    "evidence_hint": "Requires subtracting the 2027F TAM from the 2028F TAM: 85% - 84% = 1%."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points does the % of data center TAM decrease from 2028F to 2029F?",
+    "answer": "It decreases by 4 percentage points.",
+    "evidence_hint": "Requires subtracting the 2029F TAM from the 2028F TAM: 85% - 81% = 4%."
+  },
+  {
+    "level": "L3",
+    "question": "Which year-over-year period shows the largest percentage point increase in % of data center TAM?",
+    "answer": "The period from 2023 to 2024F shows the largest increase, at 24 percentage points.",
+    "evidence_hint": "Requires calculating the differences between consecutive TAM percentages and finding the maximum (74% - 50% = 24%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year-over-year period shows the only decrease in % of data center TAM?",
+    "answer": "The period from 2028F to 2029F shows the only decrease.",
+    "evidence_hint": "Requires observing the trend of TAM percentages and identifying the drop from 85% to 81%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average % of data center TAM for the years it is reported (2023-2029F)?",
+    "answer": "The average is approximately 76.86%.",
+    "evidence_hint": "Requires summing the reported TAM percentages (50+74+80+84+84+85+81 = 538) and dividing by 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average % of data center TAM for the forecast years (2024F-2029F)?",
+    "answer": "The average is approximately 81.33%.",
+    "evidence_hint": "Requires summing the forecast TAM percentages (74+80+84+84+85+81 = 488) and dividing by 6."
+  },
+  {
+    "level": "L3",
+    "question": "If NVIDIA's data center business generates exactly $80 billion this year, and prior to 2Q23 its total revenue was less than half of that, what is the maximum possible value for its prior total revenue?",
+    "answer": "The maximum possible value is strictly less than $40 billion.",
+    "evidence_hint": "Requires calculating half of $80 billion ($40 billion) and applying the 'less than' condition from the text."
+  },
+  {
+    "level": "L3",
+    "question": "How many years in Exhibit 15 have an AI processor revenue greater than 100?",
+    "answer": "There are 5 years with revenue greater than 100.",
+    "evidence_hint": "Requires counting the bars with values > 100: 2025F, 2026F, 2027F, 2028F, 2029F."
+  },
+  {
+    "level": "L3",
+    "question": "How many years in Exhibit 15 have an AI processor revenue less than 50?",
+    "answer": "There are 3 years with revenue less than 50.",
+    "evidence_hint": "Requires counting the bars with values < 50: 2021, 2022, 2023."
+  },
+  {
+    "level": "L3",
+    "question": "How many years in Exhibit 15 have a % of data center TAM strictly greater than 80%?",
+    "answer": "There are 4 years with a TAM strictly greater than 80%.",
+    "evidence_hint": "Requires counting the triangles with values > 80%: 2026F, 2027F, 2028F, 2029F."
+  },
+  {
+    "level": "L3",
+    "question": "How many years in Exhibit 15 have a % of data center TAM strictly less than 80%?",
+    "answer": "There are 2 years with a TAM strictly less than 80%.",
+    "evidence_hint": "Requires counting the triangles with values < 80%: 2023, 2024F."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of AI processor revenue in 2024F to 2023?",
+    "answer": "The ratio is 93 to 35, or approximately 2.66 to 1.",
+    "evidence_hint": "Requires dividing the 2024F revenue (93) by the 2023 revenue (35)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of AI processor revenue in 2028F to 2023?",
+    "answer": "The ratio is 150 to 35, or approximately 4.29 to 1.",
+    "evidence_hint": "Requires dividing the 2028F revenue (150) by the 2023 revenue (35)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest reported % of data center TAM?",
+    "answer": "The difference is 35 percentage points.",
+    "evidence_hint": "Requires subtracting the lowest TAM (50% in 2023) from the highest TAM (85% in 2028F)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest AI processor revenue shown in Exhibit 15?",
+    "answer": "The difference is 146.",
+    "evidence_hint": "Requires subtracting the lowest revenue (6 in 2021) from the highest revenue (152 in 2029F)."
+  },
+  {
+    "level": "L3",
+    "question": "In which year does the AI processor revenue first exceed 100?",
+    "answer": "It first exceeds 100 in 2025F.",
+    "evidence_hint": "Requires scanning the bars chronologically to find the first value > 100 (116 in 2025F)."
+  },
+  {
+    "level": "L3",
+    "question": "In which year does the % of data center TAM first strictly exceed 80%?",
+    "answer": "It first exceeds 80% in 2026F.",
+    "evidence_hint": "Requires scanning the triangles chronologically to find the first value > 80% (84% in 2026F)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the AI processor revenue for the years where the % of data center TAM is exactly 84%?",
+    "answer": "The sum is 271.",
+    "evidence_hint": "Requires identifying the years with 84% TAM (2026F, 2027F) and summing their revenues: 130 + 141 = 271."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the AI processor revenue for the years where the % of data center TAM is strictly greater than 80%?",
+    "answer": "The sum is 573.",
+    "evidence_hint": "Requires identifying years with TAM > 80% (2026F, 2027F, 2028F, 2029F) and summing their revenues: 130 + 141 + 150 + 152 = 573."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the AI processor revenue for the years where the % of data center TAM is strictly less than 80%?",
+    "answer": "The sum is 128.",
+    "evidence_hint": "Requires identifying years with TAM < 80% (2023, 2024F) and summing their revenues: 35 + 93 = 128."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the unit is billions of dollars, what is the total AI processor revenue for 2021 and 2022 combined?",
+    "answer": "The total is $16 billion.",
+    "evidence_hint": "Requires summing the revenues for 2021 and 2022 (6 + 10 = 16) and applying the unit from the chart title."
+  },
+  {
+    "level": "L3",
+    "question": "Assuming the unit is billions of dollars, what is the total AI processor revenue for 2028F and 2029F combined?",
+    "answer": "The total is $302 billion.",
+    "evidence_hint": "Requires summing the revenues for 2028F and 2029F (150 + 152 = 302) and applying the unit from the chart title."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in AI processor revenue between the last forecast year and the first forecast year?",
+    "answer": "The difference is 59.",
+    "evidence_hint": "Requires subtracting the first forecast year revenue (93 in 2024F) from the last forecast year revenue (152 in 2029F)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in % of data center TAM between the last forecast year and the first forecast year?",
+    "answer": "The difference is 7 percentage points.",
+    "evidence_hint": "Requires subtracting the first forecast year TAM (74% in 2024F) from the last forecast year TAM (81% in 2029F)."
+  },
+  {
+    "level": "L3",
+    "question": "How many forecast years are shown in Exhibit 15?",
+    "answer": "There are 6 forecast years shown.",
+    "evidence_hint": "Requires counting the years on the x-axis that end with an 'F' (2024F to 2029F)."
+  },
+  {
+    "level": "L3",
+    "question": "How many historical years are shown in Exhibit 15?",
+    "answer": "There are 3 historical years shown.",
+    "evidence_hint": "Requires counting the years on the x-axis that do not end with an 'F' (2021 to 2023)."
+  }
+]

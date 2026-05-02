@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the chart?",
+    "answer": "Without this clean energy deployment, the development of energy markets would have looked very different.",
+    "evidence_hint": "Main title text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the report mentioned at the top left?",
+    "answer": "Clean Energy Market Monitor – March 2024.",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date of the report?",
+    "answer": "March 2024.",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed at the bottom?",
+    "answer": "PAGE | 9.",
+    "evidence_hint": "Bottom center text."
+  },
+  {
+    "level": "L1",
+    "question": "What section name is in the top right teal box?",
+    "answer": "Overview.",
+    "evidence_hint": "Top right teal box text."
+  },
+  {
+    "level": "L1",
+    "question": "What unit of measurement is used for Coal?",
+    "answer": "(Mtce).",
+    "evidence_hint": "Y-axis label for the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What unit of measurement is used for Natural gas?",
+    "answer": "(bcm).",
+    "evidence_hint": "Y-axis label for the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What unit of measurement is used for Oil?",
+    "answer": "(mboe/d).",
+    "evidence_hint": "Y-axis label for the bottom chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the yellow annotation in the Coal section?",
+    "answer": "2023 coal demand in G7 countries.",
+    "evidence_hint": "Yellow text in the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the yellow annotation in the Natural gas section?",
+    "answer": "Pre-invasion natural gas exports from Russia to the European Union.",
+    "evidence_hint": "Yellow text in the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text of the yellow annotation in the Oil section?",
+    "answer": "2023 United Kingdom oil demand.",
+    "evidence_hint": "Yellow text in the bottom chart."
+  },
+  {
+    "level": "L1",
+    "question": "What copyright attribution is given at the bottom right?",
+    "answer": "IEA 2024. CC BY 4.0.",
+    "evidence_hint": "Bottom right text above the logo."
+  },
+  {
+    "level": "L1",
+    "question": "What organization's logo appears at the bottom right?",
+    "answer": "IEA (lea).",
+    "evidence_hint": "Blue logo at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the top bar label for each energy type?",
+    "answer": "Actual 2019-23 change in demand.",
+    "evidence_hint": "Label next to the top bar in each section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the bottom bar label for each energy type?",
+    "answer": "Avoided annual demand due to 2019-23 clean tech. deployment.",
+    "evidence_hint": "Label next to the bottom bar in each section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum positive value shown on the Coal x-axis?",
+    "answer": "400.",
+    "evidence_hint": "Rightmost tick label on the top chart's x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum negative value shown on the Natural gas x-axis?",
+    "answer": "-200.",
+    "evidence_hint": "Leftmost tick label on the middle chart's x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum negative value shown on the Oil x-axis?",
+    "answer": "-1.00.",
+    "evidence_hint": "Leftmost tick label on the bottom chart's x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum positive value shown on the Natural gas x-axis?",
+    "answer": "100.",
+    "evidence_hint": "Rightmost tick label on the middle chart's x-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum negative value shown on the Coal x-axis?",
+    "answer": "-800.",
+    "evidence_hint": "Leftmost tick label on the top chart's x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy type is measured in \"Mtce\"?",
+    "answer": "Coal.",
+    "evidence_hint": "Y-axis label matching Mtce to Coal."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy type is measured in \"bcm\"?",
+    "answer": "Natural gas.",
+    "evidence_hint": "Y-axis label matching bcm to Natural gas."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy type is measured in \"mboe/d\"?",
+    "answer": "Oil.",
+    "evidence_hint": "Y-axis label matching mboe/d to Oil."
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for the bars in the Coal section?",
+    "answer": "Brown.",
+    "evidence_hint": "Visual color of the bars in the top section."
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for the bars in the Natural gas section?",
+    "answer": "Light purple (lavender).",
+    "evidence_hint": "Visual color of the bars in the middle section."
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for the bars in the Oil section?",
+    "answer": "Red.",
+    "evidence_hint": "Visual color of the bars in the bottom section."
+  },
+  {
+    "level": "L2",
+    "question": "What color is the text \"2023 United Kingdom oil demand\"?",
+    "answer": "Yellow.",
+    "evidence_hint": "Visual color of the annotation text in the Oil section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the \"Actual 2019-23 change in demand\" for Natural gas according to the x-axis?",
+    "answer": "100 bcm.",
+    "evidence_hint": "The light purple bar extends exactly to the 100 mark on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "At what x-axis value is the yellow line for Natural gas positioned?",
+    "answer": "-150.",
+    "evidence_hint": "The yellow dashed line aligns perfectly with the -150 tick mark."
+  },
+  {
+    "level": "L2",
+    "question": "At what x-axis value is the yellow line for Oil positioned?",
+    "answer": "-1.00.",
+    "evidence_hint": "The yellow dashed line aligns perfectly with the -1.00 tick mark."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy section contains a yellow annotation mentioning the \"European Union\"?",
+    "answer": "Natural gas.",
+    "evidence_hint": "Text in the middle chart's annotation."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy section contains a yellow annotation mentioning \"G7 countries\"?",
+    "answer": "Coal.",
+    "evidence_hint": "Text in the top chart's annotation."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy section contains a yellow annotation mentioning the \"United Kingdom\"?",
+    "answer": "Oil.",
+    "evidence_hint": "Text in the bottom chart's annotation."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy section contains a yellow annotation mentioning \"Russia\"?",
+    "answer": "Natural gas.",
+    "evidence_hint": "Text in the middle chart's annotation."
+  },
+  {
+    "level": "L2",
+    "question": "What time period is specified in the \"Actual change in demand\" label?",
+    "answer": "2019-23.",
+    "evidence_hint": "Text in the bar label."
+  },
+  {
+    "level": "L2",
+    "question": "What time period is specified in the \"Avoided annual demand\" label?",
+    "answer": "2019-23.",
+    "evidence_hint": "Text in the bar label."
+  },
+  {
+    "level": "L2",
+    "question": "For which energy type is the \"Actual 2019-23 change in demand\" bar plotted on the negative side of the axis?",
+    "answer": "Oil.",
+    "evidence_hint": "The red bar for actual change extends to the left of zero."
+  },
+  {
+    "level": "L2",
+    "question": "For which energy types is the \"Actual 2019-23 change in demand\" bar plotted on the positive side of the axis?",
+    "answer": "Coal and Natural gas.",
+    "evidence_hint": "The brown and light purple bars for actual change extend to the right of zero."
+  },
+  {
+    "level": "L2",
+    "question": "What is the increment between tick marks on the positive side of the Coal x-axis?",
+    "answer": "200.",
+    "evidence_hint": "Tick marks are 0, 200, 400."
+  },
+  {
+    "level": "L2",
+    "question": "What is the increment between tick marks on the positive side of the Natural gas x-axis?",
+    "answer": "50.",
+    "evidence_hint": "Tick marks are 0, 50, 100."
+  },
+  {
+    "level": "L2",
+    "question": "What is the increment between tick marks on the positive side of the Oil x-axis?",
+    "answer": "0.25.",
+    "evidence_hint": "Tick marks are 0.00, 0.25, 0.50."
+  },
+  {
+    "level": "L2",
+    "question": "How many different energy markets are analyzed in this chart?",
+    "answer": "Three.",
+    "evidence_hint": "There are three distinct sections: Coal, Natural gas, and Oil."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy market is presented at the top of the chart?",
+    "answer": "Coal.",
+    "evidence_hint": "Topmost section label."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy market is presented in the middle of the chart?",
+    "answer": "Natural gas.",
+    "evidence_hint": "Middle section label."
+  },
+  {
+    "level": "L2",
+    "question": "Which energy market is presented at the bottom of the chart?",
+    "answer": "Oil.",
+    "evidence_hint": "Bottommost section label."
+  },
+  {
+    "level": "L2",
+    "question": "Is the yellow line for Coal positioned to the left or right of the -400 mark on the x-axis?",
+    "answer": "To the left.",
+    "evidence_hint": "The yellow line is between -400 and -600."
+  },
+  {
+    "level": "L2",
+    "question": "Is the yellow line for Natural gas positioned to the left or right of the -100 mark on the x-axis?",
+    "answer": "To the left.",
+    "evidence_hint": "The yellow line is exactly at -150."
+  },
+  {
+    "level": "L2",
+    "question": "Is the yellow line for Oil positioned to the left or right of the -0.75 mark on the x-axis?",
+    "answer": "To the left.",
+    "evidence_hint": "The yellow line is exactly at -1.00."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrase used to describe the cause of the avoided annual demand?",
+    "answer": "clean tech. deployment.",
+    "evidence_hint": "Text in the bottom bar label for each section."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the tick mark immediately to the left of 0 on the Coal x-axis?",
+    "answer": "-200.",
+    "evidence_hint": "First negative tick mark on the top chart."
+  },
+  {
+    "level": "L3",
+    "question": "Is the magnitude of the avoided annual demand for Coal larger or smaller than the 2023 coal demand in G7 countries?",
+    "answer": "Larger.",
+    "evidence_hint": "The avoided demand bar extends further to the left than the yellow reference line."
+  },
+  {
+    "level": "L3",
+    "question": "Is the magnitude of the avoided annual demand for Natural gas larger or smaller than the pre-invasion exports from Russia to the EU?",
+    "answer": "Larger.",
+    "evidence_hint": "The avoided demand bar extends past the -150 yellow reference line to approximately -180."
+  },
+  {
+    "level": "L3",
+    "question": "Is the magnitude of the avoided annual demand for Oil larger or smaller than the 2023 United Kingdom oil demand?",
+    "answer": "Smaller.",
+    "evidence_hint": "The avoided demand bar does not reach the -1.00 yellow reference line."
+  },
+  {
+    "level": "L3",
+    "question": "For which energy type is the avoided demand smaller in magnitude than its corresponding yellow annotation reference?",
+    "answer": "Oil.",
+    "evidence_hint": "Only the Oil chart has its avoided demand bar fall short of the yellow line."
+  },
+  {
+    "level": "L3",
+    "question": "For which energy types is the avoided demand larger in magnitude than their corresponding yellow annotation references?",
+    "answer": "Coal and Natural gas.",
+    "evidence_hint": "Both Coal and Natural gas avoided demand bars extend past their respective yellow lines."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the direction of the actual change in demand for Coal and Oil.",
+    "answer": "Coal demand increased (positive), while Oil demand decreased (negative).",
+    "evidence_hint": "Coal's actual change bar is to the right of zero; Oil's is to the left."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the direction of the actual change in demand for Natural gas and Oil.",
+    "answer": "Natural gas demand increased (positive), while Oil demand decreased (negative).",
+    "evidence_hint": "Natural gas's actual change bar is to the right of zero; Oil's is to the left."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, approximately what would the change in demand for Natural gas have been without clean tech deployment?",
+    "answer": "Approximately +280 bcm.",
+    "evidence_hint": "Actual change is +100, avoided is ~180. 100 + 180 = 280."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, approximately what would the change in demand for Coal have been without clean tech deployment?",
+    "answer": "Approximately +1000 Mtce.",
+    "evidence_hint": "Actual change is ~+420, avoided is ~580. 420 + 580 = 1000."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, approximately what would the change in demand for Oil have been without clean tech deployment?",
+    "answer": "Approximately +0.8 mboe/d.",
+    "evidence_hint": "Actual change is ~-0.1, avoided is ~0.9. -0.1 + 0.9 = +0.8."
+  },
+  {
+    "level": "L3",
+    "question": "Did clean tech deployment cause the actual oil demand to decrease or increase overall?",
+    "answer": "Decrease.",
+    "evidence_hint": "The avoided demand pushed the net actual change into the negative (below zero)."
+  },
+  {
+    "level": "L3",
+    "question": "Did clean tech deployment prevent natural gas demand from growing overall?",
+    "answer": "No.",
+    "evidence_hint": "The actual change in demand is still positive (+100 bcm)."
+  },
+  {
+    "level": "L3",
+    "question": "Did clean tech deployment prevent coal demand from growing overall?",
+    "answer": "No.",
+    "evidence_hint": "The actual change in demand is still positive (over +400 Mtce)."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type saw an actual decrease in demand between 2019 and 2023?",
+    "answer": "Oil.",
+    "evidence_hint": "Only Oil has a negative actual change in demand bar."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are there on the positive x-axis (excluding zero) for each energy type?",
+    "answer": "Two.",
+    "evidence_hint": "Coal has 200, 400. Natural gas has 50, 100. Oil has 0.25, 0.50."
+  },
+  {
+    "level": "L3",
+    "question": "How many tick marks are there on the negative x-axis (excluding zero) for each energy type?",
+    "answer": "Four.",
+    "evidence_hint": "Coal has -200 to -800. Natural gas has -50 to -200. Oil has -0.25 to -1.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum positive x-axis value to the minimum negative x-axis value for Coal?",
+    "answer": "-0.5.",
+    "evidence_hint": "400 / -800 = -0.5."
+  },
+  {
+    "level": "L3",
+    "question": "Are the x-axes for the three charts aligned vertically at the zero mark?",
+    "answer": "Yes.",
+    "evidence_hint": "The zero line runs straight down through all three charts."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart has the largest numerical range on its x-axis?",
+    "answer": "Coal.",
+    "evidence_hint": "Coal ranges from -800 to 400 (range of 1200), which is numerically the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Is the magnitude of avoided coal demand more or less than double the actual change in coal demand?",
+    "answer": "Less than double.",
+    "evidence_hint": "Avoided is ~580, actual is ~420. 580 is less than 840 (420 * 2)."
+  },
+  {
+    "level": "L3",
+    "question": "For which energy type is the avoided demand more than double the actual change in demand?",
+    "answer": "Oil.",
+    "evidence_hint": "Avoided is ~0.9, actual is ~0.1. 0.9 is much more than 0.2."
+  },
+  {
+    "level": "L3",
+    "question": "For which energy types is the avoided demand less than double the actual change in demand?",
+    "answer": "Coal and Natural gas.",
+    "evidence_hint": "Coal: 580 < 840. Natural gas: ~180 < 200."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type's actual change in demand is closest to zero?",
+    "answer": "Oil.",
+    "evidence_hint": "The red actual change bar is very short, at approximately -0.1."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the energy types by the number of words in their yellow annotations, from most to least.",
+    "answer": "Natural gas, Coal, Oil.",
+    "evidence_hint": "Natural gas has 11 words, Coal has 7, Oil has 5."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the energy types by the number of words in their y-axis labels, from most to least.",
+    "answer": "Natural gas, followed by Coal and Oil (tied).",
+    "evidence_hint": "Natural gas (bcm) has 3 words. Coal (Mtce) and Oil (mboe/d) have 2 words each."
+  },
+  {
+    "level": "L3",
+    "question": "If the avoided demand for natural gas was not realized, would the total change in demand exceed 200 bcm?",
+    "answer": "Yes.",
+    "evidence_hint": "100 (actual) + ~180 (avoided) = ~280 bcm, which exceeds 200."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type would have seen the largest absolute numerical increase in demand without clean tech deployment?",
+    "answer": "Coal.",
+    "evidence_hint": "Coal would have increased by approximately 1000 Mtce, the largest absolute number shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type would have seen the smallest absolute numerical increase in demand without clean tech deployment?",
+    "answer": "Oil.",
+    "evidence_hint": "Oil would have increased by approximately 0.8 mboe/d, the smallest absolute number shown."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word \"demand\" appear in the yellow annotations across all charts?",
+    "answer": "Twice.",
+    "evidence_hint": "It appears in the Coal and Oil annotations, but not Natural gas."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word \"demand\" appear in the bar labels for a single energy type?",
+    "answer": "Twice.",
+    "evidence_hint": "It appears in \"change in demand\" and \"Avoided annual demand\"."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of times the word \"demand\" appears on the entire page?",
+    "answer": "Eight times.",
+    "evidence_hint": "2 times per chart in bar labels (6 total) + 2 times in yellow annotations = 8."
+  },
+  {
+    "level": "L3",
+    "question": "Which yellow annotation refers to a historical geopolitical event?",
+    "answer": "The Natural gas annotation.",
+    "evidence_hint": "It references the \"Pre-invasion\" exports from Russia."
+  },
+  {
+    "level": "L3",
+    "question": "Which yellow annotation refers to a specific group of countries?",
+    "answer": "The Coal annotation.",
+    "evidence_hint": "It references \"G7 countries\"."
+  },
+  {
+    "level": "L3",
+    "question": "Which yellow annotation refers to a single specific country?",
+    "answer": "The Oil annotation.",
+    "evidence_hint": "It references the \"United Kingdom\"."
+  },
+  {
+    "level": "L3",
+    "question": "Are the yellow reference lines positioned at positive or negative values on the x-axes?",
+    "answer": "Negative values.",
+    "evidence_hint": "All yellow lines are to the left of the zero mark."
+  },
+  {
+    "level": "L3",
+    "question": "Do the yellow reference lines intersect the \"Actual 2019-23 change in demand\" bars?",
+    "answer": "No.",
+    "evidence_hint": "They only intersect the \"Avoided annual demand\" bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type's avoided demand bar extends exactly to its yellow reference line?",
+    "answer": "None.",
+    "evidence_hint": "Coal and Natural gas extend past their lines, while Oil falls short."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element connects the yellow text to the specific value on the x-axis?",
+    "answer": "A vertical dashed line with a dot.",
+    "evidence_hint": "Visual inspection of the yellow annotations."
+  },
+  {
+    "level": "L3",
+    "question": "For the Coal chart, does the yellow dot sit on the top edge, bottom edge, or middle of the avoided demand bar?",
+    "answer": "Middle.",
+    "evidence_hint": "The dot is vertically centered within the brown avoided demand bar."
+  },
+  {
+    "level": "L3",
+    "question": "What is the shape of the marker at the end of the yellow reference lines?",
+    "answer": "A circle or dot.",
+    "evidence_hint": "Visual inspection of the yellow lines."
+  },
+  {
+    "level": "L3",
+    "question": "Are the yellow reference lines solid or dashed?",
+    "answer": "Dashed.",
+    "evidence_hint": "Visual inspection of the yellow lines."
+  },
+  {
+    "level": "L3",
+    "question": "Which yellow annotation has the most lines of text?",
+    "answer": "Natural gas.",
+    "evidence_hint": "It spans three lines, while the others span two."
+  },
+  {
+    "level": "L3",
+    "question": "Are the yellow annotations placed above or below the avoided demand bars?",
+    "answer": "Above.",
+    "evidence_hint": "The text is positioned above the bars, with lines pointing down."
+  },
+  {
+    "level": "L3",
+    "question": "Do any of the yellow annotations overlap with the actual change in demand bars?",
+    "answer": "No.",
+    "evidence_hint": "The text is placed in the negative space, avoiding the actual change bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the absolute values of the x-axis labels for Natural gas?",
+    "answer": "650.",
+    "evidence_hint": "200+150+100+50+0+50+100 = 650."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart has the smallest sum of absolute values for its x-axis labels?",
+    "answer": "Oil.",
+    "evidence_hint": "The sum is 3.25, compared to 650 for Natural gas and 2600 for Coal."
+  },
+  {
+    "level": "L3",
+    "question": "Which chart has the largest sum of absolute values for its x-axis labels?",
+    "answer": "Coal.",
+    "evidence_hint": "The sum is 2600, compared to 650 for Natural gas and 3.25 for Oil."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type's actual change in demand bar is closest in length to its avoided demand bar?",
+    "answer": "Coal.",
+    "evidence_hint": "Actual is ~420, avoided is ~580. This is the closest ratio among the three."
+  },
+  {
+    "level": "L3",
+    "question": "Which energy type's actual change in demand bar is the smallest fraction of its avoided demand bar?",
+    "answer": "Oil.",
+    "evidence_hint": "Actual is ~0.1, avoided is ~0.9, making it roughly 1/9th the size."
+  },
+  {
+    "level": "L3",
+    "question": "If the actual change in demand for Oil is approximately -0.1 mboe/d and the avoided demand is -0.9 mboe/d, what is the ratio of actual change to avoided demand?",
+    "answer": "1:9.",
+    "evidence_hint": "0.1 to 0.9 simplifies to 1:9."
+  }
+]

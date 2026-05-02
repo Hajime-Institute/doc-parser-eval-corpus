@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "Identify the percentage given for FIXED_INV_INC_FACTOR.",
+    "answer": "8.39%",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR row"
+  },
+  {
+    "level": "L1",
+    "question": "What number is associated with VAR_INV_INC_FACTOR?",
+    "answer": "5.38%",
+    "evidence_hint": "First section, VAR_INV_INC_FACTOR row"
+  },
+  {
+    "level": "L1",
+    "question": "State the value of ANNUAL_NET_TREND.",
+    "answer": "-6.70%",
+    "evidence_hint": "First section, ANNUAL_NET_TREND row"
+  },
+  {
+    "level": "L1",
+    "question": "How much is the COMP_TREND?",
+    "answer": "-24.23%",
+    "evidence_hint": "First section, COMP_TREND row"
+  },
+  {
+    "level": "L1",
+    "question": "Find the value for MAX_PROFIT.",
+    "answer": "14.16%",
+    "evidence_hint": "First section, MAX_PROFIT row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the MIN_PROFIT recorded as?",
+    "answer": "-11.86%",
+    "evidence_hint": "First section, MIN_PROFIT row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the UW_PROFIT?",
+    "answer": "3.43%",
+    "evidence_hint": "First section, UW_PROFIT row"
+  },
+  {
+    "level": "L1",
+    "question": "Give the value of MAX_DENOM.",
+    "answer": "0.535",
+    "evidence_hint": "First section, MAX_DENOM row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the MIN_DENOM?",
+    "answer": "0.795",
+    "evidence_hint": "First section, MIN_DENOM row"
+  },
+  {
+    "level": "L1",
+    "question": "How much is the MAX_PREMIUM?",
+    "answer": "$387.55",
+    "evidence_hint": "First section, MAX_PREMIUM row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the MIN_PREMIUM?",
+    "answer": "$260.79",
+    "evidence_hint": "First section, MIN_PREMIUM row"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage is shown for CHANGE_AT_MIN?",
+    "answer": "-15.77%",
+    "evidence_hint": "First section, CHANGE_AT_MIN row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the CHANGE_AT_MAX?",
+    "answer": "25.16%",
+    "evidence_hint": "First section, CHANGE_AT_MAX row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the COMMISSION_RATE in the Alternate Calculation section?",
+    "answer": "0.00%",
+    "evidence_hint": "Alternate Calculation section, COMMISSION_RATE row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the fourth value listed for RE_PREM?",
+    "answer": "0",
+    "evidence_hint": "Alternate Calculation section, RE_PREM row, fourth column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the first value in the COMP_LOSS_RE row?",
+    "answer": "1.44",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row, first column"
+  },
+  {
+    "level": "L1",
+    "question": "What does RMAX_PREMIUM evaluate to?",
+    "answer": "NA",
+    "evidence_hint": "Alternate Calculation section, RMAX_PREMIUM row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of RCHANGE_AT_MAX?",
+    "answer": "NA",
+    "evidence_hint": "Alternate Calculation section, RCHANGE_AT_MAX row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the second section?",
+    "answer": "Alternate Calculation with Reinsurance",
+    "evidence_hint": "Section header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the fourth value for COMP_LOSS_RE?",
+    "answer": "138.78",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row, fourth column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for MAX_PROFIT and MIN_PROFIT?",
+    "answer": "MAX_PROFIT is 14.16% and MIN_PROFIT is -11.86%.",
+    "evidence_hint": "First section, MAX_PROFIT and MIN_PROFIT rows"
+  },
+  {
+    "level": "L2",
+    "question": "Provide the values for MAX_PREMIUM and MIN_PREMIUM.",
+    "answer": "MAX_PREMIUM is $387.55 and MIN_PREMIUM is $260.79.",
+    "evidence_hint": "First section, MAX_PREMIUM and MIN_PREMIUM rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for MAX_DENOM and MIN_DENOM?",
+    "answer": "MAX_DENOM is 0.535 and MIN_DENOM is 0.795.",
+    "evidence_hint": "First section, MAX_DENOM and MIN_DENOM rows"
+  },
+  {
+    "level": "L2",
+    "question": "List the values for CHANGE_AT_MAX and CHANGE_AT_MIN.",
+    "answer": "CHANGE_AT_MAX is 25.16% and CHANGE_AT_MIN is -15.77%.",
+    "evidence_hint": "First section, CHANGE_AT_MAX and CHANGE_AT_MIN rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are all four values for RE_PREM_PER_EXP?",
+    "answer": "The values are 0.00, 0.00, 0.00, and 0.00.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM_PER_EXP row"
+  },
+  {
+    "level": "L2",
+    "question": "What are all four values for RE_RECOV_PER_EXP?",
+    "answer": "The values are 0.00, 0.00, 0.00, and 0.00.",
+    "evidence_hint": "Alternate Calculation section, RE_RECOV_PER_EXP row"
+  },
+  {
+    "level": "L2",
+    "question": "List all four values for COMP_LOSS_RE.",
+    "answer": "The values are 1.44, 1.54, 1.70, and 138.78.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR?",
+    "answer": "FIXED_INV_INC_FACTOR is 8.39% and VAR_INV_INC_FACTOR is 5.38%.",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for ANNUAL_NET_TREND and COMP_TREND?",
+    "answer": "ANNUAL_NET_TREND is -6.70% and COMP_TREND is -24.23%.",
+    "evidence_hint": "First section, ANNUAL_NET_TREND and COMP_TREND rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which two metrics in the first section have values of 0.535 and 0.795?",
+    "answer": "MAX_DENOM (0.535) and MIN_DENOM (0.795).",
+    "evidence_hint": "First section, MAX_DENOM and MIN_DENOM rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which two metrics in the first section have values of $387.55 and $260.79?",
+    "answer": "MAX_PREMIUM ($387.55) and MIN_PREMIUM ($260.79).",
+    "evidence_hint": "First section, MAX_PREMIUM and MIN_PREMIUM rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which two metrics in the first section have values of 14.16% and -11.86%?",
+    "answer": "MAX_PROFIT (14.16%) and MIN_PROFIT (-11.86%).",
+    "evidence_hint": "First section, MAX_PROFIT and MIN_PROFIT rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which two metrics in the first section have values of 25.16% and -15.77%?",
+    "answer": "CHANGE_AT_MAX (25.16%) and CHANGE_AT_MIN (-15.77%).",
+    "evidence_hint": "First section, CHANGE_AT_MAX and CHANGE_AT_MIN rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values for RMAX_PREMIUM and RCHANGE_AT_MAX?",
+    "answer": "Both RMAX_PREMIUM and RCHANGE_AT_MAX have a value of NA.",
+    "evidence_hint": "Alternate Calculation section, RMAX_PREMIUM and RCHANGE_AT_MAX rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of RE_PREM in the fourth column, and what is the COMMISSION_RATE?",
+    "answer": "RE_PREM in the fourth column is 0, and the COMMISSION_RATE is 0.00%.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM and COMMISSION_RATE rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the first and second values of COMP_LOSS_RE?",
+    "answer": "The first value is 1.44 and the second value is 1.54.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the third and fourth values of COMP_LOSS_RE?",
+    "answer": "The third value is 1.70 and the fourth value is 138.78.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the first values of RE_PREM_PER_EXP and RE_RECOV_PER_EXP?",
+    "answer": "Both have a first value of 0.00.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM_PER_EXP and RE_RECOV_PER_EXP rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the fourth values of RE_PREM and RE_RECOV?",
+    "answer": "Both have a fourth value of 0.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM and RE_RECOV rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the UW_PROFIT and the COMMISSION_RATE?",
+    "answer": "UW_PROFIT is 3.43% and COMMISSION_RATE is 0.00%.",
+    "evidence_hint": "First section UW_PROFIT row, Alternate Calculation section COMMISSION_RATE row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MAX_PREMIUM and the RMAX_PREMIUM?",
+    "answer": "MAX_PREMIUM is $387.55 and RMAX_PREMIUM is NA.",
+    "evidence_hint": "First section MAX_PREMIUM row, Alternate Calculation section RMAX_PREMIUM row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the CHANGE_AT_MAX and the RCHANGE_AT_MAX?",
+    "answer": "CHANGE_AT_MAX is 25.16% and RCHANGE_AT_MAX is NA.",
+    "evidence_hint": "First section CHANGE_AT_MAX row, Alternate Calculation section RCHANGE_AT_MAX row"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of ANNUAL_NET_TREND and MIN_PROFIT?",
+    "answer": "ANNUAL_NET_TREND is -6.70% and MIN_PROFIT is -11.86%.",
+    "evidence_hint": "First section, ANNUAL_NET_TREND and MIN_PROFIT rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of COMP_TREND and CHANGE_AT_MIN?",
+    "answer": "COMP_TREND is -24.23% and CHANGE_AT_MIN is -15.77%.",
+    "evidence_hint": "First section, COMP_TREND and CHANGE_AT_MIN rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of FIXED_INV_INC_FACTOR and UW_PROFIT?",
+    "answer": "FIXED_INV_INC_FACTOR is 8.39% and UW_PROFIT is 3.43%.",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR and UW_PROFIT rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of VAR_INV_INC_FACTOR and MAX_PROFIT?",
+    "answer": "VAR_INV_INC_FACTOR is 5.38% and MAX_PROFIT is 14.16%.",
+    "evidence_hint": "First section, VAR_INV_INC_FACTOR and MAX_PROFIT rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of MIN_DENOM and MAX_DENOM?",
+    "answer": "MIN_DENOM is 0.795 and MAX_DENOM is 0.535.",
+    "evidence_hint": "First section, MIN_DENOM and MAX_DENOM rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of RE_PREM and RE_RECOV in the first column?",
+    "answer": "Both have a value of '-' in the first column.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM and RE_RECOV rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of RE_PREM and RE_RECOV in the fourth column?",
+    "answer": "Both have a value of 0 in the fourth column.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM and RE_RECOV rows"
+  },
+  {
+    "level": "L2",
+    "question": "What are the values of RE_PREM_PER_EXP and COMP_LOSS_RE in the fourth column?",
+    "answer": "RE_PREM_PER_EXP is 0.00 and COMP_LOSS_RE is 138.78.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM_PER_EXP and COMP_LOSS_RE rows"
+  },
+  {
+    "level": "L3",
+    "question": "Is MAX_PROFIT higher than MIN_PROFIT?",
+    "answer": "Yes, MAX_PROFIT (14.16%) is higher than MIN_PROFIT (-11.86%).",
+    "evidence_hint": "First section, MAX_PROFIT and MIN_PROFIT rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between MAX_PROFIT and MIN_PROFIT?",
+    "answer": "The difference is 26.02% (14.16% - (-11.86%)).",
+    "evidence_hint": "First section, MAX_PROFIT and MIN_PROFIT rows"
+  },
+  {
+    "level": "L3",
+    "question": "Is MAX_PREMIUM greater than MIN_PREMIUM?",
+    "answer": "Yes, MAX_PREMIUM ($387.55) is greater than MIN_PREMIUM ($260.79).",
+    "evidence_hint": "First section, MAX_PREMIUM and MIN_PREMIUM rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between MAX_PREMIUM and MIN_PREMIUM?",
+    "answer": "The difference is $126.76 ($387.55 - $260.79).",
+    "evidence_hint": "First section, MAX_PREMIUM and MIN_PREMIUM rows"
+  },
+  {
+    "level": "L3",
+    "question": "Is MAX_DENOM greater than MIN_DENOM?",
+    "answer": "No, MAX_DENOM (0.535) is less than MIN_DENOM (0.795).",
+    "evidence_hint": "First section, MAX_DENOM and MIN_DENOM rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between MIN_DENOM and MAX_DENOM?",
+    "answer": "The difference is 0.26 (0.795 - 0.535).",
+    "evidence_hint": "First section, MIN_DENOM and MAX_DENOM rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR?",
+    "answer": "The sum is 13.77% (8.39% + 5.38%).",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which trend is more negative: ANNUAL_NET_TREND or COMP_TREND?",
+    "answer": "COMP_TREND is more negative at -24.23%, compared to ANNUAL_NET_TREND at -6.70%.",
+    "evidence_hint": "First section, ANNUAL_NET_TREND and COMP_TREND rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between CHANGE_AT_MAX and CHANGE_AT_MIN?",
+    "answer": "The difference is 40.93% (25.16% - (-15.77%)).",
+    "evidence_hint": "First section, CHANGE_AT_MAX and CHANGE_AT_MIN rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section are negative percentages?",
+    "answer": "There are 4 negative percentages: ANNUAL_NET_TREND, COMP_TREND, MIN_PROFIT, and CHANGE_AT_MIN.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section are positive percentages?",
+    "answer": "There are 5 positive percentages: FIXED_INV_INC_FACTOR, VAR_INV_INC_FACTOR, MAX_PROFIT, UW_PROFIT, and CHANGE_AT_MAX.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section are expressed in dollars?",
+    "answer": "There are 2 metrics expressed in dollars: MAX_PREMIUM and MIN_PREMIUM.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section are expressed as decimals (not percentages or dollars)?",
+    "answer": "There are 2 metrics expressed as decimals: MAX_DENOM and MIN_DENOM.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the first three values of COMP_LOSS_RE?",
+    "answer": "The average is 1.56 ((1.44 + 1.54 + 1.70) / 3).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all four values of COMP_LOSS_RE?",
+    "answer": "The sum is 143.46 (1.44 + 1.54 + 1.70 + 138.78).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "Which value of COMP_LOSS_RE is the highest?",
+    "answer": "The fourth value, 138.78, is the highest.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "Which value of COMP_LOSS_RE is the lowest?",
+    "answer": "The first value, 1.44, is the lowest.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "Are the values of COMP_LOSS_RE strictly increasing from left to right?",
+    "answer": "Yes, the values are strictly increasing: 1.44, 1.54, 1.70, 138.78.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the fourth and third values of COMP_LOSS_RE?",
+    "answer": "The difference is 137.08 (138.78 - 1.70).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the second and first values of COMP_LOSS_RE?",
+    "answer": "The difference is 0.10 (1.54 - 1.44).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "Are all values of RE_PREM_PER_EXP identical across the four columns?",
+    "answer": "Yes, all four values are 0.00.",
+    "evidence_hint": "Alternate Calculation section, RE_PREM_PER_EXP row"
+  },
+  {
+    "level": "L3",
+    "question": "Are all values of RE_RECOV_PER_EXP identical across the four columns?",
+    "answer": "Yes, all four values are 0.00.",
+    "evidence_hint": "Alternate Calculation section, RE_RECOV_PER_EXP row"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in the Alternate Calculation section contain the value 'NA'?",
+    "answer": "Two rows contain 'NA': RMAX_PREMIUM and RCHANGE_AT_MAX.",
+    "evidence_hint": "Alternate Calculation section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in the Alternate Calculation section contain a hyphen '-'?",
+    "answer": "Two rows contain a hyphen '-': RE_PREM and RE_RECOV.",
+    "evidence_hint": "Alternate Calculation section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of MAX_DENOM and MIN_DENOM?",
+    "answer": "The sum is 1.33 (0.535 + 0.795).",
+    "evidence_hint": "First section, MAX_DENOM and MIN_DENOM rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which is larger: FIXED_INV_INC_FACTOR or VAR_INV_INC_FACTOR?",
+    "answer": "FIXED_INV_INC_FACTOR (8.39%) is larger than VAR_INV_INC_FACTOR (5.38%).",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR?",
+    "answer": "The difference is 3.01% (8.39% - 5.38%).",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which profit metric is the highest?",
+    "answer": "MAX_PROFIT is the highest at 14.16%.",
+    "evidence_hint": "First section, MAX_PROFIT, MIN_PROFIT, and UW_PROFIT rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which profit metric is the lowest?",
+    "answer": "MIN_PROFIT is the lowest at -11.86%.",
+    "evidence_hint": "First section, MAX_PROFIT, MIN_PROFIT, and UW_PROFIT rows"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the profit metrics (MAX_PROFIT, MIN_PROFIT, UW_PROFIT) from highest to lowest.",
+    "answer": "The ranking is MAX_PROFIT (14.16%), UW_PROFIT (3.43%), MIN_PROFIT (-11.86%).",
+    "evidence_hint": "First section, MAX_PROFIT, MIN_PROFIT, and UW_PROFIT rows"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the trend metrics (ANNUAL_NET_TREND, COMP_TREND) from highest to lowest.",
+    "answer": "The ranking is ANNUAL_NET_TREND (-6.70%), COMP_TREND (-24.23%).",
+    "evidence_hint": "First section, ANNUAL_NET_TREND and COMP_TREND rows"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the premium metrics (MAX_PREMIUM, MIN_PREMIUM) from highest to lowest.",
+    "answer": "The ranking is MAX_PREMIUM ($387.55), MIN_PREMIUM ($260.79).",
+    "evidence_hint": "First section, MAX_PREMIUM and MIN_PREMIUM rows"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the denom metrics (MAX_DENOM, MIN_DENOM) from highest to lowest.",
+    "answer": "The ranking is MIN_DENOM (0.795), MAX_DENOM (0.535).",
+    "evidence_hint": "First section, MAX_DENOM and MIN_DENOM rows"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the change metrics (CHANGE_AT_MAX, CHANGE_AT_MIN) from highest to lowest.",
+    "answer": "The ranking is CHANGE_AT_MAX (25.16%), CHANGE_AT_MIN (-15.77%).",
+    "evidence_hint": "First section, CHANGE_AT_MAX and CHANGE_AT_MIN rows"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the investment income factors (FIXED_INV_INC_FACTOR, VAR_INV_INC_FACTOR) from highest to lowest.",
+    "answer": "The ranking is FIXED_INV_INC_FACTOR (8.39%), VAR_INV_INC_FACTOR (5.38%).",
+    "evidence_hint": "First section, FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the first and fourth values of COMP_LOSS_RE?",
+    "answer": "The sum is 140.22 (1.44 + 138.78).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the second and third values of COMP_LOSS_RE?",
+    "answer": "The sum is 3.24 (1.54 + 1.70).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns of data are present for the COMP_LOSS_RE row?",
+    "answer": "There are 4 columns of data for COMP_LOSS_RE.",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns of data are present for the COMMISSION_RATE row?",
+    "answer": "There is 1 column of data for COMMISSION_RATE.",
+    "evidence_hint": "Alternate Calculation section, COMMISSION_RATE row"
+  },
+  {
+    "level": "L3",
+    "question": "How many columns of data are present for the RMAX_PREMIUM row?",
+    "answer": "There is 1 column of data for RMAX_PREMIUM.",
+    "evidence_hint": "Alternate Calculation section, RMAX_PREMIUM row"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide a numerical value for RMAX_PREMIUM?",
+    "answer": "No, the value provided is 'NA'.",
+    "evidence_hint": "Alternate Calculation section, RMAX_PREMIUM row"
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide a numerical value for RCHANGE_AT_MAX?",
+    "answer": "No, the value provided is 'NA'.",
+    "evidence_hint": "Alternate Calculation section, RCHANGE_AT_MAX row"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the Alternate Calculation section?",
+    "answer": "There are 8 rows in the Alternate Calculation section.",
+    "evidence_hint": "Alternate Calculation section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the first section?",
+    "answer": "There are 13 rows in the first section.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section contain the word 'MAX'?",
+    "answer": "There are 4 metrics: MAX_PROFIT, MAX_DENOM, MAX_PREMIUM, and CHANGE_AT_MAX.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section contain the word 'MIN'?",
+    "answer": "There are 4 metrics: MIN_PROFIT, MIN_DENOM, MIN_PREMIUM, and CHANGE_AT_MIN.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section contain the word 'TREND'?",
+    "answer": "There are 2 metrics: ANNUAL_NET_TREND and COMP_TREND.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section contain the word 'PROFIT'?",
+    "answer": "There are 3 metrics: MAX_PROFIT, MIN_PROFIT, and UW_PROFIT.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many metrics in the first section contain the word 'FACTOR'?",
+    "answer": "There are 2 metrics: FIXED_INV_INC_FACTOR and VAR_INV_INC_FACTOR.",
+    "evidence_hint": "First section, all rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the third and second values of COMP_LOSS_RE?",
+    "answer": "The difference is 0.16 (1.70 - 1.54).",
+    "evidence_hint": "Alternate Calculation section, COMP_LOSS_RE row"
+  }
+]

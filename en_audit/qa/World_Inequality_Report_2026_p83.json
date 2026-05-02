@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Chapter 3?",
+    "answer": "Regional Wealth Inequality.",
+    "evidence_hint": "Header text at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 3.8?",
+    "answer": "Extreme wealth inequality is high in all regions.",
+    "evidence_hint": "Title text directly above the bar chart."
+  },
+  {
+    "level": "L1",
+    "question": "What year is referenced in the subtitle of the chart for wealth shares?",
+    "answer": "2025.",
+    "evidence_hint": "Subtitle reads: 'Bottom 50%, middle 40% and top 10% (top 1% and next 9%) wealth shares across the world, 2025'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Top 1% in Europe?",
+    "answer": "25%.",
+    "evidence_hint": "Top orange segment of the Europe bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Bottom 50% in East Asia?",
+    "answer": "5%.",
+    "evidence_hint": "Bottom blue segment of the East Asia bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Middle 40% in North America & Oceania?",
+    "answer": "30%.",
+    "evidence_hint": "Green segment of the North America & Oceania bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Next 9% in South & Southeast Asia?",
+    "answer": "30%.",
+    "evidence_hint": "Pink segment of the South & Southeast Asia bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Top 1% in Russia & Central Asia?",
+    "answer": "46%.",
+    "evidence_hint": "Top orange segment of the Russia & Central Asia bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Bottom 50% in Sub-Saharan Africa?",
+    "answer": "1%.",
+    "evidence_hint": "Bottom blue segment of the Sub-Saharan Africa bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Middle 40% in Latin America?",
+    "answer": "28%.",
+    "evidence_hint": "Green segment of the Latin America bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "What is the share of personal wealth for the Next 9% in the Middle East & North Africa?",
+    "answer": "36%.",
+    "evidence_hint": "Pink segment of the Middle East & North Africa bar in Figure 3.8."
+  },
+  {
+    "level": "L1",
+    "question": "According to the interpretation text, what percentage of national wealth does the top 10% hold in Europe?",
+    "answer": "60%.",
+    "evidence_hint": "Interpretation text below the chart: 'Together, the top 10% holds 69%, compared to 60% in Europe.'"
+  },
+  {
+    "level": "L1",
+    "question": "What are the sources and series listed for Figure 3.8?",
+    "answer": "Arias-Osorio et al. (2025) and wir2026.wid.world/methodology.",
+    "evidence_hint": "Sources and series text at the bottom of the interpretation paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum share of national wealth owned by the bottom half in any country, according to the text about Figure 3.10?",
+    "answer": "At most around 14%.",
+    "evidence_hint": "Text under 'Country-by-country patterns': 'the bottom half owns only a sliver of national wealth, at most around 14%...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest band percentage range mentioned for the bottom 50% on the map in Figure 3.10?",
+    "answer": "Below roughly 1–3.8%.",
+    "evidence_hint": "Text: 'fall in the lowest band on the map (below roughly 1–3.8%).'"
+  },
+  {
+    "level": "L1",
+    "question": "What figure illustrates the shares of the middle 40%?",
+    "answer": "Figure 3.11.",
+    "evidence_hint": "Text: 'The shares of the middle 40% are illustrated in Figure 3.11.'"
+  },
+  {
+    "level": "L1",
+    "question": "What figure highlights that the top decile owns the majority of wealth in most countries?",
+    "answer": "Figure 3.12.",
+    "evidence_hint": "Text: 'Figure 3.12 highlights that the top decile owns the majority of wealth in most countries.'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what is the minimum percentage of total wealth owned by the top 10% anywhere?",
+    "answer": "About 45%.",
+    "evidence_hint": "Text: 'Strikingly, nowhere does the top 10% own less than about 45% of total wealth...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum percentage of total wealth approached by the top 10% in some countries?",
+    "answer": "86%.",
+    "evidence_hint": "Text: 'in some countries, their share approaches 86%...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "83.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Name the three regions that have exactly a 1% share for the Bottom 50%.",
+    "answer": "North America & Oceania, Sub-Saharan Africa, and Middle East & North Africa.",
+    "evidence_hint": "Looking at the bottom blue segments across all bars in Figure 3.8."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 30% share for the Top 1% and a 39% share for the Next 9%?",
+    "answer": "East Asia.",
+    "evidence_hint": "Matching the orange (30%) and pink (39%) segments to the East Asia bar."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 3.8, what are the shares for the Middle 40% and the Next 9% in Latin America?",
+    "answer": "The Middle 40% holds 28% and the Next 9% holds 33%.",
+    "evidence_hint": "Reading the green and pink segments of the Latin America bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the combined share of the Top 1% and Next 9% in Latin America according to the interpretation text?",
+    "answer": "69%.",
+    "evidence_hint": "Interpretation text states: 'Together, the top 10% holds 69%...'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two regions have exactly a 5% share for the Bottom 50%?",
+    "answer": "East Asia and South & Southeast Asia.",
+    "evidence_hint": "Looking at the bottom blue segments across all bars in Figure 3.8."
+  },
+  {
+    "level": "L2",
+    "question": "What are the four wealth groups shown in the legend of Figure 3.8?",
+    "answer": "Top 1%, Next 9%, Middle 40%, and Bottom 50%.",
+    "evidence_hint": "Legend below the x-axis of the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has the highest share for the Top 1% and what is that share?",
+    "answer": "Russia & Central Asia, with a 46% share.",
+    "evidence_hint": "Comparing the top orange segments across all bars."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has the lowest share for the Top 1% and what is that share?",
+    "answer": "Europe, with a 25% share.",
+    "evidence_hint": "Comparing the top orange segments across all bars."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Next 9% in the region where the Top 1% holds 46%?",
+    "answer": "28%.",
+    "evidence_hint": "Locating Russia & Central Asia (Top 1% = 46%) and reading its pink segment."
+  },
+  {
+    "level": "L2",
+    "question": "In the region where the Bottom 50% holds 5% and the Middle 40% holds 26%, what is the share of the Top 1%?",
+    "answer": "30%.",
+    "evidence_hint": "Identifying East Asia from the 5% and 26% shares, then reading its top orange segment."
+  },
+  {
+    "level": "L2",
+    "question": "What are the shares of the four wealth groups in Europe, from bottom to top?",
+    "answer": "Bottom 50%: 3%, Middle 40%: 37%, Next 9%: 35%, Top 1%: 25%.",
+    "evidence_hint": "Reading all segments of the Europe bar in Figure 3.8."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which figures mirror the income analysis in Chapter 2, and what figures did Chapter 2 use?",
+    "answer": "Figure 3.10–Figure 3.14 mirror the income analysis from Figure 2.9–Figure 2.13.",
+    "evidence_hint": "Text: 'The four maps in Figure 3.10–Figure 3.14 mirror the income analysis in Chapter 2 (Figure 2.9–Figure 2.13)...'"
+  },
+  {
+    "level": "L2",
+    "question": "What two types of assets are summed to calculate net personal wealth, and what is subtracted?",
+    "answer": "Financial assets and non-financial assets are summed, and debts are subtracted.",
+    "evidence_hint": "Interpretation text: 'Net personal wealth is equal to the sum of financial assets... and non-financial assets... net of their debts.'"
+  },
+  {
+    "level": "L2",
+    "question": "Give an example of a financial asset and a non-financial asset as defined in the interpretation text.",
+    "answer": "Financial asset: equity or bonds. Non-financial asset: housing or land.",
+    "evidence_hint": "Interpretation text: '(e.g. equity or bonds) and non-financial assets (e.g., housing or land)'."
+  },
+  {
+    "level": "L2",
+    "question": "Which countries are mentioned as having a 'much thinner middle share' in Figure 3.11, closer to Latin American and African patterns?",
+    "answer": "The United States and Canada.",
+    "evidence_hint": "Text: 'The United States and Canada stand out with a much thinner middle share, closer to Latin American and African patterns.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which two large Asian economies are mentioned as sitting one or two bands higher than the lowest band in Figure 3.10?",
+    "answer": "China and India.",
+    "evidence_hint": "Text: '...and large Asian economies such as China and India sit one or two bands higher...'"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 3.12, which regions and countries are covered by the 'darkest colors' where the top 10% control well over 60% of household wealth?",
+    "answer": "Latin America, southern Africa, the Middle East, Russia, China, India, and the United States.",
+    "evidence_hint": "Text: 'The darkest colors cover Latin America, southern Africa, the Middle East, Russia, China, and India, as well as the United States...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Middle 40% in the region where the Top 1% holds 34%?",
+    "answer": "30%.",
+    "evidence_hint": "Identifying North America & Oceania (Top 1% = 34%) and reading its green segment."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 36% share for the Top 1% and a 29% share for the Middle 40%?",
+    "answer": "Sub-Saharan Africa.",
+    "evidence_hint": "Matching the orange (36%) and green (29%) segments to the Sub-Saharan Africa bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Next 9% in the region where the Bottom 50% holds 3% and the Middle 40% holds 23%?",
+    "answer": "28%.",
+    "evidence_hint": "Identifying Russia & Central Asia from the 3% and 23% shares, then reading its pink segment."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has equal shares (30%) for both the Middle 40% and the Next 9%?",
+    "answer": "South & Southeast Asia.",
+    "evidence_hint": "Looking for a bar with 30% in both the green and pink segments."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Bottom 50% in the region that has a 37% share for the Top 1%?",
+    "answer": "1%.",
+    "evidence_hint": "Identifying Middle East & North Africa (Top 1% = 37%) and reading its blue segment."
+  },
+  {
+    "level": "L2",
+    "question": "Which regions have a 3% share for the Bottom 50%?",
+    "answer": "Europe, Latin America, and Russia & Central Asia.",
+    "evidence_hint": "Looking at the bottom blue segments across all bars in Figure 3.8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Middle 40% in the region with the highest Next 9% share?",
+    "answer": "26%.",
+    "evidence_hint": "Highest Next 9% is East Asia (39%). Its Middle 40% share is 26%."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 3.8, what is the share of the Top 1% in the region where the Middle 40% holds 37%?",
+    "answer": "25%.",
+    "evidence_hint": "Identifying Europe (Middle 40% = 37%) and reading its top orange segment."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what fraction of the population does the group holding up to 86% of total wealth represent?",
+    "answer": "One person in ten (or the top 10%).",
+    "evidence_hint": "Text: '...approaches 86%, an extraordinary concentration for a group that represents one person in ten.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which regions are described as 'lighter on the map' in Figure 3.12?",
+    "answer": "Europe and Oceania.",
+    "evidence_hint": "Text: 'Europe and Oceania are lighter on the map: concentration is still high...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Next 9% in the region where the Top 1% holds 35%?",
+    "answer": "30%.",
+    "evidence_hint": "Identifying South & Southeast Asia (Top 1% = 35%) and reading its pink segment."
+  },
+  {
+    "level": "L2",
+    "question": "Which region has a 36% share for the Next 9% and a 26% share for the Middle 40%?",
+    "answer": "Middle East & North Africa.",
+    "evidence_hint": "Matching the pink (36%) and green (26%) segments to the Middle East & North Africa bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the share of the Top 1% in the region where the Next 9% holds 34%?",
+    "answer": "36%.",
+    "evidence_hint": "Identifying Sub-Saharan Africa (Next 9% = 34%) and reading its top orange segment."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Top 10% (Top 1% + Next 9%) in North America & Oceania?",
+    "answer": "69%.",
+    "evidence_hint": "Calculated by adding the Top 1% (34%) and Next 9% (35%) shares for North America & Oceania."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Top 10% in Russia & Central Asia?",
+    "answer": "74%.",
+    "evidence_hint": "Calculated by adding the Top 1% (46%) and Next 9% (28%) shares for Russia & Central Asia."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the highest combined share for the Top 10%?",
+    "answer": "Russia & Central Asia at 74%.",
+    "evidence_hint": "Calculated by summing the top two segments for all regions; Russia & Central Asia is 46% + 28% = 74%."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest combined share for the Top 10%?",
+    "answer": "Europe at 60%.",
+    "evidence_hint": "Calculated by summing the top two segments for all regions; Europe is 25% + 35% = 60%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Top 1% share between Russia & Central Asia and Europe?",
+    "answer": "21 percentage points.",
+    "evidence_hint": "Calculated as Russia & Central Asia (46%) minus Europe (25%)."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the share of the Middle 40% in Europe compared to Russia & Central Asia?",
+    "answer": "14 percentage points.",
+    "evidence_hint": "Calculated as Europe (37%) minus Russia & Central Asia (23%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Bottom 90% (Bottom 50% + Middle 40%) in East Asia?",
+    "answer": "31%.",
+    "evidence_hint": "Calculated by adding the Bottom 50% (5%) and Middle 40% (26%) shares for East Asia."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the highest share for the Bottom 90%?",
+    "answer": "Europe at 40%.",
+    "evidence_hint": "Calculated by summing the bottom two segments for all regions; Europe is 3% + 37% = 40%."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest share for the Bottom 90%?",
+    "answer": "Russia & Central Asia at 26%.",
+    "evidence_hint": "Calculated by summing the bottom two segments for all regions; Russia & Central Asia is 3% + 23% = 26%."
+  },
+  {
+    "level": "L3",
+    "question": "In Latin America, how much more wealth does the Top 1% hold compared to the Bottom 50%?",
+    "answer": "33 percentage points more.",
+    "evidence_hint": "Calculated as Top 1% (36%) minus Bottom 50% (3%) in Latin America."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined share of the Top 1% and Middle 40% in Sub-Saharan Africa?",
+    "answer": "65%.",
+    "evidence_hint": "Calculated by adding the Top 1% (36%) and Middle 40% (29%) shares for Sub-Saharan Africa."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the Next 9% share than the Middle 40% share in East Asia?",
+    "answer": "13 percentage points.",
+    "evidence_hint": "Calculated as Next 9% (39%) minus Middle 40% (26%) in East Asia."
+  },
+  {
+    "level": "L3",
+    "question": "Which regions have a Top 10% share exactly equal to 69%?",
+    "answer": "North America & Oceania, Latin America, and East Asia.",
+    "evidence_hint": "Calculated by summing the top two segments: NA&O (34+35), Latin America (36+33), and East Asia (30+39)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average share of the Bottom 50% across the three regions where it is exactly 1%?",
+    "answer": "1%.",
+    "evidence_hint": "The average of 1%, 1%, and 1% is 1%."
+  },
+  {
+    "level": "L3",
+    "question": "In South & Southeast Asia, what is the total share of the Top 1% and the Bottom 50% combined?",
+    "answer": "40%.",
+    "evidence_hint": "Calculated by adding the Top 1% (35%) and Bottom 50% (5%) shares for South & Southeast Asia."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the smallest difference between the share of the Top 1% and the Next 9%?",
+    "answer": "North America & Oceania, with a 1 percentage point difference.",
+    "evidence_hint": "Calculated as Next 9% (35%) minus Top 1% (34%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the largest difference between the share of the Top 1% and the Next 9%?",
+    "answer": "Russia & Central Asia, with an 18 percentage point difference.",
+    "evidence_hint": "Calculated as Top 1% (46%) minus Next 9% (28%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Middle 40% shares for Europe and North America & Oceania?",
+    "answer": "67%.",
+    "evidence_hint": "Calculated by adding Europe (37%) and North America & Oceania (30%)."
+  },
+  {
+    "level": "L3",
+    "question": "In the Middle East & North Africa, how much more wealth does the Top 10% hold compared to the Bottom 90%?",
+    "answer": "46 percentage points more.",
+    "evidence_hint": "Top 10% is 73% (37+36). Bottom 90% is 27% (1+26). 73% - 27% = 46%."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by the share of the Bottom 50% from highest to lowest.",
+    "answer": "East Asia and South & Southeast Asia (5%); Europe, Latin America, Russia & Central Asia (3%); North America & Oceania, Sub-Saharan Africa, Middle East & North Africa (1%).",
+    "evidence_hint": "Comparing the bottom blue segments across all bars."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the regions by the share of the Top 1% from highest to lowest.",
+    "answer": "Russia & Central Asia (46%), Middle East & North Africa (37%), Latin America and Sub-Saharan Africa (36%), South & Southeast Asia (35%), North America & Oceania (34%), East Asia (30%), Europe (25%).",
+    "evidence_hint": "Comparing the top orange segments across all bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Next 9% in the two regions with the highest Top 1% shares?",
+    "answer": "64%.",
+    "evidence_hint": "Highest Top 1% are Russia & Central Asia (46%) and Middle East & North Africa (37%). Their Next 9% shares are 28% and 36%. 28 + 36 = 64%."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the Top 1% share than the Middle 40% share in Russia & Central Asia?",
+    "answer": "23 percentage points.",
+    "evidence_hint": "Calculated as Top 1% (46%) minus Middle 40% (23%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which region is the only one where the Middle 40% holds a larger share than the Top 1%?",
+    "answer": "Europe.",
+    "evidence_hint": "Comparing the green and orange segments; in Europe, 37% > 25%."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the Next 9% share than the Bottom 50% share in East Asia?",
+    "answer": "7.8 times.",
+    "evidence_hint": "Calculated as Next 9% (39%) divided by Bottom 50% (5%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total wealth share of the top half of the population (Top 10% + Middle 40%) in North America & Oceania?",
+    "answer": "99%.",
+    "evidence_hint": "Calculated as Top 1% (34%) + Next 9% (35%) + Middle 40% (30%), or 100% minus Bottom 50% (1%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the highest share for the Next 9%?",
+    "answer": "East Asia at 39%.",
+    "evidence_hint": "Comparing the pink segments across all bars."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the lowest share for the Next 9%?",
+    "answer": "Russia & Central Asia at 28%.",
+    "evidence_hint": "Comparing the pink segments across all bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Middle 40% shares across all regions?",
+    "answer": "14 percentage points.",
+    "evidence_hint": "Calculated as Europe's highest (37%) minus Russia & Central Asia's lowest (23%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined share of the Top 1% across all regions that have exactly a 1% share for the Bottom 50%?",
+    "answer": "107%.",
+    "evidence_hint": "Regions with 1% Bottom 50% are NA&O (34%), SSA (36%), and MENA (37%). 34 + 36 + 37 = 107%."
+  },
+  {
+    "level": "L3",
+    "question": "In Sub-Saharan Africa, what is the difference in share between the Top 10% and the Middle 40%?",
+    "answer": "41 percentage points.",
+    "evidence_hint": "Top 10% is 70% (36+34). Middle 40% is 29%. 70% - 29% = 41%."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, if the top 10% in some countries approaches an 86% share, what is the maximum share left for the bottom 90% in those countries?",
+    "answer": "14%.",
+    "evidence_hint": "Calculated as 100% total wealth minus the 86% held by the top 10%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3.8, does the Top 1% or the Next 9% hold more wealth in Latin America?",
+    "answer": "The Top 1% holds more, with 36% compared to 33%.",
+    "evidence_hint": "Comparing the orange (36%) and pink (33%) segments for Latin America."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3.8, does the Top 1% or the Next 9% hold more wealth in East Asia?",
+    "answer": "The Next 9% holds more, with 39% compared to 30%.",
+    "evidence_hint": "Comparing the orange (30%) and pink (39%) segments for East Asia."
+  },
+  {
+    "level": "L3",
+    "question": "Which regions have a Next 9% share that is strictly greater than their Top 1% share?",
+    "answer": "Europe, East Asia, and North America & Oceania.",
+    "evidence_hint": "Comparing pink vs orange segments: Europe (35>25), East Asia (39>30), NA&O (35>34)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Bottom 50% across all eight regions combined?",
+    "answer": "22%.",
+    "evidence_hint": "Calculated by summing the blue segments: 3+5+1+5+3+1+1+3 = 22%."
+  },
+  {
+    "level": "L3",
+    "question": "In South & Southeast Asia, what is the difference between the Top 1% share and the Middle 40% share?",
+    "answer": "5 percentage points.",
+    "evidence_hint": "Calculated as Top 1% (35%) minus Middle 40% (30%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the smallest share for the Middle 40%?",
+    "answer": "Russia & Central Asia at 23%.",
+    "evidence_hint": "Comparing the green segments across all bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined share of the Top 1% in the two regions with the highest Bottom 50% shares?",
+    "answer": "65%.",
+    "evidence_hint": "Highest Bottom 50% are East Asia (5%) and South & Southeast Asia (5%). Their Top 1% shares are 30% and 35%. 30 + 35 = 65%."
+  },
+  {
+    "level": "L3",
+    "question": "How much more wealth does the Top 1% hold than the Middle 40% in the Middle East & North Africa?",
+    "answer": "11 percentage points.",
+    "evidence_hint": "Calculated as Top 1% (37%) minus Middle 40% (26%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Next 9% and Middle 40% combined in Europe?",
+    "answer": "72%.",
+    "evidence_hint": "Calculated by adding the Next 9% (35%) and Middle 40% (37%) shares for Europe."
+  },
+  {
+    "level": "L3",
+    "question": "In Latin America, what is the total share of the Bottom 90%?",
+    "answer": "31%.",
+    "evidence_hint": "Calculated by adding the Bottom 50% (3%) and Middle 40% (28%) shares for Latin America."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has a Top 10% share of exactly 70%?",
+    "answer": "Sub-Saharan Africa.",
+    "evidence_hint": "Calculated by adding the Top 1% (36%) and Next 9% (34%) shares for Sub-Saharan Africa."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Top 10% share in Middle East & North Africa and South & Southeast Asia?",
+    "answer": "8 percentage points.",
+    "evidence_hint": "MENA Top 10% is 73% (37+36). S&SE Asia Top 10% is 65% (35+30). 73% - 65% = 8%."
+  },
+  {
+    "level": "L3",
+    "question": "In North America & Oceania, how much larger is the Top 10% share than the Middle 40% share?",
+    "answer": "39 percentage points.",
+    "evidence_hint": "Top 10% is 69% (34+35). Middle 40% is 30%. 69% - 30% = 39%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined share of the Middle 40% in the two regions where the Top 1% holds exactly 36%?",
+    "answer": "57%.",
+    "evidence_hint": "Regions with 36% Top 1% are Latin America (Middle 40% = 28%) and Sub-Saharan Africa (Middle 40% = 29%). 28 + 29 = 57%."
+  },
+  {
+    "level": "L3",
+    "question": "Which region has the exact same share for the Middle 40% and the Next 9%?",
+    "answer": "South & Southeast Asia, where both are 30%.",
+    "evidence_hint": "Comparing the green and pink segments within each bar."
+  },
+  {
+    "level": "L3",
+    "question": "How much more wealth does the Top 1% hold than the Next 9% in Sub-Saharan Africa?",
+    "answer": "2 percentage points.",
+    "evidence_hint": "Calculated as Top 1% (36%) minus Next 9% (34%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total share of the Top 1% in the regions where the Bottom 50% holds exactly 3%?",
+    "answer": "107%.",
+    "evidence_hint": "Regions with 3% Bottom 50% are Europe (25%), Latin America (36%), and Russia & Central Asia (46%). 25 + 36 + 46 = 107%."
+  },
+  {
+    "level": "L3",
+    "question": "In Russia & Central Asia, what is the ratio of the Top 1% share to the Middle 40% share?",
+    "answer": "Exactly 2 to 1.",
+    "evidence_hint": "Calculated as Top 1% (46%) divided by Middle 40% (23%)."
+  }
+]

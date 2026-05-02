@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the left chart?",
+    "answer": "YoY Revenue Growth",
+    "evidence_hint": "Top left above the first chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the right chart?",
+    "answer": "Operating Margin",
+    "evidence_hint": "Top right above the second chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the acronym TTM stand for in the document?",
+    "answer": "TRAILING 12 MONTHS",
+    "evidence_hint": "Top left corner text."
+  },
+  {
+    "level": "L1",
+    "question": "Is the data presented in the charts audited or unaudited?",
+    "answer": "Unaudited",
+    "evidence_hint": "Top left corner text in parentheses."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom left corner?",
+    "answer": "18",
+    "evidence_hint": "Bottom left corner."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two sources listed for the data?",
+    "answer": "OEM financial disclosures, Bloomberg",
+    "evidence_hint": "First line of the footnotes."
+  },
+  {
+    "level": "L1",
+    "question": "Which company is explicitly excluded from the Auto Industry group?",
+    "answer": "Stellantis",
+    "evidence_hint": "Second line of the footnotes."
+  },
+  {
+    "level": "L1",
+    "question": "What two companies merged recently, causing Stellantis to be excluded?",
+    "answer": "FCA and PSA",
+    "evidence_hint": "Second line of the footnotes."
+  },
+  {
+    "level": "L1",
+    "question": "Name the first three companies listed as included in the Auto Industry.",
+    "answer": "Tesla, BMW, Mercedes-Benz",
+    "evidence_hint": "Second line of the footnotes."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent Tesla in the chart legends?",
+    "answer": "Red",
+    "evidence_hint": "Legend below both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent the Auto Industry in the chart legends?",
+    "answer": "Grey",
+    "evidence_hint": "Legend below both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent the S&P 500 in the chart legends?",
+    "answer": "Blue",
+    "evidence_hint": "Legend below both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest percentage value on the y-axis of the YoY Revenue Growth chart?",
+    "answer": "90%",
+    "evidence_hint": "Top value on the y-axis of the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage value on the y-axis of the YoY Revenue Growth chart?",
+    "answer": "-20%",
+    "evidence_hint": "Bottom value on the y-axis of the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest percentage value on the y-axis of the Operating Margin chart?",
+    "answer": "18%",
+    "evidence_hint": "Top value on the y-axis of the right chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest percentage value on the y-axis of the Operating Margin chart?",
+    "answer": "-4%",
+    "evidence_hint": "Bottom value on the y-axis of the right chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first quarter listed on the x-axis of the charts?",
+    "answer": "Q3-2019",
+    "evidence_hint": "First label on the x-axis of both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last quarter listed on the x-axis of the charts?",
+    "answer": "Q3-2023",
+    "evidence_hint": "Last label on the x-axis of both charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage increment between gridlines on the YoY Revenue Growth y-axis?",
+    "answer": "10%",
+    "evidence_hint": "Y-axis labels on the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the percentage increment between gridlines on the Operating Margin y-axis?",
+    "answer": "2%",
+    "evidence_hint": "Y-axis labels on the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "In the YoY Revenue Growth chart, which entity had the highest growth in Q1-2022?",
+    "answer": "Tesla",
+    "evidence_hint": "Left chart, Q1-2022 column, red line is highest."
+  },
+  {
+    "level": "L2",
+    "question": "In the Operating Margin chart, which entity had the highest margin in Q3-2019?",
+    "answer": "S&P 500",
+    "evidence_hint": "Right chart, Q3-2019 column, blue line is highest."
+  },
+  {
+    "level": "L2",
+    "question": "In the YoY Revenue Growth chart, did the Auto Industry or S&P 500 have higher growth in Q3-2020?",
+    "answer": "S&P 500",
+    "evidence_hint": "Left chart, Q3-2020 column, compare blue and grey lines."
+  },
+  {
+    "level": "L2",
+    "question": "In the Operating Margin chart, did Tesla or the Auto Industry have a higher margin in Q3-2020?",
+    "answer": "Tesla",
+    "evidence_hint": "Right chart, Q3-2020 column, compare red and grey lines."
+  },
+  {
+    "level": "L2",
+    "question": "According to the footnotes, what is divided by USD equivalent revenues to calculate the Auto Industry operating margin?",
+    "answer": "The sum of USD equivalent operating profits for the entire industry.",
+    "evidence_hint": "Third line of the footnotes."
+  },
+  {
+    "level": "L2",
+    "question": "In the YoY Revenue Growth chart, approximately what percentage was Tesla's growth in Q1-2022?",
+    "answer": "Approximately 70-75%.",
+    "evidence_hint": "Left chart, red line at Q1-2022."
+  },
+  {
+    "level": "L2",
+    "question": "In the Operating Margin chart, approximately what percentage was Tesla's margin in Q4-2022?",
+    "answer": "Approximately 16-17%.",
+    "evidence_hint": "Right chart, red line at Q4-2022."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity's line is colored blue in the Operating Margin chart?",
+    "answer": "S&P 500",
+    "evidence_hint": "Legend below the right chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity's line is colored grey in the YoY Revenue Growth chart?",
+    "answer": "Auto Industry",
+    "evidence_hint": "Legend below the left chart."
+  },
+  {
+    "level": "L2",
+    "question": "In Q2-2020, which entity had the lowest YoY Revenue Growth?",
+    "answer": "Auto Industry",
+    "evidence_hint": "Left chart, Q2-2020 column, grey line is lowest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4-2019, which entity had the lowest Operating Margin?",
+    "answer": "Tesla",
+    "evidence_hint": "Right chart, Q4-2019 column, red line is lowest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q1-2021, which entity had the highest Operating Margin?",
+    "answer": "S&P 500",
+    "evidence_hint": "Right chart, Q1-2021 column, blue line is highest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3-2023, which entity had the lowest YoY Revenue Growth?",
+    "answer": "S&P 500",
+    "evidence_hint": "Left chart, Q3-2023 column, blue line is lowest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3-2023, which entity had the highest Operating Margin?",
+    "answer": "S&P 500",
+    "evidence_hint": "Right chart, Q3-2023 column, blue line is highest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q2-2021, did Tesla's YoY Revenue Growth exceed 50%?",
+    "answer": "Yes",
+    "evidence_hint": "Left chart, red line at Q2-2021 is above the 50% gridline."
+  },
+  {
+    "level": "L2",
+    "question": "In Q1-2021, did Tesla's Operating Margin exceed 10%?",
+    "answer": "No",
+    "evidence_hint": "Right chart, red line at Q1-2021 is below the 10% gridline."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4-2020, was the Auto Industry's YoY Revenue Growth positive or negative?",
+    "answer": "Negative",
+    "evidence_hint": "Left chart, grey line at Q4-2020 is below the 0% gridline."
+  },
+  {
+    "level": "L2",
+    "question": "In Q2-2020, was Tesla's Operating Margin higher or lower than the Auto Industry's?",
+    "answer": "Higher",
+    "evidence_hint": "Right chart, Q2-2020 column, red line is above grey line."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3-2022, was the S&P 500's YoY Revenue Growth higher or lower than the Auto Industry's?",
+    "answer": "Higher",
+    "evidence_hint": "Left chart, Q3-2022 column, blue line is above grey line."
+  },
+  {
+    "level": "L2",
+    "question": "In Q1-2023, was Tesla's Operating Margin higher or lower than the S&P 500's?",
+    "answer": "Higher",
+    "evidence_hint": "Right chart, Q1-2023 column, red line is above blue line."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full time period covered by the x-axis in both charts?",
+    "answer": "From Q3-2019 to Q3-2023.",
+    "evidence_hint": "First and last labels on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "How many companies are explicitly listed as being included in the Auto Industry?",
+    "answer": "10 companies.",
+    "evidence_hint": "Count the companies listed in the second footnote."
+  },
+  {
+    "level": "L2",
+    "question": "In the YoY Revenue Growth chart, which two entities have lines that cross below 0%?",
+    "answer": "Auto Industry and S&P 500.",
+    "evidence_hint": "Left chart, observe grey and blue lines dipping below 0%."
+  },
+  {
+    "level": "L2",
+    "question": "In the Operating Margin chart, which entity's line crosses below 0%?",
+    "answer": "Tesla.",
+    "evidence_hint": "Right chart, observe red line dipping below 0%."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4-2021, which entity had the highest YoY Revenue Growth?",
+    "answer": "Tesla",
+    "evidence_hint": "Left chart, Q4-2021 column, red line is highest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4-2021, which entity had the highest Operating Margin?",
+    "answer": "S&P 500",
+    "evidence_hint": "Right chart, Q4-2021 column, blue line is highest."
+  },
+  {
+    "level": "L2",
+    "question": "In Q2-2023, did the Auto Industry have a higher YoY Revenue Growth than the S&P 500?",
+    "answer": "No, the S&P 500 was higher.",
+    "evidence_hint": "Left chart, Q2-2023 column, blue line is above grey line."
+  },
+  {
+    "level": "L2",
+    "question": "In Q2-2023, did the Auto Industry have a higher Operating Margin than Tesla?",
+    "answer": "No, Tesla was higher.",
+    "evidence_hint": "Right chart, Q2-2023 column, red line is above grey line."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3-2019, was Tesla's YoY Revenue Growth above or below 30%?",
+    "answer": "Above 30%.",
+    "evidence_hint": "Left chart, red line at Q3-2019 is near 40%."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3-2019, was Tesla's Operating Margin above or below 2%?",
+    "answer": "Below 2%.",
+    "evidence_hint": "Right chart, red line at Q3-2019 is near 0%."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does Tesla's YoY Revenue Growth line cross the 50% mark?",
+    "answer": "Twice (once going up, once going down).",
+    "evidence_hint": "Left chart, trace the red line across the 50% gridline."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does Tesla's Operating Margin line cross the 10% mark?",
+    "answer": "Once (going up).",
+    "evidence_hint": "Right chart, trace the red line across the 10% gridline."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity experienced the largest peak-to-trough drop in YoY Revenue Growth during the period shown?",
+    "answer": "Tesla.",
+    "evidence_hint": "Left chart, compare the maximum drop of the red line (~73% to ~5%) to others."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity experienced the largest trough-to-peak increase in Operating Margin during the period shown?",
+    "answer": "Tesla.",
+    "evidence_hint": "Right chart, compare the maximum increase of the red line (~-0.5% to ~16.8%) to others."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did Tesla's Operating Margin first exceed the Auto Industry's Operating Margin?",
+    "answer": "Q2-2020.",
+    "evidence_hint": "Right chart, find where the red line crosses above the grey line."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did Tesla's Operating Margin first exceed the S&P 500's Operating Margin?",
+    "answer": "Q2-2022.",
+    "evidence_hint": "Right chart, find where the red line crosses above the blue line."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did the Auto Industry's YoY Revenue Growth first turn positive after its initial decline?",
+    "answer": "Q2-2021.",
+    "evidence_hint": "Left chart, find where the grey line crosses above 0% after being negative."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did the S&P 500's YoY Revenue Growth first turn negative?",
+    "answer": "Q3-2020.",
+    "evidence_hint": "Left chart, find where the blue line first crosses below 0%."
+  },
+  {
+    "level": "L3",
+    "question": "During which continuous period was the Auto Industry's YoY Revenue Growth negative?",
+    "answer": "From Q4-2019 to Q1-2021.",
+    "evidence_hint": "Left chart, identify the segment where the grey line is below 0%."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter was Tesla's Operating Margin at its lowest point?",
+    "answer": "Q4-2019.",
+    "evidence_hint": "Right chart, find the global minimum of the red line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the trend of Tesla's YoY Revenue Growth and Operating Margin from Q1-2022 to Q4-2022.",
+    "answer": "YoY Revenue Growth decreased, while Operating Margin increased.",
+    "evidence_hint": "Compare the slope of the red line in both charts during this period."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the trend of the S&P 500's YoY Revenue Growth and Operating Margin from Q1-2021 to Q1-2022.",
+    "answer": "Both YoY Revenue Growth and Operating Margin increased.",
+    "evidence_hint": "Compare the slope of the blue line in both charts during this period."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity had the most stable Operating Margin from Q3-2021 to Q3-2023?",
+    "answer": "Auto Industry.",
+    "evidence_hint": "Right chart, observe the grey line remaining relatively flat around 8%."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity had the most volatile YoY Revenue Growth over the entire period?",
+    "answer": "Tesla.",
+    "evidence_hint": "Left chart, observe the red line having the largest swings."
+  },
+  {
+    "level": "L3",
+    "question": "In Q3-2023, rank the entities by YoY Revenue Growth from highest to lowest.",
+    "answer": "Tesla, Auto Industry, S&P 500.",
+    "evidence_hint": "Left chart, Q3-2023 column, order lines from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "In Q3-2023, rank the entities by Operating Margin from highest to lowest.",
+    "answer": "S&P 500, Tesla, Auto Industry.",
+    "evidence_hint": "Right chart, Q3-2023 column, order lines from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between Tesla's highest and lowest YoY Revenue Growth?",
+    "answer": "Approximately 65-70 percentage points.",
+    "evidence_hint": "Left chart, subtract the minimum (~5%) from the maximum (~73%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between Tesla's highest and lowest Operating Margin?",
+    "answer": "Approximately 16-18 percentage points.",
+    "evidence_hint": "Right chart, subtract the minimum (~-0.5%) from the maximum (~16.8%)."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did the Auto Industry's YoY Revenue Growth peak?",
+    "answer": "Q3-2021.",
+    "evidence_hint": "Left chart, find the global maximum of the grey line."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did the S&P 500's Operating Margin peak?",
+    "answer": "Q1-2022.",
+    "evidence_hint": "Right chart, find the global maximum of the blue line."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters did Tesla's YoY Revenue Growth remain continuously above 60%?",
+    "answer": "Six quarters (Q2-2021 to Q3-2022).",
+    "evidence_hint": "Left chart, count the consecutive data points for the red line above 60%."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters did Tesla's Operating Margin remain continuously above 14%?",
+    "answer": "Five quarters (Q1-2022 to Q1-2023).",
+    "evidence_hint": "Right chart, count the consecutive data points for the red line above 14%."
+  },
+  {
+    "level": "L3",
+    "question": "Did the Auto Industry's Operating Margin ever exceed 10% during the period shown?",
+    "answer": "No.",
+    "evidence_hint": "Right chart, observe that the grey line never crosses the 10% gridline."
+  },
+  {
+    "level": "L3",
+    "question": "Did the S&P 500's YoY Revenue Growth ever exceed 20% during the period shown?",
+    "answer": "No.",
+    "evidence_hint": "Left chart, observe that the blue line never crosses the 20% gridline."
+  },
+  {
+    "level": "L3",
+    "question": "In Q2-2020, what was the approximate gap between Tesla's and the Auto Industry's YoY Revenue Growth?",
+    "answer": "Approximately 15-20 percentage points.",
+    "evidence_hint": "Left chart, subtract the grey line value (~-10%) from the red line value (~5%)."
+  },
+  {
+    "level": "L3",
+    "question": "In Q4-2022, what was the approximate gap between Tesla's and the S&P 500's Operating Margin?",
+    "answer": "Approximately 2-3 percentage points.",
+    "evidence_hint": "Right chart, subtract the blue line value (~14.5%) from the red line value (~16.8%)."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity's Operating Margin line intersects the Auto Industry's Operating Margin line?",
+    "answer": "Tesla.",
+    "evidence_hint": "Right chart, observe the red line crossing the grey line."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity's YoY Revenue Growth line intersects the S&P 500's YoY Revenue Growth line multiple times?",
+    "answer": "Auto Industry.",
+    "evidence_hint": "Left chart, observe the grey line crossing the blue line multiple times."
+  },
+  {
+    "level": "L3",
+    "question": "Between Q3-2019 and Q1-2020, did Tesla's YoY Revenue Growth increase or decrease?",
+    "answer": "Decrease.",
+    "evidence_hint": "Left chart, observe the downward slope of the red line in this period."
+  },
+  {
+    "level": "L3",
+    "question": "Between Q3-2019 and Q1-2020, did Tesla's Operating Margin increase or decrease?",
+    "answer": "Increase.",
+    "evidence_hint": "Right chart, observe the upward slope of the red line in this period."
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall trend of the Auto Industry's Operating Margin from Q2-2021 to Q3-2023?",
+    "answer": "Relatively flat, hovering around 8%.",
+    "evidence_hint": "Right chart, observe the grey line's behavior in this period."
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall trend of Tesla's YoY Revenue Growth from Q1-2022 to Q3-2023?",
+    "answer": "Downward trend.",
+    "evidence_hint": "Left chart, observe the downward slope of the red line in this period."
+  },
+  {
+    "level": "L3",
+    "question": "In Q1-2021, what was the order of entities by Operating Margin from highest to lowest?",
+    "answer": "S&P 500, Tesla, Auto Industry.",
+    "evidence_hint": "Right chart, Q1-2021 column, order lines from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "In Q1-2021, what was the order of entities by YoY Revenue Growth from highest to lowest?",
+    "answer": "Tesla, S&P 500, Auto Industry.",
+    "evidence_hint": "Left chart, Q1-2021 column, order lines from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter shows the narrowest spread between all three entities' YoY Revenue Growth?",
+    "answer": "Q2-2020.",
+    "evidence_hint": "Left chart, find the column where the distance between the highest and lowest lines is smallest."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter shows the narrowest spread between all three entities' Operating Margin?",
+    "answer": "Q2-2021.",
+    "evidence_hint": "Right chart, find the column where the distance between the highest and lowest lines is smallest."
+  },
+  {
+    "level": "L3",
+    "question": "How does the S&P 500's Operating Margin in Q3-2023 compare to its starting point in Q3-2019?",
+    "answer": "It is slightly higher.",
+    "evidence_hint": "Right chart, compare the blue line value at Q3-2023 to Q3-2019."
+  },
+  {
+    "level": "L3",
+    "question": "How does Tesla's YoY Revenue Growth in Q3-2023 compare to its starting point in Q3-2019?",
+    "answer": "It is lower.",
+    "evidence_hint": "Left chart, compare the red line value at Q3-2023 to Q3-2019."
+  },
+  {
+    "level": "L3",
+    "question": "In the Operating Margin chart, during which quarters did Tesla's margin exceed the S&P 500's margin?",
+    "answer": "Q2-2022, Q3-2022, and Q4-2022.",
+    "evidence_hint": "Right chart, identify the segment where the red line is above the blue line."
+  },
+  {
+    "level": "L3",
+    "question": "In the YoY Revenue Growth chart, during which quarters was the Auto Industry's growth higher than the S&P 500's growth?",
+    "answer": "Q2-2021, Q3-2021, Q4-2021, and Q3-2023.",
+    "evidence_hint": "Left chart, identify the segments where the grey line is above the blue line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of Tesla's peak YoY Revenue Growth to the Auto Industry's peak YoY Revenue Growth?",
+    "answer": "Approximately 4:1.",
+    "evidence_hint": "Left chart, compare Tesla's peak (~73%) to Auto Industry's peak (~18%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of the S&P 500's peak Operating Margin to the Auto Industry's peak Operating Margin?",
+    "answer": "Approximately 2:1.",
+    "evidence_hint": "Right chart, compare S&P 500's peak (~16.2%) to Auto Industry's peak (~8.5%)."
+  },
+  {
+    "level": "L3",
+    "question": "Did Tesla's YoY Revenue Growth ever fall below the S&P 500's YoY Revenue Growth?",
+    "answer": "No.",
+    "evidence_hint": "Left chart, observe that the red line is always above the blue line."
+  },
+  {
+    "level": "L3",
+    "question": "After Q2-2020, did the Auto Industry's Operating Margin ever exceed Tesla's Operating Margin?",
+    "answer": "No.",
+    "evidence_hint": "Right chart, observe that the grey line stays below the red line after Q2-2020."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity had the most consistent YoY Revenue Growth between Q3-2022 and Q1-2023?",
+    "answer": "S&P 500.",
+    "evidence_hint": "Left chart, observe the blue line remaining relatively flat in this period."
+  },
+  {
+    "level": "L3",
+    "question": "Which entity had the most consistent Operating Margin between Q3-2019 and Q1-2020?",
+    "answer": "S&P 500.",
+    "evidence_hint": "Right chart, observe the blue line remaining relatively flat in this period."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnotes, why might Stellantis's historical disclosures be limited?",
+    "answer": "Due to the recent merger between FCA and PSA.",
+    "evidence_hint": "Second line of the footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnotes, what currency is used to calculate the Auto Industry operating margin?",
+    "answer": "USD equivalent.",
+    "evidence_hint": "Third line of the footnotes."
+  },
+  {
+    "level": "L3",
+    "question": "If the Auto Industry operating margin is calculated using USD equivalent operating profits and revenues, what does this imply about the constituent companies?",
+    "answer": "They report in different currencies that must be converted to USD.",
+    "evidence_hint": "Logical deduction from the phrase 'USD equivalent' in the third footnote."
+  },
+  {
+    "level": "L3",
+    "question": "In Q4-2020, what was the approximate sum of the YoY Revenue Growth percentages for all three entities?",
+    "answer": "Approximately 15-20%.",
+    "evidence_hint": "Left chart, add the values for Q4-2020: Tesla (~30%) + S&P 500 (~-2%) + Auto Industry (~-12%)."
+  }
+]

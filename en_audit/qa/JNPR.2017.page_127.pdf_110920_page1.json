@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What were the Net revenues in 2017?",
+    "answer": "$ 5,027.2",
+    "evidence_hint": "Table row 'Net revenues', column '2017'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Gross margin in 2016?",
+    "answer": "$ 3,104.5",
+    "evidence_hint": "Table row 'Gross margin', column '2016'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Operating income in 2015?",
+    "answer": "$ 912.0",
+    "evidence_hint": "Table row 'Operating income', column '2015'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Net income in 2017?",
+    "answer": "$ 306.2",
+    "evidence_hint": "Table row 'Net income', column '2017'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Basic Net income per share in 2016?",
+    "answer": "$ 1.55",
+    "evidence_hint": "Table row 'Basic' under 'Net income per share', column '2016'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Diluted Net income per share in 2015?",
+    "answer": "$ 1.59",
+    "evidence_hint": "Table row 'Diluted' under 'Net income per share', column '2015'"
+  },
+  {
+    "level": "L1",
+    "question": "How much were Cash dividends declared per common stock in 2017?",
+    "answer": "$ 0.40",
+    "evidence_hint": "Table row 'Cash dividends declared per common stock', column '2017'"
+  },
+  {
+    "level": "L1",
+    "question": "What were Operating cash flows in 2016?",
+    "answer": "$ 1,107.2",
+    "evidence_hint": "Table row 'Operating cash flows', column '2016'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Stock repurchase plan activity in 2015?",
+    "answer": "1,142.5",
+    "evidence_hint": "Table row 'Stock repurchase plan activity', column '2015'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the DSO in 2017?",
+    "answer": "62",
+    "evidence_hint": "Table row 'DSO(*)', column '2017'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Deferred revenue in 2016?",
+    "answer": "$ 1,481.1",
+    "evidence_hint": "Table row 'Deferred revenue', column '2016'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the Product deferred revenue in 2015?",
+    "answer": "$ 240.3",
+    "evidence_hint": "Table row 'Product deferred revenue', column '2015'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the financial metrics in the table, unless otherwise specified?",
+    "answer": "in millions, except per share amounts, percentages and days sales outstanding, or DSO",
+    "evidence_hint": "Introductory text above the table"
+  },
+  {
+    "level": "L1",
+    "question": "What does the asterisk next to DSO indicate?",
+    "answer": "DSO is for the fourth quarter ended December 31, 2017, 2016, and 2015.",
+    "evidence_hint": "Footnote below the table"
+  },
+  {
+    "level": "L1",
+    "question": "How many of the top ten customers for 2017 were Cloud?",
+    "answer": "four",
+    "evidence_hint": "Text section 'Net Revenues', second paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "How many of the top ten customers for 2017 were Telecom/Cable?",
+    "answer": "five",
+    "evidence_hint": "Text section 'Net Revenues', second paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "How many of the top ten customers for 2017 were located outside of the U.S.?",
+    "answer": "two",
+    "evidence_hint": "Text section 'Net Revenues', second paragraph"
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of common stock were repurchased in 2017?",
+    "answer": "26.1 million shares",
+    "evidence_hint": "Text section 'Capital Return'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the aggregate amount spent on share repurchases in 2017?",
+    "answer": "$719.7 million",
+    "evidence_hint": "Text section 'Capital Return'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the cash dividend paid per share each quarter in 2017?",
+    "answer": "$0.10",
+    "evidence_hint": "Text section 'Capital Return'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Net revenues from 2016 to 2017?",
+    "answer": "$ 37.1",
+    "evidence_hint": "Table row 'Net revenues', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Gross margin from 2015 to 2016?",
+    "answer": "1 %",
+    "evidence_hint": "Table row 'Gross margin', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Operating income as a Percentage of net revenues in 2017?",
+    "answer": "16.9%",
+    "evidence_hint": "Table row 'Percentage of net revenues' under 'Operating income', column '2017'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Net income as a Percentage of net revenues in 2016?",
+    "answer": "11.9%",
+    "evidence_hint": "Table row 'Percentage of net revenues' under 'Net income', column '2016'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Basic Net income per share from 2016 to 2017?",
+    "answer": "$ (0.74)",
+    "evidence_hint": "Table row 'Basic', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Diluted Net income per share from 2015 to 2016?",
+    "answer": "(4)%",
+    "evidence_hint": "Table row 'Diluted', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Operating cash flows from 2016 to 2017?",
+    "answer": "$ 152.9",
+    "evidence_hint": "Table row 'Operating cash flows', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Stock repurchase plan activity from 2015 to 2016?",
+    "answer": "(73)%",
+    "evidence_hint": "Table row 'Stock repurchase plan activity', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the change in DSO from 2016 to 2017?",
+    "answer": "(6)",
+    "evidence_hint": "Table row 'DSO(*)', column '2017 vs. 2016 $ Change' (Note: column header is $ Change but DSO is in days)"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Deferred revenue from 2015 to 2016?",
+    "answer": "27 %",
+    "evidence_hint": "Table row 'Deferred revenue', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Product deferred revenue from 2016 to 2017?",
+    "answer": "$ 11.3",
+    "evidence_hint": "Table row 'Product deferred revenue', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "Which product family grew 25% year-over-year according to the Net Revenues section?",
+    "answer": "QFX product family",
+    "evidence_hint": "Text section 'Net Revenues', first paragraph"
+  },
+  {
+    "level": "L2",
+    "question": "What was the aggregate annual amount of cash dividends paid in 2017?",
+    "answer": "$150.4 million",
+    "evidence_hint": "Text section 'Capital Return'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the Gross margin as a Percentage of net revenues in 2015?",
+    "answer": "63.4%",
+    "evidence_hint": "Table row 'Percentage of net revenues' under 'Gross margin', column '2015'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Net income from 2016 to 2017?",
+    "answer": "$ (286.5)",
+    "evidence_hint": "Table row 'Net income', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Net income from 2015 to 2016?",
+    "answer": "(6)%",
+    "evidence_hint": "Table row 'Net income', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Operating income from 2015 to 2016?",
+    "answer": "$ (22.3)",
+    "evidence_hint": "Table row 'Operating income', column '2016 vs. 2015 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Operating income from 2016 to 2017?",
+    "answer": "(5)%",
+    "evidence_hint": "Table row 'Operating income', column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Gross margin from 2016 to 2017?",
+    "answer": "$ (32.4)",
+    "evidence_hint": "Table row 'Gross margin', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Net revenues from 2015 to 2016?",
+    "answer": "3 %",
+    "evidence_hint": "Table row 'Net revenues', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Stock repurchase plan activity from 2016 to 2017?",
+    "answer": "406.8",
+    "evidence_hint": "Table row 'Stock repurchase plan activity', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Operating cash flows from 2015 to 2016?",
+    "answer": "23 %",
+    "evidence_hint": "Table row 'Operating cash flows', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Deferred revenue from 2015 to 2016?",
+    "answer": "$ 313",
+    "evidence_hint": "Table row 'Deferred revenue', column '2016 vs. 2015 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Product deferred revenue from 2016 to 2017?",
+    "answer": "3 %",
+    "evidence_hint": "Table row 'Product deferred revenue', column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the change in DSO from 2015 to 2016?",
+    "answer": "15",
+    "evidence_hint": "Table row 'DSO(*)', column '2016 vs. 2015 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in DSO from 2016 to 2017?",
+    "answer": "(9)%",
+    "evidence_hint": "Table row 'DSO(*)', column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in DSO from 2015 to 2016?",
+    "answer": "28 %",
+    "evidence_hint": "Table row 'DSO(*)', column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Diluted Net income per share from 2016 to 2017?",
+    "answer": "$ (0.73)",
+    "evidence_hint": "Table row 'Diluted', column '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the $ Change in Basic Net income per share from 2015 to 2016?",
+    "answer": "$ (0.07)",
+    "evidence_hint": "Table row 'Basic', column '2016 vs. 2015 $ Change'"
+  },
+  {
+    "level": "L2",
+    "question": "What was the % Change in Cash dividends declared per common stock from 2016 to 2017?",
+    "answer": "— %",
+    "evidence_hint": "Table row 'Cash dividends declared per common stock', column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Did Net revenues consistently increase year-over-year from 2015 to 2017?",
+    "answer": "Yes, Net revenues increased from $ 4,857.8 in 2015 to $ 4,990.1 in 2016, and to $ 5,027.2 in 2017.",
+    "evidence_hint": "Table row 'Net revenues', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metric had the largest negative percentage change from 2016 to 2017?",
+    "answer": "Net income, Basic Net income per share, and Diluted Net income per share all had the largest negative percentage change at (48)%.",
+    "evidence_hint": "Table column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metric had the largest positive percentage change from 2016 to 2017?",
+    "answer": "Stock repurchase plan activity had the largest positive percentage change at 130 %.",
+    "evidence_hint": "Table column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metric had the largest negative percentage change from 2015 to 2016?",
+    "answer": "Stock repurchase plan activity had the largest negative percentage change at (73)%.",
+    "evidence_hint": "Table column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metric had the largest positive percentage change from 2015 to 2016?",
+    "answer": "Product deferred revenue had the largest positive percentage change at 34 %.",
+    "evidence_hint": "Table column '2016 vs. 2015 % Change'"
+  },
+  {
+    "level": "L3",
+    "question": "How did Gross margin as a percentage of net revenues trend from 2015 to 2017?",
+    "answer": "It decreased each year, going from 63.4% in 2015 to 62.2% in 2016, and down to 61.1% in 2017.",
+    "evidence_hint": "Table row 'Percentage of net revenues' under 'Gross margin'"
+  },
+  {
+    "level": "L3",
+    "question": "How did Operating income as a percentage of net revenues trend from 2015 to 2017?",
+    "answer": "It decreased each year, going from 18.8% in 2015 to 17.8% in 2016, and down to 16.9% in 2017.",
+    "evidence_hint": "Table row 'Percentage of net revenues' under 'Operating income'"
+  },
+  {
+    "level": "L3",
+    "question": "How did Net income as a percentage of net revenues trend from 2015 to 2017?",
+    "answer": "It decreased each year, going from 13.0% in 2015 to 11.9% in 2016, and down to 6.1% in 2017.",
+    "evidence_hint": "Table row 'Percentage of net revenues' under 'Net income'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Basic and Diluted Net income per share in 2017?",
+    "answer": "$ 0.01 ($ 0.81 Basic minus $ 0.80 Diluted).",
+    "evidence_hint": "Table rows 'Basic' and 'Diluted', column '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Basic and Diluted Net income per share in 2016?",
+    "answer": "$ 0.02 ($ 1.55 Basic minus $ 1.53 Diluted).",
+    "evidence_hint": "Table rows 'Basic' and 'Diluted', column '2016'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Basic and Diluted Net income per share in 2015?",
+    "answer": "$ 0.03 ($ 1.62 Basic minus $ 1.59 Diluted).",
+    "evidence_hint": "Table rows 'Basic' and 'Diluted', column '2015'"
+  },
+  {
+    "level": "L3",
+    "question": "Did the gap between Basic and Diluted Net income per share widen or narrow from 2015 to 2017?",
+    "answer": "The gap narrowed from $ 0.03 in 2015 to $ 0.01 in 2017.",
+    "evidence_hint": "Table rows 'Basic' and 'Diluted', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total Stock repurchase plan activity over the three years (2015, 2016, 2017)?",
+    "answer": "2,175.1 (719.7 in 2017 + 312.9 in 2016 + 1,142.5 in 2015).",
+    "evidence_hint": "Table row 'Stock repurchase plan activity', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total Operating cash flows over the three years (2015, 2016, 2017)?",
+    "answer": "$ 3,266.8 ($ 1,260.1 in 2017 + $ 1,107.2 in 2016 + $ 899.5 in 2015).",
+    "evidence_hint": "Table row 'Operating cash flows', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total Net income over the three years (2015, 2016, 2017)?",
+    "answer": "$ 1,532.6 ($ 306.2 in 2017 + $ 592.7 in 2016 + $ 633.7 in 2015).",
+    "evidence_hint": "Table row 'Net income', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "In which year was Stock repurchase plan activity the highest?",
+    "answer": "2015, with a value of 1,142.5.",
+    "evidence_hint": "Table row 'Stock repurchase plan activity', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "In which year was Operating cash flows the highest?",
+    "answer": "2017, with a value of $ 1,260.1.",
+    "evidence_hint": "Table row 'Operating cash flows', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "In which year was Net income the lowest?",
+    "answer": "2017, with a value of $ 306.2.",
+    "evidence_hint": "Table row 'Net income', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "In which year was DSO the highest?",
+    "answer": "2016, with a value of 68.",
+    "evidence_hint": "Table row 'DSO(*)', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "In which year was DSO the lowest?",
+    "answer": "2015, with a value of 53.",
+    "evidence_hint": "Table row 'DSO(*)', columns '2015', '2016', '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Deferred revenue and Product deferred revenue in 2017?",
+    "answer": "$ 1,205.1 ($ 1,539.3 Deferred revenue minus $ 334.2 Product deferred revenue).",
+    "evidence_hint": "Table rows 'Deferred revenue' and 'Product deferred revenue', column '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Deferred revenue and Product deferred revenue in 2016?",
+    "answer": "$ 1,158.2 ($ 1,481.1 Deferred revenue minus $ 322.9 Product deferred revenue).",
+    "evidence_hint": "Table rows 'Deferred revenue' and 'Product deferred revenue', column '2016'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference between Deferred revenue and Product deferred revenue in 2015?",
+    "answer": "$ 927.8 ($ 1,168.1 Deferred revenue minus $ 240.3 Product deferred revenue).",
+    "evidence_hint": "Table rows 'Deferred revenue' and 'Product deferred revenue', column '2015'"
+  },
+  {
+    "level": "L3",
+    "question": "Did the non-product deferred revenue increase or decrease from 2016 to 2017?",
+    "answer": "It increased from $ 1,158.2 in 2016 to $ 1,205.1 in 2017.",
+    "evidence_hint": "Calculated difference between 'Deferred revenue' and 'Product deferred revenue' for 2016 and 2017"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total $ Change in Net revenues from 2015 to 2017?",
+    "answer": "$ 169.4 ($ 5,027.2 in 2017 minus $ 4,857.8 in 2015).",
+    "evidence_hint": "Table row 'Net revenues', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total $ Change in Gross margin from 2015 to 2017?",
+    "answer": "$ (6.5) ($ 3,072.1 in 2017 minus $ 3,078.6 in 2015).",
+    "evidence_hint": "Table row 'Gross margin', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total $ Change in Operating income from 2015 to 2017?",
+    "answer": "$ (63.9) ($ 848.1 in 2017 minus $ 912.0 in 2015).",
+    "evidence_hint": "Table row 'Operating income', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total $ Change in Net income from 2015 to 2017?",
+    "answer": "$ (327.5) ($ 306.2 in 2017 minus $ 633.7 in 2015).",
+    "evidence_hint": "Table row 'Net income', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total $ Change in Deferred revenue from 2015 to 2017?",
+    "answer": "$ 371.2 ($ 1,539.3 in 2017 minus $ 1,168.1 in 2015).",
+    "evidence_hint": "Table row 'Deferred revenue', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the total $ Change in Product deferred revenue from 2015 to 2017?",
+    "answer": "$ 93.9 ($ 334.2 in 2017 minus $ 240.3 in 2015).",
+    "evidence_hint": "Table row 'Product deferred revenue', columns '2015' and '2017'"
+  },
+  {
+    "level": "L3",
+    "question": "Which financial metric in dollars experienced a positive $ Change from 2015 to 2016 but a negative $ Change from 2016 to 2017?",
+    "answer": "Gross margin experienced a positive change of $ 25.9 from 2015 to 2016, but a negative change of $ (32.4) from 2016 to 2017.",
+    "evidence_hint": "Table row 'Gross margin', columns '2016 vs. 2015 $ Change' and '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metric experienced a negative $ Change from 2015 to 2016 but a positive $ Change from 2016 to 2017?",
+    "answer": "Stock repurchase plan activity experienced a negative change of (829.6) from 2015 to 2016, but a positive change of 406.8 from 2016 to 2017.",
+    "evidence_hint": "Table row 'Stock repurchase plan activity', columns '2016 vs. 2015 $ Change' and '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metrics experienced negative $ Changes in both periods (2016 vs 2015 and 2017 vs 2016)?",
+    "answer": "Operating income, Net income, Basic Net income per share, and Diluted Net income per share.",
+    "evidence_hint": "Table columns '2016 vs. 2015 $ Change' and '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which metrics experienced positive $ Changes in both periods (2016 vs 2015 and 2017 vs 2016)?",
+    "answer": "Net revenues, Operating cash flows, Deferred revenue, and Product deferred revenue.",
+    "evidence_hint": "Table columns '2016 vs. 2015 $ Change' and '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what were the two primary drivers for the decline in product revenues in 2017?",
+    "answer": "Lower revenues from routing products due to architectural shifts in the Cloud vertical, and a decrease in the high-end SRX series in the security business.",
+    "evidence_hint": "Text section 'Net Revenues', first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what offset the decline in product revenues in 2017?",
+    "answer": "Growth from the services business driven by strong attach rates and renewals of support contracts, and an increase in net revenues from switching products.",
+    "evidence_hint": "Text section 'Net Revenues', first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What specific product family contributed to the 25% year-over-year growth in switching products?",
+    "answer": "The QFX product family.",
+    "evidence_hint": "Text section 'Net Revenues', first paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "How many of the top ten customers for 2017 were NOT Cloud, Telecom/Cable, or Strategic Enterprise?",
+    "answer": "Zero, as the 4 Cloud, 5 Telecom/Cable, and 1 Strategic Enterprise customers account for all top ten customers.",
+    "evidence_hint": "Text section 'Net Revenues', second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the top ten customers for 2017 were located in the U.S.?",
+    "answer": "80%, since two of the top ten customers were located outside of the U.S.",
+    "evidence_hint": "Text section 'Net Revenues', second paragraph"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the Gross Margin text, what three factors primarily caused the decrease in gross margin as a percentage of net revenues in 2017?",
+    "answer": "Lower product net revenues, customer mix, and product mix resulting from the year-over-year decline in routing revenues.",
+    "evidence_hint": "Text section 'Gross Margin'"
+  },
+  {
+    "level": "L3",
+    "question": "What partially offset the decrease in gross margin as a percentage of net revenues in 2017?",
+    "answer": "Higher service gross margin.",
+    "evidence_hint": "Text section 'Gross Margin'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the Operating Margin text, what primarily drove the higher operating expenses in 2017?",
+    "answer": "Restructuring charges.",
+    "evidence_hint": "Text section 'Operating Margin'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the average price paid per share for the stock repurchased in 2017?",
+    "answer": "Approximately $ 27.57 per share ($ 719.7 million divided by 26.1 million shares).",
+    "evidence_hint": "Text section 'Capital Return'"
+  },
+  {
+    "level": "L3",
+    "question": "If the cash dividend was $0.10 per share each quarter, what was the total annual dividend per share in 2017?",
+    "answer": "$ 0.40 per share ($ 0.10 per share paid each quarter for four quarters).",
+    "evidence_hint": "Text section 'Capital Return'"
+  },
+  {
+    "level": "L3",
+    "question": "Does the total annual dividend per share calculated from the text match the 'Cash dividends declared per common stock' for 2017 in the table?",
+    "answer": "Yes, both the calculated annual dividend and the table's 'Cash dividends declared per common stock' for 2017 are $ 0.40.",
+    "evidence_hint": "Text section 'Capital Return' and Table row 'Cash dividends declared per common stock'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the Operating Cash Flows text, what caused the increase in cash collections in the first half of 2017?",
+    "answer": "Higher invoicing activity during the fourth quarter.",
+    "evidence_hint": "Text section 'Operating Cash Flows'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference in the $ Change of Net revenues between the 2016 vs 2015 period and the 2017 vs 2016 period?",
+    "answer": "$ 95.2 ($ 132.3 change in 2016 vs 2015 minus $ 37.1 change in 2017 vs 2016).",
+    "evidence_hint": "Table row 'Net revenues', columns '2016 vs. 2015 $ Change' and '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L3",
+    "question": "What was the difference in the $ Change of Operating cash flows between the 2016 vs 2015 period and the 2017 vs 2016 period?",
+    "answer": "$ 54.8 ($ 207.7 change in 2016 vs 2015 minus $ 152.9 change in 2017 vs 2016).",
+    "evidence_hint": "Table row 'Operating cash flows', columns '2016 vs. 2015 $ Change' and '2017 vs. 2016 $ Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which grew at a faster percentage rate from 2016 to 2017: Deferred revenue or Product deferred revenue?",
+    "answer": "Deferred revenue grew faster at 4 %, compared to Product deferred revenue which grew at 3 %.",
+    "evidence_hint": "Table rows 'Deferred revenue' and 'Product deferred revenue', column '2017 vs. 2016 % Change'"
+  },
+  {
+    "level": "L3",
+    "question": "Which grew at a faster percentage rate from 2015 to 2016: Deferred revenue or Product deferred revenue?",
+    "answer": "Product deferred revenue grew faster at 34 %, compared to Deferred revenue which grew at 27 %.",
+    "evidence_hint": "Table rows 'Deferred revenue' and 'Product deferred revenue', column '2016 vs. 2015 % Change'"
+  }
+]

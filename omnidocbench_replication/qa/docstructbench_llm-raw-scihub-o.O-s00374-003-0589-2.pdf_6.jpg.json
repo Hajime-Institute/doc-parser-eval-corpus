@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "226",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "According to the Fig. 3 caption, what was added at day 57?",
+    "answer": "Water was added.",
+    "evidence_hint": "Fig. 3 caption: 'At day 57 water was added (see Fig. 2)'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the upper figure in Fig. 3 represent?",
+    "answer": "(NH4)2SO4",
+    "evidence_hint": "Fig. 3 caption: 'from the control (0N) and (NH4)2SO4 (upper figure)'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the lower figure in Fig. 3 represent?",
+    "answer": "Liquid fattening pig manure (traditional farming)",
+    "evidence_hint": "Fig. 3 caption: 'and liquid fattening pig manure (traditional farming; lower figure)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the application rate for the 100N treatment?",
+    "answer": "100 mg N kg-1",
+    "evidence_hint": "Fig. 3 caption: '100 mg N kg-1 (100N)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for the upper chart in Fig. 3?",
+    "answer": "N2O-emission, µg N kg-1 hr-1",
+    "evidence_hint": "Y-axis label of the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis label for the upper chart in Fig. 3?",
+    "answer": "days after N application",
+    "evidence_hint": "X-axis label of the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the legend in the upper chart of Fig. 3?",
+    "answer": "ammonium nitrate",
+    "evidence_hint": "Top right corner of the upper chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the legend in the lower chart of Fig. 3?",
+    "answer": "liquid pig manure",
+    "evidence_hint": "Top right corner of the lower chart."
+  },
+  {
+    "level": "L1",
+    "question": "According to the Table 4 caption, what do different letters indicate?",
+    "answer": "Statistically significant differences (α=0.05) in log-transformed N2O emission between treatments.",
+    "evidence_hint": "Table 4 caption."
+  },
+  {
+    "level": "L1",
+    "question": "What is the N2O emission (mg N kg-1) for NH4NO3 when surface applied?",
+    "answer": "1.5",
+    "evidence_hint": "Table 4, 'Surface applied' row, 'NH4NO3' column under 'mg N kg-1'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the N2O emission (% of N applied) for Liquid pig manure when placed at 10 cm depth?",
+    "answer": "3.4",
+    "evidence_hint": "Table 4, 'Placed at 10 cm depth' row, 'Liquid pig manure' column under '% of N applied'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the statistical significance letter for Liquid pig manure (mg N kg-1) when placed in a row at 5 cm depth?",
+    "answer": "c",
+    "evidence_hint": "Table 4, 'Placed in a row at 5 cm depth' row, letter next to 12.9."
+  },
+  {
+    "level": "L1",
+    "question": "What is the N2O emission (mg N kg-1) for NH4NO3 when placed at 5 cm depth?",
+    "answer": "3.7",
+    "evidence_hint": "Table 4, 'Placed at 5 cm depth' row, 'NH4NO3' column under 'mg N kg-1'."
+  },
+  {
+    "level": "L1",
+    "question": "According to the Discussion, what does the application of manure and fertilizer increase in the soil?",
+    "answer": "The amount of mineral N.",
+    "evidence_hint": "Discussion section, first sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What kind of soil was used in the laboratory incubations mentioned in the Discussion?",
+    "answer": "A soil with relatively low organic matter content and low pH.",
+    "evidence_hint": "Discussion section, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the N2O emission (% of N applied) for NH4NO3 when homogeneously mixed into soil?",
+    "answer": "2.1",
+    "evidence_hint": "Table 4, 'Homogeneously mixed into soil' row, 'NH4NO3' column under '% of N applied'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the N2O emission (mg N kg-1) for Liquid pig manure when surface applied?",
+    "answer": "5.5",
+    "evidence_hint": "Table 4, 'Surface applied' row, 'Liquid pig manure' column under 'mg N kg-1'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the application rate for the 25N treatment?",
+    "answer": "25 mg N kg-1",
+    "evidence_hint": "Fig. 3 caption: '25 mg N kg-1 (25N)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the statistical significance letter for NH4NO3 (mg N kg-1) when placed at 10 cm depth?",
+    "answer": "c",
+    "evidence_hint": "Table 4, 'Placed at 10 cm depth' row, letter next to 4.6."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3, which treatment (upper or lower chart) shows a higher peak N2O-emission around day 65?",
+    "answer": "The lower chart (liquid pig manure).",
+    "evidence_hint": "Compare the peaks around day 65 in both charts; lower chart reaches ~30, upper reaches ~15."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 4, what are the two N2O emission values (mg N kg-1 and % of N applied) for NH4NO3 when placed in a row at 5 cm depth?",
+    "answer": "4.9 mg N kg-1 and 4.3 % of N applied.",
+    "evidence_hint": "Table 4, 'Placed in a row at 5 cm depth' row, reading both NH4NO3 columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, which application method has the statistical letter 'a' for NH4NO3 in the mg N kg-1 column?",
+    "answer": "Surface applied",
+    "evidence_hint": "Table 4, look for 'a' in the first NH4NO3 column, which corresponds to 'Surface applied'."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, which application method has the statistical letter 'a' for Liquid pig manure in the mg N kg-1 column?",
+    "answer": "Placed at 10 cm depth",
+    "evidence_hint": "Table 4, look for 'a' in the first Liquid pig manure column, which corresponds to 'Placed at 10 cm depth'."
+  },
+  {
+    "level": "L2",
+    "question": "Based on Fig. 3's legend, what marker symbol is used for the 200N application rate in both charts?",
+    "answer": "An asterisk (*)",
+    "evidence_hint": "Look at the legends in both charts for '200N'."
+  },
+  {
+    "level": "L2",
+    "question": "Based on Fig. 3's legend, what marker symbol is used for the 0N application rate?",
+    "answer": "An 'X' or cross",
+    "evidence_hint": "Look at the legends in both charts for '0N'."
+  },
+  {
+    "level": "L2",
+    "question": "In the upper chart of Fig. 3, approximately what day does the first major peak occur for the 200N treatment?",
+    "answer": "Around day 5 to 10.",
+    "evidence_hint": "Locate the asterisk line in the upper chart and find its first peak on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In the lower chart of Fig. 3, approximately what day does the highest peak occur for the 200N treatment?",
+    "answer": "Around day 65.",
+    "evidence_hint": "Locate the asterisk line in the lower chart and find its highest point on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, for the 'Placed at 5 cm depth' method, what are the N2O emission values in mg N kg-1 for both NH4NO3 and Liquid pig manure?",
+    "answer": "3.7 and 7.5 respectively.",
+    "evidence_hint": "Table 4, 'Placed at 5 cm depth' row, reading both mg N kg-1 columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, for the 'Surface applied' method, what are the N2O emission values in % of N applied for both NH4NO3 and Liquid pig manure?",
+    "answer": "0.9 and 4.9 respectively.",
+    "evidence_hint": "Table 4, 'Surface applied' row, reading both % of N applied columns."
+  },
+  {
+    "level": "L2",
+    "question": "Match the statistical letters in Table 4 for 'Homogeneously mixed into soil' under the mg N kg-1 columns for NH4NO3 and Liquid pig manure.",
+    "answer": "Both are 'b'.",
+    "evidence_hint": "Table 4, 'Homogeneously mixed into soil' row, reading the letters in the first two data columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which application method in Table 4 corresponds to an N2O emission of 4.6 mg N kg-1 for NH4NO3 and 4.0 mg N kg-1 for Liquid pig manure?",
+    "answer": "Placed at 10 cm depth",
+    "evidence_hint": "Scan Table 4 for the row containing 4.6 and 4.0 in the respective columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which application method in Table 4 corresponds to an N2O emission of 12.9 mg N kg-1 for Liquid pig manure?",
+    "answer": "Placed in a row at 5 cm depth",
+    "evidence_hint": "Scan Table 4 for the value 12.9 in the Liquid pig manure mg N kg-1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 3, what event at day 57 likely caused the large spikes in N2O-emission seen around day 60-70?",
+    "answer": "Water was added.",
+    "evidence_hint": "Cross-reference the spikes on the x-axis with the caption stating 'At day 57 water was added'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the four application rates mentioned in the Fig. 3 caption that correspond to the legend markers?",
+    "answer": "25N, 50N, 100N, and 200N.",
+    "evidence_hint": "Read the caption and match the abbreviations to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what is the N2O emission (% of N applied) for the method that has a 1.5 mg N kg-1 emission for NH4NO3?",
+    "answer": "0.9",
+    "evidence_hint": "Find 1.5 in the first column (Surface applied), then read the corresponding % of N applied value for NH4NO3."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what is the N2O emission (% of N applied) for the method that has a 12.9 mg N kg-1 emission for Liquid pig manure?",
+    "answer": "12.3",
+    "evidence_hint": "Find 12.9 in the second column (Placed in a row at 5 cm depth), then read the corresponding % of N applied value for Liquid pig manure."
+  },
+  {
+    "level": "L2",
+    "question": "Look at the lower chart in Fig. 3. Which two application rates show a distinct peak right after day 60?",
+    "answer": "100N and 200N",
+    "evidence_hint": "Identify the lines peaking after day 60 (square and asterisk) and match them to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Look at the upper chart in Fig. 3. Which application rate shows the highest peak before day 20?",
+    "answer": "200N",
+    "evidence_hint": "Identify the highest line before day 20 (asterisk) and match it to the legend."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what are the statistical letters for the 'Placed at 5 cm depth' method under the mg N kg-1 columns?",
+    "answer": "'c' for NH4NO3 and 'b' for Liquid pig manure.",
+    "evidence_hint": "Table 4, 'Placed at 5 cm depth' row, reading the letters in the first two data columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, what are the statistical letters for the 'Placed in a row at 5 cm depth' method under the mg N kg-1 columns?",
+    "answer": "'c' for NH4NO3 and 'c' for Liquid pig manure.",
+    "evidence_hint": "Table 4, 'Placed in a row at 5 cm depth' row, reading the letters in the first two data columns."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Fig. 3 caption, what does the control group (0N) represent?",
+    "answer": "The control treatment with 0 mg N kg-1 applied.",
+    "evidence_hint": "Fig. 3 caption: 'from the control (0N)'."
+  },
+  {
+    "level": "L2",
+    "question": "In the lower chart of Fig. 3, what is the approximate N2O-emission value for the 200N peak around day 20-30?",
+    "answer": "Approximately 12 µg N kg-1 hr-1.",
+    "evidence_hint": "Locate the asterisk line in the lower chart between day 20 and 30, and read the y-axis value."
+  },
+  {
+    "level": "L2",
+    "question": "In the upper chart of Fig. 3, what is the approximate N2O-emission value for the 200N peak around day 70?",
+    "answer": "Approximately 15 µg N kg-1 hr-1.",
+    "evidence_hint": "Locate the asterisk line in the upper chart around day 70, and read the y-axis value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the N2O emission (mg N kg-1) for Liquid pig manure when the application method is 'Homogeneously mixed into soil'?",
+    "answer": "7.9",
+    "evidence_hint": "Table 4, 'Homogeneously mixed into soil' row, 'Liquid pig manure' column under 'mg N kg-1'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the N2O emission (% of N applied) for NH4NO3 when the application method is 'Placed at 10 cm depth'?",
+    "answer": "4.0",
+    "evidence_hint": "Table 4, 'Placed at 10 cm depth' row, 'NH4NO3' column under '% of N applied'."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, which column uses the unit 'mg N kg-1'?",
+    "answer": "The first main column under N2O emission, which is split into NH4NO3 and Liquid pig manure.",
+    "evidence_hint": "Table 4 header structure."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 4, which column uses the unit '% of N applied'?",
+    "answer": "The second main column under N2O emission, which is split into NH4NO3 and Liquid pig manure.",
+    "evidence_hint": "Table 4 header structure."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Discussion, what two factors related to manure can cause N2O emission to be quite different?",
+    "answer": "Manure species and related quality, and manure management and handling.",
+    "evidence_hint": "Discussion section: 'N2O emission may be quite different depending on manure species and related quality and on manure management and handling.'"
+  },
+  {
+    "level": "L2",
+    "question": "According to the Discussion, what kind of incubations were the results derived from?",
+    "answer": "Laboratory incubations.",
+    "evidence_hint": "Discussion section: 'Even though our results are from laboratory incubations...'"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which application method results in the highest N2O emission (mg N kg-1) for Liquid pig manure?",
+    "answer": "Placed in a row at 5 cm depth (12.9 mg N kg-1).",
+    "evidence_hint": "Compare all values in the Liquid pig manure mg N kg-1 column; 12.9 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which application method results in the lowest N2O emission (mg N kg-1) for NH4NO3?",
+    "answer": "Surface applied (1.5 mg N kg-1).",
+    "evidence_hint": "Compare all values in the NH4NO3 mg N kg-1 column; 1.5 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in N2O emission (mg N kg-1) between Liquid pig manure and NH4NO3 when placed in a row at 5 cm depth.",
+    "answer": "8.0 mg N kg-1",
+    "evidence_hint": "Table 4: 12.9 (Liquid pig manure) - 4.9 (NH4NO3) = 8.0."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in N2O emission (% of N applied) between Liquid pig manure and NH4NO3 when surface applied.",
+    "answer": "4.0 %",
+    "evidence_hint": "Table 4: 4.9 (Liquid pig manure) - 0.9 (NH4NO3) = 4.0."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, for which application method is the N2O emission (mg N kg-1) of NH4NO3 higher than that of Liquid pig manure?",
+    "answer": "Placed at 10 cm depth.",
+    "evidence_hint": "Compare columns 1 and 2 row by row. Only at 10 cm depth is NH4NO3 (4.6) > Liquid pig manure (4.0)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, rank the application methods from lowest to highest N2O emission (% of N applied) for NH4NO3.",
+    "answer": "Surface applied (0.9), Homogeneously mixed into soil (2.1), Placed at 5 cm depth (3.1), Placed at 10 cm depth (4.0), Placed in a row at 5 cm depth (4.3).",
+    "evidence_hint": "Sort the values in the NH4NO3 % of N applied column."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, rank the application methods from highest to lowest N2O emission (mg N kg-1) for Liquid pig manure.",
+    "answer": "Placed in a row at 5 cm depth (12.9), Homogeneously mixed into soil (7.9), Placed at 5 cm depth (7.5), Surface applied (5.5), Placed at 10 cm depth (4.0).",
+    "evidence_hint": "Sort the values in the Liquid pig manure mg N kg-1 column."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, what is the ratio of N2O emission (mg N kg-1) for Liquid pig manure to NH4NO3 when homogeneously mixed into soil?",
+    "answer": "Approximately 2.93 (7.9 / 2.7).",
+    "evidence_hint": "Table 4: 7.9 divided by 2.7."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, what is the total sum of N2O emission (% of N applied) for all NH4NO3 application methods?",
+    "answer": "14.4",
+    "evidence_hint": "Table 4: 2.1 + 0.9 + 3.1 + 4.0 + 4.3 = 14.4."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, what is the total sum of N2O emission (% of N applied) for all Liquid pig manure application methods?",
+    "answer": "34.8",
+    "evidence_hint": "Table 4: 7.3 + 4.9 + 6.9 + 3.4 + 12.3 = 34.8."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, comparing the upper and lower charts, which fertilizer/manure type produces a higher maximum peak of N2O-emission after day 57?",
+    "answer": "Liquid pig manure.",
+    "evidence_hint": "Lower chart peaks at ~30, upper chart peaks at ~15 after day 57."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, comparing the upper and lower charts, which fertilizer/manure type produces a higher maximum peak of N2O-emission before day 20?",
+    "answer": "Ammonium nitrate.",
+    "evidence_hint": "Upper chart peaks at ~24, lower chart peaks at ~17 before day 20."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, for NH4NO3 (mg N kg-1), which application methods are not statistically significantly different from each other?",
+    "answer": "Placed at 5 cm depth, Placed at 10 cm depth, and Placed in a row at 5 cm depth (all share the letter 'c').",
+    "evidence_hint": "Look for matching letters in the NH4NO3 mg N kg-1 column."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, for Liquid pig manure (mg N kg-1), which application methods share the same statistical significance letter 'b'?",
+    "answer": "Homogeneously mixed into soil, Surface applied, and Placed at 5 cm depth.",
+    "evidence_hint": "Look for the letter 'b' in the Liquid pig manure mg N kg-1 column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average N2O emission (mg N kg-1) for NH4NO3 across all five application methods in Table 4?",
+    "answer": "3.48",
+    "evidence_hint": "Table 4: (2.7 + 1.5 + 3.7 + 4.6 + 4.9) / 5 = 17.4 / 5 = 3.48."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average N2O emission (mg N kg-1) for Liquid pig manure across all five application methods in Table 4?",
+    "answer": "7.56",
+    "evidence_hint": "Table 4: (7.9 + 5.5 + 7.5 + 4.0 + 12.9) / 5 = 37.8 / 5 = 7.56."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which application method shows the greatest absolute difference in N2O emission (mg N kg-1) between Liquid pig manure and NH4NO3?",
+    "answer": "Placed in a row at 5 cm depth (difference of 8.0).",
+    "evidence_hint": "Calculate differences for each row: 5.2, 4.0, 3.8, 0.6, 8.0. The largest is 8.0."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which application method shows the smallest absolute difference in N2O emission (mg N kg-1) between Liquid pig manure and NH4NO3?",
+    "answer": "Placed at 10 cm depth (difference of 0.6).",
+    "evidence_hint": "Calculate differences for each row: 5.2, 4.0, 3.8, 0.6, 8.0. The smallest is 0.6."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3's lower chart, how many distinct peaks (local maxima > 10 µg N kg-1 hr-1) can be observed for the 200N treatment over the 100-day period?",
+    "answer": "Three (around day 2, day 22, and day 65).",
+    "evidence_hint": "Trace the asterisk line in the lower chart and count peaks above the 10 mark."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3's upper chart, how many distinct peaks (local maxima > 10 µg N kg-1 hr-1) can be observed for the 200N treatment over the 100-day period?",
+    "answer": "Two (around day 7 and day 72).",
+    "evidence_hint": "Trace the asterisk line in the upper chart and count peaks above the 10 mark."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, if 100 kg of N was applied as NH4NO3 by placing it at 10 cm depth, how many kg of N would be emitted as N2O?",
+    "answer": "4.0 kg",
+    "evidence_hint": "Table 4 shows 4.0 % of N applied is emitted for this method."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, if 100 kg of N was applied as Liquid pig manure by placing it in a row at 5 cm depth, how many kg of N would be emitted as N2O?",
+    "answer": "12.3 kg",
+    "evidence_hint": "Table 4 shows 12.3 % of N applied is emitted for this method."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the percentage increase in N2O emission (mg N kg-1) when NH4NO3 is placed in a row at 5 cm depth compared to being surface applied?",
+    "answer": "Approximately 226.7%",
+    "evidence_hint": "Table 4: ((4.9 - 1.5) / 1.5) * 100 = 226.66%."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the percentage decrease in N2O emission (mg N kg-1) when Liquid pig manure is placed at 10 cm depth compared to being homogeneously mixed into soil?",
+    "answer": "Approximately 49.4%",
+    "evidence_hint": "Table 4: ((7.9 - 4.0) / 7.9) * 100 = 49.36%."
+  },
+  {
+    "level": "L3",
+    "question": "Looking at Fig. 3, does the addition of water at day 57 have a more immediate and pronounced effect on ammonium nitrate or liquid pig manure?",
+    "answer": "Liquid pig manure.",
+    "evidence_hint": "The lower chart (liquid pig manure) shows a much sharper and higher spike immediately following day 57 compared to the upper chart."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, for NH4NO3, is the N2O emission (% of N applied) strictly increasing as the depth of placement increases from surface to 5 cm to 10 cm?",
+    "answer": "Yes (0.9 < 3.1 < 4.0).",
+    "evidence_hint": "Compare values for Surface applied (0.9), Placed at 5 cm depth (3.1), and Placed at 10 cm depth (4.0)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, for Liquid pig manure, is the N2O emission (% of N applied) strictly increasing as the depth of placement increases from surface to 5 cm to 10 cm?",
+    "answer": "No, it increases from surface to 5 cm, but decreases at 10 cm (4.9 < 6.9, but 3.4 is lower).",
+    "evidence_hint": "Compare values for Surface applied (4.9), Placed at 5 cm depth (6.9), and Placed at 10 cm depth (3.4)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of N2O emission (mg N kg-1) for the 'Homogeneously mixed into soil' method for both fertilizer types.",
+    "answer": "10.6",
+    "evidence_hint": "Table 4: 2.7 (NH4NO3) + 7.9 (Liquid pig manure) = 10.6."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of N2O emission (mg N kg-1) for the 'Placed in a row at 5 cm depth' method for both fertilizer types.",
+    "answer": "17.8",
+    "evidence_hint": "Table 4: 4.9 (NH4NO3) + 12.9 (Liquid pig manure) = 17.8."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which application method has the highest combined N2O emission (% of N applied) for both fertilizer types?",
+    "answer": "Placed in a row at 5 cm depth (16.6%).",
+    "evidence_hint": "Sum the % columns for each row. The last row is 4.3 + 12.3 = 16.6, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which application method has the lowest combined N2O emission (% of N applied) for both fertilizer types?",
+    "answer": "Surface applied (5.8%).",
+    "evidence_hint": "Sum the % columns for each row. The second row is 0.9 + 4.9 = 5.8, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 3, for the liquid pig manure treatment, does the 100N or 50N rate produce a higher peak after day 57?",
+    "answer": "The 100N rate produces a much higher peak.",
+    "evidence_hint": "In the lower chart, the square line (100N) peaks around 25, while the circle line (50N) peaks around 10."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 3, for the ammonium nitrate treatment, does the 100N or 50N rate produce a higher peak after day 57?",
+    "answer": "The 100N rate produces a higher peak.",
+    "evidence_hint": "In the upper chart, the square line (100N) peaks around 14, while the circle line (50N) peaks around 5."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the difference between the highest and lowest N2O emission values (mg N kg-1) for NH4NO3?",
+    "answer": "3.4",
+    "evidence_hint": "Table 4: Highest is 4.9, lowest is 1.5. 4.9 - 1.5 = 3.4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the difference between the highest and lowest N2O emission values (mg N kg-1) for Liquid pig manure?",
+    "answer": "8.9",
+    "evidence_hint": "Table 4: Highest is 12.9, lowest is 4.0. 12.9 - 4.0 = 8.9."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the difference between the highest and lowest N2O emission values (% of N applied) for NH4NO3?",
+    "answer": "3.4",
+    "evidence_hint": "Table 4: Highest is 4.3, lowest is 0.9. 4.3 - 0.9 = 3.4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the difference between the highest and lowest N2O emission values (% of N applied) for Liquid pig manure?",
+    "answer": "8.9",
+    "evidence_hint": "Table 4: Highest is 12.3, lowest is 3.4. 12.3 - 3.4 = 8.9."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, what is the approximate duration in days of the first major N2O emission peak for ammonium nitrate at 200N (from start of rise to return to near baseline)?",
+    "answer": "Approximately 20 days.",
+    "evidence_hint": "Upper chart, asterisk line rises from day 0 and returns near baseline around day 20."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, what is the approximate duration in days of the large N2O emission peak for liquid pig manure at 200N after water addition (from start of rise to return to near baseline)?",
+    "answer": "Approximately 33 days.",
+    "evidence_hint": "Lower chart, asterisk line rises at day 57 and returns near baseline around day 90."
+  },
+  {
+    "level": "L3",
+    "question": "According to Table 4, does placing Liquid pig manure at 10 cm depth increase or decrease N2O emission (mg N kg-1) compared to surface application?",
+    "answer": "It decreases it (from 5.5 to 4.0).",
+    "evidence_hint": "Compare 'Surface applied' (5.5) to 'Placed at 10 cm depth' (4.0) for Liquid pig manure."
+  },
+  {
+    "level": "L3",
+    "question": "According to Table 4, does placing NH4NO3 at 10 cm depth increase or decrease N2O emission (mg N kg-1) compared to surface application?",
+    "answer": "It increases it (from 1.5 to 4.6).",
+    "evidence_hint": "Compare 'Surface applied' (1.5) to 'Placed at 10 cm depth' (4.6) for NH4NO3."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the ratio of N2O emission (% of N applied) for Liquid pig manure to NH4NO3 when placed at 5 cm depth?",
+    "answer": "Approximately 2.23 (6.9 / 3.1).",
+    "evidence_hint": "Table 4: 6.9 divided by 3.1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, what is the ratio of N2O emission (% of N applied) for Liquid pig manure to NH4NO3 when placed in a row at 5 cm depth?",
+    "answer": "Approximately 2.86 (12.3 / 4.3).",
+    "evidence_hint": "Table 4: 12.3 divided by 4.3."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the Discussion text, why might the results from this study be considered preliminary or foundational rather than definitive for all farms?",
+    "answer": "Because they are from laboratory incubations using a soil with relatively low organic matter content and low pH, rather than field conditions.",
+    "evidence_hint": "Discussion section: 'Even though our results are from laboratory incubations using a soil with relatively low organic matter content and low pH, they may form the basis for designed testing... in field conditions'"
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, for the ammonium nitrate chart, how does the peak height of the 100N treatment compare to the 200N treatment during the first 20 days?",
+    "answer": "The 100N peak is roughly half the height of the 200N peak (~11 vs ~24).",
+    "evidence_hint": "Upper chart: square line peaks around 11, asterisk line peaks around 24."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 3, for the liquid pig manure chart, how does the peak height of the 100N treatment compare to the 200N treatment during the first 10 days?",
+    "answer": "They are very similar in height, both peaking around 16-17.",
+    "evidence_hint": "Lower chart: square and asterisk lines both reach a similar peak height just before day 10."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, which fertilizer type shows a wider range of N2O emission values (mg N kg-1) across the different application methods?",
+    "answer": "Liquid pig manure (range of 8.9 compared to NH4NO3's range of 3.4).",
+    "evidence_hint": "Calculate ranges: Liquid pig manure (12.9 - 4.0 = 8.9), NH4NO3 (4.9 - 1.5 = 3.4)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, compare the N2O emission (mg N kg-1) of NH4NO3 placed at 5 cm depth versus placed at 10 cm depth. Which is higher and by how much?",
+    "answer": "Placed at 10 cm depth is higher by 0.9 mg N kg-1.",
+    "evidence_hint": "Table 4: 4.6 (10 cm) - 3.7 (5 cm) = 0.9."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 4, compare the N2O emission (mg N kg-1) of Liquid pig manure placed at 5 cm depth versus placed at 10 cm depth. Which is higher and by how much?",
+    "answer": "Placed at 5 cm depth is higher by 3.5 mg N kg-1.",
+    "evidence_hint": "Table 4: 7.5 (5 cm) - 4.0 (10 cm) = 3.5."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 3, which treatment (ammonium nitrate or liquid pig manure) exhibits a more sustained, multi-peak emission profile for the 200N rate prior to the water addition at day 57?",
+    "answer": "Liquid pig manure.",
+    "evidence_hint": "Lower chart shows a peak around day 2 and another broad peak around day 20-40, whereas the upper chart only has one sharp peak around day 7."
+  }
+]

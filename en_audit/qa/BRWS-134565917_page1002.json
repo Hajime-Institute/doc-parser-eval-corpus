@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What state is listed at the top of the document?",
+    "answer": "Missouri.",
+    "evidence_hint": "State of: Missouri"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Bristol West Insurance Company.",
+    "evidence_hint": "Bristol West Insurance Company"
+  },
+  {
+    "level": "L1",
+    "question": "What type of insurance is specified in the header?",
+    "answer": "Private Passenger Automobile Insurance.",
+    "evidence_hint": "Private Passenger Automobile Insurance"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the relativity support document?",
+    "answer": "Relativity Support - Named Operator & Pre-1981 Vehicles.",
+    "evidence_hint": "Relativity Support - Named Operator & Pre-1981 Vehicles"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI Indicated Relativity for Named Operator?",
+    "answer": "0.7519.",
+    "evidence_hint": "Named Operator row, BI Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI Proposed Relativity for Named Operator?",
+    "answer": "0.7519.",
+    "evidence_hint": "Named Operator row, BI Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD Indicated Relativity for Named Operator?",
+    "answer": "0.8911.",
+    "evidence_hint": "Named Operator row, PD Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD Proposed Relativity for Named Operator?",
+    "answer": "0.8911.",
+    "evidence_hint": "Named Operator row, PD Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PIP/MP/UM Indicated Relativity for Named Operator?",
+    "answer": "0.8010.",
+    "evidence_hint": "Named Operator row, PIP/MP/UM Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PIP/MP/UM Proposed Relativity for Named Operator?",
+    "answer": "0.8010.",
+    "evidence_hint": "Named Operator row, PIP/MP/UM Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2346.",
+    "evidence_hint": "Pre-1981 Vehicles row, BI Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the BI Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2560.",
+    "evidence_hint": "Pre-1981 Vehicles row, BI Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2960.",
+    "evidence_hint": "Pre-1981 Vehicles row, PD Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PD Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2888.",
+    "evidence_hint": "Pre-1981 Vehicles row, PD Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PIP/MP/UM Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2228.",
+    "evidence_hint": "Pre-1981 Vehicles row, PIP/MP/UM Indicated Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the PIP/MP/UM Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2257.",
+    "evidence_hint": "Pre-1981 Vehicles row, PIP/MP/UM Proposed Relativity column"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown in the bottom right corner?",
+    "answer": "Page 70.",
+    "evidence_hint": "Page 70"
+  },
+  {
+    "level": "L1",
+    "question": "What word is printed in the bottom left corner of the page?",
+    "answer": "Proprietary.",
+    "evidence_hint": "Proprietary"
+  },
+  {
+    "level": "L1",
+    "question": "What text is centered at the bottom of the page?",
+    "answer": "Named Operator & Pre-1981 Veh.",
+    "evidence_hint": "Named Operator & Pre-1981 Veh"
+  },
+  {
+    "level": "L1",
+    "question": "Which two coverages have blank cells for both Indicated and Proposed Relativity?",
+    "answer": "COMP and COLL/UMPD.",
+    "evidence_hint": "COMP and COLL/UMPD columns are blank"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI Indicated Relativity for Named Operator compared to its Proposed Relativity?",
+    "answer": "They are both 0.7519.",
+    "evidence_hint": "Named Operator row, BI Indicated and Proposed columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD Indicated Relativity for Named Operator compared to its Proposed Relativity?",
+    "answer": "They are both 0.8911.",
+    "evidence_hint": "Named Operator row, PD Indicated and Proposed columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PIP/MP/UM Indicated Relativity for Named Operator compared to its Proposed Relativity?",
+    "answer": "They are both 0.8010.",
+    "evidence_hint": "Named Operator row, PIP/MP/UM Indicated and Proposed columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI Indicated Relativity for Pre-1981 Vehicles compared to its Proposed Relativity?",
+    "answer": "The Indicated Relativity is 0.2346 and the Proposed Relativity is 0.2560.",
+    "evidence_hint": "Pre-1981 Vehicles row, BI Indicated and Proposed columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD Indicated Relativity for Pre-1981 Vehicles compared to its Proposed Relativity?",
+    "answer": "The Indicated Relativity is 0.2960 and the Proposed Relativity is 0.2888.",
+    "evidence_hint": "Pre-1981 Vehicles row, PD Indicated and Proposed columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PIP/MP/UM Indicated Relativity for Pre-1981 Vehicles compared to its Proposed Relativity?",
+    "answer": "The Indicated Relativity is 0.2228 and the Proposed Relativity is 0.2257.",
+    "evidence_hint": "Pre-1981 Vehicles row, PIP/MP/UM Indicated and Proposed columns"
+  },
+  {
+    "level": "L2",
+    "question": "Which row has 0.7519 for BI Proposed Relativity?",
+    "answer": "Named Operator.",
+    "evidence_hint": "BI Proposed Relativity column, value 0.7519"
+  },
+  {
+    "level": "L2",
+    "question": "Which row has 0.2888 for PD Proposed Relativity?",
+    "answer": "Pre-1981 Vehicles.",
+    "evidence_hint": "PD Proposed Relativity column, value 0.2888"
+  },
+  {
+    "level": "L2",
+    "question": "Which row has 0.2228 for PIP/MP/UM Indicated Relativity?",
+    "answer": "Pre-1981 Vehicles.",
+    "evidence_hint": "PIP/MP/UM Indicated Relativity column, value 0.2228"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two coverages that have no data for Named Operator?",
+    "answer": "COMP and COLL/UMPD.",
+    "evidence_hint": "Named Operator row, COMP and COLL/UMPD columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two coverages that have no data for Pre-1981 Vehicles?",
+    "answer": "COMP and COLL/UMPD.",
+    "evidence_hint": "Pre-1981 Vehicles row, COMP and COLL/UMPD columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of PIP/MP/UM Proposed Relativity for the category that has a BI Indicated Relativity of 0.2346?",
+    "answer": "0.2257.",
+    "evidence_hint": "Pre-1981 Vehicles has BI Indicated 0.2346, its PIP/MP/UM Proposed is 0.2257"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of PD Indicated Relativity for the category that has a BI Proposed Relativity of 0.7519?",
+    "answer": "0.8911.",
+    "evidence_hint": "Named Operator has BI Proposed 0.7519, its PD Indicated is 0.8911"
+  },
+  {
+    "level": "L2",
+    "question": "For the state of Missouri, what is the PD Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2888.",
+    "evidence_hint": "State: Missouri, Pre-1981 Vehicles row, PD Proposed column"
+  },
+  {
+    "level": "L2",
+    "question": "For Bristol West Insurance Company, what is the BI Indicated Relativity for Named Operator?",
+    "answer": "0.7519.",
+    "evidence_hint": "Bristol West Insurance Company, Named Operator row, BI Indicated column"
+  },
+  {
+    "level": "L2",
+    "question": "Under Private Passenger Automobile Insurance, what is the PIP/MP/UM Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.2228.",
+    "evidence_hint": "Private Passenger Automobile Insurance, Pre-1981 Vehicles row, PIP/MP/UM Indicated column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI Proposed Relativity for the category with a PD Indicated Relativity of 0.8911?",
+    "answer": "0.7519.",
+    "evidence_hint": "Named Operator has PD Indicated 0.8911, its BI Proposed is 0.7519"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PIP/MP/UM Proposed Relativity for the category with a PD Proposed Relativity of 0.2888?",
+    "answer": "0.2257.",
+    "evidence_hint": "Pre-1981 Vehicles has PD Proposed 0.2888, its PIP/MP/UM Proposed is 0.2257"
+  },
+  {
+    "level": "L2",
+    "question": "What is the PD Indicated Relativity for the category with a PIP/MP/UM Indicated Relativity of 0.8010?",
+    "answer": "0.8911.",
+    "evidence_hint": "Named Operator has PIP/MP/UM Indicated 0.8010, its PD Indicated is 0.8911"
+  },
+  {
+    "level": "L2",
+    "question": "What is the BI Indicated Relativity for the category with a PIP/MP/UM Proposed Relativity of 0.2257?",
+    "answer": "0.2346.",
+    "evidence_hint": "Pre-1981 Vehicles has PIP/MP/UM Proposed 0.2257, its BI Indicated is 0.2346"
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has an Indicated Relativity of 0.2960 for Pre-1981 Vehicles?",
+    "answer": "PD.",
+    "evidence_hint": "Pre-1981 Vehicles row, value 0.2960 is in PD Indicated column"
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Proposed Relativity of 0.8010 for Named Operator?",
+    "answer": "PIP/MP/UM.",
+    "evidence_hint": "Named Operator row, value 0.8010 is in PIP/MP/UM Proposed column"
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has an Indicated Relativity of 0.7519 for Named Operator?",
+    "answer": "BI.",
+    "evidence_hint": "Named Operator row, value 0.7519 is in BI Indicated column"
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Proposed Relativity of 0.2560 for Pre-1981 Vehicles?",
+    "answer": "BI.",
+    "evidence_hint": "Pre-1981 Vehicles row, value 0.2560 is in BI Proposed column"
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has an Indicated Relativity of 0.2228 for Pre-1981 Vehicles?",
+    "answer": "PIP/MP/UM.",
+    "evidence_hint": "Pre-1981 Vehicles row, value 0.2228 is in PIP/MP/UM Indicated column"
+  },
+  {
+    "level": "L2",
+    "question": "Which coverage has a Proposed Relativity of 0.8911 for Named Operator?",
+    "answer": "PD.",
+    "evidence_hint": "Named Operator row, value 0.8911 is in PD Proposed column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the PIP/MP/UM Indicated Relativity column for the row labeled \"Named Operator\"?",
+    "answer": "0.8010.",
+    "evidence_hint": "Named Operator row, PIP/MP/UM Indicated column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the PD Proposed Relativity column for the row labeled \"Pre-1981 Vehicles\"?",
+    "answer": "0.2888.",
+    "evidence_hint": "Pre-1981 Vehicles row, PD Proposed column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the BI Proposed Relativity column for the row labeled \"Named Operator\"?",
+    "answer": "0.7519.",
+    "evidence_hint": "Named Operator row, BI Proposed column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the PIP/MP/UM Proposed Relativity column for the row labeled \"Pre-1981 Vehicles\"?",
+    "answer": "0.2257.",
+    "evidence_hint": "Pre-1981 Vehicles row, PIP/MP/UM Proposed column"
+  },
+  {
+    "level": "L3",
+    "question": "For Named Operator, is the BI Indicated Relativity higher, lower, or equal to the BI Proposed Relativity?",
+    "answer": "Equal.",
+    "evidence_hint": "0.7519 = 0.7519"
+  },
+  {
+    "level": "L3",
+    "question": "For Pre-1981 Vehicles, is the BI Indicated Relativity higher, lower, or equal to the BI Proposed Relativity?",
+    "answer": "Lower.",
+    "evidence_hint": "0.2346 < 0.2560"
+  },
+  {
+    "level": "L3",
+    "question": "For Named Operator, is the PD Indicated Relativity higher, lower, or equal to the PD Proposed Relativity?",
+    "answer": "Equal.",
+    "evidence_hint": "0.8911 = 0.8911"
+  },
+  {
+    "level": "L3",
+    "question": "For Pre-1981 Vehicles, is the PD Indicated Relativity higher, lower, or equal to the PD Proposed Relativity?",
+    "answer": "Higher.",
+    "evidence_hint": "0.2960 > 0.2888"
+  },
+  {
+    "level": "L3",
+    "question": "For Named Operator, is the PIP/MP/UM Indicated Relativity higher, lower, or equal to the PIP/MP/UM Proposed Relativity?",
+    "answer": "Equal.",
+    "evidence_hint": "0.8010 = 0.8010"
+  },
+  {
+    "level": "L3",
+    "question": "For Pre-1981 Vehicles, is the PIP/MP/UM Indicated Relativity higher, lower, or equal to the PIP/MP/UM Proposed Relativity?",
+    "answer": "Lower.",
+    "evidence_hint": "0.2228 < 0.2257"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the BI Proposed and Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0214.",
+    "evidence_hint": "0.2560 - 0.2346 = 0.0214"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PD Indicated and Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0072.",
+    "evidence_hint": "0.2960 - 0.2888 = 0.0072"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the PIP/MP/UM Proposed and Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0029.",
+    "evidence_hint": "0.2257 - 0.2228 = 0.0029"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI Indicated and Proposed Relativities for Named Operator?",
+    "answer": "1.5038.",
+    "evidence_hint": "0.7519 + 0.7519 = 1.5038"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PD Indicated and Proposed Relativities for Named Operator?",
+    "answer": "1.7822.",
+    "evidence_hint": "0.8911 + 0.8911 = 1.7822"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PIP/MP/UM Indicated and Proposed Relativities for Named Operator?",
+    "answer": "1.6020.",
+    "evidence_hint": "0.8010 + 0.8010 = 1.6020"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the BI Indicated and Proposed Relativities for Pre-1981 Vehicles?",
+    "answer": "0.4906.",
+    "evidence_hint": "0.2346 + 0.2560 = 0.4906"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PD Indicated and Proposed Relativities for Pre-1981 Vehicles?",
+    "answer": "0.5848.",
+    "evidence_hint": "0.2960 + 0.2888 = 0.5848"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the PIP/MP/UM Indicated and Proposed Relativities for Pre-1981 Vehicles?",
+    "answer": "0.4485.",
+    "evidence_hint": "0.2228 + 0.2257 = 0.4485"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Indicated Relativity for Named Operator?",
+    "answer": "PD.",
+    "evidence_hint": "0.8911 is higher than 0.7519 and 0.8010"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Indicated Relativity for Named Operator?",
+    "answer": "BI.",
+    "evidence_hint": "0.7519 is lower than 0.8911 and 0.8010"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Proposed Relativity for Named Operator?",
+    "answer": "PD.",
+    "evidence_hint": "0.8911 is higher than 0.7519 and 0.8010"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Proposed Relativity for Named Operator?",
+    "answer": "BI.",
+    "evidence_hint": "0.7519 is lower than 0.8911 and 0.8010"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "PD.",
+    "evidence_hint": "0.2960 is higher than 0.2346 and 0.2228"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "PIP/MP/UM.",
+    "evidence_hint": "0.2228 is lower than 0.2346 and 0.2960"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the highest Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "PD.",
+    "evidence_hint": "0.2888 is higher than 0.2560 and 0.2257"
+  },
+  {
+    "level": "L3",
+    "question": "Which coverage has the lowest Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "PIP/MP/UM.",
+    "evidence_hint": "0.2257 is lower than 0.2560 and 0.2888"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Indicated Relativity than the BI Indicated Relativity for Named Operator?",
+    "answer": "0.1392.",
+    "evidence_hint": "0.8911 - 0.7519 = 0.1392"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PIP/MP/UM Indicated Relativity than the BI Indicated Relativity for Named Operator?",
+    "answer": "0.0491.",
+    "evidence_hint": "0.8010 - 0.7519 = 0.0491"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Indicated Relativity than the PIP/MP/UM Indicated Relativity for Named Operator?",
+    "answer": "0.0901.",
+    "evidence_hint": "0.8911 - 0.8010 = 0.0901"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Proposed Relativity than the BI Proposed Relativity for Named Operator?",
+    "answer": "0.1392.",
+    "evidence_hint": "0.8911 - 0.7519 = 0.1392"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PIP/MP/UM Proposed Relativity than the BI Proposed Relativity for Named Operator?",
+    "answer": "0.0491.",
+    "evidence_hint": "0.8010 - 0.7519 = 0.0491"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Proposed Relativity than the PIP/MP/UM Proposed Relativity for Named Operator?",
+    "answer": "0.0901.",
+    "evidence_hint": "0.8911 - 0.8010 = 0.0901"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Indicated Relativity than the BI Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0614.",
+    "evidence_hint": "0.2960 - 0.2346 = 0.0614"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the BI Indicated Relativity than the PIP/MP/UM Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0118.",
+    "evidence_hint": "0.2346 - 0.2228 = 0.0118"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Indicated Relativity than the PIP/MP/UM Indicated Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0732.",
+    "evidence_hint": "0.2960 - 0.2228 = 0.0732"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Proposed Relativity than the BI Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0328.",
+    "evidence_hint": "0.2888 - 0.2560 = 0.0328"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the BI Proposed Relativity than the PIP/MP/UM Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0303.",
+    "evidence_hint": "0.2560 - 0.2257 = 0.0303"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Proposed Relativity than the PIP/MP/UM Proposed Relativity for Pre-1981 Vehicles?",
+    "answer": "0.0631.",
+    "evidence_hint": "0.2888 - 0.2257 = 0.0631"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all Indicated Relativities for Named Operator?",
+    "answer": "2.4440.",
+    "evidence_hint": "0.7519 + 0.8911 + 0.8010 = 2.4440"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all Proposed Relativities for Named Operator?",
+    "answer": "2.4440.",
+    "evidence_hint": "0.7519 + 0.8911 + 0.8010 = 2.4440"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all Indicated Relativities for Pre-1981 Vehicles?",
+    "answer": "0.7534.",
+    "evidence_hint": "0.2346 + 0.2960 + 0.2228 = 0.7534"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all Proposed Relativities for Pre-1981 Vehicles?",
+    "answer": "0.7705.",
+    "evidence_hint": "0.2560 + 0.2888 + 0.2257 = 0.7705"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the BI Indicated Relativity for Named Operator than for Pre-1981 Vehicles?",
+    "answer": "0.5173.",
+    "evidence_hint": "0.7519 - 0.2346 = 0.5173"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the BI Proposed Relativity for Named Operator than for Pre-1981 Vehicles?",
+    "answer": "0.4959.",
+    "evidence_hint": "0.7519 - 0.2560 = 0.4959"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Indicated Relativity for Named Operator than for Pre-1981 Vehicles?",
+    "answer": "0.5951.",
+    "evidence_hint": "0.8911 - 0.2960 = 0.5951"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PD Proposed Relativity for Named Operator than for Pre-1981 Vehicles?",
+    "answer": "0.6023.",
+    "evidence_hint": "0.8911 - 0.2888 = 0.6023"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PIP/MP/UM Indicated Relativity for Named Operator than for Pre-1981 Vehicles?",
+    "answer": "0.5782.",
+    "evidence_hint": "0.8010 - 0.2228 = 0.5782"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the PIP/MP/UM Proposed Relativity for Named Operator than for Pre-1981 Vehicles?",
+    "answer": "0.5753.",
+    "evidence_hint": "0.8010 - 0.2257 = 0.5753"
+  },
+  {
+    "level": "L3",
+    "question": "Which category (Named Operator or Pre-1981 Vehicles) has higher relativities across all coverages?",
+    "answer": "Named Operator.",
+    "evidence_hint": "Named Operator values (0.7519, 0.8911, 0.8010) are all higher than Pre-1981 Vehicles values (0.2346, 0.2960, 0.2228)"
+  },
+  {
+    "level": "L3",
+    "question": "For Pre-1981 Vehicles, which coverage is the only one where the Proposed Relativity is lower than the Indicated Relativity?",
+    "answer": "PD.",
+    "evidence_hint": "PD Proposed 0.2888 < Indicated 0.2960; others are higher"
+  },
+  {
+    "level": "L3",
+    "question": "For Pre-1981 Vehicles, list the coverages where the Proposed Relativity is higher than the Indicated Relativity.",
+    "answer": "BI and PIP/MP/UM.",
+    "evidence_hint": "BI: 0.2560 > 0.2346; PIP/MP/UM: 0.2257 > 0.2228"
+  },
+  {
+    "level": "L3",
+    "question": "Are there any coverages for Named Operator where the Indicated Relativity differs from the Proposed Relativity?",
+    "answer": "No, they are all equal.",
+    "evidence_hint": "BI: 0.7519=0.7519, PD: 0.8911=0.8911, PIP/MP/UM: 0.8010=0.8010"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the BI Indicated and Proposed Relativities for Pre-1981 Vehicles?",
+    "answer": "0.2453.",
+    "evidence_hint": "(0.2346 + 0.2560) / 2 = 0.2453"
+  }
+]

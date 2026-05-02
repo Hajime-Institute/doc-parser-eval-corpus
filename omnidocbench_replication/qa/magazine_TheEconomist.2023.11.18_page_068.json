@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date of the publication shown at the top of the page?",
+    "answer": "November 11th 2023.",
+    "evidence_hint": "Header text at the top right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the section this page belongs to?",
+    "answer": "Business.",
+    "evidence_hint": "Header text at the top left corner."
+  },
+  {
+    "level": "L1",
+    "question": "Which startup is developing an autonomous solar-powered aircraft?",
+    "answer": "Skydweller.",
+    "evidence_hint": "First column, second paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What fraction of satellites are used for observing the Earth?",
+    "answer": "Around one-eighth.",
+    "evidence_hint": "First column, third paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "According to PitchBook, how many companies are in the business of selling satellite imagery?",
+    "answer": "Nearly 200 companies.",
+    "evidence_hint": "First column, third paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "In what year did police in Oregon use Google Earth to uncover an illegal marijuana plantation?",
+    "answer": "2013.",
+    "evidence_hint": "First column, third paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Which venture capital firm backs the startup Ambient.AI?",
+    "answer": "Andreessen Horowitz.",
+    "evidence_hint": "First column, fourth paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What fraction of police forces across America have access to facial-recognition software?",
+    "answer": "Around a tenth.",
+    "evidence_hint": "First column, fifth paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How many facial-recognition searches do six federal law-enforcement agencies execute on average every day?",
+    "answer": "An average of 69 facial-recognition searches.",
+    "evidence_hint": "First column, fifth paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the boss of Planet Labs?",
+    "answer": "Will Marshall.",
+    "evidence_hint": "First column, sixth paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "According to Rick Smith, how many police departments are there in America?",
+    "answer": "18,000 police departments.",
+    "evidence_hint": "Middle column, first full paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "Until what year was the NYPD still buying typewriters?",
+    "answer": "2009.",
+    "evidence_hint": "Middle column, first full paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "By how much did Fusus's sales grow last year?",
+    "answer": "Over 300%.",
+    "evidence_hint": "Middle column, second full paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How many acquisitions has Motorola Solutions made since 2019?",
+    "answer": "15 acquisitions.",
+    "evidence_hint": "Middle column, third full paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "In what year did Amazon, Microsoft and IBM stop providing facial-recognition services to law-enforcement agencies?",
+    "answer": "2020.",
+    "evidence_hint": "Middle column, fourth full paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the article about business in India?",
+    "answer": "From tycoons to tiffin boxes.",
+    "evidence_hint": "Right column, main headline."
+  },
+  {
+    "level": "L1",
+    "question": "On what date did Cello World list its shares on the two local bourses?",
+    "answer": "November 6th.",
+    "evidence_hint": "Right column, first paragraph under the India headline."
+  },
+  {
+    "level": "L1",
+    "question": "What was Cello World's market value after its shares soared on the first day of trading?",
+    "answer": "Above $2bn.",
+    "evidence_hint": "Right column, first paragraph under the India headline."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data for the 'Making it in India' chart?",
+    "answer": "Bloomberg.",
+    "evidence_hint": "Bottom right corner of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of the chart located in the bottom right corner?",
+    "answer": "India, number of initial public offerings.",
+    "evidence_hint": "Text directly below 'Making it in India' in the chart area."
+  },
+  {
+    "level": "L2",
+    "question": "Which two drone companies are mentioned as benefiting from states barring emergency services from using certain drones?",
+    "answer": "Skydio and BRINC.",
+    "evidence_hint": "First column, first paragraph links the barring of emergency services to a boon for these two companies."
+  },
+  {
+    "level": "L2",
+    "question": "How did Elon Musk's rocket company impact the cost of sending objects into space?",
+    "answer": "SpaceX and its copycats helped reduce the price to around one-tenth of the level two decades ago.",
+    "evidence_hint": "First column, third paragraph connects Elon Musk's SpaceX to the price reduction."
+  },
+  {
+    "level": "L2",
+    "question": "Which venture capital firms are Trae Stephens and David Ulevitch associated with, respectively?",
+    "answer": "Trae Stephens is with Founders Fund, and David Ulevitch runs Andreessen Horowitz's American Dynamism fund.",
+    "evidence_hint": "First column, third paragraph mentions Stephens; middle column, second paragraph mentions Ulevitch."
+  },
+  {
+    "level": "L2",
+    "question": "What specific technology does Palantir sell to the Los Angeles Police Department?",
+    "answer": "Data-mining tools.",
+    "evidence_hint": "First column, fourth paragraph describes Palantir as a data-mining firm selling its tools to the LAPD."
+  },
+  {
+    "level": "L2",
+    "question": "Which two federal agencies are explicitly named as being among the six executing an average of 69 facial-recognition searches every day?",
+    "answer": "The FBI and the Secret Service.",
+    "evidence_hint": "First column, fifth paragraph lists them as part of the six federal law-enforcement agencies."
+  },
+  {
+    "level": "L2",
+    "question": "Who backs Clearview AI and what is his professional background?",
+    "answer": "Peter Thiel, who is described as a vc veteran.",
+    "evidence_hint": "First column, fifth paragraph mentions Clearview AI is backed by Peter Thiel, a vc veteran."
+  },
+  {
+    "level": "L2",
+    "question": "According to Will Marshall, what specific capability will generative AI give to users of satellite imagery?",
+    "answer": "It will let users 'search the Earth for objects', much as Google lets users search the internet.",
+    "evidence_hint": "First column, sixth paragraph connects Will Marshall's statement to the capabilities of generative AI."
+  },
+  {
+    "level": "L2",
+    "question": "What fraction of the 18,000 police departments in America do not use electronic records?",
+    "answer": "One-fifth.",
+    "evidence_hint": "Middle column, first full paragraph states Rick Smith notes there are 18,000 departments and one-fifth do not use electronic records."
+  },
+  {
+    "level": "L2",
+    "question": "What type of software does Fusus sell, and in how many American states is it used?",
+    "answer": "Real-time crime-monitoring software, used in 47 American states.",
+    "evidence_hint": "Middle column, second full paragraph describes Fusus's product and its reach."
+  },
+  {
+    "level": "L2",
+    "question": "What product did Flock Safety launch in 2017?",
+    "answer": "A licence-plate reader.",
+    "evidence_hint": "Middle column, second full paragraph mentions Flock Safety launched this product in 2017."
+  },
+  {
+    "level": "L2",
+    "question": "Name two specific companies that Motorola Solutions has acquired since 2019.",
+    "answer": "Calipsa and WatchGuard.",
+    "evidence_hint": "Middle column, third full paragraph lists these two as part of the 15 acquisitions."
+  },
+  {
+    "level": "L2",
+    "question": "Which two startups has Axon taken stakes in?",
+    "answer": "Fusus and Skydio.",
+    "evidence_hint": "Middle column, third full paragraph states Axon has taken stakes in others, including Fusus and Skydio."
+  },
+  {
+    "level": "L2",
+    "question": "For what specific purpose do hedge funds use satellite imagery?",
+    "answer": "To count the cars in retailers' parking lots to gauge their revenues ahead of market disclosures.",
+    "evidence_hint": "Middle column, fourth full paragraph explains the hedge funds' use case."
+  },
+  {
+    "level": "L2",
+    "question": "What does SmartEye sell to advertising firms, and what was its original purpose?",
+    "answer": "Eye-tracking technology, which was originally to monitor the moods of pilots.",
+    "evidence_hint": "Middle column, fourth full paragraph describes the Swedish firm's technology and its dual uses."
+  },
+  {
+    "level": "L2",
+    "question": "What three types of products does Cello World produce?",
+    "answer": "'Tiffin' boxes, inexpensive pens, and moulded furniture.",
+    "evidence_hint": "Right column, first paragraph under the India headline lists these products."
+  },
+  {
+    "level": "L2",
+    "question": "How much did Cello World's shares soar on its first day of trading, and how many times was its IPO oversubscribed?",
+    "answer": "Shares soared by 29%, and the IPO was roughly 40 times oversubscribed.",
+    "evidence_hint": "Right column, first paragraph under the India headline provides both statistics."
+  },
+  {
+    "level": "L2",
+    "question": "How much money did Cello World raise in its offering, and what percentage of equity does the family still own?",
+    "answer": "It raised $230m, and the family still owns 81% of the equity.",
+    "evidence_hint": "Right column, second paragraph under the India headline details the financials."
+  },
+  {
+    "level": "L2",
+    "question": "What does Flair Writing Industries make, and what did it receive approval for late last month?",
+    "answer": "It makes pens and received approval for its IPO.",
+    "evidence_hint": "Right column, second paragraph under the India headline mentions this company."
+  },
+  {
+    "level": "L2",
+    "question": "What does the asterisk next to the year 2023 in the chart denote?",
+    "answer": "It denotes that the data is '*To November 7th'.",
+    "evidence_hint": "Chart x-axis has '23*', and the legend below explains the asterisk."
+  },
+  {
+    "level": "L2",
+    "question": "How old is Cello World, and where did it list its shares?",
+    "answer": "It is a 61-year-old company that listed its shares on the two local bourses.",
+    "evidence_hint": "Right column, first paragraph under the India headline provides its age and listing location."
+  },
+  {
+    "level": "L2",
+    "question": "How does Cello World's market value compare to its net profit in the last fiscal year?",
+    "answer": "Its market value is above $2bn, which is nearly 60 times the net profit it made in the last fiscal year.",
+    "evidence_hint": "Right column, first paragraph under the India headline compares these two figures."
+  },
+  {
+    "level": "L2",
+    "question": "Who runs the American Dynamism fund, and what firm is it associated with?",
+    "answer": "David Ulevitch runs it, and it is associated with Andreessen Horowitz.",
+    "evidence_hint": "Middle column, second full paragraph connects Ulevitch to the fund and firm."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the Swedish firm mentioned in the text, and what does it sell?",
+    "answer": "SmartEye, which sells eye-tracking technology.",
+    "evidence_hint": "Middle column, fourth full paragraph identifies the firm and its product."
+  },
+  {
+    "level": "L2",
+    "question": "Which three tech giants stopped providing facial-recognition services to law enforcement in 2020?",
+    "answer": "Amazon, Microsoft and IBM.",
+    "evidence_hint": "Middle column, fourth full paragraph lists these three companies."
+  },
+  {
+    "level": "L2",
+    "question": "What does Calipsa do, and which company acquired it?",
+    "answer": "It is a video-analytics tool acquired by Motorola Solutions.",
+    "evidence_hint": "Middle column, third full paragraph mentions Calipsa as an acquisition of Motorola Solutions."
+  },
+  {
+    "level": "L2",
+    "question": "What does WatchGuard make, and which company acquired it?",
+    "answer": "It makes cameras for cop-car dashboards and was acquired by Motorola Solutions.",
+    "evidence_hint": "Middle column, third full paragraph details WatchGuard's product and acquirer."
+  },
+  {
+    "level": "L2",
+    "question": "Who is Paul Kwan, and what observation does he make about government buyers?",
+    "answer": "He is with General Catalyst and notes that relationships with government buyers, once established, tend to last a long time.",
+    "evidence_hint": "Middle column, second full paragraph introduces Kwan and his quote."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the data firm that tracks the satellite imagery business, and what is their estimate?",
+    "answer": "PitchBook, which reckons there are now nearly 200 companies in the business.",
+    "evidence_hint": "First column, third paragraph names the firm and its estimate."
+  },
+  {
+    "level": "L2",
+    "question": "What does the startup Skydweller claim its autonomous solar-powered aircraft will allow for?",
+    "answer": "It will allow for 'persistent surveillance'.",
+    "evidence_hint": "First column, second paragraph quotes the firm's claim."
+  },
+  {
+    "level": "L2",
+    "question": "What company does Will Marshall lead, and what technology does he discuss?",
+    "answer": "He is the boss of Planet Labs and discusses how generative AI will let users search satellite imagery.",
+    "evidence_hint": "First column, sixth paragraph introduces Marshall and his commentary on AI."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Making it in India' chart, which year recorded the lowest number of initial public offerings?",
+    "answer": "2020.",
+    "evidence_hint": "The bar for 2020 is visually the shortest on the chart, falling just below the 50 mark."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, which year recorded the highest number of initial public offerings?",
+    "answer": "2023*.",
+    "evidence_hint": "The bar for 2023* is the tallest on the chart, approaching the 200 mark."
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, how does the number of IPOs in 2021 compare to the number in 2020?",
+    "answer": "The number of IPOs more than doubled, jumping from just under 50 in 2020 to over 100 in 2021.",
+    "evidence_hint": "Visual comparison of the 2020 bar (below 50) and the 2021 bar (above 100)."
+  },
+  {
+    "level": "L3",
+    "question": "Looking at the chart, was the number of IPOs in 2019 higher or lower than in 2018?",
+    "answer": "Lower.",
+    "evidence_hint": "The bar for 2019 is significantly shorter than the bar for 2018."
+  },
+  {
+    "level": "L3",
+    "question": "What is the general trend in the number of Indian IPOs from 2020 to 2023* according to the chart?",
+    "answer": "There is a continuous upward trend, with the number increasing each consecutive year.",
+    "evidence_hint": "The bars for 2020, 2021, 2022, and 2023* get progressively taller."
+  },
+  {
+    "level": "L3",
+    "question": "Approximately how many IPOs were there in India in 2020 based on the chart's y-axis?",
+    "answer": "Approximately 45 (just under the 50 line).",
+    "evidence_hint": "The top of the 2020 bar is slightly below the horizontal line marking 50."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show that the number of IPOs in 2022 exceeded 100?",
+    "answer": "Yes, it reached approximately 150.",
+    "evidence_hint": "The bar for 2022 aligns with the horizontal line marking 150."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, in which year did the number of IPOs first cross the 100 mark?",
+    "answer": "2017.",
+    "evidence_hint": "The bar for 2017 is the first one chronologically to rise above the 100 line."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of IPOs in 2014 and 2019 based on the chart.",
+    "answer": "They appear to be roughly equal, both sitting slightly above the 50 mark.",
+    "evidence_hint": "Visual comparison shows the bars for 2014 and 2019 are nearly identical in height."
+  },
+  {
+    "level": "L3",
+    "question": "If Cello World's market value is 'above $2bn', which is 'nearly 60 times the net profit', what was its approximate net profit in the last fiscal year?",
+    "answer": "Roughly $33.3 million.",
+    "evidence_hint": "Calculated by dividing $2 billion by 60."
+  },
+  {
+    "level": "L3",
+    "question": "If 'One-fifth' of the '18,000 police departments in America' do not use electronic records, how many departments is that?",
+    "answer": "3,600 departments.",
+    "evidence_hint": "Calculated by taking 1/5 of 18,000."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, how many of the 18,000 American police departments DO use electronic records?",
+    "answer": "14,400 departments.",
+    "evidence_hint": "If 1/5 do not use them, 4/5 do. 4/5 of 18,000 is 14,400."
+  },
+  {
+    "level": "L3",
+    "question": "The text states the price of sending objects into space is around 1/10th of the level two decades ago. If the cost was $100,000 two decades ago, what would it be now?",
+    "answer": "$10,000.",
+    "evidence_hint": "Calculated by taking 1/10th of $100,000."
+  },
+  {
+    "level": "L3",
+    "question": "If 'around a tenth' of police forces have access to facial-recognition software, and there are 18,000 police departments, approximately how many have access?",
+    "answer": "1,800 police departments.",
+    "evidence_hint": "Calculated by taking 1/10 of 18,000."
+  },
+  {
+    "level": "L3",
+    "question": "If six federal law-enforcement agencies execute an average of 69 facial-recognition searches every day together, what is the average number of searches per agency per day?",
+    "answer": "11.5 searches per agency.",
+    "evidence_hint": "Calculated by dividing 69 total searches by 6 agencies."
+  },
+  {
+    "level": "L3",
+    "question": "How many total facial-recognition searches do the six federal agencies execute in a standard 7-day week?",
+    "answer": "483 searches.",
+    "evidence_hint": "Calculated by multiplying 69 daily searches by 7 days."
+  },
+  {
+    "level": "L3",
+    "question": "If Fusus's sales grew by 'over 300%' last year, what is the minimum multiplier for their sales compared to the previous year?",
+    "answer": "More than 4 times the previous year's sales.",
+    "evidence_hint": "A 300% growth means adding 3 times the original amount to the base, resulting in 4 times the original."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the growth rate of Fusus's sales last year to the first-day share price growth of Cello World.",
+    "answer": "Fusus's sales grew by over 300%, which is vastly higher than Cello World's share price growth of 29%.",
+    "evidence_hint": "Combines the 'over 300%' figure for Fusus with the 'soared by 29%' figure for Cello World."
+  },
+  {
+    "level": "L3",
+    "question": "If Cello World is described as a '61-year-old company' in an article dated 2023, in what approximate year was it founded?",
+    "answer": "1962.",
+    "evidence_hint": "Calculated by subtracting 61 from 2023."
+  },
+  {
+    "level": "L3",
+    "question": "If the family still owns '81% of the equity' in Cello World, what percentage of the equity is held by other investors?",
+    "answer": "19%.",
+    "evidence_hint": "Calculated by subtracting 81% from 100%."
+  },
+  {
+    "level": "L3",
+    "question": "Does Cello World retain any of the $230m raised in its offering for corporate operations?",
+    "answer": "No, the text states that 'all of it will go back to the family that controls the firm'.",
+    "evidence_hint": "Right column, second paragraph explicitly states the destination of the funds."
+  },
+  {
+    "level": "L3",
+    "question": "Which company mentioned in the text is older: Cello World or Flock Safety?",
+    "answer": "Cello World is older.",
+    "evidence_hint": "Cello World is a 61-year-old company, whereas Flock Safety launched in 2017."
+  },
+  {
+    "level": "L3",
+    "question": "What is the numerical difference between the number of acquisitions Motorola Solutions has made since 2019 and the number of federal agencies mentioned in the GAO report?",
+    "answer": "9.",
+    "evidence_hint": "Calculated by subtracting 6 (federal agencies) from 15 (acquisitions)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between the number of police departments in America and the number of companies in the satellite imagery business?",
+    "answer": "Roughly 17,800.",
+    "evidence_hint": "Calculated by subtracting nearly 200 (satellite companies) from 18,000 (police departments)."
+  },
+  {
+    "level": "L3",
+    "question": "Categorize the following companies by their primary technology as mentioned in the text: Skydio, BlackSky, Clearview AI.",
+    "answer": "Skydio uses drones, BlackSky uses satellite imagery, and Clearview AI uses facial-recognition.",
+    "evidence_hint": "Synthesizes descriptions of each company from the first and middle columns."
+  },
+  {
+    "level": "L3",
+    "question": "Categorize the following companies by their primary technology: SmartEye, Palantir, Flock Safety.",
+    "answer": "SmartEye uses eye-tracking, Palantir uses data-mining, and Flock Safety uses licence-plate readers.",
+    "evidence_hint": "Synthesizes descriptions of each company from the first and middle columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is a common factor between Amazon, Microsoft, and IBM regarding law enforcement?",
+    "answer": "All three stopped providing facial-recognition services to law-enforcement agencies in 2020.",
+    "evidence_hint": "Middle column, fourth full paragraph groups these three companies together for this action."
+  },
+  {
+    "level": "L3",
+    "question": "What is the contrast between the actions of Amazon/Microsoft/IBM and the actions of Motorola Solutions/Axon regarding surveillance tech?",
+    "answer": "Amazon, Microsoft, and IBM stopped providing certain services due to privacy worries, whereas Motorola Solutions and Axon are actively acquiring and investing in surveillance startups.",
+    "evidence_hint": "Contrasts the divestment/halting mentioned in the fourth paragraph with the acquisitions mentioned in the third paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text contrast the traditional focus of investors in India with the recent Cello World IPO?",
+    "answer": "Investors typically focus on sprawling conglomerates or buzzy tech firms, whereas Cello World produces mundane items like tiffin boxes, pens, and moulded furniture.",
+    "evidence_hint": "Right column, first paragraph sets up this contrast explicitly."
+  },
+  {
+    "level": "L3",
+    "question": "What evidence in the text suggests that the market for satellite imagery has become commoditised?",
+    "answer": "There are now nearly 200 companies in the business, and firms like BlackSky can take an image of a spot on Earth every hour or so.",
+    "evidence_hint": "First column, third paragraph links the high number of companies and frequency of imaging to commoditisation."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the primary reason surveillance is likely to remain lucrative despite privacy worries?",
+    "answer": "Governments are not the only customers; private businesses like hedge funds, retailers, and advertising firms also use these technologies.",
+    "evidence_hint": "Middle column, fourth full paragraph explains the diverse customer base beyond governments."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the NYPD's past equipment purchases and the current state of police records?",
+    "answer": "The fact that the NYPD was still buying typewriters until 2009 illustrates why one-fifth of American police departments still do not use electronic records.",
+    "evidence_hint": "Middle column, first full paragraph uses the NYPD example to highlight the technological lag in police departments."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, did the number of IPOs in India double between 2016 and 2021?",
+    "answer": "No, it increased from around 90 in 2016 to around 125 in 2021, which is less than double.",
+    "evidence_hint": "Visual estimation from the chart: 2016 is below 100, 2021 is halfway between 100 and 150."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, did the number of IPOs in India double between 2020 and 2021?",
+    "answer": "Yes, it more than doubled, going from roughly 45 in 2020 to over 120 in 2021.",
+    "evidence_hint": "Visual estimation from the chart: 2020 is below 50, 2021 is well above 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the visual difference between the bar for 2022 and the bar for 2023* in the chart?",
+    "answer": "The bar for 2023* is noticeably taller, approaching the 200 line, while the 2022 bar stops exactly at the 150 line.",
+    "evidence_hint": "Direct visual comparison of the two rightmost bars on the chart."
+  },
+  {
+    "level": "L3",
+    "question": "How many years shown on the 'Making it in India' chart had fewer than 100 initial public offerings?",
+    "answer": "Five years (2014, 2015, 2016, 2019, and 2020).",
+    "evidence_hint": "Counting the bars that fall below the 100 line on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How many years shown on the chart had 150 or more initial public offerings?",
+    "answer": "Two years (2022 and 2023*).",
+    "evidence_hint": "Counting the bars that reach or exceed the 150 line on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the span of years covered by the x-axis of the chart?",
+    "answer": "10 years, from 2014 to 2023.",
+    "evidence_hint": "The x-axis starts at 2014 and ends at 23* (2023)."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Business in India' section, what is the sequence of events for Cello World's IPO?",
+    "answer": "It listed shares on November 6th, the shares soared by 29% on the first day, and it reached a market value above $2bn.",
+    "evidence_hint": "Right column, first paragraph outlines this chronological sequence of financial milestones."
+  },
+  {
+    "level": "L3",
+    "question": "What is the connection between Peter Thiel and David Ulevitch based on the text?",
+    "answer": "Both are involved in venture capital backing surveillance or tech companies; Thiel backs Clearview AI, and Ulevitch runs Andreessen Horowitz's American Dynamism fund.",
+    "evidence_hint": "Synthesizes the roles of both men from the first and middle columns."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text describe the profitability of Cello World's IPO for its family owners?",
+    "answer": "The IPO raised $230m, all of which goes back to the family, who still retains a massive 81% of the equity.",
+    "evidence_hint": "Right column, second paragraph details the financial windfall and retained ownership for the family."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Cello World's market value to its net profit in the last fiscal year?",
+    "answer": "Nearly 60 to 1.",
+    "evidence_hint": "Right column, first paragraph states the market value is 'nearly 60 times the net profit'."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, which is more widely used by American police forces: electronic records or facial-recognition software?",
+    "answer": "Electronic records are much more widely used (by four-fifths of departments), compared to facial-recognition software (used by around a tenth).",
+    "evidence_hint": "Compares the 'one-fifth do not use electronic records' stat with the 'around a tenth of police forces having access' to facial-recognition stat."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what is the approximate difference in the number of IPOs between the peak year (2023*) and the lowest year (2020)?",
+    "answer": "Approximately 145.",
+    "evidence_hint": "Calculated by subtracting roughly 45 (for 2020) from roughly 190 (for 2023*)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text use the example of the 2013 Oregon marijuana plantation?",
+    "answer": "To show how far satellite and aerial imagery has come, contrasting the early use of Google Earth with today's frequent, high-tech satellite imaging.",
+    "evidence_hint": "First column, third paragraph uses this anecdote to illustrate the evolution of the technology."
+  },
+  {
+    "level": "L3",
+    "question": "What is the implied reason foreign portfolio managers might pass on a company like Cello World?",
+    "answer": "They have settled on a strategy of entering India through slivers of holdings in massive conglomerates, making a mundane manufacturer seem 'rather boring'.",
+    "evidence_hint": "Right column, third paragraph explains the typical strategy of foreign portfolio managers."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what was the trend in IPOs immediately following 2018?",
+    "answer": "The number of IPOs dropped significantly in 2019 and dropped again in 2020.",
+    "evidence_hint": "Visual observation of the bars for 2018, 2019, and 2020 showing a steep two-year decline."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what was the trend in IPOs immediately following 2020?",
+    "answer": "The number of IPOs surged in 2021 and continued to grow rapidly in 2022 and 2023*.",
+    "evidence_hint": "Visual observation of the bars from 2020 to 2023* showing a steep multi-year increase."
+  },
+  {
+    "level": "L3",
+    "question": "If Cello World's shares 'soared by 29%' to reach a market value of just above $2bn, what was its approximate market value at the IPO price before the surge?",
+    "answer": "Roughly $1.55 billion.",
+    "evidence_hint": "Calculated by dividing $2 billion by 1.29."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of IPOs in 2017 and 2018 based on the chart.",
+    "answer": "The number of IPOs was slightly higher in 2017 than in 2018.",
+    "evidence_hint": "Visual comparison shows the 2017 bar is marginally taller than the 2018 bar."
+  }
+]

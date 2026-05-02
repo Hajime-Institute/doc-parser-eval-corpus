@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the company name listed at the top of the document?",
+    "answer": "Access General Insurance Company",
+    "evidence_hint": "Top left header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exhibit number for this document?",
+    "answer": "Exhibit 7",
+    "evidence_hint": "Top right header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this exhibit?",
+    "answer": "Page 11 of 18",
+    "evidence_hint": "Top right header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the To-Date Loss + DCC Reported for ACC QTR 20054?",
+    "answer": "1,330",
+    "evidence_hint": "CUMU DOLLARS table, row 20054, To-Date Loss + DCC Reported column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Ultimate Loss + DCC for ACC QTR 20064?",
+    "answer": "6,500",
+    "evidence_hint": "CUMU DOLLARS table, row 20064, Ultimate Loss + DCC column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q1 value for ACC QTR 20071?",
+    "answer": "25,583",
+    "evidence_hint": "CUMU DOLLARS table, row 20071, Q1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q4 value for ACC QTR 20082?",
+    "answer": "37,711",
+    "evidence_hint": "CUMU DOLLARS table, row 20082, Q4 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Annual Ultimate Incur LDF for Accident Year 2009?",
+    "answer": "0.996",
+    "evidence_hint": "CUMU DOLLARS table, row 20094, Annual Ultimate Incur LDF column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q2/Q1 age-to-age factor for ACC QTR 20084?",
+    "answer": "7.65",
+    "evidence_hint": "AGE-TO-AGE table, row 20084, Q2/Q1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q3/Q2 age-to-age factor for ACC QTR 20101?",
+    "answer": "1.48",
+    "evidence_hint": "AGE-TO-AGE table, row 20101, Q3/Q2 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Coefficient of Variation for Q2/Q1?",
+    "answer": "0.77",
+    "evidence_hint": "AGE-TO-AGE table, Coefficient of Variation row, Q2/Q1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Selected Age-to-Age Factor for Q4/Q3?",
+    "answer": "0.98",
+    "evidence_hint": "AGE-TO-AGE table, Selected Age-to-Age Factor row, Q4/Q3 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Age-to-Ultimate factor for Q2/Q1?",
+    "answer": "3.47",
+    "evidence_hint": "AGE-TO-AGE table, Age-to-Ultimate row, Q2/Q1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Ultimate Loss + DCC for 'All' ACC QTRs?",
+    "answer": "828,656",
+    "evidence_hint": "CUMU DOLLARS table, 'All' row, Ultimate Loss + DCC column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Quarterly Ultimate LDF for ACC QTR 20114?",
+    "answer": "3.47",
+    "evidence_hint": "CUMU DOLLARS table, row 20114, Quarterly Ultimate LDF column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q10 value for ACC QTR 20093?",
+    "answer": "59,495",
+    "evidence_hint": "CUMU DOLLARS table, row 20093, Q10 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q5/Q4 age-to-age factor for ACC QTR 20063?",
+    "answer": "1.00",
+    "evidence_hint": "AGE-TO-AGE table, row 20063, Q5/Q4 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Flat Average Age-to-Age Factor for Q2/Q1?",
+    "answer": "1.86",
+    "evidence_hint": "AGE-TO-AGE table, Flat Average Age-to-Age Factor row, Q2/Q1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Q1 value for ACC QTR 20114?",
+    "answer": "14,531",
+    "evidence_hint": "CUMU DOLLARS table, row 20114, Q1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Accident Year associated with ACC QTR 20104?",
+    "answer": "2010",
+    "evidence_hint": "CUMU DOLLARS table, row 20104, Accident Year column."
+  },
+  {
+    "level": "L2",
+    "question": "For the accident quarter with an Ultimate Loss + DCC of 34,036, what is its Q1 reported amount?",
+    "answer": "12,605",
+    "evidence_hint": "Find Ultimate Loss + DCC = 34,036 (ACC QTR 20083), then look up its Q1 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q3/Q2 age-to-age factor for the accident quarter that has a Q1 reported amount of 11,160?",
+    "answer": "1.23",
+    "evidence_hint": "Find Q1 = 11,160 (ACC QTR 20092), then look up its Q3/Q2 factor in the AGE-TO-AGE table."
+  },
+  {
+    "level": "L2",
+    "question": "Which ACC QTR has a Q2/Q1 age-to-age factor of #DIV/0!?",
+    "answer": "20061",
+    "evidence_hint": "Scan the Q2/Q1 column in the AGE-TO-AGE table for #DIV/0!."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q4 reported amount for the ACC QTR that corresponds to Accident Year 2010 and has a Quarterly Ultimate LDF of 0.97?",
+    "answer": "55,952",
+    "evidence_hint": "Find Accident Year 2010 and LDF 0.97 (ACC QTR 20104), then look up its Q4 value."
+  },
+  {
+    "level": "L2",
+    "question": "In the CUMU DOLLARS table, what is the Q5 value for the ACC QTR that corresponds to Accident Year 2007 and has an Annual Ultimate Incur LDF of 1.000?",
+    "answer": "26,455",
+    "evidence_hint": "Find Accident Year 2007 (ACC QTR 20074), then look up its Q5 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q6/Q5 age-to-age factor for the ACC QTR that has 18,440 reported in Q1?",
+    "answer": "1.00",
+    "evidence_hint": "Find Q1 = 18,440 (ACC QTR 20091), then look up its Q6/Q5 factor."
+  },
+  {
+    "level": "L2",
+    "question": "Find the ACC QTR with a To-Date Loss + DCC Reported of 52,247, and state its Q2 reported amount.",
+    "answer": "40,626",
+    "evidence_hint": "Find To-Date Loss + DCC = 52,247 (ACC QTR 20102), then look up its Q2 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Selected Age-to-Age Factor for the column where the Coefficient of Variation is 0.12?",
+    "answer": "0.98",
+    "evidence_hint": "Find Coefficient of Variation = 0.12 (Q4/Q3 column), then look up the Selected Age-to-Age Factor for that column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Weighted Average Last 3 Quarters factor for the column where the Age-to-Ultimate factor is 1.07?",
+    "answer": "1.12",
+    "evidence_hint": "Find Age-to-Ultimate = 1.07 (Q3/Q2 column), then look up the Weighted Average Last 3 Quarters for that column."
+  },
+  {
+    "level": "L2",
+    "question": "For the ACC QTR that has a Q10/Q9 factor of 0.49, what is its Ultimate Loss + DCC?",
+    "answer": "5,049",
+    "evidence_hint": "Find Q10/Q9 = 0.49 (ACC QTR 20063), then look up its Ultimate Loss + DCC."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q8 reported amount for the ACC QTR that has a Q2/Q1 factor of 2.97?",
+    "answer": "19,100",
+    "evidence_hint": "Find Q2/Q1 = 2.97 (ACC QTR 20081), then look up its Q8 value."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the ACC QTR with a Q1 reported amount of 21,009, and provide its Quarterly Ultimate LDF.",
+    "answer": "1.07",
+    "evidence_hint": "Find Q1 = 21,009 (ACC QTR 20112), then look up its Quarterly Ultimate LDF."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q12 value for the ACC QTR that has a Q12/Q11 factor of 0.99?",
+    "answer": "34,091",
+    "evidence_hint": "Find Q12/Q11 = 0.99 (ACC QTR 20084), then look up its Q12 value."
+  },
+  {
+    "level": "L2",
+    "question": "For the ACC QTR with an Ultimate Loss + DCC of 63,903, what is its Q3 reported amount?",
+    "answer": "61,958",
+    "evidence_hint": "Find Ultimate Loss + DCC = 63,903 (ACC QTR 20111), then look up its Q3 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q2 reported amount for the ACC QTR that has a Q4/Q3 factor of 1.55?",
+    "answer": "16,772",
+    "evidence_hint": "Find Q4/Q3 = 1.55 (ACC QTR 20094), then look up its Q2 value."
+  },
+  {
+    "level": "L2",
+    "question": "Find the ACC QTR with a To-Date Loss + DCC Reported of 38,504, and state its Q5/Q4 age-to-age factor.",
+    "answer": "0.98",
+    "evidence_hint": "Find To-Date Loss + DCC = 38,504 (ACC QTR 20103), then look up its Q5/Q4 factor."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q15 reported amount for the ACC QTR that corresponds to Accident Year 2005?",
+    "answer": "1,330",
+    "evidence_hint": "Find Accident Year 2005 (ACC QTR 20054), then look up its Q15 value."
+  },
+  {
+    "level": "L2",
+    "question": "For the ACC QTR with a Q2/Q1 factor of 7.65, what is its Q6 reported amount?",
+    "answer": "31,466",
+    "evidence_hint": "Find Q2/Q1 = 7.65 (ACC QTR 20084), then look up its Q6 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q7/Q6 factor for the ACC QTR that has 25,681 reported in Q1?",
+    "answer": "1.02",
+    "evidence_hint": "Find Q1 = 25,681 (ACC QTR 20093), then look up its Q7/Q6 factor."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the ACC QTR with a Q3 reported amount of 38,978, and provide its Q8/Q7 factor.",
+    "answer": "0.97",
+    "evidence_hint": "Find Q3 = 38,978 (ACC QTR 20082), then look up its Q8/Q7 factor."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q9 value for the ACC QTR that has a Q9/Q8 factor of 1.05?",
+    "answer": "39,651",
+    "evidence_hint": "Find Q9/Q8 = 1.05 (ACC QTR 20082), then look up its Q9 value."
+  },
+  {
+    "level": "L2",
+    "question": "For the ACC QTR with an Ultimate Loss + DCC of 22,579, what is its Q2/Q1 factor?",
+    "answer": "1.79",
+    "evidence_hint": "Find Ultimate Loss + DCC = 22,579 (ACC QTR 20073), then look up its Q2/Q1 factor."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q4 reported amount for the ACC QTR that has a Q3/Q2 factor of 1.82?",
+    "answer": "8,372",
+    "evidence_hint": "Find Q3/Q2 = 1.82 (ACC QTR 20063), then look up its Q4 value."
+  },
+  {
+    "level": "L2",
+    "question": "Find the ACC QTR with a To-Date Loss + DCC Reported of 19,100, and state its Q5 reported amount.",
+    "answer": "19,600",
+    "evidence_hint": "Find To-Date Loss + DCC = 19,100 (ACC QTR 20081), then look up its Q5 value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q11/Q10 factor for the ACC QTR that has 8,000 reported in Q1?",
+    "answer": "1.00",
+    "evidence_hint": "Find Q1 = 8,000 (ACC QTR 20064), then look up its Q11/Q10 factor."
+  },
+  {
+    "level": "L2",
+    "question": "For the ACC QTR with a Q2/Q1 factor of 2.66, what is its Ultimate Loss + DCC?",
+    "answer": "42,411",
+    "evidence_hint": "Find Q2/Q1 = 2.66 (ACC QTR 20101), then look up its Ultimate Loss + DCC."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q7 reported amount for the ACC QTR that has a Q6/Q5 factor of 1.13?",
+    "answer": "26,372",
+    "evidence_hint": "Find Q6/Q5 = 1.13 (ACC QTR 20072), then look up its Q7 value."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the ACC QTR with a Q2 reported amount of 12,094, and provide its Quarterly Ultimate LDF.",
+    "answer": "1.00",
+    "evidence_hint": "Find Q2 = 12,094 (ACC QTR 20072), then look up its Quarterly Ultimate LDF."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Q10 value for the ACC QTR that has a Q10/Q9 factor of 1.03?",
+    "answer": "34,541",
+    "evidence_hint": "Find Q10/Q9 = 1.03 (ACC QTR 20084), then look up its Q10 value."
+  },
+  {
+    "level": "L2",
+    "question": "For the ACC QTR with an Ultimate Loss + DCC of 31,378, what is its Q4/Q3 factor?",
+    "answer": "1.55",
+    "evidence_hint": "Find Ultimate Loss + DCC = 31,378 (ACC QTR 20094), then look up its Q4/Q3 factor."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the highest Q1 reported amount in the CUMU DOLLARS table?",
+    "answer": "20093",
+    "evidence_hint": "Compare all values in the Q1 column. The highest is 25,681 for ACC QTR 20093."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the lowest non-zero Q1 reported amount?",
+    "answer": "20062",
+    "evidence_hint": "Compare all non-zero values in the Q1 column. The lowest is 2,400 for ACC QTR 20062."
+  },
+  {
+    "level": "L3",
+    "question": "How many ACC QTRs have a Q1 reported amount of exactly 0?",
+    "answer": "2",
+    "evidence_hint": "Count the rows in the Q1 column with a value of 0 (20054 and 20061)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Ultimate Loss + DCC between ACC QTR 20111 and ACC QTR 20112?",
+    "answer": "1,119",
+    "evidence_hint": "Subtract 63,903 (20111) from 65,022 (20112)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has a higher Q2/Q1 age-to-age factor: 20081 or 20101?",
+    "answer": "20081",
+    "evidence_hint": "Compare 2.97 (20081) and 2.66 (20101)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the Q1 reported amounts for ACC QTRs 20062, 20063, and 20064.",
+    "answer": "15,700",
+    "evidence_hint": "Add 2,400 + 5,300 + 8,000."
+  },
+  {
+    "level": "L3",
+    "question": "In the AGE-TO-AGE table, which column has the highest Coefficient of Variation?",
+    "answer": "Q2/Q1",
+    "evidence_hint": "Compare all values in the Coefficient of Variation row. The highest is 0.77 in Q2/Q1."
+  },
+  {
+    "level": "L3",
+    "question": "Are the Selected Age-to-Age Factors for Q14/Q13 through Q25/Q24 all identical?",
+    "answer": "Yes, they are all 1.00.",
+    "evidence_hint": "Check the Selected Age-to-Age Factor row from Q14/Q13 to Q25/Q24."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR in 2007 shows a decrease in cumulative reported dollars from Q4 to Q5?",
+    "answer": "20071",
+    "evidence_hint": "Compare Q4 and Q5 for 20071, 20072, 20073, 20074. 20071 decreases from 20,173 to 18,173."
+  },
+  {
+    "level": "L3",
+    "question": "What is the exact ratio expression of the Ultimate Loss + DCC for 'All' to the To-Date Loss + DCC Reported for 'All'?",
+    "answer": "828,656 / 771,785",
+    "evidence_hint": "Locate the 'All' row and extract the Ultimate Loss + DCC (828,656) and To-Date Loss + DCC Reported (771,785)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the highest Quarterly Ultimate LDF?",
+    "answer": "20114",
+    "evidence_hint": "Compare all values in the Quarterly Ultimate LDF column. The highest is 3.47 for 20114."
+  },
+  {
+    "level": "L3",
+    "question": "How many ACC QTRs have a Quarterly Ultimate LDF strictly greater than 1.00?",
+    "answer": "3",
+    "evidence_hint": "Count the rows in the Quarterly Ultimate LDF column with values > 1.00 (20112, 20113, 20114)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Accident Year has the lowest Annual Ultimate Incur LDF?",
+    "answer": "2010",
+    "evidence_hint": "Compare all values in the Annual Ultimate Incur LDF column. The lowest is 0.979 for 2010."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Flat Average Age-to-Age Factor strictly decrease from Q2/Q1 to Q7/Q6?",
+    "answer": "No, it remains 1.02 for Q5/Q4 and Q6/Q5.",
+    "evidence_hint": "Check the Flat Average Age-to-Age Factor row. It goes 1.86, 1.37, 1.13, 1.02, 1.02, 0.99."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Selected Age-to-Age Factor and the Weighted Average Age-to-Age Factor for Q2/Q1?",
+    "answer": "0.34",
+    "evidence_hint": "Subtract 1.58 from 1.92."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the largest absolute increase in reported dollars from Q1 to Q2?",
+    "answer": "20111",
+    "evidence_hint": "Calculate Q2 - Q1 for all rows. 20111 has the largest increase (42,154 - 16,548 = 25,606)."
+  },
+  {
+    "level": "L3",
+    "question": "In the CUMU DOLLARS table, for ACC QTR 20083, between which two consecutive quarters does the reported amount first exceed 30,000?",
+    "answer": "Between Q6 and Q7",
+    "evidence_hint": "Trace row 20083: Q6 is 29,703 and Q7 is 32,703."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Q1 reported amounts for the four ACC QTRs in 2007?",
+    "answer": "13,103.75",
+    "evidence_hint": "Calculate (25,583 + 6,960 + 8,200 + 11,672) / 4."
+  },
+  {
+    "level": "L3",
+    "question": "For ACC QTR 20064, are the Q3/Q2 and Q4/Q3 age-to-age factors equal?",
+    "answer": "Yes, both are 1.00.",
+    "evidence_hint": "Check row 20064 in the AGE-TO-AGE table for columns Q3/Q2 and Q4/Q3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Ultimate Loss + DCC for all ACC QTRs in Accident Year 2006?",
+    "answer": "14,549",
+    "evidence_hint": "Add the Ultimate Loss + DCC for 20061, 20062, 20063, 20064 (0 + 3,000 + 5,049 + 6,500)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Q10 reported amounts for ACC QTR 20082 and ACC QTR 20083. Which is higher and by how much?",
+    "answer": "20082 is higher by 5,615.",
+    "evidence_hint": "Subtract 34,036 (20083) from 39,651 (20082)."
+  },
+  {
+    "level": "L3",
+    "question": "Which age-to-age column has a #DIV/0! for the Coefficient of Variation?",
+    "answer": "Q24/Q23",
+    "evidence_hint": "Scan the Coefficient of Variation row for #DIV/0!."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters does it take for ACC QTR 20062 to reach its Ultimate Loss + DCC of 3,000?",
+    "answer": "2 quarters (it reaches 3,000 in Q2).",
+    "evidence_hint": "Trace row 20062. Q1 is 2,400, Q2 is 3,000, which matches the Ultimate Loss + DCC."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the Selected Age-to-Age Factors for Q4/Q3 and Q5/Q4?",
+    "answer": "1.0976",
+    "evidence_hint": "Multiply 1.12 (Q4/Q3) by 0.98 (Q5/Q4)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the highest Q2/Q1 age-to-age factor, excluding 20084?",
+    "answer": "20081",
+    "evidence_hint": "Scan the Q2/Q1 column ignoring 7.65 (20084). The next highest is 2.97 (20081)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Ultimate Loss + DCC for ACC QTR 20111 greater than the sum of the Ultimate Loss + DCC for all 2007 ACC QTRs?",
+    "answer": "No, 63,903 is less than 100,312.",
+    "evidence_hint": "Compare 63,903 (20111) to the sum of 20071-20074 (22,173 + 25,872 + 22,579 + 29,688 = 100,312)."
+  },
+  {
+    "level": "L3",
+    "question": "For ACC QTR 20091, what is the difference between the Q4 reported amount and the Ultimate Loss + DCC?",
+    "answer": "1,300",
+    "evidence_hint": "Subtract 41,550 (Q4) from 42,850 (Ultimate Loss + DCC)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR shows a Q9/Q8 age-to-age factor of exactly 0.49?",
+    "answer": "20063",
+    "evidence_hint": "Scan the Q9/Q8 column in the AGE-TO-AGE table for 0.49."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Annual Ultimate Incur LDFs for Accident Years 2005, 2006, and 2007?",
+    "answer": "3.000",
+    "evidence_hint": "Add 1.000 + 1.000 + 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "In the AGE-TO-AGE table, how many ACC QTRs have a Q2/Q1 factor less than 1.00?",
+    "answer": "3",
+    "evidence_hint": "Count values < 1.00 in the Q2/Q1 column (20063: 0.87, 20064: 0.63, 20071: 0.63)."
+  },
+  {
+    "level": "L3",
+    "question": "For ACC QTR 20084, in which quarter does the reported amount first reach its ultimate value of 34,091?",
+    "answer": "Q13",
+    "evidence_hint": "Trace row 20084. The value 34,091 first appears in the Q13 column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Quarterly Ultimate LDFs among the 2010 ACC QTRs?",
+    "answer": "0.04",
+    "evidence_hint": "Find the max (1.00 for 20101) and min (0.96 for 20103) among 20101-20104, then subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Does ACC QTR 20112's reported amount increase by more than 50% from Q1 to Q2?",
+    "answer": "No, it increases by 39% (the Q2/Q1 factor is 1.39).",
+    "evidence_hint": "Check the Q2/Q1 factor for 20112, which is 1.39."
+  },
+  {
+    "level": "L3",
+    "question": "Which Accident Year has the highest total Ultimate Loss + DCC?",
+    "answer": "2011",
+    "evidence_hint": "Sum the Ultimate Loss + DCC for each year. 2011 is the highest at 235,072."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total To-Date Loss + DCC Reported for all ACC QTRs in 2005?",
+    "answer": "1,330",
+    "evidence_hint": "Sum the To-Date Loss + DCC Reported for 20054 (the only 2005 quarter listed)."
+  },
+  {
+    "level": "L3",
+    "question": "In the AGE-TO-AGE table, which summary row has the highest value for the Q2/Q1 column?",
+    "answer": "Age-to-Ultimate",
+    "evidence_hint": "Compare the summary rows for Q2/Q1. Age-to-Ultimate is 3.47, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the first column (chronologically from Q2/Q1) to have a Selected Age-to-Age Factor of exactly 1.00?",
+    "answer": "Q5/Q4",
+    "evidence_hint": "Scan the Selected Age-to-Age Factor row from left to right. Q5/Q4 is the first to show 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Q4 reported amounts of ACC QTR 20093 and ACC QTR 20102. Which is greater?",
+    "answer": "20102",
+    "evidence_hint": "Compare 54,660 (20093) and 55,476 (20102)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Age-to-Ultimate factor for Q2/Q1 and Q3/Q2?",
+    "answer": "1.66",
+    "evidence_hint": "Subtract 1.81 (Q3/Q2) from 3.47 (Q2/Q1)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has a Q5/Q4 age-to-age factor of 1.28?",
+    "answer": "20071",
+    "evidence_hint": "Scan the Q5/Q4 column in the AGE-TO-AGE table for 1.28."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Ultimate Loss + DCC and the Q1 reported amount for ACC QTR 20081?",
+    "answer": "15,400",
+    "evidence_hint": "Subtract 3,700 (Q1) from 19,100 (Ultimate Loss + DCC)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the largest drop in reported dollars between any two consecutive quarters?",
+    "answer": "20063",
+    "evidence_hint": "Scan for decreases. 20063 drops from 10,252 (Q8) to 5,049 (Q9), a drop of 5,203."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Q1 reported amounts for the first three ACC QTRs listed?",
+    "answer": "2,400",
+    "evidence_hint": "Add the Q1 values for 20054, 20061, and 20062 (0 + 0 + 2,400)."
+  },
+  {
+    "level": "L3",
+    "question": "In the AGE-TO-AGE table, what is the value of the Flat Average Age-to-Age Factor for Q8/Q7?",
+    "answer": "0.97",
+    "evidence_hint": "Look at the Flat Average Age-to-Age Factor row under the Q8/Q7 column."
+  },
+  {
+    "level": "L3",
+    "question": "Name an ACC QTR where the Q4 reported amount equals the Ultimate Loss + DCC.",
+    "answer": "20062 (or 20064)",
+    "evidence_hint": "Compare Q4 and Ultimate Loss + DCC columns. 20062 has 3,000 for both; 20064 has 6,500 for both."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Weighted Average Last 3 Quarters and the Selected Age-to-Age Factor for Q3/Q2?",
+    "answer": "0.00",
+    "evidence_hint": "Subtract 1.70 from 1.70."
+  },
+  {
+    "level": "L3",
+    "question": "How many ACC QTRs have a To-Date Loss + DCC Reported that is less than their Ultimate Loss + DCC?",
+    "answer": "3",
+    "evidence_hint": "Count rows where Quarterly Ultimate LDF > 1.00 (20112, 20113, 20114)."
+  },
+  {
+    "level": "L3",
+    "question": "For ACC QTR 20094, does the reported amount ever decrease from one quarter to the next?",
+    "answer": "Yes (it decreases from Q5 to Q6, Q6 to Q7, and Q7 to Q8).",
+    "evidence_hint": "Trace row 20094. It goes from 36,570 (Q5) to 36,504 (Q6) to 33,670 (Q7) to 31,670 (Q8)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Annual Ultimate Incur LDFs for Accident Years 2008, 2009, and 2010?",
+    "answer": "2.975",
+    "evidence_hint": "Add 1.000 (2008) + 0.996 (2009) + 0.979 (2010)."
+  },
+  {
+    "level": "L3",
+    "question": "Which ACC QTR has the highest Q3 reported amount?",
+    "answer": "20111",
+    "evidence_hint": "Compare all values in the Q3 column. The highest is 61,958 for 20111."
+  }
+]

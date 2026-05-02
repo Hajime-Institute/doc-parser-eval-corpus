@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "Who are the authors of the paper shown at the top of the page?",
+    "answer": "J. RAMADAN AND M. BARAC-NIETO",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number printed on the document?",
+    "answer": "518",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Fig. 1?",
+    "answer": "Percent Fat in Males & Females",
+    "evidence_hint": "Title above the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Fig. 2?",
+    "answer": "Maximal Oxygen Consumption Of The Fat Free Mass",
+    "evidence_hint": "Title above the bottom chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for Fig. 1?",
+    "answer": "% Fat",
+    "evidence_hint": "Y-axis label on the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label for Fig. 2?",
+    "answer": "V o2max.ml.min-1.kg-1ffm",
+    "evidence_hint": "Y-axis label on the bottom chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the x-axis label for Fig. 1?",
+    "answer": "Exercise Frequency",
+    "evidence_hint": "X-axis label on the top chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the black bar represent in the chart legends?",
+    "answer": "Female",
+    "evidence_hint": "Legend in both Fig. 1 and Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "What does the white bar represent in the chart legends?",
+    "answer": "Male",
+    "evidence_hint": "Legend in both Fig. 1 and Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value displayed on the SED Female bar in Fig. 1?",
+    "answer": "35.6",
+    "evidence_hint": "Data label on the first black bar in Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value displayed on the SED Male bar in Fig. 1?",
+    "answer": "26.2",
+    "evidence_hint": "Data label on the first white bar in Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value displayed on the SED Female bar in Fig. 2?",
+    "answer": "36.0",
+    "evidence_hint": "Data label on the first black bar in Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value displayed on the SED Male bar in Fig. 2?",
+    "answer": "46.0",
+    "evidence_hint": "Data label on the first white bar in Fig. 2."
+  },
+  {
+    "level": "L1",
+    "question": "Which equations were used to estimate percent fat according to the Fig. 1 caption?",
+    "answer": "The Jackson and Pollock (1978, 1980) and Siri (1961) equations.",
+    "evidence_hint": "Caption text below Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What does the symbol ‡ mean in the caption of Fig. 1?",
+    "answer": "P < 0.001 vs. SED females or SED males, respectively.",
+    "evidence_hint": "Caption text below Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "What does the symbol b mean in the caption of Fig. 1?",
+    "answer": "P < 0.01 vs. LOF females.",
+    "evidence_hint": "Caption text below Fig. 1."
+  },
+  {
+    "level": "L1",
+    "question": "Who authored the 1997 study on female rats mentioned in the text?",
+    "answer": "Cortright et al.",
+    "evidence_hint": "In-text citation in the right column."
+  },
+  {
+    "level": "L1",
+    "question": "Who authored the 2001 study on fat oxidation mentioned in the text?",
+    "answer": "Blaak",
+    "evidence_hint": "In-text citation in the right column."
+  },
+  {
+    "level": "L1",
+    "question": "Who authored the 1991 study on the resting rate of fat oxidation?",
+    "answer": "Ballor and Keesey",
+    "evidence_hint": "In-text citation in the right column."
+  },
+  {
+    "level": "L1",
+    "question": "How many skinfolds were used to estimate percent fat?",
+    "answer": "Seven skinfolds.",
+    "evidence_hint": "Caption text below Fig. 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent fat value for LOF males?",
+    "answer": "18.6",
+    "evidence_hint": "Cross-referencing 'LOF' on x-axis with the white bar in Fig. 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent fat value for HIF females?",
+    "answer": "28.9",
+    "evidence_hint": "Cross-referencing 'HIF' on x-axis with the black bar in Fig. 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the VO2max value for LOF females?",
+    "answer": "44.0",
+    "evidence_hint": "Cross-referencing 'LOF' on x-axis with the black bar in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the VO2max value for HIF males?",
+    "answer": "51.0",
+    "evidence_hint": "Cross-referencing 'HIF' on x-axis with the white bar in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific group has a percent fat of 18.5?",
+    "answer": "HIF Male",
+    "evidence_hint": "Locating 18.5 in Fig. 1, which corresponds to the white bar (Male) above 'HIF'."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific group has a VO2max of 45.0?",
+    "answer": "HIF Female",
+    "evidence_hint": "Locating 45.0 in Fig. 2, which corresponds to the black bar (Female) above 'HIF'."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific group has a VO2max of 49.0?",
+    "answer": "LOF Male",
+    "evidence_hint": "Locating 49.0 in Fig. 2, which corresponds to the white bar (Male) above 'LOF'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent fat for the group that has a VO2max of 36.0?",
+    "answer": "35.6",
+    "evidence_hint": "VO2max 36.0 is SED Female (Fig 2). SED Female percent fat is 35.6 (Fig 1)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the VO2max for the group that has a percent fat of 26.2?",
+    "answer": "46.0",
+    "evidence_hint": "Percent fat 26.2 is SED Male (Fig 1). SED Male VO2max is 46.0 (Fig 2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent fat value for LOF females?",
+    "answer": "33.8",
+    "evidence_hint": "Cross-referencing 'LOF' on x-axis with the black bar in Fig. 1."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, which female exercise frequency group has the lowest percent fat?",
+    "answer": "HIF",
+    "evidence_hint": "Comparing black bars in Fig. 1: SED=35.6, LOF=33.8, HIF=28.9."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, which male exercise frequency group has the highest percent fat?",
+    "answer": "SED",
+    "evidence_hint": "Comparing white bars in Fig. 1: SED=26.2, LOF=18.6, HIF=18.5."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, which female exercise frequency group has the highest VO2max?",
+    "answer": "HIF",
+    "evidence_hint": "Comparing black bars in Fig. 2: SED=36.0, LOF=44.0, HIF=45.0."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, which male exercise frequency group has the lowest VO2max?",
+    "answer": "SED",
+    "evidence_hint": "Comparing white bars in Fig. 2: SED=46.0, LOF=49.0, HIF=51.0."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three exercise frequency categories shown on the x-axis of both charts?",
+    "answer": "SED, LOF, and HIF.",
+    "evidence_hint": "X-axis labels on both Fig. 1 and Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what did Cortright et al. (1997) observe in animals?",
+    "answer": "Female rats allowed spontaneous exercise lost less weight and body fat than males in spite of more negative exercise related energy balance.",
+    "evidence_hint": "Right column text citing Cortright et al., 1997."
+  },
+  {
+    "level": "L2",
+    "question": "According to Ballor and Keesey (1991), how does the resting rate of fat oxidation adjusted for FFM compare between genders?",
+    "answer": "It is lower in females than in males.",
+    "evidence_hint": "Right column text citing Ballor and Keesey, 1991."
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say about catecholamine-induced lipolysis in females versus males?",
+    "answer": "It is lower in females than in males.",
+    "evidence_hint": "Right column text discussing physiological differences."
+  },
+  {
+    "level": "L2",
+    "question": "Which study is cited for the claim that sufficient frequency of leisure exercise in females prevents excess fat?",
+    "answer": "Suzuki et al., 1998",
+    "evidence_hint": "Right column text citing Suzuki et al., 1998."
+  },
+  {
+    "level": "L2",
+    "question": "Which study is cited for longitudinal changes in aerobic fitness and fatness?",
+    "answer": "Campaigne, 1990",
+    "evidence_hint": "Right column text citing Campaigne, 1990."
+  },
+  {
+    "level": "L2",
+    "question": "What is the VO2max value for the female group that has a percent fat of 28.9?",
+    "answer": "45.0",
+    "evidence_hint": "Percent fat 28.9 is HIF Female (Fig 1). HIF Female VO2max is 45.0 (Fig 2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent fat value for the male group that has a VO2max of 51.0?",
+    "answer": "18.5",
+    "evidence_hint": "VO2max 51.0 is HIF Male (Fig 2). HIF Male percent fat is 18.5 (Fig 1)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the VO2max value for the male group that has a percent fat of 18.6?",
+    "answer": "49.0",
+    "evidence_hint": "Percent fat 18.6 is LOF Male (Fig 1). LOF Male VO2max is 49.0 (Fig 2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent fat value for the female group that has a VO2max of 44.0?",
+    "answer": "33.8",
+    "evidence_hint": "VO2max 44.0 is LOF Female (Fig 2). LOF Female percent fat is 33.8 (Fig 1)."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, what symbols are displayed above the HIF Female bar?",
+    "answer": "‡; b",
+    "evidence_hint": "Visual inspection of the black bar above 'HIF' in Fig. 1."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 1, what symbol is displayed above the LOF Male bar?",
+    "answer": "‡",
+    "evidence_hint": "Visual inspection of the white bar above 'LOF' in Fig. 1."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what symbol is displayed above the LOF Female bar?",
+    "answer": "‡",
+    "evidence_hint": "Visual inspection of the black bar above 'LOF' in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Fig. 2, what symbol is displayed above the HIF Male bar?",
+    "answer": "‡",
+    "evidence_hint": "Visual inspection of the white bar above 'HIF' in Fig. 2."
+  },
+  {
+    "level": "L2",
+    "question": "What does the text state about the aerobic power of HIF females compared to SED females?",
+    "answer": "It was higher in HIF females both because of higher oxygen consumption capacity of their FFM and because of a lower percent body fat.",
+    "evidence_hint": "Right column text discussing HIF females."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why might heavy LOF females not be able to impinge on their body weight?",
+    "answer": "They may not be able to comfortably sustain exercise of sufficiently high intensity.",
+    "evidence_hint": "Right column text discussing heavy LOF females."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in percent fat between SED females and SED males?",
+    "answer": "9.4",
+    "evidence_hint": "Fig 1: SED Female (35.6) - SED Male (26.2) = 9.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in percent fat between LOF females and LOF males?",
+    "answer": "15.2",
+    "evidence_hint": "Fig 1: LOF Female (33.8) - LOF Male (18.6) = 15.2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in percent fat between HIF females and HIF males?",
+    "answer": "10.4",
+    "evidence_hint": "Fig 1: HIF Female (28.9) - HIF Male (18.5) = 10.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in VO2max between SED males and SED females?",
+    "answer": "10.0",
+    "evidence_hint": "Fig 2: SED Male (46.0) - SED Female (36.0) = 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in VO2max between LOF males and LOF females?",
+    "answer": "5.0",
+    "evidence_hint": "Fig 2: LOF Male (49.0) - LOF Female (44.0) = 5.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference in VO2max between HIF males and HIF females?",
+    "answer": "6.0",
+    "evidence_hint": "Fig 2: HIF Male (51.0) - HIF Female (45.0) = 6.0."
+  },
+  {
+    "level": "L3",
+    "question": "How much does percent fat decrease for females from the SED group to the LOF group?",
+    "answer": "1.8",
+    "evidence_hint": "Fig 1: SED Female (35.6) - LOF Female (33.8) = 1.8."
+  },
+  {
+    "level": "L3",
+    "question": "How much does percent fat decrease for females from the LOF group to the HIF group?",
+    "answer": "4.9",
+    "evidence_hint": "Fig 1: LOF Female (33.8) - HIF Female (28.9) = 4.9."
+  },
+  {
+    "level": "L3",
+    "question": "How much does percent fat decrease for males from the SED group to the LOF group?",
+    "answer": "7.6",
+    "evidence_hint": "Fig 1: SED Male (26.2) - LOF Male (18.6) = 7.6."
+  },
+  {
+    "level": "L3",
+    "question": "How much does percent fat decrease for males from the LOF group to the HIF group?",
+    "answer": "0.1",
+    "evidence_hint": "Fig 1: LOF Male (18.6) - HIF Male (18.5) = 0.1."
+  },
+  {
+    "level": "L3",
+    "question": "How much does VO2max increase for females from the SED group to the LOF group?",
+    "answer": "8.0",
+    "evidence_hint": "Fig 2: LOF Female (44.0) - SED Female (36.0) = 8.0."
+  },
+  {
+    "level": "L3",
+    "question": "How much does VO2max increase for females from the LOF group to the HIF group?",
+    "answer": "1.0",
+    "evidence_hint": "Fig 2: HIF Female (45.0) - LOF Female (44.0) = 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "How much does VO2max increase for males from the SED group to the LOF group?",
+    "answer": "3.0",
+    "evidence_hint": "Fig 2: LOF Male (49.0) - SED Male (46.0) = 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "How much does VO2max increase for males from the LOF group to the HIF group?",
+    "answer": "2.0",
+    "evidence_hint": "Fig 2: HIF Male (51.0) - LOF Male (49.0) = 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which gender shows a larger absolute decrease in percent fat from SED to LOF?",
+    "answer": "Males",
+    "evidence_hint": "Males decrease by 7.6 (26.2 - 18.6), while females decrease by 1.8 (35.6 - 33.8)."
+  },
+  {
+    "level": "L3",
+    "question": "Which gender shows a larger absolute increase in VO2max from SED to LOF?",
+    "answer": "Females",
+    "evidence_hint": "Females increase by 8.0 (44.0 - 36.0), while males increase by 3.0 (49.0 - 46.0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percent fat values for all three female groups combined?",
+    "answer": "98.3",
+    "evidence_hint": "Fig 1: 35.6 + 33.8 + 28.9 = 98.3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the percent fat values for all three male groups combined?",
+    "answer": "63.3",
+    "evidence_hint": "Fig 1: 26.2 + 18.6 + 18.5 = 63.3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the VO2max values for all three female groups combined?",
+    "answer": "125.0",
+    "evidence_hint": "Fig 2: 36.0 + 44.0 + 45.0 = 125.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the VO2max values for all three male groups combined?",
+    "answer": "146.0",
+    "evidence_hint": "Fig 2: 46.0 + 49.0 + 51.0 = 146.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of SED female percent fat to SED male percent fat, rounded to two decimal places?",
+    "answer": "1.36",
+    "evidence_hint": "Fig 1: 35.6 / 26.2 = 1.358..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of HIF male VO2max to HIF female VO2max, rounded to two decimal places?",
+    "answer": "1.13",
+    "evidence_hint": "Fig 2: 51.0 / 45.0 = 1.133..."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the female groups by percent fat from highest to lowest.",
+    "answer": "SED, LOF, HIF",
+    "evidence_hint": "Fig 1: SED (35.6) > LOF (33.8) > HIF (28.9)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the male groups by VO2max from lowest to highest.",
+    "answer": "SED, LOF, HIF",
+    "evidence_hint": "Fig 2: SED (46.0) < LOF (49.0) < HIF (51.0)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the percent fat for LOF males higher or lower than that of HIF males?",
+    "answer": "Higher",
+    "evidence_hint": "Fig 1: LOF Male is 18.6, HIF Male is 18.5."
+  },
+  {
+    "level": "L3",
+    "question": "Is the VO2max for LOF females higher or lower than that of SED males?",
+    "answer": "Lower",
+    "evidence_hint": "Fig 2: LOF Female is 44.0, SED Male is 46.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific group has the highest overall percent fat across both genders?",
+    "answer": "SED Female",
+    "evidence_hint": "Fig 1: 35.6 is the highest value shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific group has the lowest overall percent fat across both genders?",
+    "answer": "HIF Male",
+    "evidence_hint": "Fig 1: 18.5 is the lowest value shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific group has the highest overall VO2max across both genders?",
+    "answer": "HIF Male",
+    "evidence_hint": "Fig 2: 51.0 is the highest value shown."
+  },
+  {
+    "level": "L3",
+    "question": "Which specific group has the lowest overall VO2max across both genders?",
+    "answer": "SED Female",
+    "evidence_hint": "Fig 2: 36.0 is the lowest value shown."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 1, what is the average percent fat for the SED category (combining male and female)?",
+    "answer": "30.9",
+    "evidence_hint": "Fig 1: (35.6 + 26.2) / 2 = 30.9."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 1, what is the average percent fat for the LOF category (combining male and female)?",
+    "answer": "26.2",
+    "evidence_hint": "Fig 1: (33.8 + 18.6) / 2 = 26.2."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 1, what is the average percent fat for the HIF category (combining male and female)?",
+    "answer": "23.7",
+    "evidence_hint": "Fig 1: (28.9 + 18.5) / 2 = 23.7."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, what is the average VO2max for the SED category (combining male and female)?",
+    "answer": "41.0",
+    "evidence_hint": "Fig 2: (36.0 + 46.0) / 2 = 41.0."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, what is the average VO2max for the LOF category (combining male and female)?",
+    "answer": "46.5",
+    "evidence_hint": "Fig 2: (44.0 + 49.0) / 2 = 46.5."
+  },
+  {
+    "level": "L3",
+    "question": "In Fig. 2, what is the average VO2max for the HIF category (combining male and female)?",
+    "answer": "48.0",
+    "evidence_hint": "Fig 2: (45.0 + 51.0) / 2 = 48.0."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 1, does exercise frequency have a strictly decreasing relationship with percent fat for both genders?",
+    "answer": "Yes, percent fat decreases from SED to LOF to HIF for both males and females.",
+    "evidence_hint": "Fig 1: Females (35.6 -> 33.8 -> 28.9) and Males (26.2 -> 18.6 -> 18.5)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Fig. 2, does exercise frequency have a strictly increasing relationship with VO2max for both genders?",
+    "answer": "Yes, VO2max increases from SED to LOF to HIF for both males and females.",
+    "evidence_hint": "Fig 2: Females (36.0 -> 44.0 -> 45.0) and Males (46.0 -> 49.0 -> 51.0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage decrease in percent fat for males from SED to HIF, rounded to one decimal place?",
+    "answer": "29.4%",
+    "evidence_hint": "Fig 1: (26.2 - 18.5) / 26.2 = 7.7 / 26.2 = 0.2938..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in VO2max for females from SED to HIF?",
+    "answer": "25%",
+    "evidence_hint": "Fig 2: (45.0 - 36.0) / 36.0 = 9.0 / 36.0 = 0.25."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text explain the lower absolute intensity of work and caloric expenditure in females at the same perceived level of exertion?",
+    "answer": "It is due to their low VO2 max.",
+    "evidence_hint": "Right column text: 'because of their low VO2 max, at the same perceived level of exertion... the absolute intensity of work and the caloric expenditure will be lower in females than in males.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest percent fat values shown in Fig. 1?",
+    "answer": "17.1",
+    "evidence_hint": "Fig 1: Highest is 35.6 (SED Female), lowest is 18.5 (HIF Male). 35.6 - 18.5 = 17.1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest VO2max values shown in Fig. 2?",
+    "answer": "15.0",
+    "evidence_hint": "Fig 2: Highest is 51.0 (HIF Male), lowest is 36.0 (SED Female). 51.0 - 36.0 = 15.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which exercise frequency group shows the largest gender gap in percent fat?",
+    "answer": "LOF",
+    "evidence_hint": "Fig 1 differences: SED=9.4, LOF=15.2, HIF=10.4. LOF is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Which exercise frequency group shows the smallest gender gap in percent fat?",
+    "answer": "SED",
+    "evidence_hint": "Fig 1 differences: SED=9.4, LOF=15.2, HIF=10.4. SED is the smallest."
+  },
+  {
+    "level": "L3",
+    "question": "Which exercise frequency group shows the largest gender gap in VO2max?",
+    "answer": "SED",
+    "evidence_hint": "Fig 2 differences: SED=10.0, LOF=5.0, HIF=6.0. SED is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "Which exercise frequency group shows the smallest gender gap in VO2max?",
+    "answer": "LOF",
+    "evidence_hint": "Fig 2 differences: SED=10.0, LOF=5.0, HIF=6.0. LOF is the smallest."
+  },
+  {
+    "level": "L3",
+    "question": "According to Campaigne (1990), how do initial values relate to changes in aerobic fitness and fatness with low-intensity training?",
+    "answer": "They are inversely related: the least fit show the greatest improvement in aerobic fitness, and the obese show the least reduction in body fat.",
+    "evidence_hint": "Right column text citing Campaigne, 1990."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text state that LOF females achieved significant decreases in percent body fat compared to SED females?",
+    "answer": "No, it states the physical activities were not sufficient to result in significant decreases in percent body fat compared to SED females.",
+    "evidence_hint": "Right column text: 'were not sufficient to result in significant decreases in percent body fat compared to that in SED females.'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, which female group was the only one to have significantly lower body fat than SED females?",
+    "answer": "Females reporting participation in three or more exercise sessions per week (HIF females).",
+    "evidence_hint": "Right column text: 'Only females reporting participation in three or more exercise sessions per week had significantly lower body fat than SED females.'"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "Dancing Crew",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What month and year does the timesheet cover?",
+    "answer": "February 2027",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Employee Id for Jane Doe?",
+    "answer": "1234",
+    "evidence_hint": "First row under Main Crew, Employee Id column."
+  },
+  {
+    "level": "L1",
+    "question": "What is Mia Chen's Category?",
+    "answer": "First Dancer",
+    "evidence_hint": "Row for Mia Chen, Category column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rate for Jamal Williams?",
+    "answer": "5.00",
+    "evidence_hint": "Row for Jamal Williams, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "How many Total Hours did Sasha Volkov work?",
+    "answer": "16",
+    "evidence_hint": "Row for Sasha Volkov, Total Hours column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total for Toby Park?",
+    "answer": "28.00",
+    "evidence_hint": "Row for Toby Park, Total column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Employee Name for Id 1245?",
+    "answer": "Marcus Thompson",
+    "evidence_hint": "Row with Employee Id 1245, Employee Name column."
+  },
+  {
+    "level": "L1",
+    "question": "What is Felix Lindberg's Category?",
+    "answer": "Featured Dancer",
+    "evidence_hint": "Row for Felix Lindberg, Category column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rate for Rina Okafor?",
+    "answer": "2.00",
+    "evidence_hint": "Row for Rina Okafor, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "How many Total Hours did Dante Novak work?",
+    "answer": "10",
+    "evidence_hint": "Row for Dante Novak, Total Hours column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total for Ravi Gupta?",
+    "answer": "18.00",
+    "evidence_hint": "Row for Ravi Gupta, Total column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Employee Id for Tariq Hassan?",
+    "answer": "1258",
+    "evidence_hint": "Row for Tariq Hassan, Employee Id column."
+  },
+  {
+    "level": "L1",
+    "question": "What is Leo Costa's Category?",
+    "answer": "Featured Dancer",
+    "evidence_hint": "Row for Leo Costa, Category column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rate for Freya Berg?",
+    "answer": "4.00",
+    "evidence_hint": "Row for Freya Berg, Rate column."
+  },
+  {
+    "level": "L1",
+    "question": "How many Total Hours did Celeste Torres work?",
+    "answer": "5",
+    "evidence_hint": "Row for Celeste Torres, Total Hours column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total for Maeve Brennan?",
+    "answer": "40.00",
+    "evidence_hint": "Row for Maeve Brennan, Total column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Employee Name for Id 1270?",
+    "answer": "Ezra Stein",
+    "evidence_hint": "Row with Employee Id 1270, Employee Name column."
+  },
+  {
+    "level": "L1",
+    "question": "What is Carlos Rivera's Category?",
+    "answer": "Corps Dancer",
+    "evidence_hint": "Row for Carlos Rivera, Category column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rate for Kenji Tanaka?",
+    "answer": "3.00",
+    "evidence_hint": "Row for Kenji Tanaka, Rate column."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Jane Doe work on Mon 8?",
+    "answer": "2",
+    "evidence_hint": "Row for Jane Doe, column for Mon 8."
+  },
+  {
+    "level": "L2",
+    "question": "On which day did Mia Chen work 2 hours?",
+    "answer": "Tue 9",
+    "evidence_hint": "Row for Mia Chen, scanning for the value 2."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Jamal Williams work on Wed 3?",
+    "answer": "1",
+    "evidence_hint": "Row for Jamal Williams, column for Wed 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total pay for the employee who worked 6 hours on Sun 21?",
+    "answer": "48.00",
+    "evidence_hint": "Find 6 in column Sun 21 (Sasha Volkov), then check Total column."
+  },
+  {
+    "level": "L2",
+    "question": "Which employee worked 3 hours on Thu 11?",
+    "answer": "Tariq Hassan",
+    "evidence_hint": "Scan column Thu 11 for the value 3."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Marcus Thompson work on Sat 6?",
+    "answer": "2",
+    "evidence_hint": "Row for Marcus Thompson, column for Sat 6."
+  },
+  {
+    "level": "L2",
+    "question": "On which day did Felix Lindberg work 6 hours?",
+    "answer": "Mon 15",
+    "evidence_hint": "Row for Felix Lindberg, scanning for the value 6."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Rina Okafor work on Sat 6?",
+    "answer": "3",
+    "evidence_hint": "Row for Rina Okafor, column for Sat 6."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total pay for the employee who worked 6 hours on Sat 20?",
+    "answer": "50.00",
+    "evidence_hint": "Find 6 in column Sat 20 (Dante Novak), then check Total column."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Ravi Gupta work on Thu 4?",
+    "answer": "2",
+    "evidence_hint": "Row for Ravi Gupta, column for Thu 4."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Tariq Hassan work on Thu 25?",
+    "answer": "6",
+    "evidence_hint": "Row for Tariq Hassan, column for Thu 25."
+  },
+  {
+    "level": "L2",
+    "question": "On which day did Leo Costa work 6 hours?",
+    "answer": "Mon 22",
+    "evidence_hint": "Row for Leo Costa, scanning for the value 6."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Freya Berg work on Sun 14?",
+    "answer": "3",
+    "evidence_hint": "Row for Freya Berg, column for Sun 14."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total pay for the employee who worked 2 hours on Sun 7?",
+    "answer": "25.00",
+    "evidence_hint": "Find 2 in column Sun 7 (Celeste Torres), then check Total column."
+  },
+  {
+    "level": "L2",
+    "question": "Which employee worked 3 hours on Fri 5?",
+    "answer": "Maeve Brennan",
+    "evidence_hint": "Scan column Fri 5 for the value 3."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Ezra Stein work on Sat 27?",
+    "answer": "3",
+    "evidence_hint": "Row for Ezra Stein, column for Sat 27."
+  },
+  {
+    "level": "L2",
+    "question": "On which day did Carlos Rivera work 2 hours?",
+    "answer": "Wed 3",
+    "evidence_hint": "Row for Carlos Rivera, scanning for the value 2."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Kenji Tanaka work on Tue 2?",
+    "answer": "3",
+    "evidence_hint": "Row for Kenji Tanaka, column for Tue 2."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Diego Morales work on Sun 14?",
+    "answer": "1",
+    "evidence_hint": "Row for Diego Morales, column for Sun 14."
+  },
+  {
+    "level": "L2",
+    "question": "Which employee worked 1 hour on Sat 20?",
+    "answer": "Jamal Williams",
+    "evidence_hint": "Scan column Sat 20 for the value 1."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Zara Ahmed work on Mon 8?",
+    "answer": "3",
+    "evidence_hint": "Row for Zara Ahmed, column for Mon 8."
+  },
+  {
+    "level": "L2",
+    "question": "On which day did Andre Dubois work 2 hours?",
+    "answer": "Mon 8",
+    "evidence_hint": "Row for Andre Dubois, scanning for the value 2."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Kwame Reyes work on Sat 13?",
+    "answer": "2",
+    "evidence_hint": "Row for Kwame Reyes, column for Sat 13."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate of the employee who worked 3 hours on Tue 2?",
+    "answer": "3.00",
+    "evidence_hint": "Find 3 in column Tue 2 (Kenji Tanaka), then check Rate column."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Leo Costa work on Mon 1?",
+    "answer": "2",
+    "evidence_hint": "Row for Leo Costa, column for Mon 1."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Mia Chen work on Fri 26?",
+    "answer": "1",
+    "evidence_hint": "Row for Mia Chen, column for Fri 26."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Jamal Williams work on Thu 18?",
+    "answer": "1",
+    "evidence_hint": "Row for Jamal Williams, column for Thu 18."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category of the employee who worked 6 hours on Mon 15?",
+    "answer": "Featured Dancer",
+    "evidence_hint": "Find 6 in column Mon 15 (Felix Lindberg), then check Category column."
+  },
+  {
+    "level": "L2",
+    "question": "Which Main Crew employee worked 3 hours on Mon 8?",
+    "answer": "Rina Okafor",
+    "evidence_hint": "Scan column Mon 8 in the Main Crew section for the value 3."
+  },
+  {
+    "level": "L2",
+    "question": "How many hours did Dante Novak work on Wed 3?",
+    "answer": "1",
+    "evidence_hint": "Row for Dante Novak, column for Wed 3."
+  },
+  {
+    "level": "L3",
+    "question": "Who has the highest Total Hours among the Main Crew?",
+    "answer": "Tariq Hassan",
+    "evidence_hint": "Compare Total Hours column for all Main Crew employees; Tariq Hassan has 23."
+  },
+  {
+    "level": "L3",
+    "question": "Who has the lowest Total Hours among the Staffers?",
+    "answer": "Luna Santos",
+    "evidence_hint": "Compare Total Hours column for all Staffers; Luna Santos has 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Total Hours for all Lead Dancers?",
+    "answer": "20",
+    "evidence_hint": "Add Total Hours for Jamal Williams (7), Rina Okafor (8), and Celeste Torres (5)."
+  },
+  {
+    "level": "L3",
+    "question": "Name all employees with a Rate of 5.00.",
+    "answer": "Jamal Williams, Dante Novak, Celeste Torres, Diego Morales, Zara Ahmed",
+    "evidence_hint": "Scan Rate column for 5.00 and list corresponding Employee Names."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay (Total) for all Backup Dancers combined?",
+    "answer": "34.00",
+    "evidence_hint": "Add Total for Luna Santos (9.00) and Zara Ahmed (25.00)."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees are categorized as \"First Dancer\"?",
+    "answer": "4",
+    "evidence_hint": "Count occurrences of 'First Dancer' in the Category column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Rate for the \"Second Dancer\" category?",
+    "answer": "3.00",
+    "evidence_hint": "Average Rates for Jane Doe (2.00), Dante Novak (5.00), Ravi Gupta (3.00), Tariq Hassan (2.00)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of hours worked by any employee on a single day?",
+    "answer": "6",
+    "evidence_hint": "Scan all daily hour cells; the highest number present is 6."
+  },
+  {
+    "level": "L3",
+    "question": "How many total hours were worked by all employees on Mon 1?",
+    "answer": "6",
+    "evidence_hint": "Sum values in column Mon 1: Leo Costa (2) + Freya Berg (2) + Maeve Brennan (1) + Carlos Rivera (1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total pay between the highest paid and lowest paid employee?",
+    "answer": "41.00",
+    "evidence_hint": "Highest Total is Dante Novak (50.00), lowest is Luna Santos (9.00). 50.00 - 9.00 = 41.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees worked on Sun 28?",
+    "answer": "5",
+    "evidence_hint": "Count non-empty cells in column Sun 28."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours worked by the Main Crew on Tue 9?",
+    "answer": "9",
+    "evidence_hint": "Sum values in column Tue 9 for Main Crew: Jane Doe (2) + Mia Chen (2) + Marcus Thompson (1) + Ravi Gupta (1) + Leo Costa (2) + Ezra Stein (1)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Staffer earned the highest Total pay?",
+    "answer": "Kenji Tanaka",
+    "evidence_hint": "Compare Total column for all Staffers; Kenji Tanaka has 27.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees have a Rate of 2.00?",
+    "answer": "6",
+    "evidence_hint": "Count occurrences of 2.00 in the Rate column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Total pay for all Corps Dancers?",
+    "answer": "108.00",
+    "evidence_hint": "Add Total for Carlos Rivera, Kenji Tanaka, Diego Morales, Andre Dubois, and Kwame Reyes."
+  },
+  {
+    "level": "L3",
+    "question": "Who worked more total hours: Sasha Volkov or Leo Costa?",
+    "answer": "They worked the same amount (16 hours)",
+    "evidence_hint": "Compare Total Hours for Sasha Volkov (16) and Leo Costa (16)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours worked by all Featured Dancers?",
+    "answer": "61",
+    "evidence_hint": "Sum Total Hours for Sasha Volkov, Toby Park, Felix Lindberg, Leo Costa, and Ezra Stein."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest Rate among the Main Crew?",
+    "answer": "2.00",
+    "evidence_hint": "Scan Rate column for Main Crew; the lowest value is 2.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many days did Jane Doe work in February 2027?",
+    "answer": "3",
+    "evidence_hint": "Count non-empty daily hour cells in Jane Doe's row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay for employees with Employee Ids between 1241 and 1245 inclusive?",
+    "answer": "136.00",
+    "evidence_hint": "Sum Total for Diego Morales, Sasha Volkov, Toby Park, Luna Santos, and Marcus Thompson."
+  },
+  {
+    "level": "L3",
+    "question": "Which day of the week is February 14, 2027?",
+    "answer": "Sun",
+    "evidence_hint": "Look at column 14 and read the day of the week above it."
+  },
+  {
+    "level": "L3",
+    "question": "How many hours did Tariq Hassan work in the first week (Days 1-7)?",
+    "answer": "5",
+    "evidence_hint": "Sum Tariq Hassan's hours from columns 1 to 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay for all Lead Dancers?",
+    "answer": "76.00",
+    "evidence_hint": "Sum Total for Jamal Williams (35.00), Rina Okafor (16.00), and Celeste Torres (25.00)."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees worked exactly 5 Total Hours?",
+    "answer": "5",
+    "evidence_hint": "Count occurrences of 5 in the Total Hours column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Total Hours for employees with a Rate of 4.00?",
+    "answer": "45",
+    "evidence_hint": "Sum Total Hours for Mia Chen, Toby Park, Freya Berg, Maeve Brennan, Andre Dubois, and Kwame Reyes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of days worked by any single employee in February 2027?",
+    "answer": "10",
+    "evidence_hint": "Count non-empty daily cells for each employee; Mia Chen and Marcus Thompson both worked 10 days."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours worked on Wed 10?",
+    "answer": "1",
+    "evidence_hint": "Sum values in column Wed 10 (only Sasha Volkov has 1)."
+  },
+  {
+    "level": "L3",
+    "question": "How many Staffers worked on Sun 7?",
+    "answer": "1",
+    "evidence_hint": "Count non-empty cells in column Sun 7 within the Staffers section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total Hours between the highest and lowest Featured Dancer?",
+    "answer": "9",
+    "evidence_hint": "Highest is 16 (Sasha Volkov/Leo Costa), lowest is 7 (Toby Park). 16 - 7 = 9."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees did not work any hours on the 15th?",
+    "answer": "18",
+    "evidence_hint": "Total employees (23) minus those who worked on Mon 15 (5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay for employees who worked on Sat 27?",
+    "answer": "135.00",
+    "evidence_hint": "Sum Total for Mia Chen, Tariq Hassan, Ezra Stein, and Kenji Tanaka."
+  },
+  {
+    "level": "L3",
+    "question": "Which category has the most employees?",
+    "answer": "Featured Dancer and Corps Dancer",
+    "evidence_hint": "Count employees per category; both have 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours worked by all employees on Fri 12?",
+    "answer": "8",
+    "evidence_hint": "Sum values in column Fri 12."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees have an Employee Id starting with \"125\"?",
+    "answer": "5",
+    "evidence_hint": "Count Employee Ids 1250, 1251, 1253, 1256, 1258."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Rates of all Backup Dancers?",
+    "answer": "8.00",
+    "evidence_hint": "Add Rate for Luna Santos (3.00) and Zara Ahmed (5.00)."
+  },
+  {
+    "level": "L3",
+    "question": "Which employee worked exactly 1 hour on 7 different days?",
+    "answer": "Jamal Williams",
+    "evidence_hint": "Count occurrences of '1' in daily cells for each employee; Jamal Williams has 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay for the Featured Dancer with the lowest Employee Id?",
+    "answer": "48.00",
+    "evidence_hint": "Lowest Id for Featured Dancer is 1242 (Sasha Volkov); Total is 48.00."
+  },
+  {
+    "level": "L3",
+    "question": "How many hours did the highest paid Staffer work on Thu 11?",
+    "answer": "2",
+    "evidence_hint": "Highest paid Staffer is Kenji Tanaka; check his hours on Thu 11."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours worked by employees with a Rate of 3.00?",
+    "answer": "51",
+    "evidence_hint": "Sum Total Hours for Sasha Volkov, Felix Lindberg, Ravi Gupta, Carlos Rivera, Kenji Tanaka, and Luna Santos."
+  },
+  {
+    "level": "L3",
+    "question": "Which employee has the highest Total pay among those who worked on Mon 1?",
+    "answer": "Maeve Brennan",
+    "evidence_hint": "Compare Total for Leo Costa, Freya Berg, Maeve Brennan, and Carlos Rivera."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Total Hours for the Backup Dancers?",
+    "answer": "4",
+    "evidence_hint": "Average Total Hours for Luna Santos (3) and Zara Ahmed (5)."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees worked on both Sat 13 and Sun 14?",
+    "answer": "0",
+    "evidence_hint": "Check intersection of employees working on Sat 13 and Sun 14; there are none."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay for all employees who worked exactly 10 Total Hours?",
+    "answer": "90.00",
+    "evidence_hint": "Sum Total for Dante Novak (50.00) and Maeve Brennan (40.00)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of hours Jane Doe worked on a single day?",
+    "answer": "2",
+    "evidence_hint": "Scan Jane Doe's daily hours; the highest value is 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Total Hours for all employees whose name starts with \"M\"?",
+    "answer": "34",
+    "evidence_hint": "Sum Total Hours for Mia Chen (11), Marcus Thompson (13), and Maeve Brennan (10)."
+  },
+  {
+    "level": "L3",
+    "question": "How many employees earned more than 40.00 in Total pay?",
+    "answer": "4",
+    "evidence_hint": "Count employees with Total > 40.00: Mia Chen, Sasha Volkov, Dante Novak, Tariq Hassan."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of hours worked by the Main Crew on Sun 21?",
+    "answer": "7",
+    "evidence_hint": "Sum values in column Sun 21 for Main Crew: Sasha Volkov (6) + Marcus Thompson (1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of hours worked by a Staffer on a single day?",
+    "answer": "3",
+    "evidence_hint": "Scan daily hours for all Staffers; the highest value is 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total pay for the employee who worked 3 hours on Sat 6 and 3 hours on Mon 8?",
+    "answer": "16.00",
+    "evidence_hint": "Identify Rina Okafor, then check her Total column."
+  },
+  {
+    "level": "L3",
+    "question": "How many total hours were worked by all employees in the last week (Days 22-28)?",
+    "answer": "42",
+    "evidence_hint": "Sum all daily hour values in columns 22 through 28."
+  }
+]

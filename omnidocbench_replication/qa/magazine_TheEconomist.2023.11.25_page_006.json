@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main headline at the top of the page?",
+    "answer": "From IONIQ 5 to robotaxi. Excellence goes autonomous.",
+    "evidence_hint": "Top of the page, large bold text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the caption for the top vehicle image?",
+    "answer": "IONIQ 5 robotaxi",
+    "evidence_hint": "Text located to the right of the top vehicle."
+  },
+  {
+    "level": "L1",
+    "question": "What is the caption for the bottom vehicle image?",
+    "answer": "IONIQ 5, 2022 World Car of the Year",
+    "evidence_hint": "Text superimposed on the bottom of the lower vehicle image."
+  },
+  {
+    "level": "L1",
+    "question": "What level of autonomous vehicle is the IONIQ 5 robotaxi?",
+    "answer": "It is a level 4 autonomous vehicle.",
+    "evidence_hint": "Body text: 'a level 4 autonomous vehicle'."
+  },
+  {
+    "level": "L1",
+    "question": "How many sensors does the robotaxi have?",
+    "answer": "More than 30 sensors.",
+    "evidence_hint": "Body text: 'More than 30 sensors including LiDAR'."
+  },
+  {
+    "level": "L1",
+    "question": "What specific type of sensor is explicitly named in the text?",
+    "answer": "LiDAR.",
+    "evidence_hint": "Body text: 'including LiDAR'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the detection angle of the robotaxi's computing system?",
+    "answer": "360°.",
+    "evidence_hint": "Body text: 'allows the robotaxi to detect 360°'."
+  },
+  {
+    "level": "L1",
+    "question": "In what city is the IONIQ 5 robotaxi set to launch?",
+    "answer": "Las Vegas.",
+    "evidence_hint": "Body text: 'set to launch in Las Vegas'."
+  },
+  {
+    "level": "L1",
+    "question": "When is the robotaxi set to launch?",
+    "answer": "During the first half of 2024.",
+    "evidence_hint": "Body text: 'during the first half of 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What company is introducing the IONIQ 5 robotaxi?",
+    "answer": "Hyundai.",
+    "evidence_hint": "Bold introductory text: 'Hyundai introduces the IONIQ 5 robotaxi.'"
+  },
+  {
+    "level": "L1",
+    "question": "What does the license plate on the top vehicle say?",
+    "answer": "NER 2023.",
+    "evidence_hint": "Visible on the front bumper of the top vehicle."
+  },
+  {
+    "level": "L1",
+    "question": "What is the IONIQ 5 proven worldwide for?",
+    "answer": "Its prowess in electrification and sustainability.",
+    "evidence_hint": "Body text: 'proven worldwide for its prowess in electrification and sustainability.'"
+  },
+  {
+    "level": "L1",
+    "question": "What text is bolded at the beginning of the main paragraph?",
+    "answer": "Hyundai introduces the IONIQ 5 robotaxi.",
+    "evidence_hint": "First line of the text block at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What does the disclaimer say about the images shown?",
+    "answer": "Computer generated images shown, and actual production model may vary.",
+    "evidence_hint": "Footer text, bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "Is the vehicle available for purchase according to the footer?",
+    "answer": "The vehicle is not available for purchase.",
+    "evidence_hint": "Footer text, bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What company logo appears in the bottom right corner?",
+    "answer": "HYUNDAI.",
+    "evidence_hint": "Logo at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What award did the IONIQ 5 win in 2022 according to the image caption?",
+    "answer": "World Car of the Year.",
+    "evidence_hint": "Caption on the bottom image."
+  },
+  {
+    "level": "L1",
+    "question": "What allows the robotaxi to make optimal decisions?",
+    "answer": "More than 30 sensors including LiDAR, and a computing system.",
+    "evidence_hint": "Body text: 'More than 30 sensors... and a computing system allows the robotaxi to... make optimal decisions.'"
+  },
+  {
+    "level": "L1",
+    "question": "What kind of DNA does the IONIQ 5 have according to the text?",
+    "answer": "Global award-winning DNA.",
+    "evidence_hint": "Body text: 'With its global award-winning DNA'."
+  },
+  {
+    "level": "L1",
+    "question": "What is Hyundai beginning production of?",
+    "answer": "The IONIQ 5 robotaxi.",
+    "evidence_hint": "Body text: 'Hyundai is beginning production of the IONIQ 5 robotaxi'."
+  },
+  {
+    "level": "L2",
+    "question": "Which vehicle model is shown in both the top and bottom images?",
+    "answer": "The IONIQ 5.",
+    "evidence_hint": "Cross-referencing the captions of both images which state 'IONIQ 5'."
+  },
+  {
+    "level": "L2",
+    "question": "Connect the 2022 award to the vehicle's DNA mentioned in the text.",
+    "answer": "The text mentions 'global award-winning DNA', which corresponds to the '2022 World Car of the Year' award shown in the bottom image caption.",
+    "evidence_hint": "Linking body text 'award-winning DNA' to the bottom image caption."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the vehicle in the top image and the launch date mentioned in the text?",
+    "answer": "The top image shows the 'IONIQ 5 robotaxi', which the text states is set to launch in Las Vegas during the first half of 2024.",
+    "evidence_hint": "Linking top image caption to the final sentence of the body text."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the driving capability of the level 4 autonomous vehicle?",
+    "answer": "It can 'drive without a driver.'",
+    "evidence_hint": "Combining 'level 4 autonomous vehicle' with the subsequent clause 'that can drive without a driver' in the same sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Combine the sensor count and the detection capability mentioned in the text.",
+    "answer": "The vehicle uses 'More than 30 sensors including LiDAR' to 'detect 360°'.",
+    "evidence_hint": "Linking the start and end of the third sentence in the body text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the captions of the two car images?",
+    "answer": "The top caption labels the car as 'IONIQ 5 robotaxi', while the bottom caption labels it 'IONIQ 5, 2022 World Car of the Year'.",
+    "evidence_hint": "Comparing the text of the two image captions."
+  },
+  {
+    "level": "L2",
+    "question": "Where is the Hyundai logo located relative to the purchase disclaimer?",
+    "answer": "The Hyundai logo is in the bottom right corner, while the purchase disclaimer is in the bottom left corner.",
+    "evidence_hint": "Spatial comparison of the footer elements."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text guarantee that the robotaxi will look exactly like the top image?",
+    "answer": "No, the footer disclaimer states 'Computer generated images shown, and actual production model may vary.'",
+    "evidence_hint": "Linking the top image to the footer disclaimer."
+  },
+  {
+    "level": "L2",
+    "question": "What journey is Hyundai beginning with the vehicle that won the 2022 World Car of the Year?",
+    "answer": "Hyundai is beginning a 'pivotal journey with the IONIQ 5 robotaxi'.",
+    "evidence_hint": "Linking the bottom image caption to the second sentence of the body text."
+  },
+  {
+    "level": "L2",
+    "question": "Link the bold introductory text to the company logo.",
+    "answer": "The bold text states 'Hyundai introduces the IONIQ 5 robotaxi', and the company logo 'HYUNDAI' appears at the bottom right.",
+    "evidence_hint": "Connecting the bold text subject to the visual logo."
+  },
+  {
+    "level": "L2",
+    "question": "What visual feature distinguishes the 'IONIQ 5 robotaxi' from the '2022 World Car of the Year' in the images?",
+    "answer": "The robotaxi has visible sensors and equipment on its roof and sides, which the standard IONIQ 5 lacks.",
+    "evidence_hint": "Visual comparison of the two vehicle images."
+  },
+  {
+    "level": "L2",
+    "question": "According to the page, what allows the vehicle launching in Las Vegas to detect 360°?",
+    "answer": "More than 30 sensors including LiDAR, and a computing system.",
+    "evidence_hint": "Linking the launch location sentence to the sensor capability sentence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the status of the vehicle that is set to launch in the first half of 2024 regarding consumer availability?",
+    "answer": "The footer states 'The vehicle is not available for purchase.'",
+    "evidence_hint": "Linking the launch date in the body text to the footer disclaimer."
+  },
+  {
+    "level": "L2",
+    "question": "Which image features a license plate, and what does it read?",
+    "answer": "The top image features a license plate reading 'NER 2023'.",
+    "evidence_hint": "Scanning both images for a license plate and reading its text."
+  },
+  {
+    "level": "L2",
+    "question": "How does the document connect 'electrification and sustainability' to 'autonomous' driving?",
+    "answer": "It states the IONIQ 5 is proven for electrification/sustainability, and from that foundation, 'Excellence goes autonomous' with the new robotaxi.",
+    "evidence_hint": "Linking the main headline to the first sentence of the body text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the background setting of the bottom image compared to the top image?",
+    "answer": "The bottom image has a plain concrete wall background, while the top image shows a city skyline in the distance.",
+    "evidence_hint": "Visual comparison of the backgrounds in both images."
+  },
+  {
+    "level": "L2",
+    "question": "Identify the two specific years mentioned on the page and their contexts.",
+    "answer": "2022 for the 'World Car of the Year' award, and 2024 for the launch in Las Vegas.",
+    "evidence_hint": "Scanning the entire page for four-digit years and extracting their context."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the sentence containing the word 'LiDAR'?",
+    "answer": "More than 30 sensors including LiDAR, and a computing system allows the robotaxi to detect 360° and make optimal decisions.",
+    "evidence_hint": "Locating 'LiDAR' and extracting the complete sentence."
+  },
+  {
+    "level": "L2",
+    "question": "Which paragraph mentions the location of the launch, and what is the location?",
+    "answer": "The final sentence of the main body text mentions the launch location is Las Vegas.",
+    "evidence_hint": "Locating the launch information within the text structure."
+  },
+  {
+    "level": "L2",
+    "question": "What phrase in the main headline corresponds to the 'level 4' capability mentioned in the body?",
+    "answer": "'Excellence goes autonomous' corresponds to the level 4 autonomous capability.",
+    "evidence_hint": "Linking the headline theme to the specific technical capability in the text."
+  },
+  {
+    "level": "L2",
+    "question": "How many sentences make up the main body text below the bold introduction?",
+    "answer": "Four sentences.",
+    "evidence_hint": "Counting the sentences in the main paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the Hyundai logo text at the bottom right?",
+    "answer": "Blue.",
+    "evidence_hint": "Visual inspection of the logo text color."
+  },
+  {
+    "level": "L2",
+    "question": "What color is the rectangle next to the Hyundai logo text?",
+    "answer": "Grey.",
+    "evidence_hint": "Visual inspection of the logo icon color."
+  },
+  {
+    "level": "L2",
+    "question": "What is the color of the vehicles shown in both images?",
+    "answer": "White.",
+    "evidence_hint": "Visual inspection of both vehicle images."
+  },
+  {
+    "level": "L2",
+    "question": "Which image shows the front of the vehicle?",
+    "answer": "The top image showing the IONIQ 5 robotaxi.",
+    "evidence_hint": "Visual analysis of vehicle orientation in the images."
+  },
+  {
+    "level": "L2",
+    "question": "Which image shows a pure side profile of the vehicle?",
+    "answer": "The bottom image showing the 2022 World Car of the Year.",
+    "evidence_hint": "Visual analysis of vehicle orientation in the images."
+  },
+  {
+    "level": "L2",
+    "question": "What punctuation ends the main headline?",
+    "answer": "A period after 'autonomous'.",
+    "evidence_hint": "Examining the punctuation of the top headline."
+  },
+  {
+    "level": "L2",
+    "question": "Is the word 'robotaxi' capitalized in the main headline?",
+    "answer": "No, it is lowercase.",
+    "evidence_hint": "Examining the casing in the main headline."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrasing of the disclaimer regarding the images?",
+    "answer": "Computer generated images shown, and actual production model may vary.",
+    "evidence_hint": "Extracting the exact first line of the footer."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact phrasing of the disclaimer regarding availability?",
+    "answer": "The vehicle is not available for purchase.",
+    "evidence_hint": "Extracting the exact second line of the footer."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is a human driver required to operate the IONIQ 5 robotaxi?",
+    "answer": "No, the text explicitly states it is 'a level 4 autonomous vehicle that can drive without a driver.'",
+    "evidence_hint": "Logical deduction based on the definition provided in the text."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer wants to buy the IONIQ 5 robotaxi shown in the top image today, can they?",
+    "answer": "No, the footer explicitly states 'The vehicle is not available for purchase.'",
+    "evidence_hint": "Applying the negative constraint from the footer to a hypothetical scenario."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the physical appearance of the cars in the top and bottom images; what major hardware addition is visible on the top car?",
+    "answer": "The top car has a large sensor suite on the roof and additional sensors on the front fenders and doors.",
+    "evidence_hint": "Visual comparison and reasoning about hardware differences."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the number of years between the IONIQ 5's World Car of the Year award and the planned launch of the robotaxi.",
+    "answer": "Two years, from 2022 to 2024.",
+    "evidence_hint": "Mathematical calculation using the two years mentioned on the page."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document state that the robotaxi has exactly 30 sensors?",
+    "answer": "No, it states it has 'More than 30 sensors'.",
+    "evidence_hint": "Evaluating the exact phrasing of a numerical claim."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of images showing the vehicle to images showing the company logo?",
+    "answer": "There are 2 images of the vehicle and 1 image of the company logo, so the ratio is 2:1.",
+    "evidence_hint": "Counting visual elements and calculating a ratio."
+  },
+  {
+    "level": "L3",
+    "question": "Which words in the main headline start with a capital letter?",
+    "answer": "'From', 'IONIQ', and 'Excellence'.",
+    "evidence_hint": "Structural text analysis of the main headline."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'robotaxi' appear in the main body text (including the bold intro)?",
+    "answer": "Four times.",
+    "evidence_hint": "Counting occurrences of a specific word in a specific text block."
+  },
+  {
+    "level": "L3",
+    "question": "What is the spatial relationship between the bold text and the rest of the body paragraph?",
+    "answer": "The bold text 'Hyundai introduces the IONIQ 5 robotaxi.' serves as a standalone introductory line directly above the main body paragraph.",
+    "evidence_hint": "Analyzing the layout and formatting of the text block."
+  },
+  {
+    "level": "L3",
+    "question": "Is the city skyline visible in the top image or the bottom image?",
+    "answer": "The city skyline is visible in the background of the top image.",
+    "evidence_hint": "Visual analysis of image backgrounds."
+  },
+  {
+    "level": "L3",
+    "question": "Deduce the primary purpose of the LiDAR mentioned in the text.",
+    "answer": "It is part of the sensor suite that allows the robotaxi to 'detect 360° and make optimal decisions.'",
+    "evidence_hint": "Logical deduction linking a specific component to its stated function."
+  },
+  {
+    "level": "L3",
+    "question": "What implies that the IONIQ 5 was already a successful vehicle before becoming a robotaxi?",
+    "answer": "The text mentions it is 'proven worldwide', has 'global award-winning DNA', and the caption notes it was the '2022 World Car of the Year'.",
+    "evidence_hint": "Synthesizing multiple positive claims to support a conclusion."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text mention the price of the IONIQ 5 robotaxi?",
+    "answer": "No, it does not mention a price, and states it is not available for purchase.",
+    "evidence_hint": "Evaluating the presence of specific information (negative constraint)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the main body text (left, center, or right)?",
+    "answer": "Left-aligned.",
+    "evidence_hint": "Analyzing the typographical layout of the text block."
+  },
+  {
+    "level": "L3",
+    "question": "Where is the text 'IONIQ 5 robotaxi' located in relation to the top vehicle?",
+    "answer": "It is located to the right of the vehicle, superimposed on the road/background.",
+    "evidence_hint": "Spatial analysis of text placement within an image."
+  },
+  {
+    "level": "L3",
+    "question": "Where is the text 'IONIQ 5, 2022 World Car of the Year' located?",
+    "answer": "It is superimposed directly on the bottom left area of the lower image.",
+    "evidence_hint": "Spatial analysis of text placement within an image."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the disclaimer, why might the vehicle launching in Las Vegas look different from the top image?",
+    "answer": "Because the images shown are 'Computer generated' and the 'actual production model may vary.'",
+    "evidence_hint": "Logical deduction applying the disclaimer to the visual content."
+  },
+  {
+    "level": "L3",
+    "question": "How many degrees of detection does the computing system lack?",
+    "answer": "Zero degrees, as it can 'detect 360°', which is a full circle.",
+    "evidence_hint": "Mathematical reasoning based on the stated detection angle."
+  },
+  {
+    "level": "L3",
+    "question": "What word in the text indicates that the transition to a robotaxi is a crucial or significant step for Hyundai?",
+    "answer": "The word 'pivotal' in the phrase 'pivotal journey'.",
+    "evidence_hint": "Semantic analysis of the vocabulary used in the text."
+  },
+  {
+    "level": "L3",
+    "question": "Which vehicle has a visible front grille area and license plate in the provided images?",
+    "answer": "The top vehicle, the IONIQ 5 robotaxi.",
+    "evidence_hint": "Visual analysis comparing specific features of both images."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct paragraphs are in the main body text section, excluding the bold header?",
+    "answer": "One continuous paragraph.",
+    "evidence_hint": "Structural analysis of the text block."
+  },
+  {
+    "level": "L3",
+    "question": "Count the number of times the brand name 'Hyundai' appears in the text (excluding the logo).",
+    "answer": "Three times: in the bold intro, in the second sentence of the body, and in the final sentence.",
+    "evidence_hint": "Scanning and counting specific word occurrences."
+  },
+  {
+    "level": "L3",
+    "question": "Which ordinal number is written as a word in the text?",
+    "answer": "The word 'first' in the phrase 'first half of 2024'.",
+    "evidence_hint": "Linguistic analysis identifying number formats."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only punctuation mark used in the bold introductory sentence?",
+    "answer": "A period.",
+    "evidence_hint": "Typographical analysis of a specific sentence."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document provide the exact month of the launch in Las Vegas?",
+    "answer": "No, it only specifies 'during the first half of 2024'.",
+    "evidence_hint": "Evaluating the specificity of temporal information provided."
+  },
+  {
+    "level": "L3",
+    "question": "What visual element separates the main headline from the body text?",
+    "answer": "The two images of the vehicles are placed between the main headline and the body text.",
+    "evidence_hint": "Structural analysis of the page layout."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Hyundai logo at the bottom right accompanied by a slogan?",
+    "answer": "No, it is just the grey rectangular icon and the blue word 'HYUNDAI'.",
+    "evidence_hint": "Visual analysis of the logo area for negative constraints."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of wheels visible on the vehicle in the bottom image?",
+    "answer": "Two wheels are visible in the side profile.",
+    "evidence_hint": "Counting visual elements within a specific image."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of wheels visible on the vehicle in the top image?",
+    "answer": "Three wheels are visible from the front-quarter angle.",
+    "evidence_hint": "Counting visual elements within a specific image."
+  },
+  {
+    "level": "L3",
+    "question": "Which image has a darker overall tone and background?",
+    "answer": "The bottom image with the concrete wall.",
+    "evidence_hint": "Visual comparison of image aesthetics."
+  },
+  {
+    "level": "L3",
+    "question": "What is the grammatical subject of the sentence that mentions 'Las Vegas'?",
+    "answer": "'Hyundai' is the subject of the main clause 'Hyundai is beginning production...'",
+    "evidence_hint": "Grammatical analysis of a specific sentence."
+  },
+  {
+    "level": "L3",
+    "question": "How does the document visually emphasize the name of the new vehicle in the body text?",
+    "answer": "It uses bold text for the introductory sentence: 'Hyundai introduces the IONIQ 5 robotaxi.'",
+    "evidence_hint": "Analyzing typographical emphasis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the 'DNA' mentioned and the bottom image?",
+    "answer": "The 'global award-winning DNA' refers to the '2022 World Car of the Year' award shown in the bottom image.",
+    "evidence_hint": "Synthesizing text concepts with visual captions."
+  },
+  {
+    "level": "L3",
+    "question": "If the robotaxi detects an obstacle behind it, is it within its detection range?",
+    "answer": "Yes, because it has a '360°' detection capability.",
+    "evidence_hint": "Logical deduction applying a technical specification to a scenario."
+  },
+  {
+    "level": "L3",
+    "question": "What two core strengths of the original IONIQ 5 are carried over into the robotaxi, according to the text?",
+    "answer": "Electrification and sustainability.",
+    "evidence_hint": "Extracting and categorizing concepts from the text."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters are in the license plate of the top vehicle, including the space?",
+    "answer": "Eight characters: 'NER 2023'.",
+    "evidence_hint": "Counting characters in a specific visual element."
+  },
+  {
+    "level": "L3",
+    "question": "Is the word 'autonomous' used as a noun or an adjective in the main headline?",
+    "answer": "It is used as an adjective in the phrase 'Excellence goes autonomous'.",
+    "evidence_hint": "Grammatical analysis of the headline."
+  },
+  {
+    "level": "L3",
+    "question": "Which vehicle image overlaps the other?",
+    "answer": "The bottom image of the standard IONIQ 5 overlaps the bottom-left corner of the top image of the robotaxi.",
+    "evidence_hint": "Visual structural analysis of image layering."
+  },
+  {
+    "level": "L3",
+    "question": "What color is the text of the main headline?",
+    "answer": "Dark grey or black.",
+    "evidence_hint": "Visual analysis of typography color."
+  },
+  {
+    "level": "L3",
+    "question": "What color is the text of the image captions?",
+    "answer": "White.",
+    "evidence_hint": "Visual analysis of typography color."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any human figures visible in the images?",
+    "answer": "No, there are no human figures visible.",
+    "evidence_hint": "Scanning images for negative constraints."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest numerical digit present in the main body text?",
+    "answer": "The digit '6' in '360°'.",
+    "evidence_hint": "Scanning and comparing all numerical digits in the text block."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest numerical digit present in the main body text?",
+    "answer": "The digit '0' in '30', '360°', and '2024'.",
+    "evidence_hint": "Scanning and comparing all numerical digits in the text block."
+  },
+  {
+    "level": "L3",
+    "question": "Does the text state that the robotaxi is fully electric?",
+    "answer": "It implies it by stating the IONIQ 5 is proven for 'electrification', but does not use the exact phrase 'fully electric'.",
+    "evidence_hint": "Evaluating exact phrasing versus implied meaning."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural layout of the footer text?",
+    "answer": "Two lines of small text stacked vertically on the left side.",
+    "evidence_hint": "Structural analysis of the footer layout."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the number '5' appear on the entire page?",
+    "answer": "Seven times (Headline: 1, Top caption: 1, Bottom caption: 1, Bold text: 1, Body text: 3).",
+    "evidence_hint": "Comprehensive scanning and counting across all text elements."
+  },
+  {
+    "level": "L3",
+    "question": "What is the only city mentioned on the page?",
+    "answer": "Las Vegas.",
+    "evidence_hint": "Categorizing proper nouns to identify locations."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the computing system separate from the sensors?",
+    "answer": "The text says 'More than 30 sensors including LiDAR, and a computing system', implying they are distinct components that work together.",
+    "evidence_hint": "Logical deduction based on sentence structure and conjunctions."
+  },
+  {
+    "level": "L3",
+    "question": "What is the visual difference between the roof of the car in the top image and the car in the bottom image?",
+    "answer": "The top car has a prominent blue-topped cylindrical sensor and a roof rack structure, while the bottom car has a flat, smooth roof.",
+    "evidence_hint": "Detailed visual comparison of specific vehicle parts."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document contain any social media icons or website URLs?",
+    "answer": "No, there are no URLs or social media icons present.",
+    "evidence_hint": "Scanning the entire page for specific types of visual/textual elements (negative constraint)."
+  }
+]

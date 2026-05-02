@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the report mentioned at the top of the page?",
+    "answer": "Employment and Social Developments in Europe 2024.",
+    "evidence_hint": "Top header text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "68.",
+    "evidence_hint": "Bottom center page number."
+  },
+  {
+    "level": "L1",
+    "question": "What does the coefficient of variation measure variation relative to?",
+    "answer": "It measures variation relative to the mean rather than in absolute terms.",
+    "evidence_hint": "First paragraph, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the convergence that assesses whether worse-performing countries improve faster over time?",
+    "answer": "Beta convergence.",
+    "evidence_hint": "Section header and second paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical model is used to estimate Beta convergence?",
+    "answer": "A logarithmic regression model.",
+    "evidence_hint": "Third paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "In the regression model equation, what does yi,t represent?",
+    "answer": "The indicator value in country i at a time t.",
+    "evidence_hint": "Text below the regression equation."
+  },
+  {
+    "level": "L1",
+    "question": "What does εi,t represent in the logarithmic regression model?",
+    "answer": "The error term.",
+    "evidence_hint": "Text below the regression equation."
+  },
+  {
+    "level": "L1",
+    "question": "What term is used in the report whenever beta convergence is analysed?",
+    "answer": "Catching-up.",
+    "evidence_hint": "Fourth paragraph, last sentence."
+  },
+  {
+    "level": "L1",
+    "question": "Give an example of a maximisation indicator mentioned in the text.",
+    "answer": "Employment rate.",
+    "evidence_hint": "Direction of convergence section, first sentence."
+  },
+  {
+    "level": "L1",
+    "question": "Give an example of a minimisation indicator mentioned in the text.",
+    "answer": "AROPE.",
+    "evidence_hint": "Direction of convergence section, first sentence."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Chart A2.1?",
+    "answer": "Convergence patterns of economic gains differed across NUTS2 regions.",
+    "evidence_hint": "Chart A2.1 title."
+  },
+  {
+    "level": "L1",
+    "question": "What unit is used for GDP per capita in Chart A2.1?",
+    "answer": "EUR.",
+    "evidence_hint": "Chart A2.1 subtitle."
+  },
+  {
+    "level": "L1",
+    "question": "Which axis does the 'Average' line use in Chart A2.1?",
+    "answer": "Left axis.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L1",
+    "question": "Which axis does the 'Coeff of variation' line use in Chart A2.1?",
+    "answer": "Right axis.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the left axis of Chart A2.1?",
+    "answer": "40000.",
+    "evidence_hint": "Chart A2.1 left y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the right axis of Chart A2.1?",
+    "answer": "80.",
+    "evidence_hint": "Chart A2.1 right y-axis."
+  },
+  {
+    "level": "L1",
+    "question": "What is the source of the data for Chart A2.1?",
+    "answer": "DG EMPL calculations based on Eurostat dataset nama_10r_2gdp.",
+    "evidence_hint": "Source note below Chart A2.1."
+  },
+  {
+    "level": "L1",
+    "question": "What does the standard deviation measure according to the chart's note?",
+    "answer": "Cross-regional variation.",
+    "evidence_hint": "Note below Chart A2.1."
+  },
+  {
+    "level": "L1",
+    "question": "What type of values are the EU average levels in the chart note?",
+    "answer": "Unweighted values representing an average NUTS2 region.",
+    "evidence_hint": "Note below Chart A2.1."
+  },
+  {
+    "level": "L1",
+    "question": "What happens if countries with better initial outcomes improve faster than others over time?",
+    "answer": "This signifies divergence.",
+    "evidence_hint": "Second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "How does a 50% increase in GDP per capita in all countries affect the coefficient of variation?",
+    "answer": "It would not change the value, as the coefficient is insensitive to level changes.",
+    "evidence_hint": "First paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What two conditions must the estimated regression coefficient β meet for beta convergence to exist?",
+    "answer": "It must be statistically significant and negative.",
+    "evidence_hint": "Fourth paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "How is 'upward convergence' defined for a minimisation indicator like AROPE?",
+    "answer": "Convergence accompanied by a decrease in the mean for the indicator.",
+    "evidence_hint": "Direction of convergence section."
+  },
+  {
+    "level": "L2",
+    "question": "How is 'downward convergence' defined for a maximisation indicator?",
+    "answer": "Convergence where the mean EU outcome deteriorates, meaning a decrease in the mean.",
+    "evidence_hint": "Direction of convergence section."
+  },
+  {
+    "level": "L2",
+    "question": "What two goals define upward convergence from an EU policy-making perspective?",
+    "answer": "Improvement in average outcomes at EU level accompanied by reduced geographical disparities.",
+    "evidence_hint": "Direction of convergence section, last sentence."
+  },
+  {
+    "level": "L2",
+    "question": "In Chart A2.1, what three metrics are plotted over time?",
+    "answer": "Average, Standard deviation, and Coeff of variation.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L2",
+    "question": "What are the start and end years shown on the x-axis of Chart A2.1?",
+    "answer": "2007 and 2021.",
+    "evidence_hint": "Chart A2.1 x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "Which two lines in Chart A2.1 are measured against the left axis?",
+    "answer": "Average and Standard deviation.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between the labeled years on the x-axis of Chart A2.1?",
+    "answer": "Two years (e.g., 2007, 2009, 2011).",
+    "evidence_hint": "Chart A2.1 x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between the tick marks on the right axis of Chart A2.1?",
+    "answer": "10 units, ranging from 0 to 80.",
+    "evidence_hint": "Chart A2.1 right y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the interval between the tick marks on the left axis of Chart A2.1?",
+    "answer": "5000 units, ranging from 0 to 40000.",
+    "evidence_hint": "Chart A2.1 left y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "According to the chart subtitle, how is cross-regional variation measured?",
+    "answer": "By standard deviation and coefficient of variation.",
+    "evidence_hint": "Chart A2.1 subtitle."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the text and the chart subtitle, what does the coefficient of variation adjust the standard deviation by?",
+    "answer": "By developments in outcome mean over time, or average EU GDP.",
+    "evidence_hint": "First paragraph and Chart A2.1 subtitle."
+  },
+  {
+    "level": "L2",
+    "question": "What does Δyi,t represent in the context of the logarithmic regression model?",
+    "answer": "The growth rate of the indicator at time t.",
+    "evidence_hint": "Text below the regression equation."
+  },
+  {
+    "level": "L2",
+    "question": "Which two coefficients are to be estimated in the beta convergence regression model?",
+    "answer": "α and β.",
+    "evidence_hint": "Text below the regression equation."
+  },
+  {
+    "level": "L2",
+    "question": "If the mean EU outcome for employment rate increases alongside convergence, what is this pattern called?",
+    "answer": "Upward convergence.",
+    "evidence_hint": "Direction of convergence section."
+  },
+  {
+    "level": "L2",
+    "question": "If the mean EU outcome for AROPE increases alongside convergence, what is this pattern called?",
+    "answer": "Downward convergence.",
+    "evidence_hint": "Direction of convergence section."
+  },
+  {
+    "level": "L2",
+    "question": "What visual style is used for the 'Coeff of variation' line in the chart legend?",
+    "answer": "A dashed line.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L2",
+    "question": "What visual style is used for the 'Average' line in the chart legend?",
+    "answer": "A solid line.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L2",
+    "question": "What visual style is used for the 'Standard deviation' line in the chart legend?",
+    "answer": "A solid line, distinct in color from the Average line.",
+    "evidence_hint": "Chart A2.1 legend."
+  },
+  {
+    "level": "L2",
+    "question": "What is the specific Eurostat dataset used for the DG EMPL calculations?",
+    "answer": "nama_10r_2gdp.",
+    "evidence_hint": "Source note below Chart A2.1."
+  },
+  {
+    "level": "L2",
+    "question": "What does the note say about the relationship between standard deviation and cross-regional variation?",
+    "answer": "The higher the standard deviation, the higher the cross-regional variation.",
+    "evidence_hint": "Note below Chart A2.1."
+  },
+  {
+    "level": "L2",
+    "question": "What region level is analyzed in Chart A2.1?",
+    "answer": "EU-NUTS2 regions.",
+    "evidence_hint": "Chart A2.1 title and subtitle."
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say about countries that start in better positions when beta convergence exists?",
+    "answer": "They improve slower than countries that performed worse at the start.",
+    "evidence_hint": "Fourth paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What is the dependent variable in the logarithmic regression model described?",
+    "answer": "The growth of an indicator over a certain period of time, represented as ln(Δyi,t).",
+    "evidence_hint": "Third paragraph and equation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the independent variable in the logarithmic regression model described?",
+    "answer": "The initial value of the indicator, represented as ln(yi,t−1).",
+    "evidence_hint": "Third paragraph and equation."
+  },
+  {
+    "level": "L2",
+    "question": "What section number and title precede Chart A2.1?",
+    "answer": "A2.2. REGIONAL CONVERGENCE.",
+    "evidence_hint": "Section header above Chart A2.1."
+  },
+  {
+    "level": "L2",
+    "question": "What interactive feature is mentioned at the bottom of the page regarding the chart?",
+    "answer": "'Click here to download chart.'",
+    "evidence_hint": "Bottom text below the source note."
+  },
+  {
+    "level": "L2",
+    "question": "What does the report call the phenomenon where worse performing Member States catch up?",
+    "answer": "Beta convergence.",
+    "evidence_hint": "Section header and second paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text define 'divergence' in terms of initial outcomes?",
+    "answer": "When countries or regions with better initial outcomes improve faster than others over time.",
+    "evidence_hint": "Second paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the Average and Standard deviation lines in Chart A2.1, which one consistently maintains a higher numerical value on the left axis?",
+    "answer": "The Average line.",
+    "evidence_hint": "Chart A2.1 visual comparison of the two solid lines."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart A2.1, approximately what value does the 'Coeff of variation' line start at in 2007 on the right axis?",
+    "answer": "Approximately 50.",
+    "evidence_hint": "Chart A2.1 dashed line position relative to the right y-axis in 2007."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'Coeff of variation' line in Chart A2.1 show high volatility or remain relatively stable between 2007 and 2021?",
+    "answer": "It remains relatively stable, hovering around 50.",
+    "evidence_hint": "Chart A2.1 visual trend of the dashed line."
+  },
+  {
+    "level": "L3",
+    "question": "In what year does the 'Average' line in Chart A2.1 show a noticeable dip before resuming its upward trend?",
+    "answer": "2009.",
+    "evidence_hint": "Chart A2.1 visual trend of the top solid line."
+  },
+  {
+    "level": "L3",
+    "question": "Between 2007 and 2021, does the 'Average' GDP per capita in EUR generally increase or decrease?",
+    "answer": "It generally increases.",
+    "evidence_hint": "Chart A2.1 visual trend of the Average line from start to end."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, is the standard deviation in 2021 higher or lower than it was in 2007?",
+    "answer": "Higher.",
+    "evidence_hint": "Chart A2.1 visual trend of the bottom solid line."
+  },
+  {
+    "level": "L3",
+    "question": "If the standard deviation increases over time as shown in the chart, what does this imply about cross-regional variation according to the note?",
+    "answer": "It implies that cross-regional variation is increasing.",
+    "evidence_hint": "Chart A2.1 visual trend combined with the note's definition."
+  },
+  {
+    "level": "L3",
+    "question": "Since the Average GDP per capita increases and the Coefficient of variation remains stable, what must be happening to the Standard deviation mathematically?",
+    "answer": "The standard deviation must be increasing proportionally to the average.",
+    "evidence_hint": "Synthesis of the first paragraph's definition and Chart A2.1 trends."
+  },
+  {
+    "level": "L3",
+    "question": "How does the stability of the Coefficient of variation in Chart A2.1 illustrate the text's claim that it is 'insensitive to level changes'?",
+    "answer": "Despite the Average GDP per capita increasing significantly, the Coefficient of variation remains flat because it measures variation relative to the mean.",
+    "evidence_hint": "Synthesis of the first paragraph and Chart A2.1 trends."
+  },
+  {
+    "level": "L3",
+    "question": "If a region's employment rate improves but the EU average employment rate decreases, does this represent upward or downward convergence for the EU?",
+    "answer": "Downward convergence.",
+    "evidence_hint": "Application of the 'Direction of convergence' definitions."
+  },
+  {
+    "level": "L3",
+    "question": "If a region's AROPE decreases and the EU average AROPE also decreases, does this represent upward or downward convergence?",
+    "answer": "Upward convergence.",
+    "evidence_hint": "Application of the 'Direction of convergence' definitions for a minimisation indicator."
+  },
+  {
+    "level": "L3",
+    "question": "Why would a positive β coefficient in the regression model indicate divergence rather than beta convergence?",
+    "answer": "A positive β would mean higher initial values lead to higher growth, meaning better-off countries pull further ahead.",
+    "evidence_hint": "Inference from the fourth paragraph's requirement that β must be negative for convergence."
+  },
+  {
+    "level": "L3",
+    "question": "In the regression equation ln(Δyi,t) = α + β ln(yi,t−1) + εi,t, what mathematical operation is applied to both the growth rate and the initial value?",
+    "answer": "The natural logarithm, indicated by 'ln'.",
+    "evidence_hint": "Analysis of the regression equation structure."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the definition of upward convergence, why is an increase in the mean for AROPE considered downward convergence?",
+    "answer": "Because AROPE is a minimisation indicator; an increase means the outcome is deteriorating.",
+    "evidence_hint": "Reasoning based on the 'Direction of convergence' section."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the scale range between the left axis and the right axis in Chart A2.1?",
+    "answer": "The left axis ranges from 0 to 40000, while the right axis ranges from 0 to 80.",
+    "evidence_hint": "Comparison of the two y-axes in Chart A2.1."
+  },
+  {
+    "level": "L3",
+    "question": "How many data points (years) are explicitly labeled on the x-axis of Chart A2.1?",
+    "answer": "Eight: 2007, 2009, 2011, 2013, 2015, 2017, 2019, 2021.",
+    "evidence_hint": "Counting the labels on the x-axis of Chart A2.1."
+  },
+  {
+    "level": "L3",
+    "question": "Which line in Chart A2.1 ends at a value slightly above 30000 in 2021?",
+    "answer": "The Average line.",
+    "evidence_hint": "Visual lookup on Chart A2.1 left axis for 2021."
+  },
+  {
+    "level": "L3",
+    "question": "Which line in Chart A2.1 ends at a value between 15000 and 20000 in 2021?",
+    "answer": "The Standard deviation line.",
+    "evidence_hint": "Visual lookup on Chart A2.1 left axis for 2021."
+  },
+  {
+    "level": "L3",
+    "question": "If the EU average GDP per capita was 25000 EUR in 2007, what would a 50% increase bring it to, and would the coefficient of variation change?",
+    "answer": "It would bring it to 37500 EUR, and the coefficient of variation would not change.",
+    "evidence_hint": "Calculation based on the first paragraph's example."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the relationship between 'catching-up' and 'beta convergence'?",
+    "answer": "They are synonymous in this report; whenever beta convergence is analysed, it is referred to as catching-up.",
+    "evidence_hint": "Fourth paragraph, last sentence."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show that economic gains were perfectly equal across NUTS2 regions?",
+    "answer": "No, the title states that convergence patterns of economic gains differed across NUTS2 regions, and standard deviation increased.",
+    "evidence_hint": "Inference from Chart A2.1 title and standard deviation trend."
+  },
+  {
+    "level": "L3",
+    "question": "What would a flat 'Standard deviation' line combined with a rising 'Average' line imply for the 'Coeff of variation'?",
+    "answer": "The coefficient of variation would decrease, as variation relative to the mean would be shrinking.",
+    "evidence_hint": "Mathematical reasoning based on the first paragraph's definitions."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart A2.1, does the 'Standard deviation' line ever cross the 'Average' line?",
+    "answer": "No, it remains consistently below the Average line.",
+    "evidence_hint": "Visual analysis of Chart A2.1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum value on the left axis to the maximum value on the right axis in Chart A2.1?",
+    "answer": "40000 / 80 = 500.",
+    "evidence_hint": "Calculation using the maximum values of both y-axes."
+  },
+  {
+    "level": "L3",
+    "question": "If the β coefficient is negative but not statistically significant, does beta convergence exist according to the text?",
+    "answer": "No, it must be both statistically significant and negative.",
+    "evidence_hint": "Strict interpretation of the fourth paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text justify the EU policy goal of upward convergence over downward convergence?",
+    "answer": "Upward convergence means average outcomes improve while geographical disparities reduce, whereas downward convergence means average outcomes deteriorate.",
+    "evidence_hint": "Reasoning based on the 'Direction of convergence' section."
+  },
+  {
+    "level": "L3",
+    "question": "In the context of the chart, what does the divergence between the Average line and the Standard deviation line's absolute values over time indicate?",
+    "answer": "It indicates that while the average GDP is growing, the absolute dispersion between regions is also growing.",
+    "evidence_hint": "Synthesis of visual trends and the definition of standard deviation."
+  },
+  {
+    "level": "L3",
+    "question": "Which indicator type requires a decrease in its mean to achieve upward convergence?",
+    "answer": "A minimisation indicator.",
+    "evidence_hint": "Direction of convergence section."
+  },
+  {
+    "level": "L3",
+    "question": "Which indicator type requires an increase in its mean to achieve upward convergence?",
+    "answer": "A maximisation indicator.",
+    "evidence_hint": "Direction of convergence section."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, was the cross-regional variation (measured by standard deviation) higher in 2009 or 2019?",
+    "answer": "Higher in 2019.",
+    "evidence_hint": "Visual comparison of the Standard deviation line at 2009 and 2019."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, was the Average GDP per capita higher in 2007 or 2013?",
+    "answer": "Higher in 2013.",
+    "evidence_hint": "Visual comparison of the Average line at 2007 and 2013."
+  },
+  {
+    "level": "L3",
+    "question": "What does the subscript t-1 in yi,t−1 signify in the regression model?",
+    "answer": "It signifies the initial value or the value at the previous time period relative to t.",
+    "evidence_hint": "Inference from the text defining it as the 'initial value'."
+  },
+  {
+    "level": "L3",
+    "question": "If a country had a high initial indicator value and a low growth rate, would this support beta convergence or divergence?",
+    "answer": "Beta convergence, as it implies worse starters might be improving faster than this better starter.",
+    "evidence_hint": "Reasoning based on the definition of beta convergence."
+  },
+  {
+    "level": "L3",
+    "question": "What is the primary difference between standard deviation and coefficient of variation as described in the first paragraph?",
+    "answer": "Standard deviation measures absolute variation, while coefficient of variation measures variation relative to the mean and is insensitive to level changes.",
+    "evidence_hint": "Comparison based on the first paragraph."
+  },
+  {
+    "level": "L3",
+    "question": "In Chart A2.1, what visual cue distinguishes the axis used for the Coefficient of variation from the others?",
+    "answer": "It is plotted against the right axis, which has a much smaller scale of 0-80.",
+    "evidence_hint": "Visual analysis of the chart layout and legend."
+  },
+  {
+    "level": "L3",
+    "question": "How does the chart subtitle explain the adjustment of standard deviation?",
+    "answer": "It is adjusted by average EU GDP to calculate the coefficient of variation.",
+    "evidence_hint": "Chart A2.1 subtitle."
+  },
+  {
+    "level": "L3",
+    "question": "If the Average line in Chart A2.1 represents unweighted values, what does this mean for the influence of highly populated vs. sparsely populated NUTS2 regions?",
+    "answer": "They have equal influence on the average, as the values are unweighted.",
+    "evidence_hint": "Inference from the note stating 'unweighted values representing an average NUTS2 region'."
+  },
+  {
+    "level": "L3",
+    "question": "What trend is visible in the 'Average' line between 2019 and 2021?",
+    "answer": "It shows a sharp increase.",
+    "evidence_hint": "Visual analysis of the Average line at the end of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "What trend is visible in the 'Standard deviation' line between 2019 and 2021?",
+    "answer": "It also shows an increase, mirroring the average's upward trend.",
+    "evidence_hint": "Visual analysis of the Standard deviation line at the end of the chart."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'Coeff of variation' line show a sharp increase between 2019 and 2021?",
+    "answer": "No, it remains relatively flat or slightly decreases, indicating the increase in standard deviation was proportional to the increase in the average.",
+    "evidence_hint": "Visual analysis of the dashed line at the end of the chart combined with mathematical reasoning."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the opposite of catching-up?",
+    "answer": "Divergence.",
+    "evidence_hint": "Inference from the second paragraph contrasting convergence (catching-up) with divergence."
+  },
+  {
+    "level": "L3",
+    "question": "What is the purpose of the error term εi,t in the regression model?",
+    "answer": "It accounts for the unexplained variance or error in estimating the growth rate.",
+    "evidence_hint": "Standard statistical reasoning applied to the text's definition of the error term."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct line types (solid vs. dashed) are used in the chart's graph?",
+    "answer": "Two: solid for Average and Standard deviation, dashed for Coeff of variation.",
+    "evidence_hint": "Visual analysis of the chart legend and graph."
+  },
+  {
+    "level": "L3",
+    "question": "What is the overall time span covered by the x-axis in Chart A2.1?",
+    "answer": "14 years, from 2007 to 2021.",
+    "evidence_hint": "Calculation based on the x-axis start and end labels."
+  },
+  {
+    "level": "L3",
+    "question": "If the mean EU outcome for employment rate decreases, what kind of convergence is it, assuming convergence is happening?",
+    "answer": "Downward convergence.",
+    "evidence_hint": "Application of the 'Direction of convergence' rules for a maximisation indicator."
+  },
+  {
+    "level": "L3",
+    "question": "Why is AROPE classified as a minimisation indicator?",
+    "answer": "Because a lower value is better, hence the goal is to minimise it.",
+    "evidence_hint": "Inference from the 'Direction of convergence' section."
+  },
+  {
+    "level": "L3",
+    "question": "Why is employment rate classified as a maximisation indicator?",
+    "answer": "Because a higher value is better, hence the goal is to maximise it.",
+    "evidence_hint": "Inference from the 'Direction of convergence' section."
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, the Average line starts around 25000 and ends around 32000. What is the approximate percentage increase?",
+    "answer": "Around 28%.",
+    "evidence_hint": "Calculation: (32000 - 25000) / 25000 = 0.28."
+  },
+  {
+    "level": "L3",
+    "question": "In the chart, the Standard deviation line starts around 12000 and ends around 17000. What is the approximate percentage increase?",
+    "answer": "Around 41%.",
+    "evidence_hint": "Calculation: (17000 - 12000) / 12000 = 0.416."
+  },
+  {
+    "level": "L3",
+    "question": "Since the percentage increase in Standard deviation is slightly higher than the percentage increase in Average, what should happen to the Coefficient of variation?",
+    "answer": "It should show a slight overall increase over the period, which is consistent with the dashed line's slight upward drift by 2021.",
+    "evidence_hint": "Mathematical reasoning combining the visual estimates of the two solid lines to infer the behavior of the dashed line."
+  }
+]

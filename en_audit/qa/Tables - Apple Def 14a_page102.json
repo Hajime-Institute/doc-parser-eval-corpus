@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "99",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document section?",
+    "answer": "Security Ownership of Certain Beneficial Owners and Management",
+    "evidence_hint": "Main heading of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the 'Table Date' mentioned in the introductory text?",
+    "answer": "January 9, 2023",
+    "evidence_hint": "First sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares of Apple's common stock were issued and outstanding as of the Table Date?",
+    "answer": "15,836,213,000 shares",
+    "evidence_hint": "Third sentence of the introductory paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact name of the proxy statement mentioned in the header?",
+    "answer": "2023 Proxy Statement",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "Which section name is underlined in the header?",
+    "answer": "Other Information",
+    "evidence_hint": "Top center header text."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does The Vanguard Group beneficially own?",
+    "answer": "1,261,261,357",
+    "evidence_hint": "First row of the table, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Percent of Common Stock Outstanding for BlackRock, Inc.?",
+    "answer": "6.44%",
+    "evidence_hint": "Second row of the table, 'Percent of Common Stock Outstanding' column."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Tim Cook beneficially own?",
+    "answer": "3,279,898",
+    "evidence_hint": "Row for Tim Cook, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the address listed for The Vanguard Group in footnote 2?",
+    "answer": "100 Vanguard Blvd., Malvern, PA 19355",
+    "evidence_hint": "Footnote (2) text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the address listed for BlackRock, Inc. in footnote 3?",
+    "answer": "55 East 52nd Street, New York, NY 10055",
+    "evidence_hint": "Footnote (3) text."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Art Levinson beneficially own?",
+    "answer": "4,590,409",
+    "evidence_hint": "Row for Art Levinson, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Percent of Common Stock Outstanding for Berkshire Hathaway Inc. / Warren E. Buffett?",
+    "answer": "5.73%",
+    "evidence_hint": "Third row of the table, 'Percent of Common Stock Outstanding' column."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Alex Gorsky beneficially own?",
+    "answer": "2,171",
+    "evidence_hint": "Row for Alex Gorsky, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Monica Lozano beneficially own?",
+    "answer": "5,239",
+    "evidence_hint": "Row for Monica Lozano, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "What date was the Schedule 13G/A filed by BlackRock, Inc. according to footnote 3?",
+    "answer": "February 1, 2022",
+    "evidence_hint": "Footnote (3) text."
+  },
+  {
+    "level": "L1",
+    "question": "What date was the Schedule 13G/A filed by The Vanguard Group according to footnote 2?",
+    "answer": "February 9, 2022",
+    "evidence_hint": "Footnote (2) text."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Jeff Williams beneficially own?",
+    "answer": "677,392",
+    "evidence_hint": "Row for Jeff Williams, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Deirdre O'Brien beneficially own?",
+    "answer": "136,290",
+    "evidence_hint": "Row for Deirdre O'Brien, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares does Sue Wagner beneficially own?",
+    "answer": "65,523",
+    "evidence_hint": "Row for Sue Wagner, 'Shares of Common Stock Beneficially Owned' column."
+  },
+  {
+    "level": "L2",
+    "question": "Which beneficial owner has footnote (4) associated with their share count?",
+    "answer": "Berkshire Hathaway Inc. / Warren E. Buffett",
+    "evidence_hint": "Table row matching footnote (4)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Luca Maestri's share count?",
+    "answer": "(13)",
+    "evidence_hint": "Table row for Luca Maestri."
+  },
+  {
+    "level": "L2",
+    "question": "Which beneficial owner holds exactly 141,279 shares?",
+    "answer": "Andrea Jung",
+    "evidence_hint": "Table row matching 141,279 shares."
+  },
+  {
+    "level": "L2",
+    "question": "What is the percent of common stock outstanding for the person who owns 467,143 shares?",
+    "answer": "*",
+    "evidence_hint": "Table row for Al Gore (467,143 shares), looking at the percent column."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the beneficial owner listed immediately below Tim Cook?",
+    "answer": "Al Gore",
+    "evidence_hint": "Table sequence."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the beneficial owner listed immediately above Ron Sugar?",
+    "answer": "Deirdre O'Brien",
+    "evidence_hint": "Table sequence."
+  },
+  {
+    "level": "L2",
+    "question": "What is the total number of shares owned by all current executive officers and directors as a group, and how many persons are in this group?",
+    "answer": "10,042,991 shares; 13 persons.",
+    "evidence_hint": "Last row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "According to footnote 1, what types of RSUs are included in the 'Shares of Common Stock Beneficially Owned' column?",
+    "answer": "RSUs held that will vest within 60 days after the Table Date.",
+    "evidence_hint": "Footnote (1) text."
+  },
+  {
+    "level": "L2",
+    "question": "According to footnote 1, what types of RSUs are excluded from the table?",
+    "answer": "RSUs that vest more than 60 days after the Table Date.",
+    "evidence_hint": "Footnote (1) text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the shared voting power for the entity located at 100 Vanguard Blvd., Malvern, PA 19355?",
+    "answer": "26,718,301 shares",
+    "evidence_hint": "Footnote (2) text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sole voting power for the entity located at 55 East 52nd Street, New York, NY 10055?",
+    "answer": "874,268,061 shares",
+    "evidence_hint": "Footnote (3) text."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity filed a Schedule 13G/A on February 9, 2022, and what is their percent of common stock outstanding?",
+    "answer": "The Vanguard Group, 7.96%",
+    "evidence_hint": "Cross-referencing footnote (2) with the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which entity filed a Schedule 13G/A on February 1, 2022, and how many shares do they beneficially own?",
+    "answer": "BlackRock, Inc., 1,019,810,291 shares",
+    "evidence_hint": "Cross-referencing footnote (3) with the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the shared dispositive power for The Vanguard Group?",
+    "answer": "65,108,602 shares",
+    "evidence_hint": "Footnote (2) text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sole dispositive power for The Vanguard Group?",
+    "answer": "1,196,152,755 shares",
+    "evidence_hint": "Footnote (2) text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the sole dispositive power for BlackRock, Inc.?",
+    "answer": "All shares beneficially owned",
+    "evidence_hint": "Footnote (3) text."
+  },
+  {
+    "level": "L2",
+    "question": "Which beneficial owner has footnote (11) and how many shares do they own?",
+    "answer": "Art Levinson, 4,590,409 shares",
+    "evidence_hint": "Table row matching footnote (11)."
+  },
+  {
+    "level": "L2",
+    "question": "Which beneficial owner has footnote (5) and what is their percent of common stock outstanding?",
+    "answer": "Kate Adams, *",
+    "evidence_hint": "Table row matching footnote (5)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number for the group of 13 persons?",
+    "answer": "(18)",
+    "evidence_hint": "Last row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which named executive officer or director listed individually in the table has the fewest shares?",
+    "answer": "Alex Gorsky with 2,171 shares",
+    "evidence_hint": "Comparing share counts of all individuals in the table."
+  },
+  {
+    "level": "L2",
+    "question": "Which individual person listed in the table has the most shares?",
+    "answer": "Art Levinson with 4,590,409 shares",
+    "evidence_hint": "Comparing share counts of all individuals in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with James Bell?",
+    "answer": "(6)",
+    "evidence_hint": "Table row for James Bell."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Andrea Jung?",
+    "answer": "(10)",
+    "evidence_hint": "Table row for Andrea Jung."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Sue Wagner?",
+    "answer": "(16)",
+    "evidence_hint": "Table row for Sue Wagner."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Jeff Williams?",
+    "answer": "(17)",
+    "evidence_hint": "Table row for Jeff Williams."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Monica Lozano?",
+    "answer": "(12)",
+    "evidence_hint": "Table row for Monica Lozano."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Ron Sugar?",
+    "answer": "(15)",
+    "evidence_hint": "Table row for Ron Sugar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Deirdre O'Brien?",
+    "answer": "(14)",
+    "evidence_hint": "Table row for Deirdre O'Brien."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Al Gore?",
+    "answer": "(8)",
+    "evidence_hint": "Table row for Al Gore."
+  },
+  {
+    "level": "L2",
+    "question": "What is the footnote number associated with Tim Cook?",
+    "answer": "(7)",
+    "evidence_hint": "Table row for Tim Cook."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares does The Vanguard Group own compared to BlackRock, Inc.?",
+    "answer": "241,451,066 shares",
+    "evidence_hint": "1,261,261,357 (Vanguard) - 1,019,810,291 (BlackRock)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined percentage of common stock outstanding owned by The Vanguard Group, BlackRock, Inc., and Berkshire Hathaway Inc.?",
+    "answer": "20.13%",
+    "evidence_hint": "7.96% + 6.44% + 5.73%."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares does Art Levinson own compared to Tim Cook?",
+    "answer": "1,310,511 shares",
+    "evidence_hint": "4,590,409 (Levinson) - 3,279,898 (Cook)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of shares owned by Kate Adams and Luca Maestri combined?",
+    "answer": "535,029 shares",
+    "evidence_hint": "425,059 (Adams) + 109,970 (Maestri)."
+  },
+  {
+    "level": "L3",
+    "question": "Does Tim Cook own more or fewer shares than the combined total of all other individual persons listed (excluding the 13-person group and the three large institutional/corporate owners)?",
+    "answer": "Fewer shares.",
+    "evidence_hint": "Tim Cook owns 3,279,898. Art Levinson alone owns 4,590,409, which is already more than Tim Cook."
+  },
+  {
+    "level": "L3",
+    "question": "Who ranks third in terms of total shares owned among the three large institutional/corporate owners?",
+    "answer": "Berkshire Hathaway Inc. / Warren E. Buffett",
+    "evidence_hint": "Comparing 1.26B, 1.01B, and 907M. Berkshire is third."
+  },
+  {
+    "level": "L3",
+    "question": "Among the individual people listed (excluding the top 3 institutional owners and the group), who holds the second highest number of shares?",
+    "answer": "Tim Cook",
+    "evidence_hint": "Art Levinson is first (4,590,409), Tim Cook is second (3,279,898)."
+  },
+  {
+    "level": "L3",
+    "question": "Among the individual people listed, who holds the third highest number of shares?",
+    "answer": "Jeff Williams",
+    "evidence_hint": "Levinson (1st), Cook (2nd), Williams (3rd with 677,392)."
+  },
+  {
+    "level": "L3",
+    "question": "Among the individual people listed, who holds the lowest number of shares?",
+    "answer": "Alex Gorsky",
+    "evidence_hint": "Alex Gorsky has 2,171 shares, the lowest in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Among the individual people listed, who holds the second lowest number of shares?",
+    "answer": "Monica Lozano",
+    "evidence_hint": "Monica Lozano has 5,239 shares, higher only than Alex Gorsky."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in shares owned between the individual with the highest shares and the individual with the lowest shares?",
+    "answer": "4,588,238 shares",
+    "evidence_hint": "4,590,409 (Art Levinson) - 2,171 (Alex Gorsky)."
+  },
+  {
+    "level": "L3",
+    "question": "How many total shares are held by the three individuals with the lowest share counts (Alex Gorsky, Monica Lozano, James Bell)?",
+    "answer": "44,085 shares",
+    "evidence_hint": "2,171 + 5,239 + 36,675."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of shares owned by Al Gore and Ron Sugar?",
+    "answer": "573,086 shares",
+    "evidence_hint": "467,143 (Gore) + 105,943 (Sugar)."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares does Jeff Williams own than Deirdre O'Brien?",
+    "answer": "541,102 shares",
+    "evidence_hint": "677,392 (Williams) - 136,290 (O'Brien)."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract BlackRock's sole voting power from its total beneficially owned shares, how many shares remain?",
+    "answer": "145,542,230 shares",
+    "evidence_hint": "1,019,810,291 (total) - 874,268,061 (sole voting power)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between Vanguard's total beneficially owned shares and its sole dispositive power?",
+    "answer": "65,108,602 shares",
+    "evidence_hint": "1,261,261,357 - 1,196,152,755."
+  },
+  {
+    "level": "L3",
+    "question": "Based on footnote 2, does Vanguard's sole dispositive power plus its shared dispositive power equal its total beneficially owned shares?",
+    "answer": "Yes.",
+    "evidence_hint": "1,196,152,755 + 65,108,602 = 1,261,261,357."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of Apple's total outstanding shares (15,836,213,000) is represented by the 10,042,991 shares owned by all current executive officers and directors as a group?",
+    "answer": "Approximately 0.063%, which is represented by an asterisk (*) indicating less than 1%.",
+    "evidence_hint": "10,042,991 / 15,836,213,000."
+  },
+  {
+    "level": "L3",
+    "question": "How many individuals listed in the table own more than 1 million shares?",
+    "answer": "Two",
+    "evidence_hint": "Tim Cook (3,279,898) and Art Levinson (4,590,409)."
+  },
+  {
+    "level": "L3",
+    "question": "How many individuals listed in the table own fewer than 100,000 shares?",
+    "answer": "Four",
+    "evidence_hint": "James Bell, Alex Gorsky, Monica Lozano, Sue Wagner."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average number of shares held per person in the 'All current executive officers and directors as a group (13 persons)'?",
+    "answer": "772,537.77 shares",
+    "evidence_hint": "10,042,991 / 13."
+  },
+  {
+    "level": "L3",
+    "question": "Is the sum of the shares of the 13 individuals listed in the table equal to the total for the '13 persons' group?",
+    "answer": "Yes, the sum is exactly 10,042,991.",
+    "evidence_hint": "Adding the 13 individual share counts equals the group total."
+  },
+  {
+    "level": "L3",
+    "question": "Which individual's share count is closest to the average share count of the 13-person group (772,538 shares)?",
+    "answer": "Jeff Williams",
+    "evidence_hint": "Jeff Williams has 677,392 shares, which is the closest value to 772,538."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is Vanguard's share count compared to the entire group of 13 executive officers and directors?",
+    "answer": "Approximately 125.6 times larger",
+    "evidence_hint": "1,261,261,357 / 10,042,991."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of shares owned by the three women with the highest share counts (Kate Adams, Andrea Jung, Deirdre O'Brien)?",
+    "answer": "702,628 shares",
+    "evidence_hint": "425,059 + 141,279 + 136,290."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of shares owned by the three women with the lowest share counts (Monica Lozano, Sue Wagner, Deirdre O'Brien)?",
+    "answer": "207,052 shares",
+    "evidence_hint": "5,239 + 65,523 + 136,290."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares does Berkshire Hathaway Inc. own than the entire group of 13 executive officers and directors?",
+    "answer": "897,516,770 shares",
+    "evidence_hint": "907,559,761 - 10,042,991."
+  },
+  {
+    "level": "L3",
+    "question": "If Vanguard, BlackRock, and Berkshire Hathaway combined their shares, how many shares would they hold in total?",
+    "answer": "3,188,631,409 shares",
+    "evidence_hint": "1,261,261,357 + 1,019,810,291 + 907,559,761."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Tim Cook's shares to Alex Gorsky's shares?",
+    "answer": "Approximately 1,510.8 to 1",
+    "evidence_hint": "3,279,898 / 2,171."
+  },
+  {
+    "level": "L3",
+    "question": "How many individuals own between 100,000 and 500,000 shares?",
+    "answer": "Six",
+    "evidence_hint": "Kate Adams, Al Gore, Andrea Jung, Luca Maestri, Deirdre O'Brien, Ron Sugar."
+  },
+  {
+    "level": "L3",
+    "question": "Which two individuals have share counts in the 400,000s?",
+    "answer": "Kate Adams and Al Gore",
+    "evidence_hint": "Kate Adams (425,059) and Al Gore (467,143)."
+  },
+  {
+    "level": "L3",
+    "question": "Which four individuals have share counts between 100,000 and 199,999?",
+    "answer": "Andrea Jung, Luca Maestri, Deirdre O'Brien, and Ron Sugar",
+    "evidence_hint": "Jung (141,279), Maestri (109,970), O'Brien (136,290), Sugar (105,943)."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares does Al Gore own than Kate Adams?",
+    "answer": "42,084 shares",
+    "evidence_hint": "467,143 - 425,059."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of shares owned by the two individuals with the highest share counts (Art Levinson and Tim Cook)?",
+    "answer": "7,870,307 shares",
+    "evidence_hint": "4,590,409 + 3,279,898."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 13-person group's total shares (10,042,991) is held by Art Levinson alone?",
+    "answer": "Approximately 45.7%",
+    "evidence_hint": "4,590,409 / 10,042,991."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 13-person group's total shares is held by Tim Cook alone?",
+    "answer": "Approximately 32.7%",
+    "evidence_hint": "3,279,898 / 10,042,991."
+  },
+  {
+    "level": "L3",
+    "question": "Combined, what percentage of the 13-person group's total shares is held by Art Levinson and Tim Cook?",
+    "answer": "Approximately 78.4%",
+    "evidence_hint": "7,870,307 / 10,042,991."
+  },
+  {
+    "level": "L3",
+    "question": "How many shares are held by the remaining 11 individuals in the 13-person group (excluding Art Levinson and Tim Cook)?",
+    "answer": "2,172,684 shares",
+    "evidence_hint": "10,042,991 - 7,870,307."
+  },
+  {
+    "level": "L3",
+    "question": "Does Vanguard's shared voting power exceed its shared dispositive power?",
+    "answer": "No.",
+    "evidence_hint": "Shared voting power is 26,718,301; shared dispositive power is 65,108,602."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares of sole dispositive power does Vanguard have compared to BlackRock?",
+    "answer": "176,342,464 shares",
+    "evidence_hint": "1,196,152,755 (Vanguard) - 1,019,810,291 (BlackRock)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between BlackRock's total beneficially owned shares and Vanguard's sole dispositive power?",
+    "answer": "176,342,464 shares",
+    "evidence_hint": "1,196,152,755 - 1,019,810,291."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the three institutional investors has the highest percentage of common stock outstanding?",
+    "answer": "The Vanguard Group",
+    "evidence_hint": "7.96% is higher than 6.44% and 5.73%."
+  },
+  {
+    "level": "L3",
+    "question": "How many shares are required to own exactly 1% of Apple's outstanding common stock as of the Table Date?",
+    "answer": "158,362,130 shares",
+    "evidence_hint": "15,836,213,000 * 0.01."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 1% threshold (158,362,130 shares), does the 13-person group own more or less than 1%?",
+    "answer": "Less.",
+    "evidence_hint": "10,042,991 is less than 158,362,130."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares would the 13-person group need to acquire to reach exactly 1% ownership?",
+    "answer": "148,319,139 shares",
+    "evidence_hint": "158,362,130 - 10,042,991."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of shares held by individuals whose first name starts with 'A' (Al Gore, Alex Gorsky, Andrea Jung, Art Levinson)?",
+    "answer": "5,201,002 shares",
+    "evidence_hint": "467,143 + 2,171 + 141,279 + 4,590,409."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of shares held by individuals whose first name starts with 'J' (James Bell, Jeff Williams)?",
+    "answer": "714,067 shares",
+    "evidence_hint": "36,675 + 677,392."
+  },
+  {
+    "level": "L3",
+    "question": "How many more shares does Berkshire Hathaway own compared to Art Levinson?",
+    "answer": "902,969,352 shares",
+    "evidence_hint": "907,559,761 - 4,590,409."
+  },
+  {
+    "level": "L3",
+    "question": "If you divide Vanguard's total shares by Berkshire Hathaway's total shares, what is the approximate ratio?",
+    "answer": "Approximately 1.39",
+    "evidence_hint": "1,261,261,357 / 907,559,761."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the footnote numbers used in the table for the individual people (footnotes 5 through 17)?",
+    "answer": "143",
+    "evidence_hint": "5+6+7+8+9+10+11+12+13+14+15+16+17."
+  }
+]

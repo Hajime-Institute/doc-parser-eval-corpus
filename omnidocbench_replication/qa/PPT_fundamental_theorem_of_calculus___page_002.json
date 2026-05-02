@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the equation of the curve mentioned in the text?",
+    "answer": "y = 3x²",
+    "evidence_hint": "Text block reads 'under y = 3x²'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the starting x-value for estimating the area?",
+    "answer": "x = 2",
+    "evidence_hint": "Text block reads 'from x = 2'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ending x-value for estimating the area?",
+    "answer": "x = 4",
+    "evidence_hint": "Text block reads 'to x = 4'."
+  },
+  {
+    "level": "L1",
+    "question": "How many rectangles are used in the second example?",
+    "answer": "4 rectangles",
+    "evidence_hint": "Text block reads 'With 4 rectangles'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the estimated area given in the text?",
+    "answer": "≈ 48.96 units²",
+    "evidence_hint": "Text block reads 'the area ≈ 48.96 units²'."
+  },
+  {
+    "level": "L1",
+    "question": "What letter is used to denote the area under the curve in the first graph?",
+    "answer": "A",
+    "evidence_hint": "The top graph has a large 'A' inside the bounded region."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest number labeled on the y-axis of the graphs?",
+    "answer": "60",
+    "evidence_hint": "The y-axis labels go up to 60."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest negative number labeled on the x-axis?",
+    "answer": "-4",
+    "evidence_hint": "The x-axis labels go down to -4 on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What color are the rectangles drawn in the bottom graph?",
+    "answer": "Blue",
+    "evidence_hint": "The four rectangles in the bottom graph are outlined in blue."
+  },
+  {
+    "level": "L1",
+    "question": "What color is the parabolic curve in both graphs?",
+    "answer": "Black",
+    "evidence_hint": "The curve y = 3x² is drawn as a solid black line."
+  },
+  {
+    "level": "L1",
+    "question": "What word and symbol precede '48.96 units²'?",
+    "answer": "area ≈",
+    "evidence_hint": "Text reads 'the area ≈ 48.96 units²'."
+  },
+  {
+    "level": "L1",
+    "question": "What shape does the text propose to split the area into for estimation?",
+    "answer": "small rectangles",
+    "evidence_hint": "Text reads 'we could split it into small rectangles:'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the vertical axis in the graphs?",
+    "answer": "y",
+    "evidence_hint": "The top of the vertical axis is labeled 'y'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the horizontal axis in the graphs?",
+    "answer": "x",
+    "evidence_hint": "The far right of the horizontal axis is labeled 'x'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first positive number labeled on the x-axis?",
+    "answer": "2",
+    "evidence_hint": "The x-axis has a label '2' to the right of the origin."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second positive number labeled on the x-axis?",
+    "answer": "4",
+    "evidence_hint": "The x-axis has a label '4' to the right of 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first negative number labeled on the x-axis?",
+    "answer": "-2",
+    "evidence_hint": "The x-axis has a label '-2' to the left of the origin."
+  },
+  {
+    "level": "L1",
+    "question": "What is the numerical increment between labeled tick marks on the y-axis?",
+    "answer": "10",
+    "evidence_hint": "The y-axis is labeled 10, 20, 30, 40, 50, 60."
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical symbol is used to indicate the area is approximately 48.96?",
+    "answer": "≈",
+    "evidence_hint": "The symbol '≈' is used before 48.96."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units given for the estimated area?",
+    "answer": "units²",
+    "evidence_hint": "The value is written as '48.96 units²'."
+  },
+  {
+    "level": "L2",
+    "question": "Which graph visually demonstrates the area split into rectangles, the top or the bottom?",
+    "answer": "The bottom graph.",
+    "evidence_hint": "The bottom graph contains the blue rectangles, while the top graph shows a solid region."
+  },
+  {
+    "level": "L2",
+    "question": "In the top graph, what are the x-axis boundaries for the region labeled A?",
+    "answer": "Between x = 2 and x = 4.",
+    "evidence_hint": "Thick black vertical lines bound region A at x=2 and x=4."
+  },
+  {
+    "level": "L2",
+    "question": "How does the visual representation of the area change from the top graph to the bottom graph?",
+    "answer": "It changes from a single solid region labeled 'A' to 4 distinct blue rectangles.",
+    "evidence_hint": "Comparing the two graphs shows the continuous region replaced by discrete rectangles."
+  },
+  {
+    "level": "L2",
+    "question": "What text block corresponds to the top graph?",
+    "answer": "To estimate area A under y = 3x² from x = 2 to x = 4 we could split it into small rectangles:",
+    "evidence_hint": "This text is positioned directly to the left of the top graph."
+  },
+  {
+    "level": "L2",
+    "question": "What text block corresponds to the bottom graph?",
+    "answer": "With 4 rectangles, the area ≈ 48.96 units²",
+    "evidence_hint": "This text is positioned directly to the left of the bottom graph."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom graph, between which two labeled x-values are the blue rectangles drawn?",
+    "answer": "Between 2 and 4.",
+    "evidence_hint": "The blue rectangles start at the tick mark for 2 and end at the tick mark for 4."
+  },
+  {
+    "level": "L2",
+    "question": "How many grid squares wide is the entire region from x=2 to x=4?",
+    "answer": "2 grid squares.",
+    "evidence_hint": "There is one vertical grid line between 2 and 4, creating two horizontal grid square widths."
+  },
+  {
+    "level": "L2",
+    "question": "How many blue rectangles fit within one horizontal grid square between x=2 and x=4?",
+    "answer": "2 rectangles.",
+    "evidence_hint": "There are 4 rectangles total across 2 grid squares, so 2 fit in each square."
+  },
+  {
+    "level": "L2",
+    "question": "Which two horizontal grid lines bound the top of the first blue rectangle?",
+    "answer": "10 and 20.",
+    "evidence_hint": "The top of the first rectangle is above the 10 line and below the 20 line."
+  },
+  {
+    "level": "L2",
+    "question": "Which two horizontal grid lines bound the top of the fourth blue rectangle?",
+    "answer": "40 and 50.",
+    "evidence_hint": "The top of the fourth rectangle is above the 40 line and below the 50 line."
+  },
+  {
+    "level": "L2",
+    "question": "Does the curve y = 3x² pass through the origin (0,0) in the graphs?",
+    "answer": "Yes.",
+    "evidence_hint": "The black curve intersects the intersection of the x and y axes."
+  },
+  {
+    "level": "L2",
+    "question": "Are the blue rectangles drawn above or below the x-axis?",
+    "answer": "Above.",
+    "evidence_hint": "The rectangles extend upward from the x-axis into the positive y region."
+  },
+  {
+    "level": "L2",
+    "question": "Which side of the y-axis contains the area being estimated?",
+    "answer": "The right side (positive x side).",
+    "evidence_hint": "The area is between x=2 and x=4, which is to the right of the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "In the top graph, is the region 'A' bounded by the y-axis?",
+    "answer": "No, it is bounded by x=2 on the left.",
+    "evidence_hint": "The thick black line marking the left boundary is at x=2, not the y-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the number of rectangles mentioned in the text and shown in the bottom graph?",
+    "answer": "They match; both indicate 4 rectangles.",
+    "evidence_hint": "Text says '4 rectangles' and the graph shows 4 blue rectangles."
+  },
+  {
+    "level": "L2",
+    "question": "Which graph contains the letter 'A' inside the bounded region?",
+    "answer": "The top graph.",
+    "evidence_hint": "The letter 'A' is visible only in the top graph's bounded area."
+  },
+  {
+    "level": "L2",
+    "question": "What is the highest y-axis label shown, and does the curve exceed it?",
+    "answer": "60; yes, the curve goes above the 60 line.",
+    "evidence_hint": "The top label is 60, and the black curve continues upward past this grid line."
+  },
+  {
+    "level": "L2",
+    "question": "How many vertical grid lines are there strictly between x=2 and x=4?",
+    "answer": "One.",
+    "evidence_hint": "There is a single vertical grid line halfway between the labels 2 and 4."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom graph, do the tops of the blue rectangles form a smooth curve or a stepped shape?",
+    "answer": "A stepped shape.",
+    "evidence_hint": "The rectangles have flat horizontal tops at different heights, creating steps."
+  },
+  {
+    "level": "L2",
+    "question": "Is the area estimation of 48.96 units² associated with the top or bottom graph?",
+    "answer": "The bottom graph.",
+    "evidence_hint": "The text 'area ≈ 48.96 units²' is grouped with the bottom graph showing the rectangles."
+  },
+  {
+    "level": "L2",
+    "question": "What is the width of each blue rectangle in terms of grid squares?",
+    "answer": "Half a grid square.",
+    "evidence_hint": "Two rectangles fit exactly within one horizontal grid square."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text 'To estimate area A...' appear above or below the text 'With 4 rectangles...'?",
+    "answer": "Above.",
+    "evidence_hint": "The first text block is positioned higher on the page than the second."
+  },
+  {
+    "level": "L2",
+    "question": "Are the x-axis labels identical in both graphs?",
+    "answer": "Yes, both show -4, -2, 2, 4.",
+    "evidence_hint": "Comparing the horizontal axes of both graphs shows the exact same numbering."
+  },
+  {
+    "level": "L2",
+    "question": "Are the y-axis labels identical in both graphs?",
+    "answer": "Yes, both show 10, 20, 30, 40, 50, 60.",
+    "evidence_hint": "Comparing the vertical axes of both graphs shows the exact same numbering."
+  },
+  {
+    "level": "L2",
+    "question": "In the top graph, what indicates the left and right boundaries of area A?",
+    "answer": "Thick black vertical lines at x=2 and x=4.",
+    "evidence_hint": "The region is enclosed by noticeably thicker vertical lines at these coordinates."
+  },
+  {
+    "level": "L2",
+    "question": "In the bottom graph, what replaces the thick black vertical lines and the 'A' label from the top graph?",
+    "answer": "Four blue rectangles.",
+    "evidence_hint": "The bottom graph removes the 'A' and thick lines, filling the space with rectangles."
+  },
+  {
+    "level": "L2",
+    "question": "What part of the equation y = 3x² explains why the curve is entirely in the upper half of the graph?",
+    "answer": "The squared x term.",
+    "evidence_hint": "Squaring any real number results in a positive value, keeping y positive."
+  },
+  {
+    "level": "L2",
+    "question": "Which text block explicitly mentions the numerical value of the estimated area?",
+    "answer": "The bottom text block.",
+    "evidence_hint": "The number 48.96 is only found in the lower text section."
+  },
+  {
+    "level": "L2",
+    "question": "What visual element in the top graph corresponds to the 'area A' mentioned in the text?",
+    "answer": "The region bounded by the curve, x-axis, and vertical lines at x=2 and x=4.",
+    "evidence_hint": "The letter 'A' is placed exactly within this bounded region."
+  },
+  {
+    "level": "L2",
+    "question": "How many horizontal grid lines are visible between the x-axis and the top of the graph?",
+    "answer": "Six.",
+    "evidence_hint": "There are grid lines at 10, 20, 30, 40, 50, and 60."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the grid, what is the x-value of the vertical grid line between 2 and 4?",
+    "answer": "3",
+    "evidence_hint": "The grid line is exactly halfway between 2 and 4."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the grid, what is the x-value of the vertical grid line between 0 and 2?",
+    "answer": "1",
+    "evidence_hint": "The grid line is exactly halfway between the origin (0) and 2."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the grid, what is the x-value of the vertical grid line between 0 and -2?",
+    "answer": "-1",
+    "evidence_hint": "The grid line is exactly halfway between the origin (0) and -2."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the grid, what is the x-value of the vertical grid line between -2 and -4?",
+    "answer": "-3",
+    "evidence_hint": "The grid line is exactly halfway between -2 and -4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the width of each of the 4 blue rectangles in the bottom graph?",
+    "answer": "0.5 units",
+    "evidence_hint": "The total width from 2 to 4 is 2 units. Divided by 4 rectangles, each is 0.5 units wide."
+  },
+  {
+    "level": "L3",
+    "question": "If the total width from x=2 to x=4 is divided equally into 4 rectangles, what is the mathematical formula for the width of one rectangle?",
+    "answer": "(4 - 2) / 4 = 0.5",
+    "evidence_hint": "Width is calculated by (End - Start) / Number of rectangles."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom graph, does the top-left corner of the first blue rectangle touch the curve, lie above it, or lie below it?",
+    "answer": "It lies above the curve.",
+    "evidence_hint": "The rectangle's flat top intersects the curve in the middle, meaning its left corner extends above the increasing curve."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom graph, does the top-right corner of the first blue rectangle touch the curve, lie above it, or lie below it?",
+    "answer": "It lies below the curve.",
+    "evidence_hint": "The rectangle's flat top intersects the curve in the middle, meaning its right corner falls below the increasing curve."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the visual intersection of the rectangles and the curve, what type of Riemann sum is likely being depicted?",
+    "answer": "A midpoint sum.",
+    "evidence_hint": "The top horizontal edge of each rectangle crosses the curve near the center of its width."
+  },
+  {
+    "level": "L3",
+    "question": "At x=2, what is the exact value of y according to the equation y = 3x²?",
+    "answer": "12",
+    "evidence_hint": "Substituting x=2 into the equation: y = 3 * (2)² = 3 * 4 = 12."
+  },
+  {
+    "level": "L3",
+    "question": "At x=4, what is the exact value of y according to the equation y = 3x²?",
+    "answer": "48",
+    "evidence_hint": "Substituting x=4 into the equation: y = 3 * (4)² = 3 * 16 = 48."
+  },
+  {
+    "level": "L3",
+    "question": "Does the top of the fourth blue rectangle align exactly with the y=50 grid line?",
+    "answer": "No, it is slightly below it.",
+    "evidence_hint": "The curve at x=4 is 48, and the rectangle top is below 50."
+  },
+  {
+    "level": "L3",
+    "question": "Does the top of the first blue rectangle align exactly with the y=20 grid line?",
+    "answer": "No, it is below it.",
+    "evidence_hint": "The first rectangle's top is roughly halfway between 10 and 20."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the height of the first and fourth blue rectangles; which is taller?",
+    "answer": "The fourth rectangle.",
+    "evidence_hint": "The curve increases as x increases, so rectangles further to the right are taller."
+  },
+  {
+    "level": "L3",
+    "question": "As x increases from 2 to 4, what happens to the height of the blue rectangles?",
+    "answer": "The height increases.",
+    "evidence_hint": "Each subsequent rectangle to the right is taller than the previous one."
+  },
+  {
+    "level": "L3",
+    "question": "How many total vertical grid lines are shown on the x-axis from -4 to 4, inclusive?",
+    "answer": "9 grid lines.",
+    "evidence_hint": "Counting the lines at -4, -3, -2, -1, 0, 1, 2, 3, 4 gives 9 lines."
+  },
+  {
+    "level": "L3",
+    "question": "How many total horizontal grid lines are shown above the x-axis?",
+    "answer": "6 grid lines.",
+    "evidence_hint": "The lines are at y=10, 20, 30, 40, 50, and 60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of grid squares enclosed strictly between x=2, x=4, y=0, and y=60?",
+    "answer": "12 grid squares.",
+    "evidence_hint": "The region is 2 squares wide and 6 squares high. 2 * 6 = 12."
+  },
+  {
+    "level": "L3",
+    "question": "If each grid square is 1 unit wide and 10 units high, what is the area of one grid square?",
+    "answer": "10 square units.",
+    "evidence_hint": "Area = width * height = 1 * 10 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the area of one grid square (10 units²), approximately how many full grid squares would equal the estimated area of 48.96 units²?",
+    "answer": "Approximately 4.9 grid squares.",
+    "evidence_hint": "48.96 divided by 10 is 4.896, which is nearly 5 squares."
+  },
+  {
+    "level": "L3",
+    "question": "In the top graph, the region A spans how many grid squares horizontally?",
+    "answer": "2 grid squares.",
+    "evidence_hint": "It spans from x=2 to x=4, crossing one vertical grid line at x=3."
+  },
+  {
+    "level": "L3",
+    "question": "In the top graph, the thick vertical line at x=4 crosses how many horizontal grid lines?",
+    "answer": "4 horizontal grid lines.",
+    "evidence_hint": "It goes from y=0 up to y=48, crossing the lines at 10, 20, 30, and 40."
+  },
+  {
+    "level": "L3",
+    "question": "In the top graph, does the thick vertical line at x=4 reach the y=50 grid line?",
+    "answer": "No, it stops at the curve.",
+    "evidence_hint": "The curve at x=4 is at y=48, so the line stops before reaching 50."
+  },
+  {
+    "level": "L3",
+    "question": "In the top graph, does the thick vertical line at x=2 reach the y=20 grid line?",
+    "answer": "No, it stops at the curve.",
+    "evidence_hint": "The curve at x=2 is at y=12, so the line stops before reaching 20."
+  },
+  {
+    "level": "L3",
+    "question": "Is the curve y = 3x² symmetric with respect to the y-axis in the provided graphs?",
+    "answer": "Yes.",
+    "evidence_hint": "The left side of the parabola is a mirror image of the right side."
+  },
+  {
+    "level": "L3",
+    "question": "If the area from x=-4 to x=-2 was estimated, would it be the same as the area from x=2 to x=4 due to symmetry?",
+    "answer": "Yes.",
+    "evidence_hint": "Because y=3x² is an even function, the area under the curve is identical on both sides of the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How many blue rectangles would be needed to cover the interval from x=0 to x=4 if the same rectangle width (0.5) was used?",
+    "answer": "8 rectangles.",
+    "evidence_hint": "The interval width is 4. Divided by 0.5 width per rectangle, 4 / 0.5 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the x-values of the boundaries for area A?",
+    "answer": "2 units.",
+    "evidence_hint": "The boundaries are x=4 and x=2. 4 - 2 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the number of rectangles to the total width of the interval [2, 4]?",
+    "answer": "2 rectangles per unit.",
+    "evidence_hint": "4 rectangles divided by a width of 2 units equals 2."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom graph, the third blue rectangle is located between which two x-values?",
+    "answer": "x=3 and x=3.5",
+    "evidence_hint": "The rectangles are 0.5 wide. The first is [2, 2.5], second is [2.5, 3], third is [3, 3.5]."
+  },
+  {
+    "level": "L3",
+    "question": "In the bottom graph, the second blue rectangle is located between which two x-values?",
+    "answer": "x=2.5 and x=3",
+    "evidence_hint": "The rectangles are 0.5 wide. The first ends at 2.5, so the second goes from 2.5 to 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which blue rectangle crosses the vertical grid line at x=3?",
+    "answer": "None, the boundary between the second and third rectangles lies exactly on the x=3 line.",
+    "evidence_hint": "The second rectangle ends at 3 and the third begins at 3, so neither crosses it."
+  },
+  {
+    "level": "L3",
+    "question": "How many blue rectangles are to the left of the vertical grid line at x=3?",
+    "answer": "2 rectangles.",
+    "evidence_hint": "The first two rectangles occupy the space from x=2 to x=3."
+  },
+  {
+    "level": "L3",
+    "question": "How many blue rectangles are to the right of the vertical grid line at x=3?",
+    "answer": "2 rectangles.",
+    "evidence_hint": "The last two rectangles occupy the space from x=3 to x=4."
+  },
+  {
+    "level": "L3",
+    "question": "Does the curve intersect the y-axis at a labeled tick mark?",
+    "answer": "Yes, at the origin.",
+    "evidence_hint": "The curve passes through (0,0), which is the intersection of the axes."
+  },
+  {
+    "level": "L3",
+    "question": "What is the y-value of the curve at x=0?",
+    "answer": "0",
+    "evidence_hint": "Substituting x=0 into y=3x² gives 0."
+  },
+  {
+    "level": "L3",
+    "question": "Is the slope of the curve increasing or decreasing as x goes from 2 to 4?",
+    "answer": "Increasing.",
+    "evidence_hint": "The parabola gets steeper as it moves further to the right."
+  },
+  {
+    "level": "L3",
+    "question": "Because the slope is increasing, is the top edge of the region A straight or curved?",
+    "answer": "Curved.",
+    "evidence_hint": "The boundary is defined by y=3x², which is a parabola, not a straight line."
+  },
+  {
+    "level": "L3",
+    "question": "If a single rectangle was used to estimate the area from x=2 to x=4 with a height equal to the function's value at x=2, what would its area be?",
+    "answer": "24 units²",
+    "evidence_hint": "Width is 2. Height at x=2 is 12. Area = 2 * 12 = 24."
+  },
+  {
+    "level": "L3",
+    "question": "If a single rectangle was used to estimate the area from x=2 to x=4 with a height equal to the function's value at x=4, what would its area be?",
+    "answer": "96 units²",
+    "evidence_hint": "Width is 2. Height at x=4 is 48. Area = 2 * 48 = 96."
+  },
+  {
+    "level": "L3",
+    "question": "How does the estimated area of 48.96 units² compare to the single rectangle estimates of 24 and 96?",
+    "answer": "It is between them.",
+    "evidence_hint": "48.96 is greater than the left-endpoint estimate (24) and less than the right-endpoint estimate (96)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the top of the second blue rectangle lie above or below the y=20 grid line?",
+    "answer": "Above.",
+    "evidence_hint": "Visually, the second rectangle's top is slightly higher than the 20 line."
+  },
+  {
+    "level": "L3",
+    "question": "Does the top of the third blue rectangle lie above or below the y=30 grid line?",
+    "answer": "Above.",
+    "evidence_hint": "Visually, the third rectangle's top is slightly higher than the 30 line."
+  },
+  {
+    "level": "L3",
+    "question": "How many horizontal grid lines does the fourth blue rectangle cross that the first blue rectangle does not?",
+    "answer": "3 horizontal grid lines.",
+    "evidence_hint": "The first rectangle crosses y=10. The fourth crosses y=10, 20, 30, 40. It crosses 20, 30, and 40 uniquely."
+  },
+  {
+    "level": "L3",
+    "question": "Are the widths of the 4 blue rectangles visually equal?",
+    "answer": "Yes.",
+    "evidence_hint": "The rectangles are drawn with uniform width across the interval."
+  },
+  {
+    "level": "L3",
+    "question": "Which graph provides a continuous representation of the area, and which provides a discrete approximation?",
+    "answer": "The top graph is continuous, the bottom is discrete.",
+    "evidence_hint": "The top shows a solid shaded region, while the bottom breaks it into individual rectangular blocks."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the curve cross a major horizontal grid line between x=2 and x=4?",
+    "answer": "Three times.",
+    "evidence_hint": "The curve goes from y=12 to y=48, crossing the lines at y=20, y=30, and y=40."
+  },
+  {
+    "level": "L3",
+    "question": "Does the curve cross the y=30 grid line before or after the vertical grid line at x=3?",
+    "answer": "After.",
+    "evidence_hint": "At x=3, y=27. Since 27 is less than 30, it must cross 30 at an x-value greater than 3."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two vertical grid lines does the curve cross the y=20 line?",
+    "answer": "Between x=2 and x=3.",
+    "evidence_hint": "At x=2, y=12. At x=3, y=27. The curve crosses 20 between these two x-values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total area of the rectangular region bounded by x=2, x=4, y=0, and y=50?",
+    "answer": "100 units²",
+    "evidence_hint": "The width is 2 (from 2 to 4) and the height is 50. Area = 2 * 50 = 100."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the relevant characteristic of strain W3110?",
+    "answer": "wild type",
+    "evidence_hint": "Table 1, W3110 row, Relevant characteristics column"
+  },
+  {
+    "level": "L1",
+    "question": "Which strain has the relevant characteristic 'prcΔ::neo'?",
+    "answer": "JE7934",
+    "evidence_hint": "Table 1, JE7934 row, Relevant characteristics column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source or reference for strain CAG12072?",
+    "answer": "(26)",
+    "evidence_hint": "Table 1, CAG12072 row, Source or reference column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source or reference for strain TOP10?",
+    "answer": "Invitrogen",
+    "evidence_hint": "Table 1, TOP10 row, Source or reference column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the relevant characteristic of strain Rev1?",
+    "answer": "spr-1 nlpI1",
+    "evidence_hint": "Table 1, Rev1 row, Relevant characteristics column"
+  },
+  {
+    "level": "L1",
+    "question": "What amino-acid substitution is mentioned for the mutated nlpI?",
+    "answer": "G103D",
+    "evidence_hint": "Text block 1, 'amino-acid substitution G103D'"
+  },
+  {
+    "level": "L1",
+    "question": "What restriction enzyme site is underlined in the forward primer 5'-TGGGCCATGGAGCCTTTTTTGCG-3'?",
+    "answer": "NcoI",
+    "evidence_hint": "Text block 1, 'forward primer containing the NcoI site (underlined)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the pH of the ice-cold 50 mM sodium phosphate buffer?",
+    "answer": "pH 8.0",
+    "evidence_hint": "Text block 2, 'ice-cold 50 mM sodium phosphate buffer (pH 8.0)'"
+  },
+  {
+    "level": "L1",
+    "question": "How long were the transformants grown in L broth at 42°C?",
+    "answer": "4 h",
+    "evidence_hint": "Text block 2, 'grown in L broth at 42°C for 4 h'"
+  },
+  {
+    "level": "L1",
+    "question": "What concentration of arabinose was used in the L broth?",
+    "answer": "0.01%",
+    "evidence_hint": "Text block 2, 'L broth containing 0.01% arabinose'"
+  },
+  {
+    "level": "L1",
+    "question": "At what speed was the mixture centrifuged to obtain a clear lysate?",
+    "answer": "17,700 ×g",
+    "evidence_hint": "Text block 2, 'centrifuged for 15 min at 17,700 ×g'"
+  },
+  {
+    "level": "L1",
+    "question": "How much nickel-nitrilotriacetic acid (Ni-NTA) resin was mixed with the supernatant?",
+    "answer": "1 ml",
+    "evidence_hint": "Text block 2, 'mixed with 1 ml of nickel-nitrilotriacetic acid (Ni-NTA) resin'"
+  },
+  {
+    "level": "L1",
+    "question": "What volume of fractions were collected during elution?",
+    "answer": "0.4 ml",
+    "evidence_hint": "Text block 2, 'fractions of 0.4 ml were collected'"
+  },
+  {
+    "level": "L1",
+    "question": "What mass spectrometer system was used for analysis?",
+    "answer": "LCQ DECA XP ion trap mass system, Thermo Electron",
+    "evidence_hint": "Text block 2, Mass Spectrometry Analysis section"
+  },
+  {
+    "level": "L1",
+    "question": "What capillary HPLC system was coupled with the mass spectrometer?",
+    "answer": "Magic 2002, Michrom BioResources",
+    "evidence_hint": "Text block 2, Mass Spectrometry Analysis section"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "186",
+    "evidence_hint": "Top left header"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the first author listed at the top right of the page?",
+    "answer": "A. Tadokoro et al.",
+    "evidence_hint": "Top right header"
+  },
+  {
+    "level": "L1",
+    "question": "What is the relevant characteristic of strain HSB2?",
+    "answer": "ibpB::cm",
+    "evidence_hint": "Table 1, HSB2 row, Relevant characteristics column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the source or reference for strain JE7456?",
+    "answer": "Laboratory stock",
+    "evidence_hint": "Table 1, JE7456 row, Source or reference column"
+  },
+  {
+    "level": "L1",
+    "question": "What date was the document downloaded on, according to the right margin?",
+    "answer": "June 15, 2015",
+    "evidence_hint": "Right margin vertical text"
+  },
+  {
+    "level": "L2",
+    "question": "Which strain is derived from KM354 by transformation with linearized nlpI::cm DNA?",
+    "answer": "MU2",
+    "evidence_hint": "Table 1, MU2 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of strain MU24?",
+    "answer": "MU2 (P1) × W3110",
+    "evidence_hint": "Table 1, MU24 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "Strain MU25 is created from a cross between TAR2 and which other strain?",
+    "answer": "Rev1 (P1)",
+    "evidence_hint": "Table 1, MU25 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "What are the relevant characteristics of the strain sourced from 'TAR1 (P1) × W3110'?",
+    "answer": "argG zgj-203::Tn10",
+    "evidence_hint": "Table 1, TAR2 row, Relevant characteristics column"
+  },
+  {
+    "level": "L2",
+    "question": "Which strain has the characteristic 'spr-1 nlpI3' and is sourced spontaneously from JE7951?",
+    "answer": "Rev3",
+    "evidence_hint": "Table 1, Rev3 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relevant characteristic of the strain derived from HSB1 (P1) × JE7951?",
+    "answer": "spr-1 ibpB::cm",
+    "evidence_hint": "Table 1, HSB3 row, Relevant characteristics column"
+  },
+  {
+    "level": "L2",
+    "question": "Which two strains are listed as coming from a 'Laboratory stock'?",
+    "answer": "W3110 and JE7456",
+    "evidence_hint": "Table 1, W3110 and JE7456 rows, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of the strain that has the characteristic 'prcΔ::neo nlpI::cm'?",
+    "answer": "MU24 (P1) × TAR3",
+    "evidence_hint": "Table 1, PN1 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "Which strain is derived from KM354 by transformation with linearized ibpB::cm DNA?",
+    "answer": "HSB1",
+    "evidence_hint": "Table 1, HSB1 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of strain MU126?",
+    "answer": "Rev2 (P1) × TAR3",
+    "evidence_hint": "Table 1, MU126 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relevant characteristic of strain MU127, and what is its source?",
+    "answer": "spr-1 nlpI3; Rev3 (P1) × TAR3",
+    "evidence_hint": "Table 1, MU127 row"
+  },
+  {
+    "level": "L2",
+    "question": "Which strains are sourced from 'Rev1 (P1) × TAR2' and 'Rev2 (P1) × TAR2'?",
+    "answer": "MU25 and MU26",
+    "evidence_hint": "Table 1, MU25 and MU26 rows, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of strain TAR1?",
+    "answer": "CAG12072 (P1) × JE7456",
+    "evidence_hint": "Table 1, TAR1 row, Source or reference column"
+  },
+  {
+    "level": "L2",
+    "question": "Which strain has the characteristic 'recJ pTP223 gam bet exo' and what is its reference?",
+    "answer": "KM354; (14)",
+    "evidence_hint": "Table 1, KM354 row"
+  },
+  {
+    "level": "L2",
+    "question": "What is the relevant characteristic of strain JE7951, which is the source for Rev1 through Rev6?",
+    "answer": "spr-1",
+    "evidence_hint": "Table 1, JE7951 row, Relevant characteristics column"
+  },
+  {
+    "level": "L2",
+    "question": "What plasmid was the amplified DNA digested with NcoI inserted into to construct pNI7?",
+    "answer": "pBAD Myc-His C",
+    "evidence_hint": "Text block 1, 'inserted into the same site of pBAD Myc-His C. To construct pNI7...'"
+  },
+  {
+    "level": "L2",
+    "question": "Which plasmids were constructed in the same way as pNI7?",
+    "answer": "pNI8 and pNI9",
+    "evidence_hint": "Text block 1, 'pNI8 and pNI9 were constructed in the same way as pNI7'"
+  },
+  {
+    "level": "L2",
+    "question": "What plasmid was the amplified DNA inserted into to construct pNI10?",
+    "answer": "pTrc99A",
+    "evidence_hint": "Text block 1, 'inserted into the same sites of pTrc99A. pNI12, pNI13, and pNI14 were constructed in the same way as pNI10'"
+  },
+  {
+    "level": "L2",
+    "question": "Which plasmids were constructed in the same way as pNI10?",
+    "answer": "pNI12, pNI13, and pNI14",
+    "evidence_hint": "Text block 1, 'pNI12, pNI13, and pNI14 were constructed in the same way as pNI10'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the reverse primer used to construct pNI10?",
+    "answer": "5'-TGGATCCGGCTCAAAGTAGG-3'",
+    "evidence_hint": "Text block 1, 'reverse primer containing the BamHI site (underlined) 5'-TGGATCCGGCTCAAAGTAGG-3''"
+  },
+  {
+    "level": "L2",
+    "question": "What is the reverse primer used for pNI8?",
+    "answer": "5'-CATCCATGGCCTGGCCCAGG-3'",
+    "evidence_hint": "Text block 1, 'pNI8 and pNI9 were constructed in the same way as pNI7 except that 5'-CATCCATGGCCTGGCCCAGG-3' or...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the reverse primer used for pNI9?",
+    "answer": "5'-CTTCCATGGGGCCCAGGAGC-3'",
+    "evidence_hint": "Text block 1, '...or 5'-CTTCCATGGGGCCCAGGAGC-3', respectively, was used as the reverse primer'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the reverse primer used for pNI12?",
+    "answer": "5'-CCAGGGATCCTTAGTCCTGGCC-3'",
+    "evidence_hint": "Text block 1, 'pNI12, pNI13, and pNI14 were constructed in the same way as pNI10 except that 5'-CCAGGGATCCTTAGTCCTGGCC-3'...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the reverse primer used for pNI13?",
+    "answer": "5'-GTCAGGATCCTACTGGCCCAG-3'",
+    "evidence_hint": "Text block 1, '...5'-GTCAGGATCCTACTGGCCCAG-3', or...'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the reverse primer used for pNI14?",
+    "answer": "5'-ATCTGGATCCTAGCCCAGGAG-3'",
+    "evidence_hint": "Text block 1, '...or 5'-ATCTGGATCCTAGCCCAGGAG-3', respectively, was used as the reverse primer'"
+  },
+  {
+    "level": "L2",
+    "question": "What buffer was used to wash the cells collected from 400 ml of medium?",
+    "answer": "ice-cold 50 mM sodium phosphate buffer (pH 8.0) containing 300 mM NaCl (buffer A)",
+    "evidence_hint": "Text block 2, 'washed once with ice-cold 50 mM sodium phosphate buffer (pH 8.0) containing 300 mM NaCl (buffer A)'"
+  },
+  {
+    "level": "L2",
+    "question": "What components were added to buffer A to suspend the cells before sonication?",
+    "answer": "10 mM imidazole and 1% Triton X-100",
+    "evidence_hint": "Text block 2, 'suspended in 4 ml of the buffer A containing 10 mM imidazole and 1% Triton X-100'"
+  },
+  {
+    "level": "L2",
+    "question": "How much buffer A containing 20 mM imidazole was used to wash the column?",
+    "answer": "4 ml",
+    "evidence_hint": "Text block 2, 'washed with 4 ml each of buffer A containing 20 mM imidazole'"
+  },
+  {
+    "level": "L2",
+    "question": "How much buffer A containing 100 mM imidazole was used to elute the bound proteins?",
+    "answer": "1.2 ml",
+    "evidence_hint": "Text block 2, 'eluted with 1.2 ml of buffer A containing 100 mM imidazole'"
+  },
+  {
+    "level": "L2",
+    "question": "What institution downloaded this document, and from what URL?",
+    "answer": "University of North Dakota, http://jb.oxfordjournals.org/",
+    "evidence_hint": "Right margin vertical text"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains in Table 1 are listed as being sourced 'Spontaneously from JE7951'?",
+    "answer": "6 strains",
+    "evidence_hint": "Table 1, counting rows Rev1 through Rev6"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain has the most complex relevant characteristic string in Table 1?",
+    "answer": "TOP10",
+    "evidence_hint": "Table 1, TOP10 row has 'recA1 araD139 Δ(araA-leu) 7697', the longest string"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains are derived using TAR2 as part of their source?",
+    "answer": "3 strains",
+    "evidence_hint": "Table 1, counting MU25, MU26, MU27"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains are derived using TAR3 as part of their source?",
+    "answer": "4 strains",
+    "evidence_hint": "Table 1, counting MU124, MU125, MU126, MU127"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of strains listed in Table 1?",
+    "answer": "22 strains",
+    "evidence_hint": "Table 1, counting all rows from W3110 to HSB3"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains have a relevant characteristic containing 'nlpI::cm'?",
+    "answer": "3 strains",
+    "evidence_hint": "Table 1, counting MU2, MU24, PN1"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains have a relevant characteristic containing 'ibpB::cm'?",
+    "answer": "3 strains",
+    "evidence_hint": "Table 1, counting HSB1, HSB2, HSB3"
+  },
+  {
+    "level": "L3",
+    "question": "Which strains are created by crossing a P1 lysate of a Rev strain with TAR2?",
+    "answer": "MU25, MU26, MU27",
+    "evidence_hint": "Table 1, Source column for MU25, MU26, MU27"
+  },
+  {
+    "level": "L3",
+    "question": "Which strains are created by crossing a P1 lysate of a Rev strain with TAR3?",
+    "answer": "MU125, MU126, MU127",
+    "evidence_hint": "Table 1, Source column for MU125, MU126, MU127"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the source of MU24 compared to MU2?",
+    "answer": "MU24 is derived from a cross (MU2 (P1) × W3110), while MU2 is derived by transformation from KM354.",
+    "evidence_hint": "Table 1, comparing Source column for MU2 and MU24"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the source of HSB2 compared to HSB1?",
+    "answer": "HSB2 is derived from a cross (HSB1 (P1) × W3110), while HSB1 is derived by transformation from KM354.",
+    "evidence_hint": "Table 1, comparing Source column for HSB1 and HSB2"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains have a reference number in parentheses as their source?",
+    "answer": "3 strains",
+    "evidence_hint": "Table 1, counting JE7951 (7), JE7934 (7), KM354 (14)"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain acts as the P1 donor in the creation of TAR1?",
+    "answer": "CAG12072",
+    "evidence_hint": "Table 1, TAR1 source is 'CAG12072 (P1) × JE7456'"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain acts as the recipient in the creation of TAR1?",
+    "answer": "JE7456",
+    "evidence_hint": "Table 1, TAR1 source is 'CAG12072 (P1) × JE7456'"
+  },
+  {
+    "level": "L3",
+    "question": "In the creation of MU124, which strain is the P1 donor and which is the recipient?",
+    "answer": "MU2 is the P1 donor and JE7951 is the recipient.",
+    "evidence_hint": "Table 1, MU124 source is 'MU2 (P1) × JE7951'"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains in Table 1 contain the 'spr-1' characteristic?",
+    "answer": "14 strains",
+    "evidence_hint": "Table 1, counting JE7951, Rev1-6, TAR3, MU124-127, HSB3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total volume of buffer A used to wash the open column before elution?",
+    "answer": "8 ml",
+    "evidence_hint": "Text block 2, 'washed with 4 ml each of buffer A containing 20 mM imidazole and then containing 40 mM imidazole' (4+4=8)"
+  },
+  {
+    "level": "L3",
+    "question": "If fractions of 0.4 ml were collected from a 1.2 ml elution volume, how many fractions were collected?",
+    "answer": "3 fractions",
+    "evidence_hint": "Text block 2, 1.2 ml total / 0.4 ml per fraction = 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the volume of supernatant to the volume of Ni-NTA resin mixed together?",
+    "answer": "4:1",
+    "evidence_hint": "Text block 2, 'Four milliliters of the supernatant was mixed with 1 ml of nickel-nitrilotriacetic acid (Ni-NTA) resin'"
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the concentration of imidazole in the elution buffer compared to the suspension buffer?",
+    "answer": "10 times",
+    "evidence_hint": "Text block 2, elution is 100 mM, suspension is 10 mM (100/10=10)"
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the concentration of imidazole in the second wash buffer compared to the first wash buffer?",
+    "answer": "2 times",
+    "evidence_hint": "Text block 2, second wash is 40 mM, first wash is 20 mM (40/20=2)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total time the transformants were incubated at 42°C according to the Expression and Purification section?",
+    "answer": "8 hours",
+    "evidence_hint": "Text block 2, 'grown in L broth at 42°C for 4 h, then incubated in L broth containing 0.01% arabinose at 42°C for 4 h' (4+4=8)"
+  },
+  {
+    "level": "L3",
+    "question": "How many different reverse primers are explicitly listed for the construction of pNI7, pNI8, and pNI9?",
+    "answer": "3 primers",
+    "evidence_hint": "Text block 1, one for pNI7, and two alternatives for pNI8/pNI9"
+  },
+  {
+    "level": "L3",
+    "question": "How many different reverse primers are explicitly listed for the construction of pNI10, pNI12, pNI13, and pNI14?",
+    "answer": "4 primers",
+    "evidence_hint": "Text block 1, one for pNI10, and three alternatives for pNI12/pNI13/pNI14"
+  },
+  {
+    "level": "L3",
+    "question": "Which plasmid construction uses a reverse primer containing a BamHI site?",
+    "answer": "pNI10, pNI12, pNI13, and pNI14",
+    "evidence_hint": "Text block 1, BamHI site mentioned for pNI10 and its derivatives"
+  },
+  {
+    "level": "L3",
+    "question": "Which plasmid construction uses a reverse primer containing an NcoI site?",
+    "answer": "pNI7, pNI8, and pNI9",
+    "evidence_hint": "Text block 1, NcoI site mentioned for pNI7 and its derivatives"
+  },
+  {
+    "level": "L3",
+    "question": "What is the common forward primer used for amplifying nlpI for both pNI7 and pNI10?",
+    "answer": "5'-TGGGCCATGGAGCCTTTTTTGCG-3'",
+    "evidence_hint": "Text block 1, this primer is listed for both constructions"
+  },
+  {
+    "level": "L3",
+    "question": "How many base pairs long is the forward primer 5'-TGGGCCATGGAGCCTTTTTTGCG-3'?",
+    "answer": "23 base pairs",
+    "evidence_hint": "Text block 1, counting the letters in the sequence"
+  },
+  {
+    "level": "L3",
+    "question": "How many base pairs long is the reverse primer 5'-GGTCCATGGGGTCCTGGCCC-3'?",
+    "answer": "20 base pairs",
+    "evidence_hint": "Text block 1, counting the letters in the sequence"
+  },
+  {
+    "level": "L3",
+    "question": "How many base pairs long is the reverse primer 5'-TGGATCCGGCTCAAAGTAGG-3'?",
+    "answer": "20 base pairs",
+    "evidence_hint": "Text block 1, counting the letters in the sequence"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain serves as the source of chromosomal DNA for amplifying the mutated nlpI used in pNI7?",
+    "answer": "Rev3",
+    "evidence_hint": "Text block 1, 'mutated nlpI in the chromosomal DNA of Rev3'"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain serves as the source of chromosomal DNA for amplifying the nlpI used in pNI10?",
+    "answer": "W3110",
+    "evidence_hint": "Text block 1, 'nlpI in the chromosomal DNA of W3110'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the relevant characteristics between Rev1 and Rev2?",
+    "answer": "Rev1 has nlpI1, while Rev2 has nlpI2.",
+    "evidence_hint": "Table 1, comparing Rev1 and Rev2 rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the relevant characteristics between MU25 and MU26?",
+    "answer": "MU25 has nlpI1, while MU26 has nlpI2.",
+    "evidence_hint": "Table 1, comparing MU25 and MU26 rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the relevant characteristics between MU125 and MU126?",
+    "answer": "MU125 has spr-1 nlpI1, while MU126 has spr-1 nlpI2.",
+    "evidence_hint": "Table 1, comparing MU125 and MU126 rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain is the ultimate source of the spontaneous mutations in the Rev1-Rev6 series?",
+    "answer": "JE7951",
+    "evidence_hint": "Table 1, Source column for Rev1-Rev6 is 'Spontaneously from JE7951'"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain is the ultimate source of the transformation that leads to the MU series (MU2, MU24, etc.)?",
+    "answer": "KM354",
+    "evidence_hint": "Table 1, MU2 is derived from KM354, and subsequent MU strains are derived from MU2 or crosses involving it"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain is the ultimate source of the transformation that leads to the HSB series?",
+    "answer": "KM354",
+    "evidence_hint": "Table 1, HSB1 is derived from KM354, and subsequent HSB strains are derived from HSB1"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains in Table 1 have a characteristic containing 'Tn10'?",
+    "answer": "3 strains",
+    "evidence_hint": "Table 1, counting CAG12072, TAR1, TAR2"
+  },
+  {
+    "level": "L3",
+    "question": "How many strains in Table 1 have a characteristic containing 'neo'?",
+    "answer": "2 strains",
+    "evidence_hint": "Table 1, counting JE7934, PN1"
+  },
+  {
+    "level": "L3",
+    "question": "What is the only strain in Table 1 sourced from a commercial company?",
+    "answer": "TOP10",
+    "evidence_hint": "Table 1, TOP10 source is 'Invitrogen'"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain has the characteristic 'str xyl argG'?",
+    "answer": "JE7456",
+    "evidence_hint": "Table 1, JE7456 row"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain combines the characteristics of JE7456 and CAG12072?",
+    "answer": "TAR1",
+    "evidence_hint": "Table 1, TAR1 has 'str xyl argG zgj-203::Tn10' and is sourced from CAG12072 x JE7456"
+  },
+  {
+    "level": "L3",
+    "question": "What characteristic is lost when TAR1 is crossed with W3110 to create TAR2?",
+    "answer": "str xyl",
+    "evidence_hint": "Table 1, TAR1 has 'str xyl argG zgj-203::Tn10', TAR2 has 'argG zgj-203::Tn10'"
+  },
+  {
+    "level": "L3",
+    "question": "What characteristic is gained when TAR1 is crossed with JE7951 to create TAR3?",
+    "answer": "spr-1",
+    "evidence_hint": "Table 1, TAR1 has 'str xyl argG zgj-203::Tn10', TAR3 has 'spr-1 argG zgj-203::Tn10'"
+  },
+  {
+    "level": "L3",
+    "question": "How many plasmids are mentioned as being constructed in the text?",
+    "answer": "8 plasmids",
+    "evidence_hint": "Text block 1, counting pNI7, pNI8, pNI9, pNI10, pNI12, pNI13, pNI14, and vectors pBAD Myc-His C / pTrc99A"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the expression vectors used for pNI7 vs pNI10?",
+    "answer": "pNI7 uses pBAD Myc-His C, while pNI10 uses pTrc99A.",
+    "evidence_hint": "Text block 1, comparing the insertion sites for pNI7 and pNI10"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the restriction sites used for inserting the amplified DNA into pNI7 vs pNI10?",
+    "answer": "pNI7 uses NcoI only, while pNI10 uses NcoI and BamHI.",
+    "evidence_hint": "Text block 1, comparing the digestion methods for pNI7 and pNI10"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the purpose of adding 0.01% arabinose to the L broth?",
+    "answer": "For expression of the fusion genes.",
+    "evidence_hint": "Text block 2, 'incubated in L broth containing 0.01% arabinose at 42°C for 4 h for expression of the fusion genes'"
+  },
+  {
+    "level": "L3",
+    "question": "Which strain has the characteristic 'spr-1 nlpI6'?",
+    "answer": "Rev6",
+    "evidence_hint": "Table 1, Rev6 row"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title in the header?",
+    "answer": "STATISTICAL ANALYSIS OF FREEZE FRACTURE SPECIMENS 143",
+    "evidence_hint": "Top right header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number?",
+    "answer": "143",
+    "evidence_hint": "End of the header text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the figure number?",
+    "answer": "Fig. 5.",
+    "evidence_hint": "Start of the figure caption."
+  },
+  {
+    "level": "L1",
+    "question": "What do the continuous curves represent in Fig. 5?",
+    "answer": "Summary statistics",
+    "evidence_hint": "Figure 5 caption: 'Summary statistics (continuous curves)'."
+  },
+  {
+    "level": "L1",
+    "question": "What do the dotted lines represent in Fig. 5?",
+    "answer": "envelopes",
+    "evidence_hint": "Figure 5 caption: 'with envelopes (dotted)'."
+  },
+  {
+    "level": "L1",
+    "question": "What specimen is Fig. 5 for?",
+    "answer": "rotenone1",
+    "evidence_hint": "Figure 5 caption: 'for rotenone1'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the x-axis of plot (a)?",
+    "answer": "120",
+    "evidence_hint": "x-axis labels of plot (a)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of plot (a)?",
+    "answer": "120",
+    "evidence_hint": "y-axis labels of plot (a)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the x-axis of plot (b)?",
+    "answer": "30",
+    "evidence_hint": "x-axis labels of plot (b)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of plot (b)?",
+    "answer": "1.0",
+    "evidence_hint": "y-axis labels of plot (b)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the x-axis of plot (c)?",
+    "answer": "30",
+    "evidence_hint": "x-axis labels of plot (c)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of plot (c)?",
+    "answer": "1.0",
+    "evidence_hint": "y-axis labels of plot (c)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the x-axis of plot (d)?",
+    "answer": "30",
+    "evidence_hint": "x-axis labels of plot (d)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis of plot (d)?",
+    "answer": "2.0",
+    "evidence_hint": "y-axis labels of plot (d)."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subheading above the text mentioning Baddeley et al.?",
+    "answer": "Mean G-curves",
+    "evidence_hint": "Subheading in the left column."
+  },
+  {
+    "level": "L1",
+    "question": "What year is the Baddeley et al. citation?",
+    "answer": "(1993)",
+    "evidence_hint": "Left column text: 'Baddeley et al. (1993)'."
+  },
+  {
+    "level": "L1",
+    "question": "What copyright year is listed at the bottom?",
+    "answer": "2003",
+    "evidence_hint": "Footer text: '© 2003'."
+  },
+  {
+    "level": "L1",
+    "question": "What journal is cited in the footer?",
+    "answer": "Journal of Microscopy",
+    "evidence_hint": "Footer text: 'Journal of Microscopy'."
+  },
+  {
+    "level": "L1",
+    "question": "What volume number is listed in the footer?",
+    "answer": "211",
+    "evidence_hint": "Footer text: '211'."
+  },
+  {
+    "level": "L1",
+    "question": "What page range is listed in the footer?",
+    "answer": "137-153",
+    "evidence_hint": "Footer text: '137-153'."
+  },
+  {
+    "level": "L2",
+    "question": "Which plot in Fig. 5 has an x-axis range different from the others?",
+    "answer": "Plot (a)",
+    "evidence_hint": "Plot (a) goes to 120, while (b), (c), and (d) go to 30."
+  },
+  {
+    "level": "L2",
+    "question": "Which plot in Fig. 5 has a y-axis range of 0 to 2.0?",
+    "answer": "Plot (d)",
+    "evidence_hint": "Looking at the y-axis labels of all four plots."
+  },
+  {
+    "level": "L2",
+    "question": "In the caption for Fig. 5, what untreated specimen is mentioned for order comparison?",
+    "answer": "untreated1",
+    "evidence_hint": "Caption: 'given in the same order as in Fig. 3 for untreated1'."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what estimator is denoted by $\\hat{G}_{rs}$?",
+    "answer": "reduced sample estimator",
+    "evidence_hint": "Right column text: 'reduced sample estimator $\\hat{G}_{rs}$'."
+  },
+  {
+    "level": "L2",
+    "question": "What algorithm yielded overall mean and variances from the ratio estimators?",
+    "answer": "The EM algorithm",
+    "evidence_hint": "Right column text: 'The EM algorithm yielded overall mean and variances from the ratio estimators.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which figures are mentioned in the right column text?",
+    "answer": "Fig. 11, Figure 12, Figure 13",
+    "evidence_hint": "Scanning the right column for figure references."
+  },
+  {
+    "level": "L2",
+    "question": "What does Figure 12 show about the relation between numerator and denominator?",
+    "answer": "The assumption of a linear relation is realistic.",
+    "evidence_hint": "Right column text: 'Figure 12 shows that the assumption of a linear relation... is realistic.'"
+  },
+  {
+    "level": "L2",
+    "question": "What does Figure 13 show according to the text?",
+    "answer": "The overall sample mean with confidence bands estimated from the sample variance.",
+    "evidence_hint": "Right column text: 'Figure 13 also shows the overall sample mean with confidence bands...'"
+  },
+  {
+    "level": "L2",
+    "question": "Why is a plot omitted according to the left column text?",
+    "answer": "The intervals are so narrow that they are nearly indistinguishable from the mean curve.",
+    "evidence_hint": "Left column text: 'intervals are so narrow that they are nearly indistinguishable from the mean curve. Therefore the plot is omitted.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is estimated as a ratio of means as in Baddeley et al. (1993)?",
+    "answer": "mean G(r)",
+    "evidence_hint": "Left column text: 'Estimating mean G(r) as ratio of means as in Baddeley et al. (1993)'."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (b), at approximately what x-value does the continuous curve cross the y=0.4 line?",
+    "answer": "Around x=10",
+    "evidence_hint": "Visual lookup on plot (b)."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (c), at approximately what x-value does the continuous curve cross the y=0.4 line?",
+    "answer": "Around x=15",
+    "evidence_hint": "Visual lookup on plot (c)."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (d), what is the approximate y-value of the continuous curve at x=0?",
+    "answer": "Approximately 1.0",
+    "evidence_hint": "Visual lookup on plot (d) at x=0."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (d), what is the approximate y-value of the continuous curve at x=15?",
+    "answer": "Approximately 0.3",
+    "evidence_hint": "Visual lookup on plot (d) at x=15."
+  },
+  {
+    "level": "L2",
+    "question": "Which two plots share the exact same x and y axis scales?",
+    "answer": "Plots (b) and (c)",
+    "evidence_hint": "Comparing axes: both have x: 0-30 and y: 0.0-1.0."
+  },
+  {
+    "level": "L2",
+    "question": "What is the publisher listed in the footer next to the copyright year?",
+    "answer": "The Royal Microscopical Society",
+    "evidence_hint": "Footer text: '© 2003 The Royal Microscopical Society'."
+  },
+  {
+    "level": "L2",
+    "question": "How many subplots are included in Fig. 5?",
+    "answer": "Four",
+    "evidence_hint": "Counting the plots labeled (a), (b), (c), and (d)."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (a), what is the approximate y-value when x=60?",
+    "answer": "Approximately 60",
+    "evidence_hint": "Visual lookup on plot (a) at x=60."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (b), does the continuous curve stay within the dotted envelopes throughout the entire x-range?",
+    "answer": "Yes",
+    "evidence_hint": "Observing the continuous line relative to the dotted lines in plot (b)."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (d), does the upper dotted envelope increase or decrease between x=15 and x=30?",
+    "answer": "It increases",
+    "evidence_hint": "Observing the trend of the top dotted line in plot (d)."
+  },
+  {
+    "level": "L2",
+    "question": "What type of curves are described as 'continuous' in the Fig. 5 caption?",
+    "answer": "Summary statistics",
+    "evidence_hint": "Caption: 'Summary statistics (continuous curves)'."
+  },
+  {
+    "level": "L2",
+    "question": "What type of curves are described as 'dotted' in the Fig. 5 caption?",
+    "answer": "envelopes",
+    "evidence_hint": "Caption: 'with envelopes (dotted)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relation between the order of plots in Fig. 5 and Fig. 3?",
+    "answer": "They are given in the same order.",
+    "evidence_hint": "Caption: 'given in the same order as in Fig. 3'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis tick interval in plot (a)?",
+    "answer": "20",
+    "evidence_hint": "Subtracting adjacent y-axis labels in plot (a) (e.g., 40 - 20)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the x-axis tick interval in plot (a)?",
+    "answer": "20",
+    "evidence_hint": "Subtracting adjacent x-axis labels in plot (a) (e.g., 40 - 20)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis tick interval in plot (b)?",
+    "answer": "0.2",
+    "evidence_hint": "Subtracting adjacent y-axis labels in plot (b) (e.g., 0.4 - 0.2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the x-axis tick interval in plot (b)?",
+    "answer": "5",
+    "evidence_hint": "Subtracting adjacent x-axis labels in plot (b) (e.g., 10 - 5)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the y-axis tick interval in plot (d)?",
+    "answer": "0.5",
+    "evidence_hint": "Subtracting adjacent y-axis labels in plot (d) (e.g., 1.0 - 0.5)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the x-axis tick interval in plot (d)?",
+    "answer": "5",
+    "evidence_hint": "Subtracting adjacent x-axis labels in plot (d) (e.g., 10 - 5)."
+  },
+  {
+    "level": "L2",
+    "question": "In plot (c), what is the approximate y-value of the continuous curve at x=30?",
+    "answer": "Approximately 0.9",
+    "evidence_hint": "Visual lookup on plot (c) at x=30."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the maximum y-axis values of plots (a) and (b). What is their ratio?",
+    "answer": "120",
+    "evidence_hint": "Plot (a) max y is 120, plot (b) max y is 1.0. 120 / 1.0 = 120."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot shows a continuous curve that is closest to a linear y=x relationship?",
+    "answer": "Plot (a)",
+    "evidence_hint": "Plot (a) shows a straight diagonal line from 0,0 to 120,120."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), what is the difference between the maximum y-axis label and the minimum y-axis label?",
+    "answer": "2.0",
+    "evidence_hint": "Max is 2.0, min is 0.0. 2.0 - 0.0 = 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the x-axis maximum in plot (a) compared to plot (c)?",
+    "answer": "4 times",
+    "evidence_hint": "Plot (a) max x is 120, plot (c) max x is 30. 120 / 30 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot exhibits a sharp decrease in its continuous curve between x=5 and x=15?",
+    "answer": "Plot (d)",
+    "evidence_hint": "Plot (d) drops from ~1.2 to ~0.3 in this range."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot exhibits a sharp increase in its continuous curve between x=5 and x=15?",
+    "answer": "Plot (b)",
+    "evidence_hint": "Plot (b) rises steeply from ~0.0 to ~0.8 in this range."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), at x=30, what is the approximate difference between the upper envelope and the continuous curve?",
+    "answer": "Approximately 1.6",
+    "evidence_hint": "Upper envelope is ~2.1, continuous curve is ~0.5. 2.1 - 0.5 = 1.6."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (b), at x=15, what is the approximate difference between the continuous curve and the lower envelope?",
+    "answer": "Approximately 0.4",
+    "evidence_hint": "Continuous curve is ~0.8, lower envelope is ~0.4. 0.8 - 0.4 = 0.4."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the plots by their maximum y-axis label value in descending order.",
+    "answer": "Plot (a), Plot (d), Plots (b) and (c)",
+    "evidence_hint": "120 > 2.0 > 1.0 = 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the plots by their maximum x-axis label value in descending order.",
+    "answer": "Plot (a), Plots (b), (c), and (d)",
+    "evidence_hint": "120 > 30 = 30 = 30."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total sum of the maximum x-axis values across all four plots.",
+    "answer": "210",
+    "evidence_hint": "120 + 30 + 30 + 30 = 210."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total sum of the maximum y-axis values across all four plots.",
+    "answer": "124",
+    "evidence_hint": "120 + 1.0 + 1.0 + 2.0 = 124."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (a), the continuous curve and envelopes are nearly indistinguishable. Does the text provide a reason for a similar phenomenon?",
+    "answer": "Yes, intervals are so narrow that they are nearly indistinguishable from the mean curve.",
+    "evidence_hint": "Left column text explains this exact phenomenon for an omitted plot."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, what is the relationship between the EM algorithm and the ratio estimators?",
+    "answer": "The EM algorithm yielded overall mean and variances from the ratio estimators.",
+    "evidence_hint": "Directly stated in the right column text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in page numbers between the start and end of the page range in the footer?",
+    "answer": "16",
+    "evidence_hint": "153 - 137 = 16."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot has the widest envelope (greatest vertical distance between dotted lines) at x=25?",
+    "answer": "Plot (d)",
+    "evidence_hint": "Visually comparing the vertical spread of dotted lines at x=25 across all plots."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot has the narrowest envelope (smallest vertical distance between dotted lines) at x=25?",
+    "answer": "Plot (a)",
+    "evidence_hint": "Visually comparing the vertical spread of dotted lines at x=25 across all plots."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (c), does the continuous curve ever exceed the upper dotted envelope?",
+    "answer": "No",
+    "evidence_hint": "The continuous curve stays strictly between the upper and lower dotted lines."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), does the continuous curve ever drop below the lower dotted envelope?",
+    "answer": "No",
+    "evidence_hint": "The continuous curve stays strictly between the upper and lower dotted lines."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the shape of the continuous curve in plot (b) to plot (c). Which one rises more abruptly?",
+    "answer": "Plot (b)",
+    "evidence_hint": "Plot (b) has a steep S-curve, while plot (c) has a more gradual slope."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), what is the overall trend of the continuous curve from x=0 to x=30?",
+    "answer": "Starts around 1.0, drops sharply to ~0.3, then slightly rises.",
+    "evidence_hint": "Tracing the path of the solid line in plot (d)."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (a), what is the approximate slope of the continuous curve?",
+    "answer": "Approximately 1",
+    "evidence_hint": "The line goes from (0,0) to (120,120), so rise/run = 120/120 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many figures are explicitly referenced by number in the text and captions on this page?",
+    "answer": "Five",
+    "evidence_hint": "Fig. 5, Fig. 3, Fig. 11, Figure 12, Figure 13."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the y-axis tick interval in plot (a) to the x-axis tick interval in plot (a)?",
+    "answer": "1",
+    "evidence_hint": "y-interval is 20, x-interval is 20. 20 / 20 = 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the y-axis tick interval in plot (b) to the x-axis tick interval in plot (b)?",
+    "answer": "0.04",
+    "evidence_hint": "y-interval is 0.2, x-interval is 5. 0.2 / 5 = 0.04."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the y-axis tick interval in plot (d) to the x-axis tick interval in plot (d)?",
+    "answer": "0.1",
+    "evidence_hint": "y-interval is 0.5, x-interval is 5. 0.5 / 5 = 0.1."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (b), at what approximate x-value does the upper envelope reach 0.8?",
+    "answer": "Around x=10",
+    "evidence_hint": "Tracing the top dotted line in plot (b) to y=0.8."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (c), at what approximate x-value does the upper envelope reach 0.8?",
+    "answer": "Around x=20",
+    "evidence_hint": "Tracing the top dotted line in plot (c) to y=0.8."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot shows a continuous curve that is mostly concave down after x=15?",
+    "answer": "Plots (b) and (c)",
+    "evidence_hint": "Both curves in (b) and (c) are leveling off towards 1.0 after x=15."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), what is the approximate value of the lower envelope at x=20?",
+    "answer": "Approximately 0.25",
+    "evidence_hint": "Visual lookup of the bottom dotted line in plot (d) at x=20."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), what is the approximate value of the upper envelope at x=20?",
+    "answer": "Approximately 1.3",
+    "evidence_hint": "Visual lookup of the top dotted line in plot (d) at x=20."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the upper and lower envelopes in plot (d) at x=20.",
+    "answer": "Approximately 1.05",
+    "evidence_hint": "1.3 - 0.25 = 1.05."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (b), what is the approximate value of the continuous curve at x=5?",
+    "answer": "Approximately 0.0",
+    "evidence_hint": "Visual lookup of the solid line in plot (b) at x=5."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (c), what is the approximate value of the continuous curve at x=5?",
+    "answer": "Approximately 0.1",
+    "evidence_hint": "Visual lookup of the solid line in plot (c) at x=5."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot has a continuous curve that starts at a y-value significantly greater than 0?",
+    "answer": "Plot (d)",
+    "evidence_hint": "Plot (d) starts at ~1.0, while (a), (b), and (c) start at 0."
+  },
+  {
+    "level": "L3",
+    "question": "In the text, what is the condition for the assumption of a linear relation to be realistic?",
+    "answer": "In the reduced sample estimator $\\hat{G}_{rs}$",
+    "evidence_hint": "Right column text: 'assumption of a linear relation... in the reduced sample estimator $\\hat{G}_{rs}$ is realistic'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the year of the Baddeley et al. citation and the copyright year?",
+    "answer": "10 years",
+    "evidence_hint": "2003 - 1993 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "If the x-axis in plot (a) represents distance r, what is the maximum distance shown?",
+    "answer": "120",
+    "evidence_hint": "The x-axis of plot (a) ends at 120."
+  },
+  {
+    "level": "L3",
+    "question": "If the y-axis in plot (b) represents a probability or proportion, what is the maximum possible value shown on the axis?",
+    "answer": "1.0",
+    "evidence_hint": "The y-axis of plot (b) ends at 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), the upper envelope has a jagged appearance. At what approximate x-value does the highest peak of this jagged envelope occur?",
+    "answer": "Around x=30",
+    "evidence_hint": "The highest point of the top dotted line in plot (d) is at the far right edge."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (a), the dotted lines are very close to the continuous line. What does this imply about the variance of the summary statistic shown?",
+    "answer": "The variance is very small.",
+    "evidence_hint": "Narrow envelopes indicate small variance or tight confidence intervals."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the caption, if Fig. 3 showed plots for 'untreated1' in the order A, B, C, D, what does plot (c) in Fig. 5 correspond to?",
+    "answer": "The third statistic for 'rotenone1'",
+    "evidence_hint": "Caption states 'given in the same order as in Fig. 3'. Plot (c) is the third plot."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (b), the continuous curve crosses the lower envelope of plot (c) if they were overlaid. True or false?",
+    "answer": "True",
+    "evidence_hint": "Plot (b) curve stays near 0 until x=8, while plot (c) lower envelope rises earlier."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the y-axis tick intervals for plots (b), (c), and (d)?",
+    "answer": "0.9",
+    "evidence_hint": "0.2 + 0.2 + 0.5 = 0.9."
+  },
+  {
+    "level": "L3",
+    "question": "How many total tick marks (excluding 0) are on the x-axis of plot (a)?",
+    "answer": "6",
+    "evidence_hint": "Counting the labeled ticks: 20, 40, 60, 80, 100, 120."
+  },
+  {
+    "level": "L3",
+    "question": "How many total tick marks (excluding 0) are on the y-axis of plot (d)?",
+    "answer": "4",
+    "evidence_hint": "Counting the labeled ticks: 0.5, 1.0, 1.5, 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), the continuous curve has a local maximum before its sharp drop. At what approximate x-value does this occur?",
+    "answer": "Around x=8",
+    "evidence_hint": "The solid line in plot (d) peaks slightly before dropping sharply."
+  },
+  {
+    "level": "L3",
+    "question": "In plot (d), what is the approximate y-value of the local maximum before the sharp drop?",
+    "answer": "Approximately 1.2",
+    "evidence_hint": "The peak of the solid line in plot (d) before the drop is around 1.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which plot's continuous curve has the lowest minimum y-value across its entire x-range?",
+    "answer": "Plots (a), (b), and (c) tie at 0.",
+    "evidence_hint": "Plots (a), (b), and (c) all start at 0, while (d) never goes below ~0.3."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average of the maximum x-axis values of the four plots.",
+    "answer": "52.5",
+    "evidence_hint": "(120 + 30 + 30 + 30) / 4 = 210 / 4 = 52.5."
+  }
+]

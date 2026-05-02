@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Dare# listed in the document header?",
+    "answer": "94783 (Rev 0)",
+    "evidence_hint": "Header section, Dare# field"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the Buyer listed in the document?",
+    "answer": "HEATHER GOLDSMITH",
+    "evidence_hint": "Header section, Buyer field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advertiser name?",
+    "answer": "POLI/M BLOOMBERG/D/PRE/US",
+    "evidence_hint": "Header section, Advertiser field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Traffic#?",
+    "answer": "662617",
+    "evidence_hint": "Header section, Traffic# field"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the Salesperson?",
+    "answer": "IAN AMBRON",
+    "evidence_hint": "Header section, Salesperson field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Station?",
+    "answer": "EFOX-TV JACKSONVILLE",
+    "evidence_hint": "Header section, Station field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Agency?",
+    "answer": "ASSEMBLY",
+    "evidence_hint": "Header section, Agency field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Prod1?",
+    "answer": "BLOOMBERG 4 PRES",
+    "evidence_hint": "Header section, Prod1 field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Demo?",
+    "answer": "RA35+",
+    "evidence_hint": "Header section, Demo field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the telephone number listed?",
+    "answer": "917-344-5386 (ext 000000)",
+    "evidence_hint": "Header section, Tel # field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Run On date and time?",
+    "answer": "Feb19/20 at 17:35",
+    "evidence_hint": "Header section, Run On field"
+  },
+  {
+    "level": "L1",
+    "question": "Who requested the document?",
+    "answer": "KC",
+    "evidence_hint": "Header section, Requested by field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Hdln#?",
+    "answer": "9755368 (Mod 0.2)",
+    "evidence_hint": "Header section, Hdln# field"
+  },
+  {
+    "level": "L1",
+    "question": "What are the Dates listed in the header?",
+    "answer": "Feb15/20 - Feb21/20",
+    "evidence_hint": "Header section, Dates field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Est#?",
+    "answer": "0129",
+    "evidence_hint": "Header section, Est# field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rep?",
+    "answer": "HRP",
+    "evidence_hint": "Header section, Rep field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "REP BUYLINES",
+    "evidence_hint": "Header section, Title field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the total number of spots listed at the bottom?",
+    "answer": "7",
+    "evidence_hint": "Bottom section, Total 7 Spots for: field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Monthly Estimate Dollars amount for Feb/20?",
+    "answer": "$165",
+    "evidence_hint": "Bottom section, Monthly Estimate Dollars field"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name under ##CASH ##ASBL?",
+    "answer": "MICHAEL BLOOMBERG FOR PRESIDENT",
+    "evidence_hint": "Table section, under ##CASH ##ASBL"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Program Name for Buy Line 1?",
+    "answer": "THE RIFLEMAN",
+    "evidence_hint": "Table row 1, Program Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rate for Buy Line 5?",
+    "answer": "$40",
+    "evidence_hint": "Table row 5, Rate column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Day/Time for Buy Line 6?",
+    "answer": "Th-F/2-3P",
+    "evidence_hint": "Table row 6, Day/Time column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Ending Date for Buy Line 7?",
+    "answer": "Feb21/20",
+    "evidence_hint": "Table row 7, Ending Date column"
+  },
+  {
+    "level": "L2",
+    "question": "How many Total Spots are there for Buy Line 2?",
+    "answer": "0",
+    "evidence_hint": "Table row 2, Total Spots column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Dollars amount for Buy Line 6?",
+    "answer": "$80",
+    "evidence_hint": "Table row 6, Total Dollars column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Last Mod/Rev for Buy Line 7?",
+    "answer": "Mod #0.1: A",
+    "evidence_hint": "Table row 7, Last Mod/Rev column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Contract Comment for Buy Line 4?",
+    "answer": "THE LOVE BOAT",
+    "evidence_hint": "Table row 4, Contract Comment field"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Starting Date for Buy Line 3?",
+    "answer": "Feb16/20",
+    "evidence_hint": "Table row 3, Starting Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Program Name for Buy Line 7?",
+    "answer": "OVERNIGHT",
+    "evidence_hint": "Table row 7, Program Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Day/Time for the program BONANZA?",
+    "answer": "Th-F/2-3P",
+    "evidence_hint": "Table row 6, Day/Time column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rate for the program PERRY MASON?",
+    "answer": "$40",
+    "evidence_hint": "Table row 5, Rate column"
+  },
+  {
+    "level": "L2",
+    "question": "How many Spt/Week are scheduled for OVERNIGHT?",
+    "answer": "3",
+    "evidence_hint": "Table row 7, Spt/Week column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Dollars amount for THE RIFLEMAN?",
+    "answer": "$30",
+    "evidence_hint": "Table row 1, Total Dollars column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Last Activity date for Buy Line 5?",
+    "answer": "Feb19/20",
+    "evidence_hint": "Table row 5, Last Activity column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Length of the spot for Buy Line 6?",
+    "answer": "30S",
+    "evidence_hint": "Table row 6, Length column"
+  },
+  {
+    "level": "L2",
+    "question": "Which Buy Line has the Program Name THE LOVE BOAT?",
+    "answer": "4",
+    "evidence_hint": "Table row 4, Buy Line column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Order Comment for Buy Line 5?",
+    "answer": "MG",
+    "evidence_hint": "Table row 5, Order Comment field"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Starting Date for the program BONANZA?",
+    "answer": "Feb20/20",
+    "evidence_hint": "Table row 6, Starting Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Ending Date for the program GILLIGAN'S ISLAND on Buy Line 3?",
+    "answer": "Feb16/20",
+    "evidence_hint": "Table row 3, Ending Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Day/Time for Buy Line 1?",
+    "answer": "M-F/3-4P",
+    "evidence_hint": "Table row 1, Day/Time column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rate for Buy Line 2?",
+    "answer": "$15",
+    "evidence_hint": "Table row 2, Rate column"
+  },
+  {
+    "level": "L2",
+    "question": "How many Total Spots are there for Buy Line 5?",
+    "answer": "1",
+    "evidence_hint": "Table row 5, Total Spots column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Dollars amount for Buy Line 7?",
+    "answer": "$15",
+    "evidence_hint": "Table row 7, Total Dollars column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Last Mod/Rev for Buy Line 1?",
+    "answer": "Mod #0.1: S",
+    "evidence_hint": "Table row 1, Last Mod/Rev column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Contract Comment for Buy Line 2?",
+    "answer": "GILLIGAN'S ISLAND",
+    "evidence_hint": "Table row 2, Contract Comment field"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Starting Date for Buy Line 4?",
+    "answer": "Feb16/20",
+    "evidence_hint": "Table row 4, Starting Date column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Program Name for Buy Line 5?",
+    "answer": "PERRY MASON",
+    "evidence_hint": "Table row 5, Program Name column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Day/Time for the program OVERNIGHT?",
+    "answer": "W-F/2-259A",
+    "evidence_hint": "Table row 7, Day/Time column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rate for the program THE LOVE BOAT?",
+    "answer": "$15",
+    "evidence_hint": "Table row 4, Rate column"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line has the highest Total Dollars?",
+    "answer": "Buy Line 6, with $80.",
+    "evidence_hint": "Compare Total Dollars column across all rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line has the lowest Rate among those with at least 1 Total Spot?",
+    "answer": "Buy Line 7, with a Rate of $5.",
+    "evidence_hint": "Filter rows with Total Spots >= 1, then find minimum Rate"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have 0 Total Spots?",
+    "answer": "3 Buy Lines (2, 3, and 4).",
+    "evidence_hint": "Count rows where Total Spots is 0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the individual Rates for all seven Buy Lines?",
+    "answer": "$160",
+    "evidence_hint": "Sum Rate column: 30+15+40+40+5+15+15"
+  },
+  {
+    "level": "L3",
+    "question": "Which Program Name appears most frequently in the Buy Lines?",
+    "answer": "GILLIGAN'S ISLAND, appearing twice on lines 2 and 3.",
+    "evidence_hint": "Count occurrences of each Program Name"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Spt/Week across all Buy Lines?",
+    "answer": "7",
+    "evidence_hint": "Sum Spt/Week column: 1+0+1+2+3+0+0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line has the highest Spt/Week?",
+    "answer": "Buy Line 7, with 3 Spt/Week.",
+    "evidence_hint": "Find maximum value in Spt/Week column"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Last Mod/Rev of 'Mod #0.1: A'?",
+    "answer": "3 Buy Lines (5, 6, and 7).",
+    "evidence_hint": "Count rows with Last Mod/Rev 'Mod #0.1: A'"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Last Mod/Rev of 'Mod #0.1: S'?",
+    "answer": "4 Buy Lines (1, 2, 3, and 4).",
+    "evidence_hint": "Count rows with Last Mod/Rev 'Mod #0.1: S'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Total Dollars between BONANZA and PERRY MASON?",
+    "answer": "$40",
+    "evidence_hint": "Subtract PERRY MASON Total Dollars ($40) from BONANZA Total Dollars ($80)"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Lines are part of a makegood made up of lines 5-7?",
+    "answer": "Buy Lines 6 and 7.",
+    "evidence_hint": "Look for 'Part of a makegood made up of lines 5-7' in comments"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with a Last Mod/Rev of 'Mod #0.1: A'?",
+    "answer": "$135",
+    "evidence_hint": "Sum Total Dollars for lines 5, 6, 7: 40+80+15"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with a Last Mod/Rev of 'Mod #0.1: S'?",
+    "answer": "$30",
+    "evidence_hint": "Sum Total Dollars for lines 1, 2, 3, 4: 30+0+0+0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line is a make-good for Feb16 on line-2 for 1 spot/wk?",
+    "answer": "Buy Line 5.",
+    "evidence_hint": "Look for 'This is a make-good for Feb16 on line-2 for 1 spot/wk' in comments"
+  },
+  {
+    "level": "L3",
+    "question": "How many make-goods are listed in the comments for Buy Line 5?",
+    "answer": "4 make-goods.",
+    "evidence_hint": "Count the number of 'This is a make-good...' lines under Buy Line 5"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Rate of the Buy Lines with 0 Total Spots?",
+    "answer": "$15",
+    "evidence_hint": "Average Rates of lines 2, 3, 4: (15+15+15)/3"
+  },
+  {
+    "level": "L3",
+    "question": "Which Program Name has the latest Starting Date?",
+    "answer": "BONANZA, starting on Feb20/20.",
+    "evidence_hint": "Find maximum Starting Date and corresponding Program Name"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Starting Date of Feb16/20?",
+    "answer": "3 Buy Lines (2, 3, and 4).",
+    "evidence_hint": "Count rows with Starting Date Feb16/20"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have an Ending Date of Feb21/20?",
+    "answer": "4 Buy Lines (1, 5, 6, and 7).",
+    "evidence_hint": "Count rows with Ending Date Feb21/20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of Total Spots for the program GILLIGAN'S ISLAND?",
+    "answer": "0",
+    "evidence_hint": "Sum Total Spots for lines 2 and 3: 0+0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for the program GILLIGAN'S ISLAND?",
+    "answer": "$0",
+    "evidence_hint": "Sum Total Dollars for lines 2 and 3: 0+0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line has the longest Day/Time string?",
+    "answer": "Buy Line 7, with 'W-F/2-259A'.",
+    "evidence_hint": "Compare length of strings in Day/Time column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Total Spots to Spt/Week for Buy Line 6?",
+    "answer": "1:1",
+    "evidence_hint": "Compare Total Spots (2) to Spt/Week (2) for line 6"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Rate greater than $20?",
+    "answer": "3 Buy Lines (1, 5, and 6).",
+    "evidence_hint": "Count rows where Rate > 20"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Rate less than $20?",
+    "answer": "4 Buy Lines (2, 7, 3, and 4).",
+    "evidence_hint": "Count rows where Rate < 20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Total Spots for Buy Lines 5, 6, and 7?",
+    "answer": "6",
+    "evidence_hint": "Sum Total Spots for lines 5, 6, 7: 1+2+3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Total Dollars for Buy Lines 5, 6, and 7?",
+    "answer": "$135",
+    "evidence_hint": "Sum Total Dollars for lines 5, 6, 7: 40+80+15"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line has a Rate of $40 and 1 Total Spot?",
+    "answer": "Buy Line 5.",
+    "evidence_hint": "Filter rows where Rate is $40 and Total Spots is 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Line has a Rate of $40 and 2 Total Spots?",
+    "answer": "Buy Line 6.",
+    "evidence_hint": "Filter rows where Rate is $40 and Total Spots is 2"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Rate between Buy Line 1 and Buy Line 7?",
+    "answer": "$25",
+    "evidence_hint": "Subtract line 7 Rate ($5) from line 1 Rate ($30)"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Length of 30S?",
+    "answer": "All 7 Buy Lines.",
+    "evidence_hint": "Count rows where Length is 30S"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of # of Wks across all Buy Lines?",
+    "answer": "7",
+    "evidence_hint": "Sum # of Wks column: 1*7"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Lines have the earliest Starting Date?",
+    "answer": "Buy Lines 2, 3, and 4 (Feb16/20).",
+    "evidence_hint": "Find minimum Starting Date and corresponding Buy Lines"
+  },
+  {
+    "level": "L3",
+    "question": "Which Buy Lines have the latest Ending Date?",
+    "answer": "Buy Lines 1, 5, 6, and 7 (Feb21/20).",
+    "evidence_hint": "Find maximum Ending Date and corresponding Buy Lines"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with a Starting Date of Feb19/20?",
+    "answer": "$55",
+    "evidence_hint": "Sum Total Dollars for lines 5 and 7: 40+15"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with a Starting Date of Feb16/20?",
+    "answer": "$0",
+    "evidence_hint": "Sum Total Dollars for lines 2, 3, 4: 0+0+0"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Last Activity date of Feb19/20?",
+    "answer": "All 7 Buy Lines.",
+    "evidence_hint": "Count rows where Last Activity is Feb19/20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with a Rep: RA35+ of 0.0?",
+    "answer": "$165",
+    "evidence_hint": "Sum Total Dollars for all lines with Rep: RA35+ 0.0"
+  },
+  {
+    "level": "L3",
+    "question": "Which Program Name corresponds to the Buy Line with Contract Comment 'THE RIFLEMAN'?",
+    "answer": "THE RIFLEMAN",
+    "evidence_hint": "Find Program Name for the row with Contract Comment 'THE RIFLEMAN'"
+  },
+  {
+    "level": "L3",
+    "question": "Which line has Order Comment 'MG' AND 3 Total Spots?",
+    "answer": "Buy Line 7.",
+    "evidence_hint": "Filter rows where Order Comment is 'MG' and Total Spots is 3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with an Order Comment of 'MG'?",
+    "answer": "$135",
+    "evidence_hint": "Sum Total Dollars for lines 5, 6, 7: 40+80+15"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Contract Comment?",
+    "answer": "4 Buy Lines (1, 2, 3, and 4).",
+    "evidence_hint": "Count rows with a Contract Comment"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have an Order Comment?",
+    "answer": "3 Buy Lines (5, 6, and 7).",
+    "evidence_hint": "Count rows with an Order Comment"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Spots for all Buy Lines with a Contract Comment?",
+    "answer": "1",
+    "evidence_hint": "Sum Total Spots for lines 1, 2, 3, 4: 1+0+0+0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Spots for all Buy Lines with an Order Comment?",
+    "answer": "6",
+    "evidence_hint": "Sum Total Spots for lines 5, 6, 7: 1+2+3"
+  },
+  {
+    "level": "L3",
+    "question": "What is the Program Name for the make-good for Feb17 on line-1 for 3 spots/wk?",
+    "answer": "PERRY MASON",
+    "evidence_hint": "Find Program Name for the row with this specific comment"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines that are part of a makegood made up of lines 5-7?",
+    "answer": "$95",
+    "evidence_hint": "Sum Total Dollars for lines 6 and 7: 80+15"
+  },
+  {
+    "level": "L3",
+    "question": "How many Buy Lines have a Rate of $15?",
+    "answer": "3 Buy Lines (2, 3, and 4).",
+    "evidence_hint": "Count rows where Rate is $15"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Spots for all Buy Lines with a Rate of $15?",
+    "answer": "0",
+    "evidence_hint": "Sum Total Spots for lines 2, 3, 4: 0+0+0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Total Dollars for all Buy Lines with a Rate of $40?",
+    "answer": "$120",
+    "evidence_hint": "Sum Total Dollars for lines 5 and 6: 40+80"
+  }
+]

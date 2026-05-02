@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Lemonade Insurance Company.",
+    "evidence_hint": "Top left text block, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What program is specified in the document?",
+    "answer": "Homeowners Program.",
+    "evidence_hint": "Top left text block, second line."
+  },
+  {
+    "level": "L1",
+    "question": "Which state is this document applicable to?",
+    "answer": "Arizona.",
+    "evidence_hint": "Top left text block, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date of this document?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Top left text block, fourth line."
+  },
+  {
+    "level": "L1",
+    "question": "What type of coverage is the main subject of this page?",
+    "answer": "Personal Injury Coverage.",
+    "evidence_hint": "Bold text above the table."
+  },
+  {
+    "level": "L1",
+    "question": "Which forms does this coverage apply to?",
+    "answer": "All Forms.",
+    "evidence_hint": "Bold text immediately above the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the first column in the table?",
+    "answer": "Type.",
+    "evidence_hint": "Table header, left column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the heading for the second column in the table?",
+    "answer": "Rate.",
+    "evidence_hint": "Table header, right column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact text listed under the 'Type' column?",
+    "answer": "Per Policy (per offense).",
+    "evidence_hint": "Table data row, left column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact value listed under the 'Rate' column?",
+    "answer": "$11.52.",
+    "evidence_hint": "Table data row, right column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number printed on this document?",
+    "answer": "103.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What month is explicitly mentioned in the edition information?",
+    "answer": "April.",
+    "evidence_hint": "Edition April 2024."
+  },
+  {
+    "level": "L1",
+    "question": "What year is explicitly mentioned in the edition information?",
+    "answer": "2024.",
+    "evidence_hint": "Edition April 2024."
+  },
+  {
+    "level": "L1",
+    "question": "What currency symbol is used in the table?",
+    "answer": "$.",
+    "evidence_hint": "Rate column value: $11.52."
+  },
+  {
+    "level": "L1",
+    "question": "What word immediately follows 'Personal Injury'?",
+    "answer": "Coverage.",
+    "evidence_hint": "Section title: Personal Injury Coverage."
+  },
+  {
+    "level": "L1",
+    "question": "What word immediately precedes 'Forms'?",
+    "answer": "All.",
+    "evidence_hint": "Subtitle: All Forms."
+  },
+  {
+    "level": "L1",
+    "question": "What word immediately follows 'Homeowners'?",
+    "answer": "Program.",
+    "evidence_hint": "Header text: Homeowners Program."
+  },
+  {
+    "level": "L1",
+    "question": "What is the very first word printed on the page?",
+    "answer": "Lemonade.",
+    "evidence_hint": "First line: Lemonade Insurance Company."
+  },
+  {
+    "level": "L1",
+    "question": "What word is in parentheses in the table?",
+    "answer": "per offense.",
+    "evidence_hint": "Type column: Per Policy (per offense)."
+  },
+  {
+    "level": "L1",
+    "question": "What word comes before 'April 2024'?",
+    "answer": "Edition.",
+    "evidence_hint": "Header text: Edition April 2024."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Homeowners Program in Arizona?",
+    "answer": "$11.52.",
+    "evidence_hint": "Combines header 'Homeowners Program', 'Arizona' with the table 'Rate' column."
+  },
+  {
+    "level": "L2",
+    "question": "Which company provides the Personal Injury Coverage shown on this page?",
+    "answer": "Lemonade Insurance Company.",
+    "evidence_hint": "Combines top header 'Lemonade Insurance Company' with section title 'Personal Injury Coverage'."
+  },
+  {
+    "level": "L2",
+    "question": "What edition applies to the Arizona Homeowners Program?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Combines 'Arizona', 'Homeowners Program' with 'Edition April 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "The rate of $11.52 applies to what specific type of coverage?",
+    "answer": "Personal Injury Coverage.",
+    "evidence_hint": "Combines table rate '$11.52' with section title 'Personal Injury Coverage'."
+  },
+  {
+    "level": "L2",
+    "question": "For what forms is the Personal Injury Coverage applicable?",
+    "answer": "All Forms.",
+    "evidence_hint": "Combines section title 'Personal Injury Coverage' with subtitle 'All Forms'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate per offense for a policy?",
+    "answer": "$11.52.",
+    "evidence_hint": "Combines 'Type' column 'Per Policy (per offense)' with 'Rate' column '$11.52'."
+  },
+  {
+    "level": "L2",
+    "question": "What state and program does page 103 refer to?",
+    "answer": "Arizona, Homeowners Program.",
+    "evidence_hint": "Combines page number '103' with headers 'Arizona' and 'Homeowners Program'."
+  },
+  {
+    "level": "L2",
+    "question": "Under what column header is 'Per Policy (per offense)' listed?",
+    "answer": "Type.",
+    "evidence_hint": "Matches table data 'Per Policy (per offense)' to its header 'Type'."
+  },
+  {
+    "level": "L2",
+    "question": "Under what column header is '$11.52' listed?",
+    "answer": "Rate.",
+    "evidence_hint": "Matches table data '$11.52' to its header 'Rate'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage type for the April 2024 edition?",
+    "answer": "Personal Injury Coverage.",
+    "evidence_hint": "Combines 'Edition April 2024' with section title 'Personal Injury Coverage'."
+  },
+  {
+    "level": "L2",
+    "question": "Which company's document is found on page 103?",
+    "answer": "Lemonade Insurance Company.",
+    "evidence_hint": "Combines page number '103' with top header 'Lemonade Insurance Company'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for 'All Forms' under Personal Injury Coverage?",
+    "answer": "$11.52.",
+    "evidence_hint": "Combines 'All Forms', 'Personal Injury Coverage', and table rate '$11.52'."
+  },
+  {
+    "level": "L2",
+    "question": "What specific type corresponds to the $11.52 rate?",
+    "answer": "Per Policy (per offense).",
+    "evidence_hint": "Matches rate '$11.52' to its corresponding type 'Per Policy (per offense)'."
+  },
+  {
+    "level": "L2",
+    "question": "Does the $11.52 rate apply per policy or per person?",
+    "answer": "Per Policy (per offense).",
+    "evidence_hint": "Reads the 'Type' column corresponding to the '$11.52' rate."
+  },
+  {
+    "level": "L2",
+    "question": "What program is associated with the April 2024 edition?",
+    "answer": "Homeowners Program.",
+    "evidence_hint": "Combines 'Edition April 2024' with 'Homeowners Program'."
+  },
+  {
+    "level": "L2",
+    "question": "What state is associated with the Lemonade Insurance Company document?",
+    "answer": "Arizona.",
+    "evidence_hint": "Combines 'Lemonade Insurance Company' with 'Arizona'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the table row containing the rate?",
+    "answer": "Per Policy (per offense) $11.52.",
+    "evidence_hint": "Combines both cells of the single data row."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two column headers for the Personal Injury Coverage table?",
+    "answer": "Type and Rate.",
+    "evidence_hint": "Combines 'Personal Injury Coverage' with the two table headers."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the coverage described as 'Per Policy (per offense)'?",
+    "answer": "$11.52.",
+    "evidence_hint": "Matches 'Per Policy (per offense)' to its rate '$11.52'."
+  },
+  {
+    "level": "L2",
+    "question": "Which insurance company issued the April 2024 edition?",
+    "answer": "Lemonade Insurance Company.",
+    "evidence_hint": "Combines 'Edition April 2024' with 'Lemonade Insurance Company'."
+  },
+  {
+    "level": "L2",
+    "question": "What coverage is detailed for the Arizona Homeowners Program?",
+    "answer": "Personal Injury Coverage.",
+    "evidence_hint": "Combines 'Arizona', 'Homeowners Program' with 'Personal Injury Coverage'."
+  },
+  {
+    "level": "L2",
+    "question": "What forms are covered under the Lemonade Insurance Company's Personal Injury Coverage?",
+    "answer": "All Forms.",
+    "evidence_hint": "Combines 'Lemonade Insurance Company', 'Personal Injury Coverage', and 'All Forms'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the edition date for the Lemonade Insurance Company document?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Combines 'Lemonade Insurance Company' with 'Edition April 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the rate for the Arizona Homeowners Program Personal Injury Coverage?",
+    "answer": "$11.52.",
+    "evidence_hint": "Combines 'Arizona', 'Homeowners Program', 'Personal Injury Coverage', and '$11.52'."
+  },
+  {
+    "level": "L2",
+    "question": "What type of policy offense rate is listed for Arizona?",
+    "answer": "Per Policy (per offense).",
+    "evidence_hint": "Combines 'Arizona' with 'Per Policy (per offense)'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the header for the column containing the value '$11.52'?",
+    "answer": "Rate.",
+    "evidence_hint": "Matches cell '$11.52' to its column header 'Rate'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the header for the column containing the text 'Per Policy (per offense)'?",
+    "answer": "Type.",
+    "evidence_hint": "Matches cell 'Per Policy (per offense)' to its column header 'Type'."
+  },
+  {
+    "level": "L2",
+    "question": "What program and state are listed at the top of the document?",
+    "answer": "Homeowners Program, Arizona.",
+    "evidence_hint": "Combines lines 2 and 3 of the top header block."
+  },
+  {
+    "level": "L2",
+    "question": "What company and program are listed at the top of the document?",
+    "answer": "Lemonade Insurance Company, Homeowners Program.",
+    "evidence_hint": "Combines lines 1 and 2 of the top header block."
+  },
+  {
+    "level": "L2",
+    "question": "What coverage and forms are listed just above the table?",
+    "answer": "Personal Injury Coverage, All Forms.",
+    "evidence_hint": "Combines the two bolded lines above the table."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are in the table?",
+    "answer": "Two.",
+    "evidence_hint": "Counts the columns: Type and Rate."
+  },
+  {
+    "level": "L3",
+    "question": "How many data rows (excluding headers) are in the table?",
+    "answer": "One.",
+    "evidence_hint": "Counts the rows below the header: only the 'Per Policy' row exists."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost for 2 offenses under this policy?",
+    "answer": "$23.04.",
+    "evidence_hint": "Calculates $11.52 * 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost for 3 offenses under this policy?",
+    "answer": "$34.56.",
+    "evidence_hint": "Calculates $11.52 * 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost for 4 offenses under this policy?",
+    "answer": "$46.08.",
+    "evidence_hint": "Calculates $11.52 * 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost for 5 offenses under this policy?",
+    "answer": "$57.60.",
+    "evidence_hint": "Calculates $11.52 * 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost for 10 offenses under this policy?",
+    "answer": "$115.20.",
+    "evidence_hint": "Calculates $11.52 * 10."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder has 0 offenses, what is the rate applied based on the table?",
+    "answer": "$0.00.",
+    "evidence_hint": "Calculates $11.52 * 0."
+  },
+  {
+    "level": "L3",
+    "question": "What text appears immediately above the table?",
+    "answer": "All Forms.",
+    "evidence_hint": "Analyzes the spatial layout above the table."
+  },
+  {
+    "level": "L3",
+    "question": "What text appears immediately below 'Personal Injury Coverage'?",
+    "answer": "All Forms.",
+    "evidence_hint": "Analyzes the spatial layout between the two bolded lines."
+  },
+  {
+    "level": "L3",
+    "question": "What text appears immediately above 'Personal Injury Coverage'?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Analyzes the spatial layout between the header block and the bolded section."
+  },
+  {
+    "level": "L3",
+    "question": "What text appears immediately below 'Arizona'?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Analyzes the spatial layout of the top header block."
+  },
+  {
+    "level": "L3",
+    "question": "What text appears immediately below 'Homeowners Program'?",
+    "answer": "Arizona.",
+    "evidence_hint": "Analyzes the spatial layout of the top header block."
+  },
+  {
+    "level": "L3",
+    "question": "What text appears immediately below 'Lemonade Insurance Company'?",
+    "answer": "Homeowners Program.",
+    "evidence_hint": "Analyzes the spatial layout of the top header block."
+  },
+  {
+    "level": "L3",
+    "question": "Which text is presented in a bold font weight above the table?",
+    "answer": "Personal Injury Coverage and All Forms.",
+    "evidence_hint": "Identifies formatting (bolding) of the text elements."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate greater than $10.00?",
+    "answer": "Yes, it is $11.52.",
+    "evidence_hint": "Compares $11.52 to $10.00."
+  },
+  {
+    "level": "L3",
+    "question": "Is the rate less than $12.00?",
+    "answer": "Yes, it is $11.52.",
+    "evidence_hint": "Compares $11.52 to $12.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the rate and $10.00?",
+    "answer": "$1.52.",
+    "evidence_hint": "Calculates $11.52 - $10.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between $20.00 and the stated rate?",
+    "answer": "$8.48.",
+    "evidence_hint": "Calculates $20.00 - $11.52."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the company name?",
+    "answer": "Three.",
+    "evidence_hint": "Counts words in 'Lemonade Insurance Company'."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the program name?",
+    "answer": "Two.",
+    "evidence_hint": "Counts words in 'Homeowners Program'."
+  },
+  {
+    "level": "L3",
+    "question": "How many letters are in the state name?",
+    "answer": "Seven.",
+    "evidence_hint": "Counts letters in 'Arizona'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the digits in the page number?",
+    "answer": "4.",
+    "evidence_hint": "Calculates 1 + 0 + 3 from page number 103."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the digits in the year?",
+    "answer": "8.",
+    "evidence_hint": "Calculates 2 + 0 + 2 + 4 from year 2024."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Coverage' appear on the page?",
+    "answer": "Once.",
+    "evidence_hint": "Scans the entire page for the word 'Coverage'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Policy' appear on the page?",
+    "answer": "Once.",
+    "evidence_hint": "Scans the entire page for the word 'Policy'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'per' appear in the table?",
+    "answer": "Two times.",
+    "evidence_hint": "Counts occurrences in 'Per Policy (per offense)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of cells in the table, including headers?",
+    "answer": "Four.",
+    "evidence_hint": "Counts 2 header cells + 2 data cells."
+  },
+  {
+    "level": "L3",
+    "question": "Which column is wider in the visual representation, Type or Rate?",
+    "answer": "Type is wider.",
+    "evidence_hint": "Visual reasoning comparing the width of the two columns."
+  },
+  {
+    "level": "L3",
+    "question": "Are the table headers shaded or unshaded?",
+    "answer": "Shaded.",
+    "evidence_hint": "Visual reasoning identifying the gray background of the header row."
+  },
+  {
+    "level": "L3",
+    "question": "Is the data row in the table shaded or unshaded?",
+    "answer": "Unshaded.",
+    "evidence_hint": "Visual reasoning identifying the white background of the data row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the text '103' on the page?",
+    "answer": "Bottom right.",
+    "evidence_hint": "Spatial reasoning locating the page number."
+  },
+  {
+    "level": "L3",
+    "question": "What is the alignment of the main header text (Lemonade Insurance Company, etc.)?",
+    "answer": "Top left.",
+    "evidence_hint": "Spatial reasoning locating the main header block."
+  },
+  {
+    "level": "L3",
+    "question": "How many lines of text make up the top-left header block before the bold text?",
+    "answer": "Four.",
+    "evidence_hint": "Counts the lines: Lemonade..., Homeowners..., Arizona, Edition..."
+  },
+  {
+    "level": "L3",
+    "question": "What is the cost for 6 offenses?",
+    "answer": "$69.12.",
+    "evidence_hint": "Calculates $11.52 * 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the cost for 7 offenses?",
+    "answer": "$80.64.",
+    "evidence_hint": "Calculates $11.52 * 7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the cost for 8 offenses?",
+    "answer": "$92.16.",
+    "evidence_hint": "Calculates $11.52 * 8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the cost for 9 offenses?",
+    "answer": "$103.68.",
+    "evidence_hint": "Calculates $11.52 * 9."
+  },
+  {
+    "level": "L3",
+    "question": "If the rate were doubled, what would it be?",
+    "answer": "$23.04.",
+    "evidence_hint": "Calculates $11.52 * 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the rate were halved, what would it be?",
+    "answer": "$5.76.",
+    "evidence_hint": "Calculates $11.52 / 2."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document specify a maximum number of offenses?",
+    "answer": "No.",
+    "evidence_hint": "Analyzes the text for limits or caps, finding none."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation marks are used in the 'Type' column?",
+    "answer": "Parentheses.",
+    "evidence_hint": "Identifies the punctuation in 'Per Policy (per offense)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest numerical value on the page, excluding the page number and year?",
+    "answer": "11.52.",
+    "evidence_hint": "Compares all numbers on the page (103, 2024, 11.52)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest numerical value on the page?",
+    "answer": "11.52.",
+    "evidence_hint": "Compares all numbers on the page (103, 2024, 11.52)."
+  },
+  {
+    "level": "L3",
+    "question": "How many numerical digits are in the rate?",
+    "answer": "Four.",
+    "evidence_hint": "Counts the digits in 11.52."
+  },
+  {
+    "level": "L3",
+    "question": "How many vowels are in the state name 'Arizona'?",
+    "answer": "Four.",
+    "evidence_hint": "Counts A, i, o, a in 'Arizona'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Type columns to Rate columns?",
+    "answer": "1:1.",
+    "evidence_hint": "Counts 1 Type column and 1 Rate column."
+  },
+  {
+    "level": "L3",
+    "question": "Which words in the table row 1 are capitalized?",
+    "answer": "Per, Policy.",
+    "evidence_hint": "Analyzes capitalization in 'Per Policy (per offense)'."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters (excluding spaces) are in the word 'Lemonade'?",
+    "answer": "Eight.",
+    "evidence_hint": "Counts letters in 'Lemonade'."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer has 100 offenses, what is the theoretical rate based on the table?",
+    "answer": "$1152.00.",
+    "evidence_hint": "Calculates $11.52 * 100."
+  }
+]

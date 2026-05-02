@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the exhibit number at the top right of the page?",
+    "answer": "Exhibit 21.",
+    "evidence_hint": "Top right corner text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "LIST OF SUBSIDIARIES.",
+    "evidence_hint": "Centered header above the table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the state or jurisdiction of incorporation for Home Depot U.S.A., Inc.?",
+    "answer": "Delaware.",
+    "evidence_hint": "Row 1, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for Home Depot International, Inc.?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 2, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the state or jurisdiction of incorporation for HD Development of Maryland, Inc.?",
+    "answer": "Maryland.",
+    "evidence_hint": "Row 4, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for Home Depot Product Authority, LLC?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 6, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the state or jurisdiction of incorporation for Home Depot of Canada Inc.?",
+    "answer": "Canada.",
+    "evidence_hint": "Row 7, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for HD Supply Holdings, Inc.?",
+    "answer": "HD Supply.",
+    "evidence_hint": "Row 9, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the state or jurisdiction of incorporation for Home Depot México, S. de R.L. de C.V.?",
+    "answer": "Mexico.",
+    "evidence_hint": "Row 11, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for SRS Distribution Inc.?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 12, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the state or jurisdiction of incorporation for Home Depot Incentives, Inc.?",
+    "answer": "Virginia.",
+    "evidence_hint": "Row 5, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for Home Depot Store Support, Inc.?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 8, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the state or jurisdiction of incorporation for HD Operations Holding Company, Inc.?",
+    "answer": "Delaware.",
+    "evidence_hint": "Row 10, Column 2"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for HD Development Holdings, Inc.?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 3, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What regulation is mentioned in the footnote regarding omitted subsidiaries?",
+    "answer": "SEC's Regulation S-K.",
+    "evidence_hint": "Footnote text at the bottom"
+  },
+  {
+    "level": "L1",
+    "question": "Which specific item of the SEC's Regulation S-K is cited in the footnote?",
+    "answer": "Item 601(21)(ii).",
+    "evidence_hint": "Footnote text at the bottom"
+  },
+  {
+    "level": "L1",
+    "question": "What are the three column headers in the table?",
+    "answer": "NAME OF SUBSIDIARY, STATE OR JURISDICTION OF INCORPORATION, and D/B/A.",
+    "evidence_hint": "Table headers"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for Home Depot U.S.A., Inc.?",
+    "answer": "The Home Depot, blinds.com, The Company Store, Contractors' Warehouse.",
+    "evidence_hint": "Row 1, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for Home Depot of Canada Inc.?",
+    "answer": "The Home Depot, The Home Depot Canada.",
+    "evidence_hint": "Row 7, Column 3"
+  },
+  {
+    "level": "L1",
+    "question": "What is the D/B/A for Home Depot México, S. de R.L. de C.V.?",
+    "answer": "The Home Depot, The Home Depot México.",
+    "evidence_hint": "Row 11, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary is incorporated in Maryland?",
+    "answer": "HD Development of Maryland, Inc.",
+    "evidence_hint": "Lookup Maryland in Column 2, find corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary is incorporated in Virginia?",
+    "answer": "Home Depot Incentives, Inc.",
+    "evidence_hint": "Lookup Virginia in Column 2, find corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary is incorporated in Georgia?",
+    "answer": "Home Depot Product Authority, LLC.",
+    "evidence_hint": "Lookup Georgia in Column 2, find corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary is incorporated in Canada?",
+    "answer": "Home Depot of Canada Inc.",
+    "evidence_hint": "Lookup Canada in Column 2, find corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary is incorporated in Mexico?",
+    "answer": "Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Lookup Mexico in Column 2, find corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the subsidiary incorporated in Georgia?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Find Georgia in Column 2, lookup corresponding Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the subsidiary incorporated in Canada?",
+    "answer": "The Home Depot, The Home Depot Canada.",
+    "evidence_hint": "Find Canada in Column 2, lookup corresponding Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the subsidiary incorporated in Mexico?",
+    "answer": "The Home Depot, The Home Depot México.",
+    "evidence_hint": "Find Mexico in Column 2, lookup corresponding Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the subsidiary incorporated in Maryland?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Find Maryland in Column 2, lookup corresponding Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the subsidiary incorporated in Virginia?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Find Virginia in Column 2, lookup corresponding Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "Name the subsidiary that operates under the D/B/A 'HD Supply'.",
+    "answer": "HD Supply Holdings, Inc.",
+    "evidence_hint": "Find HD Supply in Column 3, lookup corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary operates under the D/B/A 'The Home Depot, blinds.com, The Company Store, Contractors' Warehouse'?",
+    "answer": "Home Depot U.S.A., Inc.",
+    "evidence_hint": "Find D/B/A in Column 3, lookup corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary operates under the D/B/A 'The Home Depot, The Home Depot Canada'?",
+    "answer": "Home Depot of Canada Inc.",
+    "evidence_hint": "Find D/B/A in Column 3, lookup corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary operates under the D/B/A 'The Home Depot, The Home Depot México'?",
+    "answer": "Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Find D/B/A in Column 3, lookup corresponding Column 1"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of incorporation for the subsidiary with the D/B/A 'HD Supply'?",
+    "answer": "Delaware.",
+    "evidence_hint": "Find HD Supply in Column 3, lookup corresponding Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of incorporation for the subsidiary with the D/B/A 'The Home Depot, blinds.com, The Company Store, Contractors' Warehouse'?",
+    "answer": "Delaware.",
+    "evidence_hint": "Find D/B/A in Column 3, lookup corresponding Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of incorporation for the subsidiary that operates as 'The Home Depot, The Home Depot Canada'?",
+    "answer": "Canada.",
+    "evidence_hint": "Find D/B/A in Column 3, lookup corresponding Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of incorporation for the subsidiary that operates as 'The Home Depot, The Home Depot México'?",
+    "answer": "Mexico.",
+    "evidence_hint": "Find D/B/A in Column 3, lookup corresponding Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary listed immediately follows Home Depot U.S.A., Inc.?",
+    "answer": "Home Depot International, Inc.",
+    "evidence_hint": "Row 2 follows Row 1"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary is listed immediately before SRS Distribution Inc.?",
+    "answer": "Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Row 11 precedes Row 12"
+  },
+  {
+    "level": "L2",
+    "question": "What is the state of incorporation for the subsidiary listed immediately after Home Depot Incentives, Inc.?",
+    "answer": "Georgia.",
+    "evidence_hint": "Row 6 follows Row 5, Column 2 is Georgia"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the subsidiary listed immediately before HD Supply Holdings, Inc.?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 8 precedes Row 9, Column 3 is (Not Applicable)"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary incorporated in Delaware is listed first in the table?",
+    "answer": "Home Depot U.S.A., Inc.",
+    "evidence_hint": "First occurrence of Delaware in Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary incorporated in Delaware is listed last in the table?",
+    "answer": "SRS Distribution Inc.",
+    "evidence_hint": "Last occurrence of Delaware in Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the first subsidiary listed that is incorporated in Delaware?",
+    "answer": "The Home Depot, blinds.com, The Company Store, Contractors' Warehouse.",
+    "evidence_hint": "Row 1, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "What is the D/B/A of the last subsidiary listed that is incorporated in Delaware?",
+    "answer": "(Not Applicable).",
+    "evidence_hint": "Row 12, Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary has 'Product Authority' in its name and where is it incorporated?",
+    "answer": "Home Depot Product Authority, LLC, incorporated in Georgia.",
+    "evidence_hint": "Match name in Column 1, lookup Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary has 'Store Support' in its name and what is its D/B/A?",
+    "answer": "Home Depot Store Support, Inc., and its D/B/A is (Not Applicable).",
+    "evidence_hint": "Match name in Column 1, lookup Column 3"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary has 'Operations Holding' in its name and where is it incorporated?",
+    "answer": "HD Operations Holding Company, Inc., incorporated in Delaware.",
+    "evidence_hint": "Match name in Column 1, lookup Column 2"
+  },
+  {
+    "level": "L2",
+    "question": "Which subsidiary has 'International' in its name and what is its D/B/A?",
+    "answer": "Home Depot International, Inc., and its D/B/A is (Not Applicable).",
+    "evidence_hint": "Match name in Column 1, lookup Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "How many total subsidiaries are listed in the table?",
+    "answer": "12.",
+    "evidence_hint": "Count of rows in the table"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries are incorporated in Delaware?",
+    "answer": "7.",
+    "evidence_hint": "Count occurrences of 'Delaware' in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries are incorporated outside of Delaware?",
+    "answer": "5.",
+    "evidence_hint": "Total rows (12) minus Delaware rows (7)"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed subsidiaries are incorporated in Delaware?",
+    "answer": "58.33%.",
+    "evidence_hint": "7 Delaware subsidiaries out of 12 total (7/12)"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have a D/B/A listed as '(Not Applicable)'?",
+    "answer": "8.",
+    "evidence_hint": "Count occurrences of '(Not Applicable)' in Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have a specific D/B/A listed (i.e., not '(Not Applicable)')?",
+    "answer": "4.",
+    "evidence_hint": "Total rows (12) minus '(Not Applicable)' rows (8)"
+  },
+  {
+    "level": "L3",
+    "question": "List all the unique states or jurisdictions of incorporation present in the table.",
+    "answer": "Delaware, Maryland, Virginia, Georgia, Canada, and Mexico.",
+    "evidence_hint": "Extract unique values from Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many unique states or jurisdictions of incorporation are listed?",
+    "answer": "6.",
+    "evidence_hint": "Count unique values in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which state or jurisdiction has the highest number of subsidiaries listed?",
+    "answer": "Delaware.",
+    "evidence_hint": "Delaware appears 7 times, others appear 1 time each"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries are incorporated in US states other than Delaware?",
+    "answer": "3.",
+    "evidence_hint": "Maryland, Virginia, and Georgia (1 each)"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries are incorporated in foreign countries (non-US jurisdictions)?",
+    "answer": "2.",
+    "evidence_hint": "Canada and Mexico (1 each)"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiaries have 'The Home Depot' as part of their D/B/A?",
+    "answer": "Home Depot U.S.A., Inc., Home Depot of Canada Inc., and Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Filter Column 3 for 'The Home Depot'"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have 'The Home Depot' as part of their D/B/A?",
+    "answer": "3.",
+    "evidence_hint": "Count rows where Column 3 contains 'The Home Depot'"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiaries start with 'HD' instead of 'Home Depot' in their name?",
+    "answer": "HD Development Holdings, Inc., HD Development of Maryland, Inc., HD Supply Holdings, Inc., and HD Operations Holding Company, Inc.",
+    "evidence_hint": "Filter Column 1 for names starting with 'HD '"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries start with 'HD' in their name?",
+    "answer": "4.",
+    "evidence_hint": "Count rows where Column 1 starts with 'HD '"
+  },
+  {
+    "level": "L3",
+    "question": "Of the subsidiaries starting with 'HD', how many are incorporated in Delaware?",
+    "answer": "3.",
+    "evidence_hint": "Filter 'HD' prefix, then count 'Delaware' in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary starting with 'HD' is NOT incorporated in Delaware?",
+    "answer": "HD Development of Maryland, Inc.",
+    "evidence_hint": "Filter 'HD' prefix, find non-Delaware in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have 'LLC' in their name?",
+    "answer": "1.",
+    "evidence_hint": "Home Depot Product Authority, LLC"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have 'Inc.' in their name?",
+    "answer": "10.",
+    "evidence_hint": "Count occurrences of 'Inc.' in Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary does not have 'Inc.' or 'LLC' in its name?",
+    "answer": "Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Filter Column 1 for absence of 'Inc.' and 'LLC'"
+  },
+  {
+    "level": "L3",
+    "question": "Are there more subsidiaries with a specific D/B/A or subsidiaries with '(Not Applicable)'?",
+    "answer": "There are more with '(Not Applicable)' (8 vs 4).",
+    "evidence_hint": "Compare counts of '(Not Applicable)' vs specific D/B/As"
+  },
+  {
+    "level": "L3",
+    "question": "List the subsidiaries that have multiple D/B/A names separated by commas.",
+    "answer": "Home Depot U.S.A., Inc., Home Depot of Canada Inc., and Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Filter Column 3 for commas"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary has the most D/B/A names listed?",
+    "answer": "Home Depot U.S.A., Inc.",
+    "evidence_hint": "Count comma-separated items in Column 3 (it has 4)"
+  },
+  {
+    "level": "L3",
+    "question": "How many D/B/A names are listed for Home Depot U.S.A., Inc.?",
+    "answer": "4.",
+    "evidence_hint": "Count items separated by commas in Row 1, Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "How many D/B/A names are listed for Home Depot of Canada Inc.?",
+    "answer": "2.",
+    "evidence_hint": "Count items separated by commas in Row 7, Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "How many D/B/A names are listed for Home Depot México, S. de R.L. de C.V.?",
+    "answer": "2.",
+    "evidence_hint": "Count items separated by commas in Row 11, Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary's name contains the name of its state of incorporation?",
+    "answer": "HD Development of Maryland, Inc.",
+    "evidence_hint": "Match substring in Column 1 with Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiaries' names contain the name of their foreign jurisdiction of incorporation?",
+    "answer": "Home Depot of Canada Inc. and Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Match substring in Column 1 with Column 2 for non-US rows"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries are incorporated in a jurisdiction that matches a word in their name?",
+    "answer": "3.",
+    "evidence_hint": "Maryland, Canada, and Mexico match their subsidiary names"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Delaware-incorporated subsidiaries to non-Delaware-incorporated subsidiaries?",
+    "answer": "7 to 5.",
+    "evidence_hint": "7 Delaware vs 5 non-Delaware"
+  },
+  {
+    "level": "L3",
+    "question": "Which Delaware-incorporated subsidiaries have a specific D/B/A (not 'Not Applicable')?",
+    "answer": "Home Depot U.S.A., Inc. and HD Supply Holdings, Inc.",
+    "evidence_hint": "Filter Delaware in Column 2, exclude '(Not Applicable)' in Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "How many Delaware-incorporated subsidiaries have '(Not Applicable)' as their D/B/A?",
+    "answer": "5.",
+    "evidence_hint": "Filter Delaware in Column 2, count '(Not Applicable)' in Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "Are all foreign-incorporated subsidiaries assigned a specific D/B/A?",
+    "answer": "Yes, both Canada and Mexico have specific D/B/As listed.",
+    "evidence_hint": "Check Column 3 for Canada and Mexico rows"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary has the longest name by character count?",
+    "answer": "Home Depot México, S. de R.L. de C.V.",
+    "evidence_hint": "Compare string lengths in Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary has the shortest name by character count?",
+    "answer": "SRS Distribution Inc.",
+    "evidence_hint": "Compare string lengths in Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries contain the word 'Development' in their name?",
+    "answer": "2.",
+    "evidence_hint": "Count occurrences of 'Development' in Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "What are the states of incorporation for the subsidiaries containing 'Development' in their name?",
+    "answer": "Delaware and Maryland.",
+    "evidence_hint": "Filter 'Development' in Column 1, lookup Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries contain the word 'Holdings' or 'Holding' in their name?",
+    "answer": "3.",
+    "evidence_hint": "HD Development Holdings, HD Supply Holdings, HD Operations Holding Company"
+  },
+  {
+    "level": "L3",
+    "question": "What is the D/B/A for all subsidiaries containing the word 'Holding' or 'Holdings' in their name?",
+    "answer": "Two are '(Not Applicable)' and one is 'HD Supply'.",
+    "evidence_hint": "Filter 'Holding/Holdings' in Column 1, lookup Column 3"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary contains 'blinds.com' in its D/B/A?",
+    "answer": "Home Depot U.S.A., Inc.",
+    "evidence_hint": "Search 'blinds.com' in Column 3, lookup Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary contains 'Contractors' Warehouse' in its D/B/A?",
+    "answer": "Home Depot U.S.A., Inc.",
+    "evidence_hint": "Search 'Contractors' Warehouse' in Column 3, lookup Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary contains 'The Company Store' in its D/B/A?",
+    "answer": "Home Depot U.S.A., Inc.",
+    "evidence_hint": "Search 'The Company Store' in Column 3, lookup Column 1"
+  },
+  {
+    "level": "L3",
+    "question": "Is there any subsidiary incorporated in Delaware that operates under the D/B/A 'The Home Depot Canada'?",
+    "answer": "No, that D/B/A belongs to Home Depot of Canada Inc., which is incorporated in Canada.",
+    "evidence_hint": "Cross-reference D/B/A with State of Incorporation"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have the exact word 'Home Depot' (case-sensitive) at the very beginning of their name?",
+    "answer": "7.",
+    "evidence_hint": "Count rows where Column 1 starts exactly with 'Home Depot '"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary is the only one incorporated in Virginia?",
+    "answer": "Home Depot Incentives, Inc.",
+    "evidence_hint": "Find the single occurrence of Virginia in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary is the only one incorporated in Georgia?",
+    "answer": "Home Depot Product Authority, LLC.",
+    "evidence_hint": "Find the single occurrence of Georgia in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "Which subsidiary is the only one incorporated in Maryland?",
+    "answer": "HD Development of Maryland, Inc.",
+    "evidence_hint": "Find the single occurrence of Maryland in Column 2"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the footnote, does this table list every single subsidiary of the company?",
+    "answer": "No, certain subsidiaries were omitted pursuant to Item 601(21)(ii) of the SEC's Regulation S-K.",
+    "evidence_hint": "Interpret the footnote text"
+  },
+  {
+    "level": "L3",
+    "question": "How many subsidiaries have a D/B/A that exactly matches their subsidiary name (excluding corporate suffixes)?",
+    "answer": "None.",
+    "evidence_hint": "Compare Column 1 and Column 3 for exact matches"
+  },
+  {
+    "level": "L3",
+    "question": "If you group the subsidiaries by their D/B/A status (Applicable vs Not Applicable), which group contains SRS Distribution Inc.?",
+    "answer": "The '(Not Applicable)' group.",
+    "evidence_hint": "Lookup SRS Distribution Inc. in Column 1, check Column 3"
+  }
+]

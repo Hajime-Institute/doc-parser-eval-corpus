@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the part number featured at the top left of the document?",
+    "answer": "RT5795A.",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What company's logo appears at the top right of the page?",
+    "answer": "RICHTEK.",
+    "evidence_hint": "Top right logo text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the circuit diagram shown?",
+    "answer": "Typical Application Circuit.",
+    "evidence_hint": "Heading above the circuit diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "Suggested Component Values.",
+    "evidence_hint": "Title text above the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 8 on the RT5795A?",
+    "answer": "VIN.",
+    "evidence_hint": "Label next to pin 8 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 1 on the RT5795A?",
+    "answer": "EN.",
+    "evidence_hint": "Label next to pin 1 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 6 on the RT5795A?",
+    "answer": "PGOOD.",
+    "evidence_hint": "Label next to pin 6 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 7 on the RT5795A?",
+    "answer": "LX.",
+    "evidence_hint": "Label next to pin 7 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 5 on the RT5795A?",
+    "answer": "VOS.",
+    "evidence_hint": "Label next to pin 5 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 4 on the RT5795A?",
+    "answer": "FB.",
+    "evidence_hint": "Label next to pin 4 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of pin 3 on the RT5795A?",
+    "answer": "AGND.",
+    "evidence_hint": "Label next to pin 3 in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fixed capacitor value connected to the VIN pin?",
+    "answer": "10µF.",
+    "evidence_hint": "Capacitor label near VIN in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fixed resistor value connected to the PGOOD pin?",
+    "answer": "180k.",
+    "evidence_hint": "Resistor label near PGOOD in the diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document number listed in the footer?",
+    "answer": "DS5795A-06.",
+    "evidence_hint": "Bottom right footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication month and year of the document?",
+    "answer": "November 2019.",
+    "evidence_hint": "Bottom right footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the website URL provided in the footer?",
+    "answer": "www.richtek.com.",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed at the bottom left?",
+    "answer": "6.",
+    "evidence_hint": "Bottom left corner number."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for R1 in Table 1?",
+    "answer": "kΩ.",
+    "evidence_hint": "Column header for R1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for L in Table 1?",
+    "answer": "µH.",
+    "evidence_hint": "Column header for L."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for COUT in Table 1?",
+    "answer": "µF.",
+    "evidence_hint": "Column header for COUT."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 1, what is the suggested R1 value for a 1.2V VOUT?",
+    "answer": "65.3 kΩ.",
+    "evidence_hint": "Intersection of 1.2V row and R1 column."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 1, what is the suggested R1 value for a 1.8V VOUT?",
+    "answer": "117.6 kΩ.",
+    "evidence_hint": "Intersection of 1.8V row and R1 column."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 1, what is the suggested R1 value for a 2.5V VOUT?",
+    "answer": "178.6 kΩ.",
+    "evidence_hint": "Intersection of 2.5V row and R1 column."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 1, what is the suggested R1 value for a 3.3V VOUT?",
+    "answer": "248.3 kΩ.",
+    "evidence_hint": "Intersection of 3.3V row and R1 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested R2 value for a 1.2V VOUT?",
+    "answer": "39.2 kΩ.",
+    "evidence_hint": "Intersection of 1.2V row and R2 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested L value for a 1.2V VOUT?",
+    "answer": "0.47 µH.",
+    "evidence_hint": "Intersection of 1.2V row and L column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested L value for a 2.5V VOUT?",
+    "answer": "1 µH.",
+    "evidence_hint": "Intersection of 2.5V row and L column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested COUT value for a 3.3V VOUT?",
+    "answer": "22 µF.",
+    "evidence_hint": "Intersection of 3.3V row and COUT column."
+  },
+  {
+    "level": "L2",
+    "question": "Which VOUT requires a 0.47 µH inductor?",
+    "answer": "1.2V.",
+    "evidence_hint": "Lookup 0.47 in L column, find corresponding VOUT."
+  },
+  {
+    "level": "L2",
+    "question": "Which VOUT requires a 117.6 kΩ R1 resistor?",
+    "answer": "1.8V.",
+    "evidence_hint": "Lookup 117.6 in R1 column, find corresponding VOUT."
+  },
+  {
+    "level": "L2",
+    "question": "Which VOUT requires a 178.6 kΩ R1 resistor?",
+    "answer": "2.5V.",
+    "evidence_hint": "Lookup 178.6 in R1 column, find corresponding VOUT."
+  },
+  {
+    "level": "L2",
+    "question": "Which VOUT requires a 248.3 kΩ R1 resistor?",
+    "answer": "3.3V.",
+    "evidence_hint": "Lookup 248.3 in R1 column, find corresponding VOUT."
+  },
+  {
+    "level": "L2",
+    "question": "What pin numbers correspond to the PGND (Exposed Pad)?",
+    "answer": "2, 9.",
+    "evidence_hint": "Diagram label '2, 9 (Exposed Pad)' next to PGND."
+  },
+  {
+    "level": "L2",
+    "question": "Which pin connects to the 'Power Good' output?",
+    "answer": "Pin 6 (PGOOD).",
+    "evidence_hint": "Diagram shows pin 6 PGOOD connected to 'Power Good'."
+  },
+  {
+    "level": "L2",
+    "question": "Which pin connects directly to the inductor L?",
+    "answer": "Pin 7 (LX).",
+    "evidence_hint": "Diagram shows pin 7 LX wired to inductor L."
+  },
+  {
+    "level": "L2",
+    "question": "Which pin connects between the R1 and R2 voltage divider?",
+    "answer": "Pin 4 (FB).",
+    "evidence_hint": "Diagram shows pin 4 FB wired between R1 and R2."
+  },
+  {
+    "level": "L2",
+    "question": "Which pin connects directly to the VOUT node alongside R1?",
+    "answer": "Pin 5 (VOS).",
+    "evidence_hint": "Diagram shows pin 5 VOS wired to the VOUT line."
+  },
+  {
+    "level": "L2",
+    "question": "What component is placed between the VIN node and ground?",
+    "answer": "A 10µF capacitor.",
+    "evidence_hint": "Diagram shows a 10µF capacitor between VIN and the ground symbol."
+  },
+  {
+    "level": "L2",
+    "question": "What component is placed between the VOUT node and ground?",
+    "answer": "COUT.",
+    "evidence_hint": "Diagram shows COUT connected from VOUT to the ground symbol."
+  },
+  {
+    "level": "L2",
+    "question": "What component is placed between the LX pin and the VOUT node?",
+    "answer": "Inductor L.",
+    "evidence_hint": "Diagram shows inductor L between LX and VOUT."
+  },
+  {
+    "level": "L2",
+    "question": "What component connects the PGOOD pin to the VOUT node?",
+    "answer": "A 180k resistor.",
+    "evidence_hint": "Diagram shows a 180k resistor between PGOOD and VOUT."
+  },
+  {
+    "level": "L2",
+    "question": "What component connects the FB pin to the VOUT node?",
+    "answer": "Resistor R1.",
+    "evidence_hint": "Diagram shows R1 between VOUT and the FB pin."
+  },
+  {
+    "level": "L2",
+    "question": "What component connects the FB pin to ground?",
+    "answer": "Resistor R2.",
+    "evidence_hint": "Diagram shows R2 between the FB pin and ground."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested R2 value for a 3.3V VOUT?",
+    "answer": "39.2 kΩ.",
+    "evidence_hint": "Intersection of 3.3V row and R2 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested COUT value for a 1.8V VOUT?",
+    "answer": "22 µF.",
+    "evidence_hint": "Intersection of 1.8V row and COUT column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested L value for a 1.8V VOUT?",
+    "answer": "1 µH.",
+    "evidence_hint": "Intersection of 1.8V row and L column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested L value for a 3.3V VOUT?",
+    "answer": "1 µH.",
+    "evidence_hint": "Intersection of 3.3V row and L column."
+  },
+  {
+    "level": "L2",
+    "question": "Which company holds the copyright for this document?",
+    "answer": "Richtek Technology Corporation.",
+    "evidence_hint": "Footer text: 'Copyright © 2019 Richtek Technology Corporation'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested COUT value for a 1.2V VOUT?",
+    "answer": "22 µF.",
+    "evidence_hint": "Intersection of 1.2V row and COUT column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the suggested COUT value for a 2.5V VOUT?",
+    "answer": "22 µF.",
+    "evidence_hint": "Intersection of 2.5V row and COUT column."
+  },
+  {
+    "level": "L3",
+    "question": "How does the suggested value of R1 change as VOUT increases from 1.2V to 3.3V?",
+    "answer": "The value of R1 increases.",
+    "evidence_hint": "Comparing R1 values (65.3 to 248.3) as VOUT goes from 1.2V to 3.3V."
+  },
+  {
+    "level": "L3",
+    "question": "Which component values in Table 1 remain constant for all listed VOUT voltages?",
+    "answer": "R2 at 39.2 kΩ and COUT at 22 µF.",
+    "evidence_hint": "Observing the R2 and COUT columns which show identical values in every row."
+  },
+  {
+    "level": "L3",
+    "question": "Which VOUT configuration uses a different inductor value compared to the other three?",
+    "answer": "The 1.2V configuration uses a 0.47 µH inductor, while the others use 1 µH.",
+    "evidence_hint": "Comparing the L column values across all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the suggested R1 value between the 3.3V and 2.5V configurations.",
+    "answer": "69.7 kΩ.",
+    "evidence_hint": "248.3 kΩ - 178.6 kΩ = 69.7 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the suggested R1 value between the 2.5V and 1.8V configurations.",
+    "answer": "61.0 kΩ.",
+    "evidence_hint": "178.6 kΩ - 117.6 kΩ = 61.0 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in the suggested R1 value between the 1.8V and 1.2V configurations.",
+    "answer": "52.3 kΩ.",
+    "evidence_hint": "117.6 kΩ - 65.3 kΩ = 52.3 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total resistance of the R1 and R2 divider network for a 1.2V output?",
+    "answer": "104.5 kΩ.",
+    "evidence_hint": "65.3 kΩ (R1) + 39.2 kΩ (R2) = 104.5 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total resistance of the R1 and R2 divider network for a 1.8V output?",
+    "answer": "156.8 kΩ.",
+    "evidence_hint": "117.6 kΩ (R1) + 39.2 kΩ (R2) = 156.8 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total resistance of the R1 and R2 divider network for a 2.5V output?",
+    "answer": "217.8 kΩ.",
+    "evidence_hint": "178.6 kΩ (R1) + 39.2 kΩ (R2) = 217.8 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total resistance of the R1 and R2 divider network for a 3.3V output?",
+    "answer": "287.5 kΩ.",
+    "evidence_hint": "248.3 kΩ (R1) + 39.2 kΩ (R2) = 287.5 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct pins are numbered on the RT5795A symbol in the circuit diagram?",
+    "answer": "There are 9 distinct pin numbers (1 through 9).",
+    "evidence_hint": "Counting the numbers 1, 2, 3, 4, 5, 6, 7, 8, 9 on the IC symbol."
+  },
+  {
+    "level": "L3",
+    "question": "Which two pins on the RT5795A are explicitly connected directly to ground without any intervening components?",
+    "answer": "Pin 3 (AGND) and Pins 2, 9 (PGND).",
+    "evidence_hint": "Diagram shows ground symbols directly attached to the lines for AGND and PGND."
+  },
+  {
+    "level": "L3",
+    "question": "How many external resistors are shown in the Typical Application Circuit?",
+    "answer": "There are three external resistors: 180k, R1, and R2.",
+    "evidence_hint": "Counting the zigzag resistor symbols in the schematic."
+  },
+  {
+    "level": "L3",
+    "question": "How many external capacitors are shown in the Typical Application Circuit?",
+    "answer": "There are two external capacitors: 10µF and COUT.",
+    "evidence_hint": "Counting the parallel-plate capacitor symbols in the schematic."
+  },
+  {
+    "level": "L3",
+    "question": "How many external inductors are shown in the Typical Application Circuit?",
+    "answer": "There is one external inductor: L.",
+    "evidence_hint": "Counting the coiled inductor symbols in the schematic."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of external passive components (resistors, capacitors, inductors) depicted in the circuit diagram?",
+    "answer": "Six components.",
+    "evidence_hint": "3 resistors + 2 capacitors + 1 inductor = 6 components."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagram, is the 180k resistor acting as a pull-up or pull-down resistor for the PGOOD pin?",
+    "answer": "It acts as a pull-up resistor because it connects PGOOD to VOUT.",
+    "evidence_hint": "Structural analysis of the 180k resistor connecting the signal line to the positive voltage rail (VOUT)."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is physically located between EN (pin 1) and AGND (pin 3) on the left side of the IC symbol?",
+    "answer": "PGND (pins 2, 9).",
+    "evidence_hint": "Observing the vertical arrangement of pins on the left side of the IC block."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is physically located between PGOOD (pin 6) and VOS (pin 5) on the right side of the IC symbol?",
+    "answer": "LX (pin 7).",
+    "evidence_hint": "Observing the vertical arrangement of pins on the right side of the IC block."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the suggested inductor value between the 1.2V and 1.8V configurations?",
+    "answer": "0.53 µH.",
+    "evidence_hint": "1 µH - 0.47 µH = 0.53 µH."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average suggested inductor value across all four VOUT configurations in Table 1?",
+    "answer": "0.8675 µH.",
+    "evidence_hint": "(0.47 + 1 + 1 + 1) / 4 = 3.47 / 4 = 0.8675 µH."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average suggested R2 value across all four VOUT configurations in Table 1?",
+    "answer": "39.2 kΩ.",
+    "evidence_hint": "Since all values are 39.2, the average is 39.2 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the VOUT options in Table 1 from highest to lowest based on their required R1 value.",
+    "answer": "3.3V, 2.5V, 1.8V, 1.2V.",
+    "evidence_hint": "Comparing R1 values: 248.3 > 178.6 > 117.6 > 65.3."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the suggested R1 value for a 3.3V output compared to a 1.2V output?",
+    "answer": "Approximately 3.8 times larger.",
+    "evidence_hint": "248.3 / 65.3 ≈ 3.80."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the suggested R1 value for a 2.5V output compared to a 1.2V output?",
+    "answer": "Approximately 2.73 times larger.",
+    "evidence_hint": "178.6 / 65.3 ≈ 2.735."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of R1 to R2 for a 1.8V output configuration?",
+    "answer": "Exactly 3.",
+    "evidence_hint": "117.6 / 39.2 = 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of R1 to R2 for a 1.2V output configuration?",
+    "answer": "Approximately 1.66.",
+    "evidence_hint": "65.3 / 39.2 ≈ 1.665."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of R1 to R2 for a 2.5V output configuration?",
+    "answer": "Approximately 4.55.",
+    "evidence_hint": "178.6 / 39.2 ≈ 4.556."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of R1 to R2 for a 3.3V output configuration?",
+    "answer": "Approximately 6.33.",
+    "evidence_hint": "248.3 / 39.2 ≈ 6.334."
+  },
+  {
+    "level": "L3",
+    "question": "How many separate ground symbols are drawn in the Typical Application Circuit diagram?",
+    "answer": "There are five ground symbols.",
+    "evidence_hint": "Counting the ground symbols under the 10µF capacitor, PGND, AGND, R2, and COUT."
+  },
+  {
+    "level": "L3",
+    "question": "Which node serves as the common connection point for the 180k resistor, inductor L, VOS pin, R1, and COUT?",
+    "answer": "The VOUT node.",
+    "evidence_hint": "Tracing the lines from all these components shows they converge on the VOUT line."
+  },
+  {
+    "level": "L3",
+    "question": "If a designer needs a 2.5V output, what specific combination of L and COUT should they select according to Table 1?",
+    "answer": "An inductor of 1 µH and a capacitor of 22 µF.",
+    "evidence_hint": "Combining the L and COUT column values for the 2.5V row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in voltage between the highest and lowest VOUT configurations listed in Table 1?",
+    "answer": "2.1V.",
+    "evidence_hint": "3.3V - 1.2V = 2.1V."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in voltage between the 2.5V and 1.8V configurations listed in Table 1?",
+    "answer": "0.7V.",
+    "evidence_hint": "2.5V - 1.8V = 0.7V."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in voltage between the 3.3V and 2.5V configurations listed in Table 1?",
+    "answer": "0.8V.",
+    "evidence_hint": "3.3V - 2.5V = 0.8V."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in voltage between the 1.8V and 1.2V configurations listed in Table 1?",
+    "answer": "0.6V.",
+    "evidence_hint": "1.8V - 1.2V = 0.6V."
+  },
+  {
+    "level": "L3",
+    "question": "Does the rate of change in R1 relative to VOUT remain perfectly constant across the table?",
+    "answer": "No, the differences in R1 are 52.3 kΩ, 61.0 kΩ, and 69.7 kΩ for voltage steps of 0.6V, 0.7V, and 0.8V respectively.",
+    "evidence_hint": "Calculating the deltas between rows for both VOUT and R1 shows varying rates."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is located at the top right corner of the RT5795A symbol in the diagram?",
+    "answer": "Pin 6, PGOOD.",
+    "evidence_hint": "Spatial observation of the IC block diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is located at the bottom right corner of the RT5795A symbol in the diagram?",
+    "answer": "Pin 4, FB.",
+    "evidence_hint": "Spatial observation of the IC block diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is located at the top left corner of the RT5795A symbol in the diagram?",
+    "answer": "Pin 8, VIN.",
+    "evidence_hint": "Spatial observation of the IC block diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Which pin is located at the bottom left corner of the RT5795A symbol in the diagram?",
+    "answer": "Pin 3, AGND.",
+    "evidence_hint": "Spatial observation of the IC block diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any pins on the RT5795A that are left unconnected in the Typical Application Circuit?",
+    "answer": "No, all numbered pins 1 through 9 have connections shown.",
+    "evidence_hint": "Checking every pin on the IC symbol confirms lines are drawn to all of them."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total capacitance connected directly to the RT5795A's input and output nodes combined?",
+    "answer": "32 µF.",
+    "evidence_hint": "10 µF at VIN + 22 µF at VOUT = 32 µF."
+  },
+  {
+    "level": "L3",
+    "question": "Which component forms a parallel branch with the series combination of R1 and R2?",
+    "answer": "The output capacitor COUT.",
+    "evidence_hint": "Both the R1-R2 branch and COUT are connected between the VOUT node and ground."
+  },
+  {
+    "level": "L3",
+    "question": "Is the inductor L placed in series or parallel with the output load VOUT?",
+    "answer": "It is placed in series between the LX pin and the VOUT node.",
+    "evidence_hint": "Tracing the circuit path shows the inductor is inline with the output flow."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all inductor values listed in the L (µH) column of Table 1?",
+    "answer": "3.47 µH.",
+    "evidence_hint": "0.47 + 1 + 1 + 1 = 3.47 µH."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all capacitor values listed in the COUT (µF) column of Table 1?",
+    "answer": "88 µF.",
+    "evidence_hint": "22 + 22 + 22 + 22 = 88 µF."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all resistor values listed in the R2 (kΩ) column of Table 1?",
+    "answer": "156.8 kΩ.",
+    "evidence_hint": "39.2 * 4 = 156.8 kΩ."
+  },
+  {
+    "level": "L3",
+    "question": "Which two pins on the right side of the IC symbol are connected to the VOUT node either directly or through a single resistor?",
+    "answer": "Pin 5 (VOS) connects directly, and Pin 6 (PGOOD) connects through a 180k resistor.",
+    "evidence_hint": "Tracing the lines from the right side of the IC to the VOUT node."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the diagram, does the EN pin have any external passive components connected to it?",
+    "answer": "No, the EN pin is shown with a direct line and no external components attached.",
+    "evidence_hint": "Observing the line extending from pin 1 (EN) which has no symbols on it."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the table?",
+    "answer": "The title of the table is Dental Plans 2019 (TX).",
+    "evidence_hint": "Title at the top of the table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice High rate for the 0-20 age range?",
+    "answer": "The Choice High rate for the 0-20 age range is 31.70.",
+    "evidence_hint": "Row 0-20, Column Choice High"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice Low rate for the 21-24 age range?",
+    "answer": "The Choice Low rate for the 21-24 age range is 23.20.",
+    "evidence_hint": "Row 21-24, Column Choice Low"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage Co-Pay rate for the 25-29 age range?",
+    "answer": "The Advantage Co-Pay rate for the 25-29 age range is 19.90.",
+    "evidence_hint": "Row 25-29, Column Advantage Co-Pay"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage rate for the 30-34 age range?",
+    "answer": "The Advantage rate for the 30-34 age range is 20.40.",
+    "evidence_hint": "Row 30-34, Column Advantage"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice High rate for the 35-39 age range?",
+    "answer": "The Choice High rate for the 35-39 age range is 40.90.",
+    "evidence_hint": "Row 35-39, Column Choice High"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice Low rate for the 40-44 age range?",
+    "answer": "The Choice Low rate for the 40-44 age range is 29.60.",
+    "evidence_hint": "Row 40-44, Column Choice Low"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage Co-Pay rate for the 45-49 age range?",
+    "answer": "The Advantage Co-Pay rate for the 45-49 age range is 23.90.",
+    "evidence_hint": "Row 45-49, Column Advantage Co-Pay"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage rate for the 50-54 age range?",
+    "answer": "The Advantage rate for the 50-54 age range is 25.30.",
+    "evidence_hint": "Row 50-54, Column Advantage"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice High rate for the 55-59 age range?",
+    "answer": "The Choice High rate for the 55-59 age range is 53.40.",
+    "evidence_hint": "Row 55-59, Column Choice High"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice Low rate for the 60-63 age range?",
+    "answer": "The Choice Low rate for the 60-63 age range is 40.60.",
+    "evidence_hint": "Row 60-63, Column Choice Low"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage Co-Pay rate for the 64+ age range?",
+    "answer": "The Advantage Co-Pay rate for the 64+ age range is 35.00.",
+    "evidence_hint": "Row 64+, Column Advantage Co-Pay"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage rate for the 0-20 age range?",
+    "answer": "The Advantage rate for the 0-20 age range is 17.50.",
+    "evidence_hint": "Row 0-20, Column Advantage"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice High rate for the 64+ age range?",
+    "answer": "The Choice High rate for the 64+ age range is 62.90.",
+    "evidence_hint": "Row 64+, Column Choice High"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice Low rate for the 0-20 age range?",
+    "answer": "The Choice Low rate for the 0-20 age range is 24.30.",
+    "evidence_hint": "Row 0-20, Column Choice Low"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage Co-Pay rate for the 21-24 age range?",
+    "answer": "The Advantage Co-Pay rate for the 21-24 age range is 17.50.",
+    "evidence_hint": "Row 21-24, Column Advantage Co-Pay"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage rate for the 64+ age range?",
+    "answer": "The Advantage rate for the 64+ age range is 32.90.",
+    "evidence_hint": "Row 64+, Column Advantage"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice High rate for the 45-49 age range?",
+    "answer": "The Choice High rate for the 45-49 age range is 43.20.",
+    "evidence_hint": "Row 45-49, Column Choice High"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Choice Low rate for the 50-54 age range?",
+    "answer": "The Choice Low rate for the 50-54 age range is 35.10.",
+    "evidence_hint": "Row 50-54, Column Choice Low"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Advantage Co-Pay rate for the 35-39 age range?",
+    "answer": "The Advantage Co-Pay rate for the 35-39 age range is 22.60.",
+    "evidence_hint": "Row 35-39, Column Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "For the 25-29 age range, what are the rates for Choice High and Choice Low?",
+    "answer": "The Choice High rate is 36.30 and the Choice Low rate is 26.20.",
+    "evidence_hint": "Row 25-29, Columns Choice High and Choice Low"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has a Choice High rate of 38.70 and an Advantage rate of 20.40?",
+    "answer": "The 30-34 age range.",
+    "evidence_hint": "Row 30-34, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Advantage Co-Pay and Advantage rates for the 40-44 age range?",
+    "answer": "The Advantage Co-Pay rate is 22.70 and the Advantage rate is 21.40.",
+    "evidence_hint": "Row 40-44, Columns Advantage Co-Pay and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice Low rate of 38.50 and an Advantage Co-Pay of 29.50?",
+    "answer": "The 55-59 age range.",
+    "evidence_hint": "Row 55-59, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "For the 60-63 age range, what are the rates for Choice High and Advantage?",
+    "answer": "The Choice High rate is 56.10 and the Advantage rate is 29.30.",
+    "evidence_hint": "Row 60-63, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has a Choice High rate of 43.20 and a Choice Low rate of 31.20?",
+    "answer": "The 45-49 age range.",
+    "evidence_hint": "Row 45-49, Columns Choice High and Choice Low"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Choice Low and Advantage Co-Pay rates for the 0-20 age range?",
+    "answer": "The Choice Low rate is 24.30 and the Advantage Co-Pay rate is 18.60.",
+    "evidence_hint": "Row 0-20, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has an Advantage Co-Pay of 17.50 and an Advantage rate of 16.80?",
+    "answer": "The 21-24 age range.",
+    "evidence_hint": "Row 21-24, Columns Advantage Co-Pay and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "For the 50-54 age range, what are the rates for Choice High and Advantage Co-Pay?",
+    "answer": "The Choice High rate is 48.30 and the Advantage Co-Pay rate is 26.60.",
+    "evidence_hint": "Row 50-54, Columns Choice High and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice High rate of 62.90 and a Choice Low rate of 45.50?",
+    "answer": "The 64+ age range.",
+    "evidence_hint": "Row 64+, Columns Choice High and Choice Low"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Choice High and Advantage rates for the 35-39 age range?",
+    "answer": "The Choice High rate is 40.90 and the Advantage rate is 21.30.",
+    "evidence_hint": "Row 35-39, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has a Choice Low rate of 26.20 and an Advantage Co-Pay of 19.90?",
+    "answer": "The 25-29 age range.",
+    "evidence_hint": "Row 25-29, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "For the 45-49 age range, what are the rates for Choice Low and Advantage?",
+    "answer": "The Choice Low rate is 31.20 and the Advantage rate is 22.50.",
+    "evidence_hint": "Row 45-49, Columns Choice Low and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice High rate of 53.40 and an Advantage rate of 27.80?",
+    "answer": "The 55-59 age range.",
+    "evidence_hint": "Row 55-59, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Advantage Co-Pay and Advantage rates for the 55-59 age range?",
+    "answer": "The Advantage Co-Pay rate is 29.50 and the Advantage rate is 27.80.",
+    "evidence_hint": "Row 55-59, Columns Advantage Co-Pay and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has a Choice Low rate of 29.60 and an Advantage Co-Pay of 22.70?",
+    "answer": "The 40-44 age range.",
+    "evidence_hint": "Row 40-44, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "For the 30-34 age range, what are the rates for Choice High and Choice Low?",
+    "answer": "The Choice High rate is 38.70 and the Choice Low rate is 28.20.",
+    "evidence_hint": "Row 30-34, Columns Choice High and Choice Low"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice High rate of 31.70 and an Advantage rate of 17.50?",
+    "answer": "The 0-20 age range.",
+    "evidence_hint": "Row 0-20, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Choice Low and Advantage Co-Pay rates for the 64+ age range?",
+    "answer": "The Choice Low rate is 45.50 and the Advantage Co-Pay rate is 35.00.",
+    "evidence_hint": "Row 64+, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has an Advantage Co-Pay of 31.10 and an Advantage rate of 29.30?",
+    "answer": "The 60-63 age range.",
+    "evidence_hint": "Row 60-63, Columns Advantage Co-Pay and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "For the 21-24 age range, what are the rates for Choice High and Advantage Co-Pay?",
+    "answer": "The Choice High rate is 31.90 and the Advantage Co-Pay rate is 17.50.",
+    "evidence_hint": "Row 21-24, Columns Choice High and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice High rate of 48.30 and a Choice Low rate of 35.10?",
+    "answer": "The 50-54 age range.",
+    "evidence_hint": "Row 50-54, Columns Choice High and Choice Low"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Choice High and Advantage rates for the 40-44 age range?",
+    "answer": "The Choice High rate is 41.10 and the Advantage rate is 21.40.",
+    "evidence_hint": "Row 40-44, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has a Choice Low rate of 28.20 and an Advantage Co-Pay of 21.50?",
+    "answer": "The 30-34 age range.",
+    "evidence_hint": "Row 30-34, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "For the 0-20 age range, what are the rates for Choice Low and Advantage?",
+    "answer": "The Choice Low rate is 24.30 and the Advantage rate is 17.50.",
+    "evidence_hint": "Row 0-20, Columns Choice Low and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice High rate of 40.90 and an Advantage rate of 21.30?",
+    "answer": "The 35-39 age range.",
+    "evidence_hint": "Row 35-39, Columns Choice High and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Advantage Co-Pay and Advantage rates for the 25-29 age range?",
+    "answer": "The Advantage Co-Pay rate is 19.90 and the Advantage rate is 18.90.",
+    "evidence_hint": "Row 25-29, Columns Advantage Co-Pay and Advantage"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range has a Choice Low rate of 40.60 and an Advantage Co-Pay of 31.10?",
+    "answer": "The 60-63 age range.",
+    "evidence_hint": "Row 60-63, Columns Choice Low and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "For the 64+ age range, what are the rates for Choice High and Advantage Co-Pay?",
+    "answer": "The Choice High rate is 62.90 and the Advantage Co-Pay rate is 35.00.",
+    "evidence_hint": "Row 64+, Columns Choice High and Advantage Co-Pay"
+  },
+  {
+    "level": "L2",
+    "question": "Which age range corresponds to a Choice High rate of 36.30 and a Choice Low rate of 26.20?",
+    "answer": "The 25-29 age range.",
+    "evidence_hint": "Row 25-29, Columns Choice High and Choice Low"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Choice High rate than the Choice Low rate for the 0-20 age range?",
+    "answer": "It is 7.40 higher.",
+    "evidence_hint": "31.70 (Choice High) - 24.30 (Choice Low) = 7.40"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Advantage Co-Pay and Advantage rates for the 64+ age range?",
+    "answer": "The difference is 2.10.",
+    "evidence_hint": "35.00 (Advantage Co-Pay) - 32.90 (Advantage) = 2.10"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has the lowest Choice High rate?",
+    "answer": "The 0-20 age range.",
+    "evidence_hint": "Comparing all Choice High rates, 31.70 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has the highest Advantage rate?",
+    "answer": "The 64+ age range.",
+    "evidence_hint": "Comparing all Advantage rates, 32.90 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of the Choice High and Choice Low plans for the 21-24 age range?",
+    "answer": "The total cost is 55.10.",
+    "evidence_hint": "31.90 (Choice High) + 23.20 (Choice Low) = 55.10"
+  },
+  {
+    "level": "L3",
+    "question": "How much more does the Choice High plan cost for the 64+ age range compared to the 60-63 age range?",
+    "answer": "It costs 6.80 more.",
+    "evidence_hint": "62.90 (64+) - 56.10 (60-63) = 6.80"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Advantage Co-Pay rate between the 55-59 and 50-54 age ranges?",
+    "answer": "The difference is 2.90.",
+    "evidence_hint": "29.50 (55-59) - 26.60 (50-54) = 2.90"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan is more expensive for the 30-34 age range: Choice Low or Advantage Co-Pay?",
+    "answer": "Choice Low is more expensive.",
+    "evidence_hint": "Choice Low is 28.20, Advantage Co-Pay is 21.50."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Advantage and Advantage Co-Pay rates for the 45-49 age range?",
+    "answer": "The average is 23.20.",
+    "evidence_hint": "(23.90 + 22.50) / 2 = 23.20"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Choice Low rate increase from the 35-39 age range to the 40-44 age range?",
+    "answer": "It increases by 0.10.",
+    "evidence_hint": "29.60 (40-44) - 29.50 (35-39) = 0.10"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has the lowest Advantage Co-Pay rate?",
+    "answer": "The 21-24 age range.",
+    "evidence_hint": "Comparing all Advantage Co-Pay rates, 17.50 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Choice High rates shown in the table?",
+    "answer": "The difference is 31.20.",
+    "evidence_hint": "62.90 (highest) - 31.70 (lowest) = 31.20"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Choice High rate than the Advantage rate for the 50-54 age range?",
+    "answer": "It is 23.00 higher.",
+    "evidence_hint": "48.30 (Choice High) - 25.30 (Advantage) = 23.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of all four plan rates for the 25-29 age range?",
+    "answer": "The total is 101.30.",
+    "evidence_hint": "36.30 + 26.20 + 19.90 + 18.90 = 101.30"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range sees the largest absolute increase in the Choice High rate compared to the previous age range?",
+    "answer": "The 64+ age range.",
+    "evidence_hint": "64+ increases by 6.80 from 60-63, which is the largest jump between consecutive rows."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Advantage rate for the 40-44 age range higher or lower than the Advantage Co-Pay rate for the 30-34 age range?",
+    "answer": "It is lower.",
+    "evidence_hint": "21.40 (Advantage 40-44) is lower than 21.50 (Advantage Co-Pay 30-34)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Choice Low rate for 64+ and the Choice Low rate for 0-20?",
+    "answer": "The difference is 21.20.",
+    "evidence_hint": "45.50 (64+) - 24.30 (0-20) = 21.20"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Advantage Co-Pay rate than the Advantage rate for the 35-39 age range?",
+    "answer": "It is 1.30 more.",
+    "evidence_hint": "22.60 (Advantage Co-Pay) - 21.30 (Advantage) = 1.30"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has a rate of exactly 29.50 for the 55-59 age range?",
+    "answer": "The Advantage Co-Pay plan.",
+    "evidence_hint": "Row 55-59, the value 29.50 is in the Advantage Co-Pay column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Advantage rates for the 0-20 and 21-24 age ranges?",
+    "answer": "The sum is 34.30.",
+    "evidence_hint": "17.50 (0-20) + 16.80 (21-24) = 34.30"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Choice High rate increase from the 25-29 to the 30-34 age range?",
+    "answer": "It increases by 2.40.",
+    "evidence_hint": "38.70 (30-34) - 36.30 (25-29) = 2.40"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has the lowest Choice Low rate?",
+    "answer": "The 21-24 age range.",
+    "evidence_hint": "Comparing all Choice Low rates, 23.20 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Choice High rate for 55-59 and the Choice Low rate for 64+?",
+    "answer": "The difference is 7.90.",
+    "evidence_hint": "53.40 (Choice High 55-59) - 45.50 (Choice Low 64+) = 7.90"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Advantage Co-Pay rate for the 60-63 age range compared to the 45-49 age range?",
+    "answer": "It is 7.20 higher.",
+    "evidence_hint": "31.10 (60-63) - 23.90 (45-49) = 7.20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total cost of the Advantage plan for someone in the 30-34 age range and someone in the 50-54 age range?",
+    "answer": "The total cost is 45.70.",
+    "evidence_hint": "20.40 (30-34) + 25.30 (50-54) = 45.70"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has an Advantage rate that is exactly 1.00 less than its Advantage Co-Pay rate?",
+    "answer": "The 25-29 age range.",
+    "evidence_hint": "19.90 (Advantage Co-Pay) - 18.90 (Advantage) = 1.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Choice High and Advantage Co-Pay rates for the 40-44 age range?",
+    "answer": "The difference is 18.40.",
+    "evidence_hint": "41.10 (Choice High) - 22.70 (Advantage Co-Pay) = 18.40"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Advantage rate increase from the 50-54 to the 55-59 age range?",
+    "answer": "It increases by 2.50.",
+    "evidence_hint": "27.80 (55-59) - 25.30 (50-54) = 2.50"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has the highest rate for the 60-63 age range?",
+    "answer": "The Choice High plan.",
+    "evidence_hint": "Comparing rates for 60-63, Choice High is 56.10, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Choice Low rates for the three oldest age ranges (55-59, 60-63, 64+)?",
+    "answer": "The sum is 124.60.",
+    "evidence_hint": "38.50 + 40.60 + 45.50 = 124.60"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Choice High rate for the 45-49 age range than the Choice Low rate for the same age range?",
+    "answer": "It is 12.00 higher.",
+    "evidence_hint": "43.20 (Choice High) - 31.20 (Choice Low) = 12.00"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Advantage Co-Pay rate for 64+ and the Advantage rate for 0-20?",
+    "answer": "The difference is 17.50.",
+    "evidence_hint": "35.00 (Advantage Co-Pay 64+) - 17.50 (Advantage 0-20) = 17.50"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has the lowest Advantage rate?",
+    "answer": "The 21-24 age range.",
+    "evidence_hint": "Comparing all Advantage rates, 16.80 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Choice Low rate decrease from the 0-20 age range to the 21-24 age range?",
+    "answer": "It decreases by 1.10.",
+    "evidence_hint": "24.30 (0-20) - 23.20 (21-24) = 1.10"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of the Choice High rates for the 35-39 and 40-44 age ranges?",
+    "answer": "The total is 82.00.",
+    "evidence_hint": "40.90 (35-39) + 41.10 (40-44) = 82.00"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Advantage Co-Pay rate than the Advantage rate for the 55-59 age range?",
+    "answer": "It is 1.70 more.",
+    "evidence_hint": "29.50 (Advantage Co-Pay) - 27.80 (Advantage) = 1.70"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has a Choice High rate that is exactly 10.10 more than its Choice Low rate?",
+    "answer": "The 25-29 age range.",
+    "evidence_hint": "36.30 (Choice High) - 26.20 (Choice Low) = 10.10"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Choice High rate for 50-54 and the Advantage Co-Pay rate for 60-63?",
+    "answer": "The difference is 17.20.",
+    "evidence_hint": "48.30 (Choice High 50-54) - 31.10 (Advantage Co-Pay 60-63) = 17.20"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Advantage rate increase from the 45-49 to the 50-54 age range?",
+    "answer": "It increases by 2.80.",
+    "evidence_hint": "25.30 (50-54) - 22.50 (45-49) = 2.80"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has the lowest rate for the 64+ age range?",
+    "answer": "The Advantage plan.",
+    "evidence_hint": "Comparing rates for 64+, Advantage is 32.90, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Advantage Co-Pay rates for the 25-29 and 30-34 age ranges?",
+    "answer": "The sum is 41.40.",
+    "evidence_hint": "19.90 (25-29) + 21.50 (30-34) = 41.40"
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Choice High rate for the 60-63 age range than the Choice Low rate for the same age range?",
+    "answer": "It is 15.50 higher.",
+    "evidence_hint": "56.10 (Choice High) - 40.60 (Choice Low) = 15.50"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Advantage rate for 55-59 and the Advantage Co-Pay rate for 21-24?",
+    "answer": "The difference is 10.30.",
+    "evidence_hint": "27.80 (Advantage 55-59) - 17.50 (Advantage Co-Pay 21-24) = 10.30"
+  },
+  {
+    "level": "L3",
+    "question": "Which age range has the highest Choice Low rate?",
+    "answer": "The 64+ age range.",
+    "evidence_hint": "Comparing all Choice Low rates, 45.50 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Choice High rate increase from the 21-24 to the 25-29 age range?",
+    "answer": "It increases by 4.40.",
+    "evidence_hint": "36.30 (25-29) - 31.90 (21-24) = 4.40"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total of the Advantage rates for the 40-44 and 45-49 age ranges?",
+    "answer": "The total is 43.90.",
+    "evidence_hint": "21.40 (40-44) + 22.50 (45-49) = 43.90"
+  },
+  {
+    "level": "L3",
+    "question": "How much more is the Advantage Co-Pay rate than the Advantage rate for the 50-54 age range?",
+    "answer": "It is 1.30 more.",
+    "evidence_hint": "26.60 (Advantage Co-Pay) - 25.30 (Advantage) = 1.30"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Choice Low and Advantage Co-Pay rates for the 40-44 age range?",
+    "answer": "The difference is 6.90.",
+    "evidence_hint": "29.60 (Choice Low) - 22.70 (Advantage Co-Pay) = 6.90"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Choice High rate for 30-34 and the Advantage rate for 60-63?",
+    "answer": "The difference is 9.40.",
+    "evidence_hint": "38.70 (Choice High 30-34) - 29.30 (Advantage 60-63) = 9.40"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the Advantage Co-Pay rate increase from the 35-39 to the 40-44 age range?",
+    "answer": "It increases by 0.10.",
+    "evidence_hint": "22.70 (40-44) - 22.60 (35-39) = 0.10"
+  }
+]

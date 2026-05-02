@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 4?",
+    "answer": "Comparison review with existing work's methods and accuracy scores.",
+    "evidence_hint": "Table 4 title"
+  },
+  {
+    "level": "L1",
+    "question": "What is the F1 Score for SVM EBF [18]?",
+    "answer": "0.890",
+    "evidence_hint": "Table 4, SVM EBF row"
+  },
+  {
+    "level": "L1",
+    "question": "What dataset does Spoof ResNet [19] use?",
+    "answer": "MSU-MFSD",
+    "evidence_hint": "Table 4, Spoof ResNet row"
+  },
+  {
+    "level": "L1",
+    "question": "How many subjects are listed for MTCNN [20]?",
+    "answer": "3350",
+    "evidence_hint": "Table 4, MTCNN row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the modality for SqueezeNet [21]?",
+    "answer": "Color, Depth & IR",
+    "evidence_hint": "Table 4, SqueezeNet row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Validation Accuracy for FusionNet?",
+    "answer": "0.998",
+    "evidence_hint": "Table 4, FusionNet row"
+  },
+  {
+    "level": "L1",
+    "question": "What grant number supported this work?",
+    "answer": "2019YJ0166",
+    "evidence_hint": "Acknowledgements section"
+  },
+  {
+    "level": "L1",
+    "question": "Which department supported this research?",
+    "answer": "Department of Science and Technology of Sichuan Province, China",
+    "evidence_hint": "Acknowledgements section"
+  },
+  {
+    "level": "L1",
+    "question": "What architecture is the deep learning method focused on in the conclusion?",
+    "answer": "Fusion CNN architecture",
+    "evidence_hint": "Conclusion section"
+  },
+  {
+    "level": "L1",
+    "question": "How many types of human facial image samples are mentioned in the conclusion?",
+    "answer": "3 types",
+    "evidence_hint": "Conclusion section"
+  },
+  {
+    "level": "L1",
+    "question": "What dataset is mentioned in the conclusion?",
+    "answer": "CASIA-SURF dataset",
+    "evidence_hint": "Conclusion section"
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number of this document?",
+    "answer": "220",
+    "evidence_hint": "Bottom center of the page"
+  },
+  {
+    "level": "L1",
+    "question": "Who is the authorized licensed user in the footer?",
+    "answer": "University of Prince Edward Island",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "On what date was the document downloaded from IEEE Xplore?",
+    "answer": "June 07,2021",
+    "evidence_hint": "Footer text"
+  },
+  {
+    "level": "L1",
+    "question": "Who are the authors of reference [1]?",
+    "answer": "J. Berry and D. A. Stoney",
+    "evidence_hint": "Reference [1]"
+  },
+  {
+    "level": "L1",
+    "question": "What year was reference [10] published?",
+    "answer": "1997",
+    "evidence_hint": "Reference [10]"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of reference [16]?",
+    "answer": "Deep learning using rectified linear units (relu)",
+    "evidence_hint": "Reference [16]"
+  },
+  {
+    "level": "L1",
+    "question": "What journal published reference [4]?",
+    "answer": "IEEE Transactions on Information Forensics and Security",
+    "evidence_hint": "Reference [4]"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Training Accuracy for SVM EBF [18]?",
+    "answer": "0.90",
+    "evidence_hint": "Table 4, SVM EBF row"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Subject value for FusionNet?",
+    "answer": "300",
+    "evidence_hint": "Table 4, FusionNet row"
+  },
+  {
+    "level": "L2",
+    "question": "Which method uses the MSU-MFSD dataset and what is its Validation Accuracy?",
+    "answer": "Spoof ResNet [19] uses it and has a Validation Accuracy of 0.944.",
+    "evidence_hint": "Table 4, matching dataset to method and accuracy"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Modality and F1 Score for the method using the YOUTU dataset?",
+    "answer": "The modality is RGB/IR and the F1 Score is 0.956.",
+    "evidence_hint": "Table 4, matching dataset to modality and F1 score"
+  },
+  {
+    "level": "L2",
+    "question": "What are the Training Accuracies for SVM EBF [18] and MTCNN [20]?",
+    "answer": "SVM EBF [18] is 0.90 and MTCNN [20] is 0.962.",
+    "evidence_hint": "Table 4, looking up two specific rows"
+  },
+  {
+    "level": "L2",
+    "question": "Which two methods use the CASIA-SURF dataset?",
+    "answer": "SqueezeNet [21] and FusionNet.",
+    "evidence_hint": "Table 4, filtering by dataset"
+  },
+  {
+    "level": "L2",
+    "question": "What are the F1 Scores for the methods that use the RGB modality exclusively?",
+    "answer": "SVM EBF [18] has an F1 Score of 0.890, and Spoof ResNet [19] has an F1 Score of N/A.",
+    "evidence_hint": "Table 4, filtering by modality"
+  },
+  {
+    "level": "L2",
+    "question": "Which method has an N/A for Training Accuracy, and what is its Validation Accuracy?",
+    "answer": "SqueezeNet [21] has N/A for Training Accuracy, and its Validation Accuracy is 0.998.",
+    "evidence_hint": "Table 4, finding N/A in Training Accuracy"
+  },
+  {
+    "level": "L2",
+    "question": "What is the dataset and modality for the method with 3350 subjects?",
+    "answer": "The dataset is YOUTU and the modality is RGB/IR.",
+    "evidence_hint": "Table 4, finding 3350 subjects"
+  },
+  {
+    "level": "L2",
+    "question": "Find the method with a Validation Accuracy of 0.944 and state its F1 Score.",
+    "answer": "The method is Spoof ResNet [19] and its F1 Score is N/A.",
+    "evidence_hint": "Table 4, finding 0.944 Validation Accuracy"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Training Accuracy for the method that uses Color, Depth & IR and has 300 subjects?",
+    "answer": "0.997",
+    "evidence_hint": "Table 4, matching modality and subjects"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference is cited for the SVM EBF method in Table 4?",
+    "answer": "Reference [18]",
+    "evidence_hint": "Table 4, method column"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference is cited for the Spoof ResNet method in Table 4?",
+    "answer": "Reference [19]",
+    "evidence_hint": "Table 4, method column"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference is cited for the MTCNN method in Table 4?",
+    "answer": "Reference [20]",
+    "evidence_hint": "Table 4, method column"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference is cited for the SqueezeNet method in Table 4?",
+    "answer": "Reference [21]",
+    "evidence_hint": "Table 4, method column"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of the reference cited by MTCNN in Table 4?",
+    "answer": "A performance evaluation of convolutional neural networks for face anti spoofing",
+    "evidence_hint": "Table 4 MTCNN -> Ref [20] -> Title"
+  },
+  {
+    "level": "L2",
+    "question": "What is the publication year of the reference cited by SVM EBF in Table 4?",
+    "answer": "2015",
+    "evidence_hint": "Table 4 SVM EBF -> Ref [18] -> Year"
+  },
+  {
+    "level": "L2",
+    "question": "What is the journal of the reference cited by Spoof ResNet in Table 4?",
+    "answer": "SAIEE Africa Research Journal",
+    "evidence_hint": "Table 4 Spoof ResNet -> Ref [19] -> Journal"
+  },
+  {
+    "level": "L2",
+    "question": "In the conclusion, what three types of facial image samples are used by the Fusion CNN architecture?",
+    "answer": "Color, Depth and IR",
+    "evidence_hint": "Conclusion section"
+  },
+  {
+    "level": "L2",
+    "question": "What classifier is used to model the CASIA-SURF dataset according to the conclusion?",
+    "answer": "An altered 3D convolutional neural network classifier.",
+    "evidence_hint": "Conclusion section"
+  },
+  {
+    "level": "L2",
+    "question": "Are the images in the CASIA-SURF dataset preprocessed, based on the conclusion?",
+    "answer": "No, the CASIA-SURF dataset provided are not preprocessed.",
+    "evidence_hint": "Conclusion section"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Validation Accuracy of the method that uses an altered 3D convolutional neural network classifier (FusionNet)?",
+    "answer": "0.998",
+    "evidence_hint": "Conclusion links to FusionNet -> Table 4 Validation Accuracy"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference was published in the IEEE Transactions on Information Forensics and Security, and in what year?",
+    "answer": "Reference [4], published in 2015.",
+    "evidence_hint": "References section"
+  },
+  {
+    "level": "L2",
+    "question": "Who are the authors of the reference titled 'Imagenet classification with deep convolutional neural networks'?",
+    "answer": "A. Krizhevsky, I. Sutskever, and G. E. Hinton.",
+    "evidence_hint": "Reference [7]"
+  },
+  {
+    "level": "L2",
+    "question": "What is the volume and issue number for reference [2]?",
+    "answer": "Volume 11, issue 2 (11(2)).",
+    "evidence_hint": "Reference [2]"
+  },
+  {
+    "level": "L2",
+    "question": "What are the page numbers for reference [10]?",
+    "answer": "98–113",
+    "evidence_hint": "Reference [10]"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference is an arXiv preprint from 2018, and who is the author?",
+    "answer": "Reference [16], authored by A. F. Agarap.",
+    "evidence_hint": "Reference [16]"
+  },
+  {
+    "level": "L2",
+    "question": "What is the title of reference [12] and what journal is it from?",
+    "answer": "The effectiveness of depth data in liveness face authentication using 3D sensor cameras, from the journal Sensors.",
+    "evidence_hint": "Reference [12]"
+  },
+  {
+    "level": "L2",
+    "question": "Which reference discusses 'Mini-batch semi-stochastic gradient descent in the proximal setting'?",
+    "answer": "Reference [15]",
+    "evidence_hint": "Reference [15]"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Modality for the method that uses 35 subjects?",
+    "answer": "RGB",
+    "evidence_hint": "Table 4, finding 35 subjects -> Modality"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Validation Accuracy for the method with 3350 subjects?",
+    "answer": "0.978",
+    "evidence_hint": "Table 4, finding 3350 subjects -> Validation Accuracy"
+  },
+  {
+    "level": "L2",
+    "question": "Which method in Table 4 has an F1 Score of 0.890, and what is its Training Accuracy?",
+    "answer": "SVM EBF [18], and its Training Accuracy is 0.90.",
+    "evidence_hint": "Table 4, finding 0.890 F1 Score -> Method and Training Accuracy"
+  },
+  {
+    "level": "L3",
+    "question": "How many methods in Table 4 have a Validation Accuracy greater than 0.95?",
+    "answer": "Three methods (MTCNN, SqueezeNet, FusionNet).",
+    "evidence_hint": "Table 4, comparing Validation Accuracies to 0.95"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in Table 4 achieves the highest Validation Accuracy?",
+    "answer": "SqueezeNet [21] and FusionNet tie for the highest at 0.998.",
+    "evidence_hint": "Table 4, ranking Validation Accuracies"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in Table 4 has the lowest Validation Accuracy?",
+    "answer": "SVM EBF [18] with 0.89.",
+    "evidence_hint": "Table 4, ranking Validation Accuracies"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Validation Accuracy between FusionNet and SVM EBF [18].",
+    "answer": "0.108 (0.998 - 0.89).",
+    "evidence_hint": "Table 4, subtracting Validation Accuracies"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Validation Accuracy of the methods that use exclusively the RGB modality?",
+    "answer": "0.917",
+    "evidence_hint": "Table 4, averaging 0.89 and 0.944"
+  },
+  {
+    "level": "L3",
+    "question": "Which method has a higher F1 Score: MTCNN [20] or FusionNet?",
+    "answer": "FusionNet (0.998 vs 0.956).",
+    "evidence_hint": "Table 4, comparing F1 Scores"
+  },
+  {
+    "level": "L3",
+    "question": "How many methods in Table 4 have an 'N/A' value in any of their columns?",
+    "answer": "Two methods (Spoof ResNet and SqueezeNet).",
+    "evidence_hint": "Table 4, counting rows with N/A"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the methods in Table 4 from highest to lowest based on the number of Subjects.",
+    "answer": "MTCNN [20] (3350), SqueezeNet [21] (1000), FusionNet (300), SVM EBF [18] (75), Spoof ResNet [19] (35).",
+    "evidence_hint": "Table 4, sorting Subjects column"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of subjects across all methods listed in Table 4?",
+    "answer": "4760",
+    "evidence_hint": "Table 4, summing Subjects column"
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset is associated with the highest number of subjects in a single method?",
+    "answer": "YOUTU (3350 subjects).",
+    "evidence_hint": "Table 4, finding max Subjects and its Dataset"
+  },
+  {
+    "level": "L3",
+    "question": "Which dataset is associated with the lowest number of subjects in a single method?",
+    "answer": "MSU-MFSD (35 subjects).",
+    "evidence_hint": "Table 4, finding min Subjects and its Dataset"
+  },
+  {
+    "level": "L3",
+    "question": "How many references were published in the year 2012?",
+    "answer": "Five references ([6], [7], [9], [11], [17]).",
+    "evidence_hint": "References section, counting '2012'"
+  },
+  {
+    "level": "L3",
+    "question": "How many references were published before the year 2010?",
+    "answer": "Three references ([1], [5], [10]).",
+    "evidence_hint": "References section, counting years < 2010"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference is the oldest one listed on this page?",
+    "answer": "Reference [10], published in 1997.",
+    "evidence_hint": "References section, finding min year"
+  },
+  {
+    "level": "L3",
+    "question": "Which references are from the year 2019?",
+    "answer": "References [2], [12], and [19].",
+    "evidence_hint": "References section, finding '2019'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in publication years between the oldest reference and the newest reference listed?",
+    "answer": "22 years (2019 - 1997).",
+    "evidence_hint": "References section, max year - min year"
+  },
+  {
+    "level": "L3",
+    "question": "How many references are arXiv preprints?",
+    "answer": "Two references ([16], [18]).",
+    "evidence_hint": "References section, counting 'arXiv preprint'"
+  },
+  {
+    "level": "L3",
+    "question": "Are there more methods using exclusively 'RGB' or 'Color, Depth & IR' in Table 4?",
+    "answer": "They are equal; there are two methods for each.",
+    "evidence_hint": "Table 4, counting modalities"
+  },
+  {
+    "level": "L3",
+    "question": "Which method shows the greatest improvement from Training Accuracy to Validation Accuracy?",
+    "answer": "MTCNN [20], which improves by 0.016 (from 0.962 to 0.978).",
+    "evidence_hint": "Table 4, calculating Validation - Training"
+  },
+  {
+    "level": "L3",
+    "question": "Which methods show a decrease from Training Accuracy to Validation Accuracy?",
+    "answer": "SVM EBF [18] and Spoof ResNet [19].",
+    "evidence_hint": "Table 4, finding Training > Validation"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the methods in Table 4 use some form of IR (Infrared) in their modality?",
+    "answer": "60% (3 out of 5 methods).",
+    "evidence_hint": "Table 4, counting 'IR' in Modality"
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the methods in Table 4 have a Validation Accuracy of 0.99 or higher?",
+    "answer": "40% (2 out of 5 methods).",
+    "evidence_hint": "Table 4, counting Validation >= 0.99"
+  },
+  {
+    "level": "L3",
+    "question": "Does the method with the most subjects also have the highest Validation Accuracy?",
+    "answer": "No, MTCNN has the most subjects (3350) but SqueezeNet and FusionNet have higher Validation Accuracy (0.998).",
+    "evidence_hint": "Table 4, comparing max Subjects to max Validation"
+  },
+  {
+    "level": "L3",
+    "question": "How many references contain the exact word 'spoofing' (case-insensitive, including within 'antispoofing') in their title?",
+    "answer": "Five references ([6], [8], [11], [19], [20]).",
+    "evidence_hint": "References section, searching titles"
+  },
+  {
+    "level": "L3",
+    "question": "How many references contain the word 'neural' or 'networks' in their title or publication venue?",
+    "answer": "Five references ([7], [10], [13], [17], [20]).",
+    "evidence_hint": "References section, searching titles and venues"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of subjects used in SqueezeNet [21] and FusionNet. How many more subjects did SqueezeNet use?",
+    "answer": "700 more subjects (1000 - 300).",
+    "evidence_hint": "Table 4, subtracting Subjects"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in Table 4 has the highest F1 Score, and what is the value?",
+    "answer": "FusionNet, with an F1 Score of 0.998.",
+    "evidence_hint": "Table 4, finding max F1 Score"
+  },
+  {
+    "level": "L3",
+    "question": "Which method in Table 4 has the lowest F1 Score among those reported?",
+    "answer": "SVM EBF [18], with an F1 Score of 0.890.",
+    "evidence_hint": "Table 4, finding min F1 Score"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the subject count of MTCNN [20] compared to SVM EBF [18] (rounded to two decimal places)?",
+    "answer": "44.67 times larger (3350 / 75).",
+    "evidence_hint": "Table 4, dividing Subjects"
+  },
+  {
+    "level": "L3",
+    "question": "How many methods in Table 4 lack an F1 Score?",
+    "answer": "Two methods (Spoof ResNet and SqueezeNet).",
+    "evidence_hint": "Table 4, counting 'N/A' in F1 Score"
+  },
+  {
+    "level": "L3",
+    "question": "How many methods in Table 4 lack a Training Accuracy?",
+    "answer": "One method (SqueezeNet).",
+    "evidence_hint": "Table 4, counting 'N/A' in Training Accuracy"
+  },
+  {
+    "level": "L3",
+    "question": "Which method has the same Validation Accuracy as FusionNet?",
+    "answer": "SqueezeNet [21] (both are 0.998).",
+    "evidence_hint": "Table 4, matching Validation Accuracies"
+  },
+  {
+    "level": "L3",
+    "question": "Does FusionNet have the same value for its F1 Score and Validation Accuracy?",
+    "answer": "Yes, both are 0.998.",
+    "evidence_hint": "Table 4, comparing F1 and Validation for FusionNet"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the F1 Scores for all methods that report one?",
+    "answer": "2.844",
+    "evidence_hint": "Table 4, summing 0.890 + 0.956 + 0.998"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Training Accuracy for the methods that report it?",
+    "answer": "0.95925",
+    "evidence_hint": "Table 4, averaging 0.90, 0.978, 0.962, 0.997"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference has a typo with repeated 'et' in its author list?",
+    "answer": "Reference [8] ('et, et, et al.').",
+    "evidence_hint": "Reference [8]"
+  },
+  {
+    "level": "L3",
+    "question": "How many references are from the 'IEEE transactions on neural networks'?",
+    "answer": "One reference ([10]).",
+    "evidence_hint": "References section, searching venue"
+  },
+  {
+    "level": "L3",
+    "question": "How many references are from the 'IEEE Transactions on Information Forensics and Security'?",
+    "answer": "One reference ([4]).",
+    "evidence_hint": "References section, searching venue"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference is published in the journal 'Symmetry'?",
+    "answer": "Reference [2].",
+    "evidence_hint": "References section, searching venue"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference is published in the journal 'Sensors'?",
+    "answer": "Reference [12].",
+    "evidence_hint": "References section, searching venue"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference is published in the 'SAIEE Africa Research Journal'?",
+    "answer": "Reference [19].",
+    "evidence_hint": "References section, searching venue"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages for reference [1]?",
+    "answer": "40 pages (52 - 13 + 1).",
+    "evidence_hint": "Reference [1], calculating page range"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pages for reference [6]?",
+    "answer": "8 pages (228 - 221 + 1).",
+    "evidence_hint": "Reference [6], calculating page range"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference has the longest page range?",
+    "answer": "Reference [1] with 40 pages.",
+    "evidence_hint": "References section, comparing all page ranges"
+  },
+  {
+    "level": "L3",
+    "question": "Which reference has the shortest page range?",
+    "answer": "Reference [9] with 4 pages (1739–1742).",
+    "evidence_hint": "References section, comparing all page ranges"
+  },
+  {
+    "level": "L3",
+    "question": "How many references are from conferences or proceedings?",
+    "answer": "Five references ([6], [8], [9], [11], [14]).",
+    "evidence_hint": "References section, counting 'Conference' or 'Proceedings'"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, if you sort the methods alphabetically by Method name, which one comes first?",
+    "answer": "FusionNet.",
+    "evidence_hint": "Table 4, alphabetical sort of Method column"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 4, if you sort the methods alphabetically by Method name, which one comes last?",
+    "answer": "SVM EBF [18].",
+    "evidence_hint": "Table 4, alphabetical sort of Method column"
+  },
+  {
+    "level": "L3",
+    "question": "How many methods use a dataset starting with 'CASIA'?",
+    "answer": "Three methods (SVM EBF, SqueezeNet, FusionNet).",
+    "evidence_hint": "Table 4, counting datasets starting with CASIA"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of subjects between the two methods using the CASIA-SURF dataset?",
+    "answer": "700 subjects (1000 - 300).",
+    "evidence_hint": "Table 4, finding CASIA-SURF methods and subtracting subjects"
+  }
+]

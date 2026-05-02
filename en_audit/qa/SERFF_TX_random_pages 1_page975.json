@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company listed at the top of the document?",
+    "answer": "Americo Financial Life and Annuity Insurance Company.",
+    "evidence_hint": "Title header"
+  },
+  {
+    "level": "L1",
+    "question": "What state are these premium rates for?",
+    "answer": "TEXAS.",
+    "evidence_hint": "State name below 'Current Annual Rates'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Area Factor for zip codes 770-777?",
+    "answer": "1.20.",
+    "evidence_hint": "Zip Codes and Area Factors table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Area Factor for zip code 782?",
+    "answer": "1.05.",
+    "evidence_hint": "Zip Codes and Area Factors table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Area Factor for zip code 885?",
+    "answer": "0.88.",
+    "evidence_hint": "Zip Codes and Area Factors table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount percentage for applicants eligible for the Household Discount?",
+    "answer": "10%.",
+    "evidence_hint": "Footnote below the main table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the risk class increase in premium based on the height/weight chart?",
+    "answer": "15%.",
+    "evidence_hint": "Footnote below the main table"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 65, Plan A?",
+    "answer": "1,909.52.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 65, Plan A"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Tobacco, Age 0-64, Plan A?",
+    "answer": "8,783.80.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 0-64, Plan A"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 99, Plan F?",
+    "answer": "4,572.71.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 99, Plan F"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Tobacco, Age 70, Plan G?",
+    "answer": "2,230.95.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 70, Plan G"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 80, Plan N?",
+    "answer": "2,024.46.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 80, Plan N"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Tobacco, Age 90, Plan HDF?",
+    "answer": "1,097.42.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 90, Plan HDF"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 75, Plan C?",
+    "answer": "2,386.58.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 75, Plan C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Tobacco, Age 85, Plan D?",
+    "answer": "3,220.78.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 85, Plan D"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 68, Plan HDF?",
+    "answer": "500.07.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 68, Plan HDF"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Tobacco, Age 95, Plan C?",
+    "answer": "5,244.80.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 95, Plan C"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 72, Plan G?",
+    "answer": "2,079.93.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 72, Plan G"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Tobacco, Age 77, Plan F?",
+    "answer": "3,511.89.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 77, Plan F"
+  },
+  {
+    "level": "L1",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 88, Plan D?",
+    "answer": "3,095.14.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 88, Plan D"
+  },
+  {
+    "level": "L2",
+    "question": "What are the two Area Factors listed for zip codes 782 and 885 respectively?",
+    "answer": "1.05 and 0.88.",
+    "evidence_hint": "Zip Codes and Area Factors table"
+  },
+  {
+    "level": "L2",
+    "question": "Which zip code range has an Area Factor of 1.20?",
+    "answer": "770-777.",
+    "evidence_hint": "Zip Codes and Area Factors table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium difference between Female / Tobacco and Female / Non-Tobacco for Age 65 Plan A?",
+    "answer": "The premium is 2,195.95 for Tobacco and 1,909.52 for Non-Tobacco.",
+    "evidence_hint": "Main table, Age 65, Plan A columns"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Non-Tobacco at Age 66, what are the premiums for Plan F and Plan G?",
+    "answer": "2,233.03 for Plan F and 1,713.70 for Plan G.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 66"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Tobacco at Age 99, what are the premiums for Plan A and Plan N?",
+    "answer": "3,845.44 for Plan A and 3,387.05 for Plan N.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 99"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for a Female / Non-Tobacco, Age 71, Plan C, and what is the Area Factor for zip code 793-794?",
+    "answer": "The premium is 2,085.40 and the Area Factor is 1.05.",
+    "evidence_hint": "Main table and Zip Codes table"
+  },
+  {
+    "level": "L2",
+    "question": "Find the premium for Female / Tobacco, Age 82, Plan HDF and the premium for Female / Non-Tobacco, Age 82, Plan HDF.",
+    "answer": "911.41 for Tobacco and 792.53 for Non-Tobacco.",
+    "evidence_hint": "Main table, Age 82, Plan HDF columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Non-Tobacco, Age 69, Plan D, and Female / Tobacco, Age 69, Plan D?",
+    "answer": "1,550.16 for Non-Tobacco and 1,782.68 for Tobacco.",
+    "evidence_hint": "Main table, Age 69, Plan D columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for Plan A for a Female / Non-Tobacco at ages 0-64 and 65?",
+    "answer": "7,638.06 for ages 0-64 and 1,909.52 for age 65.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Plan A"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for Plan C for a Female / Tobacco at ages 97 and 98?",
+    "answer": "5,403.32 for age 97 and 5,484.38 for age 98.",
+    "evidence_hint": "Main table, Female / Tobacco, Plan C"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Non-Tobacco, Age 74, what is the premium for Plan F, and what discount might she be eligible for if she qualifies for the Household Discount?",
+    "answer": "The premium is 2,824.23, and she might be eligible for a 10% discount.",
+    "evidence_hint": "Main table and Footnote"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Tobacco, Age 75, Plan G, and what is the risk class increase that may apply based on height/weight?",
+    "answer": "The premium is 2,634.69, and a 15% risk class increase may apply.",
+    "evidence_hint": "Main table and Footnote"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the premiums for Female / Non-Tobacco, Age 90, Plan N and Female / Tobacco, Age 90, Plan N.",
+    "answer": "2,600.60 for Non-Tobacco and 2,990.71 for Tobacco.",
+    "evidence_hint": "Main table, Age 90, Plan N columns"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Non-Tobacco, Age 84, Plan C, and Female / Tobacco, Age 84, Plan C?",
+    "answer": "3,277.75 for Non-Tobacco and 3,769.41 for Tobacco.",
+    "evidence_hint": "Main table, Age 84, Plan C columns"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Tobacco at Age 78, what are the premiums for Plan D and Plan F?",
+    "answer": "2,463.91 for Plan D and 3,599.02 for Plan F.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 78"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Non-Tobacco, Age 93, Plan G, and Female / Tobacco, Age 93, Plan G?",
+    "answer": "3,434.64 for Non-Tobacco and 3,949.83 for Tobacco.",
+    "evidence_hint": "Main table, Age 93, Plan G columns"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Non-Tobacco at Age 87, what are the premiums for Plan A and Plan HDF?",
+    "answer": "2,990.04 for Plan A and 896.46 for Plan HDF.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 87"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for Female / Tobacco, Age 73, Plan C and Plan N?",
+    "answer": "2,555.99 for Plan C and 1,902.21 for Plan N.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 73"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Non-Tobacco, Age 96, Plan F, and Female / Tobacco, Age 96, Plan F?",
+    "answer": "4,438.24 for Non-Tobacco and 5,103.95 for Tobacco.",
+    "evidence_hint": "Main table, Age 96, Plan F columns"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Non-Tobacco at Age 81, what are the premiums for Plan D and Plan G?",
+    "answer": "2,393.07 for Plan D and 2,675.06 for Plan G.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 81"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Tobacco, Age 89, Plan A, and Female / Non-Tobacco, Age 89, Plan A?",
+    "answer": "3,527.94 for Tobacco and 3,067.76 for Non-Tobacco.",
+    "evidence_hint": "Main table, Age 89, Plan A columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for Female / Non-Tobacco, Age 76, Plan C and Plan F?",
+    "answer": "2,465.29 for Plan C and 2,980.29 for Plan F.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 76"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Tobacco, Age 94, Plan HDF, and Female / Non-Tobacco, Age 94, Plan HDF?",
+    "answer": "1,180.55 for Tobacco and 1,026.57 for Non-Tobacco.",
+    "evidence_hint": "Main table, Age 94, Plan HDF columns"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Non-Tobacco at Age 67, what are the premiums for Plan D and Plan N?",
+    "answer": "1,515.81 for Plan D and 1,321.18 for Plan N.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 67"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Tobacco, Age 86, Plan G, and Female / Non-Tobacco, Age 86, Plan G?",
+    "answer": "3,469.70 for Tobacco and 3,017.14 for Non-Tobacco.",
+    "evidence_hint": "Main table, Age 86, Plan G columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for Female / Non-Tobacco, Age 92, Plan A and Plan C?",
+    "answer": "3,151.65 for Plan A and 4,224.95 for Plan C.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 92"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Tobacco, Age 79, Plan D, and Female / Non-Tobacco, Age 79, Plan D?",
+    "answer": "2,551.76 for Tobacco and 2,218.92 for Non-Tobacco.",
+    "evidence_hint": "Main table, Age 79, Plan D columns"
+  },
+  {
+    "level": "L2",
+    "question": "For a Female / Tobacco at Age 91, what are the premiums for Plan F and Plan N?",
+    "answer": "4,771.54 for Plan F and 3,044.33 for Plan N.",
+    "evidence_hint": "Main table, Female / Tobacco, Age 91"
+  },
+  {
+    "level": "L2",
+    "question": "What is the premium for Female / Non-Tobacco, Age 83, Plan HDF, and Female / Tobacco, Age 83, Plan HDF?",
+    "answer": "814.68 for Non-Tobacco and 936.88 for Tobacco.",
+    "evidence_hint": "Main table, Age 83, Plan HDF columns"
+  },
+  {
+    "level": "L2",
+    "question": "What are the premiums for Female / Non-Tobacco, Age 95, Plan G and Plan N?",
+    "answer": "3,536.25 for Plan G and 2,830.35 for Plan N.",
+    "evidence_hint": "Main table, Female / Non-Tobacco, Age 95"
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a Female / Tobacco Age 65 pay for Plan A compared to a Female / Non-Tobacco Age 65 for Plan A?",
+    "answer": "286.43.",
+    "evidence_hint": "2,195.95 - 1,909.52"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for two Female / Non-Tobacco individuals at Age 70, one on Plan F and one on Plan G?",
+    "answer": "4,437.26.",
+    "evidence_hint": "2,497.30 + 1,939.96"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Non-Tobacco Age 75 on Plan N receives the 10% Household Discount, what is her discounted premium?",
+    "answer": "1,587.63.",
+    "evidence_hint": "1,764.03 * 0.9"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Tobacco Age 80 on Plan HDF has a 15% risk class increase applied, what is the increased premium?",
+    "answer": "990.75.",
+    "evidence_hint": "861.52 * 1.15"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between Plan F and Plan HDF for a Female / Non-Tobacco at Age 85?",
+    "answer": "2,835.26.",
+    "evidence_hint": "3,694.28 - 859.02"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Tobacco Age 90, how much more is Plan C than Plan G?",
+    "answer": "826.47.",
+    "evidence_hint": "4,597.37 - 3,770.90"
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a Female / Non-Tobacco Age 68 on Plan A, adjusted by the Area Factor for zip code 770?",
+    "answer": "2,388.98.",
+    "evidence_hint": "1,990.82 * 1.20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a Female / Tobacco Age 72 on Plan N, adjusted by the Area Factor for zip code 782?",
+    "answer": "1,931.48.",
+    "evidence_hint": "1,839.50 * 1.05"
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a Female / Non-Tobacco Age 77 on Plan D, adjusted by the Area Factor for zip code 885?",
+    "answer": "1,821.57.",
+    "evidence_hint": "2,069.97 * 0.88"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Female / Non-Tobacco on Plan G from Age 65 to Age 75?",
+    "answer": "577.32.",
+    "evidence_hint": "2,291.02 - 1,713.70"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Female / Tobacco on Plan F from Age 80 to Age 90?",
+    "answer": "921.48.",
+    "evidence_hint": "4,699.15 - 3,777.67"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between Female / Tobacco and Female / Non-Tobacco for Age 99 Plan C?",
+    "answer": "726.08.",
+    "evidence_hint": "5,566.64 - 4,840.56"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total cost for a Female / Non-Tobacco Age 66 on Plan A and a Female / Tobacco Age 66 on Plan A.",
+    "answer": "4,105.47.",
+    "evidence_hint": "1,909.52 + 2,195.95"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average premium of Plan HDF for a Female / Non-Tobacco at Age 65, 66, and 67?",
+    "answer": "500.07.",
+    "evidence_hint": "All three are 500.07"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Tobacco Age 82, what is the sum of premiums for Plan D and Plan N?",
+    "answer": "5,326.99.",
+    "evidence_hint": "2,865.96 + 2,461.03"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Non-Tobacco Age 88 on Plan F gets a 10% Household Discount and lives in zip code 770 (Area Factor 1.20), what is the final premium?",
+    "answer": "4,244.12.",
+    "evidence_hint": "3,929.74 * 0.9 * 1.20"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Plan A premiums for Female / Non-Tobacco across all ages shown?",
+    "answer": "5,728.54.",
+    "evidence_hint": "7,638.06 (Age 0-64) - 1,909.52 (Age 65-67)"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan is more expensive for a Female / Tobacco Age 74: Plan C or Plan G?",
+    "answer": "Plan C.",
+    "evidence_hint": "Plan C is 2,639.18, Plan G is 2,552.89"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Non-Tobacco Age 92, rank Plans A, D, and N from least to most expensive.",
+    "answer": "Plan N, Plan A, Plan D.",
+    "evidence_hint": "N (2,694.38), A (3,151.65), D (3,498.50)"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Tobacco Age 87, rank Plans C, F, and G from most to least expensive.",
+    "answer": "Plan F, Plan C, Plan G.",
+    "evidence_hint": "F (4,427.68), C (4,174.86), G (3,544.78)"
+  },
+  {
+    "level": "L3",
+    "question": "Does the premium for Female / Non-Tobacco Plan HDF ever exceed 1,000.00? If so, at what age does it first happen?",
+    "answer": "Yes, at Age 93.",
+    "evidence_hint": "Age 93 is 1,008.19"
+  },
+  {
+    "level": "L3",
+    "question": "Does the premium for Female / Tobacco Plan N ever exceed 3,000.00? If so, at what age does it first happen?",
+    "answer": "Yes, at Age 91.",
+    "evidence_hint": "Age 91 is 3,044.33"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the premium of Female / Non-Tobacco Age 70 Plan F with Female / Tobacco Age 70 Plan F. What is the ratio of Tobacco to Non-Tobacco premium?",
+    "answer": "1.15.",
+    "evidence_hint": "2,871.87 / 2,497.30"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium for a Female / Non-Tobacco Age 95 between Plan C and Plan F?",
+    "answer": "166.42.",
+    "evidence_hint": "4,560.70 - 4,394.28"
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a Female / Tobacco Age 79 pay for Plan A than a Female / Non-Tobacco Age 79 for Plan A?",
+    "answer": "398.36.",
+    "evidence_hint": "3,054.11 - 2,655.75"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for a Female / Non-Tobacco Age 81 on Plan C and a Female / Tobacco Age 81 on Plan C?",
+    "answer": "6,285.58.",
+    "evidence_hint": "2,923.53 + 3,362.05"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Tobacco Age 68 on Plan G receives a 10% Household Discount, what is her premium?",
+    "answer": "1,852.33.",
+    "evidence_hint": "2,058.14 * 0.9"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Non-Tobacco Age 73 on Plan D has a 15% risk class increase applied, what is the increased premium?",
+    "answer": "2,058.59.",
+    "evidence_hint": "1,790.08 * 1.15"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between Plan C and Plan D for a Female / Tobacco at Age 84?",
+    "answer": "670.52.",
+    "evidence_hint": "3,769.41 - 3,098.89"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Non-Tobacco Age 97, how much more is Plan F than Plan G?",
+    "answer": "875.27.",
+    "evidence_hint": "4,482.60 - 3,607.33"
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a Female / Tobacco Age 76 on Plan A, adjusted by the Area Factor for zip code 754?",
+    "answer": "2,545.73.",
+    "evidence_hint": "2,892.88 * 0.88"
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a Female / Non-Tobacco Age 83 on Plan N, adjusted by the Area Factor for zip code 760?",
+    "answer": "2,309.29.",
+    "evidence_hint": "2,199.32 * 1.05"
+  },
+  {
+    "level": "L3",
+    "question": "What is the base premium for a Female / Tobacco Age 89 on Plan HDF, adjusted by the Area Factor for zip code 777?",
+    "answer": "1,290.00.",
+    "evidence_hint": "1,075.00 * 1.20"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Female / Non-Tobacco on Plan D from Age 70 to Age 80?",
+    "answer": "686.69.",
+    "evidence_hint": "2,297.11 - 1,610.42"
+  },
+  {
+    "level": "L3",
+    "question": "How much does the premium increase for a Female / Tobacco on Plan C from Age 85 to Age 95?",
+    "answer": "1,332.40.",
+    "evidence_hint": "5,244.80 - 3,912.40"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium between Female / Tobacco and Female / Non-Tobacco for Age 67 Plan G?",
+    "answer": "257.05.",
+    "evidence_hint": "1,970.75 - 1,713.70"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total cost for a Female / Non-Tobacco Age 78 on Plan HDF and a Female / Tobacco Age 78 on Plan HDF.",
+    "answer": "1,520.63.",
+    "evidence_hint": "707.27 + 813.36"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Non-Tobacco Age 86, what is the sum of premiums for Plan A and Plan C?",
+    "answer": "6,465.71.",
+    "evidence_hint": "2,951.12 + 3,514.59"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Tobacco Age 94 on Plan D gets a 10% Household Discount and lives in zip code 795 (Area Factor 0.88), what is the final premium?",
+    "answer": "3,357.86.",
+    "evidence_hint": "4,239.47 * 0.9 * 0.88"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Plan HDF premiums for Female / Tobacco across ages 65 to 99?",
+    "answer": "660.86.",
+    "evidence_hint": "1,235.94 (Age 99) - 575.08 (Age 65-68)"
+  },
+  {
+    "level": "L3",
+    "question": "Which plan is less expensive for a Female / Non-Tobacco Age 98: Plan A or Plan N?",
+    "answer": "Plan N.",
+    "evidence_hint": "Plan A is 3,310.75, Plan N is 2,916.11"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Tobacco Age 71, rank Plans D, HDF, and N from least to most expensive.",
+    "answer": "Plan HDF, Plan N, Plan D.",
+    "evidence_hint": "HDF (644.85), N (1,776.79), D (1,918.80)"
+  },
+  {
+    "level": "L3",
+    "question": "For a Female / Non-Tobacco Age 96, rank Plans C, F, and G from most to least expensive.",
+    "answer": "Plan C, Plan F, Plan G.",
+    "evidence_hint": "C (4,629.11), F (4,438.24), G (3,571.63)"
+  },
+  {
+    "level": "L3",
+    "question": "Does the premium for Female / Tobacco Plan D ever exceed 4,000.00? If so, at what age does it first happen?",
+    "answer": "Yes, at Age 92.",
+    "evidence_hint": "Age 92 is 4,023.28"
+  },
+  {
+    "level": "L3",
+    "question": "Does the premium for Female / Non-Tobacco Plan C ever exceed 4,500.00? If so, at what age does it first happen?",
+    "answer": "Yes, at Age 95.",
+    "evidence_hint": "Age 95 is 4,560.70"
+  },
+  {
+    "level": "L3",
+    "question": "Compare the premium of Female / Non-Tobacco Age 75 Plan A with Female / Tobacco Age 75 Plan A. What is the difference?",
+    "answer": "370.59.",
+    "evidence_hint": "2,841.05 - 2,470.46"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in premium for a Female / Tobacco Age 88 between Plan F and Plan G?",
+    "answer": "898.26.",
+    "evidence_hint": "4,519.21 - 3,620.95"
+  },
+  {
+    "level": "L3",
+    "question": "How much more does a Female / Tobacco Age 93 pay for Plan N than a Female / Non-Tobacco Age 93 for Plan N?",
+    "answer": "410.89.",
+    "evidence_hint": "3,150.17 - 2,739.28"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total premium for a Female / Non-Tobacco Age 69 on Plan F and a Female / Tobacco Age 69 on Plan F?",
+    "answer": "5,187.33.",
+    "evidence_hint": "2,412.72 + 2,774.61"
+  },
+  {
+    "level": "L3",
+    "question": "If a Female / Non-Tobacco Age 82 on Plan C receives a 10% Household Discount, what is her premium?",
+    "answer": "2,736.00.",
+    "evidence_hint": "3,040.00 * 0.9"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the document?",
+    "answer": "The title of the document is \"PROPERTY SECTION PREMIUM DETERMINATION\".",
+    "evidence_hint": "Top of the page, centered text."
+  },
+  {
+    "level": "L1",
+    "question": "What insurance company is listed in the footer?",
+    "answer": "The company listed is \"Farm Bureau Property & Casualty Insurance Company (Utah)\".",
+    "evidence_hint": "Footer text, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the date listed in the footer of the document?",
+    "answer": "The date listed in the footer is \"01/23/2025\".",
+    "evidence_hint": "Footer text, second line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document number located at the bottom of the page?",
+    "answer": "The document number is \"3253\".",
+    "evidence_hint": "Footer text, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP1.01?",
+    "answer": "The Rating Algorithm for Step OPP1.01 is \"Claim Frequency Factor 1\".",
+    "evidence_hint": "Row OPP1.01 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP1.05?",
+    "answer": "The Rating Algorithm for Step OPP1.05 is \"Ag Advantage Factor\".",
+    "evidence_hint": "Row OPP1.05 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the limit threshold for Layer 1 in the Property Loss Assessment?",
+    "answer": "The threshold is \"Use only if Limit exceeds $1,000\".",
+    "evidence_hint": "Header row for Layer 1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the limit threshold for Layer 2 in the Property Loss Assessment?",
+    "answer": "The threshold is \"Use only if Limit exceeds $6,000\".",
+    "evidence_hint": "Header row for Layer 2."
+  },
+  {
+    "level": "L1",
+    "question": "What is the limit threshold for Layer 3 in the Property Loss Assessment?",
+    "answer": "The threshold is \"Use only if Limit exceeds $11,000\".",
+    "evidence_hint": "Header row for Layer 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the limit threshold for Layer 4 in the Property Loss Assessment?",
+    "answer": "The threshold is \"Use only if Limit exceeds $26,000\".",
+    "evidence_hint": "Header row for Layer 4."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP3.01?",
+    "answer": "The Rating Algorithm for Step OPP3.01 is \"Fire Department Service Charge Amount of Insurance - 1,000\".",
+    "evidence_hint": "Row OPP3.01 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP4.01?",
+    "answer": "The Rating Algorithm for Step OPP4.01 is \"Total Insured Value divided by 1000\".",
+    "evidence_hint": "Row OPP4.01 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP6.01?",
+    "answer": "The Rating Algorithm for Step OPP6.01 is \"F/R Ag Earnings Base Rate\".",
+    "evidence_hint": "Row OPP6.01 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP6.08?",
+    "answer": "The Rating Algorithm for Step OPP6.08 is \"Rate Capping Factor\".",
+    "evidence_hint": "Row OPP6.08 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What coverage is addressed in section OPP5?",
+    "answer": "Section OPP5 addresses \"Identity Services and Fraud Expense Coverage\".",
+    "evidence_hint": "Header row for OPP5."
+  },
+  {
+    "level": "L1",
+    "question": "What coverage is addressed in section OPP3?",
+    "answer": "Section OPP3 addresses \"Fire Department Service Charge Coverage (for limits exceeding $1,000)\".",
+    "evidence_hint": "Header row for OPP3."
+  },
+  {
+    "level": "L1",
+    "question": "What coverage is addressed in section OPP4?",
+    "answer": "Section OPP4 addresses \"Farm Ranch (F/R) Equipment Breakdown\".",
+    "evidence_hint": "Header row for OPP4."
+  },
+  {
+    "level": "L1",
+    "question": "What coverage is addressed in section OPP6?",
+    "answer": "Section OPP6 addresses \"Ag Earnings\".",
+    "evidence_hint": "Header row for OPP6."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP2.21?",
+    "answer": "The Rating Algorithm for Step OPP2.21 is \"Property Multiplier (Value of OPP1)\".",
+    "evidence_hint": "Row OPP2.21 under Rating Algorithm column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Rating Algorithm for Step OPP1.09?",
+    "answer": "The Rating Algorithm for Step OPP1.09 is \"Policy Inception Date Factor\".",
+    "evidence_hint": "Row OPP1.09 under Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.02, which Component columns contain an 'X'?",
+    "answer": "The Component columns containing an 'X' for Step OPP1.02 are PLA, FDSC, and AGE.",
+    "evidence_hint": "Row OPP1.02, columns PLA, FDSC, AGE."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.03, which Component columns contain an 'X'?",
+    "answer": "The Component columns containing an 'X' for Step OPP1.03 are PLA and AGE.",
+    "evidence_hint": "Row OPP1.03, columns PLA, AGE."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.04, which Component columns contain an 'X'?",
+    "answer": "The Component columns containing an 'X' for Step OPP1.04 are PLA, FDSC, and AGE.",
+    "evidence_hint": "Row OPP1.04, columns PLA, FDSC, AGE."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.08, which Component columns contain an 'X'?",
+    "answer": "The Component columns containing an 'X' for Step OPP1.08 are PLA, FDSC, and AGE.",
+    "evidence_hint": "Row OPP1.08, columns PLA, FDSC, AGE."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.09, which Component columns contain an 'X'?",
+    "answer": "The Component columns containing an 'X' for Step OPP1.09 are PLA, FDSC, and AGE.",
+    "evidence_hint": "Row OPP1.09, columns PLA, FDSC, AGE."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.10, which Component columns contain an 'X'?",
+    "answer": "The Component columns containing an 'X' for Step OPP1.10 are PLA and FDSC.",
+    "evidence_hint": "Row OPP1.10, columns PLA, FDSC."
+  },
+  {
+    "level": "L2",
+    "question": "In Step OPP1.10, which Component column contains an '='?",
+    "answer": "The Component column containing an '=' for Step OPP1.10 is AGE.",
+    "evidence_hint": "Row OPP1.10, column AGE."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the PLA column for Step OPP1.06?",
+    "answer": "The mathematical symbol in the PLA column for Step OPP1.06 is \"+\".",
+    "evidence_hint": "Row OPP1.06, column PLA."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the PLA column for Step OPP1.07?",
+    "answer": "The mathematical symbol in the PLA column for Step OPP1.07 is \"=\".",
+    "evidence_hint": "Row OPP1.07, column PLA."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the PLA column for Step OPP2.03?",
+    "answer": "The mathematical symbol in the PLA column for Step OPP2.03 is \"÷\".",
+    "evidence_hint": "Row OPP2.03, column PLA."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the PLA column for Step OPP2.04?",
+    "answer": "The mathematical symbol in the PLA column for Step OPP2.04 is \"X\".",
+    "evidence_hint": "Row OPP2.04, column PLA."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the PLA column for Step OPP2.05?",
+    "answer": "The mathematical symbol in the PLA column for Step OPP2.05 is \"=\".",
+    "evidence_hint": "Row OPP2.05, column PLA."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the FDSC column for Step OPP3.02?",
+    "answer": "The mathematical symbol in the FDSC column for Step OPP3.02 is \"÷\".",
+    "evidence_hint": "Row OPP3.02, column FDSC."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the FDSC column for Step OPP3.03?",
+    "answer": "The mathematical symbol in the FDSC column for Step OPP3.03 is \"X\".",
+    "evidence_hint": "Row OPP3.03, column FDSC."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the FREB column for Step OPP4.02?",
+    "answer": "The mathematical symbol in the FREB column for Step OPP4.02 is \"X\".",
+    "evidence_hint": "Row OPP4.02, column FREB."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the AGE column for Step OPP6.02?",
+    "answer": "The mathematical symbol in the AGE column for Step OPP6.02 is \"X\".",
+    "evidence_hint": "Row OPP6.02, column AGE."
+  },
+  {
+    "level": "L2",
+    "question": "What mathematical symbol is located in the AGE column for Step OPP6.08?",
+    "answer": "The mathematical symbol in the AGE column for Step OPP6.08 is \"X\".",
+    "evidence_hint": "Row OPP6.08, column AGE."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text for the subtotal formula in section OPP2?",
+    "answer": "The exact text is \"Subtotal - Round to 2 decimals\".",
+    "evidence_hint": "Row OPP2, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text for the subtotal formula in section OPP3?",
+    "answer": "The exact text is \"Subtotal - Round to 2 decimals\".",
+    "evidence_hint": "Row OPP3, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text for the subtotal formula in section OPP4?",
+    "answer": "The exact text is \"Subtotal - (Greater of OPP4.03 & OPP4.04)\".",
+    "evidence_hint": "Row OPP4, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the exact text for the subtotal formula in section OPP6?",
+    "answer": "The exact text is \"Subtotal - Round to 2 decimals\".",
+    "evidence_hint": "Row OPP6, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "Which specific steps are summed together in Step OPP2.20?",
+    "answer": "The steps summed together are OPP2.05, OPP2.10, OPP2.15, and OPP2.19.",
+    "evidence_hint": "Row OPP2.20, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What does the note say about Leased Irrigation Equipment in the Farm Ranch Equipment Breakdown section?",
+    "answer": "The note says: \"Leased Irrigation Equipment amounts of insurance are included in the Total Insured Value for Farm Ranch Equipment Breakdown.\"",
+    "evidence_hint": "Text block under Farm Ranch (F/R) Equipment Breakdown."
+  },
+  {
+    "level": "L2",
+    "question": "Which Outbuilding Types are included in the Total Insured Value for the Farm Ranch Equipment Breakdown?",
+    "answer": "The included Outbuilding Types are \"2-8, 10-11, 13-15, 17-24, 27, 30-34, & 36-37\".",
+    "evidence_hint": "Text block under Farm Ranch (F/R) Equipment Breakdown."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rating Algorithm text for Step OPP2.02?",
+    "answer": "The Rating Algorithm text is \"Take the lesser of Step OPP2.01 and $5,000\".",
+    "evidence_hint": "Row OPP2.02, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rating Algorithm text for Step OPP2.07?",
+    "answer": "The Rating Algorithm text is \"Take the lesser of Step OPP2.06 and $5,000\".",
+    "evidence_hint": "Row OPP2.07, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rating Algorithm text for Step OPP2.12?",
+    "answer": "The Rating Algorithm text is \"Take the lesser of Step OPP2.11 and $15,000\".",
+    "evidence_hint": "Row OPP2.12, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Rating Algorithm text for Step OPP2.17?",
+    "answer": "The Rating Algorithm text is \"Divide by 100 and enter the amount\".",
+    "evidence_hint": "Row OPP2.17, Rating Algorithm column."
+  },
+  {
+    "level": "L2",
+    "question": "Which Component column contains the '=' symbol for the OPP2 Subtotal?",
+    "answer": "The Component column containing the '=' symbol for the OPP2 Subtotal is PLA.",
+    "evidence_hint": "Row OPP2, column PLA."
+  },
+  {
+    "level": "L2",
+    "question": "Which Component column contains the '=' symbol for the OPP3 Subtotal?",
+    "answer": "The Component column containing the '=' symbol for the OPP3 Subtotal is FDSC.",
+    "evidence_hint": "Row OPP3, column FDSC."
+  },
+  {
+    "level": "L3",
+    "question": "If a property has a limit of $5,000, which layers of the Property Loss Assessment are utilized?",
+    "answer": "Only Layer 1 is utilized, because the limit exceeds $1,000 but does not exceed the $6,000 threshold for Layer 2.",
+    "evidence_hint": "Headers for Layer 1 and Layer 2."
+  },
+  {
+    "level": "L3",
+    "question": "If a property has a limit of $10,000, which layers of the Property Loss Assessment are utilized?",
+    "answer": "Layer 1 and Layer 2 are utilized, because the limit exceeds $6,000 but does not exceed the $11,000 threshold for Layer 3.",
+    "evidence_hint": "Headers for Layer 1, Layer 2, and Layer 3."
+  },
+  {
+    "level": "L3",
+    "question": "If a property has a limit of $20,000, which layers of the Property Loss Assessment are utilized?",
+    "answer": "Layer 1, Layer 2, and Layer 3 are utilized, because the limit exceeds $11,000 but does not exceed the $26,000 threshold for Layer 4.",
+    "evidence_hint": "Headers for Layer 1, Layer 2, Layer 3, and Layer 4."
+  },
+  {
+    "level": "L3",
+    "question": "If a property has a limit of $30,000, which layers of the Property Loss Assessment are utilized?",
+    "answer": "All four layers (Layer 1, Layer 2, Layer 3, and Layer 4) are utilized, because the limit exceeds $26,000.",
+    "evidence_hint": "Headers for all four layers."
+  },
+  {
+    "level": "L3",
+    "question": "In Layer 1 of the Property Loss Assessment, what is the maximum possible value that can be taken in Step OPP2.02?",
+    "answer": "The maximum possible value is $5,000, as the algorithm dictates taking the lesser of Step OPP2.01 and $5,000.",
+    "evidence_hint": "Row OPP2.02."
+  },
+  {
+    "level": "L3",
+    "question": "In Layer 2 of the Property Loss Assessment, what is the maximum possible value that can be taken in Step OPP2.07?",
+    "answer": "The maximum possible value is $5,000, as the algorithm dictates taking the lesser of Step OPP2.06 and $5,000.",
+    "evidence_hint": "Row OPP2.07."
+  },
+  {
+    "level": "L3",
+    "question": "In Layer 3 of the Property Loss Assessment, what is the maximum possible value that can be taken in Step OPP2.12?",
+    "answer": "The maximum possible value is $15,000, as the algorithm dictates taking the lesser of Step OPP2.11 and $15,000.",
+    "evidence_hint": "Row OPP2.12."
+  },
+  {
+    "level": "L3",
+    "question": "How does the subtotal calculation for OPP4 differ from the subtotal calculations for OPP2, OPP3, and OPP6?",
+    "answer": "The OPP4 subtotal takes the greater of OPP4.03 and OPP4.04, whereas OPP2, OPP3, and OPP6 simply round their respective subtotals to 2 decimals.",
+    "evidence_hint": "Subtotal rows for OPP2, OPP3, OPP4, and OPP6."
+  },
+  {
+    "level": "L3",
+    "question": "List the items that are explicitly excluded from the Total Insured Value in the Farm Ranch Equipment Breakdown.",
+    "answer": "The excluded items are Cab Glass, Peak Season, Livestock Freezing or Smothering, Livestock Suffocation, Earthquake, Farm/Ranch Operation Records, Agricultural Earnings and Extra Expense Coverage, & Farm/Ranch Refrigerated Contents.",
+    "evidence_hint": "Text block under Farm Ranch (F/R) Equipment Breakdown."
+  },
+  {
+    "level": "L3",
+    "question": "How many preceding steps are involved in calculating the Subtotal for Layer 1 (OPP2.05)?",
+    "answer": "There are four preceding steps involved: OPP2.01, OPP2.02, OPP2.03, and OPP2.04.",
+    "evidence_hint": "Rows OPP2.01 through OPP2.05."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the divisor used in Step OPP2.03 with the divisor used in Step OPP4.01.",
+    "answer": "Step OPP2.03 divides the amount by 100, while Step OPP4.01 divides the Total Insured Value by 1000.",
+    "evidence_hint": "Rows OPP2.03 and OPP4.01."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the divisor used in Step OPP3.02 with the divisor used in Step OPP6.02.",
+    "answer": "Step OPP3.02 divides the amount by 100, while Step OPP6.02 divides the Ag Earnings Limit of Insurance by 1000.",
+    "evidence_hint": "Rows OPP3.02 and OPP6.02."
+  },
+  {
+    "level": "L3",
+    "question": "Which steps across the entire document use the 'Property Multiplier (Value of OPP1)'?",
+    "answer": "The 'Property Multiplier (Value of OPP1)' is used in Steps OPP2.21, OPP3.04, and OPP6.05.",
+    "evidence_hint": "Rows OPP2.21, OPP3.04, and OPP6.05."
+  },
+  {
+    "level": "L3",
+    "question": "Which steps across the entire document use the 'Rate Capping Factor'?",
+    "answer": "The 'Rate Capping Factor' is used in Steps OPP2.22, OPP3.05, and OPP6.08.",
+    "evidence_hint": "Rows OPP2.22, OPP3.05, and OPP6.08."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the mathematical symbols in the PLA column, how is the 'Sum of Ag Factors' (OPP1.07) calculated?",
+    "answer": "It is calculated by adding the Ag Advantage Factor (OPP1.05) and the Ag + Rewards Factor (OPP1.06).",
+    "evidence_hint": "Rows OPP1.05, OPP1.06, and OPP1.07 in the PLA column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mathematical relationship between Step OPP1.07 and Step OPP1.08?",
+    "answer": "Step OPP1.08 is calculated by subtracting 1.00 from the 'Sum of Ag Factors' determined in Step OPP1.07.",
+    "evidence_hint": "Rows OPP1.07 and OPP1.08."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component columns contain an '=' sign in the OPP1 Subtotal row?",
+    "answer": "The Component columns containing an '=' sign in the OPP1 Subtotal row are PLA, FDSC, and AGE.",
+    "evidence_hint": "Row OPP1."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component columns contain an '=' sign in the OPP5 Subtotal row?",
+    "answer": "The Component columns containing an '=' sign in the OPP5 Subtotal row are ID and AGE.",
+    "evidence_hint": "Row OPP5."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component column contains the '=' sign for the OPP6 Subtotal?",
+    "answer": "The Component column containing the '=' sign for the OPP6 Subtotal is AGE.",
+    "evidence_hint": "Row OPP6."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component column contains the '=' sign for the OPP4 Subtotal?",
+    "answer": "The Component column containing the '=' sign for the OPP4 Subtotal is FREB.",
+    "evidence_hint": "Row OPP4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the purpose of Step OPP2.20 in relation to the layers above it?",
+    "answer": "Step OPP2.20 aggregates the subtotals from all four layers by summing Steps OPP2.05, OPP2.10, OPP2.15, and OPP2.19.",
+    "evidence_hint": "Row OPP2.20."
+  },
+  {
+    "level": "L3",
+    "question": "In the Fire Department Service Charge Coverage, what specific value is subtracted from the Amount of Insurance in Step OPP3.01?",
+    "answer": "The value of 1,000 is subtracted from the Amount of Insurance.",
+    "evidence_hint": "Row OPP3.01."
+  },
+  {
+    "level": "L3",
+    "question": "How does Layer 4 of the Property Loss Assessment differ structurally from Layers 1, 2, and 3 regarding the 'lesser of' calculation?",
+    "answer": "Unlike Layers 1, 2, and 3, Layer 4 does not have a step that takes the 'lesser of' a calculated amount and a fixed cap; it proceeds directly to dividing by 100 in Step OPP2.17.",
+    "evidence_hint": "Comparison of Layer 4 steps with Layers 1-3."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the Layer 1 Property Assessment Base Rate, and what mathematical operation is applied to it in the PLA column?",
+    "answer": "Step OPP2.04 uses the Layer 1 Property Assessment Base Rate, and it is multiplied (indicated by 'X' in the PLA column).",
+    "evidence_hint": "Row OPP2.04."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the Layer 2 Property Assessment Base Rate, and what mathematical operation is applied to it in the PLA column?",
+    "answer": "Step OPP2.09 uses the Layer 2 Property Assessment Base Rate, and it is multiplied (indicated by 'X' in the PLA column).",
+    "evidence_hint": "Row OPP2.09."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the Layer 3 Property Assessment Base Rate, and what mathematical operation is applied to it in the PLA column?",
+    "answer": "Step OPP2.14 uses the Layer 3 Property Assessment Base Rate, and it is multiplied (indicated by 'X' in the PLA column).",
+    "evidence_hint": "Row OPP2.14."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the Layer 4 Property Assessment Base Rate, and what mathematical operation is applied to it in the PLA column?",
+    "answer": "Step OPP2.18 uses the Layer 4 Property Assessment Base Rate, and it is multiplied (indicated by 'X' in the PLA column).",
+    "evidence_hint": "Row OPP2.18."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the F/R Ag Earnings Base Rate, and what mathematical operation is applied to it in the AGE column?",
+    "answer": "Step OPP6.01 uses the F/R Ag Earnings Base Rate, and it is marked with a '#' symbol in the AGE column.",
+    "evidence_hint": "Row OPP6.01."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the F/R Equipment Breakdown Rate, and what mathematical operation is applied to it in the FREB column?",
+    "answer": "Step OPP4.02 uses the F/R Equipment Breakdown Rate, and it is multiplied (indicated by 'X' in the FREB column).",
+    "evidence_hint": "Row OPP4.02."
+  },
+  {
+    "level": "L3",
+    "question": "Which step uses the Fire Department Service Charge Rate, and what mathematical operation is applied to it in the FDSC column?",
+    "answer": "Step OPP3.03 uses the Fire Department Service Charge Rate, and it is multiplied (indicated by 'X' in the FDSC column).",
+    "evidence_hint": "Row OPP3.03."
+  },
+  {
+    "level": "L3",
+    "question": "How is Subtotal 1 (OPP4.03) calculated in the Farm Ranch Equipment Breakdown section?",
+    "answer": "It is calculated by multiplying the Total Insured Value divided by 1000 (OPP4.01) by the F/R Equipment Breakdown Rate (OPP4.02), and rounding to 2 decimals.",
+    "evidence_hint": "Rows OPP4.01, OPP4.02, and OPP4.03."
+  },
+  {
+    "level": "L3",
+    "question": "What is the final step applied before calculating the OPP6 Subtotal?",
+    "answer": "The final step applied is multiplying by the Rate Capping Factor in Step OPP6.08.",
+    "evidence_hint": "Row OPP6.08 immediately preceding OPP6 Subtotal."
+  },
+  {
+    "level": "L3",
+    "question": "What is the final step applied before calculating the OPP3 Subtotal?",
+    "answer": "The final step applied is multiplying by the Rate Capping Factor in Step OPP3.05.",
+    "evidence_hint": "Row OPP3.05 immediately preceding OPP3 Subtotal."
+  },
+  {
+    "level": "L3",
+    "question": "What is the final step applied before calculating the OPP2 Subtotal?",
+    "answer": "The final step applied is multiplying by the Rate Capping Factor in Step OPP2.22.",
+    "evidence_hint": "Row OPP2.22 immediately preceding OPP2 Subtotal."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component columns contain a '#' symbol in the OPP1 section?",
+    "answer": "The Component columns containing a '#' symbol in the OPP1 section are PLA and AGE.",
+    "evidence_hint": "Rows OPP1.01 and OPP1.05."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component columns contain a '#' symbol in the OPP4 section?",
+    "answer": "The Component column containing a '#' symbol in the OPP4 section is FREB.",
+    "evidence_hint": "Rows OPP4.01 and OPP4.04."
+  },
+  {
+    "level": "L3",
+    "question": "Which Component column contains a '#' symbol in the OPP6 section?",
+    "answer": "The Component column containing a '#' symbol in the OPP6 section is AGE.",
+    "evidence_hint": "Row OPP6.01."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the use of the '#' symbol in Step OPP1.01 versus Step OPP1.05.",
+    "answer": "In Step OPP1.01, the '#' symbol appears in both the PLA and AGE columns, whereas in Step OPP1.05, it only appears in the PLA column.",
+    "evidence_hint": "Rows OPP1.01 and OPP1.05."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the use of the '#' symbol in Step OPP4.01 versus Step OPP4.04.",
+    "answer": "Both Step OPP4.01 and Step OPP4.04 use the '#' symbol exclusively in the FREB column.",
+    "evidence_hint": "Rows OPP4.01 and OPP4.04."
+  },
+  {
+    "level": "L3",
+    "question": "How many factors are multiplied together in the Ag Earnings section (OPP6) after the base rate is established?",
+    "answer": "There are seven factors multiplied together (Steps OPP6.02 through OPP6.08) after the base rate is established in OPP6.01.",
+    "evidence_hint": "Rows OPP6.02 to OPP6.08, all marked with 'X'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in calculation between OPP1.07 and OPP1.08 based on their Rating Algorithm descriptions?",
+    "answer": "OPP1.07 calculates the 'Sum of Ag Factors', while OPP1.08 takes that sum and subtracts 1.00.",
+    "evidence_hint": "Rows OPP1.07 and OPP1.08."
+  },
+  {
+    "level": "L3",
+    "question": "How does the increment value mentioned in the Property Loss Assessment header relate to the calculations in the layers?",
+    "answer": "The header specifies '($100 increments)', which corresponds to the algorithm dividing the amounts by 100 in steps OPP2.03, OPP2.08, OPP2.13, and OPP2.17.",
+    "evidence_hint": "Header 'Property Loss Assessment ($100 increments)' and division steps in Layers 1-4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the stated condition for using the Fire Department Service Charge Coverage section?",
+    "answer": "The stated condition is '(for limits exceeding $1,000)'.",
+    "evidence_hint": "Header for Fire Department Service Charge Coverage."
+  },
+  {
+    "level": "L3",
+    "question": "What is the stated condition for using Layer 1 of the Property Loss Assessment?",
+    "answer": "The stated condition is 'Use only if Limit exceeds $1,000'.",
+    "evidence_hint": "Header for Layer 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the stated condition for using Layer 2 of the Property Loss Assessment?",
+    "answer": "The stated condition is 'Use only if Limit exceeds $6,000'.",
+    "evidence_hint": "Header for Layer 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the stated condition for using Layer 3 of the Property Loss Assessment?",
+    "answer": "The stated condition is 'Use only if Limit exceeds $11,000'.",
+    "evidence_hint": "Header for Layer 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the stated condition for using Layer 4 of the Property Loss Assessment?",
+    "answer": "The stated condition is 'Use only if Limit exceeds $26,000'.",
+    "evidence_hint": "Header for Layer 4."
+  },
+  {
+    "level": "L3",
+    "question": "Are Tools/Miscellaneous insured under Blanket Farm/Ranch Personal Property included in the Total Insured Value for F/R Equipment Breakdown?",
+    "answer": "Yes, they are explicitly included in the sum for the Total Insured Value.",
+    "evidence_hint": "Text block under Farm Ranch (F/R) Equipment Breakdown."
+  },
+  {
+    "level": "L3",
+    "question": "Are Tools/Miscellaneous insured under Scheduled Farm/Ranch Personal Property included in the Total Insured Value for F/R Equipment Breakdown?",
+    "answer": "Yes, they are explicitly included in the sum for the Total Insured Value.",
+    "evidence_hint": "Text block under Farm Ranch (F/R) Equipment Breakdown."
+  },
+  {
+    "level": "L3",
+    "question": "Is Irrigation insured under Scheduled Farm/Ranch Personal Property included in the Total Insured Value for F/R Equipment Breakdown?",
+    "answer": "Yes, it is explicitly included in the sum for the Total Insured Value.",
+    "evidence_hint": "Text block under Farm Ranch (F/R) Equipment Breakdown."
+  }
+]

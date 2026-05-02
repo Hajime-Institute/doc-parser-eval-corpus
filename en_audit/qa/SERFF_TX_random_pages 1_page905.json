@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "State Mutual Insurance Company.",
+    "evidence_hint": "Top center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Exhibit D?",
+    "answer": "Benefits by Plan.",
+    "evidence_hint": "Below the document title."
+  },
+  {
+    "level": "L1",
+    "question": "What year are the Broker Plans for?",
+    "answer": "2010.",
+    "evidence_hint": "Document subtitle 'New 2010 Broker Plans'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan A cover for Blood (first 3 pints)?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Blood (first 3 pints)', Column 'A'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan B cover for Part A deductible?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part A deductible', Column 'B'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan C cover for Part B deductible?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part B deductible', Column 'C'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan D cover for Foreign travel emergency (up to plan limits)?",
+    "answer": "80%.",
+    "evidence_hint": "Row 'Foreign travel emergency (up to plan limits)', Column 'D'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan F* cover for Part B excess charges?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part B excess charges', Column 'F*'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan G cover for Skilled nursing facility care coinsurance?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Skilled nursing facility care coinsurance', Column 'G'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan M cover for Part A deductible?",
+    "answer": "50%.",
+    "evidence_hint": "Row 'Part A deductible', Column 'M'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan N** cover for Medicare Part B coinsurance or copayment?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Medicare Part B coinsurance or copayment', Column 'N**'."
+  },
+  {
+    "level": "L1",
+    "question": "How many additional days after Medicare benefits are used are covered for hospital costs?",
+    "answer": "365 days.",
+    "evidence_hint": "Row 'Medicare Part A coinsurance and hospital costs'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the footnote for High Deductible Plan F marked with?",
+    "answer": "An asterisk (*).",
+    "evidence_hint": "Footnote section at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the copayment amount for some office visits under Plan N?",
+    "answer": "Up to $20.",
+    "evidence_hint": "Footnote **."
+  },
+  {
+    "level": "L1",
+    "question": "What is the copayment amount for emergency room visits under Plan N?",
+    "answer": "Up to $50.",
+    "evidence_hint": "Footnote **."
+  },
+  {
+    "level": "L1",
+    "question": "Which plan has a double asterisk next to its name?",
+    "answer": "Plan N**.",
+    "evidence_hint": "Table header row."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan A cover for Part A hospice care coinsurance or copayment?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part A hospice care coinsurance or copayment', Column 'A'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan C cover for Foreign travel emergency (up to plan limits)?",
+    "answer": "80%.",
+    "evidence_hint": "Row 'Foreign travel emergency (up to plan limits)', Column 'C'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan M cover for Blood (first 3 pints)?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Blood (first 3 pints)', Column 'M'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage does Plan G cover for Part B excess charges?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part B excess charges', Column 'G'."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans cover 100% of the Part B deductible?",
+    "answer": "Plan C and Plan F*.",
+    "evidence_hint": "Row 'Part B deductible', scanning all columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans cover 100% of Part B excess charges?",
+    "answer": "Plan F* and Plan G.",
+    "evidence_hint": "Row 'Part B excess charges', scanning all columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans do not cover Skilled nursing facility care coinsurance?",
+    "answer": "Plan A and Plan B.",
+    "evidence_hint": "Row 'Skilled nursing facility care coinsurance', looking for blank cells."
+  },
+  {
+    "level": "L2",
+    "question": "Which plan covers exactly 50% of the Part A deductible?",
+    "answer": "Plan M.",
+    "evidence_hint": "Row 'Part A deductible', looking for '50%'."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans do not cover Foreign travel emergency (up to plan limits)?",
+    "answer": "Plan A and Plan B.",
+    "evidence_hint": "Row 'Foreign travel emergency (up to plan limits)', looking for blank cells."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in coverage for Part B deductible between Plan C and Plan D?",
+    "answer": "Plan C covers 100%, while Plan D has no coverage (blank).",
+    "evidence_hint": "Row 'Part B deductible', comparing columns 'C' and 'D'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in coverage for Part A deductible between Plan A and Plan B?",
+    "answer": "Plan B covers 100%, while Plan A has no coverage (blank).",
+    "evidence_hint": "Row 'Part A deductible', comparing columns 'A' and 'B'."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans cover 80% of Foreign travel emergency (up to plan limits)?",
+    "answer": "Plans C, D, F*, G, M, and N**.",
+    "evidence_hint": "Row 'Foreign travel emergency (up to plan limits)', scanning all columns."
+  },
+  {
+    "level": "L2",
+    "question": "What does Plan N** require a $50 copayment for?",
+    "answer": "Emergency room visits that don’t result in an inpatient admission.",
+    "evidence_hint": "Footnote **."
+  },
+  {
+    "level": "L2",
+    "question": "Under Plan F*, what must the policyholder pay before the policy pays anything?",
+    "answer": "Medicare-covered costs (coinsurance, copayments, and deductibles) up to the deductible amount.",
+    "evidence_hint": "Footnote *."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans cover 100% of the Part A deductible?",
+    "answer": "Plans B, C, D, F*, G, and N**.",
+    "evidence_hint": "Row 'Part A deductible', scanning all columns for '100%'."
+  },
+  {
+    "level": "L2",
+    "question": "Does Plan G cover Part B deductible?",
+    "answer": "No, the cell is blank.",
+    "evidence_hint": "Row 'Part B deductible', Column 'G'."
+  },
+  {
+    "level": "L2",
+    "question": "Does Plan M cover Part B excess charges?",
+    "answer": "No, the cell is blank.",
+    "evidence_hint": "Row 'Part B excess charges', Column 'M'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Skilled nursing facility care coinsurance under Plan B?",
+    "answer": "It is blank (no coverage).",
+    "evidence_hint": "Row 'Skilled nursing facility care coinsurance', Column 'B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Part B excess charges under Plan C?",
+    "answer": "It is blank (no coverage).",
+    "evidence_hint": "Row 'Part B excess charges', Column 'C'."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans have blank entries for Part A deductible?",
+    "answer": "Plan A.",
+    "evidence_hint": "Row 'Part A deductible', scanning for blank cells."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans have blank entries for Part B deductible?",
+    "answer": "Plans A, B, D, G, M, and N**.",
+    "evidence_hint": "Row 'Part B deductible', scanning for blank cells."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans have blank entries for Part B excess charges?",
+    "answer": "Plans A, B, C, D, M, and N**.",
+    "evidence_hint": "Row 'Part B excess charges', scanning for blank cells."
+  },
+  {
+    "level": "L2",
+    "question": "Which plans have blank entries for Foreign travel emergency (up to plan limits)?",
+    "answer": "Plans A and B.",
+    "evidence_hint": "Row 'Foreign travel emergency (up to plan limits)', scanning for blank cells."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Foreign travel emergency (up to plan limits) under Plan A?",
+    "answer": "It is blank.",
+    "evidence_hint": "Row 'Foreign travel emergency (up to plan limits)', Column 'A'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Part A deductible under Plan N**?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part A deductible', Column 'N**'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Part B deductible under Plan F*?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part B deductible', Column 'F*'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Part B excess charges under Plan G?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part B excess charges', Column 'G'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Skilled nursing facility care coinsurance under Plan C?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Skilled nursing facility care coinsurance', Column 'C'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Part A hospice care coinsurance or copayment under Plan D?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Part A hospice care coinsurance or copayment', Column 'D'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Blood (first 3 pints) under Plan F*?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Blood (first 3 pints)', Column 'F*'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Medicare Part B coinsurance or copayment under Plan M?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Medicare Part B coinsurance or copayment', Column 'M'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the coverage for Medicare Part A coinsurance and hospital costs under Plan N**?",
+    "answer": "100%.",
+    "evidence_hint": "Row 'Medicare Part A coinsurance and hospital costs', Column 'N**'."
+  },
+  {
+    "level": "L2",
+    "question": "What condition applies to the $50 copayment for emergency room visits under Plan N?",
+    "answer": "It applies to visits that don’t result in an inpatient admission.",
+    "evidence_hint": "Footnote **."
+  },
+  {
+    "level": "L2",
+    "question": "What costs must the policyholder pay up to the deductible amount for High Deductible Plan F?",
+    "answer": "Medicare-covered costs (coinsurance, copayments, and deductibles).",
+    "evidence_hint": "Footnote *."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Medicare Part A coinsurance and hospital costs?",
+    "answer": "8 plans.",
+    "evidence_hint": "Counting '100%' cells in the first row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Medicare Part B coinsurance or copayment?",
+    "answer": "8 plans.",
+    "evidence_hint": "Counting '100%' cells in the second row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Blood (first 3 pints)?",
+    "answer": "8 plans.",
+    "evidence_hint": "Counting '100%' cells in the third row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Part A hospice care coinsurance or copayment?",
+    "answer": "8 plans.",
+    "evidence_hint": "Counting '100%' cells in the fourth row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Skilled nursing facility care coinsurance?",
+    "answer": "6 plans.",
+    "evidence_hint": "Counting '100%' cells in the fifth row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Part A deductible?",
+    "answer": "6 plans.",
+    "evidence_hint": "Counting '100%' cells in the sixth row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Part B deductible?",
+    "answer": "2 plans.",
+    "evidence_hint": "Counting '100%' cells in the seventh row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 100% coverage for Part B excess charges?",
+    "answer": "2 plans.",
+    "evidence_hint": "Counting '100%' cells in the eighth row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans offer 80% coverage for Foreign travel emergency (up to plan limits)?",
+    "answer": "6 plans.",
+    "evidence_hint": "Counting '80%' cells in the ninth row."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan offers the least comprehensive coverage based on the number of blank cells?",
+    "answer": "Plan A (5 blank cells).",
+    "evidence_hint": "Counting blank cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan offers the most comprehensive coverage based on having 100% in the most categories?",
+    "answer": "Plan F* (seven 100% cells).",
+    "evidence_hint": "Counting '100%' cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "Compare Plan A and Plan B: which benefit does Plan B cover that Plan A does not?",
+    "answer": "Part A deductible.",
+    "evidence_hint": "Comparing columns 'A' and 'B'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare Plan C and Plan D: which benefit does Plan C cover that Plan D does not?",
+    "answer": "Part B deductible.",
+    "evidence_hint": "Comparing columns 'C' and 'D'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare Plan F* and Plan G: which benefit does Plan F* cover that Plan G does not?",
+    "answer": "Part B deductible.",
+    "evidence_hint": "Comparing columns 'F*' and 'G'."
+  },
+  {
+    "level": "L3",
+    "question": "Compare Plan M and Plan N**: what is the difference in their coverage for Part A deductible?",
+    "answer": "Plan M covers 50%, while Plan N** covers 100%.",
+    "evidence_hint": "Comparing columns 'M' and 'N**' for 'Part A deductible'."
+  },
+  {
+    "level": "L3",
+    "question": "Which two plans are the only ones to cover Part B deductible?",
+    "answer": "Plan C and Plan F*.",
+    "evidence_hint": "Scanning row 'Part B deductible'."
+  },
+  {
+    "level": "L3",
+    "question": "Which two plans are the only ones to cover Part B excess charges?",
+    "answer": "Plan F* and Plan G.",
+    "evidence_hint": "Scanning row 'Part B excess charges'."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any plans that cover both Part B deductible and Part B excess charges?",
+    "answer": "Yes, Plan F*.",
+    "evidence_hint": "Cross-referencing rows 'Part B deductible' and 'Part B excess charges'."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan covers Part B deductible but not Part B excess charges?",
+    "answer": "Plan C.",
+    "evidence_hint": "Cross-referencing rows 'Part B deductible' and 'Part B excess charges'."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan covers Part B excess charges but not Part B deductible?",
+    "answer": "Plan G.",
+    "evidence_hint": "Cross-referencing rows 'Part B deductible' and 'Part B excess charges'."
+  },
+  {
+    "level": "L3",
+    "question": "How many benefits are listed in the table?",
+    "answer": "9 benefits.",
+    "evidence_hint": "Counting the rows in the 'Benefit' column."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans are listed in the table?",
+    "answer": "8 plans.",
+    "evidence_hint": "Counting the columns labeled with plan letters."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of cells showing '100%' in the table?",
+    "answer": "48 cells.",
+    "evidence_hint": "Aggregating all '100%' entries across the entire table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of cells showing '80%' in the table?",
+    "answer": "6 cells.",
+    "evidence_hint": "Aggregating all '80%' entries across the entire table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of cells showing '50%' in the table?",
+    "answer": "1 cell.",
+    "evidence_hint": "Aggregating all '50%' entries across the entire table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of blank cells in the table?",
+    "answer": "17 cells.",
+    "evidence_hint": "Aggregating all blank entries across the entire table."
+  },
+  {
+    "level": "L3",
+    "question": "Which plans have exactly one blank cell?",
+    "answer": "Plan C and Plan G.",
+    "evidence_hint": "Counting blank cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has exactly zero blank cells?",
+    "answer": "Plan F*.",
+    "evidence_hint": "Counting blank cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has exactly five blank cells?",
+    "answer": "Plan A.",
+    "evidence_hint": "Counting blank cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan has exactly four blank cells?",
+    "answer": "Plan B.",
+    "evidence_hint": "Counting blank cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "Which plans have exactly two blank cells?",
+    "answer": "Plan D, Plan M, and Plan N**.",
+    "evidence_hint": "Counting blank cells per column."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder wants 100% coverage for Part B excess charges but does not care about Part B deductible, which plan could they choose that doesn't cover Part B deductible?",
+    "answer": "Plan G.",
+    "evidence_hint": "Cross-referencing rows 'Part B excess charges' and 'Part B deductible'."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan covering Foreign travel emergency has the lowest coverage percentage for Part A deductible?",
+    "answer": "Plan M (50%).",
+    "evidence_hint": "Filtering plans by 'Foreign travel emergency' coverage, then finding the minimum value in 'Part A deductible'."
+  },
+  {
+    "level": "L3",
+    "question": "How many benefits are covered at 100% by all 8 plans?",
+    "answer": "4 benefits.",
+    "evidence_hint": "Counting rows where every cell is '100%'."
+  },
+  {
+    "level": "L3",
+    "question": "Which benefit has the most diverse range of coverage percentages (including blanks)?",
+    "answer": "Part A deductible (blank, 100%, 50%).",
+    "evidence_hint": "Analyzing the unique values in each row."
+  },
+  {
+    "level": "L3",
+    "question": "How many more plans do NOT cover Part B deductible compared to those that DO?",
+    "answer": "4 more plans (6 do not, 2 do).",
+    "evidence_hint": "Calculating the difference between blank cells and filled cells in the 'Part B deductible' row."
+  },
+  {
+    "level": "L3",
+    "question": "How many more plans do NOT cover Part B excess charges compared to those that DO?",
+    "answer": "4 more plans (6 do not, 2 do).",
+    "evidence_hint": "Calculating the difference between blank cells and filled cells in the 'Part B excess charges' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which two plans have identical values in every cell of their respective columns in the table?",
+    "answer": "Plan D and Plan N**.",
+    "evidence_hint": "Comparing all columns cell-by-cell."
+  },
+  {
+    "level": "L3",
+    "question": "Considering the footnotes, does Plan N** truly offer 100% coverage for all Part B coinsurance without exceptions?",
+    "answer": "No, it requires copayments for some office visits and ER visits.",
+    "evidence_hint": "Synthesizing the table value with Footnote **."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan provides 100% coverage for all listed benefits except Foreign travel emergency?",
+    "answer": "Plan F*.",
+    "evidence_hint": "Scanning columns for one with all '100%' except for an '80%' in the last row."
+  },
+  {
+    "level": "L3",
+    "question": "If a patient uses 4 pints of blood, how many pints are covered at 100% by Plan A?",
+    "answer": "3 pints.",
+    "evidence_hint": "Interpreting the row label 'Blood (first 3 pints)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of additional days of hospital costs covered after Medicare benefits are used?",
+    "answer": "365 days.",
+    "evidence_hint": "Extracting the numerical limit from the 'Medicare Part A coinsurance...' row label."
+  },
+  {
+    "level": "L3",
+    "question": "Which benefit is the only one to offer an 80% coverage level?",
+    "answer": "Foreign travel emergency (up to plan limits).",
+    "evidence_hint": "Scanning the entire table for the value '80%'."
+  },
+  {
+    "level": "L3",
+    "question": "Which benefit is the only one to offer a 50% coverage level?",
+    "answer": "Part A deductible.",
+    "evidence_hint": "Scanning the entire table for the value '50%'."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans provide at least some coverage (non-blank) for Skilled nursing facility care coinsurance?",
+    "answer": "6 plans.",
+    "evidence_hint": "Counting non-blank cells in the 'Skilled nursing facility care coinsurance' row."
+  },
+  {
+    "level": "L3",
+    "question": "How many plans provide at least some coverage (non-blank) for Foreign travel emergency?",
+    "answer": "6 plans.",
+    "evidence_hint": "Counting non-blank cells in the 'Foreign travel emergency' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan covers Part A deductible at half the rate of Plan C?",
+    "answer": "Plan M.",
+    "evidence_hint": "Comparing Plan C (100%) and Plan M (50%) for 'Part A deductible'."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder with Plan F* has a foreign travel emergency, what percentage of the cost are they responsible for, assuming it's within plan limits?",
+    "answer": "20%.",
+    "evidence_hint": "Calculating 100% minus the 80% coverage shown for Plan F*."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder with Plan M has a Part A deductible expense, what percentage of the cost are they responsible for?",
+    "answer": "50%.",
+    "evidence_hint": "Calculating 100% minus the 50% coverage shown for Plan M."
+  },
+  {
+    "level": "L3",
+    "question": "Which plan covers Part B excess charges but leaves Part B deductible completely blank?",
+    "answer": "Plan G.",
+    "evidence_hint": "Cross-referencing rows 'Part B excess charges' (100%) and 'Part B deductible' (blank)."
+  }
+]

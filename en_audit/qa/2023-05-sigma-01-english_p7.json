@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 1?",
+    "answer": "Insured crop losses due to drought in select markets, USD billion",
+    "evidence_hint": "Table 1 title text"
+  },
+  {
+    "level": "L1",
+    "question": "What are the economic losses for Brazil in Table 1?",
+    "answer": "13 USD billion",
+    "evidence_hint": "Table 1, Brazil row, Economic losses column"
+  },
+  {
+    "level": "L1",
+    "question": "What are the insured losses for China in Table 1?",
+    "answer": "0.8 USD billion",
+    "evidence_hint": "Table 1, China row, Insured losses column"
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the values in Table 1?",
+    "answer": "USD billion",
+    "evidence_hint": "Table 1 subtitle"
+  },
+  {
+    "level": "L1",
+    "question": "What are the sources listed for Table 1?",
+    "answer": "CAN, PSR, Ministry of Emergency Management, Swiss Re",
+    "evidence_hint": "Source text below Table 1"
+  },
+  {
+    "level": "L1",
+    "question": "According to the WHO, how many excess deaths did a series of heatwaves in Europe cause?",
+    "answer": "At least an estimated 15 000 excess deaths.",
+    "evidence_hint": "First paragraph of the main text"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 3?",
+    "answer": "Share of insured losses by peril type by decade",
+    "evidence_hint": "Figure 3 title text"
+  },
+  {
+    "level": "L1",
+    "question": "What time period does the dark green bar represent in Figure 3?",
+    "answer": "1983–1992",
+    "evidence_hint": "Figure 3 legend"
+  },
+  {
+    "level": "L1",
+    "question": "What time period does the blue bar represent in Figure 3?",
+    "answer": "2013–2022",
+    "evidence_hint": "Figure 3 legend"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 40-year average share of insured losses for Earthquakes?",
+    "answer": "8%",
+    "evidence_hint": "Figure 3, Earthquakes category, dotted line label"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 40-year average share of insured losses for Floods?",
+    "answer": "13%",
+    "evidence_hint": "Figure 3, Floods category, dotted line label"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 40-year average share of insured losses for Wildfires?",
+    "answer": "3%",
+    "evidence_hint": "Figure 3, Wildfires category, dotted line label"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 40-year average share of insured losses for Droughts?",
+    "answer": "1%",
+    "evidence_hint": "Figure 3, Droughts category, dotted line label"
+  },
+  {
+    "level": "L1",
+    "question": "What is the 40-year average share of insured losses for the 'Others' category?",
+    "answer": "7%",
+    "evidence_hint": "Figure 3, Others category, dotted line label"
+  },
+  {
+    "level": "L1",
+    "question": "What specific hurricane is mentioned in the text as wreaking very large losses?",
+    "answer": "Hurricane Ian",
+    "evidence_hint": "Second paragraph under 'Longer-term loss trends'"
+  },
+  {
+    "level": "L1",
+    "question": "What document does footnote 11 cite?",
+    "answer": "Statement – Climate change is already killing us, but strong action now can prevent more deaths, World Health Organization, 2 November 2022.",
+    "evidence_hint": "Footnote 11 text"
+  },
+  {
+    "level": "L1",
+    "question": "How are primary perils defined according to footnote 12?",
+    "answer": "Natural catastrophes that tend to happen less frequently, but have high loss potential.",
+    "evidence_hint": "Footnote 12 text"
+  },
+  {
+    "level": "L1",
+    "question": "How are secondary perils defined according to footnote 13?",
+    "answer": "Independent natural catastrophe events that can happen frequently, typically generating low- to medium-sized losses.",
+    "evidence_hint": "Footnote 13 text"
+  },
+  {
+    "level": "L1",
+    "question": "What organization published this document?",
+    "answer": "Swiss Re Institute",
+    "evidence_hint": "Header text at the top right"
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication name and issue number shown in the header?",
+    "answer": "sigma 1/2023",
+    "evidence_hint": "Header text at the top right"
+  },
+  {
+    "level": "L2",
+    "question": "Which country in Table 1 has 6.2 billion USD in economic losses, and what are its insured losses?",
+    "answer": "Europe, with 0.6 USD billion in insured losses.",
+    "evidence_hint": "Table 1, cross-referencing Country and Insured losses columns for the 6.2 Economic losses row"
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the lowest economic losses in Table 1, and what is the value?",
+    "answer": "Morocco, with 0.25 USD billion.",
+    "evidence_hint": "Table 1, scanning Economic losses column for the lowest value and finding the corresponding Country"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril category that includes thunderstorms, hail, and tornadoes?",
+    "answer": "31%",
+    "evidence_hint": "Cross-referencing footnote 13 (Severe convective storms) with Figure 3 (SCS average)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril category that includes tropical cyclones?",
+    "answer": "29%",
+    "evidence_hint": "Cross-referencing text/footnote 12 with Figure 3 (Tropical cyclones average)"
+  },
+  {
+    "level": "L2",
+    "question": "According to Figure 3, what is the 40-year average for the peril that caused below recent-year totals in Europe?",
+    "answer": "3%",
+    "evidence_hint": "Cross-referencing first paragraph (Wildfire) with Figure 3 (Wildfires average)"
+  },
+  {
+    "level": "L2",
+    "question": "Which peril type in Figure 3 has a 40-year average of 31%, and is it a primary or secondary peril?",
+    "answer": "Severe convective storms, which is a secondary peril.",
+    "evidence_hint": "Cross-referencing Figure 3 (31% average) with footnote 13/text (SCS as secondary peril)"
+  },
+  {
+    "level": "L2",
+    "question": "Which peril type in Figure 3 has a 40-year average of 29%, and is it a primary or secondary peril?",
+    "answer": "Tropical cyclones, which is a primary peril.",
+    "evidence_hint": "Cross-referencing Figure 3 (29% average) with footnote 12/text (Tropical cyclones as primary peril)"
+  },
+  {
+    "level": "L2",
+    "question": "What are the economic and insured losses for Morocco in Table 1?",
+    "answer": "0.25 USD billion in economic losses and 0.04 USD billion in insured losses.",
+    "evidence_hint": "Table 1, Morocco row, reading both data columns"
+  },
+  {
+    "level": "L2",
+    "question": "Based on the text and Figure 3, what are the two biggest peril categories and their combined approximate average contribution?",
+    "answer": "Tropical cyclones and SCS, contributing on average 30% each.",
+    "evidence_hint": "Cross-referencing 'Longer-term loss trends' text with Figure 3 categories"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril category that is cited as a primary peril originating in the North Atlantic?",
+    "answer": "29%",
+    "evidence_hint": "Cross-referencing text (hurricanes/tropical cyclones) with Figure 3 (Tropical cyclones average)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril category that is cited as having a 'marked step up' in the last decade?",
+    "answer": "31%",
+    "evidence_hint": "Cross-referencing text (SCS marked step up) with Figure 3 (Severe convective storms average)"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the peril in Figure 3 with a 7% average that is listed as a primary peril in footnote 12.",
+    "answer": "European winter storms.",
+    "evidence_hint": "Cross-referencing Figure 3 (7% average) with footnote 12 examples"
+  },
+  {
+    "level": "L2",
+    "question": "Identify the peril in Figure 3 with a 13% average and state if it is a primary or secondary peril according to the footnotes.",
+    "answer": "Floods, which is a secondary peril.",
+    "evidence_hint": "Cross-referencing Figure 3 (13% average) with footnote 13 examples (flash floods)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril category that includes earthquakes, and is it primary or secondary?",
+    "answer": "8%, and it is a primary peril.",
+    "evidence_hint": "Cross-referencing Figure 3 (Earthquakes average) with footnote 12"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril category that includes droughts, and is it primary or secondary?",
+    "answer": "1%, and it is a secondary peril.",
+    "evidence_hint": "Cross-referencing Figure 3 (Droughts average) with footnote 13"
+  },
+  {
+    "level": "L2",
+    "question": "Which decade does the teal bar represent in Figure 3, and what is the source of the figure?",
+    "answer": "2003–2012, sourced from Swiss Re Institute.",
+    "evidence_hint": "Cross-referencing Figure 3 legend (teal bar) with Figure 3 source text"
+  },
+  {
+    "level": "L2",
+    "question": "Which decade does the light green bar represent, and what is the 40-year average for Floods?",
+    "answer": "1993–2002, and the average for Floods is 13%.",
+    "evidence_hint": "Cross-referencing Figure 3 legend (light green bar) with Floods dotted line label"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril that had losses below recent-year totals and historical averages?",
+    "answer": "3%",
+    "evidence_hint": "Cross-referencing first paragraph (wildfire) with Figure 3 (Wildfires average)"
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, which market had 4.7 USD billion in economic losses, and what was the source of this data?",
+    "answer": "China. The sources are CAN, PSR, Ministry of Emergency Management, Swiss Re.",
+    "evidence_hint": "Cross-referencing Table 1 (4.7 value) with the source text below the table"
+  },
+  {
+    "level": "L2",
+    "question": "What are examples of secondary perils that generate low- to medium-sized losses?",
+    "answer": "Severe convective storms (thunderstorms, hail and tornadoes), drought, wildfire, snow, flash floods and landslides.",
+    "evidence_hint": "Cross-referencing footnote 13 definition and examples"
+  },
+  {
+    "level": "L2",
+    "question": "Match the 40-year average of 7% to its two corresponding peril types in Figure 3.",
+    "answer": "European winter storms and Others.",
+    "evidence_hint": "Scanning Figure 3 for all labels with '7%'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril type that Hurricane Ian belongs to?",
+    "answer": "29%",
+    "evidence_hint": "Cross-referencing text (Hurricane Ian as tropical cyclone) with Figure 3 (Tropical cyclones average)"
+  },
+  {
+    "level": "L2",
+    "question": "Which peril type has a 40-year average of 8%, and what decade does the blue bar represent?",
+    "answer": "Earthquakes, and the blue bar represents 2013–2022.",
+    "evidence_hint": "Cross-referencing Figure 3 (8% label) with Figure 3 legend (blue bar)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril type that includes hail and tornadoes?",
+    "answer": "31%",
+    "evidence_hint": "Cross-referencing footnote 13 (hail/tornadoes = SCS) with Figure 3 (SCS average)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril type that includes European winter storms?",
+    "answer": "7%",
+    "evidence_hint": "Cross-referencing Figure 3 category 'European winter storms' with its dotted line label"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what type of peril occurs more frequently and happens all over the world, and what is its 40-year average in Figure 3?",
+    "answer": "SCS (Severe convective storms), with a 40-year average of 31%.",
+    "evidence_hint": "Cross-referencing text describing SCS with Figure 3 (SCS average)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril type that is described as having less volatile aggregated annual loss amounts?",
+    "answer": "31%",
+    "evidence_hint": "Cross-referencing text describing SCS volatility with Figure 3 (SCS average)"
+  },
+  {
+    "level": "L2",
+    "question": "Which market in Table 1 has 0.25 USD billion in economic losses, and what is the table's unit of measurement?",
+    "answer": "Morocco, and the unit is USD billion.",
+    "evidence_hint": "Cross-referencing Table 1 Morocco row with Table 1 subtitle"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril type that is described as a main threat to residents on the east coast of the US?",
+    "answer": "29%",
+    "evidence_hint": "Cross-referencing text (hurricanes/tropical cyclones on US east coast) with Figure 3 (Tropical cyclones average)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the 40-year average for the peril type that is described as having instances where a single event equals a medium-sized hurricane?",
+    "answer": "31%",
+    "evidence_hint": "Cross-referencing text (single SCS equaling medium hurricane) with Figure 3 (SCS average)"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the total economic loss across all four listed markets?",
+    "answer": "24.15 USD billion.",
+    "evidence_hint": "Calculation: 13 (Brazil) + 6.2 (Europe) + 4.7 (China) + 0.25 (Morocco) = 24.15"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the total insured loss across all four listed markets?",
+    "answer": "2.44 USD billion.",
+    "evidence_hint": "Calculation: 1 (Brazil) + 0.6 (Europe) + 0.8 (China) + 0.04 (Morocco) = 2.44"
+  },
+  {
+    "level": "L3",
+    "question": "Which country in Table 1 has the highest ratio of insured losses to economic losses?",
+    "answer": "China.",
+    "evidence_hint": "Calculation: Brazil (1/13=7.7%), Europe (0.6/6.2=9.7%), China (0.8/4.7=17%), Morocco (0.04/0.25=16%). China is highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in Table 1 has the lowest ratio of insured losses to economic losses?",
+    "answer": "Brazil.",
+    "evidence_hint": "Calculation: Brazil (1/13=7.7%), Europe (0.6/6.2=9.7%), China (0.8/4.7=17%), Morocco (0.04/0.25=16%). Brazil is lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in economic losses between the highest and lowest markets in Table 1?",
+    "answer": "12.75 USD billion.",
+    "evidence_hint": "Calculation: Brazil (13) - Morocco (0.25) = 12.75"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in insured losses between Europe and China in Table 1?",
+    "answer": "0.2 USD billion.",
+    "evidence_hint": "Calculation: China (0.8) - Europe (0.6) = 0.2"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the markets in Table 1 from highest to lowest economic losses.",
+    "answer": "Brazil, Europe, China, Morocco.",
+    "evidence_hint": "Comparison: 13 > 6.2 > 4.7 > 0.25"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the markets in Table 1 from highest to lowest insured losses.",
+    "answer": "Brazil, China, Europe, Morocco.",
+    "evidence_hint": "Comparison: 1 > 0.8 > 0.6 > 0.04"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, which peril type has the highest 40-year average?",
+    "answer": "Severe convective storms (31%).",
+    "evidence_hint": "Comparison of all dotted line labels in Figure 3"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, which peril type has the lowest 40-year average?",
+    "answer": "Droughts (1%).",
+    "evidence_hint": "Comparison of all dotted line labels in Figure 3"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, what is the combined 40-year average of the two highest peril types?",
+    "answer": "60%.",
+    "evidence_hint": "Calculation: Severe convective storms (31%) + Tropical cyclones (29%) = 60%"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, what is the combined 40-year average of all primary perils explicitly listed in footnote 12?",
+    "answer": "44%.",
+    "evidence_hint": "Calculation: Tropical cyclones (29%) + Earthquakes (8%) + European winter storms (7%) = 44%"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, what is the difference between the 40-year average of Severe convective storms and Tropical cyclones?",
+    "answer": "2%.",
+    "evidence_hint": "Calculation: 31% - 29% = 2%"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, how many peril types have a 40-year average strictly greater than 10%?",
+    "answer": "Three.",
+    "evidence_hint": "Counting: Tropical cyclones (29%), Floods (13%), Severe convective storms (31%)"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, how many peril types have a 40-year average strictly less than 10%?",
+    "answer": "Five.",
+    "evidence_hint": "Counting: Earthquakes (8%), Wildfires (3%), European winter storms (7%), Droughts (1%), Others (7%)"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for Severe convective storms?",
+    "answer": "2013–2022.",
+    "evidence_hint": "Visual comparison: The blue bar is the tallest in the Severe convective storms category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the lowest share of insured losses for Severe convective storms?",
+    "answer": "1983–1992.",
+    "evidence_hint": "Visual comparison: The dark green bar is the shortest in the Severe convective storms category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for Tropical cyclones?",
+    "answer": "2003–2012.",
+    "evidence_hint": "Visual comparison: The teal bar is the tallest in the Tropical cyclones category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for Earthquakes?",
+    "answer": "2003–2012.",
+    "evidence_hint": "Visual comparison: The teal bar is the tallest in the Earthquakes category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for European winter storms?",
+    "answer": "1983–1992.",
+    "evidence_hint": "Visual comparison: The dark green bar is the tallest in the European winter storms category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for Floods?",
+    "answer": "1993–2002.",
+    "evidence_hint": "Visual comparison: The light green bar is the tallest in the Floods category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for Wildfires?",
+    "answer": "2013–2022.",
+    "evidence_hint": "Visual comparison: The blue bar is the tallest in the Wildfires category."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, which decade shows the highest share of insured losses for Others?",
+    "answer": "1983–1992.",
+    "evidence_hint": "Visual comparison: The dark green bar is the tallest in the Others category."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, is the share of insured losses for Severe convective storms generally increasing or decreasing over the four decades?",
+    "answer": "Increasing.",
+    "evidence_hint": "Visual trend: The bars for SCS get progressively taller from 1983 to 2022."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, is the share of insured losses for European winter storms generally higher in the first two decades or the last two decades?",
+    "answer": "The first two decades.",
+    "evidence_hint": "Visual trend: The dark green and light green bars are taller than the teal and blue bars for European winter storms."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the 40-year average of Floods to the 40-year average of European winter storms?",
+    "answer": "13 to 7 (or approximately 1.86).",
+    "evidence_hint": "Calculation: Floods (13%) / European winter storms (7%)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the 40-year averages of all peril types shown in Figure 3?",
+    "answer": "99%.",
+    "evidence_hint": "Calculation: 8 + 29 + 13 + 31 + 3 + 7 + 1 + 7 = 99"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what percentage of Brazil's economic losses were insured?",
+    "answer": "Approximately 7.69%.",
+    "evidence_hint": "Calculation: 1 / 13 = 0.0769"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what percentage of Europe's economic losses were insured?",
+    "answer": "Approximately 9.68%.",
+    "evidence_hint": "Calculation: 0.6 / 6.2 = 0.09677"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what percentage of China's economic losses were insured?",
+    "answer": "Approximately 17.02%.",
+    "evidence_hint": "Calculation: 0.8 / 4.7 = 0.1702"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what percentage of Morocco's economic losses were insured?",
+    "answer": "16%.",
+    "evidence_hint": "Calculation: 0.04 / 0.25 = 0.16"
+  },
+  {
+    "level": "L3",
+    "question": "Which peril type in Figure 3 has a 40-year average exactly equal to the average of European winter storms?",
+    "answer": "Others.",
+    "evidence_hint": "Comparison: Both European winter storms and Others have a 7% average."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, what is the difference in the 40-year average between the highest secondary peril and the highest primary peril?",
+    "answer": "2%.",
+    "evidence_hint": "Calculation: Highest secondary (SCS, 31%) - Highest primary (Tropical cyclones, 29%) = 2%"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, which peril category has more volatile aggregated annual loss amounts: primary perils or secondary perils?",
+    "answer": "Primary perils.",
+    "evidence_hint": "Reasoning: The text states that secondary perils' aggregated annual loss amounts are 'less volatile', implying primary perils are more volatile."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 3, does the 2013–2022 decade for Severe convective storms exceed its 40-year average?",
+    "answer": "Yes.",
+    "evidence_hint": "Visual comparison: The blue bar for SCS is visibly higher than the 31% dotted line."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 3, does the 2013–2022 decade for Tropical cyclones exceed its 40-year average?",
+    "answer": "No.",
+    "evidence_hint": "Visual comparison: The blue bar for Tropical cyclones is visibly lower than the 29% dotted line."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 3, does the 2003–2012 decade for Earthquakes exceed its 40-year average?",
+    "answer": "Yes.",
+    "evidence_hint": "Visual comparison: The teal bar for Earthquakes is visibly higher than the 8% dotted line."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 3, does the 1983–1992 decade for European winter storms exceed its 40-year average?",
+    "answer": "Yes.",
+    "evidence_hint": "Visual comparison: The dark green bar for European winter storms is visibly higher than the 7% dotted line."
+  },
+  {
+    "level": "L3",
+    "question": "According to Figure 3, does the 2013–2022 decade for Wildfires exceed its 40-year average?",
+    "answer": "Yes.",
+    "evidence_hint": "Visual comparison: The blue bar for Wildfires is visibly higher than the 3% dotted line."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, how many times larger are Brazil's economic losses compared to Europe's?",
+    "answer": "Approximately 2.1 times larger.",
+    "evidence_hint": "Calculation: 13 / 6.2 = 2.096"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, how many times larger are China's insured losses compared to Morocco's?",
+    "answer": "20 times larger.",
+    "evidence_hint": "Calculation: 0.8 / 0.04 = 20"
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, how many times larger are Europe's economic losses compared to Morocco's?",
+    "answer": "24.8 times larger.",
+    "evidence_hint": "Calculation: 6.2 / 0.25 = 24.8"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, rank the following perils by their 40-year average from lowest to highest: Floods, Earthquakes, Wildfires.",
+    "answer": "Wildfires, Earthquakes, Floods.",
+    "evidence_hint": "Comparison: Wildfires (3%) < Earthquakes (8%) < Floods (13%)"
+  },
+  {
+    "level": "L3",
+    "question": "Based on Figure 3, rank the following perils by their 40-year average from highest to lowest: Tropical cyclones, Severe convective storms, European winter storms.",
+    "answer": "Severe convective storms, Tropical cyclones, European winter storms.",
+    "evidence_hint": "Comparison: SCS (31%) > Tropical cyclones (29%) > European winter storms (7%)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined 40-year average of all secondary perils explicitly listed in footnote 13 that appear as categories in Figure 3?",
+    "answer": "48%.",
+    "evidence_hint": "Calculation: Severe convective storms (31%) + Droughts (1%) + Wildfires (3%) + Floods (13%) = 48%"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, which peril type's 40-year average is exactly 5% less than the average for Floods?",
+    "answer": "Earthquakes.",
+    "evidence_hint": "Calculation: Floods (13%) - 5% = 8% (Earthquakes)"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, which peril type's 40-year average is exactly 1% more than the average for European winter storms?",
+    "answer": "Earthquakes.",
+    "evidence_hint": "Calculation: European winter storms (7%) + 1% = 8% (Earthquakes)"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 3, what is the ratio of the 40-year average of Severe convective storms to Droughts?",
+    "answer": "31 to 1.",
+    "evidence_hint": "Calculation: SCS (31%) / Droughts (1%)"
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text and Figure 3, if Tropical cyclones and SCS each contribute 'on average 30%', how do their exact 40-year averages in the chart compare to this rounded figure?",
+    "answer": "SCS is slightly higher at 31%, while Tropical cyclones is slightly lower at 29%.",
+    "evidence_hint": "Comparison: Text says ~30% each. Chart shows SCS=31%, Tropical cyclones=29%."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 1, what is the average economic loss of the four listed markets?",
+    "answer": "6.0375 USD billion.",
+    "evidence_hint": "Calculation: (13 + 6.2 + 4.7 + 0.25) / 4 = 6.0375"
+  }
+]

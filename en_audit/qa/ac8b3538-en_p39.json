@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 1.14?",
+    "answer": "Real wages in low-pay industries have performed relatively better in most countries",
+    "evidence_hint": "Figure 1.14 title text at the top of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the time period mentioned in the subtitle of Figure 1.14?",
+    "answer": "between Q4 2019 and Q1 2024",
+    "evidence_hint": "Subtitle text directly below the main title."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation \"LP\" stand for in the chart legend?",
+    "answer": "Low-pay",
+    "evidence_hint": "Chart legend showing 'Low-pay (LP)' next to the light green box."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation \"HP\" stand for in the chart legend?",
+    "answer": "High-pay",
+    "evidence_hint": "Chart legend showing 'High-pay (HP)' next to the dark green box."
+  },
+  {
+    "level": "L1",
+    "question": "What does the abbreviation \"MP\" stand for in the chart legend?",
+    "answer": "Middle-pay",
+    "evidence_hint": "Chart legend showing 'Middle-pay (MP)' next to the medium green box."
+  },
+  {
+    "level": "L1",
+    "question": "Which seasonal adjustment method is used to adjust consumer price inflation?",
+    "answer": "X-13ARIMA-SEATS Seasonal Adjustment Method",
+    "evidence_hint": "First sentence of the 'Note' section below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What survey is used to rank industries by median wage in 2019 for European countries?",
+    "answer": "European Structure of Earnings Survey (SES)",
+    "evidence_hint": "Second sentence of the 'Note' section."
+  },
+  {
+    "level": "L1",
+    "question": "Name one industry included in the \"Low-pay industries (LP)\" category.",
+    "answer": "Accommodation and food service",
+    "evidence_hint": "List of industries in the 'Note' section under 'Low-pay industries (LP)'."
+  },
+  {
+    "level": "L1",
+    "question": "Name one industry included in the \"High-pay industries (HP)\" category.",
+    "answer": "Human health and social work",
+    "evidence_hint": "List of industries in the 'Note' section under 'High-pay industries (HP)'."
+  },
+  {
+    "level": "L1",
+    "question": "Name one industry included in the \"Middle-pay industries (MP)\" category.",
+    "answer": "Transportation and storage",
+    "evidence_hint": "List of industries in the 'Note' section under 'Middle-pay industries (MP)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unweighted average of the 33 OECD countries shown in the chart called?",
+    "answer": "OECD",
+    "evidence_hint": "Sentence in the 'Note' section defining the OECD average."
+  },
+  {
+    "level": "L1",
+    "question": "Which five OECD countries are explicitly excluded from the 33 countries shown in the chart?",
+    "answer": "Chile, Colombia, Israel, Switzerland and Türkiye",
+    "evidence_hint": "Parenthetical note at the end of the first paragraph in the 'Note' section."
+  },
+  {
+    "level": "L1",
+    "question": "What missing industry is noted for the United States with the dagger (†) symbol?",
+    "answer": "Arts, entertainment and recreation",
+    "evidence_hint": "Text next to the dagger (†) symbol in the notes."
+  },
+  {
+    "level": "L1",
+    "question": "What missing industries are noted for France with the dagger (†) symbol?",
+    "answer": "Human health and social work and Education",
+    "evidence_hint": "Text next to the dagger (†) symbol in the notes."
+  },
+  {
+    "level": "L1",
+    "question": "For which country are \"Average weekly earnings\" used, as indicated by the double dagger (‡)?",
+    "answer": "United Kingdom",
+    "evidence_hint": "Text next to the double dagger (‡) symbol in the notes."
+  },
+  {
+    "level": "L1",
+    "question": "What is the StatLink URL provided at the bottom of the source notes?",
+    "answer": "https://stat.link/ph6ri2",
+    "evidence_hint": "StatLink URL at the bottom right of the source section."
+  },
+  {
+    "level": "L1",
+    "question": "Which country was the only one among the five with available data where real wages grew more for the highest educated?",
+    "answer": "Canada",
+    "evidence_hint": "Last sentence of the bottom text paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What database was used to retrieve the \"Prices: Consumer prices\" data?",
+    "answer": "Main Economic Indicators (database)",
+    "evidence_hint": "End of the 'Source' section listing OECD (2024)."
+  },
+  {
+    "level": "L1",
+    "question": "On what date was the OECD (2024) \"Prices: Consumer prices\" database accessed?",
+    "answer": "18 June 2024",
+    "evidence_hint": "Parenthetical date at the very end of the 'Source' section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the top right of the document?",
+    "answer": "37",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L2",
+    "question": "Which four countries are grouped under the \"LP < HP & MP\" category on the x-axis?",
+    "answer": "LTU, HUN, AUS, EST",
+    "evidence_hint": "X-axis labels grouped under the 'LP < HP & MP' bracket."
+  },
+  {
+    "level": "L2",
+    "question": "Which countries are listed as having statistics referring to the percentage change between Q4 2019 and Q4 2023 instead of Q1 2024?",
+    "answer": "Australia, Canada, Costa Rica, Japan, Korea, Mexico, the Netherlands, New Zealand, the United Kingdom and the United States",
+    "evidence_hint": "List of countries in the 'Note' section specifying the Q4 2023 end date."
+  },
+  {
+    "level": "L2",
+    "question": "In the source notes, which specific survey is used for Canada?",
+    "answer": "Fixed weighted index of average hourly earnings for all employees (Statistics Canada)",
+    "evidence_hint": "Source section entry for Canada."
+  },
+  {
+    "level": "L2",
+    "question": "According to the source notes, which institution provides the Labour Cost Index for New Zealand?",
+    "answer": "Statistics New Zealand",
+    "evidence_hint": "Source section entry for New Zealand."
+  },
+  {
+    "level": "L2",
+    "question": "Which six countries exclude wages in the public sector according to the double dagger (‡) note?",
+    "answer": "Costa Rica, Japan, Korea, Mexico, the United Kingdom and the United States",
+    "evidence_hint": "List of countries in the double dagger (‡) note."
+  },
+  {
+    "level": "L2",
+    "question": "What are the four industries that make up the \"Low-pay industries (LP)\" group?",
+    "answer": "Accommodation and food service, Administrative and support service, Arts, entertainment and recreation and Wholesale and retail trade",
+    "evidence_hint": "Definition of LP industries in the 'Note' section."
+  },
+  {
+    "level": "L2",
+    "question": "What are the five industries that make up the \"High-pay industries (HP)\" group?",
+    "answer": "Human health and social work, Education, Professional activities, Information and communication and Finance and insurance",
+    "evidence_hint": "Definition of HP industries in the 'Note' section."
+  },
+  {
+    "level": "L2",
+    "question": "What are the five industries that make up the \"Middle-pay industries (MP)\" group?",
+    "answer": "Transportation and storage, Manufacturing, Other service, Real estate activities and Construction",
+    "evidence_hint": "Definition of MP industries in the 'Note' section."
+  },
+  {
+    "level": "L2",
+    "question": "Which five countries have available data for results by education mentioned in the bottom text?",
+    "answer": "Costa Rica, Mexico, the United Kingdom, the United States, and Canada",
+    "evidence_hint": "List of countries in the bottom text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "In which four countries was real wage growth stronger for the low- and mid-pay groups by education between 2019 and 2023?",
+    "answer": "Costa Rica, Mexico, the United Kingdom, and the United States",
+    "evidence_hint": "List of four countries in the bottom text paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "What survey is used to rank industries by median wage in 2019 for the United States?",
+    "answer": "Current Population Survey of the United States",
+    "evidence_hint": "Third sentence of the 'Note' section."
+  },
+  {
+    "level": "L2",
+    "question": "Which country uses the \"Swiss Wage Index\" from the Swiss Federal Statistical Office?",
+    "answer": "Switzerland",
+    "evidence_hint": "Source section entry for Switzerland."
+  },
+  {
+    "level": "L2",
+    "question": "Which country uses the \"Wage Price Index\" from the Australian Bureau of Statistics?",
+    "answer": "Australia",
+    "evidence_hint": "Source section entry for Australia."
+  },
+  {
+    "level": "L2",
+    "question": "Which country uses the \"Monthly Labour Survey\" from the Japanese Ministry of Health, Labour and Welfare?",
+    "answer": "Japan",
+    "evidence_hint": "Source section entry for Japan."
+  },
+  {
+    "level": "L2",
+    "question": "Which country uses the \"Labour Force Survey at Establishments\" from the Korean Ministry of Employment and Labour?",
+    "answer": "Korea",
+    "evidence_hint": "Source section entry for Korea."
+  },
+  {
+    "level": "L2",
+    "question": "Which country uses the \"Monthly Wages and Salaries Survey\" from the UK Office for National Statistics?",
+    "answer": "United Kingdom",
+    "evidence_hint": "Source section entry for the United Kingdom."
+  },
+  {
+    "level": "L2",
+    "question": "Which country uses the \"Employment Cost Index\" retrieved from FRED?",
+    "answer": "United States",
+    "evidence_hint": "Source section entry for the United States."
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of the wages and salaries component of the labour cost index for European countries?",
+    "answer": "Eurostat",
+    "evidence_hint": "Source section entry for European countries."
+  },
+  {
+    "level": "L2",
+    "question": "Which three surveys are listed as sources for Mexico?",
+    "answer": "Nacional de Ocupación y Empleo, Encuesta Telefónica de Ocupación y Empleo, Encuesta Nacional de Ocupación y Empleo Nueva Edición",
+    "evidence_hint": "Source section entry for Mexico."
+  },
+  {
+    "level": "L2",
+    "question": "What is the specific name of the survey used for Costa Rica?",
+    "answer": "Encuesta Continua de Empleo",
+    "evidence_hint": "Source section entry for Costa Rica."
+  },
+  {
+    "level": "L2",
+    "question": "Which countries are shown in the \"LP> HP only\" section of the chart?",
+    "answer": "SVN, LUX, BEL, CAN, DNK, ITA",
+    "evidence_hint": "X-axis labels grouped under the 'LP> HP only' bracket."
+  },
+  {
+    "level": "L2",
+    "question": "Which countries are shown in the \"LP> MP only\" section of the chart?",
+    "answer": "LVA, AUT, CRI, MEX, PRT, SVK, GBR‡, IRL, SWE",
+    "evidence_hint": "X-axis labels grouped under the 'LP> MP only' bracket."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which country has a bar labeled with the number \"25\"?",
+    "answer": "LTU",
+    "evidence_hint": "Visual lookup of the bar labeled '25' above the LTU x-axis label."
+  },
+  {
+    "level": "L2",
+    "question": "In the chart, which two countries have a bar labeled with the number \"21\"?",
+    "answer": "POL and LTU",
+    "evidence_hint": "Visual lookup of the bars labeled '21' above the POL and LTU x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "What is the publication year and copyright holder of the OECD Employment Outlook report shown?",
+    "answer": "2024 © OECD 2024",
+    "evidence_hint": "Header text at the top left of the page."
+  },
+  {
+    "level": "L2",
+    "question": "What weights are used to aggregate changes in wages by industry, according to the note?",
+    "answer": "Average employment shares by industry over the four quarters of 2019",
+    "evidence_hint": "Sentence in the 'Note' section explaining aggregation."
+  },
+  {
+    "level": "L2",
+    "question": "What is the base year used for ranking industries by median wage?",
+    "answer": "2019",
+    "evidence_hint": "Second sentence of the 'Note' section."
+  },
+  {
+    "level": "L2",
+    "question": "What specific inflation metric is used to deflate nominal wages?",
+    "answer": "Consumer price inflation (all items)",
+    "evidence_hint": "First sentence of the 'Note' section."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's code is marked with a double dagger (‡) on the x-axis of the chart?",
+    "answer": "GBR‡",
+    "evidence_hint": "Visual lookup of the x-axis labels."
+  },
+  {
+    "level": "L2",
+    "question": "Which two country codes are marked with a single dagger (†) on the x-axis of the chart?",
+    "answer": "USA† and FRA†",
+    "evidence_hint": "Visual lookup of the x-axis labels."
+  },
+  {
+    "level": "L3",
+    "question": "How many x-axis labels are in the \"LP> HP & MP\" group?",
+    "answer": "15 labels",
+    "evidence_hint": "Counting the labels from GRC to CZE under the first bracket."
+  },
+  {
+    "level": "L3",
+    "question": "How many x-axis labels are in the \"LP> HP only\" group?",
+    "answer": "6 labels",
+    "evidence_hint": "Counting the labels from SVN to ITA under the second bracket."
+  },
+  {
+    "level": "L3",
+    "question": "How many x-axis labels are in the \"LP> MP only\" group?",
+    "answer": "9 labels",
+    "evidence_hint": "Counting the labels from LVA to SWE under the third bracket."
+  },
+  {
+    "level": "L3",
+    "question": "How many x-axis labels are in the \"LP < HP & MP\" group?",
+    "answer": "4 labels",
+    "evidence_hint": "Counting the labels from LTU to EST under the fourth bracket."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of x-axis labels (including OECD) shown in Figure 1.14?",
+    "answer": "34 labels",
+    "evidence_hint": "Summing the labels across all four brackets (15 + 6 + 9 + 4)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart groupings, in which group does the OECD average fall?",
+    "answer": "LP> HP & MP",
+    "evidence_hint": "Locating the 'OECD' label on the x-axis and identifying its bracket."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP < HP & MP\" group, which country has the highest percentage change for High-pay (HP) industries?",
+    "answer": "LTU",
+    "evidence_hint": "Comparing the dark green bars in the fourth bracket; LTU is labeled 25."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> HP & MP\" group, which country has the highest percentage change for Low-pay (LP) industries?",
+    "answer": "POL",
+    "evidence_hint": "Comparing the light green bars in the first bracket; POL is labeled 21."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the \"LP> HP & MP\" and \"LP < HP & MP\" groups, which group contains more countries?",
+    "answer": "The 'LP> HP & MP' group",
+    "evidence_hint": "Comparing the count of 15 labels to 4 labels."
+  },
+  {
+    "level": "L3",
+    "question": "Does the chart show that real hourly wages in High-pay (HP) industries increased or decreased for the OECD average?",
+    "answer": "Decreased",
+    "evidence_hint": "Observing the dark green bar for OECD is below the 0 line."
+  },
+  {
+    "level": "L3",
+    "question": "For the United States (USA†), did real hourly wages in Low-pay (LP) industries increase or decrease?",
+    "answer": "Increase",
+    "evidence_hint": "Observing the light green bar for USA† is above the 0 line."
+  },
+  {
+    "level": "L3",
+    "question": "For the United States (USA†), did real hourly wages in High-pay (HP) industries increase or decrease?",
+    "answer": "Decrease",
+    "evidence_hint": "Observing the dark green bar for USA† is below the 0 line."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the \"LP> HP & MP\" group has the lowest percentage change for High-pay (HP) industries?",
+    "answer": "CZE",
+    "evidence_hint": "Comparing the dark green bars in the first bracket; CZE is the most negative."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the \"LP> HP & MP\" group has the lowest percentage change for Low-pay (LP) industries?",
+    "answer": "CZE",
+    "evidence_hint": "Comparing the light green bars in the first bracket; CZE is the most negative."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> HP only\" group, which country has the highest percentage change for Middle-pay (MP) industries?",
+    "answer": "SVN",
+    "evidence_hint": "Comparing the medium green bars in the second bracket; SVN is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> MP only\" group, which country has the highest percentage change for High-pay (HP) industries?",
+    "answer": "LVA",
+    "evidence_hint": "Comparing the dark green bars in the third bracket; LVA is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP < HP & MP\" group, which country has the lowest percentage change for Low-pay (LP) industries?",
+    "answer": "EST",
+    "evidence_hint": "Comparing the light green bars in the fourth bracket; EST is the most negative."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any countries in the \"LP < HP & MP\" group where the Low-pay (LP) percentage change is positive?",
+    "answer": "Yes, LTU and HUN",
+    "evidence_hint": "Observing the light green bars for LTU and HUN are above 0."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any countries in the \"LP < HP & MP\" group where the Low-pay (LP) percentage change is negative?",
+    "answer": "Yes, AUS and EST",
+    "evidence_hint": "Observing the light green bars for AUS and EST are below 0."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> HP & MP\" group, how many countries have a negative percentage change for Low-pay (LP) industries?",
+    "answer": "6 countries (NLD, NOR, ESP, NZL, FIN, CZE)",
+    "evidence_hint": "Counting the light green bars below 0 in the first bracket."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the \"LP> HP & MP\" group has the highest positive percentage change for Low-pay industries?",
+    "answer": "POL",
+    "evidence_hint": "Comparing the light green bars above 0 in the first bracket; POL is labeled 21."
+  },
+  {
+    "level": "L3",
+    "question": "Did both Canada and the United States experience negative real wage growth in High-pay industries?",
+    "answer": "Yes",
+    "evidence_hint": "Observing the dark green bars for CAN and USA† are both below 0."
+  },
+  {
+    "level": "L3",
+    "question": "According to the bottom text, Canada is the only country where real wages grew more for the highest educated. Does the chart show Canada's High-pay (HP) industries growing more than its Low-pay (LP) industries?",
+    "answer": "No, Canada is in the 'LP> HP only' group, meaning LP grew more than HP",
+    "evidence_hint": "Cross-referencing the bottom text claim with Canada's placement in the 'LP> HP only' bracket."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of missing industries noted for France compared to the United States?",
+    "answer": "1 (France is missing 2, the US is missing 1)",
+    "evidence_hint": "Calculating the difference based on the dagger (†) note."
+  },
+  {
+    "level": "L3",
+    "question": "How many total industries are listed across all three pay categories (LP, MP, HP)?",
+    "answer": "14 industries",
+    "evidence_hint": "Summing the industries listed in the note: 4 LP + 5 MP + 5 HP."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed High-pay (HP) industries are missing from France's data?",
+    "answer": "40% (2 out of 5)",
+    "evidence_hint": "Calculating 2 missing HP industries out of the 5 total HP industries listed."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed Low-pay (LP) industries are missing from the United States' data?",
+    "answer": "25% (1 out of 4)",
+    "evidence_hint": "Calculating 1 missing LP industry out of the 4 total LP industries listed."
+  },
+  {
+    "level": "L3",
+    "question": "If a country excludes public sector wages, how many countries in the chart fall into this category?",
+    "answer": "6 countries",
+    "evidence_hint": "Counting the countries listed in the double dagger (‡) note."
+  },
+  {
+    "level": "L3",
+    "question": "Of the 33 OECD countries shown in the chart, how many are explicitly listed as having statistics referring to Q4 2019 to Q4 2023?",
+    "answer": "10 countries",
+    "evidence_hint": "Counting the countries listed in the note for the Q4 2023 timeframe."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the 33 OECD countries shown use the Q4 2019 to Q4 2023 timeframe instead of Q1 2024?",
+    "answer": "30.3% (10 out of 33)",
+    "evidence_hint": "Calculating 10 divided by 33."
+  },
+  {
+    "level": "L3",
+    "question": "Which group on the x-axis contains exactly six countries?",
+    "answer": "LP> HP only",
+    "evidence_hint": "Counting the labels in each bracket to find the one with 6."
+  },
+  {
+    "level": "L3",
+    "question": "Which group on the x-axis contains exactly four countries?",
+    "answer": "LP < HP & MP",
+    "evidence_hint": "Counting the labels in each bracket to find the one with 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which group on the x-axis contains exactly nine countries?",
+    "answer": "LP> MP only",
+    "evidence_hint": "Counting the labels in each bracket to find the one with 9."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> HP only\" group, do any countries have a positive percentage change for High-pay (HP) industries?",
+    "answer": "Yes, SVN",
+    "evidence_hint": "Observing the dark green bar for SVN is above 0."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> MP only\" group, do any countries have a negative percentage change for Low-pay (LP) industries?",
+    "answer": "Yes, IRL and SWE",
+    "evidence_hint": "Observing the light green bars for IRL and SWE are below 0."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the largest absolute difference between its High-pay (HP) and Low-pay (LP) percentage changes: POL or CZE?",
+    "answer": "POL",
+    "evidence_hint": "Comparing the visual gap between light and dark green bars for POL (~23) vs CZE (~4)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, which country experienced the most severe wage compression (largest negative growth) across all three pay categories?",
+    "answer": "CZE",
+    "evidence_hint": "Observing that CZE has the lowest bars overall, all deeply negative."
+  },
+  {
+    "level": "L3",
+    "question": "Which country in the \"LP < HP & MP\" group has the highest percentage change for Middle-pay (MP) industries?",
+    "answer": "LTU",
+    "evidence_hint": "Comparing the medium green bars in the fourth bracket; LTU is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Is the percentage change for Middle-pay (MP) industries in the OECD average positive or negative?",
+    "answer": "Positive",
+    "evidence_hint": "Observing the medium green bar for OECD is slightly above 0."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries in the \"LP> HP only\" group have a negative percentage change for Low-pay (LP) industries?",
+    "answer": "5 countries",
+    "evidence_hint": "Counting the light green bars below 0 in the second bracket (LUX, BEL, CAN, DNK, ITA)."
+  },
+  {
+    "level": "L3",
+    "question": "How many countries in the \"LP> HP only\" group have a positive percentage change for Low-pay (LP) industries?",
+    "answer": "1 country (SVN)",
+    "evidence_hint": "Counting the light green bars above 0 in the second bracket."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> MP only\" group, which country has the highest percentage change for Low-pay (LP) industries?",
+    "answer": "LVA",
+    "evidence_hint": "Comparing the light green bars in the third bracket; LVA is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "In the \"LP> MP only\" group, which country has the lowest percentage change for High-pay (HP) industries?",
+    "answer": "SWE",
+    "evidence_hint": "Comparing the dark green bars in the third bracket; SWE is the most negative."
+  },
+  {
+    "level": "L3",
+    "question": "Which of the five countries with education data (Costa Rica, Mexico, UK, US, Canada) is NOT in the \"LP> MP only\" or \"LP> HP & MP\" groups?",
+    "answer": "Canada",
+    "evidence_hint": "Locating Canada on the x-axis and seeing it is in the 'LP> HP only' group."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any countries in the \"LP < HP & MP\" group where all three pay categories experienced negative real wage growth?",
+    "answer": "No",
+    "evidence_hint": "Observing that every country in the fourth bracket has at least one bar above 0."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a Low-pay (LP) percentage change of exactly 25 according to the labels?",
+    "answer": "None (LTU has an HP label of 25)",
+    "evidence_hint": "Checking the labels '21', '21', '25' and noting the '25' is on a dark green (HP) bar."
+  },
+  {
+    "level": "L3",
+    "question": "Which two countries share the exact same numerical label for their Low-pay (LP) industry percentage change?",
+    "answer": "POL and LTU (both labeled 21)",
+    "evidence_hint": "Observing the '21' labels on the light green bars for POL and LTU."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of countries in the \"LP> HP only\" group to the \"LP < HP & MP\" group?",
+    "answer": "1.5 to 1 (6 to 4)",
+    "evidence_hint": "Calculating the ratio of 6 labels to 4 labels."
+  },
+  {
+    "level": "L3",
+    "question": "If the OECD average is unweighted, does the size of a country's workforce affect its contribution to the OECD average shown in the chart?",
+    "answer": "No, because it is an unweighted average",
+    "evidence_hint": "Logical deduction from the term 'unweighted average' in the note."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the definition of the \"LP> HP & MP\" group, what must be true about the Low-pay (LP) wage growth compared to the other two categories for countries in this group?",
+    "answer": "The Low-pay wage growth must be strictly greater than both the High-pay and Middle-pay wage growth",
+    "evidence_hint": "Logical deduction from the mathematical notation 'LP> HP & MP'."
+  }
+]

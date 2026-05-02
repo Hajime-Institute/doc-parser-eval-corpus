@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the company name on the document?",
+    "answer": "MetLife, Inc.",
+    "evidence_hint": "Top of the page, company name."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the financial statement?",
+    "answer": "Interim Condensed Consolidated Statements of Equity",
+    "evidence_hint": "Title below the company name."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units of the numbers presented in the tables?",
+    "answer": "(In millions)",
+    "evidence_hint": "Text below the statement title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at December 31, 2023 for Total Equity?",
+    "answer": "$ 30,253",
+    "evidence_hint": "First row of the first table, last column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at March 31, 2024 for Retained Earnings?",
+    "answer": "$ 40,350",
+    "evidence_hint": "Last row of the first table, Retained Earnings column."
+  },
+  {
+    "level": "L1",
+    "question": "How much was the declared dividend per share on common stock for the three months ended March 31, 2024?",
+    "answer": "$0.520",
+    "evidence_hint": "Row label 'Dividends on common stock (declared per share of $0.520)' in the first table."
+  },
+  {
+    "level": "L1",
+    "question": "How much was the declared dividend per share on common stock for the three months ended March 31, 2023?",
+    "answer": "$0.500",
+    "evidence_hint": "Row label 'Dividends on common stock (declared per share of $0.500)' in the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the amount of excise tax included in the treasury stock acquired for the period ending March 31, 2024?",
+    "answer": "$11 million",
+    "evidence_hint": "Row label 'Treasury stock acquired in connection with share repurchases (includes $11 million of excise tax)' in the first table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the amount of excise tax included in the treasury stock acquired for the period ending March 31, 2023?",
+    "answer": "$7 million",
+    "evidence_hint": "Row label 'Treasury stock acquired in connection with share repurchases (includes $7 million of excise tax)' in the second table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at December 31, 2022 for Common Stock?",
+    "answer": "$ 12",
+    "evidence_hint": "First row of the second table, Common Stock column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at March 31, 2023 for Noncontrolling Interests?",
+    "answer": "$ 229",
+    "evidence_hint": "Last row of the second table, Noncontrolling Interests column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net income (loss) for Total Equity for the period ending March 31, 2024?",
+    "answer": "875",
+    "evidence_hint": "Net income (loss) row in the first table, Total Equity column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net income (loss) for Total Equity for the period ending March 31, 2023?",
+    "answer": "85",
+    "evidence_hint": "Net income (loss) row in the second table, Total Equity column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Stock-based compensation for Additional Paid-in Capital for the period ending March 31, 2024?",
+    "answer": "28",
+    "evidence_hint": "Stock-based compensation row in the first table, Additional Paid-in Capital column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Stock-based compensation for Additional Paid-in Capital for the period ending March 31, 2023?",
+    "answer": "1",
+    "evidence_hint": "Stock-based compensation row in the second table, Additional Paid-in Capital column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at December 31, 2023 for Treasury Stock at Cost?",
+    "answer": "$ (24,591)",
+    "evidence_hint": "First row of the first table, Treasury Stock at Cost column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at March 31, 2024 for Accumulated Other Comprehensive Income (Loss)?",
+    "answer": "$ (19,771)",
+    "evidence_hint": "Last row of the first table, Accumulated Other Comprehensive Income (Loss) column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at December 31, 2022 for Total MetLife, Inc.’s Stockholders’ Equity?",
+    "answer": "$ 29,881",
+    "evidence_hint": "First row of the second table, Total MetLife, Inc.’s Stockholders’ Equity column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Balance at March 31, 2023 for Preferred Stock?",
+    "answer": "$ —",
+    "evidence_hint": "Last row of the second table, Preferred Stock column."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "6",
+    "evidence_hint": "Bottom center of the page."
+  },
+  {
+    "level": "L2",
+    "question": "For the period ending March 31, 2024, what is the value of Dividends on preferred stock under Retained Earnings?",
+    "answer": "(67)",
+    "evidence_hint": "Intersection of 'Dividends on preferred stock' row and 'Retained Earnings' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "For the period ending March 31, 2023, what is the value of Dividends on preferred stock under Retained Earnings?",
+    "answer": "(66)",
+    "evidence_hint": "Intersection of 'Dividends on preferred stock' row and 'Retained Earnings' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "Under the 2024 table, what is the value of Cumulative effects of changes in accounting principles, net of income tax for Total MetLife, Inc.’s Stockholders’ Equity?",
+    "answer": "(219)",
+    "evidence_hint": "Intersection of 'Cumulative effects...' row and 'Total MetLife, Inc.’s Stockholders’ Equity' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "In the 2024 table, what is the Change in equity of noncontrolling interests for Noncontrolling Interests?",
+    "answer": "14",
+    "evidence_hint": "Intersection of 'Change in equity of noncontrolling interests' row and 'Noncontrolling Interests' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "In the 2023 table, what is the Change in equity of noncontrolling interests for Noncontrolling Interests?",
+    "answer": "(2)",
+    "evidence_hint": "Intersection of 'Change in equity of noncontrolling interests' row and 'Noncontrolling Interests' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Other comprehensive income (loss), net of income tax for Accumulated Other Comprehensive Income (Loss) in the 2024 table?",
+    "answer": "(529)",
+    "evidence_hint": "Intersection of 'Other comprehensive income (loss)...' row and 'Accumulated Other Comprehensive Income (Loss)' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Other comprehensive income (loss), net of income tax for Accumulated Other Comprehensive Income (Loss) in the 2023 table?",
+    "answer": "3,474",
+    "evidence_hint": "Intersection of 'Other comprehensive income (loss)...' row and 'Accumulated Other Comprehensive Income (Loss)' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "In the 2024 table, what is the Net income (loss) for Retained Earnings?",
+    "answer": "867",
+    "evidence_hint": "Intersection of 'Net income (loss)' row and 'Retained Earnings' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "In the 2023 table, what is the Net income (loss) for Retained Earnings?",
+    "answer": "80",
+    "evidence_hint": "Intersection of 'Net income (loss)' row and 'Retained Earnings' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Treasury stock acquired in connection with share repurchases for Treasury Stock at Cost in the 2024 table?",
+    "answer": "(1,183)",
+    "evidence_hint": "Intersection of 'Treasury stock acquired...' row and 'Treasury Stock at Cost' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Treasury stock acquired in connection with share repurchases for Treasury Stock at Cost in the 2023 table?",
+    "answer": "(787)",
+    "evidence_hint": "Intersection of 'Treasury stock acquired...' row and 'Treasury Stock at Cost' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Dividends on common stock for Total MetLife, Inc.’s Stockholders’ Equity in the 2024 table?",
+    "answer": "(377)",
+    "evidence_hint": "Intersection of 'Dividends on common stock...' row and 'Total MetLife, Inc.’s Stockholders’ Equity' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Dividends on common stock for Total MetLife, Inc.’s Stockholders’ Equity in the 2023 table?",
+    "answer": "(389)",
+    "evidence_hint": "Intersection of 'Dividends on common stock...' row and 'Total MetLife, Inc.’s Stockholders’ Equity' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at December 31, 2023 for Additional Paid-in Capital?",
+    "answer": "$ 33,690",
+    "evidence_hint": "Intersection of 'Balance at December 31, 2023' row and 'Additional Paid-in Capital' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at December 31, 2022 for Additional Paid-in Capital?",
+    "answer": "$ 33,616",
+    "evidence_hint": "Intersection of 'Balance at December 31, 2022' row and 'Additional Paid-in Capital' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2024 for Total MetLife, Inc.’s Stockholders’ Equity?",
+    "answer": "$ 28,535",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2024' row and 'Total MetLife, Inc.’s Stockholders’ Equity' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2023 for Total MetLife, Inc.’s Stockholders’ Equity?",
+    "answer": "$ 32,194",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2023' row and 'Total MetLife, Inc.’s Stockholders’ Equity' column."
+  },
+  {
+    "level": "L2",
+    "question": "In the 2024 table, what is the Net income (loss) for Noncontrolling Interests?",
+    "answer": "8",
+    "evidence_hint": "Intersection of 'Net income (loss)' row and 'Noncontrolling Interests' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "In the 2023 table, what is the Net income (loss) for Noncontrolling Interests?",
+    "answer": "5",
+    "evidence_hint": "Intersection of 'Net income (loss)' row and 'Noncontrolling Interests' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Other comprehensive income (loss), net of income tax for Total Equity in the 2024 table?",
+    "answer": "(528)",
+    "evidence_hint": "Intersection of 'Other comprehensive income (loss)...' row and 'Total Equity' column in the first table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Other comprehensive income (loss), net of income tax for Total Equity in the 2023 table?",
+    "answer": "3,456",
+    "evidence_hint": "Intersection of 'Other comprehensive income (loss)...' row and 'Total Equity' column in the second table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at December 31, 2023 for Retained Earnings?",
+    "answer": "$ 40,146",
+    "evidence_hint": "Intersection of 'Balance at December 31, 2023' row and 'Retained Earnings' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at December 31, 2022 for Retained Earnings?",
+    "answer": "$ 40,332",
+    "evidence_hint": "Intersection of 'Balance at December 31, 2022' row and 'Retained Earnings' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2024 for Treasury Stock at Cost?",
+    "answer": "$ (25,774)",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2024' row and 'Treasury Stock at Cost' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2023 for Treasury Stock at Cost?",
+    "answer": "$ (22,245)",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2023' row and 'Treasury Stock at Cost' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at December 31, 2023 for Accumulated Other Comprehensive Income (Loss)?",
+    "answer": "$ (19,242)",
+    "evidence_hint": "Intersection of 'Balance at December 31, 2023' row and 'Accumulated Other Comprehensive Income (Loss)' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at December 31, 2022 for Accumulated Other Comprehensive Income (Loss)?",
+    "answer": "$ (22,621)",
+    "evidence_hint": "Intersection of 'Balance at December 31, 2022' row and 'Accumulated Other Comprehensive Income (Loss)' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2024 for Noncontrolling Interests?",
+    "answer": "$ 261",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2024' row and 'Noncontrolling Interests' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2023 for Noncontrolling Interests?",
+    "answer": "$ 229",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2023' row and 'Noncontrolling Interests' column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Balance at March 31, 2024 for Total Equity?",
+    "answer": "$ 28,796",
+    "evidence_hint": "Intersection of 'Balance at March 31, 2024' row and 'Total Equity' column."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Total Equity decrease from December 31, 2023 to March 31, 2024?",
+    "answer": "Total Equity decreased by $1,457 million, from $30,253 to $28,796.",
+    "evidence_hint": "Calculate the difference between the Total Equity balances at Dec 31, 2023 ($30,253) and Mar 31, 2024 ($28,796)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Total Equity increase from December 31, 2022 to March 31, 2023?",
+    "answer": "Total Equity increased by $2,298 million, from $30,125 to $32,423.",
+    "evidence_hint": "Calculate the difference between the Total Equity balances at Dec 31, 2022 ($30,125) and Mar 31, 2023 ($32,423)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Net income (loss) for Total Equity between the 2024 and 2023 periods?",
+    "answer": "The difference is 790 million (875 in 2024 minus 85 in 2023).",
+    "evidence_hint": "Subtract the 2023 Net income (loss) for Total Equity (85) from the 2024 value (875)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Net income (loss) for Retained Earnings between the 2024 and 2023 periods?",
+    "answer": "The difference is 787 million (867 in 2024 minus 80 in 2023).",
+    "evidence_hint": "Subtract the 2023 Net income (loss) for Retained Earnings (80) from the 2024 value (867)."
+  },
+  {
+    "level": "L3",
+    "question": "Did the declared dividend per share on common stock increase or decrease from 2023 to 2024, and by how much?",
+    "answer": "It increased by $0.020, from $0.500 in 2023 to $0.520 in 2024.",
+    "evidence_hint": "Compare the declared dividend per share in the 2023 table ($0.500) with the 2024 table ($0.520)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of Dividends on common stock for Total Equity across both the 2024 and 2023 periods?",
+    "answer": "The total is (766) million, calculated as (377) plus (389).",
+    "evidence_hint": "Add the Dividends on common stock for Total Equity from 2024 (377) and 2023 (389)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of Dividends on preferred stock for Total Equity across both the 2024 and 2023 periods?",
+    "answer": "The total is (133) million, calculated as (67) plus (66).",
+    "evidence_hint": "Add the Dividends on preferred stock for Total Equity from 2024 (67) and 2023 (66)."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the Stock-based compensation for Additional Paid-in Capital in 2024 compared to 2023?",
+    "answer": "It was 27 million higher in 2024 (28 compared to 1).",
+    "evidence_hint": "Subtract the 2023 Stock-based compensation for Additional Paid-in Capital (1) from the 2024 value (28)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the excise tax included in share repurchases between the 2024 and 2023 periods?",
+    "answer": "The difference is $4 million ($11 million in 2024 minus $7 million in 2023).",
+    "evidence_hint": "Subtract the excise tax in 2023 ($7 million) from the excise tax in 2024 ($11 million)."
+  },
+  {
+    "level": "L3",
+    "question": "Which period had a higher Treasury stock acquired in connection with share repurchases for Total Equity, 2024 or 2023?",
+    "answer": "The 2024 period had a higher amount at (1,183) million, compared to (787) million in 2023.",
+    "evidence_hint": "Compare the Treasury stock acquired for Total Equity in 2024 (1,183) and 2023 (787)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Net income (loss) for Noncontrolling Interests for both periods?",
+    "answer": "The sum is 13 million (8 in 2024 plus 5 in 2023).",
+    "evidence_hint": "Add the Net income (loss) for Noncontrolling Interests from 2024 (8) and 2023 (5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Other comprehensive income (loss), net of income tax for Total Equity between 2023 and 2024?",
+    "answer": "The difference is 3,984 million (3,456 in 2023 minus (528) in 2024).",
+    "evidence_hint": "Subtract the 2024 Other comprehensive income (loss) for Total Equity (-528) from the 2023 value (3,456)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Retained Earnings change from December 31, 2023 to March 31, 2024?",
+    "answer": "Retained Earnings increased by $204 million, from $40,146 to $40,350.",
+    "evidence_hint": "Calculate the difference between the Retained Earnings balances at Dec 31, 2023 ($40,146) and Mar 31, 2024 ($40,350)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Retained Earnings change from December 31, 2022 to March 31, 2023?",
+    "answer": "Retained Earnings decreased by $375 million, from $40,332 to $39,957.",
+    "evidence_hint": "Calculate the difference between the Retained Earnings balances at Dec 31, 2022 ($40,332) and Mar 31, 2023 ($39,957)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Balance at March 31, 2024 for Additional Paid-in Capital and Retained Earnings combined?",
+    "answer": "The combined total is $74,068 million ($33,718 plus $40,350).",
+    "evidence_hint": "Add the Mar 31, 2024 balances for Additional Paid-in Capital ($33,718) and Retained Earnings ($40,350)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Balance at March 31, 2023 for Additional Paid-in Capital and Retained Earnings combined?",
+    "answer": "The combined total is $73,574 million ($33,617 plus $39,957).",
+    "evidence_hint": "Add the Mar 31, 2023 balances for Additional Paid-in Capital ($33,617) and Retained Earnings ($39,957)."
+  },
+  {
+    "level": "L3",
+    "question": "Which column has the same balance at December 31, 2023, March 31, 2024, December 31, 2022, and March 31, 2023?",
+    "answer": "Common Stock, which remained at $12 million for all four dates.",
+    "evidence_hint": "Observe the Common Stock column across all balance rows in both tables."
+  },
+  {
+    "level": "L3",
+    "question": "Which column has a balance of $ — for all four dates listed?",
+    "answer": "Preferred Stock.",
+    "evidence_hint": "Observe the Preferred Stock column across all balance rows in both tables."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Change in equity of noncontrolling interests for Total Equity across both periods?",
+    "answer": "The sum is 12 million (14 in 2024 plus (2) in 2023).",
+    "evidence_hint": "Add the Change in equity of noncontrolling interests for Total Equity from 2024 (14) and 2023 (-2)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Treasury Stock at Cost change from December 31, 2023 to March 31, 2024?",
+    "answer": "It decreased by $1,183 million, moving from $(24,591) to $(25,774).",
+    "evidence_hint": "Calculate the difference between the Treasury Stock at Cost balances at Dec 31, 2023 (-24,591) and Mar 31, 2024 (-25,774)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Treasury Stock at Cost change from December 31, 2022 to March 31, 2023?",
+    "answer": "It decreased by $787 million, moving from $(21,458) to $(22,245).",
+    "evidence_hint": "Calculate the difference between the Treasury Stock at Cost balances at Dec 31, 2022 (-21,458) and Mar 31, 2023 (-22,245)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Balance at March 31, 2024 and the Balance at March 31, 2023 for Total MetLife, Inc.’s Stockholders’ Equity?",
+    "answer": "The difference is -$3,659 million ($28,535 minus $32,194).",
+    "evidence_hint": "Subtract the Mar 31, 2023 balance ($32,194) from the Mar 31, 2024 balance ($28,535) for Total MetLife, Inc.’s Stockholders’ Equity."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Balance at December 31, 2023 and the Balance at December 31, 2022 for Total MetLife, Inc.’s Stockholders’ Equity?",
+    "answer": "The difference is $134 million ($30,015 minus $29,881).",
+    "evidence_hint": "Subtract the Dec 31, 2022 balance ($29,881) from the Dec 31, 2023 balance ($30,015) for Total MetLife, Inc.’s Stockholders’ Equity."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of Cumulative effects of changes in accounting principles, net of income tax for Retained Earnings and Total Equity in 2024?",
+    "answer": "The sum is (438) million, calculated as (219) plus (219).",
+    "evidence_hint": "Add the Cumulative effects for Retained Earnings (-219) and Total Equity (-219) in the 2024 table."
+  },
+  {
+    "level": "L3",
+    "question": "In the 2024 table, what is the ratio of Net income (loss) for Retained Earnings to Net income (loss) for Noncontrolling Interests?",
+    "answer": "The ratio is 108.375 (867 divided by 8).",
+    "evidence_hint": "Divide the Net income (loss) for Retained Earnings (867) by the Net income (loss) for Noncontrolling Interests (8) in 2024."
+  },
+  {
+    "level": "L3",
+    "question": "In the 2023 table, what is the ratio of Net income (loss) for Retained Earnings to Net income (loss) for Noncontrolling Interests?",
+    "answer": "The ratio is 16 (80 divided by 5).",
+    "evidence_hint": "Divide the Net income (loss) for Retained Earnings (80) by the Net income (loss) for Noncontrolling Interests (5) in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Accumulated Other Comprehensive Income (Loss) at March 31, 2024 and March 31, 2023 combined?",
+    "answer": "The combined total is $(38,918) million ($(19,771) plus $(19,147)).",
+    "evidence_hint": "Add the Mar 31, 2024 balance (-19,771) and the Mar 31, 2023 balance (-19,147) for Accumulated Other Comprehensive Income (Loss)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Noncontrolling Interests at March 31, 2024 and March 31, 2023 combined?",
+    "answer": "The combined total is $490 million ($261 plus $229).",
+    "evidence_hint": "Add the Mar 31, 2024 balance ($261) and the Mar 31, 2023 balance ($229) for Noncontrolling Interests."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Accumulated Other Comprehensive Income (Loss) change from December 31, 2023 to March 31, 2024?",
+    "answer": "It decreased by $529 million, from $(19,242) to $(19,771).",
+    "evidence_hint": "Calculate the difference between the Accumulated Other Comprehensive Income (Loss) balances at Dec 31, 2023 (-19,242) and Mar 31, 2024 (-19,771)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Accumulated Other Comprehensive Income (Loss) change from December 31, 2022 to March 31, 2023?",
+    "answer": "It increased by $3,474 million, from $(22,621) to $(19,147).",
+    "evidence_hint": "Calculate the difference between the Accumulated Other Comprehensive Income (Loss) balances at Dec 31, 2022 (-22,621) and Mar 31, 2023 (-19,147)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Dividends on common stock for Retained Earnings between 2024 and 2023?",
+    "answer": "The difference is 12 million ((377) in 2024 minus (389) in 2023).",
+    "evidence_hint": "Subtract the 2023 Dividends on common stock for Retained Earnings (-389) from the 2024 value (-377)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Dividends on preferred stock for Retained Earnings between 2024 and 2023?",
+    "answer": "The difference is -1 million ((67) in 2024 minus (66) in 2023).",
+    "evidence_hint": "Subtract the 2023 Dividends on preferred stock for Retained Earnings (-66) from the 2024 value (-67)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all Dividends (preferred and common) for Total Equity in 2024?",
+    "answer": "The sum is (444) million ((67) plus (377)).",
+    "evidence_hint": "Add the Dividends on preferred stock (-67) and Dividends on common stock (-377) for Total Equity in 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all Dividends (preferred and common) for Total Equity in 2023?",
+    "answer": "The sum is (455) million ((66) plus (389)).",
+    "evidence_hint": "Add the Dividends on preferred stock (-66) and Dividends on common stock (-389) for Total Equity in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "Which period had a positive Other comprehensive income (loss), net of income tax for Total Equity?",
+    "answer": "The 2023 period, with an amount of 3,456 million.",
+    "evidence_hint": "Compare the Other comprehensive income (loss) for Total Equity in 2024 (-528) and 2023 (3,456)."
+  },
+  {
+    "level": "L3",
+    "question": "Which period had a negative Other comprehensive income (loss), net of income tax for Total Equity?",
+    "answer": "The 2024 period, with an amount of (528) million.",
+    "evidence_hint": "Compare the Other comprehensive income (loss) for Total Equity in 2024 (-528) and 2023 (3,456)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Balance at March 31, 2024 and December 31, 2023 for Noncontrolling Interests?",
+    "answer": "The difference is $23 million ($261 minus $238).",
+    "evidence_hint": "Subtract the Dec 31, 2023 balance ($238) from the Mar 31, 2024 balance ($261) for Noncontrolling Interests."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Balance at March 31, 2023 and December 31, 2022 for Noncontrolling Interests?",
+    "answer": "The difference is -$15 million ($229 minus $244).",
+    "evidence_hint": "Subtract the Dec 31, 2022 balance ($244) from the Mar 31, 2023 balance ($229) for Noncontrolling Interests."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Treasury stock acquired in connection with share repurchases for Total Equity across both periods?",
+    "answer": "The total is (1,970) million ((1,183) plus (787)).",
+    "evidence_hint": "Add the Treasury stock acquired for Total Equity from 2024 (-1,183) and 2023 (-787)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Stock-based compensation for Total Equity across both periods?",
+    "answer": "The total is 29 million (28 plus 1).",
+    "evidence_hint": "Add the Stock-based compensation for Total Equity from 2024 (28) and 2023 (1)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what is the sum of Net income (loss) and Other comprehensive income (loss), net of income tax for Total Equity?",
+    "answer": "The sum is 347 million (875 plus (528)).",
+    "evidence_hint": "Add the Net income (loss) (875) and Other comprehensive income (loss) (-528) for Total Equity in 2024."
+  },
+  {
+    "level": "L3",
+    "question": "In 2023, what is the sum of Net income (loss) and Other comprehensive income (loss), net of income tax for Total Equity?",
+    "answer": "The sum is 3,541 million (85 plus 3,456).",
+    "evidence_hint": "Add the Net income (loss) (85) and Other comprehensive income (loss) (3,456) for Total Equity in 2023."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Balance at March 31, 2024 for Retained Earnings and Additional Paid-in Capital?",
+    "answer": "The difference is $6,632 million ($40,350 minus $33,718).",
+    "evidence_hint": "Subtract the Mar 31, 2024 balance for Additional Paid-in Capital ($33,718) from the Retained Earnings balance ($40,350)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the Balance at March 31, 2023 for Retained Earnings and Additional Paid-in Capital?",
+    "answer": "The difference is $6,340 million ($39,957 minus $33,617).",
+    "evidence_hint": "Subtract the Mar 31, 2023 balance for Additional Paid-in Capital ($33,617) from the Retained Earnings balance ($39,957)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Additional Paid-in Capital increase from December 31, 2023 to March 31, 2024?",
+    "answer": "It increased by $28 million, from $33,690 to $33,718.",
+    "evidence_hint": "Calculate the difference between the Additional Paid-in Capital balances at Dec 31, 2023 ($33,690) and Mar 31, 2024 ($33,718)."
+  },
+  {
+    "level": "L3",
+    "question": "How much did Additional Paid-in Capital increase from December 31, 2022 to March 31, 2023?",
+    "answer": "It increased by $1 million, from $33,616 to $33,617.",
+    "evidence_hint": "Calculate the difference between the Additional Paid-in Capital balances at Dec 31, 2022 ($33,616) and Mar 31, 2023 ($33,617)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Balance at December 31, 2023 for Total MetLife, Inc.’s Stockholders’ Equity and Noncontrolling Interests?",
+    "answer": "The total is $30,253 million ($30,015 plus $238).",
+    "evidence_hint": "Add the Dec 31, 2023 balances for Total MetLife, Inc.’s Stockholders’ Equity ($30,015) and Noncontrolling Interests ($238)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Balance at December 31, 2022 for Total MetLife, Inc.’s Stockholders’ Equity and Noncontrolling Interests?",
+    "answer": "The total is $30,125 million ($29,881 plus $244).",
+    "evidence_hint": "Add the Dec 31, 2022 balances for Total MetLife, Inc.’s Stockholders’ Equity ($29,881) and Noncontrolling Interests ($244)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Balance at March 31, 2024 for Total Equity and the Balance at December 31, 2022 for Total Equity?",
+    "answer": "The difference is -$1,329 million ($28,796 minus $30,125).",
+    "evidence_hint": "Subtract the Dec 31, 2022 Total Equity balance ($30,125) from the Mar 31, 2024 Total Equity balance ($28,796)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Balance at March 31, 2023 for Total Equity and the Balance at December 31, 2023 for Total Equity?",
+    "answer": "The difference is $2,170 million ($32,423 minus $30,253).",
+    "evidence_hint": "Subtract the Dec 31, 2023 Total Equity balance ($30,253) from the Mar 31, 2023 Total Equity balance ($32,423)."
+  }
+]

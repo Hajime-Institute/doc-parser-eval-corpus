@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "Who are the authors of the document?",
+    "answer": "T. Muto and R. J. Steel.",
+    "evidence_hint": "Header text at the top left of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the caption for Figure 10?",
+    "answer": "Fig. 10. Reconstructed shoreline trajectories. Note that the trajectories for yi = 0.45 ± 0.10 km show concave-basinward geometry.",
+    "evidence_hint": "Text immediately below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the x-axis in Figure 10?",
+    "answer": "Basinward horizontal distance (km).",
+    "evidence_hint": "X-axis label at the bottom of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the label for the y-axis in Figure 10?",
+    "answer": "Height (km).",
+    "evidence_hint": "Y-axis label on the left side of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the dark gray box in the legend of Figure 10 represent?",
+    "answer": "yi = 0.45 ± 0.10 km.",
+    "evidence_hint": "Legend in the top left corner of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the light gray box in the legend of Figure 10 represent?",
+    "answer": "yi = 0.45 ± 0.20 km.",
+    "evidence_hint": "Legend in the top left corner of the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What does the cross symbol with a circle in the center represent in Figure 10?",
+    "answer": "Averaged [x, y].",
+    "evidence_hint": "Annotation pointing to the center circle of the error bar symbol in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What do the lines extending from the circle symbol represent in Figure 10?",
+    "answer": "Ranges of x and y.",
+    "evidence_hint": "Annotation pointing to the horizontal and vertical lines of the error bar symbol."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest value of yi labeled on the curves in Figure 10?",
+    "answer": "yi = 1.05.",
+    "evidence_hint": "The topmost curve label in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the lowest value of yi labeled on the curves in Figure 10?",
+    "answer": "yi = 0.05.",
+    "evidence_hint": "The bottommost curve label in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What are the four site labels marked on the chart?",
+    "answer": "i, P, M, and D.",
+    "evidence_hint": "Labels placed next to the four data points with error bars in the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the highest value of ρPM mentioned in the text?",
+    "answer": "0.137.",
+    "evidence_hint": "Text in the second column: 'the highest value of ρPM... is as low as 0.137.'"
+  },
+  {
+    "level": "L1",
+    "question": "At what yi value does the highest ρPM occur?",
+    "answer": "yi = 0.40 km.",
+    "evidence_hint": "Text in the second column: 'the highest value of ρPM (at yi = 0.40 km)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does ρPM represent?",
+    "answer": "The degree of overlap between polygons ηP and ηM.",
+    "evidence_hint": "Text in the second column: 'expressed as ρPM (for overlap between ηP and ηM)'."
+  },
+  {
+    "level": "L1",
+    "question": "What does ρMD represent?",
+    "answer": "The degree of overlap between polygons ηM and ηD.",
+    "evidence_hint": "Text in the second column: 'and ρMD (for overlap between ηM and ηD)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the most likely initial water depth (yi) suggested by the monomodal distribution?",
+    "answer": "Around 0.45 km.",
+    "evidence_hint": "Text under 'Interpretation': 'initial water depth (yi) for the shelf-edge progradation is most likely to have been around 0.45 km.'"
+  },
+  {
+    "level": "L1",
+    "question": "Which figure shows the pattern of changing A?",
+    "answer": "Fig. 12.",
+    "evidence_hint": "Text in the first column: 'The pattern of changing A... is shown in Fig. 12'."
+  },
+  {
+    "level": "L1",
+    "question": "Which figure shows the monomodal distribution of 'successful' runs?",
+    "answer": "Fig. 9.",
+    "evidence_hint": "Text under 'Interpretation': 'The clear monomodal distribution of ‘successful’ runs (Fig. 9)'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the journal printed in the footer?",
+    "answer": "Basin Research.",
+    "evidence_hint": "Footer text at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the publication year of the document?",
+    "answer": "2002.",
+    "evidence_hint": "Footer text at the bottom right: '© 2002 Blackwell Science Ltd'."
+  },
+  {
+    "level": "L2",
+    "question": "Which site is located at a Basinward horizontal distance of 0 km?",
+    "answer": "Site i.",
+    "evidence_hint": "In Figure 10, the data point labeled 'i' is aligned with 0 on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which site is located at the highest Basinward horizontal distance?",
+    "answer": "Site D.",
+    "evidence_hint": "In Figure 10, site D is the furthest to the right, near 40 km on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of Basinward horizontal distance shown on the x-axis?",
+    "answer": "-10 to 50 km.",
+    "evidence_hint": "The x-axis in Figure 10 starts at -10 and ends at 50."
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of Height shown on the y-axis?",
+    "answer": "0 to 3 km.",
+    "evidence_hint": "The y-axis in Figure 10 starts at 0 and ends at 3."
+  },
+  {
+    "level": "L2",
+    "question": "For yi = 0.45 km, how much larger is S in the latest stage compared to the initial stage?",
+    "answer": "Over 14 times as large.",
+    "evidence_hint": "Text in the first column: 'In the latest stage, furthermore, the magnitude of S became over 14 times as large as in the initial stage.'"
+  },
+  {
+    "level": "L2",
+    "question": "For yi = 0.45 km, how much larger is S in the middle stage compared to the initial stage?",
+    "answer": "Three times as large.",
+    "evidence_hint": "Text in the first column: 'the magnitude of S in the middle stage... is three times as large as in the initial stage.'"
+  },
+  {
+    "level": "L2",
+    "question": "Between which two sites is the middle stage defined?",
+    "answer": "Sites P and M.",
+    "evidence_hint": "Text in the first column: 'in the middle stage, when the shelf edge was located somewhere between sites P–M'."
+  },
+  {
+    "level": "L2",
+    "question": "Between which two sites is the latest stage defined?",
+    "answer": "Sites M and D.",
+    "evidence_hint": "Text in the first column: 'highest at the latest stage, when the shelf edge was migrating from site M to site D.'"
+  },
+  {
+    "level": "L2",
+    "question": "What happens to S in the early stage when yi ≥ 0.70 km?",
+    "answer": "It decreases.",
+    "evidence_hint": "Text in the first column: 'With yi ≥ 0.70 km: S decreases in the early stage'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the shape of the relative sea-level curve when yi ≥ 0.85 km?",
+    "answer": "Sigmoidal.",
+    "evidence_hint": "Text in the first column: 'With yi ≥ 0.85 km, the relative sea-level curve is sigmoidal in shape'."
+  },
+  {
+    "level": "L2",
+    "question": "Between which sites is the highest magnitude of A realized when yi ≥ 0.85 km?",
+    "answer": "Sites P and M.",
+    "evidence_hint": "Text in the first column: 'where the highest magnitude of A is realized between sites P and M.'"
+  },
+  {
+    "level": "L2",
+    "question": "What happens to A while the shelf edge progrades from site i to site M when yi = 0.80 km?",
+    "answer": "There was no change in A.",
+    "evidence_hint": "Text in the first column: 'When yi = 0.80 km, there was no change in A while the shelf edge was prograding from site i to site M.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of yi where there is no overlap between ηP and ηM?",
+    "answer": "yi ≤ 0.35 km and yi ≥ 1.05 km.",
+    "evidence_hint": "Text in the second column: 'There is no overlap between ηP and ηM (i.e. ρPM = 0) when yi ≤ 0.35 km and yi ≥ 1.05 km.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of yi where ηP and ηM overlap?",
+    "answer": "yi = 0.40–1.00 km.",
+    "evidence_hint": "Text in the second column: 'With yi = 0.40–1.00 km, on the other hand, ηP and ηM overlap each other'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of yi where there is some overlap between ηM and ηD?",
+    "answer": "yi = 0.20–0.90 km.",
+    "evidence_hint": "Text in the second column: 'There is some overlap between ηM and ηD (0 < ρMD) when yi = 0.20–0.90 km.'"
+  },
+  {
+    "level": "L2",
+    "question": "What are the highest values of ρMD?",
+    "answer": "0.55–0.60.",
+    "evidence_hint": "Text in the second column: 'The highest values of ρMD (0.55–0.60) are seen'."
+  },
+  {
+    "level": "L2",
+    "question": "At what yi range do the highest values of ρMD occur?",
+    "answer": "yi = 0.50–0.70 km.",
+    "evidence_hint": "Text in the second column: 'The highest values of ρMD... are seen when yi = 0.50–0.70 km.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the range of ρMD when yi = 0.45 ± 0.10 km?",
+    "answer": "Between 0.31 and 0.55.",
+    "evidence_hint": "Text in the second column: 'With yi = 0.45 ± 0.10 km, ρMD ranges between 0.31 and 0.55'."
+  },
+  {
+    "level": "L2",
+    "question": "What do polygons ηP, ηM, and ηD represent?",
+    "answer": "The spatial distribution of any possible xadv obtained from data sets at sites P, M, and D.",
+    "evidence_hint": "Text in the second column: 'Polygons ηP, ηM, and ηD... represent the spatial distribution of any possible xadv, that was obtained from the data sets measured at sites P, M, and D'."
+  },
+  {
+    "level": "L2",
+    "question": "In what plane are the polygons ηP, ηM, and ηD represented?",
+    "answer": "The x–y plane.",
+    "evidence_hint": "Text in the second column: 'Polygons ηP, ηM, and ηD in the x–y plane'."
+  },
+  {
+    "level": "L2",
+    "question": "What equation is referenced for the pattern of changing A?",
+    "answer": "Eq. (10).",
+    "evidence_hint": "Text in the first column: 'The pattern of changing A... (Eq. (10))'."
+  },
+  {
+    "level": "L2",
+    "question": "What equation is referenced for the degree of overlap between polygons?",
+    "answer": "Eq. (11).",
+    "evidence_hint": "Text in the second column: 'The degree of overlap between polygons... (see Eq. (11)).'"
+  },
+  {
+    "level": "L2",
+    "question": "Which figures show the results of the analyses of the uncertainty of the field data?",
+    "answer": "Figs 13 and 14.",
+    "evidence_hint": "Text in the first column under 'Assessment of the uncertainty': 'The results of the analyses... are shown in Figs 13 and 14.'"
+  },
+  {
+    "level": "L2",
+    "question": "Which figure shows that ρMD is much larger than ρPM?",
+    "answer": "Fig. 14.",
+    "evidence_hint": "Text in the second column: 'ρMD is much larger than that of ρPM (Fig. 14).'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the geometry of the trajectories for yi = 0.45 ± 0.10 km?",
+    "answer": "Concave-basinward.",
+    "evidence_hint": "Figure 10 caption: 'Note that the trajectories for yi = 0.45 ± 0.10 km show concave-basinward geometry.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the page range of the article in Basin Research?",
+    "answer": "303–318.",
+    "evidence_hint": "Footer text: 'Basin Research, 14, 303–318'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the volume number of the Basin Research journal?",
+    "answer": "14.",
+    "evidence_hint": "Footer text: 'Basin Research, 14, 303–318'."
+  },
+  {
+    "level": "L2",
+    "question": "Who is the publisher of the journal?",
+    "answer": "Blackwell Science Ltd.",
+    "evidence_hint": "Footer text: '© 2002 Blackwell Science Ltd'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the page number of this document?",
+    "answer": "312.",
+    "evidence_hint": "Page number printed at the bottom left."
+  },
+  {
+    "level": "L2",
+    "question": "What characterizes the relative sea-level change when yi takes a low magnitude (0.05–0.20 km)?",
+    "answer": "A rapid rise in the early stage followed by a slow rise or nearly a standstill in the late stage.",
+    "evidence_hint": "Text in the first column: 'When yi takes a low magnitude (e.g. 0.05–0.20 km), the relative sea-level change is characterized with a rapid rise in the early stage followed by a slow rise or nearly a standstill in the late stage.'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, how many distinct trajectory curves are labeled with yi values between 0.05 and 0.40 inclusive?",
+    "answer": "8 curves.",
+    "evidence_hint": "Counting the labels in Figure 10: 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, how many distinct trajectory curves are labeled with yi values between 0.45 and 1.05 inclusive?",
+    "answer": "13 curves.",
+    "evidence_hint": "Counting the labels in Figure 10: 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00, 1.05."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of labeled yi curves in Figure 10?",
+    "answer": "21 curves.",
+    "evidence_hint": "Summing the 8 curves from 0.05-0.40 and the 13 curves from 0.45-1.05."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, which site has the largest vertical error bar?",
+    "answer": "Site D.",
+    "evidence_hint": "Visually comparing the vertical lines (Ranges of y) for sites i, P, M, and D; site D's vertical line spans the largest distance (approx 1.0 to 2.8 km)."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, which site has the largest horizontal error bar?",
+    "answer": "Site D.",
+    "evidence_hint": "Visually comparing the horizontal lines (Ranges of x) for sites i, P, M, and D; site D's horizontal line spans the largest distance (approx 30 to 50 km)."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the horizontal position of site P and site M in Figure 10, which is further basinward?",
+    "answer": "Site M.",
+    "evidence_hint": "Site M is located at a higher x-axis value (approx 25 km) than site P (approx 12 km)."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the vertical position of site i and site P in Figure 10, which is higher?",
+    "answer": "Site P.",
+    "evidence_hint": "Site P's averaged [x,y] point is at approx 0.8 km, while site i's is at approx 0.25 km."
+  },
+  {
+    "level": "L3",
+    "question": "What is the numerical difference between the highest and lowest labeled yi values in Figure 10?",
+    "answer": "1.00 km.",
+    "evidence_hint": "Highest is 1.05, lowest is 0.05. 1.05 - 0.05 = 1.00."
+  },
+  {
+    "level": "L3",
+    "question": "What is the increment between consecutive labeled yi curves in Figure 10?",
+    "answer": "0.05 km.",
+    "evidence_hint": "The labels increase by 0.05 each time (e.g., 0.05, 0.10, 0.15...)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, is the overlap between ηP and ηM generally larger or smaller than the overlap between ηM and ηD for yi between 0.20 and 0.90 km?",
+    "answer": "Smaller.",
+    "evidence_hint": "Text states: 'At any magnitude of yi within this range, ρMD is much larger than that of ρPM'."
+  },
+  {
+    "level": "L3",
+    "question": "If yi = 0.30 km, what is the value of ρPM?",
+    "answer": "0.",
+    "evidence_hint": "Text states: 'There is no overlap between ηP and ηM (i.e. ρPM = 0) when yi ≤ 0.35 km'."
+  },
+  {
+    "level": "L3",
+    "question": "If yi = 1.10 km, what is the value of ρPM?",
+    "answer": "0.",
+    "evidence_hint": "Text states: 'There is no overlap between ηP and ηM (i.e. ρPM = 0) when... yi ≥ 1.05 km.'"
+  },
+  {
+    "level": "L3",
+    "question": "If yi = 0.42 km, is ρPM greater than 0?",
+    "answer": "Yes.",
+    "evidence_hint": "Text states: 'With yi = 0.40–1.00 km, on the other hand, ηP and ηM overlap each other (i.e. 0 < ρPM < 1).'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum possible value of ρPM according to the text?",
+    "answer": "0.137.",
+    "evidence_hint": "Text states: 'the highest value of ρPM (at yi = 0.40 km) is as low as 0.137.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum possible value of ρMD according to the text?",
+    "answer": "0.60.",
+    "evidence_hint": "Text states: 'The highest values of ρMD (0.55–0.60) are seen'."
+  },
+  {
+    "level": "L3",
+    "question": "How much larger is the maximum ρMD compared to the maximum ρPM?",
+    "answer": "Approximately 4.38 times larger.",
+    "evidence_hint": "Maximum ρMD is 0.60, maximum ρPM is 0.137. 0.60 / 0.137 ≈ 4.38."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the relationship between the pattern of changing A and the pattern of changing S?",
+    "answer": "They are opposite to each other.",
+    "evidence_hint": "Text states: 'The pattern of changing A, opposite to that of changing S'."
+  },
+  {
+    "level": "L3",
+    "question": "If S decreases in the early stage and increases later for yi ≥ 0.70 km, what is the expected pattern for A?",
+    "answer": "A would increase in the early stage and decrease later.",
+    "evidence_hint": "Because the pattern of changing A is opposite to that of changing S."
+  },
+  {
+    "level": "L3",
+    "question": "For yi = 0.45 km, how many times larger is S in the latest stage compared to the middle stage?",
+    "answer": "Over 4.66 times larger.",
+    "evidence_hint": "Middle stage is 3 times the initial stage; latest stage is over 14 times the initial stage. 14 / 3 = 4.66."
+  },
+  {
+    "level": "L3",
+    "question": "Does the curve for yi = 1.05 pass above or below site P's averaged [x,y] point?",
+    "answer": "Above.",
+    "evidence_hint": "In Figure 10, yi = 1.05 is the highest curve, which is visually far above site P's center point."
+  },
+  {
+    "level": "L3",
+    "question": "Does the curve for yi = 0.05 pass above or below site M's averaged [x,y] point?",
+    "answer": "Below.",
+    "evidence_hint": "In Figure 10, yi = 0.05 is the lowest curve, which is visually far below site M's center point."
+  },
+  {
+    "level": "L3",
+    "question": "Which labeled yi curve passes exactly through the averaged [x,y] point of site i?",
+    "answer": "yi = 0.25.",
+    "evidence_hint": "In Figure 10, at x=0, the curve for yi = 0.25 intersects the center circle of site i."
+  },
+  {
+    "level": "L3",
+    "question": "At a basinward horizontal distance of 0 km, what is the relationship between the height of a curve and its yi label?",
+    "answer": "The height of the curve is exactly equal to its yi label.",
+    "evidence_hint": "In Figure 10, at x=0, the y-intercept of each curve matches its yi value (e.g., yi=1.05 intersects y=1.05)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the height of the yi = 0.50 curve at a basinward horizontal distance of 0 km?",
+    "answer": "0.50 km.",
+    "evidence_hint": "At x=0, the curve's height matches its yi label."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, what visual feature indicates the dark gray shaded region?",
+    "answer": "It represents the trajectories for yi = 0.45 ± 0.10 km, bounded by the curves yi = 0.35 and yi = 0.55.",
+    "evidence_hint": "The legend shows the dark gray box corresponds to yi = 0.45 ± 0.10 km, which spans from 0.35 to 0.55."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, what visual feature indicates the light gray shaded region?",
+    "answer": "It represents the trajectories for yi = 0.45 ± 0.20 km, bounded by the curves yi = 0.25 and yi = 0.65.",
+    "evidence_hint": "The legend shows the light gray box corresponds to yi = 0.45 ± 0.20 km, which spans from 0.25 to 0.65."
+  },
+  {
+    "level": "L3",
+    "question": "Which shaded region in Figure 10 covers a larger vertical area?",
+    "answer": "The light gray region.",
+    "evidence_hint": "The light gray region represents ± 0.20 km, which is wider than the dark gray region's ± 0.10 km."
+  },
+  {
+    "level": "L3",
+    "question": "Does the dark gray region completely enclose the averaged [x,y] point of site M?",
+    "answer": "No.",
+    "evidence_hint": "In Figure 10, the averaged point of site M (at y ≈ 1.2) is above the dark gray region (which is between y ≈ 0.8 and 1.0 at that x-distance)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the light gray region enclose the averaged [x,y] point of site P?",
+    "answer": "Yes.",
+    "evidence_hint": "In Figure 10, the averaged point of site P (at y ≈ 0.8) falls within the light gray band."
+  },
+  {
+    "level": "L3",
+    "question": "How many sites have their averaged [x,y] points located at a basinward horizontal distance greater than 10 km?",
+    "answer": "Three sites (P, M, and D).",
+    "evidence_hint": "In Figure 10, sites P, M, and D are all located to the right of the 10 km mark on the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "How many sites have their averaged [x,y] points located at a height greater than 1 km?",
+    "answer": "Two sites (M and D).",
+    "evidence_hint": "In Figure 10, the center circles for sites M and D are above the 1 km mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate basinward horizontal distance for the averaged point of site D?",
+    "answer": "Approximately 40 km.",
+    "evidence_hint": "In Figure 10, the center circle for site D aligns vertically with the 40 mark on the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate height for the averaged point of site D?",
+    "answer": "Approximately 1.8 km.",
+    "evidence_hint": "In Figure 10, the center circle for site D aligns horizontally just below the 2 km mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate basinward horizontal distance for the averaged point of site M?",
+    "answer": "Approximately 25 km.",
+    "evidence_hint": "In Figure 10, the center circle for site M aligns vertically halfway between 20 and 30 on the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate height for the averaged point of site M?",
+    "answer": "Approximately 1.2 km.",
+    "evidence_hint": "In Figure 10, the center circle for site M aligns horizontally slightly above the 1 km mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate basinward horizontal distance for the averaged point of site P?",
+    "answer": "Approximately 12 km.",
+    "evidence_hint": "In Figure 10, the center circle for site P aligns vertically slightly to the right of the 10 mark on the x-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate height for the averaged point of site P?",
+    "answer": "Approximately 0.8 km.",
+    "evidence_hint": "In Figure 10, the center circle for site P aligns horizontally below the 1 km mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if yi = 0.15 km, what is the expected relative sea-level change in the late stage?",
+    "answer": "A slow rise or nearly a standstill.",
+    "evidence_hint": "0.15 km falls in the 0.05–0.20 km range, which is characterized by a slow rise or standstill in the late stage."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if yi = 0.90 km, what is the expected shape of the relative sea-level curve?",
+    "answer": "Sigmoidal.",
+    "evidence_hint": "0.90 km falls in the yi ≥ 0.85 km range, where the curve is sigmoidal in shape."
+  },
+  {
+    "level": "L3",
+    "question": "If the shelf edge migrates from site M to site D, which stage of development does this represent?",
+    "answer": "The latest stage.",
+    "evidence_hint": "Text states: 'highest at the latest stage, when the shelf edge was migrating from site M to site D.'"
+  },
+  {
+    "level": "L3",
+    "question": "If the shelf edge migrates from site P to site M, which stage of development does this represent?",
+    "answer": "The middle stage.",
+    "evidence_hint": "Text states: 'in the middle stage, when the shelf edge was located somewhere between sites P–M'."
+  },
+  {
+    "level": "L3",
+    "question": "If the shelf edge migrates from site i to site P, which stage of development does this represent?",
+    "answer": "The early stage.",
+    "evidence_hint": "Inferred from the sequence of sites (i -> P -> M -> D) and the corresponding stages (early -> middle -> latest)."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, do the trajectory curves diverge or converge as the basinward horizontal distance increases from 0 to 50 km?",
+    "answer": "They diverge.",
+    "evidence_hint": "Visually, the curves are close together at x=0 and spread further apart as x increases towards 50."
+  },
+  {
+    "level": "L3",
+    "question": "At x = 40 km, what is the approximate difference in height between the highest curve (yi = 1.05) and the lowest curve shown (yi = 0.25)?",
+    "answer": "Approximately 2.6 km.",
+    "evidence_hint": "At x=40, yi=1.05 is at y ≈ 2.8, and yi=0.25 is at y ≈ 0.2. 2.8 - 0.2 = 2.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which site's error bars intersect the x-axis (Height = 0)?",
+    "answer": "Site i.",
+    "evidence_hint": "In Figure 10, the vertical line for site i extends down to touch the x-axis at y=0."
+  },
+  {
+    "level": "L3",
+    "question": "Which site's error bars intersect the y-axis (Basinward horizontal distance = 0)?",
+    "answer": "Site i.",
+    "evidence_hint": "In Figure 10, the horizontal and vertical lines for site i cross the y-axis at x=0."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what condition results in ρPM ≈ 0 despite being in the 0.40-1.00 km overlap range?",
+    "answer": "Excluding the cases that yi = 0.40–0.45 km.",
+    "evidence_hint": "Text states: 'Excluding the cases that yi = 0.40–0.45 km, the overlap is negligible (ρPM ≈ 0).'"
+  },
+  {
+    "level": "L3",
+    "question": "If yi = 0.60 km, what is the expected range for ρMD?",
+    "answer": "0.55–0.60.",
+    "evidence_hint": "0.60 km falls in the yi = 0.50–0.70 km range, where the highest values of ρMD (0.55–0.60) are seen."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum ρMD value (0.60) to the maximum ρPM value (0.137) rounded to one decimal place?",
+    "answer": "4.4.",
+    "evidence_hint": "0.60 / 0.137 = 4.379..., which rounds to 4.4."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 10, the curve for yi = 0.45 passes through which shaded regions?",
+    "answer": "It passes through the center of both the dark gray and light gray shaded regions.",
+    "evidence_hint": "The shaded regions represent yi = 0.45 ± 0.10 and ± 0.20, meaning yi = 0.45 is the exact midpoint curve for both."
+  }
+]

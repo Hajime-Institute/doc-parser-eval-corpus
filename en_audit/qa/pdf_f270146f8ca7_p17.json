@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the publication date of the newspaper page?",
+    "answer": "Monday, February 2, 2026.",
+    "evidence_hint": "Header text at the top right."
+  },
+  {
+    "level": "L1",
+    "question": "What was the closing value of the S&P 500 index?",
+    "answer": "6939.03.",
+    "evidence_hint": "Top ticker tape, 'S&P 6939.03'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the yield of the 2-YR. TREAS.?",
+    "answer": "3.527%.",
+    "evidence_hint": "Top ticker tape, '2-YR. TREAS. yield 3.527%'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the estimated market value of the smuggled silver?",
+    "answer": "Roughly $782,000.",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', first column."
+  },
+  {
+    "level": "L1",
+    "question": "What was the peak price of silver in New York trading?",
+    "answer": "$114 a troy ounce.",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', second column."
+  },
+  {
+    "level": "L1",
+    "question": "What was the price of silver futures on Friday?",
+    "answer": "$78.29.",
+    "evidence_hint": "Chart 'Silver futures price', annotation 'Friday $78.29'."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage did silver futures drop on Friday?",
+    "answer": "31%.",
+    "evidence_hint": "Chart 'Silver futures price', annotation '▼31%'."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the CEO of Hyundai?",
+    "answer": "José Muñoz.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first column."
+  },
+  {
+    "level": "L1",
+    "question": "How much does Hyundai plan to invest in the U.S.?",
+    "answer": "Roughly $26 billion.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column."
+  },
+  {
+    "level": "L1",
+    "question": "What was the percentage drop in Hyundai's net income for 2025?",
+    "answer": "22%.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column."
+  },
+  {
+    "level": "L1",
+    "question": "Which retired general is a board member at MP Materials?",
+    "answer": "Retired Gen. Richard B. Myers.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L1",
+    "question": "How much was Gen. Richard B. Myers compensated in 2024?",
+    "answer": "$240,000.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the CEO of Pacific Valley Bancorp?",
+    "answer": "Anker Fanoe.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', first column."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the CEO of Taylor Fresh Foods?",
+    "answer": "Bruce Taylor.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', first column."
+  },
+  {
+    "level": "L1",
+    "question": "What size stake did Taylor Fresh Foods take in Pacific Valley?",
+    "answer": "Roughly 16%.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', second column."
+  },
+  {
+    "level": "L1",
+    "question": "Who wrote the 'Parsing Boom and Bust in Gold, Silver' column?",
+    "answer": "James Mackintosh.",
+    "evidence_hint": "STREETWISE header."
+  },
+  {
+    "level": "L1",
+    "question": "On what page is the article about the broadband industry labor shortage?",
+    "answer": "B9.",
+    "evidence_hint": "INSIDE section, BUSINESS NEWS."
+  },
+  {
+    "level": "L1",
+    "question": "On what page is the article about the luxury business in China?",
+    "answer": "B10.",
+    "evidence_hint": "INSIDE section, HEARD ON THE STREET."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units used in the 'Solar cells price' chart?",
+    "answer": "cents per watt.",
+    "evidence_hint": "Y-axis label of the 'Solar cells price' chart."
+  },
+  {
+    "level": "L1",
+    "question": "What are the units used in the 'Silver demand, by source' chart?",
+    "answer": "million ounces.",
+    "evidence_hint": "Y-axis label of the 'Silver demand, by source' chart."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the performance of the S&P FIN and S&P IT indices.",
+    "answer": "S&P FIN was up 0.69%, while S&P IT was down 0.36%.",
+    "evidence_hint": "Top ticker tape."
+  },
+  {
+    "level": "L2",
+    "question": "Which two authors wrote the article about silver market swings?",
+    "answer": "Rebecca Feng and Joe Wallace.",
+    "evidence_hint": "Byline under 'Silver Market's Swings Rattle Companies'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two sources of silver demand shown in the bar chart legend?",
+    "answer": "Photovoltaics and Jewelry.",
+    "evidence_hint": "Legend of 'Silver demand, by source' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date range covered by the 'Silver demand, by source' chart?",
+    "answer": "2016 to 2025.",
+    "evidence_hint": "X-axis labels of the 'Silver demand, by source' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date range covered by the 'Solar cells price' chart?",
+    "answer": "Jan. 2025 to Jan. '26.",
+    "evidence_hint": "X-axis labels of the 'Solar cells price' chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date range covered by the 'Silver futures price' chart?",
+    "answer": "Feb. 2024 to '26.",
+    "evidence_hint": "X-axis labels of the 'Silver futures price' chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which two retired generals are mentioned as playing roles at Almonty Industries?",
+    "answer": "Retired four-star Army Gen. Gustave Perna and retired Army Brig. Gen. Steven Allen.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', second column and photo caption."
+  },
+  {
+    "level": "L2",
+    "question": "What are the respective roles of Gustave Perna and Steven Allen at Almonty Industries?",
+    "answer": "Perna joined the board, and Allen enlisted as chief operations officer.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', second column."
+  },
+  {
+    "level": "L2",
+    "question": "Which two companies are explicitly mentioned as mining rare-earth minerals?",
+    "answer": "MP Materials and Critical Metals.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L2",
+    "question": "Where is Critical Metals developing a rare-earth mine?",
+    "answer": "In Greenland.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L2",
+    "question": "What two California cities are mentioned in relation to Pacific Valley Bancorp?",
+    "answer": "Monterey and Salinas.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', second and third columns."
+  },
+  {
+    "level": "L2",
+    "question": "What two items does Pacific Valley Bancorp put out when the rodeo comes to town?",
+    "answer": "Bales of hay and a saddle.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', third column."
+  },
+  {
+    "level": "L2",
+    "question": "What two reasons are given for the double-digit drop in Pacific Valley's profit?",
+    "answer": "Costs jumped and a business loan went bad.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', second column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two plausible messages from the rise in gold prices discussed in the Streetwise column?",
+    "answer": "1) Investors want gold as a dollar alternative, and 2) The 'debasement trade'.",
+    "evidence_hint": "STREETWISE column subheadings."
+  },
+  {
+    "level": "L2",
+    "question": "Which two currencies are mentioned as performing well in the past couple of weeks?",
+    "answer": "The Swiss franc and the Norwegian krone.",
+    "evidence_hint": "STREETWISE column, 'The debasement trade' section."
+  },
+  {
+    "level": "L2",
+    "question": "What two types of tins were used to hide the smuggled silver bars?",
+    "answer": "Cookie tins and milk-powder tins.",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', first column."
+  },
+  {
+    "level": "L2",
+    "question": "What two metals are mentioned in the title of the Streetwise column?",
+    "answer": "Gold and Silver.",
+    "evidence_hint": "STREETWISE column headline."
+  },
+  {
+    "level": "L2",
+    "question": "Which three indices went down according to the top ticker?",
+    "answer": "S&P IT, WSJ $ IDX, and NIKKEI.",
+    "evidence_hint": "Top ticker tape showing downward arrows/symbols."
+  },
+  {
+    "level": "L2",
+    "question": "Which two indices went up by more than 0.5%?",
+    "answer": "S&P FIN (0.69%) and DJ TRANS (0.55%).",
+    "evidence_hint": "Top ticker tape."
+  },
+  {
+    "level": "L2",
+    "question": "Who are the authors of the article about Hyundai?",
+    "answer": "Timothy W. Martin and Jiyoung Sohn.",
+    "evidence_hint": "Byline under 'Hyundai's CEO Leads U.S. Push'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the nationality of Hyundai CEO José Muñoz?",
+    "answer": "He is a Spanish-U.S. dual national.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', third column."
+  },
+  {
+    "level": "L2",
+    "question": "What degree does José Muñoz hold and in what field?",
+    "answer": "A Ph.D. in nuclear engineering.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', third column."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage increase in Hyundai's U.S. sales since Muñoz joined in 2019?",
+    "answer": "39%.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first column."
+  },
+  {
+    "level": "L2",
+    "question": "How many vehicles did Hyundai sell worldwide last year?",
+    "answer": "More than four million.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of Hyundai's humanoid robot and when was it shown off?",
+    "answer": "Atlas, shown off in January.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column."
+  },
+  {
+    "level": "L2",
+    "question": "What was the original tariff rate Trump threatened on South Korea, and what was it lowered to?",
+    "answer": "He threatened 25%, but the countries had agreed to lower the rate to 15%.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the namesake metal of United States Antimony used for?",
+    "answer": "It is used to harden bullets.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L2",
+    "question": "Who did United States Antimony hire to its board and in what month?",
+    "answer": "Retired four-star Army general Jack Keane, in August.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the name of the building where Pacific Valley leases its headquarters, and who owns it?",
+    "answer": "The Taylor Building, owned by Bruce Taylor (Taylor Fresh Foods).",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', second column."
+  },
+  {
+    "level": "L2",
+    "question": "What was the range of the investment offer Bruce Taylor made to Anker Fanoe?",
+    "answer": "Between $15 million and $20 million.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', first column."
+  },
+  {
+    "level": "L3",
+    "question": "Did the S&P 500 index perform better or worse than the NIKKEI index on the given day?",
+    "answer": "Better. The S&P 500 was up 0.34%, while the NIKKEI was down 0.97%.",
+    "evidence_hint": "Top ticker tape comparison."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in percentage change between the DJ TRANS and the WSJ $ IDX.",
+    "answer": "0.90% (DJ TRANS was up 0.55% and WSJ $ IDX was down 0.35%).",
+    "evidence_hint": "Top ticker tape calculation (0.55 - (-0.35))."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Silver demand, by source' chart, which year had the highest total demand?",
+    "answer": "2025.",
+    "evidence_hint": "Visual inspection of the tallest combined bar in the 'Silver demand' chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver demand, by source' chart, did photovoltaics or jewelry demand grow more significantly from 2016 to 2025?",
+    "answer": "Photovoltaics demand grew significantly, while jewelry demand remained relatively stable.",
+    "evidence_hint": "Visual comparison of the dark blue (photovoltaics) vs light blue (jewelry) bars over time."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Solar cells price' chart, what was the approximate price drop from Jan. 2025 to Jan. '26?",
+    "answer": "It dropped from approximately 5.0 cents per watt to around 3.0 cents per watt.",
+    "evidence_hint": "Visual estimation of the start and end points on the 'Solar cells price' line chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver futures price' chart, what is the overall trend from Feb. 2024 to the peak before the Friday plunge?",
+    "answer": "A strong upward trend, rising from around $20 to nearly $120.",
+    "evidence_hint": "Visual analysis of the 'Silver futures price' line chart."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the estimated market value per pound of the smuggled silver.",
+    "answer": "$1,564 per pound ($782,000 divided by 500 pounds).",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', first column."
+  },
+  {
+    "level": "L3",
+    "question": "If silver prices shot up 250% to reach $114, what was the approximate price before the surge?",
+    "answer": "Approximately $32.57 ($114 divided by 3.5).",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', second column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the peak silver price in New York trading to the price in China futures.",
+    "answer": "The New York peak was $114, while China futures rose even higher, above $140.",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', second column."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher was the China futures price compared to the New York peak price?",
+    "answer": "More than $26 higher ($140 - $114).",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', second column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the Friday plunge price of $78.29, how much did silver drop from its New York peak of $114?",
+    "answer": "$35.71.",
+    "evidence_hint": "Calculation: $114 - $78.29."
+  },
+  {
+    "level": "L3",
+    "question": "If Hyundai sold about a million vehicles in the U.S. last year, representing a 39% increase since 2019, approximately how many did they sell in 2019?",
+    "answer": "Approximately 719,424 vehicles (1,000,000 divided by 1.39).",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What approximate percentage of Hyundai's worldwide sales were in the U.S. last year?",
+    "answer": "Approximately 25% (about 1 million out of more than 4 million).",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Does Hyundai's recent stock market performance reflect its 2025 net income drop or its technological advancements more?",
+    "answer": "Its technological advancements, as the stock is up 80% due to its robot despite a 22% drop in net income.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column comparison."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the military ranks of the two generals hired by Almonty Industries.",
+    "answer": "Gustave Perna is a higher-ranking four-star General, while Steven Allen is a Brigadier General.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', second column."
+  },
+  {
+    "level": "L3",
+    "question": "Which three mining companies mentioned hired four-star generals?",
+    "answer": "Almonty Industries, United States Antimony, and Critical Metals.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', aggregation from second and third columns."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average monthly compensation for Gen. Richard B. Myers at MP Materials in 2024.",
+    "answer": "$20,000 per month ($240,000 divided by 12).",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the business scale and focus of Taylor Fresh Foods and Pacific Valley Bancorp.",
+    "answer": "Taylor Fresh Foods is a multinational salad company with billions in revenue, while Pacific Valley Bancorp is a tiny local community bank with four branches.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', first and second columns."
+  },
+  {
+    "level": "L3",
+    "question": "If Taylor Fresh Foods took a 16% stake in Pacific Valley Bancorp for $15M to $20M, what is the implied total valuation range of the bank?",
+    "answer": "Between $93.75 million and $125 million.",
+    "evidence_hint": "Calculation: $15M / 0.16 and $20M / 0.16."
+  },
+  {
+    "level": "L3",
+    "question": "According to the Streetwise column, how do U.S. 10-year Treasury yields compare to those of Japan, France, Germany, and the U.K. since early last year?",
+    "answer": "U.S. yields have fallen a little, while the yields of the other countries are all up.",
+    "evidence_hint": "STREETWISE column, first section."
+  },
+  {
+    "level": "L3",
+    "question": "According to the Streetwise column, why is a weak dollar mechanically good for gold?",
+    "answer": "Because gold is priced in dollars.",
+    "evidence_hint": "STREETWISE column, 'The debasement trade' section."
+  },
+  {
+    "level": "L3",
+    "question": "Which index shown in the top ticker tape experienced the largest percentage drop?",
+    "answer": "The NIKKEI, which dropped 0.97%.",
+    "evidence_hint": "Top ticker tape comparison."
+  },
+  {
+    "level": "L3",
+    "question": "Which index shown in the top ticker tape experienced the largest percentage gain?",
+    "answer": "The S&P FIN, which gained 0.69%.",
+    "evidence_hint": "Top ticker tape comparison."
+  },
+  {
+    "level": "L3",
+    "question": "How many total containers were used to hide the smuggled silver?",
+    "answer": "25 containers (10 cookie tins, 6 milk-powder tins, and 9 egg-roll boxes).",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', first column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What was the average weight of silver per container used in the smuggling attempt?",
+    "answer": "20 pounds per container (500 pounds divided by 25 containers).",
+    "evidence_hint": "Article 'Silver Market's Swings Rattle Companies', first column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Silver demand, by source' chart, in which year did photovoltaics demand visually surpass jewelry demand?",
+    "answer": "In 2023.",
+    "evidence_hint": "Visual comparison of the bar segments in the 'Silver demand' chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver demand, by source' chart, what is the approximate jewelry demand in 2025?",
+    "answer": "Visually around 50 to 60 million ounces.",
+    "evidence_hint": "Visual estimation of the light blue bar segment for 2025."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Solar cells price' chart, what is the lowest price point reached and approximately when?",
+    "answer": "Around 3.0 cents per watt, reached near Jan. '26.",
+    "evidence_hint": "Visual analysis of the lowest point on the 'Solar cells price' line chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver futures price' chart, what is the highest price point reached before the plunge?",
+    "answer": "Approximately $120 a troy ounce.",
+    "evidence_hint": "Visual analysis of the peak on the 'Silver futures price' line chart."
+  },
+  {
+    "level": "L3",
+    "question": "Given José Muñoz is 60 years old in 2026, in what year was he born?",
+    "answer": "1966.",
+    "evidence_hint": "Calculation: 2026 - 60."
+  },
+  {
+    "level": "L3",
+    "question": "How many years passed between José Muñoz joining Hyundai and the reported 2025 net income drop?",
+    "answer": "6 years (2019 to 2025).",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first and second columns calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point difference between Trump's original tariff threat and the agreed lowered rate for South Korea?",
+    "answer": "10 percentage points (25% minus 15%).",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "How many months after the U.S. and South Korea agreed to lower the tariff rate did Trump threaten to restore it?",
+    "answer": "Three months.",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', second column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of local sales employees Muñoz addressed to the total number of vehicles sold in the U.S. last year?",
+    "answer": "1 to 1,000 (1,000 employees for 1,000,000 vehicles).",
+    "evidence_hint": "Article 'Hyundai's CEO Leads U.S. Push', first and third columns calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Which mining company mentioned is headquartered outside of North America?",
+    "answer": "Critical Metals, which is based in the British Virgin Islands.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column geographic reasoning."
+  },
+  {
+    "level": "L3",
+    "question": "How long did United States Antimony search for the right former military official before hiring Jack Keane?",
+    "answer": "Longer than a year.",
+    "evidence_hint": "Article 'Generals Are Hot Commodity in Mining', third column."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of branches Pacific Valley Bancorp has to the number of stories in the Taylor Building.",
+    "answer": "The bank has 4 branches, while the Taylor Building has 5 stories.",
+    "evidence_hint": "Article 'A Global Salad Chain Throws A Lifeline', first and second columns comparison."
+  },
+  {
+    "level": "L3",
+    "question": "If Pacific Valley Bancorp has four branches, and Taylor Fresh Foods invested $16 million, what is the average investment value per branch?",
+    "answer": "$4 million per branch.",
+    "evidence_hint": "Calculation: $16 million divided by 4 branches."
+  },
+  {
+    "level": "L3",
+    "question": "According to the Streetwise column, why did central banks reduce their gold buying last year?",
+    "answer": "Because prices jumped.",
+    "evidence_hint": "STREETWISE column, first section causal reasoning."
+  },
+  {
+    "level": "L3",
+    "question": "Contrast the recent gold buying behavior of central banks versus private investors.",
+    "answer": "Central banks reduced their buying, while private investors dominated the buying, especially via ETFs.",
+    "evidence_hint": "STREETWISE column, first section comparison."
+  },
+  {
+    "level": "L3",
+    "question": "What two factors cause the 'debasement trade' according to the Streetwise column?",
+    "answer": "Hefty government stimulus and a deliberate policy of weakening the dollar.",
+    "evidence_hint": "STREETWISE column, 'The debasement trade' section."
+  },
+  {
+    "level": "L3",
+    "question": "Which currency is described as the closest thing to a haven currency?",
+    "answer": "The Swiss franc.",
+    "evidence_hint": "STREETWISE column, 'The debasement trade' section."
+  },
+  {
+    "level": "L3",
+    "question": "What type of economy does the Norwegian krone have exposure to, according to the text?",
+    "answer": "A low-debt oil-exposed economy.",
+    "evidence_hint": "STREETWISE column, 'The debasement trade' section."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver demand, by source' chart, how does the total demand in 2020 compare visually to 2021?",
+    "answer": "The total demand in 2021 is visually higher than in 2020.",
+    "evidence_hint": "Visual comparison of the 2020 and 2021 bars in the 'Silver demand' chart."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver demand' chart, is the demand for jewelry increasing significantly or relatively flat from 2016 to 2025?",
+    "answer": "It is relatively flat.",
+    "evidence_hint": "Visual analysis of the light blue bar segments over time."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total silver demand in 2024 based on the chart?",
+    "answer": "Visually around 200 to 220 million ounces.",
+    "evidence_hint": "Visual estimation of the total height of the 2024 bar."
+  },
+  {
+    "level": "L3",
+    "question": "Does the 'Solar cells price' chart show high volatility or a steady decline?",
+    "answer": "It shows a steady decline with minor fluctuations.",
+    "evidence_hint": "Visual analysis of the 'Solar cells price' line chart trend."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Silver futures price' chart, what happens to the price immediately after reaching the peak near $120?",
+    "answer": "It plunges sharply down to $78.29.",
+    "evidence_hint": "Visual analysis of the sharp drop at the end of the 'Silver futures price' chart."
+  },
+  {
+    "level": "L3",
+    "question": "If the smuggled silver market value was $782,000 for 500 pounds, what is the approximate value per ounce? (1 pound = 16 ounces)",
+    "answer": "$97.75 per ounce.",
+    "evidence_hint": "Calculation: 500 * 16 = 8000 ounces. $782,000 / 8000 = $97.75."
+  },
+  {
+    "level": "L3",
+    "question": "If Taylor Fresh Foods rakes in 'billions' in revenue, how does their $15-$20 million investment in Pacific Valley compare proportionally?",
+    "answer": "It represents a very small fraction, less than 1%, of their annual revenue.",
+    "evidence_hint": "Reasoning based on comparing 'billions' to $15-$20 million."
+  }
+]

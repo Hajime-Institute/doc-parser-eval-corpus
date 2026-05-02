@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "26",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Chapter 1?",
+    "answer": "Matrices and Gaussian Elimination",
+    "evidence_hint": "Top center header of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the equation number for the expansion of (AB)32?",
+    "answer": "(6)",
+    "evidence_hint": "Right side of the equation (AB)32 = a31b12 + a32b22 + a33b32 + a34b42."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact caption of Figure 1.7?",
+    "answer": "Figure 1.7: A 3 by 4 matrix A times a 4 by 2 matrix B is a 3 by 2 matrix AB.",
+    "evidence_hint": "Text directly below the matrix diagram."
+  },
+  {
+    "level": "L1",
+    "question": "What label is written to the left of the matrix multiplication diagram in Figure 1.7?",
+    "answer": "Row times column",
+    "evidence_hint": "Text to the left of the AB = ... equation in Figure 1.7."
+  },
+  {
+    "level": "L1",
+    "question": "In Example 1, what is the value of the top-left entry in the resulting matrix AB?",
+    "answer": "17",
+    "evidence_hint": "Top-left element of the final matrix in Example 1."
+  },
+  {
+    "level": "L1",
+    "question": "In Example 1, what is the value of the bottom-middle entry in the resulting matrix AB?",
+    "answer": "8",
+    "evidence_hint": "Bottom row, middle column element of the final matrix in Example 1."
+  },
+  {
+    "level": "L1",
+    "question": "What elementary matrix was used in the earlier example mentioned in the Note?",
+    "answer": "E",
+    "evidence_hint": "Note section: 'Our earlier example was EA, because of the elementary matrix E.'"
+  },
+  {
+    "level": "L1",
+    "question": "According to the first sentence, what should the columns of AB be?",
+    "answer": "Ab1, Ab2, Ab3!",
+    "evidence_hint": "First sentence of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the size of the product matrix AB if A is m by n and B is n by p?",
+    "answer": "m by p",
+    "evidence_hint": "Text block 3: 'The product AB will be m by p.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the strict condition for multiplying rectangular matrices A and B?",
+    "answer": "The number of columns in A has to equal the number of rows in B.",
+    "evidence_hint": "Italicized text in the second paragraph."
+  },
+  {
+    "level": "L1",
+    "question": "What row and column is the 3, 2 entry of AB derived from in Figure 1.7?",
+    "answer": "row 3 and column 2",
+    "evidence_hint": "Section 1C: 'In Figure 1.7, the 3, 2 entry of AB comes from row 3 and column 2:'"
+  },
+  {
+    "level": "L1",
+    "question": "What are the later matrix combinations mentioned in the Note section?",
+    "answer": "PA, or LU, or even LDU",
+    "evidence_hint": "Note section: 'Later we have PA, or LU, or even LDU.'"
+  },
+  {
+    "level": "L1",
+    "question": "In Example 1, what are the elements of the first row of matrix A?",
+    "answer": "2 and 3",
+    "evidence_hint": "First matrix in Example 1, top row."
+  },
+  {
+    "level": "L1",
+    "question": "In Example 1, what are the elements of the second row of matrix A?",
+    "answer": "4 and 0",
+    "evidence_hint": "First matrix in Example 1, bottom row."
+  },
+  {
+    "level": "L1",
+    "question": "In Example 1, what are the elements of the first column of matrix B?",
+    "answer": "1 and 5",
+    "evidence_hint": "Second matrix in Example 1, left column."
+  },
+  {
+    "level": "L1",
+    "question": "In Example 1, what are the elements of the third column of matrix B?",
+    "answer": "0 and 0",
+    "evidence_hint": "Second matrix in Example 1, right column."
+  },
+  {
+    "level": "L1",
+    "question": "What does the text state every column of AB is a combination of?",
+    "answer": "A combination of the columns of A.",
+    "evidence_hint": "Italicized text in the final paragraph: 'Every column of AB is a combination of the columns of A.'"
+  },
+  {
+    "level": "L1",
+    "question": "What mathematical operation is used to find the i, j entry of AB?",
+    "answer": "The inner product of the ith row of A and the jth column of B.",
+    "evidence_hint": "Section 1C: 'The i, j entry of AB is the inner product of the ith row of A and the jth column of B.'"
+  },
+  {
+    "level": "L1",
+    "question": "What happens to the third column in AB if the third column is zero in B?",
+    "answer": "It is zero in AB.",
+    "evidence_hint": "Final paragraph: 'The third column is zero in B, so it is zero in AB.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1.7, which specific elements of matrix A are circled to form the row used in the calculation?",
+    "answer": "a31, a32, a33, a34",
+    "evidence_hint": "Visual inspection of the circled row in matrix A in Figure 1.7."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1.7, which specific elements of matrix B are circled to form the column used in the calculation?",
+    "answer": "b12, b22, b32, b42",
+    "evidence_hint": "Visual inspection of the circled column in matrix B in Figure 1.7."
+  },
+  {
+    "level": "L2",
+    "question": "Based on Equation 6 and Figure 1.7, what is the first term in the sum for (AB)32?",
+    "answer": "a31b12",
+    "evidence_hint": "First term of Equation 6, corresponding to the first elements of the circled row and column."
+  },
+  {
+    "level": "L2",
+    "question": "Based on Equation 6 and Figure 1.7, what is the last term in the sum for (AB)32?",
+    "answer": "a34b42",
+    "evidence_hint": "Last term of Equation 6, corresponding to the last elements of the circled row and column."
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, how is the entry 17 explicitly calculated using the elements of A and B?",
+    "answer": "(2)(1) + (3)(5)",
+    "evidence_hint": "Text below Example 1: 'The entry 17 is (2)(1) + (3)(5)...'"
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, how is the entry 8 explicitly calculated using the elements of A and B?",
+    "answer": "(4)(2) + (0)(-1)",
+    "evidence_hint": "Text below Example 1: 'The entry 8 is (4)(2) + (0)(-1)...'"
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, why exactly is the third column zero in AB in Example 1?",
+    "answer": "Because the third column is zero in B, and A multiplies each column separately.",
+    "evidence_hint": "Final paragraph: 'The third column is zero in B, so it is zero in AB. B consists of three columns side by side, and A multiplies each column separately.'"
+  },
+  {
+    "level": "L2",
+    "question": "If A is a 3 by 4 matrix and B is a 4 by 2 matrix as shown in Figure 1.7, what are the dimensions of the resulting matrix AB?",
+    "answer": "3 by 2",
+    "evidence_hint": "Caption of Figure 1.7 and the visual representation of matrix AB."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Multiplication by columns' equation, what is the matrix A multiplied by to get the column vector [Ab1, Ab2, Ab3]^T?",
+    "answer": "A column vector with elements b1, b2, b3.",
+    "evidence_hint": "The equation under 'Multiplication by columns' shows A multiplying a column vector of b's."
+  },
+  {
+    "level": "L2",
+    "question": "What is the relationship between the number of columns in matrix A and the number of rows in matrix B in Figure 1.7?",
+    "answer": "They are both 4, satisfying the rule that they must be equal.",
+    "evidence_hint": "Caption says '3 by 4 matrix A' and '4 by 2 matrix B', matching the rule in paragraph 2."
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what is the dimension of matrix A?",
+    "answer": "2 by 2",
+    "evidence_hint": "Visual inspection of the first matrix in Example 1 (2 rows, 2 columns)."
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what is the dimension of matrix B?",
+    "answer": "2 by 3",
+    "evidence_hint": "Visual inspection of the second matrix in Example 1 (2 rows, 3 columns)."
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what is the dimension of the product matrix AB?",
+    "answer": "2 by 3",
+    "evidence_hint": "Visual inspection of the final matrix in Example 1 (2 rows, 3 columns)."
+  },
+  {
+    "level": "L2",
+    "question": "How does the text describe the usage of matrix EA compared to AB?",
+    "answer": "EA is used because of the elementary matrix E, while AB is written when matrices have nothing special to do with elimination.",
+    "evidence_hint": "Note section: 'We write AB when the matrices have nothing special to do with elimination. Our earlier example was EA, because of the elementary matrix E.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1.7, how many asterisks are shown in the resulting matrix AB?",
+    "answer": "5",
+    "evidence_hint": "Visual count of the '*' symbols in the matrix AB in Figure 1.7."
+  },
+  {
+    "level": "L2",
+    "question": "What specific entry in the resulting matrix of Figure 1.7 is NOT represented by an asterisk?",
+    "answer": "(AB)32",
+    "evidence_hint": "Visual inspection of matrix AB in Figure 1.7; one element is circled and labeled (AB)32."
+  },
+  {
+    "level": "L2",
+    "question": "According to section 1C, what specific row and column are used to find the 3, 2 entry of AB?",
+    "answer": "row 3 of A and column 2 of B",
+    "evidence_hint": "Section 1C: 'the 3, 2 entry of AB comes from row 3 and column 2'"
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what is the inner product of the second row of A and the second column of B?",
+    "answer": "8",
+    "evidence_hint": "Text below Example 1: 'The entry 8 is (4)(2) + (0)(-1), from the second row and second column.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what is the inner product of the first row of A and the first column of B?",
+    "answer": "17",
+    "evidence_hint": "Text below Example 1: 'The entry 17 is (2)(1) + (3)(5), the inner product of the first row of A and first column of B.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the second term in the expansion of (AB)32 in equation 6?",
+    "answer": "a32b22",
+    "evidence_hint": "Equation (6): (AB)32 = a31b12 + a32b22 + ..."
+  },
+  {
+    "level": "L2",
+    "question": "What is the third term in the expansion of (AB)32 in equation 6?",
+    "answer": "a33b32",
+    "evidence_hint": "Equation (6): ... + a33b32 + ..."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1.7, what is the element in the first row and first column of matrix A?",
+    "answer": "a11",
+    "evidence_hint": "Visual inspection of the top-left element of matrix A in Figure 1.7."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 1.7, what is the element in the fourth row and first column of matrix B?",
+    "answer": "b41",
+    "evidence_hint": "Visual inspection of the bottom-left element of matrix B in Figure 1.7."
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what are the elements of the second column of matrix B?",
+    "answer": "2 and -1",
+    "evidence_hint": "Visual inspection of the middle column of the second matrix in Example 1."
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what are the elements of the second column of matrix AB?",
+    "answer": "1 and 8",
+    "evidence_hint": "Visual inspection of the middle column of the final matrix in Example 1."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Multiplication by columns' block, how many elements are in the column vector containing b?",
+    "answer": "3 elements: b1, b2, b3",
+    "evidence_hint": "Visual inspection of the column vector in the first equation."
+  },
+  {
+    "level": "L2",
+    "question": "In the 'Multiplication by columns' block, how many elements are in the resulting column vector?",
+    "answer": "3 elements: Ab1, Ab2, Ab3",
+    "evidence_hint": "Visual inspection of the final column vector in the first equation."
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say happens if square matrices are multiplied?",
+    "answer": "They must have the same size.",
+    "evidence_hint": "Second paragraph: 'If they are square, they must have the same size.'"
+  },
+  {
+    "level": "L2",
+    "question": "What does the text say happens if rectangular matrices are multiplied?",
+    "answer": "They must not have the same shape; the number of columns in A has to equal the number of rows in B.",
+    "evidence_hint": "Second paragraph: 'If they are rectangular, they must not have the same shape; the number of columns in A has to equal the number of rows in B.'"
+  },
+  {
+    "level": "L2",
+    "question": "In Example 1, what is the value of the entry in the second row and first column of AB?",
+    "answer": "4",
+    "evidence_hint": "Visual inspection of the bottom-left element of the final matrix in Example 1."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the rule for rectangular matrices, if matrix A is 5 by 7, what must be the number of rows in matrix B for multiplication to be possible?",
+    "answer": "7",
+    "evidence_hint": "Rule: 'the number of columns in A has to equal the number of rows in B'. A has 7 columns, so B must have 7 rows."
+  },
+  {
+    "level": "L3",
+    "question": "If matrix A is m by n and matrix B is n by p, how many total entries will the product matrix AB have?",
+    "answer": "m times p entries",
+    "evidence_hint": "Text says 'The product AB will be m by p', meaning it has m rows and p columns, totaling m*p entries."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, how many total elements are depicted in matrix A?",
+    "answer": "12 elements",
+    "evidence_hint": "Matrix A is 3 by 4, so 3 * 4 = 12 elements."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, how many total elements are depicted in matrix B?",
+    "answer": "8 elements",
+    "evidence_hint": "Matrix B is 4 by 2, so 4 * 2 = 8 elements."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, how many total elements are depicted in matrix AB?",
+    "answer": "6 elements",
+    "evidence_hint": "Matrix AB is 3 by 2, so 3 * 2 = 6 elements (5 asterisks + 1 circled element)."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the elements in the first row of matrix A in Example 1.",
+    "answer": "5",
+    "evidence_hint": "First row is [2, 3]. 2 + 3 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the elements in the second row of matrix A in Example 1.",
+    "answer": "4",
+    "evidence_hint": "Second row is [4, 0]. 4 + 0 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the elements in the first column of matrix B in Example 1.",
+    "answer": "6",
+    "evidence_hint": "First column is [1, 5]^T. 1 + 5 = 6."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the elements in the second column of matrix B in Example 1.",
+    "answer": "1",
+    "evidence_hint": "Second column is [2, -1]^T. 2 + (-1) = 1."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the elements in the first row of the product matrix AB in Example 1.",
+    "answer": "18",
+    "evidence_hint": "First row is [17, 1, 0]. 17 + 1 + 0 = 18."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the elements in the second row of the product matrix AB in Example 1.",
+    "answer": "12",
+    "evidence_hint": "Second row is [4, 8, 0]. 4 + 8 + 0 = 12."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, which entry in matrix AB is the largest?",
+    "answer": "17, located at the first row, first column.",
+    "evidence_hint": "Matrix AB elements are 17, 1, 0, 4, 8, 0. 17 is the largest."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, which entry in matrix AB is the smallest?",
+    "answer": "0, located in the third column.",
+    "evidence_hint": "Matrix AB elements are 17, 1, 0, 4, 8, 0. 0 is the smallest."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of columns in matrix A and matrix B in Example 1.",
+    "answer": "Matrix A has 2 columns, while matrix B has 3 columns.",
+    "evidence_hint": "Visual inspection of dimensions: A is 2x2, B is 2x3."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of rows in matrix A and matrix B in Example 1.",
+    "answer": "Both matrix A and matrix B have exactly 2 rows.",
+    "evidence_hint": "Visual inspection of dimensions: A is 2x2, B is 2x3."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, what is the ratio of rows in matrix A to rows in matrix B?",
+    "answer": "3 to 4",
+    "evidence_hint": "Matrix A has 3 rows, Matrix B has 4 rows."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, what is the ratio of columns in matrix A to columns in matrix B?",
+    "answer": "4 to 2 (or 2 to 1)",
+    "evidence_hint": "Matrix A has 4 columns, Matrix B has 2 columns."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Equation 6, how many multiplications are required to compute a single entry of AB when A has 4 columns?",
+    "answer": "4 multiplications",
+    "evidence_hint": "Equation 6 shows 4 terms being multiplied: a31*b12, a32*b22, a33*b32, a34*b42."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Equation 6, how many additions are required to compute a single entry of AB when A has 4 columns?",
+    "answer": "3 additions",
+    "evidence_hint": "Equation 6 shows 4 terms added together, requiring 3 '+' operations."
+  },
+  {
+    "level": "L3",
+    "question": "If the third column of B in Example 1 was changed to [1, 1]^T, what would be the new third column of AB?",
+    "answer": "[5, 4]^T",
+    "evidence_hint": "Inner product of A rows with [1, 1]^T: (2)(1)+(3)(1)=5, (4)(1)+(0)(1)=4."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the inner product of the second row of A and the first column of B?",
+    "answer": "4",
+    "evidence_hint": "Row 2 of A is [4, 0], Col 1 of B is [1, 5]^T. (4)(1) + (0)(5) = 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the inner product of the first row of A and the second column of B?",
+    "answer": "1",
+    "evidence_hint": "Row 1 of A is [2, 3], Col 2 of B is [2, -1]^T. (2)(2) + (3)(-1) = 1."
+  },
+  {
+    "level": "L3",
+    "question": "How does the number of elements in a row of matrix A in Figure 1.7 compare to the number of elements in a column of matrix B?",
+    "answer": "They are equal, both having 4 elements.",
+    "evidence_hint": "Row 3 of A has 4 elements (a31 to a34). Column 2 of B has 4 elements (b12 to b42)."
+  },
+  {
+    "level": "L3",
+    "question": "What visual cue in Figure 1.7 indicates the flow of calculation for the entry (AB)32?",
+    "answer": "Arrows pointing from the circled row in A and the circled column in B to the circled entry in AB.",
+    "evidence_hint": "Visual inspection of the diagram in Figure 1.7."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, is matrix A a square matrix based on its dimensions?",
+    "answer": "Yes, it is a 2 by 2 square matrix.",
+    "evidence_hint": "Matrix A has 2 rows and 2 columns."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, is matrix B a square matrix based on its dimensions?",
+    "answer": "No, it is a 2 by 3 rectangular matrix.",
+    "evidence_hint": "Matrix B has 2 rows and 3 columns, so it is not square."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, if two square matrices are multiplied, what must be true about their shapes?",
+    "answer": "They must have the same size.",
+    "evidence_hint": "Second paragraph: 'If they are square, they must have the same size.'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural relationship between the subscript of an element in A and its position in Figure 1.7?",
+    "answer": "The first digit is the row number and the second digit is the column number.",
+    "evidence_hint": "Element a31 is in row 3, column 1. Element a12 is in row 1, column 2."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 6, what pattern do the subscripts of 'a' follow?",
+    "answer": "The row index is constant at 3, while the column index increases from 1 to 4.",
+    "evidence_hint": "Subscripts are 31, 32, 33, 34."
+  },
+  {
+    "level": "L3",
+    "question": "In Equation 6, what pattern do the subscripts of 'b' follow?",
+    "answer": "The row index increases from 1 to 4, while the column index is constant at 2.",
+    "evidence_hint": "Subscripts are 12, 22, 32, 42."
+  },
+  {
+    "level": "L3",
+    "question": "If matrix A in Figure 1.7 was 3 by 5, what would the dimensions of matrix B need to be to produce a 3 by 2 matrix AB?",
+    "answer": "5 by 2",
+    "evidence_hint": "A is 3x5. To get AB as 3x2, B must be 5x2 (inner dimensions must match)."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the difference between the largest and smallest elements in matrix A?",
+    "answer": "4",
+    "evidence_hint": "Largest is 4, smallest is 0. 4 - 0 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the difference between the largest and smallest elements in matrix B?",
+    "answer": "6",
+    "evidence_hint": "Largest is 5, smallest is -1. 5 - (-1) = 6."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the difference between the largest and smallest elements in matrix AB?",
+    "answer": "17",
+    "evidence_hint": "Largest is 17, smallest is 0. 17 - 0 = 17."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text, if matrix A multiplies each column of B separately, how many separate matrix-vector multiplications occur in Example 1?",
+    "answer": "Three, one for each column of B.",
+    "evidence_hint": "Text says 'B consists of three columns side by side, and A multiplies each column separately.'"
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, how many elements in matrix A are NOT circled?",
+    "answer": "8 elements",
+    "evidence_hint": "Total 12 elements, 4 are circled in row 3. 12 - 4 = 8."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, how many elements in matrix B are NOT circled?",
+    "answer": "4 elements",
+    "evidence_hint": "Total 8 elements, 4 are circled in column 2. 8 - 4 = 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the product of the elements on the main diagonal of matrix A?",
+    "answer": "0",
+    "evidence_hint": "Main diagonal elements are 2 and 0. 2 * 0 = 0."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the product of the elements on the main diagonal of matrix AB?",
+    "answer": "136",
+    "evidence_hint": "Main diagonal elements are 17 and 8. 17 * 8 = 136."
+  },
+  {
+    "level": "L3",
+    "question": "If the entry 17 in Example 1 was calculated as (2)(1) + (3)(5), what would the entry be if the first row of A was [3, 2]?",
+    "answer": "13",
+    "evidence_hint": "Calculation: (3)(1) + (2)(5) = 3 + 10 = 13."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'Multiplication by columns' equation, if A is a 3x3 matrix, what are the dimensions of the vector [b1, b2, b3]^T?",
+    "answer": "3 by 1",
+    "evidence_hint": "It is a column vector with 3 elements, so it is 3 rows by 1 column."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, which row of matrix A would be used to calculate the entry (AB)12?",
+    "answer": "Row 1",
+    "evidence_hint": "The first index of the entry indicates the row of A used. For (AB)12, it's row 1."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, which column of matrix B would be used to calculate the entry (AB)31?",
+    "answer": "Column 1",
+    "evidence_hint": "The second index of the entry indicates the column of B used. For (AB)31, it's column 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of arithmetic operations (multiplications and additions) shown explicitly in Equation 6?",
+    "answer": "7 operations (4 multiplications and 3 additions)",
+    "evidence_hint": "Equation 6: a31b12 (mult 1) + (add 1) a32b22 (mult 2) + (add 2) a33b32 (mult 3) + (add 3) a34b42 (mult 4)."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, how many zero entries are present across all three matrices (A, B, AB)?",
+    "answer": "5 zero entries",
+    "evidence_hint": "A has one 0. B has two 0s. AB has two 0s. Total = 1 + 2 + 2 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, how many negative entries are present across all three matrices?",
+    "answer": "1 negative entry",
+    "evidence_hint": "Only matrix B has a negative entry (-1). Matrices A and AB have none."
+  },
+  {
+    "level": "L3",
+    "question": "If matrix A is m by n, and the product AB is m by p, what determines the value of p?",
+    "answer": "The number of columns in matrix B.",
+    "evidence_hint": "Text: 'If A is m by n, and B is n by p... The product AB will be m by p.' p comes from B's columns."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, 'Every column of AB is a combination of the columns of A.' In Example 1, what are the weights of this combination for the first column of AB?",
+    "answer": "The weights are the entries of the first column of B: 1 and 5.",
+    "evidence_hint": "Text says 'columns of A are multiplied by the entries in B'. First column of B is [1, 5]^T."
+  },
+  {
+    "level": "L3",
+    "question": "In Figure 1.7, if matrix A had one more row, what would be the new dimensions of matrix AB?",
+    "answer": "4 by 2",
+    "evidence_hint": "A becomes 4x4. B is 4x2. Product AB becomes 4x2."
+  },
+  {
+    "level": "L3",
+    "question": "In Example 1, what is the sum of all elements in matrix AB?",
+    "answer": "30",
+    "evidence_hint": "Elements are 17, 1, 0, 4, 8, 0. Sum = 17 + 1 + 4 + 8 = 30."
+  }
+]

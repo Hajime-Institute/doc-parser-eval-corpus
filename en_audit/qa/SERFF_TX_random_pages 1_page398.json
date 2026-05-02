@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What state is listed at the top of the document?",
+    "answer": "TEXAS",
+    "evidence_hint": "Top header box, first line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "AMERICAN MODERN LLOYDS INSURANCE COMPANY",
+    "evidence_hint": "Top header box, second line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the program?",
+    "answer": "RIDERS CHOICE PROGRAM",
+    "evidence_hint": "Top header box, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "HOMEOWNER DISCOUNT FACTORS",
+    "evidence_hint": "Centered text below the header box."
+  },
+  {
+    "level": "L1",
+    "question": "What is the effective date of the document?",
+    "answer": "12/02/2014",
+    "evidence_hint": "Footer text at the bottom center."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page identifier?",
+    "answer": "PAGE HDF-1",
+    "evidence_hint": "Footer text at the bottom right."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for BI?",
+    "answer": "10%",
+    "evidence_hint": "First column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for PD?",
+    "answer": "10%",
+    "evidence_hint": "Second column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for PL?",
+    "answer": "10%",
+    "evidence_hint": "Third column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for MP?",
+    "answer": "10%",
+    "evidence_hint": "Fourth column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for PIP?",
+    "answer": "10%",
+    "evidence_hint": "Fifth column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for UM?",
+    "answer": "10%",
+    "evidence_hint": "Sixth column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for UMPD?",
+    "answer": "10%",
+    "evidence_hint": "Seventh column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for Comp?",
+    "answer": "10%",
+    "evidence_hint": "Eighth column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for Coll?",
+    "answer": "10%",
+    "evidence_hint": "Ninth column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the discount factor for Accessories?",
+    "answer": "10%",
+    "evidence_hint": "Tenth column in the table."
+  },
+  {
+    "level": "L1",
+    "question": "What word precedes 'DISCOUNT FACTORS' in the footer?",
+    "answer": "HOMEOWNER",
+    "evidence_hint": "Footer text at the bottom left."
+  },
+  {
+    "level": "L1",
+    "question": "What word precedes 'CHOICE PROGRAM' in the header?",
+    "answer": "RIDERS",
+    "evidence_hint": "Top header box, third line."
+  },
+  {
+    "level": "L1",
+    "question": "What type of company is American Modern Lloyds?",
+    "answer": "INSURANCE COMPANY",
+    "evidence_hint": "Top header box, second line."
+  },
+  {
+    "level": "L1",
+    "question": "What text appears immediately before the date '12/02/2014'?",
+    "answer": "EFFECTIVE DATE:",
+    "evidence_hint": "Footer text at the bottom center."
+  },
+  {
+    "level": "L2",
+    "question": "What program and state are associated with the Homeowner Discount Factors?",
+    "answer": "RIDERS CHOICE PROGRAM in TEXAS.",
+    "evidence_hint": "Top header box combining lines 1 and 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the effective date for the American Modern Lloyds Insurance Company document?",
+    "answer": "12/02/2014",
+    "evidence_hint": "Combines company name in header with effective date in footer."
+  },
+  {
+    "level": "L2",
+    "question": "What are the discount factors for both UM and UMPD?",
+    "answer": "10% for both.",
+    "evidence_hint": "Table columns 6 and 7."
+  },
+  {
+    "level": "L2",
+    "question": "Which company provides the Riders Choice Program in Texas?",
+    "answer": "AMERICAN MODERN LLOYDS INSURANCE COMPANY",
+    "evidence_hint": "Top header box combining lines 1, 2, and 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the category listed immediately after MP?",
+    "answer": "10% (for PIP).",
+    "evidence_hint": "Table columns 4 and 5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the category listed immediately before Comp?",
+    "answer": "10% (for UMPD).",
+    "evidence_hint": "Table columns 7 and 8."
+  },
+  {
+    "level": "L2",
+    "question": "What document title is listed in both the center of the page and the bottom left?",
+    "answer": "HOMEOWNER DISCOUNT FACTORS",
+    "evidence_hint": "Center title and bottom left footer."
+  },
+  {
+    "level": "L2",
+    "question": "What are the first and last column headers in the discount table?",
+    "answer": "BI and Accessories.",
+    "evidence_hint": "Table headers, columns 1 and 10."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the first column, BI?",
+    "answer": "10%",
+    "evidence_hint": "Table column 1 header and value."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the last column, Accessories?",
+    "answer": "10%",
+    "evidence_hint": "Table column 10 header and value."
+  },
+  {
+    "level": "L2",
+    "question": "What are the headers for the three columns located between PIP and Coll?",
+    "answer": "UM, UMPD, and Comp.",
+    "evidence_hint": "Table headers, columns 6, 7, and 8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for PL, and what is the effective date of this rate?",
+    "answer": "10%, effective 12/02/2014.",
+    "evidence_hint": "Table column 3 and footer effective date."
+  },
+  {
+    "level": "L2",
+    "question": "What program is listed under the insurance company name in the dotted header box?",
+    "answer": "RIDERS CHOICE PROGRAM",
+    "evidence_hint": "Header box, lines 2 and 3."
+  },
+  {
+    "level": "L2",
+    "question": "What state is listed above the insurance company name in the dotted header box?",
+    "answer": "TEXAS",
+    "evidence_hint": "Header box, lines 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "What are the discount factors for the columns PD and Coll?",
+    "answer": "10% and 10%.",
+    "evidence_hint": "Table columns 2 and 9."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column located exactly in the middle of PL and PIP?",
+    "answer": "10% (for MP).",
+    "evidence_hint": "Table columns 3, 4, and 5."
+  },
+  {
+    "level": "L2",
+    "question": "What are the column headers that start with the letter 'P'?",
+    "answer": "PD, PL, and PIP.",
+    "evidence_hint": "Table headers scanning for 'P'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the column headers that start with the letter 'C'?",
+    "answer": "Comp and Coll.",
+    "evidence_hint": "Table headers scanning for 'C'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column header that is the longest word?",
+    "answer": "10% (for Accessories).",
+    "evidence_hint": "Table headers, identifying 'Accessories' as the longest."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column headers that contain exactly four letters?",
+    "answer": "10% (for UMPD and Comp).",
+    "evidence_hint": "Table headers, identifying 'UMPD' and 'Comp'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column header that contains exactly three letters?",
+    "answer": "10% (for PIP).",
+    "evidence_hint": "Table headers, identifying 'PIP'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column header that contains exactly two letters starting with U?",
+    "answer": "10% (for UM).",
+    "evidence_hint": "Table headers, identifying 'UM'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column headers that contain exactly two letters starting with P?",
+    "answer": "10% (for PD and PL).",
+    "evidence_hint": "Table headers, identifying 'PD' and 'PL'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column header that contains exactly two letters starting with M?",
+    "answer": "10% (for MP).",
+    "evidence_hint": "Table headers, identifying 'MP'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column header that contains exactly two letters starting with B?",
+    "answer": "10% (for BI).",
+    "evidence_hint": "Table headers, identifying 'BI'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the effective date of the Homeowner Discount Factors on PAGE HDF-1?",
+    "answer": "12/02/2014",
+    "evidence_hint": "Footer combining effective date and page number."
+  },
+  {
+    "level": "L2",
+    "question": "What company's Homeowner Discount Factors are shown for the Riders Choice Program?",
+    "answer": "AMERICAN MODERN LLOYDS INSURANCE COMPANY",
+    "evidence_hint": "Header box and main title."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column positioned to the left of PD?",
+    "answer": "10% (for BI).",
+    "evidence_hint": "Table columns 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "What is the discount factor for the column positioned to the right of Coll?",
+    "answer": "10% (for Accessories).",
+    "evidence_hint": "Table columns 9 and 10."
+  },
+  {
+    "level": "L2",
+    "question": "What are the discount factors for the two columns that contain the exact string 'UM'?",
+    "answer": "10% for UM and 10% for UMPD.",
+    "evidence_hint": "Table headers, identifying 'UM' and 'UMPD'."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are present in the Homeowner Discount Factors table?",
+    "answer": "10 columns.",
+    "evidence_hint": "Counting the columns in the table."
+  },
+  {
+    "level": "L3",
+    "question": "Are all the discount factors in the table identical?",
+    "answer": "Yes, they are all 10%.",
+    "evidence_hint": "Comparing all values in the single data row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount percentages for BI, PD, and PL?",
+    "answer": "30%",
+    "evidence_hint": "Adding 10% + 10% + 10% from the first three columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average discount factor across all categories in the table?",
+    "answer": "10%",
+    "evidence_hint": "Calculating the average of ten 10% values."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder qualifies for the BI and PD discounts, what is the total combined percentage discount they receive based on the table?",
+    "answer": "20%",
+    "evidence_hint": "Adding 10% (BI) + 10% (PD)."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns have a discount factor greater than 10%?",
+    "answer": "0 columns.",
+    "evidence_hint": "Evaluating all table values; none exceed 10%."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns have a discount factor less than 10%?",
+    "answer": "0 columns.",
+    "evidence_hint": "Evaluating all table values; none are below 10%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Comp discount to the Coll discount?",
+    "answer": "1:1 (or 10% to 10%).",
+    "evidence_hint": "Comparing the 10% value of Comp to the 10% value of Coll."
+  },
+  {
+    "level": "L3",
+    "question": "How many column headers consist of exactly two letters?",
+    "answer": "5 columns (BI, PD, PL, MP, UM).",
+    "evidence_hint": "Counting headers with string length of 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many column headers consist of exactly three letters?",
+    "answer": "1 column (PIP).",
+    "evidence_hint": "Counting headers with string length of 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many column headers consist of exactly four letters?",
+    "answer": "2 columns (UMPD, Comp).",
+    "evidence_hint": "Counting headers with string length of 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many column headers consist of more than four letters?",
+    "answer": "2 columns (Coll, Accessories).",
+    "evidence_hint": "Counting headers with string length > 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of all discount percentages shown in the table?",
+    "answer": "100%",
+    "evidence_hint": "Adding 10% across 10 columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which column header is positioned exactly fifth from the left?",
+    "answer": "PIP",
+    "evidence_hint": "Counting columns from left to right."
+  },
+  {
+    "level": "L3",
+    "question": "Which column header is positioned exactly fifth from the right?",
+    "answer": "UM",
+    "evidence_hint": "Counting columns from right to left."
+  },
+  {
+    "level": "L3",
+    "question": "Is the discount factor for Accessories higher, lower, or equal to the discount factor for BI?",
+    "answer": "Equal.",
+    "evidence_hint": "Comparing 10% (Accessories) to 10% (BI)."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data values are beneath the column headers in the table?",
+    "answer": "1 row.",
+    "evidence_hint": "Counting the structural rows containing data."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in percentage between the highest and lowest discount factors in the table?",
+    "answer": "0%",
+    "evidence_hint": "Subtracting 10% (lowest) from 10% (highest)."
+  },
+  {
+    "level": "L3",
+    "question": "If the discount factor for UM was doubled, what would it be?",
+    "answer": "20%",
+    "evidence_hint": "Multiplying the UM value (10%) by 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the numerical values (excluding the % sign) of the BI and PD discount factors?",
+    "answer": "100",
+    "evidence_hint": "Multiplying 10 by 10."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the insurance company's name?",
+    "answer": "5 words.",
+    "evidence_hint": "Counting words in 'AMERICAN MODERN LLOYDS INSURANCE COMPANY'."
+  },
+  {
+    "level": "L3",
+    "question": "How many words are in the program's name?",
+    "answer": "3 words.",
+    "evidence_hint": "Counting words in 'RIDERS CHOICE PROGRAM'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the phrase 'HOMEOWNER DISCOUNT FACTORS' appear on the page?",
+    "answer": "2 times.",
+    "evidence_hint": "Counting occurrences: once as the main title, once in the footer."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of letters in the longest column header?",
+    "answer": "11 letters.",
+    "evidence_hint": "Counting characters in 'Accessories'."
+  },
+  {
+    "level": "L3",
+    "question": "Does the table contain any discount factors that are not expressed as a percentage?",
+    "answer": "No, all values include a % sign.",
+    "evidence_hint": "Checking the format of all 10 data cells."
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the 'Comp' column relative to the 'Coll' column?",
+    "answer": "It is immediately to the left of Coll.",
+    "evidence_hint": "Analyzing spatial relationship between columns 8 and 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the position of the 'MP' column relative to the 'PL' column?",
+    "answer": "It is immediately to the right of PL.",
+    "evidence_hint": "Analyzing spatial relationship between columns 3 and 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns separate BI and PIP?",
+    "answer": "3 columns (PD, PL, MP).",
+    "evidence_hint": "Counting columns between column 1 and column 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns separate UM and Accessories?",
+    "answer": "3 columns (UMPD, Comp, Coll).",
+    "evidence_hint": "Counting columns between column 6 and column 10."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer gets discounts for all categories starting with 'P', what is the total discount percentage?",
+    "answer": "30%",
+    "evidence_hint": "Adding 10% for PD, PL, and PIP."
+  },
+  {
+    "level": "L3",
+    "question": "If a customer gets discounts for all categories starting with 'C', what is the total discount percentage?",
+    "answer": "20%",
+    "evidence_hint": "Adding 10% for Comp and Coll."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined discount percentage for the first half (first 5 columns) of the table?",
+    "answer": "50%",
+    "evidence_hint": "Adding 10% five times for columns 1-5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined discount percentage for the second half (last 5 columns) of the table?",
+    "answer": "50%",
+    "evidence_hint": "Adding 10% five times for columns 6-10."
+  },
+  {
+    "level": "L3",
+    "question": "Is the table oriented vertically or horizontally?",
+    "answer": "Horizontally.",
+    "evidence_hint": "Observing the layout of 10 columns and 1 row."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct numerical values appear in the table's data cells?",
+    "answer": "1 distinct value (10%).",
+    "evidence_hint": "Evaluating the set of unique values in the data row."
+  },
+  {
+    "level": "L3",
+    "question": "What year is indicated in the effective date?",
+    "answer": "2014",
+    "evidence_hint": "Extracting the year from '12/02/2014'."
+  },
+  {
+    "level": "L3",
+    "question": "What month is indicated in the effective date?",
+    "answer": "12 (December)",
+    "evidence_hint": "Extracting the month from '12/02/2014'."
+  },
+  {
+    "level": "L3",
+    "question": "What day of the month is indicated in the effective date?",
+    "answer": "02 (2nd)",
+    "evidence_hint": "Extracting the day from '12/02/2014'."
+  },
+  {
+    "level": "L3",
+    "question": "How many characters (including the hyphen) are in the page identifier 'HDF-1'?",
+    "answer": "5 characters.",
+    "evidence_hint": "Counting characters in the string 'HDF-1'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for the columns whose headers start with the letter 'M'?",
+    "answer": "10%",
+    "evidence_hint": "Identifying MP as the only column starting with M, value is 10%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for the columns whose headers start with the letter 'U'?",
+    "answer": "20%",
+    "evidence_hint": "Identifying UM and UMPD, adding 10% + 10%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for the columns whose headers start with the letter 'C'?",
+    "answer": "20%",
+    "evidence_hint": "Identifying Comp and Coll, adding 10% + 10%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the discount factors for the columns whose headers start with the letter 'A'?",
+    "answer": "10%",
+    "evidence_hint": "Identifying Accessories, value is 10%."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any columns in the table that represent a 0% discount?",
+    "answer": "No.",
+    "evidence_hint": "Checking all values; all are 10%."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any columns in the table that represent a discount greater than 15%?",
+    "answer": "No.",
+    "evidence_hint": "Checking all values; all are 10%."
+  },
+  {
+    "level": "L3",
+    "question": "If the base rate is multiplied by the BI discount factor, what decimal is used for the multiplication?",
+    "answer": "0.10",
+    "evidence_hint": "Converting 10% to a decimal."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are located to the right of the PIP column?",
+    "answer": "5 columns.",
+    "evidence_hint": "Counting columns 6 through 10."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns are located to the left of the UM column?",
+    "answer": "5 columns.",
+    "evidence_hint": "Counting columns 1 through 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the median discount factor of all the columns in the table?",
+    "answer": "10%",
+    "evidence_hint": "Calculating the median of ten 10% values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the mode of the discount factors in the table?",
+    "answer": "10%",
+    "evidence_hint": "Identifying the most frequent value among the data cells."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the part number of the MOSFET described in the document?",
+    "answer": "AONR32314",
+    "evidence_hint": "Top right corner and Orderable Part Number table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the VDS value listed in the Product Summary?",
+    "answer": "30V",
+    "evidence_hint": "Product Summary section, VDS row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the ID at VGS=10V?",
+    "answer": "30A",
+    "evidence_hint": "Product Summary section, ID (at VGS=10V) row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RDS(ON) at VGS=10V?",
+    "answer": "< 8.7mΩ",
+    "evidence_hint": "Product Summary section, RDS(ON) (at VGS=10V) row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RDS(ON) at VGS=4.5V?",
+    "answer": "< 12.3mΩ",
+    "evidence_hint": "Product Summary section, RDS(ON) (at VGS=4.5V) row."
+  },
+  {
+    "level": "L1",
+    "question": "Name one application listed for this MOSFET.",
+    "answer": "Notebook AC-in load switch or Battery protection charge/discharge.",
+    "evidence_hint": "Applications section."
+  },
+  {
+    "level": "L1",
+    "question": "What package type is specified for the AONR32314?",
+    "answer": "DFN 3X3",
+    "evidence_hint": "Orderable Part Number table, Package Type column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the minimum order quantity for this part?",
+    "answer": "3000",
+    "evidence_hint": "Orderable Part Number table, Minimum Order Quantity column."
+  },
+  {
+    "level": "L1",
+    "question": "What form is the product shipped in?",
+    "answer": "Tape & Reel",
+    "evidence_hint": "Orderable Part Number table, Form column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum Drain-Source Voltage in the Absolute Maximum Ratings?",
+    "answer": "30 V",
+    "evidence_hint": "Absolute Maximum Ratings table, Drain-Source Voltage row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum Gate-Source Voltage?",
+    "answer": "±20 V",
+    "evidence_hint": "Absolute Maximum Ratings table, Gate-Source Voltage row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum Pulsed Drain Current?",
+    "answer": "90 A",
+    "evidence_hint": "Absolute Maximum Ratings table, Pulsed Drain Current row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Avalanche Current maximum value?",
+    "answer": "33 A",
+    "evidence_hint": "Absolute Maximum Ratings table, Avalanche Current row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Avalanche energy for L=0.05mH?",
+    "answer": "27 mJ",
+    "evidence_hint": "Absolute Maximum Ratings table, Avalanche energy row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Junction and Storage Temperature Range?",
+    "answer": "-55 to 150 °C",
+    "evidence_hint": "Absolute Maximum Ratings table, Junction and Storage Temperature Range row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the typical Maximum Junction-to-Case thermal resistance?",
+    "answer": "4.2 °C/W",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Case row, Typ column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value for Maximum Junction-to-Ambient (t ≤ 10s)?",
+    "answer": "30 °C/W",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Ambient (t ≤ 10s) row, Max column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document revision and date?",
+    "answer": "Rev.2.0: March 2018",
+    "evidence_hint": "Footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the company's website URL?",
+    "answer": "www.aosmd.com",
+    "evidence_hint": "Footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the product is UIS Tested?",
+    "answer": "100%",
+    "evidence_hint": "Text below Product Summary."
+  },
+  {
+    "level": "L2",
+    "question": "What is the continuous drain current (ID) at TC=100°C?",
+    "answer": "25.5 A",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current row, TC=100°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the continuous drain current (IDSM) at TA=70°C?",
+    "answer": "13.5 A",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current row, TA=70°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power dissipation (PD) at TC=25°C?",
+    "answer": "24 W",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation row, TC=25°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power dissipation (PDSM) at TA=25°C?",
+    "answer": "4.1 W",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation row, TA=25°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Maximum Junction-to-Case thermal resistance?",
+    "answer": "RqJC",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Case row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum value for Maximum Junction-to-Ambient (Steady-State)?",
+    "answer": "60 °C/W",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Ambient (Steady-State) row, Max column."
+  },
+  {
+    "level": "L2",
+    "question": "Which pins correspond to the Source (S) in the Top View pinout?",
+    "answer": "Pins 1, 2, and 3.",
+    "evidence_hint": "Top View pinout diagram showing S at pins 1, 2, 3."
+  },
+  {
+    "level": "L2",
+    "question": "Which pin corresponds to the Gate (G) in the Top View pinout?",
+    "answer": "Pin 4.",
+    "evidence_hint": "Top View pinout diagram showing G at pin 4."
+  },
+  {
+    "level": "L2",
+    "question": "Which pins correspond to the Drain (D) in the Top View pinout?",
+    "answer": "Pins 5, 6, 7, and 8.",
+    "evidence_hint": "Top View pinout diagram showing D at pins 5, 6, 7, 8."
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical value for Maximum Junction-to-Ambient (Steady-State)?",
+    "answer": "47 °C/W",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Ambient (Steady-State) row, Typ column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the maximum value for Maximum Junction-to-Case (Steady-State)?",
+    "answer": "5.2 °C/W",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Case row, Max column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Avalanche energy?",
+    "answer": "EAS",
+    "evidence_hint": "Absolute Maximum Ratings table, Avalanche energy row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Pulsed Drain Current?",
+    "answer": "IDM",
+    "evidence_hint": "Absolute Maximum Ratings table, Pulsed Drain Current row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Junction and Storage Temperature Range?",
+    "answer": "TJ, TSTG",
+    "evidence_hint": "Absolute Maximum Ratings table, Junction and Storage Temperature Range row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power dissipation (PD) at TC=100°C?",
+    "answer": "9.6 W",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation row, TC=100°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power dissipation (PDSM) at TA=70°C?",
+    "answer": "2.6 W",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation row, TA=70°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the continuous drain current (ID) at TC=25°C?",
+    "answer": "30 A",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current row, TC=25°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the continuous drain current (IDSM) at TA=25°C?",
+    "answer": "17 A",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current row, TA=25°C sub-row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the typical value for Maximum Junction-to-Ambient (t ≤ 10s)?",
+    "answer": "24 °C/W",
+    "evidence_hint": "Thermal Characteristics table, Maximum Junction-to-Ambient (t ≤ 10s) row, Typ column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Avalanche Current?",
+    "answer": "IAS",
+    "evidence_hint": "Absolute Maximum Ratings table, Avalanche Current row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What condition is specified for the Avalanche energy of 27 mJ?",
+    "answer": "L=0.05mH",
+    "evidence_hint": "Absolute Maximum Ratings table, Avalanche energy row, Parameter column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Continuous Drain Current at TA=25°C?",
+    "answer": "IDSM",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Continuous Drain Current at TC=25°C?",
+    "answer": "ID",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Power Dissipation at TC=25°C?",
+    "answer": "PD",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the symbol for Power Dissipation at TA=25°C?",
+    "answer": "PDSM",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation row, Symbol column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for Avalanche energy?",
+    "answer": "mJ",
+    "evidence_hint": "Absolute Maximum Ratings table, Avalanche energy row, Units column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for Power Dissipation?",
+    "answer": "W",
+    "evidence_hint": "Absolute Maximum Ratings table, Power Dissipation rows, Units column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for Thermal Characteristics parameters?",
+    "answer": "°C/W",
+    "evidence_hint": "Thermal Characteristics table, Units column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for Junction and Storage Temperature Range?",
+    "answer": "°C",
+    "evidence_hint": "Absolute Maximum Ratings table, Junction and Storage Temperature Range row, Units column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the unit for Continuous Drain Current?",
+    "answer": "A",
+    "evidence_hint": "Absolute Maximum Ratings table, Continuous Drain Current rows, Units column."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the continuous drain current (ID) decrease when the case temperature increases from 25°C to 100°C?",
+    "answer": "It decreases by 4.5 A, from 30 A to 25.5 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, ID values at TC=25°C and TC=100°C."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the continuous drain current (IDSM) decrease when the ambient temperature increases from 25°C to 70°C?",
+    "answer": "It decreases by 3.5 A, from 17 A to 13.5 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, IDSM values at TA=25°C and TA=70°C."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum Pulsed Drain Current to the maximum Continuous Drain Current (ID) at TC=25°C?",
+    "answer": "The ratio is 3:1, as IDM is 90 A and ID is 30 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, IDM and ID at TC=25°C."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the power dissipation (PD) drop when the case temperature rises from 25°C to 100°C?",
+    "answer": "It drops by 14.4 W, from 24 W to 9.6 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD values at TC=25°C and TC=100°C."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the power dissipation (PDSM) drop when the ambient temperature rises from 25°C to 70°C?",
+    "answer": "It drops by 1.5 W, from 4.1 W to 2.6 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, PDSM values at TA=25°C and TA=70°C."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the typical thermal resistance of Junction-to-Ambient (t ≤ 10s) and Junction-to-Ambient (Steady-State). Which is higher and by how much?",
+    "answer": "Steady-State is higher by 23 °C/W, being 47 °C/W compared to 24 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, Typ column for RqJA."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the maximum thermal resistance of Junction-to-Ambient (t ≤ 10s) and Junction-to-Ambient (Steady-State). Which is higher and by how much?",
+    "answer": "Steady-State is higher by 30 °C/W, being 60 °C/W compared to 30 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, Max column for RqJA."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the typical and maximum values for Maximum Junction-to-Case (Steady-State)?",
+    "answer": "The difference is 1.0 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, RqJC row, Typ and Max columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the typical and maximum values for Maximum Junction-to-Ambient (t ≤ 10s)?",
+    "answer": "The difference is 6 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, RqJA (t ≤ 10s) row, Typ and Max columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the typical and maximum values for Maximum Junction-to-Ambient (Steady-State)?",
+    "answer": "The difference is 13 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, RqJA (Steady-State) row, Typ and Max columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which thermal characteristic has the lowest typical value?",
+    "answer": "Maximum Junction-to-Case (Steady-State) with a typical value of 4.2 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, Typ column comparison."
+  },
+  {
+    "level": "L3",
+    "question": "Which thermal characteristic has the highest maximum value?",
+    "answer": "Maximum Junction-to-Ambient (Steady-State) with a maximum value of 60 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, Max column comparison."
+  },
+  {
+    "level": "L3",
+    "question": "Is the RDS(ON) higher at VGS=10V or VGS=4.5V?",
+    "answer": "It is higher at VGS=4.5V, being < 12.3mΩ compared to < 8.7mΩ.",
+    "evidence_hint": "Product Summary section, RDS(ON) values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the specified maximum RDS(ON) between VGS=4.5V and VGS=10V?",
+    "answer": "The difference is 3.6mΩ.",
+    "evidence_hint": "Product Summary section, RDS(ON) values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are dedicated to the Drain in the DFN 3x3 package?",
+    "answer": "Four pins: 5, 6, 7, and 8.",
+    "evidence_hint": "Top View pinout diagram."
+  },
+  {
+    "level": "L3",
+    "question": "How many pins are dedicated to the Source in the DFN 3x3 package?",
+    "answer": "Three pins: 1, 2, and 3.",
+    "evidence_hint": "Top View pinout diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of pins shown in the Top View pinout diagram?",
+    "answer": "Eight pins.",
+    "evidence_hint": "Top View pinout diagram numbering."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter has a higher maximum current rating: Avalanche Current or Continuous Drain Current (ID) at TC=25°C?",
+    "answer": "Avalanche Current is higher at 33 A, compared to 30 A for ID.",
+    "evidence_hint": "Absolute Maximum Ratings table, IAS and ID values."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter has a higher maximum current rating: Continuous Drain Current (ID) at TC=100°C or Continuous Drain Current (IDSM) at TA=25°C?",
+    "answer": "Continuous Drain Current (ID) at TC=100°C is higher at 25.5 A, compared to 17 A for IDSM.",
+    "evidence_hint": "Absolute Maximum Ratings table, ID and IDSM values."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total power dissipation if two of these MOSFETs are operating at maximum PD at TC=25°C.",
+    "answer": "The total would be 48 W, as each is 24 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD at TC=25°C multiplied by 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the minimum order quantity is ordered, how many units are received?",
+    "answer": "3000 units.",
+    "evidence_hint": "Orderable Part Number table, Minimum Order Quantity column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total temperature range from the minimum to the maximum Junction and Storage Temperature?",
+    "answer": "The total range is 205 °C, from -55 °C to 150 °C.",
+    "evidence_hint": "Absolute Maximum Ratings table, TJ, TSTG row calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Which power dissipation rating is higher: PD at TC=100°C or PDSM at TA=25°C?",
+    "answer": "PD at TC=100°C is higher at 9.6 W, compared to 4.1 W for PDSM.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD and PDSM values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the typical Maximum Junction-to-Ambient (Steady-State) to the typical Maximum Junction-to-Ambient (t ≤ 10s)?",
+    "answer": "The ratio is approximately 1.96:1, or 47 to 24.",
+    "evidence_hint": "Thermal Characteristics table, Typ column for RqJA."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the maximum Maximum Junction-to-Ambient (Steady-State) to the maximum Maximum Junction-to-Ambient (t ≤ 10s)?",
+    "answer": "The ratio is exactly 2:1, or 60 to 30.",
+    "evidence_hint": "Thermal Characteristics table, Max column for RqJA."
+  },
+  {
+    "level": "L3",
+    "question": "In the Absolute Maximum Ratings, how many parameters are measured in Amperes (A)?",
+    "answer": "Four parameters: Continuous Drain Current (ID), Pulsed Drain Current (IDM), Continuous Drain Current (IDSM), and Avalanche Current (IAS).",
+    "evidence_hint": "Absolute Maximum Ratings table, Units column."
+  },
+  {
+    "level": "L3",
+    "question": "In the Absolute Maximum Ratings, how many parameters are measured in Watts (W)?",
+    "answer": "Two parameters: Power Dissipation (PD) and Power Dissipation (PDSM).",
+    "evidence_hint": "Absolute Maximum Ratings table, Units column."
+  },
+  {
+    "level": "L3",
+    "question": "In the Absolute Maximum Ratings, how many parameters are measured in Volts (V)?",
+    "answer": "Two parameters: Drain-Source Voltage (VDS) and Gate-Source Voltage (VGS).",
+    "evidence_hint": "Absolute Maximum Ratings table, Units column."
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol represents the highest current value in the Absolute Maximum Ratings table?",
+    "answer": "IDM, which is 90 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, Maximum column comparison for A units."
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol represents the lowest current value in the Absolute Maximum Ratings table?",
+    "answer": "IDSM at TA=70°C, which is 13.5 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, Maximum column comparison for A units."
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol represents the highest power value in the Absolute Maximum Ratings table?",
+    "answer": "PD at TC=25°C, which is 24 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, Maximum column comparison for W units."
+  },
+  {
+    "level": "L3",
+    "question": "Which symbol represents the lowest power value in the Absolute Maximum Ratings table?",
+    "answer": "PDSM at TA=70°C, which is 2.6 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, Maximum column comparison for W units."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the pinout, are the Source pins adjacent to each other?",
+    "answer": "Yes, pins 1, 2, and 3 are adjacent.",
+    "evidence_hint": "Top View pinout diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the pinout, are the Drain pins adjacent to each other?",
+    "answer": "Yes, pins 5, 6, 7, and 8 are adjacent.",
+    "evidence_hint": "Top View pinout diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Gate pin adjacent to any Source pins?",
+    "answer": "Yes, pin 4 (Gate) is adjacent to pin 3 (Source).",
+    "evidence_hint": "Top View pinout diagram."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Gate pin adjacent to any Drain pins?",
+    "answer": "Yes, pin 4 (Gate) is adjacent to pin 5 (Drain).",
+    "evidence_hint": "Top View pinout diagram."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the typical thermal resistances for Junction-to-Ambient (t ≤ 10s) and Junction-to-Case (Steady-State)?",
+    "answer": "The sum is 28.2 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, Typ column addition."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the maximum thermal resistances for Junction-to-Ambient (Steady-State) and Junction-to-Case (Steady-State)?",
+    "answer": "The sum is 65.2 °C/W.",
+    "evidence_hint": "Thermal Characteristics table, Max column addition."
+  },
+  {
+    "level": "L3",
+    "question": "If the ambient temperature increases from 25°C to 70°C, what percentage of the original PDSM is retained?",
+    "answer": "Approximately 63.4%, as 2.6 W / 4.1 W = 0.634.",
+    "evidence_hint": "Absolute Maximum Ratings table, PDSM values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "If the case temperature increases from 25°C to 100°C, what percentage of the original PD is retained?",
+    "answer": "Exactly 40%, as 9.6 W / 24 W = 0.4.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "If the case temperature increases from 25°C to 100°C, what percentage of the original ID is retained?",
+    "answer": "Exactly 85%, as 25.5 A / 30 A = 0.85.",
+    "evidence_hint": "Absolute Maximum Ratings table, ID values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "If the ambient temperature increases from 25°C to 70°C, what percentage of the original IDSM is retained?",
+    "answer": "Approximately 79.4%, as 13.5 A / 17 A = 0.794.",
+    "evidence_hint": "Absolute Maximum Ratings table, IDSM values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the maximum Junction-to-Ambient (Steady-State) thermal resistance compared to the maximum Junction-to-Case (Steady-State) thermal resistance?",
+    "answer": "Approximately 11.5 times greater, as 60 / 5.2 = 11.53.",
+    "evidence_hint": "Thermal Characteristics table, Max column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "How many times greater is the typical Junction-to-Ambient (Steady-State) thermal resistance compared to the typical Junction-to-Case (Steady-State) thermal resistance?",
+    "answer": "Approximately 11.2 times greater, as 47 / 4.2 = 11.19.",
+    "evidence_hint": "Thermal Characteristics table, Typ column calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maximum current between the Avalanche Current and the Continuous Drain Current (ID) at TC=100°C?",
+    "answer": "The difference is 7.5 A, as 33 A - 25.5 A = 7.5 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, IAS and ID values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maximum current between the Continuous Drain Current (ID) at TC=25°C and the Continuous Drain Current (IDSM) at TA=25°C?",
+    "answer": "The difference is 13 A, as 30 A - 17 A = 13 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, ID and IDSM values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maximum power between the Power Dissipation (PD) at TC=25°C and the Power Dissipation (PDSM) at TA=25°C?",
+    "answer": "The difference is 19.9 W, as 24 W - 4.1 W = 19.9 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD and PDSM values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in maximum power between the Power Dissipation (PD) at TC=100°C and the Power Dissipation (PDSM) at TA=70°C?",
+    "answer": "The difference is 7 W, as 9.6 W - 2.6 W = 7 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD and PDSM values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter decreases more in absolute terms when temperature increases: ID from TC=25°C to 100°C, or IDSM from TA=25°C to 70°C?",
+    "answer": "ID decreases more, by 4.5 A, compared to IDSM which decreases by 3.5 A.",
+    "evidence_hint": "Absolute Maximum Ratings table, ID and IDSM values calculation."
+  },
+  {
+    "level": "L3",
+    "question": "Which parameter decreases more in absolute terms when temperature increases: PD from TC=25°C to 100°C, or PDSM from TA=25°C to 70°C?",
+    "answer": "PD decreases more, by 14.4 W, compared to PDSM which decreases by 1.5 W.",
+    "evidence_hint": "Absolute Maximum Ratings table, PD and PDSM values calculation."
+  }
+]

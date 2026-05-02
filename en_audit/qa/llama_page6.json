@@ -1,0 +1,596 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the MATH score for PaLM 8B?",
+    "answer": "1.5",
+    "evidence_hint": "Table 7, PaLM 8B row, MATH column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the GSM8k score for Minerva 540B?",
+    "answer": "68.5",
+    "evidence_hint": "Table 7, Minerva 540B row, GSM8k column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the GSM8k +maj1@k score for LLaMA 65B?",
+    "answer": "69.7",
+    "evidence_hint": "Table 7, LLaMA 65B row, GSM8k +maj1@k column."
+  },
+  {
+    "level": "L1",
+    "question": "How many samples (k) are used for MATH majority voting in the standard setup?",
+    "answer": "256",
+    "evidence_hint": "Table 7 caption: 'with k = 256 samples for MATH'."
+  },
+  {
+    "level": "L1",
+    "question": "What temperature was used to obtain the pass@1 results in Table 8?",
+    "answer": "0.1",
+    "evidence_hint": "Text below Table 7: 'The pass@1 results reported in this table were obtained by sampling with temperature 0.1.'"
+  },
+  {
+    "level": "L1",
+    "question": "What temperature was used for pass@100 and pass@80 metrics?",
+    "answer": "0.8",
+    "evidence_hint": "Text below Table 7: 'The pass@100 and pass@80 metrics were obtained with temperature 0.8.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the HumanEval pass@1 score for LaMDA 137B?",
+    "answer": "14.0",
+    "evidence_hint": "Table 8, LaMDA 137B row, HumanEval @1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MBPP pass@80 score for PaLM 540B?",
+    "answer": "75.0",
+    "evidence_hint": "Table 8, PaLM 540B row, MBPP @80 column."
+  },
+  {
+    "level": "L1",
+    "question": "Who introduced the MMLU benchmark?",
+    "answer": "Hendrycks et al. (2020)",
+    "evidence_hint": "Section 3.6: 'The massive multitask language understanding benchmark, or MMLU, introduced by Hendrycks et al. (2020)'"
+  },
+  {
+    "level": "L1",
+    "question": "How many gigabytes of books and academic papers were used in LLaMA's pre-training data?",
+    "answer": "177GB",
+    "evidence_hint": "Section 3.6: 'sums up to only 177GB'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the HumanEval pass@100 score for LLaMA 65B?",
+    "answer": "79.3",
+    "evidence_hint": "Table 8, LLaMA 65B row, HumanEval @100 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MATH +maj1@k score for Minerva 62B?",
+    "answer": "43.4",
+    "evidence_hint": "Table 7, Minerva 62B row, MATH +maj1@k column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MBPP pass@1 score for LLaMA 7B?",
+    "answer": "17.7",
+    "evidence_hint": "Table 8, LLaMA 7B row, MBPP @1 column."
+  },
+  {
+    "level": "L1",
+    "question": "Which two benchmarks are listed as exceptions to steady performance improvement during training?",
+    "answer": "SIQA and WinoGrande",
+    "evidence_hint": "Section 3.7: 'The exceptions are SIQA and WinoGrande.'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the GSM8k score for PaLM 62B?",
+    "answer": "33.0",
+    "evidence_hint": "Table 7, PaLM 62B row, GSM8k column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the HumanEval pass@1 score for PaLM-cont 62B?",
+    "answer": "23.7",
+    "evidence_hint": "Table 8, PaLM-cont 62B row, HumanEval @1 column."
+  },
+  {
+    "level": "L1",
+    "question": "How many shots are used for MBBP prompts according to Table 8's caption?",
+    "answer": "3-shot",
+    "evidence_hint": "Table 8 caption: 'MBBP with 3-shot prompts'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MATH score for LLaMA 33B?",
+    "answer": "7.1",
+    "evidence_hint": "Table 7, LLaMA 33B row, MATH column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the MBPP pass@1 score for PaLM 8B?",
+    "answer": "5.0*",
+    "evidence_hint": "Table 8, PaLM 8B row, MBPP @1 column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the GSM8k +maj1@k score for Minerva 8B?",
+    "answer": "28.4",
+    "evidence_hint": "Table 7, Minerva 8B row, GSM8k +maj1@k column."
+  },
+  {
+    "level": "L2",
+    "question": "Which model has a higher MATH score: PaLM 540B or LLaMA 13B?",
+    "answer": "PaLM 540B has a higher score (8.8) compared to LLaMA 13B (3.9).",
+    "evidence_hint": "Table 7, comparing MATH column for PaLM 540B and LLaMA 13B."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which model outperforms Minerva 62B on GSM8k despite not being fine-tuned on mathematical data?",
+    "answer": "LLaMA-65B",
+    "evidence_hint": "Table 7 caption: 'LLaMA-65B outperforms Minerva 62B on GSM8k, although it has not been fine-tuned on mathematical data.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of samples (k) used for GSM8k between the standard setup and Minerva 540B?",
+    "answer": "The standard setup uses 100 samples, while Minerva 540B uses 40 samples.",
+    "evidence_hint": "Table 7 caption: 'k = 100 for GSM8k (Minerva 540B uses ... k = 40 for GSM8k)'."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 8, which LLaMA model achieves a HumanEval pass@1 score closest to PaLM 62B's score?",
+    "answer": "LLaMA 13B, with a score of 15.8 (compared to PaLM 62B's 15.9).",
+    "evidence_hint": "Table 8, comparing HumanEval @1 for PaLM 62B (15.9) and LLaMA models."
+  },
+  {
+    "level": "L2",
+    "question": "Which two models in Table 8 have a HumanEval pass@1 score of exactly 23.7?",
+    "answer": "PaLM-cont 62B and LLaMA 65B.",
+    "evidence_hint": "Table 8, HumanEval @1 column."
+  },
+  {
+    "level": "L2",
+    "question": "Does LLaMA 13B outperform LaMDA 137B on both HumanEval pass@1 and MBPP pass@1?",
+    "answer": "Yes, LLaMA 13B scores 15.8 and 22.0, while LaMDA 137B scores 14.0 and 14.8.",
+    "evidence_hint": "Table 8, comparing LLaMA 13B and LaMDA 137B rows."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three sources of books and academic papers mentioned that sum up to 177GB?",
+    "answer": "ArXiv, Gutenberg and Books3.",
+    "evidence_hint": "Section 3.6: 'ArXiv, Gutenberg and Books3, that sums up to only 177GB'."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 8 has the highest MBPP pass@80 score, and what is the score?",
+    "answer": "LLaMA 65B has the highest score at 76.8.",
+    "evidence_hint": "Table 8, MBPP @80 column."
+  },
+  {
+    "level": "L2",
+    "question": "How does the HumanEval pass@100 score compare between PaLM 540B and LLaMA 65B?",
+    "answer": "LLaMA 65B is higher at 79.3, compared to PaLM 540B at 76.2.",
+    "evidence_hint": "Table 8, HumanEval @100 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MATH +maj1@k score for the model that achieves 78.5 on GSM8k +maj1@k?",
+    "answer": "50.3 (achieved by Minerva 540B).",
+    "evidence_hint": "Table 7, finding 78.5 in GSM8k +maj1@k, then looking at MATH +maj1@k for the same row."
+  },
+  {
+    "level": "L2",
+    "question": "Which PaLM models in Table 7 lack data for the +maj1@k metrics?",
+    "answer": "All PaLM models (8B, 62B, and 540B) lack this data, indicated by '-'.",
+    "evidence_hint": "Table 7, PaLM rows under +maj1@k columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MBPP pass@1 score for the model with 137B parameters?",
+    "answer": "14.8",
+    "evidence_hint": "Table 8, LaMDA 137B row, MBPP @1 column."
+  },
+  {
+    "level": "L2",
+    "question": "According to Table 8, what is the HumanEval pass@1 score for the model that achieves 73.4 on MBPP pass@80?",
+    "answer": "21.7 (achieved by LLaMA 33B).",
+    "evidence_hint": "Table 8, finding 73.4 in MBPP @80, then looking at HumanEval @1 for the same row."
+  },
+  {
+    "level": "L2",
+    "question": "Which model has a higher GSM8k score: LLaMA 33B or PaLM 62B?",
+    "answer": "LLaMA 33B has a higher score (35.6) compared to PaLM 62B (33.0).",
+    "evidence_hint": "Table 7, comparing GSM8k column for LLaMA 33B and PaLM 62B."
+  },
+  {
+    "level": "L2",
+    "question": "What is the HumanEval pass@1 score of PaLM-Coder, and how much higher is it than the base PaLM model?",
+    "answer": "PaLM-Coder scores 36%, which is 9.8% higher than PaLM's 26.2%.",
+    "evidence_hint": "Text column 1: 'increases the pass@1 score of PaLM on HumanEval from 26.2% for PaLM to 36%'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two models are mentioned as being trained on up to 2TB of books alongside Gopher?",
+    "answer": "Chinchilla and PaLM.",
+    "evidence_hint": "Section 3.6: 'This large quantity of books used by Gopher, Chinchilla and PaLM'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MBPP pass@1 score for the LLaMA model with the lowest parameter count?",
+    "answer": "17.7 (for LLaMA 7B).",
+    "evidence_hint": "Table 8, LLaMA 7B row, MBPP @1 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 7, what is the MATH score for the Minerva model with 8B parameters?",
+    "answer": "14.1",
+    "evidence_hint": "Table 7, Minerva 8B row, MATH column."
+  },
+  {
+    "level": "L2",
+    "question": "Which LLaMA model in Table 8 has a HumanEval pass@100 score of 52.5?",
+    "answer": "LLaMA 13B",
+    "evidence_hint": "Table 8, HumanEval @100 column, finding 52.5."
+  },
+  {
+    "level": "L2",
+    "question": "What is the GSM8k score for the LLaMA model that scores 10.6 on MATH?",
+    "answer": "50.9 (for LLaMA 65B).",
+    "evidence_hint": "Table 7, finding 10.6 in MATH column, then looking at GSM8k for the same row."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what temperature is used for sampling to get the 79.3 score in Table 8?",
+    "answer": "0.8, because 79.3 is a pass@100 metric.",
+    "evidence_hint": "Table 8 shows 79.3 under pass@100. Text says 'The pass@100 and pass@80 metrics were obtained with temperature 0.8.'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the MBPP pass@80 score for the model that scores 14.0 on HumanEval pass@1?",
+    "answer": "62.4 (for LaMDA 137B).",
+    "evidence_hint": "Table 8, finding 14.0 in HumanEval @1, then looking at MBPP @80 for the same row."
+  },
+  {
+    "level": "L2",
+    "question": "Which model family in Table 7 has the highest overall scores across all four metrics?",
+    "answer": "Minerva",
+    "evidence_hint": "Table 7, comparing PaLM, Minerva, and LLaMA blocks."
+  },
+  {
+    "level": "L2",
+    "question": "What is the HumanEval pass@100 score for PaLM 8B?",
+    "answer": "18.7*",
+    "evidence_hint": "Table 8, PaLM 8B row, HumanEval @100 column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 8, which model has a missing ('-') score for MBPP pass@80?",
+    "answer": "PaLM-cont 62B",
+    "evidence_hint": "Table 8, PaLM-cont 62B row, MBPP @80 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MATH +maj1@k score for the LLaMA model with 7B parameters?",
+    "answer": "6.9",
+    "evidence_hint": "Table 7, LLaMA 7B row, MATH +maj1@k column."
+  },
+  {
+    "level": "L2",
+    "question": "Which model in Table 7 achieves a GSM8k +maj1@k score of 53.1?",
+    "answer": "LLaMA 33B",
+    "evidence_hint": "Table 7, GSM8k +maj1@k column, finding 53.1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the HumanEval pass@1 score for the PaLM model with 540B parameters?",
+    "answer": "26.2",
+    "evidence_hint": "Table 8, PaLM 540B row, HumanEval @1 column."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, which model outperforms GPT-3 on the MMLU benchmark?",
+    "answer": "Gopher",
+    "evidence_hint": "Section 3.6: 'explain why Gopher outperforms GPT-3 on this benchmark'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the MBPP pass@1 score for the model that scores 70.7 on HumanEval pass@100?",
+    "answer": "30.2 (for LLaMA 33B).",
+    "evidence_hint": "Table 8, finding 70.7 in HumanEval @100, then looking at MBPP @1 for the same row."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the GSM8k score of Minerva 540B compared to LLaMA 65B?",
+    "answer": "17.6 points higher (68.5 - 50.9).",
+    "evidence_hint": "Table 7, GSM8k column: Minerva 540B is 68.5, LLaMA 65B is 50.9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the MATH scores for the three Minerva models in Table 7?",
+    "answer": "25.1",
+    "evidence_hint": "Table 7, MATH column for Minerva: (14.1 + 27.6 + 33.6) / 3 = 75.3 / 3 = 25.1."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 8, how much does the HumanEval pass@1 score increase from LLaMA 7B to LLaMA 65B?",
+    "answer": "13.2 points (23.7 - 10.5).",
+    "evidence_hint": "Table 8, HumanEval @1 column: LLaMA 65B is 23.7, LLaMA 7B is 10.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which model family shows a larger absolute improvement in GSM8k score when moving from 8B to 62B/65B parameters: PaLM or LLaMA?",
+    "answer": "LLaMA shows a larger improvement (39.9 points) compared to PaLM (28.9 points).",
+    "evidence_hint": "Table 7: PaLM 8B to 62B is 33.0 - 4.1 = 28.9. LLaMA 7B to 65B is 50.9 - 11.0 = 39.9."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the highest and lowest MBPP pass@1 scores among the LLaMA models in Table 8.",
+    "answer": "20.0 points (37.7 - 17.7).",
+    "evidence_hint": "Table 8, MBPP @1 for LLaMA: Highest is 37.7 (65B), lowest is 17.7 (7B)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the addition of '+maj1@k' improve the MATH score for Minerva 8B more or less than it improves the GSM8k score for the same model?",
+    "answer": "It improves the GSM8k score more (12.2 points vs 11.3 points).",
+    "evidence_hint": "Table 7: MATH improvement is 25.4 - 14.1 = 11.3. GSM8k improvement is 28.4 - 16.2 = 12.2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the MBPP pass@1 score of LLaMA 65B to LLaMA 7B, rounded to one decimal place?",
+    "answer": "2.1",
+    "evidence_hint": "Table 8: LLaMA 65B is 37.7, LLaMA 7B is 17.7. 37.7 / 17.7 ≈ 2.13."
+  },
+  {
+    "level": "L3",
+    "question": "Among all models in Table 8, rank the top three models based on their HumanEval pass@100 scores.",
+    "answer": "1st: LLaMA 65B (79.3), 2nd: PaLM 540B (76.2), 3rd: LLaMA 33B (70.7).",
+    "evidence_hint": "Table 8, HumanEval @100 column, sorting values descending."
+  },
+  {
+    "level": "L3",
+    "question": "How many models in Table 8 have a HumanEval pass@1 score strictly greater than 20.0?",
+    "answer": "Four models (PaLM-cont 62B, PaLM 540B, LLaMA 33B, LLaMA 65B).",
+    "evidence_hint": "Table 8, HumanEval @1 column: 23.7, 26.2, 21.7, 23.7 are all > 20.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the parameters for all LLaMA models listed in Table 7?",
+    "answer": "118B",
+    "evidence_hint": "Table 7, LLaMA rows: 7B + 13B + 33B + 65B = 118B."
+  },
+  {
+    "level": "L3",
+    "question": "Which metric in Table 8 shows the smallest absolute difference between PaLM 540B and LLaMA 65B?",
+    "answer": "MBPP pass@1, with a difference of 0.9 points.",
+    "evidence_hint": "Table 8: HumanEval @1 diff is 2.5, HumanEval @100 diff is 3.1, MBPP @1 diff is 0.9 (37.7 - 36.8), MBPP @80 diff is 1.8."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 7, what is the percentage increase in the MATH score when moving from LLaMA 33B to LLaMA 65B?",
+    "answer": "Approximately 49.3% (an increase of 3.5 from 7.1).",
+    "evidence_hint": "Table 7: LLaMA 65B is 10.6, LLaMA 33B is 7.1. (10.6 - 7.1) / 7.1 = 3.5 / 7.1 ≈ 49.3%."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the parameter count of LaMDA 137B compared to LLaMA 13B, rounded to the nearest whole number?",
+    "answer": "11 times larger.",
+    "evidence_hint": "137B / 13B ≈ 10.53, which rounds to 11."
+  },
+  {
+    "level": "L3",
+    "question": "Which LLaMA model's MBPP pass@80 score is closest to LaMDA 137B's score?",
+    "answer": "LLaMA 13B (64.0 is closest to 62.4).",
+    "evidence_hint": "Table 8: LaMDA 137B is 62.4. LLaMA 13B is 64.0 (diff 1.6), LLaMA 7B is 56.2 (diff 6.2)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of samples (k) used for MATH majority voting between Minerva 540B and the standard setup?",
+    "answer": "192 samples.",
+    "evidence_hint": "Table 7 caption: Standard is 256, Minerva 540B uses 64. 256 - 64 = 192."
+  },
+  {
+    "level": "L3",
+    "question": "If you sum the HumanEval pass@1 scores of all PaLM models (excluding PaLM-cont) in Table 8, what is the total?",
+    "answer": "45.7",
+    "evidence_hint": "Table 8: 3.6 (8B) + 15.9 (62B) + 26.2 (540B) = 45.7."
+  },
+  {
+    "level": "L3",
+    "question": "Which LLaMA model in Table 7 has a GSM8k +maj1@k score that is exactly 17.5 points higher than its GSM8k score?",
+    "answer": "LLaMA 33B",
+    "evidence_hint": "Table 7: LLaMA 33B GSM8k +maj1@k is 53.1, GSM8k is 35.6. 53.1 - 35.6 = 17.5."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the MBPP pass@80 score of LLaMA 65B compared to PaLM 62B?",
+    "answer": "13.6 points (76.8 - 63.2).",
+    "evidence_hint": "Table 8: LLaMA 65B is 76.8, PaLM 62B is 63.2*."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 8, does the parameter size strictly correlate with an increase in HumanEval pass@1 score within the PaLM family (including PaLM-cont)?",
+    "answer": "Yes, the scores strictly increase from 3.6 (8B) to 15.9 (62B) to 23.7 (62B-cont) to 26.2 (540B).",
+    "evidence_hint": "Table 8, observing the trend in the PaLM rows for HumanEval @1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the highest and lowest GSM8k +maj1@k scores reported in Table 7?",
+    "answer": "60.4 points (78.5 - 18.1).",
+    "evidence_hint": "Table 7: Highest is Minerva 540B (78.5), lowest is LLaMA 7B (18.1)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 8, which model has the lowest MBPP pass@1 score, and what is it?",
+    "answer": "PaLM 8B, with a score of 5.0*.",
+    "evidence_hint": "Table 8, MBPP @1 column, finding the minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the average MBPP pass@1 score for the four LLaMA models in Table 8.",
+    "answer": "26.9",
+    "evidence_hint": "Table 8: (17.7 + 22.0 + 30.2 + 37.7) / 4 = 107.6 / 4 = 26.9."
+  },
+  {
+    "level": "L3",
+    "question": "How many models in Table 7 achieve a MATH +maj1@k score above 20.0?",
+    "answer": "Four models (Minerva 8B, Minerva 62B, Minerva 540B, LLaMA 65B).",
+    "evidence_hint": "Table 7, MATH +maj1@k column: 25.4, 43.4, 50.3, 20.5 are all > 20.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which model family in Table 8 has the most models listed?",
+    "answer": "PaLM and LLaMA are tied, with 4 models listed each.",
+    "evidence_hint": "Table 8: PaLM has 8B, 62B, PaLM-cont 62B, 540B. LLaMA has 7B, 13B, 33B, 65B."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the HumanEval pass@100 score between the best performing LLaMA model and the best performing PaLM model?",
+    "answer": "3.1 points (79.3 - 76.2).",
+    "evidence_hint": "Table 8: Best LLaMA is 65B (79.3), best PaLM is 540B (76.2)."
+  },
+  {
+    "level": "L3",
+    "question": "Does LLaMA 33B outperform PaLM 62B on all four metrics in Table 8?",
+    "answer": "Yes, it scores higher on HumanEval @1 (21.7 vs 15.9), HumanEval @100 (70.7 vs 46.3*), MBPP @1 (30.2 vs 21.4), and MBPP @80 (73.4 vs 63.2*).",
+    "evidence_hint": "Table 8, comparing LLaMA 33B and PaLM 62B rows across all columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the MATH and GSM8k scores (without +maj1@k) for Minerva 62B?",
+    "answer": "80.0",
+    "evidence_hint": "Table 7: Minerva 62B MATH is 27.6, GSM8k is 52.4. 27.6 + 52.4 = 80.0."
+  },
+  {
+    "level": "L3",
+    "question": "According to the text, what is the difference in GB between the 2TB of books used by other models and the 177GB used by LLaMA, assuming 1TB = 1000GB?",
+    "answer": "1823GB",
+    "evidence_hint": "Section 3.6: 'trained on up to 2TB of books' vs 'sums up to only 177GB'. 2000 - 177 = 1823."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 7, which model has the smallest absolute difference between its MATH and MATH +maj1@k scores?",
+    "answer": "LLaMA 7B, with a difference of 4.0 points.",
+    "evidence_hint": "Table 7: LLaMA 7B is 6.9 - 2.9 = 4.0. This is smaller than all other differences (e.g., LLaMA 13B is 4.9)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the GSM8k score of PaLM 540B to PaLM 8B?",
+    "answer": "Approximately 13.8",
+    "evidence_hint": "Table 7: PaLM 540B is 56.5, PaLM 8B is 4.1. 56.5 / 4.1 ≈ 13.78."
+  },
+  {
+    "level": "L3",
+    "question": "How many models in Table 8 have an MBPP pass@80 score lower than 60.0?",
+    "answer": "Two models (PaLM 8B and LLaMA 7B).",
+    "evidence_hint": "Table 8, MBPP @80 column: PaLM 8B is 35.7*, LLaMA 7B is 56.2."
+  },
+  {
+    "level": "L3",
+    "question": "Which LLaMA model in Table 7 has a GSM8k score that is closest to being exactly five times its MATH score?",
+    "answer": "LLaMA 33B",
+    "evidence_hint": "Table 7: LLaMA 33B GSM8k is 35.6, MATH is 7.1. 35.6 / 7.1 ≈ 5.01."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the MBPP pass@1 scores for all models in Table 8?",
+    "answer": "216.8",
+    "evidence_hint": "Table 8: 14.8 + 5.0 + 21.4 + 31.2 + 36.8 + 17.7 + 22.0 + 30.2 + 37.7 = 216.8."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 8, which metric has the highest recorded value, and which model achieved it?",
+    "answer": "HumanEval pass@100 has the highest value of 79.3, achieved by LLaMA 65B.",
+    "evidence_hint": "Table 8, scanning all numerical values to find the maximum (79.3)."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the HumanEval pass@1 score of PaLM 540B compared to PaLM 62B?",
+    "answer": "10.3 points (26.2 - 15.9).",
+    "evidence_hint": "Table 8: PaLM 540B is 26.2, PaLM 62B is 15.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which model in Table 7 has the highest ratio of GSM8k score to MATH score?",
+    "answer": "PaLM 62B, with a ratio of 7.5.",
+    "evidence_hint": "Table 7: PaLM 62B is 33.0 / 4.4 = 7.5. This is higher than PaLM 540B (6.42) and LLaMA 33B (5.01)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average HumanEval pass@1 score for the PaLM models (including PaLM-cont) in Table 8?",
+    "answer": "17.35",
+    "evidence_hint": "Table 8: (3.6 + 15.9 + 23.7 + 26.2) / 4 = 69.4 / 4 = 17.35."
+  },
+  {
+    "level": "L3",
+    "question": "How many models in Table 7 have a MATH score strictly less than 10.0?",
+    "answer": "Six models (PaLM 8B, PaLM 62B, PaLM 540B, LLaMA 7B, LLaMA 13B, LLaMA 33B).",
+    "evidence_hint": "Table 7, MATH column: 1.5, 4.4, 8.8, 2.9, 3.9, 7.1 are all < 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the MBPP pass@80 score of LLaMA 33B and PaLM 540B?",
+    "answer": "1.6 points (75.0 - 73.4).",
+    "evidence_hint": "Table 8: PaLM 540B is 75.0, LLaMA 33B is 73.4."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 8, which model shows the largest absolute difference between its HumanEval pass@100 and pass@1 scores?",
+    "answer": "LLaMA 65B, with a difference of 55.6 points.",
+    "evidence_hint": "Table 8: LLaMA 65B is 79.3 - 23.7 = 55.6. This is larger than PaLM 540B (50.0) and LLaMA 33B (49.0)."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 7, what is the GSM8k +maj1@k score for Minerva 62B, and which other Minerva model has the exact same score for its standard GSM8k metric?",
+    "answer": "The score is 68.5, and Minerva 540B has the exact same score for its standard GSM8k metric.",
+    "evidence_hint": "Table 7: Minerva 62B GSM8k +maj1@k is 68.5. Minerva 540B GSM8k is 68.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the MBPP pass@1 score from LLaMA 13B to LLaMA 33B?",
+    "answer": "Approximately 37.3% (an increase of 8.2 from 22.0).",
+    "evidence_hint": "Table 8: LLaMA 33B is 30.2, LLaMA 13B is 22.0. (30.2 - 22.0) / 22.0 = 8.2 / 22.0 ≈ 37.27%."
+  },
+  {
+    "level": "L3",
+    "question": "How many models in Table 8 have a higher MBPP pass@1 score than LaMDA 137B?",
+    "answer": "Seven models.",
+    "evidence_hint": "Table 8: LaMDA 137B is 14.8. Higher scores: 21.4, 31.2, 36.8, 17.7, 22.0, 30.2, 37.7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the parameters of the models that achieved the highest and lowest MATH scores in Table 7?",
+    "answer": "548B (Minerva 540B and PaLM 8B).",
+    "evidence_hint": "Table 7: Highest MATH is Minerva 540B (33.6). Lowest MATH is PaLM 8B (1.5). 540 + 8 = 548."
+  },
+  {
+    "level": "L3",
+    "question": "In Table 7, what is the difference between the highest GSM8k score and the highest MATH score?",
+    "answer": "34.9 points (68.5 - 33.6).",
+    "evidence_hint": "Table 7: Highest GSM8k is 68.5 (Minerva 540B). Highest MATH is 33.6 (Minerva 540B). 68.5 - 33.6 = 34.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which model's MBPP pass@80 score is exactly 0.8 points higher than LaMDA 137B's score?",
+    "answer": "PaLM 62B",
+    "evidence_hint": "Table 8: LaMDA 137B is 62.4. PaLM 62B is 63.2*. 63.2 - 62.4 = 0.8."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the HumanEval pass@100 score of PaLM 540B compared to its pass@1 score?",
+    "answer": "Approximately 2.9 times larger.",
+    "evidence_hint": "Table 8: PaLM 540B HumanEval @100 is 76.2, @1 is 26.2. 76.2 / 26.2 ≈ 2.908."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the average HumanEval pass@1 score of the LLaMA models and the average MBPP pass@1 score of the LLaMA models in Table 8?",
+    "answer": "8.975 points.",
+    "evidence_hint": "Table 8: LLaMA HumanEval @1 avg = 71.7 / 4 = 17.925. LLaMA MBPP @1 avg = 107.6 / 4 = 26.9. 26.9 - 17.925 = 8.975."
+  },
+  {
+    "level": "L3",
+    "question": "Based on Table 7, if you rank the LLaMA models by their GSM8k +maj1@k scores in descending order, which model is third?",
+    "answer": "LLaMA 13B",
+    "evidence_hint": "Table 7: 1st is 65B (69.7), 2nd is 33B (53.1), 3rd is 13B (29.3), 4th is 7B (18.1)."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "2763",
+    "evidence_hint": "Top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table II?",
+    "answer": "ODDS RATIO OF HODGKIN LYMPHOMA AND NON-HODGKIN LYMPHOMA FOR INDICATORS OF EXPOSURE TO MEAT",
+    "evidence_hint": "Header of Table II."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Table III?",
+    "answer": "ODDS RATIO OF ALL NON-HODGKIN LYMPHOMA FOR EXPOSURE TO SPECIFIC TYPES OF MEAT—ALL NHL",
+    "evidence_hint": "Header of Table III."
+  },
+  {
+    "level": "L1",
+    "question": "In Table II, how many Controls are in the Never Exposed (reference group)?",
+    "answer": "2,273",
+    "evidence_hint": "Table II, Never Exposed row, Controls column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table II, how many Hodgkin lymphoma Cases are in the Ever Exposed group?",
+    "answer": "24",
+    "evidence_hint": "Table II, Ever Exposed row, Hodgkin lymphoma Cases column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table II, what is the Non-Hodgkin lymphoma OR for the Ever Exposed group?",
+    "answer": "1.18",
+    "evidence_hint": "Table II, Ever Exposed row, Non-Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table II, what is the p-value of test for linear trend for Duration of exposure for Hodgkin lymphoma?",
+    "answer": "0.90",
+    "evidence_hint": "Table II, p-value of test for linear trend row under Duration of exposure, Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table II, what is the p-value of test for linear trend for Weighted duration of exposure for Non-Hodgkin lymphoma?",
+    "answer": "0.13",
+    "evidence_hint": "Table II, p-value of test for linear trend row under Weighted duration of exposure, Non-Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table III, how many Cases are in the Never Exposed (Ref group) for Beef meat?",
+    "answer": "1,823",
+    "evidence_hint": "Table III, Never Exposed row, Beef meat Cases column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table III, how many Controls are in the Ever Exposed group for Chicken meat?",
+    "answer": "129",
+    "evidence_hint": "Table III, Ever Exposed row, Chicken meat Controls column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table III, what is the OR for Pork meat for Duration of exposure <5 years?",
+    "answer": "1.25",
+    "evidence_hint": "Table III, <5 years row, Pork meat OR column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table III, how many Cases are there for Mutton meat with High Intensity of exposure?",
+    "answer": "10",
+    "evidence_hint": "Table III, High row under Intensity of exposure, Mutton meat Cases column."
+  },
+  {
+    "level": "L1",
+    "question": "In Table III, what is the 95% CI for Other meat for Duration of exposure >=16 years?",
+    "answer": "0.62-2.28",
+    "evidence_hint": "Table III, >=16 years row, Other meat 95% CI column."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what is the OR for ever exposure to beef meat?",
+    "answer": "1.22",
+    "evidence_hint": "Second paragraph of the text below the tables."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what is the OR for diffuse large B-cell lymphoma?",
+    "answer": "1.49",
+    "evidence_hint": "Third paragraph of the text below the tables."
+  },
+  {
+    "level": "L1",
+    "question": "According to the text, what is the OR for multiple myeloma?",
+    "answer": "1.40",
+    "evidence_hint": "Third paragraph of the text below the tables."
+  },
+  {
+    "level": "L1",
+    "question": "How is OR defined in the footnote of Table II?",
+    "answer": "odds ratio, adjusted for age, sex, center, and cumulative exposure to pesticides",
+    "evidence_hint": "Footnote below Table II."
+  },
+  {
+    "level": "L1",
+    "question": "How is CI defined in the footnotes?",
+    "answer": "confidence interval",
+    "evidence_hint": "Footnotes below Table II and Table III."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three categories under Intensity of exposure in Table II?",
+    "answer": "Low, Medium, High",
+    "evidence_hint": "Table II, Intensity of exposure section."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three time categories under Duration of exposure in Table III?",
+    "answer": "<5 years, 6-15 years, >=16 years",
+    "evidence_hint": "Table III, Duration of exposure section."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what are the Hodgkin and Non-Hodgkin lymphoma Cases for Duration of exposure <5 years?",
+    "answer": "Hodgkin lymphoma Cases: 12. Non-Hodgkin lymphoma Cases: 49.",
+    "evidence_hint": "Table II, <5 years row, Cases columns for both lymphoma types."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what is the 95% CI for Non-Hodgkin lymphoma for Weighted duration >1 year?",
+    "answer": "0.87-1.59",
+    "evidence_hint": "Table II, >1 year row, Non-Hodgkin lymphoma 95% CI column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the OR and 95% CI for Chicken meat, Intensity Medium?",
+    "answer": "OR: 1.11, 95% CI: 0.72-1.71.",
+    "evidence_hint": "Table III, Medium row under Intensity of exposure, Chicken meat OR and 95% CI columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what are the Controls and Cases for Pork meat, Duration 6-15 years?",
+    "answer": "Controls: 58, Cases: 44.",
+    "evidence_hint": "Table III, 6-15 years row, Pork meat Controls and Cases columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the p-value of test for linear trend (with ref cat) for Mutton meat Intensity of exposure?",
+    "answer": "0.80",
+    "evidence_hint": "Table III, p-value row under Intensity of exposure, Mutton meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Other meat, what is the OR for Ever Exposed and its corresponding 95% CI?",
+    "answer": "OR: 1.07, 95% CI: 0.67-1.70.",
+    "evidence_hint": "Table III, Ever Exposed row, Other meat OR and 95% CI columns."
+  },
+  {
+    "level": "L2",
+    "question": "The text mentions an OR of 1.63 for beef meat exposure >15 years. What is the corresponding 95% CI in Table III for >=16 years?",
+    "answer": "0.93-2.88",
+    "evidence_hint": "Text paragraph 2 and Table III, >=16 years row, Beef meat 95% CI column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what are the ORs for Hodgkin lymphoma across the Low, Medium, and High Intensity of exposure levels?",
+    "answer": "Low: 1.05, Medium: 1.19, High: 0.80.",
+    "evidence_hint": "Table II, Intensity of exposure rows, Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the number of Cases for Never Exposed (Ref group) across all five meat types?",
+    "answer": "1,823 for all five meat types.",
+    "evidence_hint": "Table III, Never Exposed row, Cases columns for Beef, Chicken, Pork, Mutton, and Other meat."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the number of Controls for Never Exposed (Ref group) across all five meat types?",
+    "answer": "2,273 for all five meat types.",
+    "evidence_hint": "Table III, Never Exposed row, Controls columns for Beef, Chicken, Pork, Mutton, and Other meat."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what are the ORs for Non-Hodgkin lymphoma for Low, Medium, and High Intensity of exposure?",
+    "answer": "Low: 1.24, Medium: 1.11, High: 1.14.",
+    "evidence_hint": "Table II, Intensity of exposure rows, Non-Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Beef meat, what is the OR for Duration <5 years and >=16 years?",
+    "answer": "<5 years: 1.45, >=16 years: 1.63.",
+    "evidence_hint": "Table III, Duration of exposure rows, Beef meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Chicken meat, what is the OR for Intensity Low and High?",
+    "answer": "Low: 1.24, High: 1.22.",
+    "evidence_hint": "Table III, Intensity of exposure rows, Chicken meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the 95% CI for Pork meat, Intensity High?",
+    "answer": "0.40-1.94",
+    "evidence_hint": "Table III, High row under Intensity of exposure, Pork meat 95% CI column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what are the Cases and Controls for Mutton meat, Duration <5 years?",
+    "answer": "Cases: 21, Controls: 20.",
+    "evidence_hint": "Table III, <5 years row, Mutton meat Cases and Controls columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the OR for Other meat, Intensity Medium?",
+    "answer": "1.97",
+    "evidence_hint": "Table III, Medium row under Intensity of exposure, Other meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what is the 95% CI for Hodgkin lymphoma, Weighted duration <=6 months?",
+    "answer": "0.79-2.99",
+    "evidence_hint": "Table II, <=6 months row, Hodgkin lymphoma 95% CI column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what is the OR for Non-Hodgkin lymphoma, Duration 6-15 years?",
+    "answer": "1.04",
+    "evidence_hint": "Table II, 6-15 years row, Non-Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what are the OR and 95% CI for chronic lymphocytic leukemia/small lymphocytic lymphoma?",
+    "answer": "OR = 1.35, 95% CI 0.78-2.34.",
+    "evidence_hint": "Third paragraph of the text below the tables."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, what are the OR and 95% CI for stronger increases after 16 years or more of exposure?",
+    "answer": "OR 2.00, 95% CI 0.87-4.61.",
+    "evidence_hint": "Third paragraph of the text below the tables."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, how many Controls are there for Weighted duration 7 months to 1 year?",
+    "answer": "35",
+    "evidence_hint": "Table II, 7 months to 1 year row, Controls column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Beef meat, what is the p-value for linear trend for Duration of exposure?",
+    "answer": "0.23",
+    "evidence_hint": "Table III, p-value row under Duration of exposure, Beef meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Chicken meat, what is the p-value for linear trend for Intensity of exposure?",
+    "answer": "0.29",
+    "evidence_hint": "Table III, p-value row under Intensity of exposure, Chicken meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Pork meat, what is the p-value for linear trend for Duration of exposure?",
+    "answer": "0.54",
+    "evidence_hint": "Table III, p-value row under Duration of exposure, Pork meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Mutton meat, what is the p-value for linear trend for Duration of exposure?",
+    "answer": "0.60",
+    "evidence_hint": "Table III, p-value row under Duration of exposure, Mutton meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, for Other meat, what is the p-value for linear trend for Intensity of exposure?",
+    "answer": "0.57",
+    "evidence_hint": "Table III, p-value row under Intensity of exposure, Other meat OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what is the 95% CI for Hodgkin lymphoma, Intensity High?",
+    "answer": "0.23-2.74",
+    "evidence_hint": "Table II, High row under Intensity of exposure, Hodgkin lymphoma 95% CI column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table II, what is the OR for Non-Hodgkin lymphoma, Intensity Medium?",
+    "answer": "1.11",
+    "evidence_hint": "Table II, Medium row under Intensity of exposure, Non-Hodgkin lymphoma OR column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what are the Cases and Controls for Beef meat, Intensity Low?",
+    "answer": "Cases: 60, Controls: 59.",
+    "evidence_hint": "Table III, Low row under Intensity of exposure, Beef meat Cases and Controls columns."
+  },
+  {
+    "level": "L2",
+    "question": "In Table III, what is the OR and 95% CI for Chicken meat, Duration 6-15 years?",
+    "answer": "OR: 1.21, 95% CI: 0.78-1.88.",
+    "evidence_hint": "Table III, 6-15 years row, Chicken meat OR and 95% CI columns."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, which lymphoma type has a higher OR for Ever Exposed, Hodgkin or Non-Hodgkin?",
+    "answer": "Non-Hodgkin lymphoma (1.18 vs 1.06).",
+    "evidence_hint": "Compare Table II Ever Exposed row, OR columns for Hodgkin and Non-Hodgkin lymphoma."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, calculate the total number of Hodgkin lymphoma cases across the three Duration of exposure categories (<5, 6-15, >=16).",
+    "answer": "24 (12 + 8 + 4).",
+    "evidence_hint": "Sum the values in Table II, Hodgkin lymphoma Cases column for <5 years, 6-15 years, and >=16 years."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, does the sum of Hodgkin lymphoma cases for the three Duration of exposure categories equal the Ever Exposed cases?",
+    "answer": "Yes, the sum is 24, which equals the Ever Exposed cases.",
+    "evidence_hint": "Compare the sum of Duration of exposure cases (12+8+4) to the Ever Exposed cases (24) in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, calculate the total number of Non-Hodgkin lymphoma cases across the three Duration of exposure categories.",
+    "answer": "183 (49 + 52 + 82).",
+    "evidence_hint": "Sum the values in Table II, Non-Hodgkin lymphoma Cases column for <5 years, 6-15 years, and >=16 years."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, does the sum of Non-Hodgkin lymphoma cases for the three Duration of exposure categories equal the Ever Exposed cases?",
+    "answer": "No, the sum is 183, which is 1 less than the 184 Ever Exposed cases.",
+    "evidence_hint": "Compare the sum of Duration of exposure cases (49+52+82=183) to the Ever Exposed cases (184) in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, which Intensity of exposure category has the lowest OR for Hodgkin lymphoma?",
+    "answer": "High (OR = 0.80).",
+    "evidence_hint": "Compare OR values in Table II, Hodgkin lymphoma column for Low, Medium, and High Intensity."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, which Weighted duration of exposure category has the highest OR for Non-Hodgkin lymphoma?",
+    "answer": "7 months to 1 year (OR = 1.39).",
+    "evidence_hint": "Compare OR values in Table II, Non-Hodgkin lymphoma column for <=6 months, 7 months to 1 year, and >1 year."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, among the five meat types, which has the highest OR for Ever Exposed?",
+    "answer": "Beef meat (OR = 1.22).",
+    "evidence_hint": "Compare the Ever Exposed OR values across Beef, Chicken, Pork, Mutton, and Other meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, among the five meat types, which has the lowest OR for Ever Exposed?",
+    "answer": "Mutton meat (OR = 0.99).",
+    "evidence_hint": "Compare the Ever Exposed OR values across Beef, Chicken, Pork, Mutton, and Other meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, rank the meat types by OR for Duration >=16 years from highest to lowest.",
+    "answer": "Beef (1.63), Chicken (1.36), Pork (1.28), Other (1.19), Mutton (0.80).",
+    "evidence_hint": "Extract and sort the OR values for >=16 years across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the highest OR for Intensity High?",
+    "answer": "Chicken meat (OR = 1.22).",
+    "evidence_hint": "Compare the High Intensity OR values across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the lowest OR for Intensity High?",
+    "answer": "Pork meat (OR = 0.89).",
+    "evidence_hint": "Compare the High Intensity OR values across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, calculate the difference in OR between Beef meat and Chicken meat for Duration <5 years.",
+    "answer": "0.48 (1.45 - 0.97).",
+    "evidence_hint": "Subtract Chicken meat OR (0.97) from Beef meat OR (1.45) for <5 years in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, calculate the difference in OR between Mutton meat and Pork meat for Intensity Medium.",
+    "answer": "0.08 (1.11 - 1.03).",
+    "evidence_hint": "Subtract Pork meat OR (1.03) from Mutton meat OR (1.11) for Medium Intensity in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat types show a strictly increasing OR as Duration of exposure increases from <5 years to >=16 years?",
+    "answer": "Chicken meat and Other meat.",
+    "evidence_hint": "Check the trend of OR values across <5, 6-15, and >=16 years for each meat type in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat types show a strictly decreasing OR as Intensity of exposure increases from Low to High?",
+    "answer": "Beef meat and Pork meat.",
+    "evidence_hint": "Check the trend of OR values across Low, Medium, and High Intensity for each meat type in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, is the p-value for linear trend for Duration of exposure less than 0.05 for either lymphoma type?",
+    "answer": "No, both are greater than 0.05 (0.90 for Hodgkin, 0.13 for Non-Hodgkin).",
+    "evidence_hint": "Check the p-value of test for linear trend under Duration of exposure in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the lowest p-value for linear trend for Duration of exposure?",
+    "answer": "Chicken meat (0.11).",
+    "evidence_hint": "Compare the p-value for linear trend under Duration of exposure across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the highest p-value for linear trend for Intensity of exposure?",
+    "answer": "Mutton meat (0.80).",
+    "evidence_hint": "Compare the p-value for linear trend under Intensity of exposure across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, what is the ratio of Controls to Hodgkin Cases for Never Exposed? (Round to two decimal places)",
+    "answer": "7.22 (2,273 / 315).",
+    "evidence_hint": "Divide Never Exposed Controls (2,273) by Hodgkin Cases (315) in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, what is the ratio of Controls to Non-Hodgkin Cases for Never Exposed? (Round to two decimal places)",
+    "answer": "1.25 (2,273 / 1,823).",
+    "evidence_hint": "Divide Never Exposed Controls (2,273) by Non-Hodgkin Cases (1,823) in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, for Beef meat, how many more Controls are there for Intensity Low compared to Intensity High?",
+    "answer": "45 (59 - 14).",
+    "evidence_hint": "Subtract High Intensity Controls (14) from Low Intensity Controls (59) for Beef meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, for Chicken meat, what is the total number of Cases across all three Intensity of exposure levels?",
+    "answer": "136 (71 + 47 + 18).",
+    "evidence_hint": "Sum the Cases for Low, Medium, and High Intensity for Chicken meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, does the sum of Cases for Chicken meat Intensity levels equal the Ever Exposed Cases?",
+    "answer": "Yes, the sum is 136, which equals the Ever Exposed Cases.",
+    "evidence_hint": "Compare the sum of Intensity Cases (71+47+18) to the Ever Exposed Cases (136) for Chicken meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, for Pork meat, what is the total number of Controls across all three Duration of exposure levels?",
+    "answer": "142 (41 + 58 + 43).",
+    "evidence_hint": "Sum the Controls for <5, 6-15, and >=16 years for Pork meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, does the sum of Controls for Pork meat Duration levels equal the Ever Exposed Controls?",
+    "answer": "No, the sum is 142, which is 1 less than the 143 Ever Exposed Controls.",
+    "evidence_hint": "Compare the sum of Duration Controls (41+58+43=142) to the Ever Exposed Controls (143) for Pork meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the widest 95% CI for Intensity High?",
+    "answer": "Mutton meat (width of 3.58, from 0.42 to 4.00).",
+    "evidence_hint": "Calculate the difference between the upper and lower bounds of the 95% CI for High Intensity across all meat types."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, which Weighted duration of exposure category has the narrowest 95% CI for Non-Hodgkin lymphoma?",
+    "answer": ">1 year (width of 0.72, from 0.87 to 1.59).",
+    "evidence_hint": "Calculate the difference between the upper and lower bounds of the 95% CI for all Weighted duration categories for Non-Hodgkin lymphoma."
+  },
+  {
+    "level": "L3",
+    "question": "The text states the OR for ever exposure to chicken meat is 1.19. Does this match the corresponding value in Table III?",
+    "answer": "Yes, Table III shows an OR of 1.19 for Chicken meat, Ever Exposed.",
+    "evidence_hint": "Cross-reference the text's claim with the Ever Exposed OR for Chicken meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "The text states the OR for beef meat exposure >15 years is 1.63. Does this match the corresponding value in Table III?",
+    "answer": "Yes, Table III shows an OR of 1.63 for Beef meat, Duration >=16 years.",
+    "evidence_hint": "Cross-reference the text's claim with the >=16 years OR for Beef meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, compare the OR of Other meat for Duration <5 years and Duration >=16 years. Which is higher?",
+    "answer": "Duration >=16 years is higher (1.19 vs 0.92).",
+    "evidence_hint": "Compare the OR values for <5 years and >=16 years under Other meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, compare the OR of Mutton meat for Intensity Low and Intensity High. Which is higher?",
+    "answer": "Intensity High is higher (1.29 vs 0.90).",
+    "evidence_hint": "Compare the OR values for Low and High Intensity under Mutton meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, what is the difference in OR between Hodgkin and Non-Hodgkin lymphoma for Weighted duration <=6 months?",
+    "answer": "0.44 (1.54 - 1.10).",
+    "evidence_hint": "Subtract Non-Hodgkin OR (1.10) from Hodgkin OR (1.54) for <=6 months in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, what is the difference in OR between Hodgkin and Non-Hodgkin lymphoma for Intensity Low?",
+    "answer": "0.19 (1.24 - 1.05).",
+    "evidence_hint": "Subtract Hodgkin OR (1.05) from Non-Hodgkin OR (1.24) for Low Intensity in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the highest number of Cases for Ever Exposed?",
+    "answer": "Chicken meat (136).",
+    "evidence_hint": "Compare the Ever Exposed Cases across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the lowest number of Cases for Ever Exposed?",
+    "answer": "Other meat (52).",
+    "evidence_hint": "Compare the Ever Exposed Cases across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the highest number of Controls for Ever Exposed?",
+    "answer": "Pork meat (143).",
+    "evidence_hint": "Compare the Ever Exposed Controls across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the lowest number of Controls for Ever Exposed?",
+    "answer": "Other meat (47).",
+    "evidence_hint": "Compare the Ever Exposed Controls across all five meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, for Beef meat, what is the ratio of Cases to Controls for Duration >=16 years? (Round to two decimal places)",
+    "answer": "1.71 (48 / 28).",
+    "evidence_hint": "Divide Cases (48) by Controls (28) for Beef meat >=16 years in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, for Chicken meat, what is the ratio of Cases to Controls for Intensity High? (Round to two decimal places)",
+    "answer": "1.20 (18 / 15).",
+    "evidence_hint": "Divide Cases (18) by Controls (15) for Chicken meat High Intensity in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, calculate the total number of Controls across the three Intensity of exposure categories.",
+    "answer": "189 (84 + 70 + 35).",
+    "evidence_hint": "Sum the Controls for Low, Medium, and High Intensity in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table II, does the sum of Controls for Intensity of exposure equal the Ever Exposed Controls?",
+    "answer": "Yes, the sum is 189, which equals the Ever Exposed Controls.",
+    "evidence_hint": "Compare the sum of Intensity Controls (84+70+35) to the Ever Exposed Controls (189) in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, calculate the total number of Cases for Mutton meat across the three Duration of exposure categories.",
+    "answer": "63 (21 + 21 + 21).",
+    "evidence_hint": "Sum the Cases for <5, 6-15, and >=16 years for Mutton meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, does the sum of Cases for Mutton meat Duration of exposure equal the Ever Exposed Cases?",
+    "answer": "Yes, the sum is 63, which equals the Ever Exposed Cases.",
+    "evidence_hint": "Compare the sum of Duration Cases (21+21+21) to the Ever Exposed Cases (63) for Mutton meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, calculate the total number of Controls for Other meat across the three Intensity of exposure categories.",
+    "answer": "47 (30 + 8 + 9).",
+    "evidence_hint": "Sum the Controls for Low, Medium, and High Intensity for Other meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, does the sum of Controls for Other meat Intensity of exposure equal the Ever Exposed Controls?",
+    "answer": "Yes, the sum is 47, which equals the Ever Exposed Controls.",
+    "evidence_hint": "Compare the sum of Intensity Controls (30+8+9) to the Ever Exposed Controls (47) for Other meat in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the exact same number of Cases for all three Duration of exposure categories?",
+    "answer": "Mutton meat (21 Cases for each category).",
+    "evidence_hint": "Check the Cases columns under Duration of exposure for all meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, which meat type has the exact same OR for Duration <5 years and Duration 6-15 years?",
+    "answer": "Beef meat (OR = 1.45 for both).",
+    "evidence_hint": "Check the OR columns for <5 years and 6-15 years across all meat types in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, how many meat types have an OR greater than 1.00 for Ever Exposed?",
+    "answer": "4 meat types (Beef, Chicken, Pork, and Other).",
+    "evidence_hint": "Count the meat types with an Ever Exposed OR > 1.00 in Table III."
+  },
+  {
+    "level": "L3",
+    "question": "In Table III, how many meat types have an OR less than 1.00 for Ever Exposed?",
+    "answer": "1 meat type (Mutton meat, OR = 0.99).",
+    "evidence_hint": "Count the meat types with an Ever Exposed OR < 1.00 in Table III."
+  }
+]

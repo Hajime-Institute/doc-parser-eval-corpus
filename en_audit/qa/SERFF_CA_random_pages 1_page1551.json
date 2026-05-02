@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the document section mentioned in the footer?",
+    "answer": "Rates - Section 1A",
+    "evidence_hint": "Footer text at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is shown at the bottom of the document?",
+    "answer": "Page 2 of 3",
+    "evidence_hint": "Footer text at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for the 'Countrywide Multivariate Discount Factor' row?",
+    "answer": "4",
+    "evidence_hint": "Second column of the first row."
+  },
+  {
+    "level": "L1",
+    "question": "What text is in the third column for the 'Autopay Discount Factor (1-%discount)' row?",
+    "answer": "MULT",
+    "evidence_hint": "Third column of the Autopay Discount Factor row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for the 'Coverage Premium' row?",
+    "answer": "0",
+    "evidence_hint": "Second column of the last row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula text provided for the 'Policy & Vehicle Level Discount Factor'?",
+    "answer": "See Policy & Vehicle Level Discount section of Discount and Surcharge sheet. - (1-Discount #1) X (1-Discount #2) X . . . for each coverage.",
+    "evidence_hint": "Text spanning the grid in the Policy & Vehicle Level Discount Factor row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula text provided for the 'Policy & Vehicle Level Surcharge Factor'?",
+    "answer": "See Policy & Vehicle Level Surcharge section of Discount and Surcharge sheet. - (1+ Surcharge #1) X (1 + Surcharge #2) X . . . for each coverage.",
+    "evidence_hint": "Text spanning the grid in the Policy & Vehicle Level Surcharge Factor row."
+  },
+  {
+    "level": "L1",
+    "question": "Where should one look for the Countrywide Multivariate Discount Factor according to the table?",
+    "answer": "See Countrywide Multivariate Discount section of Discount & Surcharge sheet",
+    "evidence_hint": "Text spanning the grid in the first row."
+  },
+  {
+    "level": "L1",
+    "question": "Which row appears immediately below 'RV Basic Economy'?",
+    "answer": "RV Depreciation Free Claims",
+    "evidence_hint": "Row labels in the first column."
+  },
+  {
+    "level": "L1",
+    "question": "Which row appears immediately above 'Accident Forgiveness'?",
+    "answer": "RV Custom Equip",
+    "evidence_hint": "Row labels in the first column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact name of the factor that includes '(1- % discount)' in its name?",
+    "answer": "Policy Level Paid in Full Discount (1- % discount)",
+    "evidence_hint": "Row label in the first column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact name of the factor that includes '(1-%discount)' without spaces around the minus sign?",
+    "answer": "Autopay Discount Factor (1-%discount)",
+    "evidence_hint": "Row label in the first column."
+  },
+  {
+    "level": "L1",
+    "question": "Is there any value in the second column for the 'Legacy Family Discount Factor'?",
+    "answer": "No, the cell is blank.",
+    "evidence_hint": "Second column of the Legacy Family Discount Factor row."
+  },
+  {
+    "level": "L1",
+    "question": "What text is in the third column for 'RV Broadened Comp'?",
+    "answer": "MULT",
+    "evidence_hint": "Third column of the RV Broadened Comp row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for 'RV Depreciation Free Claims'?",
+    "answer": "4",
+    "evidence_hint": "Second column of the RV Depreciation Free Claims row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for 'RV Custom Equip'?",
+    "answer": "4",
+    "evidence_hint": "Second column of the RV Custom Equip row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value in the second column for 'Accident Forgiveness'?",
+    "answer": "4",
+    "evidence_hint": "Second column of the Accident Forgiveness row."
+  },
+  {
+    "level": "L1",
+    "question": "What text is in the third column for 'RV Basic Economy'?",
+    "answer": "MULT",
+    "evidence_hint": "Third column of the RV Basic Economy row."
+  },
+  {
+    "level": "L1",
+    "question": "Does the 'Coverage Premium' row contain the text 'MULT'?",
+    "answer": "No, the third column cell is blank.",
+    "evidence_hint": "Third column of the Coverage Premium row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exact name of the row below 'RV Broadened Comp'?",
+    "answer": "RV Custom Equip",
+    "evidence_hint": "Row labels in the first column."
+  },
+  {
+    "level": "L2",
+    "question": "Which row has a '0' in the second column and a blank in the third column?",
+    "answer": "Coverage Premium",
+    "evidence_hint": "Cross-referencing the second and third columns for the Coverage Premium row."
+  },
+  {
+    "level": "L2",
+    "question": "How many rows contain the text 'MULT' in the third column?",
+    "answer": "10 rows.",
+    "evidence_hint": "Counting the occurrences of 'MULT' in the third column."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows contain the text 'See Policy & Vehicle Level... section of Discount and Surcharge sheet'?",
+    "answer": "Policy & Vehicle Level Discount Factor and Policy & Vehicle Level Surcharge Factor.",
+    "evidence_hint": "Comparing the spanning text in the grid for these two rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the formulas shown for Policy & Vehicle Level Discount Factor versus Surcharge Factor?",
+    "answer": "The discount formula uses subtraction '(1-Discount #1) X (1-Discount #2)', while the surcharge formula uses addition '(1+ Surcharge #1) X (1 + Surcharge #2)'.",
+    "evidence_hint": "Comparing the mathematical operators in the spanning text of both rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which row has exactly one 'x' in the grid?",
+    "answer": "RV Broadened Comp.",
+    "evidence_hint": "Scanning the grid area for a row with a single 'x'."
+  },
+  {
+    "level": "L2",
+    "question": "Which row has exactly two 'x' marks in the grid?",
+    "answer": "RV Depreciation Free Claims.",
+    "evidence_hint": "Scanning the grid area for a row with exactly two 'x' marks."
+  },
+  {
+    "level": "L2",
+    "question": "In the grid, which is the first row from the top to display 'x' marks?",
+    "answer": "Policy Level Paid in Full Discount (1- % discount).",
+    "evidence_hint": "Looking down the rows to find the first one with 'x' marks instead of text or blanks."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows have an 'x' in the very first column of the grid?",
+    "answer": "Policy Level Paid in Full Discount, Autopay Discount Factor, RV Basic Economy, and Accident Forgiveness.",
+    "evidence_hint": "Scanning the first column of the grid area vertically."
+  },
+  {
+    "level": "L2",
+    "question": "Which row has 'x' marks in the last two columns of the grid?",
+    "answer": "Accident Forgiveness.",
+    "evidence_hint": "Scanning the far right columns of the grid area."
+  },
+  {
+    "level": "L2",
+    "question": "Does 'RV Broadened Comp' have an 'x' in the same column as the first 'x' of 'RV Depreciation Free Claims'?",
+    "answer": "Yes, both have an 'x' in the 9th grid column.",
+    "evidence_hint": "Comparing the horizontal position of the 'x' marks for both rows."
+  },
+  {
+    "level": "L2",
+    "question": "Are the 'x' mark patterns identical for 'Policy Level Paid in Full Discount' and 'Autopay Discount Factor'?",
+    "answer": "Yes, they have 'x' marks in the exact same columns.",
+    "evidence_hint": "Comparing the grid patterns of the two rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which row's 'x' marks start furthest to the right in the grid?",
+    "answer": "RV Broadened Comp and RV Depreciation Free Claims both start in the 9th grid column.",
+    "evidence_hint": "Finding the rows with the most leading blank cells in the grid."
+  },
+  {
+    "level": "L2",
+    "question": "Name all rows that have the number '4' in the second column and 'MULT' in the third column.",
+    "answer": "Countrywide Multivariate Discount Factor, Policy & Vehicle Level Discount Factor, Policy & Vehicle Level Surcharge Factor, Policy Level Paid in Full Discount, Autopay Discount Factor, RV Basic Economy, RV Depreciation Free Claims, RV Broadened Comp, RV Custom Equip, Accident Forgiveness.",
+    "evidence_hint": "Cross-referencing columns 2 and 3 for all rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows contain the word 'Discount' in their row label?",
+    "answer": "Countrywide Multivariate Discount Factor, Legacy Family Discount Factor, Policy & Vehicle Level Discount Factor, Policy Level Paid in Full Discount (1- % discount), Autopay Discount Factor (1-%discount).",
+    "evidence_hint": "Scanning the first column for the word 'Discount'."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows contain the word 'Factor' in their row label?",
+    "answer": "Countrywide Multivariate Discount Factor, Legacy Family Discount Factor, Policy & Vehicle Level Discount Factor, Policy & Vehicle Level Surcharge Factor, Autopay Discount Factor (1-%discount).",
+    "evidence_hint": "Scanning the first column for the word 'Factor'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the only row containing the word 'Surcharge' in its label?",
+    "answer": "Policy & Vehicle Level Surcharge Factor.",
+    "evidence_hint": "Scanning the first column for the word 'Surcharge'."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows start with the prefix 'RV'?",
+    "answer": "RV Basic Economy, RV Depreciation Free Claims, RV Broadened Comp, RV Custom Equip.",
+    "evidence_hint": "Scanning the first column for labels starting with 'RV'."
+  },
+  {
+    "level": "L2",
+    "question": "What text is present in the grid area for the 'Countrywide Multivariate Discount Factor' row?",
+    "answer": "See Countrywide Multivariate Discount section of Discount & Surcharge sheet",
+    "evidence_hint": "Reading the spanning text in the first row's grid area."
+  },
+  {
+    "level": "L2",
+    "question": "Does the 'Legacy Family Discount Factor' row contain any 'x' marks or text in the grid area?",
+    "answer": "No, it is completely blank.",
+    "evidence_hint": "Observing the grid area for the Legacy Family Discount Factor row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the mathematical operator used between the parentheses in the Policy & Vehicle Level Surcharge Factor formula?",
+    "answer": "X, representing multiplication.",
+    "evidence_hint": "Reading the formula text in the Policy & Vehicle Level Surcharge Factor row."
+  },
+  {
+    "level": "L2",
+    "question": "Which row contains the text 'for each coverage' at the end of its grid text?",
+    "answer": "Policy & Vehicle Level Discount Factor and Policy & Vehicle Level Surcharge Factor.",
+    "evidence_hint": "Reading the end of the spanning text in the grid for these rows."
+  },
+  {
+    "level": "L2",
+    "question": "What is the column number (starting from the left of the image) that contains the value '0'?",
+    "answer": "The second column.",
+    "evidence_hint": "Locating the '0' in the Coverage Premium row and identifying its column."
+  },
+  {
+    "level": "L2",
+    "question": "Which row has an 'x' in the 10th grid column but not in the 13th?",
+    "answer": "RV Depreciation Free Claims.",
+    "evidence_hint": "Cross-referencing the 10th and 13th grid columns vertically."
+  },
+  {
+    "level": "L2",
+    "question": "Which row has an 'x' in the 9th grid column but not in the 10th?",
+    "answer": "RV Broadened Comp.",
+    "evidence_hint": "Cross-referencing the 9th and 10th grid columns vertically."
+  },
+  {
+    "level": "L2",
+    "question": "Does 'RV Custom Equip' have an 'x' in the first grid column?",
+    "answer": "No.",
+    "evidence_hint": "Checking the first grid column for the RV Custom Equip row."
+  },
+  {
+    "level": "L2",
+    "question": "Does 'Accident Forgiveness' have an 'x' in the 5th grid column?",
+    "answer": "No, the 5th grid column is blank for all rows.",
+    "evidence_hint": "Checking the 5th grid column for the Accident Forgiveness row."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows have an 'x' in the 6th grid column?",
+    "answer": "Policy Level Paid in Full Discount, Autopay Discount Factor, RV Basic Economy, Accident Forgiveness.",
+    "evidence_hint": "Scanning the 6th grid column vertically."
+  },
+  {
+    "level": "L2",
+    "question": "Are there any 'x' marks in the 7th and 8th grid columns for any row?",
+    "answer": "No, they are blank for all rows.",
+    "evidence_hint": "Scanning the 7th and 8th grid columns vertically."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows have an 'x' in the 13th grid column?",
+    "answer": "Policy Level Paid in Full Discount, Autopay Discount Factor, RV Basic Economy, RV Custom Equip, Accident Forgiveness.",
+    "evidence_hint": "Scanning the 13th grid column vertically."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows have a blank cell in both the second and third columns?",
+    "answer": "Legacy Family Discount Factor.",
+    "evidence_hint": "Cross-referencing the second and third columns for all rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'RV Broadened Comp' row?",
+    "answer": "1",
+    "evidence_hint": "Counting the 'x' marks horizontally in the RV Broadened Comp row."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'RV Depreciation Free Claims' row?",
+    "answer": "2",
+    "evidence_hint": "Counting the 'x' marks horizontally in the RV Depreciation Free Claims row."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'RV Custom Equip' row?",
+    "answer": "9",
+    "evidence_hint": "Counting the 'x' marks horizontally in the RV Custom Equip row."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'Policy Level Paid in Full Discount (1- % discount)' row?",
+    "answer": "14",
+    "evidence_hint": "Counting the 'x' marks horizontally in the Policy Level Paid in Full Discount row."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'Autopay Discount Factor (1-%discount)' row?",
+    "answer": "14",
+    "evidence_hint": "Counting the 'x' marks horizontally in the Autopay Discount Factor row."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'RV Basic Economy' row?",
+    "answer": "14",
+    "evidence_hint": "Counting the 'x' marks horizontally in the RV Basic Economy row."
+  },
+  {
+    "level": "L3",
+    "question": "How many total 'x' marks are in the 'Accident Forgiveness' row?",
+    "answer": "16",
+    "evidence_hint": "Counting the 'x' marks horizontally in the Accident Forgiveness row."
+  },
+  {
+    "level": "L3",
+    "question": "Which row contains the highest number of 'x' marks?",
+    "answer": "Accident Forgiveness, with 16 marks.",
+    "evidence_hint": "Comparing the total count of 'x' marks across all rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which row contains the lowest number of 'x' marks (excluding rows with zero)?",
+    "answer": "RV Broadened Comp, with 1 mark.",
+    "evidence_hint": "Comparing the total count of 'x' marks across all rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many more 'x' marks does 'Accident Forgiveness' have compared to 'RV Basic Economy'?",
+    "answer": "2 more marks.",
+    "evidence_hint": "Subtracting the count of RV Basic Economy (14) from Accident Forgiveness (16)."
+  },
+  {
+    "level": "L3",
+    "question": "How many more 'x' marks does 'RV Custom Equip' have compared to 'RV Depreciation Free Claims'?",
+    "answer": "7 more marks.",
+    "evidence_hint": "Subtracting the count of RV Depreciation Free Claims (2) from RV Custom Equip (9)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of 'x' marks in the entire table?",
+    "answer": "70 marks.",
+    "evidence_hint": "Summing the 'x' marks from all rows (14+14+14+2+1+9+16)."
+  },
+  {
+    "level": "L3",
+    "question": "Which three rows share the exact same pattern and number of 'x' marks?",
+    "answer": "Policy Level Paid in Full Discount, Autopay Discount Factor, and RV Basic Economy.",
+    "evidence_hint": "Comparing the grid patterns and counts (14) across all rows."
+  },
+  {
+    "level": "L3",
+    "question": "If a column has an 'x' for 'RV Custom Equip', does it always have an 'x' for 'RV Basic Economy'?",
+    "answer": "Yes, RV Basic Economy has 'x' marks in all columns where RV Custom Equip does, plus additional ones.",
+    "evidence_hint": "Comparing the column positions of 'x' marks between the two rows."
+  },
+  {
+    "level": "L3",
+    "question": "If a column has an 'x' for 'RV Broadened Comp', does it always have an 'x' for 'RV Depreciation Free Claims'?",
+    "answer": "Yes, the single 'x' for RV Broadened Comp is in a column where RV Depreciation Free Claims also has an 'x'.",
+    "evidence_hint": "Comparing the column positions of 'x' marks between the two rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns in the grid contain at least one 'x' mark?",
+    "answer": "16 columns contain at least one 'x' mark.",
+    "evidence_hint": "Counting the vertical grid columns that are not completely blank."
+  },
+  {
+    "level": "L3",
+    "question": "How many columns in the grid are completely blank across all rows?",
+    "answer": "5 columns are completely blank: the 5th, 7th, 8th, 11th, and 12th grid columns.",
+    "evidence_hint": "Counting the vertical grid columns that have no 'x' marks or text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of 'x' marks in 'RV Depreciation Free Claims' to 'RV Broadened Comp'?",
+    "answer": "2:1",
+    "evidence_hint": "Comparing the counts (2 and 1) between the two rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which row has exactly 7 fewer 'x' marks than 'Accident Forgiveness'?",
+    "answer": "RV Custom Equip, which has 9 marks.",
+    "evidence_hint": "Subtracting 7 from the Accident Forgiveness count (16) and finding the matching row."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain explanatory text spanning across the grid instead of 'x' marks?",
+    "answer": "3 rows: Countrywide Multivariate Discount Factor, Policy & Vehicle Level Discount Factor, and Policy & Vehicle Level Surcharge Factor.",
+    "evidence_hint": "Counting the rows with text in the grid area."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows in the table have no text, no 'x' marks, and no numbers in the grid area?",
+    "answer": "2 rows: Legacy Family Discount Factor and Coverage Premium.",
+    "evidence_hint": "Identifying rows with completely blank grid areas."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the values in the second column for all rows containing the word 'Discount' in their label?",
+    "answer": "16. There are 5 such rows; 4 have the value 4, and 1 is blank.",
+    "evidence_hint": "Identifying 'Discount' rows and summing their second column values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all numerical values in the second column of the table?",
+    "answer": "40. There are 10 rows with the value 4, and 1 row with 0.",
+    "evidence_hint": "Summing all numbers in the second column."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have the exact sequence '4', 'MULT' in their second and third columns?",
+    "answer": "10 rows.",
+    "evidence_hint": "Counting rows that match this specific combination."
+  },
+  {
+    "level": "L3",
+    "question": "Which row's 'x' marks are a strict subset of 'RV Custom Equip's 'x' marks?",
+    "answer": "RV Depreciation Free Claims and RV Broadened Comp.",
+    "evidence_hint": "Comparing the column positions of 'x' marks to see which are fully contained within RV Custom Equip's pattern."
+  },
+  {
+    "level": "L3",
+    "question": "Are the 'x' marks for 'RV Custom Equip' a strict subset of 'Accident Forgiveness'?",
+    "answer": "Yes, Accident Forgiveness has 'x' marks in all columns that RV Custom Equip does, plus more.",
+    "evidence_hint": "Comparing the column positions of 'x' marks between the two rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'x' marks are in the 9th grid column across all rows?",
+    "answer": "7 'x' marks, one for every row that uses 'x' marks.",
+    "evidence_hint": "Counting vertically in the 9th grid column."
+  },
+  {
+    "level": "L3",
+    "question": "Which grid column has the highest number of 'x' marks?",
+    "answer": "The 9th grid column has 7 'x' marks.",
+    "evidence_hint": "Comparing the vertical counts of all grid columns."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'x' marks are in the 10th grid column across all rows?",
+    "answer": "6 'x' marks. RV Broadened Comp is missing one.",
+    "evidence_hint": "Counting vertically in the 10th grid column."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'x' marks are in the 1st grid column across all rows?",
+    "answer": "4 'x' marks: Policy Level Paid, Autopay, RV Basic, Accident Forgiveness.",
+    "evidence_hint": "Counting vertically in the 1st grid column."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'x' marks are in the 20th grid column across all rows?",
+    "answer": "1 'x' mark, only in Accident Forgiveness.",
+    "evidence_hint": "Counting vertically in the 20th grid column."
+  },
+  {
+    "level": "L3",
+    "question": "How many 'x' marks are in the 21st grid column across all rows?",
+    "answer": "1 'x' mark, only in Accident Forgiveness.",
+    "evidence_hint": "Counting vertically in the 21st grid column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of 'x' marks between the 9th grid column and the 10th grid column?",
+    "answer": "1 mark difference.",
+    "evidence_hint": "Subtracting the count of the 10th column (6) from the 9th column (7)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row has 'x' marks in columns that no other row has?",
+    "answer": "Accident Forgiveness has 'x' marks in the last two columns, which no other row has.",
+    "evidence_hint": "Identifying unique column positions for 'x' marks."
+  },
+  {
+    "level": "L3",
+    "question": "If you combine the 'x' marks of 'RV Broadened Comp' and 'RV Depreciation Free Claims', how many unique columns are covered?",
+    "answer": "2 unique columns.",
+    "evidence_hint": "Taking the union of the column positions for both rows (column 9 and 10)."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain the exact phrase 'Discount and Surcharge sheet'?",
+    "answer": "2 rows: Policy & Vehicle Level Discount Factor and Policy & Vehicle Level Surcharge Factor.",
+    "evidence_hint": "Searching for the exact phrase in the grid text (excluding the one with an ampersand)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row uses an ampersand ('&') instead of the word 'and' when referring to the 'Discount & Surcharge sheet'?",
+    "answer": "Countrywide Multivariate Discount Factor.",
+    "evidence_hint": "Comparing the spelling in the grid text across rows."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'Coverage' or 'coverage' appear in the visible text of the table?",
+    "answer": "3 times: twice in 'for each coverage' and once in 'Coverage Premium'.",
+    "evidence_hint": "Counting occurrences of the word in the table text."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of rows in the provided table?",
+    "answer": "12 rows.",
+    "evidence_hint": "Counting the number of distinct horizontal rows in the table."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a blank cell in the second column?",
+    "answer": "1 row: Legacy Family Discount Factor.",
+    "evidence_hint": "Counting empty cells in the second column."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows have a blank cell in the third column?",
+    "answer": "2 rows: Legacy Family Discount Factor and Coverage Premium.",
+    "evidence_hint": "Counting empty cells in the third column."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the rows with 'RV' in their name have exactly 14 'x' marks?",
+    "answer": "25%. There are 4 'RV' rows, and only 'RV Basic Economy' has 14 marks.",
+    "evidence_hint": "Calculating the ratio of RV rows with 14 marks to total RV rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which row has exactly half the number of 'x' marks as 'RV Depreciation Free Claims'?",
+    "answer": "RV Broadened Comp, with 1 mark.",
+    "evidence_hint": "Dividing the count of RV Depreciation Free Claims (2) by 2 and finding the matching row."
+  },
+  {
+    "level": "L3",
+    "question": "How many grid columns have exactly 4 'x' marks?",
+    "answer": "5 columns: the 1st, 2nd, 3rd, 4th, and 6th grid columns.",
+    "evidence_hint": "Counting the vertical columns that contain exactly 4 'x' marks."
+  },
+  {
+    "level": "L3",
+    "question": "How many grid columns have exactly 5 'x' marks?",
+    "answer": "7 columns: the 13th, 14th, 15th, 16th, 17th, 18th, and 19th grid columns.",
+    "evidence_hint": "Counting the vertical columns that contain exactly 5 'x' marks."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the 'RV' prefixed rows from most 'x' marks to fewest.",
+    "answer": "RV Basic Economy (14), RV Custom Equip (9), RV Depreciation Free Claims (2), RV Broadened Comp (1).",
+    "evidence_hint": "Sorting the RV rows by their 'x' mark counts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average number of 'x' marks for the rows that contain 'x' marks?",
+    "answer": "10 marks per row (Total 70 marks / 7 rows).",
+    "evidence_hint": "Dividing the total 'x' marks (70) by the number of rows containing them (7)."
+  },
+  {
+    "level": "L3",
+    "question": "Which row has an 'x' count closest to the average 'x' count of the rows with 'x' marks?",
+    "answer": "RV Custom Equip, with 9 marks, is closest to the average of 10.",
+    "evidence_hint": "Comparing row counts to the calculated average of 10."
+  },
+  {
+    "level": "L3",
+    "question": "If a row has an 'x' in the 1st grid column, what is the minimum number of total 'x' marks that row contains?",
+    "answer": "14 marks. The rows with an 'x' in the 1st column have either 14 or 16 total marks.",
+    "evidence_hint": "Checking the total counts for Policy Paid, Autopay, RV Basic, and Accident Forgiveness."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain the symbol '%' in their label?",
+    "answer": "2 rows: Policy Level Paid in Full Discount (1- % discount) and Autopay Discount Factor (1-%discount).",
+    "evidence_hint": "Scanning the first column for the '%' symbol."
+  }
+]

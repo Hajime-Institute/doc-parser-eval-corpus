@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "13.",
+    "evidence_hint": "The number '13' is located in the top right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who sponsored the research presented in the document?",
+    "answer": "Ericsson.",
+    "evidence_hint": "The text at the top states 'Omdia commissioned research, sponsored by Ericsson'."
+  },
+  {
+    "level": "L1",
+    "question": "Who commissioned the research?",
+    "answer": "Omdia.",
+    "evidence_hint": "The text at the top states 'Omdia commissioned research'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Figure 4?",
+    "answer": "Active vendors in the mobile ecosystem, by domain and by country.",
+    "evidence_hint": "The title is explicitly written above the chart as 'Figure 4: Active vendors in the mobile ecosystem, by domain and by country'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the y-axis label of Figure 4?",
+    "answer": "Number of active vendors.",
+    "evidence_hint": "The vertical axis of the chart is labeled 'Number of active vendors'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value shown on the y-axis of Figure 4?",
+    "answer": "50.",
+    "evidence_hint": "The y-axis scale ends at the number 50."
+  },
+  {
+    "level": "L1",
+    "question": "What are the four mobile network domains listed in the chart legend?",
+    "answer": "RAN, Mobile core, OSS/BSS, and MEC.",
+    "evidence_hint": "The legend below the chart lists these four domains with their corresponding colors."
+  },
+  {
+    "level": "L1",
+    "question": "How many active vendor partnerships did the US and UK have as of June 2025?",
+    "answer": "44.",
+    "evidence_hint": "The text states: 'Overall, as of June 2025, the US and the UK had 44 active vendor partnerships'."
+  },
+  {
+    "level": "L1",
+    "question": "How many active vendor partnerships did Japan have?",
+    "answer": "30.",
+    "evidence_hint": "The text states: 'Japan had 30'."
+  },
+  {
+    "level": "L1",
+    "question": "How many active vendor partnerships did China and India have?",
+    "answer": "23.",
+    "evidence_hint": "The text states: 'China and India 23'."
+  },
+  {
+    "level": "L1",
+    "question": "How many active vendor partnerships did South Korea have?",
+    "answer": "21.",
+    "evidence_hint": "The text states: 'South Korea 21'."
+  },
+  {
+    "level": "L1",
+    "question": "How many active vendor partnerships did Canada have?",
+    "answer": "19.",
+    "evidence_hint": "The text states: 'Canada 19'."
+  },
+  {
+    "level": "L1",
+    "question": "How many active vendor partnerships did Australia have?",
+    "answer": "17.",
+    "evidence_hint": "The text states: 'and Australia 17'."
+  },
+  {
+    "level": "L1",
+    "question": "In which countries were a few new active vendors identified?",
+    "answer": "Australia, the US, the UK, and Canada.",
+    "evidence_hint": "The text states: 'a few new active vendors were identified in Australia, the US, the UK, and Canada'."
+  },
+  {
+    "level": "L1",
+    "question": "What are the three fixed network domains mentioned in the text?",
+    "answer": "Copper and fiber access, switching and routing, and optical networking.",
+    "evidence_hint": "The text lists 'three fixed network domains: copper and fiber access, switching and routing, and optical networking'."
+  },
+  {
+    "level": "L1",
+    "question": "Which countries are identified as larger markets in the fixed domains?",
+    "answer": "The US, China, India, and Japan.",
+    "evidence_hint": "The text refers to 'the larger markets (the US, China, India, and Japan)'."
+  },
+  {
+    "level": "L1",
+    "question": "What year is the vendor ecosystem compared to?",
+    "answer": "2024.",
+    "evidence_hint": "The text states: 'The ecosystem of vendors remains largely the same as in 2024'."
+  },
+  {
+    "level": "L1",
+    "question": "What copyright year is listed at the bottom of the page?",
+    "answer": "2025.",
+    "evidence_hint": "The footer reads '© 2025 TechTarget, Inc.'."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents OSS/BSS in the chart legend?",
+    "answer": "Pink/red.",
+    "evidence_hint": "The legend shows a pink/red square next to 'OSS/BSS'."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents RAN in the chart legend?",
+    "answer": "Dark blue.",
+    "evidence_hint": "The legend shows a dark blue square next to 'RAN'."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries share the highest number of active vendor partnerships according to the text?",
+    "answer": "The US and the UK.",
+    "evidence_hint": "The text states the US and UK had 44, which is the highest number listed among all the countries."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have exactly 23 active vendor partnerships?",
+    "answer": "China and India.",
+    "evidence_hint": "The text explicitly states 'China and India 23'."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 4, which country's bar is located between Japan and the US?",
+    "answer": "South Korea.",
+    "evidence_hint": "Looking at the x-axis of the chart, the order is Japan, South Korea, US."
+  },
+  {
+    "level": "L2",
+    "question": "In Figure 4, which country's bar is located between the US and the UK?",
+    "answer": "China.",
+    "evidence_hint": "Looking at the x-axis of the chart, the order is US, China, UK."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lowest number of active vendor partnerships mentioned in the text, and which country does it belong to?",
+    "answer": "17, belonging to Australia.",
+    "evidence_hint": "The text lists the numbers for all countries, with 'Australia 17' being the lowest."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, how are vendors counted if they operate in more than one domain?",
+    "answer": "They are counted for each domain where an active partnership is identified.",
+    "evidence_hint": "The text states: 'Vendors that operate in more than one domain are counted for each domain where we have identified an active partnership'."
+  },
+  {
+    "level": "L2",
+    "question": "Which domain is represented by the bottom-most segment of the stacked bars in Figure 4?",
+    "answer": "RAN.",
+    "evidence_hint": "The bottom segment of all bars is dark blue, which the legend identifies as RAN."
+  },
+  {
+    "level": "L2",
+    "question": "Which domain is represented by the top-most segment of the stacked bars in Figure 4?",
+    "answer": "MEC.",
+    "evidence_hint": "The top segment of all bars is light blue, which the legend identifies as MEC."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the chart legend and text, what does the pink/red section of the UK's bar represent?",
+    "answer": "It represents the number of active OSS/BSS vendors in the UK.",
+    "evidence_hint": "The pink/red color corresponds to OSS/BSS in the legend, and the bar is above the 'UK' label."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the tallest bar in Figure 4, excluding the US?",
+    "answer": "The UK.",
+    "evidence_hint": "The US and UK both have a total of 44, making them the tallest bars. Excluding the US, the UK is the tallest."
+  },
+  {
+    "level": "L2",
+    "question": "Which country has the shortest bar in Figure 4?",
+    "answer": "Australia.",
+    "evidence_hint": "Australia's bar reaches 17, which is visually the shortest and matches the lowest number in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the source of the data in Figure 4?",
+    "answer": "Omdia.",
+    "evidence_hint": "Below the chart, it says 'Source: Omdia'."
+  },
+  {
+    "level": "L2",
+    "question": "Which four countries from the mobile assessment are NOT listed as 'larger markets' in the fixed domains?",
+    "answer": "Australia, Canada, South Korea, and the UK.",
+    "evidence_hint": "The text lists US, China, India, and Japan as the larger markets. The remaining countries from the mobile data are Australia, Canada, South Korea, and the UK."
+  },
+  {
+    "level": "L2",
+    "question": "What is the date of the data provided for the overall active vendor partnerships?",
+    "answer": "June 2025.",
+    "evidence_hint": "The text states: 'Overall, as of June 2025...'."
+  },
+  {
+    "level": "L2",
+    "question": "How many countries are listed on the x-axis of Figure 4?",
+    "answer": "8.",
+    "evidence_hint": "The x-axis lists Australia, Canada, Japan, South Korea, US, China, UK, and India."
+  },
+  {
+    "level": "L2",
+    "question": "Which domain sits directly above RAN in the stacked bars?",
+    "answer": "Mobile core.",
+    "evidence_hint": "The dark blue (RAN) segment is at the bottom, and the teal segment directly above it is identified as Mobile core in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Which domain sits directly below MEC in the stacked bars?",
+    "answer": "OSS/BSS.",
+    "evidence_hint": "The light blue (MEC) segment is at the top, and the pink/red segment directly below it is identified as OSS/BSS in the legend."
+  },
+  {
+    "level": "L2",
+    "question": "Does the text state that the ecosystem of vendors changed drastically since 2024?",
+    "answer": "No, it states the ecosystem remains largely the same.",
+    "evidence_hint": "The text says: 'The ecosystem of vendors remains largely the same as in 2024'."
+  },
+  {
+    "level": "L2",
+    "question": "Which company holds the copyright at the very bottom of the page?",
+    "answer": "TechTarget, Inc.",
+    "evidence_hint": "The footer reads '© 2025 TechTarget, Inc. All rights reserved'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the increment value between the numbers on the y-axis of Figure 4?",
+    "answer": "5.",
+    "evidence_hint": "The y-axis numbers go 0, 5, 10, 15, etc., increasing by 5 each time."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bar is furthest to the left in Figure 4?",
+    "answer": "Australia.",
+    "evidence_hint": "Australia is the first label on the left side of the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "Which country's bar is furthest to the right in Figure 4?",
+    "answer": "India.",
+    "evidence_hint": "India is the last label on the right side of the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for Mobile core in the chart?",
+    "answer": "Teal/light green.",
+    "evidence_hint": "The legend shows a teal/light green square next to 'Mobile core'."
+  },
+  {
+    "level": "L2",
+    "question": "What color is used for MEC in the chart?",
+    "answer": "Light blue.",
+    "evidence_hint": "The legend shows a light blue square next to 'MEC'."
+  },
+  {
+    "level": "L2",
+    "question": "Are there more active vendors in the US or in Japan?",
+    "answer": "The US.",
+    "evidence_hint": "The text states the US has 44 and Japan has 30."
+  },
+  {
+    "level": "L2",
+    "question": "Are there more active vendors in South Korea or Canada?",
+    "answer": "South Korea.",
+    "evidence_hint": "The text states South Korea has 21 and Canada has 19."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have a total bar height of 44 in Figure 4?",
+    "answer": "The US and the UK.",
+    "evidence_hint": "The text states the US and UK had 44, which corresponds to the two tallest bars in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which two countries have a total bar height of 23 in Figure 4?",
+    "answer": "China and India.",
+    "evidence_hint": "The text states China and India had 23, which corresponds to their bar heights in the chart."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of active vendor partnerships between Japan and South Korea according to the text?",
+    "answer": "9.",
+    "evidence_hint": "Japan has 30 and South Korea has 21. 30 - 21 = 9."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the number of active vendor partnerships between the US and Canada according to the text?",
+    "answer": "25.",
+    "evidence_hint": "The US has 44 and Canada has 19. 44 - 19 = 25."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the largest OSS/BSS segment in Figure 4?",
+    "answer": "The UK.",
+    "evidence_hint": "Visually, the pink/red segment for the UK is the largest among all countries, spanning from roughly 12 to 41."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the largest RAN segment in Figure 4?",
+    "answer": "The US.",
+    "evidence_hint": "Visually, the dark blue segment for the US is the tallest, reaching approximately 12."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the largest MEC segment in Figure 4?",
+    "answer": "The US.",
+    "evidence_hint": "Visually, the light blue top segment for the US is the thickest, spanning from roughly 37 to 44."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the largest Mobile core segment in Figure 4?",
+    "answer": "The US.",
+    "evidence_hint": "Visually, the teal segment for the US is the thickest, spanning from roughly 12 to 19."
+  },
+  {
+    "level": "L3",
+    "question": "In the UK, which domain accounts for more than half of its total active vendors?",
+    "answer": "OSS/BSS.",
+    "evidence_hint": "The UK's total is 44. The pink/red OSS/BSS segment visually takes up more than half of the entire bar."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the RAN segments of the US and the UK; which is larger?",
+    "answer": "The US.",
+    "evidence_hint": "The dark blue segment for the US (approx 12) is visually taller than the UK's (approx 7)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the OSS/BSS segments of the US and the UK; which is larger?",
+    "answer": "The UK.",
+    "evidence_hint": "The pink/red segment for the UK is visually much larger than the corresponding segment for the US."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the smallest OSS/BSS segment?",
+    "answer": "South Korea.",
+    "evidence_hint": "Visually, the pink/red segment for South Korea is the thinnest among all the countries."
+  },
+  {
+    "level": "L3",
+    "question": "Do Australia, Canada, and South Korea have roughly the same number of RAN vendors?",
+    "answer": "Yes, their RAN segments appear visually equal.",
+    "evidence_hint": "The dark blue bottom segments for Australia, Canada, and South Korea all reach the 5 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of active vendor partnerships across all 8 countries combined?",
+    "answer": "221.",
+    "evidence_hint": "Adding the numbers from the text: 44(US) + 44(UK) + 30(Japan) + 23(China) + 23(India) + 21(South Korea) + 19(Canada) + 17(Australia) = 221."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of active vendor partnerships in Japan, China, India, and South Korea combined?",
+    "answer": "97.",
+    "evidence_hint": "30 (Japan) + 23 (China) + 23 (India) + 21 (South Korea) = 97."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of active vendor partnerships in the US and Canada combined?",
+    "answer": "63.",
+    "evidence_hint": "44 (US) + 19 (Canada) = 63."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined total of active vendor partnerships for the two countries with the highest individual totals?",
+    "answer": "88.",
+    "evidence_hint": "The US and the UK have the highest totals at 44 each. 44 + 44 = 88."
+  },
+  {
+    "level": "L3",
+    "question": "How many more active vendors does the UK have compared to Australia?",
+    "answer": "27.",
+    "evidence_hint": "UK has 44, Australia has 17. 44 - 17 = 27."
+  },
+  {
+    "level": "L3",
+    "question": "How many more active vendors does Japan have compared to Canada?",
+    "answer": "11.",
+    "evidence_hint": "Japan has 30, Canada has 19. 30 - 19 = 11."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of active vendors in the US to active vendors in South Korea?",
+    "answer": "44 to 21.",
+    "evidence_hint": "The US has 44 and South Korea has 21."
+  },
+  {
+    "level": "L3",
+    "question": "Is the US total exactly double South Korea's total?",
+    "answer": "No, 44 is not exactly double 21.",
+    "evidence_hint": "Double South Korea's 21 would be 42, but the US has 44."
+  },
+  {
+    "level": "L3",
+    "question": "Which three countries have a total number of vendors that is within 1 of being exactly half of the US total?",
+    "answer": "South Korea, China, and India.",
+    "evidence_hint": "Half of the US total (44) is 22. South Korea has 21, China has 23, and India has 23, all of which are 1 away from 22."
+  },
+  {
+    "level": "L3",
+    "question": "In Japan, is the OSS/BSS segment larger or smaller than the RAN segment?",
+    "answer": "Larger.",
+    "evidence_hint": "Visually, Japan's pink/red OSS/BSS segment is thicker than its dark blue RAN segment."
+  },
+  {
+    "level": "L3",
+    "question": "In China, is the RAN segment larger or smaller than the OSS/BSS segment?",
+    "answer": "Larger.",
+    "evidence_hint": "Visually, China's dark blue RAN segment is thicker than its pink/red OSS/BSS segment."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a larger MEC segment: South Korea or the UK?",
+    "answer": "South Korea.",
+    "evidence_hint": "Visually, the light blue top segment for South Korea is thicker than the corresponding segment for the UK."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has a larger Mobile core segment: South Korea or the UK?",
+    "answer": "South Korea.",
+    "evidence_hint": "Visually, the teal segment for South Korea is thicker than the corresponding segment for the UK."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the top 3 countries by total active vendors.",
+    "answer": "US and UK (tied for 1st), Japan (3rd).",
+    "evidence_hint": "US and UK have 44, Japan has 30."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the bottom 3 countries by total active vendors.",
+    "answer": "Australia, Canada, South Korea.",
+    "evidence_hint": "Australia has 17, Canada has 19, South Korea has 21."
+  },
+  {
+    "level": "L3",
+    "question": "Does any country have zero vendors in any of the four mobile domains?",
+    "answer": "No, all bars contain all four colors.",
+    "evidence_hint": "Every country's bar in Figure 4 includes segments of dark blue, teal, pink/red, and light blue."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average number of active vendors per country for the 8 countries listed?",
+    "answer": "27.625.",
+    "evidence_hint": "The total is 221. Divided by 8 countries, the average is 27.625."
+  },
+  {
+    "level": "L3",
+    "question": "Which countries have a total number of active vendors above the 8-country average of 27.6?",
+    "answer": "The US, the UK, and Japan.",
+    "evidence_hint": "US (44), UK (44), and Japan (30) are the only countries with totals greater than 27.6."
+  },
+  {
+    "level": "L3",
+    "question": "Which countries have a total number of active vendors below the 8-country average of 27.6?",
+    "answer": "China, India, South Korea, Canada, and Australia.",
+    "evidence_hint": "China (23), India (23), South Korea (21), Canada (19), and Australia (17) are all below 27.6."
+  },
+  {
+    "level": "L3",
+    "question": "In the US, which domain is the second largest based on visual segment height?",
+    "answer": "RAN.",
+    "evidence_hint": "OSS/BSS is the largest. RAN is the second largest, visually thicker than Mobile core and MEC."
+  },
+  {
+    "level": "L3",
+    "question": "In the UK, rank the four domains from largest to smallest based on visual segment height.",
+    "answer": "OSS/BSS, RAN, Mobile core, MEC.",
+    "evidence_hint": "Visually, OSS/BSS is massive, RAN is next, followed by Mobile core, and MEC is the thinnest."
+  },
+  {
+    "level": "L3",
+    "question": "In South Korea, does the OSS/BSS segment appear significantly larger than the RAN segment?",
+    "answer": "No, they appear roughly equal.",
+    "evidence_hint": "Visually, the dark blue RAN segment and the pink/red OSS/BSS segment for South Korea are about the same thickness."
+  },
+  {
+    "level": "L3",
+    "question": "In China, which domain is the largest?",
+    "answer": "RAN.",
+    "evidence_hint": "Visually, the dark blue RAN segment is the thickest part of China's bar."
+  },
+  {
+    "level": "L3",
+    "question": "In India, which domain is the largest?",
+    "answer": "OSS/BSS.",
+    "evidence_hint": "Visually, the pink/red OSS/BSS segment is the thickest part of India's bar."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the RAN segments of China and Japan; how do they visually compare?",
+    "answer": "They appear visually equal.",
+    "evidence_hint": "The dark blue bottom segments for both China and Japan reach just below the 10 mark on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the OSS/BSS segments of China and Japan; which is larger?",
+    "answer": "Japan's OSS/BSS segment is significantly larger.",
+    "evidence_hint": "Visually, the pink/red segment for Japan is about twice as thick as the one for China."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the highest ratio of OSS/BSS vendors to its total vendors?",
+    "answer": "The UK.",
+    "evidence_hint": "The UK's OSS/BSS segment takes up well over half of its total bar, a higher proportion than any other country."
+  },
+  {
+    "level": "L3",
+    "question": "Which country has the highest ratio of RAN vendors to its total vendors?",
+    "answer": "China.",
+    "evidence_hint": "China's RAN segment is roughly 9 out of 23 (approx 39%), which visually represents the largest proportion of a total bar among all countries."
+  },
+  {
+    "level": "L3",
+    "question": "If a vendor operates in RAN, Mobile core, and MEC in the US, how many times is it counted in the US total?",
+    "answer": "3 times.",
+    "evidence_hint": "The text states: 'Vendors that operate in more than one domain are counted for each domain where we have identified an active partnership'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of mobile vendor partnerships in the four 'larger markets' (US, China, India, Japan) combined?",
+    "answer": "120.",
+    "evidence_hint": "US (44) + China (23) + India (23) + Japan (30) = 120."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of mobile vendor partnerships in the remaining four 'smaller markets' combined?",
+    "answer": "101.",
+    "evidence_hint": "UK (44) + South Korea (21) + Canada (19) + Australia (17) = 101."
+  },
+  {
+    "level": "L3",
+    "question": "How many more mobile vendor partnerships are in the four 'larger markets' compared to the four 'smaller markets'?",
+    "answer": "19.",
+    "evidence_hint": "The larger markets total 120, and the smaller markets total 101. 120 - 101 = 19."
+  },
+  {
+    "level": "L3",
+    "question": "What is the combined total of active vendors in the four countries where new active vendors were identified?",
+    "answer": "124.",
+    "evidence_hint": "New vendors were in Australia (17), US (44), UK (44), and Canada (19). 17 + 44 + 44 + 19 = 124."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the total 221 vendors across all 8 countries is represented by the US and UK combined?",
+    "answer": "Approximately 39.8%.",
+    "evidence_hint": "US and UK combined is 88. 88 divided by 221 is roughly 39.8%."
+  },
+  {
+    "level": "L3",
+    "question": "Which countries' total active vendors represent exactly 10.4% (23/221) of the 8-country total?",
+    "answer": "China and India.",
+    "evidence_hint": "China and India each have 23 vendors, which is exactly 23 out of the 221 total."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the maximum y-axis value (50) does the UK's total bar height reach?",
+    "answer": "88%.",
+    "evidence_hint": "The UK's total is 44. 44 out of 50 is 88%."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the maximum y-axis value (50) does Australia's total bar height reach?",
+    "answer": "34%.",
+    "evidence_hint": "Australia's total is 17. 17 out of 50 is 34%."
+  },
+  {
+    "level": "L3",
+    "question": "Visually, the OSS/BSS segment for the UK spans from approximately 12 to 41 on the y-axis. What is the approximate number of OSS/BSS vendors in the UK?",
+    "answer": "29.",
+    "evidence_hint": "Subtracting the bottom value from the top value of the segment: 41 - 12 = 29."
+  },
+  {
+    "level": "L3",
+    "question": "Visually, the RAN segment for the US spans from 0 to approximately 12. What is the approximate number of RAN vendors in the US?",
+    "answer": "12.",
+    "evidence_hint": "The segment starts at 0 and ends at 12, meaning there are approximately 12 RAN vendors."
+  },
+  {
+    "level": "L3",
+    "question": "If the total number of vendors in Japan is 30, and the RAN segment is visually about 9, what approximate percentage of Japan's vendors are in the RAN domain?",
+    "answer": "30%.",
+    "evidence_hint": "9 out of 30 is exactly 30%."
+  },
+  {
+    "level": "L3",
+    "question": "Does the UK's mobile vendor count align with the text's general statement that larger markets (US, China, India, Japan) have more active vendors than smaller markets?",
+    "answer": "No, the UK is considered a smaller market but has 44 active vendors, tying the US for the highest number.",
+    "evidence_hint": "The text claims larger markets have more vendors, but the UK (a smaller market) has 44, which is more than larger markets like China (23), India (23), and Japan (30)."
+  }
+]

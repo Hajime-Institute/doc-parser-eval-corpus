@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the name of the company listed at the top of the document?",
+    "answer": "GEICO Indemnity Company.",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What type of coverage is specified in the document?",
+    "answer": "Private Passenger Auto Physical Damage.",
+    "evidence_hint": "Second line of the header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the main metric described in the title?",
+    "answer": "Non-Catastrophe Closed With Payment Claim Count Development - Quarterly Triangles.",
+    "evidence_hint": "Third line of the header."
+  },
+  {
+    "level": "L1",
+    "question": "What sub-category is listed under the main title?",
+    "answer": "Comprehensive.",
+    "evidence_hint": "Fourth line of the header, italicized."
+  },
+  {
+    "level": "L1",
+    "question": "What is the exhibit number shown in the top right corner?",
+    "answer": "Exhibit 7.",
+    "evidence_hint": "Top right corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date printed at the bottom left?",
+    "answer": "06/01/2021 Edition.",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom right?",
+    "answer": "Page 2.129.",
+    "evidence_hint": "Bottom right footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the template mentioned at the bottom center?",
+    "answer": "Supplemental Quarterly Development Template.",
+    "evidence_hint": "Bottom center footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first 'Fiscal Accident Quarter Ending' listed in the table?",
+    "answer": "20121.",
+    "evidence_hint": "First row label under 'Fiscal Accident Quarter Ending'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last 'Fiscal Accident Quarter Ending' listed in the table?",
+    "answer": "20214.",
+    "evidence_hint": "Last row label under 'Fiscal Accident Quarter Ending'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first 'Months of Development' column header?",
+    "answer": "3.",
+    "evidence_hint": "First column header under 'Months of Development'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last 'Months of Development' column header?",
+    "answer": "60.",
+    "evidence_hint": "Last column header under 'Months of Development'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20214 at 3 months of development?",
+    "answer": "13.",
+    "evidence_hint": "Row 20214, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20121 at 3 months of development?",
+    "answer": "1.",
+    "evidence_hint": "Row 20121, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20122 at 3 months of development?",
+    "answer": "1.",
+    "evidence_hint": "Row 20122, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20123 at 3 months of development?",
+    "answer": "6.",
+    "evidence_hint": "Row 20123, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20124 at 3 months of development?",
+    "answer": "2.",
+    "evidence_hint": "Row 20124, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20131 at 3 months of development?",
+    "answer": "2.",
+    "evidence_hint": "Row 20131, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20132 at 3 months of development?",
+    "answer": "3.",
+    "evidence_hint": "Row 20132, column 3."
+  },
+  {
+    "level": "L1",
+    "question": "What is the claim count for the quarter ending 20133 at 3 months of development?",
+    "answer": "1.",
+    "evidence_hint": "Row 20133, column 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20121 at 60 months of development?",
+    "answer": "112.",
+    "evidence_hint": "Row 20121, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20122 at 60 months of development?",
+    "answer": "134.",
+    "evidence_hint": "Row 20122, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20123 at 60 months of development?",
+    "answer": "170.",
+    "evidence_hint": "Row 20123, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20124 at 60 months of development?",
+    "answer": "126.",
+    "evidence_hint": "Row 20124, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20131 at 60 months of development?",
+    "answer": "151.",
+    "evidence_hint": "Row 20131, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20132 at 60 months of development?",
+    "answer": "197.",
+    "evidence_hint": "Row 20132, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20133 at 60 months of development?",
+    "answer": "198.",
+    "evidence_hint": "Row 20133, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20134 at 60 months of development?",
+    "answer": "195.",
+    "evidence_hint": "Row 20134, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20141 at 60 months of development?",
+    "answer": "196.",
+    "evidence_hint": "Row 20141, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20142 at 60 months of development?",
+    "answer": "215.",
+    "evidence_hint": "Row 20142, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20143 at 60 months of development?",
+    "answer": "280.",
+    "evidence_hint": "Row 20143, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20144 at 60 months of development?",
+    "answer": "215.",
+    "evidence_hint": "Row 20144, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20151 at 60 months of development?",
+    "answer": "215.",
+    "evidence_hint": "Row 20151, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20152 at 60 months of development?",
+    "answer": "294.",
+    "evidence_hint": "Row 20152, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20153 at 60 months of development?",
+    "answer": "336.",
+    "evidence_hint": "Row 20153, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20154 at 60 months of development?",
+    "answer": "241.",
+    "evidence_hint": "Row 20154, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20161 at 60 months of development?",
+    "answer": "266.",
+    "evidence_hint": "Row 20161, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20162 at 60 months of development?",
+    "answer": "325.",
+    "evidence_hint": "Row 20162, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20163 at 60 months of development?",
+    "answer": "349.",
+    "evidence_hint": "Row 20163, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20164 at 60 months of development?",
+    "answer": "303.",
+    "evidence_hint": "Row 20164, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20171 at 60 months of development?",
+    "answer": "282.",
+    "evidence_hint": "Row 20171, column 60."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20172 at 57 months of development?",
+    "answer": "361.",
+    "evidence_hint": "Row 20172, column 57."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20173 at 54 months of development?",
+    "answer": "425.",
+    "evidence_hint": "Row 20173, column 54."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20174 at 51 months of development?",
+    "answer": "358.",
+    "evidence_hint": "Row 20174, column 51."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20181 at 48 months of development?",
+    "answer": "270.",
+    "evidence_hint": "Row 20181, column 48."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20182 at 45 months of development?",
+    "answer": "375.",
+    "evidence_hint": "Row 20182, column 45."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20183 at 42 months of development?",
+    "answer": "400.",
+    "evidence_hint": "Row 20183, column 42."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20184 at 39 months of development?",
+    "answer": "391.",
+    "evidence_hint": "Row 20184, column 39."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20191 at 36 months of development?",
+    "answer": "327.",
+    "evidence_hint": "Row 20191, column 36."
+  },
+  {
+    "level": "L2",
+    "question": "What is the claim count for the quarter ending 20192 at 33 months of development?",
+    "answer": "440.",
+    "evidence_hint": "Row 20192, column 33."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count increase from month 3 to month 6 for the quarter ending 20121?",
+    "answer": "It increased by 93 (from 1 to 94).",
+    "evidence_hint": "Row 20121, columns 3 and 6."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count increase from month 3 to month 6 for the quarter ending 20122?",
+    "answer": "It increased by 108 (from 1 to 109).",
+    "evidence_hint": "Row 20122, columns 3 and 6."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count increase from month 3 to month 6 for the quarter ending 20123?",
+    "answer": "It increased by 154 (from 6 to 160).",
+    "evidence_hint": "Row 20123, columns 3 and 6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the claim counts at 3 months of development for the quarters ending 20121 and 20122?",
+    "answer": "2.",
+    "evidence_hint": "Rows 20121 and 20122, column 3 (1 + 1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the claim counts at 60 months of development for the quarters ending 20121 and 20122?",
+    "answer": "246.",
+    "evidence_hint": "Rows 20121 and 20122, column 60 (112 + 134)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the claim counts at 60 months and 3 months for the quarter ending 20121?",
+    "answer": "111.",
+    "evidence_hint": "Row 20121, columns 60 and 3 (112 - 1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the claim counts at 60 months and 3 months for the quarter ending 20122?",
+    "answer": "133.",
+    "evidence_hint": "Row 20122, columns 60 and 3 (134 - 1)."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had a higher claim count at 3 months of development: 20123 or 20124?",
+    "answer": "20123, with a count of 6 compared to 2.",
+    "evidence_hint": "Rows 20123 and 20124, column 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had a higher claim count at 60 months of development: 20131 or 20132?",
+    "answer": "20132, with a count of 197 compared to 151.",
+    "evidence_hint": "Rows 20131 and 20132, column 60."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the claim counts at 3 months of development for the quarters ending 20121, 20122, and 20124?",
+    "answer": "4.",
+    "evidence_hint": "Rows 20121, 20122, and 20124, column 3 (1 + 1 + 2)."
+  },
+  {
+    "level": "L3",
+    "question": "Does the claim count for the quarter ending 20121 increase or decrease between 12 and 15 months of development?",
+    "answer": "It increases from 111 to 112.",
+    "evidence_hint": "Row 20121, columns 12 and 15."
+  },
+  {
+    "level": "L3",
+    "question": "Does the claim count for the quarter ending 20121 increase or decrease between 15 and 18 months of development?",
+    "answer": "It decreases from 112 to 111.",
+    "evidence_hint": "Row 20121, columns 15 and 18."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters listed have a claim count of exactly 0 at 3 months of development?",
+    "answer": "6 quarters (20134, 20141, 20151, 20152, 20181, 20191).",
+    "evidence_hint": "Column 3, count of '0' values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest claim count recorded at 3 months of development across all listed quarters?",
+    "answer": "13 (for the quarter ending 20214).",
+    "evidence_hint": "Column 3, maximum value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest claim count recorded at 60 months of development across all listed quarters?",
+    "answer": "112 (for the quarter ending 20121).",
+    "evidence_hint": "Column 60, minimum value."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20213, what is the difference in claim count between 6 months and 3 months?",
+    "answer": "479.",
+    "evidence_hint": "Row 20213, columns 6 and 3 (483 - 4)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20212, what is the difference in claim count between 6 months and 3 months?",
+    "answer": "429.",
+    "evidence_hint": "Row 20212, columns 6 and 3 (431 - 2)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20211, what is the difference in claim count between 9 months and 6 months?",
+    "answer": "14.",
+    "evidence_hint": "Row 20211, columns 9 and 6 (466 - 452)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20204, what is the difference in claim count between 12 months and 9 months?",
+    "answer": "15.",
+    "evidence_hint": "Row 20204, columns 12 and 9 (536 - 521)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20203, what is the difference in claim count between 15 months and 12 months?",
+    "answer": "8.",
+    "evidence_hint": "Row 20203, columns 15 and 12 (548 - 540)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20202, what is the difference in claim count between 18 months and 15 months?",
+    "answer": "3.",
+    "evidence_hint": "Row 20202, columns 18 and 15 (507 - 504)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20201, what is the difference in claim count between 21 months and 18 months?",
+    "answer": "2.",
+    "evidence_hint": "Row 20201, columns 21 and 18 (343 - 341)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20194, what is the difference in claim count between 24 months and 21 months?",
+    "answer": "-1, indicating a decrease.",
+    "evidence_hint": "Row 20194, columns 24 and 21 (387 - 388)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20193, what is the difference in claim count between 27 months and 24 months?",
+    "answer": "1.",
+    "evidence_hint": "Row 20193, columns 27 and 24 (439 - 438)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20192, what is the difference in claim count between 30 months and 27 months?",
+    "answer": "1.",
+    "evidence_hint": "Row 20192, columns 30 and 27 (440 - 439)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20191, what is the difference in claim count between 33 months and 30 months?",
+    "answer": "2.",
+    "evidence_hint": "Row 20191, columns 33 and 30 (328 - 326)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20184, what is the difference in claim count between 36 months and 33 months?",
+    "answer": "0.",
+    "evidence_hint": "Row 20184, columns 36 and 33 (393 - 393)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20183, what is the difference in claim count between 39 months and 36 months?",
+    "answer": "1.",
+    "evidence_hint": "Row 20183, columns 39 and 36 (399 - 398)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20182, what is the difference in claim count between 42 months and 39 months?",
+    "answer": "1.",
+    "evidence_hint": "Row 20182, columns 42 and 39 (374 - 373)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20181, what is the difference in claim count between 45 months and 42 months?",
+    "answer": "-1, indicating a decrease.",
+    "evidence_hint": "Row 20181, columns 45 and 42 (270 - 271)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20174, what is the difference in claim count between 48 months and 45 months?",
+    "answer": "0.",
+    "evidence_hint": "Row 20174, columns 48 and 45 (358 - 358)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20173, what is the difference in claim count between 51 months and 48 months?",
+    "answer": "0.",
+    "evidence_hint": "Row 20173, columns 51 and 48 (424 - 424)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20172, what is the difference in claim count between 54 months and 51 months?",
+    "answer": "0.",
+    "evidence_hint": "Row 20172, columns 54 and 51 (361 - 361)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20171, what is the difference in claim count between 57 months and 54 months?",
+    "answer": "0.",
+    "evidence_hint": "Row 20171, columns 57 and 54 (282 - 282)."
+  },
+  {
+    "level": "L3",
+    "question": "For the quarter ending 20164, what is the difference in claim count between 60 months and 57 months?",
+    "answer": "0.",
+    "evidence_hint": "Row 20164, columns 60 and 57 (303 - 303)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the claim counts at 60 months of development for the quarters ending 20163 and 20164?",
+    "answer": "652.",
+    "evidence_hint": "Rows 20163 and 20164, column 60 (349 + 303)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the claim counts at 60 months of development for the quarters ending 20161 and 20162?",
+    "answer": "591.",
+    "evidence_hint": "Rows 20161 and 20162, column 60 (266 + 325)."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had a higher claim count at 12 months of development: 20203 or 20204?",
+    "answer": "20203, with a count of 540 compared to 536.",
+    "evidence_hint": "Rows 20203 and 20204, column 12."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had a higher claim count at 9 months of development: 20211 or 20212?",
+    "answer": "20212, with a count of 498 compared to 466.",
+    "evidence_hint": "Rows 20211 and 20212, column 9."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count grow from 3 months to 12 months for the quarter ending 20204?",
+    "answer": "It grew by 534 (from 2 to 536).",
+    "evidence_hint": "Row 20204, columns 3 and 12."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count grow from 3 months to 15 months for the quarter ending 20203?",
+    "answer": "It grew by 546 (from 2 to 548).",
+    "evidence_hint": "Row 20203, columns 3 and 15."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count grow from 3 months to 18 months for the quarter ending 20202?",
+    "answer": "It grew by 506 (from 1 to 507).",
+    "evidence_hint": "Row 20202, columns 3 and 18."
+  },
+  {
+    "level": "L3",
+    "question": "How much did the claim count grow from 3 months to 21 months for the quarter ending 20201?",
+    "answer": "It grew by 341 (from 2 to 343).",
+    "evidence_hint": "Row 20201, columns 3 and 21."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the claim counts at 24 months for the quarters ending 20194 and 20193. Which is greater?",
+    "answer": "20193 is greater, with a count of 438 compared to 387.",
+    "evidence_hint": "Rows 20194 and 20193, column 24."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the claim counts at 27 months for the quarters ending 20192 and 20191. Which is greater?",
+    "answer": "20192 is greater, with a count of 439 compared to 327.",
+    "evidence_hint": "Rows 20192 and 20191, column 27."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the claim counts at 30 months for the quarters ending 20184 and 20183. Which is greater?",
+    "answer": "20183 is greater, with a count of 398 compared to 394.",
+    "evidence_hint": "Rows 20184 and 20183, column 30."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the claim counts at 33 months for the quarters ending 20182 and 20181. Which is greater?",
+    "answer": "20182 is greater, with a count of 374 compared to 271.",
+    "evidence_hint": "Rows 20182 and 20181, column 33."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total claim count at 3 months of development for the first four quarters of 2012 (20121 to 20124)?",
+    "answer": "10.",
+    "evidence_hint": "Rows 20121 to 20124, column 3 (1 + 1 + 6 + 2)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total claim count at 6 months of development for the first four quarters of 2012 (20121 to 20124)?",
+    "answer": "478.",
+    "evidence_hint": "Rows 20121 to 20124, column 6 (94 + 109 + 160 + 115)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the claim counts at 60 months and 3 months for the quarter ending 20133?",
+    "answer": "197.",
+    "evidence_hint": "Row 20133, columns 60 and 3 (198 - 1)."
+  }
+]

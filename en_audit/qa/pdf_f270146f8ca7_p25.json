@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the date of the newspaper page?",
+    "answer": "Monday, February 2, 2026.",
+    "evidence_hint": "Header at the top right of the page."
+  },
+  {
+    "level": "L1",
+    "question": "Who is the author of the article 'Labor Shortage Hits Broadband Boom'?",
+    "answer": "Patience Haggin.",
+    "evidence_hint": "Byline under the article title."
+  },
+  {
+    "level": "L1",
+    "question": "JKL Associates is a subsidiary of which utility-construction contractor?",
+    "answer": "Push.",
+    "evidence_hint": "Text mentions 'JKL Associates, a subsidiary of utility-construction contractor Push.'"
+  },
+  {
+    "level": "L1",
+    "question": "Where did Sammy Collins work previously before joining the fiber crew?",
+    "answer": "At an addiction treatment facility.",
+    "evidence_hint": "Text states 'Collins, who previously worked at an addiction treatment facility...'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the annual median wage for telecommunications line installers and repairers for the year ended May 2024?",
+    "answer": "$70,500.",
+    "evidence_hint": "Text states 'made an annual median wages of $70,500 for the year ended May 2024...'"
+  },
+  {
+    "level": "L1",
+    "question": "How many new jobs is the fiber demand expected to create between 2025 and 2032?",
+    "answer": "58,000.",
+    "evidence_hint": "Text states 'The demand is expected to create 58,000 new jobs between 2025 and 2032...'"
+  },
+  {
+    "level": "L1",
+    "question": "How much did entry-level fiber workers at Sellenriek Construction make last year including overtime?",
+    "answer": "About $60,000.",
+    "evidence_hint": "Text states 'Entry-level fiber workers at Jonesburg, Mo.-based Sellenriek Construction made about $60,000 including overtime last year.'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the starting pay for the Learning Alliance's 2025 graduates?",
+    "answer": "About $26 an hour.",
+    "evidence_hint": "Text states 'The program's 2025 graduates made about $26 an hour in starting pay...'"
+  },
+  {
+    "level": "L1",
+    "question": "Who is Mitch Grant's employer?",
+    "answer": "K&S Communications.",
+    "evidence_hint": "Text states 'Mitch Grant, a fiber splicer with K&S Communications...'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the online precious-metals market owned by Bullion International Group?",
+    "answer": "Apmex.",
+    "evidence_hint": "Text states 'Bullion International Group, which owns Apmex, an online precious-metals market.'"
+  },
+  {
+    "level": "L1",
+    "question": "Where is the precious-metals group Heraeus located?",
+    "answer": "Hanau, Germany.",
+    "evidence_hint": "Text states 'precious-metals group Heraeus in Hanau, Germany...'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of global solar cells are made in China?",
+    "answer": "80%.",
+    "evidence_hint": "Text states 'solar cells, of which 80% globally are made in China.'"
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of the global solar-cell market does Tongwei Solar boast?",
+    "answer": "14%.",
+    "evidence_hint": "Text states 'Tongwei Solar, which boasts 14% of the global solar-cell market...'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the price of a typical solar cell in China per watt in January after rising 10%?",
+    "answer": "5.47 cents per watt.",
+    "evidence_hint": "Text states 'prices for a typical solar cell in China have risen 10% from 4.96 cents per watt to 5.47 cents per watt...'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the price of gold per ounce at the start of 2001?",
+    "answer": "$273.",
+    "evidence_hint": "Text states 'rising from $273 an ounce at the start of 2001...'"
+  },
+  {
+    "level": "L1",
+    "question": "What did the price of gold rise to by the start of 2007?",
+    "answer": "$634.",
+    "evidence_hint": "Text states 'to $634 by the start of 2007...'"
+  },
+  {
+    "level": "L1",
+    "question": "Who did President Trump choose to chair the Federal Reserve?",
+    "answer": "Kevin Warsh.",
+    "evidence_hint": "Text states 'President Trump chose Kevin Warsh to chair the Federal Reserve.'"
+  },
+  {
+    "level": "L1",
+    "question": "What was the previous change in stocks in billions of cubic feet for the Thursday EIA natural-gas report?",
+    "answer": "Down 242.",
+    "evidence_hint": "Under Thursday 'EIA report: natural-gas', 'Previous change in stocks... down 242'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the expected number of Nonfarm payrolls for January?",
+    "answer": "55,000.",
+    "evidence_hint": "Under Friday 'Nonfarm payrolls', 'Jan., expected 55,000'."
+  },
+  {
+    "level": "L1",
+    "question": "What was the previous change in crude-oil stocks in millions of barrels according to the Wednesday EIA status report?",
+    "answer": "Down 2.3.",
+    "evidence_hint": "Under Wednesday 'EIA status report', 'Crude-oil stocks down 2.3'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for IDEXX Laboratories and NXP Semiconductors on Monday?",
+    "answer": "IDEXX Laboratories is 2.93 and NXP Semiconductors is 3.31.",
+    "evidence_hint": "Monday Earnings expected table lists IDEXX at 2.93/2.62 and NXP at 3.31/3.18."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Advanced Micro Devices and Amgen on Tuesday?",
+    "answer": "Advanced Micro Devices is 1.32 and Amgen is 4.73.",
+    "evidence_hint": "Tuesday Earnings expected table lists AMD at 1.32/1.09 and Amgen at 4.73/5.31."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for AbbVie and Alphabet on Wednesday?",
+    "answer": "AbbVie is 2.65 and Alphabet is 2.64.",
+    "evidence_hint": "Wednesday Earnings expected table lists AbbVie at 2.65/2.16 and Alphabet at 2.64/2.15."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Amazon.com and Bristol-Myers Squibb on Thursday?",
+    "answer": "Amazon.com is 1.96 and Bristol-Myers Squibb is 1.23.",
+    "evidence_hint": "Thursday Earnings expected table lists Amazon at 1.96/1.86 and Bristol-Myers at 1.23/1.67."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Biogen and Carlyle Group on Friday?",
+    "answer": "Biogen is 1.63 and Carlyle Group is 1.00.",
+    "evidence_hint": "Friday Earnings expected table lists Biogen at 1.63/3.44 and Carlyle Group at 1.00/0.92."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Palantir Technologies and Simon Property Group on Monday?",
+    "answer": "Palantir Technologies is 0.23 and Simon Property Group is 1.90.",
+    "evidence_hint": "Monday Earnings expected table lists Palantir at 0.23/0.14 and Simon Property at 1.90/2.04."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Eaton and Merck on Tuesday?",
+    "answer": "Eaton is 3.31 and Merck is 2.01.",
+    "evidence_hint": "Tuesday Earnings expected table lists Eaton at 3.31/2.83 and Merck at 2.01/1.72."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Boston Scientific and Eli Lilly on Wednesday?",
+    "answer": "Boston Scientific is 0.78 and Eli Lilly is 6.95.",
+    "evidence_hint": "Wednesday Earnings expected table lists Boston Scientific at 0.78/0.70 and Eli Lilly at 6.95/5.32."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for ConocoPhillips and Intercontinental Exchange on Thursday?",
+    "answer": "ConocoPhillips is 1.07 and Intercontinental Exchange is 1.68.",
+    "evidence_hint": "Thursday Earnings expected table lists ConocoPhillips at 1.07/1.98 and ICE at 1.68/1.52."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Cboe Global Markets and Centene on Friday?",
+    "answer": "Cboe Global Markets is 2.94 and Centene is (1.22).",
+    "evidence_hint": "Friday Earnings expected table lists Cboe at 2.94/2.10 and Centene at (1.22)/0.80."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Teradyne and Walt Disney on Monday?",
+    "answer": "Teradyne is 1.36 and Walt Disney is 1.57.",
+    "evidence_hint": "Monday Earnings expected table lists Teradyne at 1.36/0.95 and Walt Disney at 1.57/1.76."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for PepsiCo and Pfizer on Tuesday?",
+    "answer": "PepsiCo is 2.24 and Pfizer is 0.57.",
+    "evidence_hint": "Tuesday Earnings expected table lists PepsiCo at 2.24/1.96 and Pfizer at 0.57/0.63."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Qualcomm and Uber Technologies on Wednesday?",
+    "answer": "Qualcomm is 3.39 and Uber Technologies is 0.78.",
+    "evidence_hint": "Wednesday Earnings expected table lists Qualcomm at 3.39/3.41 and Uber at 0.78/3.21."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for KKR and Linde on Thursday?",
+    "answer": "KKR is 1.16 and Linde is 4.18.",
+    "evidence_hint": "Thursday Earnings expected table lists KKR at 1.16/1.32 and Linde at 4.18/3.97."
+  },
+  {
+    "level": "L2",
+    "question": "What are the expected EPS values for Philip Morris International and Roivant Sciences on Friday?",
+    "answer": "Philip Morris International is 1.70 and Roivant Sciences is (0.30).",
+    "evidence_hint": "Friday Earnings expected table lists Philip Morris at 1.70/1.55 and Roivant at (0.30)/0.23."
+  },
+  {
+    "level": "L2",
+    "question": "What are the 30-year and 15-year fixed mortgage rates reported in the Freddie Mac survey?",
+    "answer": "The 30-year fixed rate is 6.10% and the 15-year fixed rate is 5.49%.",
+    "evidence_hint": "Thursday Freddie Mac mortgage survey lists 30-year fixed at 6.10% and 15-year fixed at 5.49%."
+  },
+  {
+    "level": "L2",
+    "question": "What are the previous December and expected January Nonfarm payrolls?",
+    "answer": "The previous December payrolls were 50,000 and the expected January payrolls are 55,000.",
+    "evidence_hint": "Friday Nonfarm payrolls lists Dec., previous 50,000 and Jan., expected 55,000."
+  },
+  {
+    "level": "L2",
+    "question": "What are the previous December and expected January Unemployment rates?",
+    "answer": "Both the previous December and expected January rates are 4.4%.",
+    "evidence_hint": "Friday Unemployment rate lists Dec., previous 4.4% and Jan., expected 4.4%."
+  },
+  {
+    "level": "L2",
+    "question": "What are the final January and preliminary February U.Mich consumer index values?",
+    "answer": "The final January value is 56.4 and the preliminary February value is 54.",
+    "evidence_hint": "Friday U.Mich consumer index lists Jan., final 56.4 and Feb., prelim 54."
+  },
+  {
+    "level": "L2",
+    "question": "What are the previous November and expected December Consumer Credit changes?",
+    "answer": "The previous November change was up $4.2 bil and the expected December change is up $8.0 bil.",
+    "evidence_hint": "Friday Consumer Credit lists Nov., previous up $4.2 bil and Dec., expected up $8.0 bil."
+  },
+  {
+    "level": "L2",
+    "question": "What are the previous and expected Initial jobless claims?",
+    "answer": "The previous claims were 209,000 and the expected claims are 212,000.",
+    "evidence_hint": "Thursday Initial jobless claims lists Previous 209,000 and Expected 212,000."
+  },
+  {
+    "level": "L2",
+    "question": "What are the previous changes in crude-oil and gasoline stocks in the EIA status report?",
+    "answer": "Crude-oil stocks were down 2.3 million barrels and gasoline stocks were up 0.2 million barrels.",
+    "evidence_hint": "Wednesday EIA status report lists Crude-oil stocks down 2.3 and Gasoline stocks up 0.2."
+  },
+  {
+    "level": "L2",
+    "question": "What are the previous changes for Purch. and Refinan. in the Mort. bankers index?",
+    "answer": "Purch. was down 0.4% and Refinan. was down 16.0%.",
+    "evidence_hint": "Wednesday Mort. bankers index lists Purch., previous down 0.4% and Refinan., prev. down 16.0%."
+  },
+  {
+    "level": "L2",
+    "question": "Which two metals are tracked in the 'Futures price performance this year' chart?",
+    "answer": "Silver and Gold.",
+    "evidence_hint": "The chart 'Futures price performance this year' has two lines labeled Silver and Gold."
+  },
+  {
+    "level": "L2",
+    "question": "Which two metals are tracked in the 'Futures price performance since the end of 2009' chart?",
+    "answer": "Silver and Gold.",
+    "evidence_hint": "The chart 'Futures price performance since the end of 2009' has two lines labeled Silver and Gold."
+  },
+  {
+    "level": "L2",
+    "question": "Which two comparisons are tracked in the 'Relative performance this year' chart?",
+    "answer": "Top 50 vs. Russell 2000 and Russell 1000 Growth vs. Value.",
+    "evidence_hint": "The chart 'Relative performance this year' has two lines with these labels."
+  },
+  {
+    "level": "L2",
+    "question": "What is the source and the note for the 'New homes reached by fiber cables' chart?",
+    "answer": "The source is the Fiber Broadband Association and the note says 'Fiscal year ends Sept. 30'.",
+    "evidence_hint": "Text below the chart reads 'Note: Fiscal year ends Sept. 30' and 'Source: Fiber Broadband Association'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the x-axis dates and y-axis range for the 'Futures price performance this year' chart?",
+    "answer": "The x-axis dates are Jan. 2026 9, 16, 23, 30 and the y-axis range is 0 to 60%.",
+    "evidence_hint": "The chart shows x-axis labels 'Jan. 2026', '9', '16', '23', '30' and y-axis labels '0', '20', '40', '60%'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the x-axis years and y-axis range for the 'Futures price performance since the end of 2009' chart?",
+    "answer": "The x-axis years are 2010, '15, '20, '25 and the y-axis range is -100 to 600%.",
+    "evidence_hint": "The chart shows x-axis labels '2010', ''15', ''20', ''25' and y-axis labels from '-100' to '600%'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the x-axis dates and y-axis range for the 'Relative performance this year' chart?",
+    "answer": "The x-axis dates are Jan. 2026 9, 16, 23, 30 and the y-axis range is 0% to -12%.",
+    "evidence_hint": "The chart shows x-axis labels 'Jan. 2026', '9', '16', '23', '30' and y-axis labels from '0%' down to '-12'."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total expected EPS for all companies reporting on Monday.",
+    "answer": "11.30.",
+    "evidence_hint": "Sum of expected EPS: IDEXX (2.93) + NXP (3.31) + Palantir (0.23) + Simon Property (1.90) + Teradyne (1.36) + Walt Disney (1.57) = 11.30."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total expected EPS for all companies reporting on Tuesday.",
+    "answer": "14.18.",
+    "evidence_hint": "Sum of expected EPS: AMD (1.32) + Amgen (4.73) + Eaton (3.31) + Merck (2.01) + PepsiCo (2.24) + Pfizer (0.57) = 14.18."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total expected EPS for all companies reporting on Wednesday.",
+    "answer": "17.19.",
+    "evidence_hint": "Sum of expected EPS: AbbVie (2.65) + Alphabet (2.64) + Boston Scientific (0.78) + Eli Lilly (6.95) + Qualcomm (3.39) + Uber (0.78) = 17.19."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total expected EPS for all companies reporting on Thursday.",
+    "answer": "11.28.",
+    "evidence_hint": "Sum of expected EPS: Amazon (1.96) + Bristol-Myers (1.23) + ConocoPhillips (1.07) + ICE (1.68) + KKR (1.16) + Linde (4.18) = 11.28."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total expected EPS for all companies reporting on Friday.",
+    "answer": "5.75.",
+    "evidence_hint": "Sum of expected EPS: Biogen (1.63) + Carlyle (1.00) + Cboe (2.94) + Centene (-1.22) + Philip Morris (1.70) + Roivant (-0.30) = 5.75."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total year-ago EPS for all companies reporting on Monday.",
+    "answer": "10.69.",
+    "evidence_hint": "Sum of year-ago EPS: IDEXX (2.62) + NXP (3.18) + Palantir (0.14) + Simon Property (2.04) + Teradyne (0.95) + Walt Disney (1.76) = 10.69."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total year-ago EPS for all companies reporting on Tuesday.",
+    "answer": "13.54.",
+    "evidence_hint": "Sum of year-ago EPS: AMD (1.09) + Amgen (5.31) + Eaton (2.83) + Merck (1.72) + PepsiCo (1.96) + Pfizer (0.63) = 13.54."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total year-ago EPS for all companies reporting on Wednesday.",
+    "answer": "16.95.",
+    "evidence_hint": "Sum of year-ago EPS: AbbVie (2.16) + Alphabet (2.15) + Boston Scientific (0.70) + Eli Lilly (5.32) + Qualcomm (3.41) + Uber (3.21) = 16.95."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total year-ago EPS for all companies reporting on Thursday.",
+    "answer": "12.32.",
+    "evidence_hint": "Sum of year-ago EPS: Amazon (1.86) + Bristol-Myers (1.67) + ConocoPhillips (1.98) + ICE (1.52) + KKR (1.32) + Linde (3.97) = 12.32."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total year-ago EPS for all companies reporting on Friday.",
+    "answer": "9.04.",
+    "evidence_hint": "Sum of year-ago EPS: Biogen (3.44) + Carlyle (0.92) + Cboe (2.10) + Centene (0.80) + Philip Morris (1.55) + Roivant (0.23) = 9.04."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for IDEXX Laboratories?",
+    "answer": "0.31.",
+    "evidence_hint": "Expected (2.93) - Year Ago (2.62) = 0.31."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Amgen?",
+    "answer": "-0.58.",
+    "evidence_hint": "Expected (4.73) - Year Ago (5.31) = -0.58."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Eli Lilly?",
+    "answer": "1.63.",
+    "evidence_hint": "Expected (6.95) - Year Ago (5.32) = 1.63."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Linde?",
+    "answer": "0.21.",
+    "evidence_hint": "Expected (4.18) - Year Ago (3.97) = 0.21."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Cboe Global Markets?",
+    "answer": "0.84.",
+    "evidence_hint": "Expected (2.94) - Year Ago (2.10) = 0.84."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Uber Technologies?",
+    "answer": "-2.43.",
+    "evidence_hint": "Expected (0.78) - Year Ago (3.21) = -2.43."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Centene?",
+    "answer": "-2.02.",
+    "evidence_hint": "Expected (-1.22) - Year Ago (0.80) = -2.02."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for ConocoPhillips?",
+    "answer": "-0.91.",
+    "evidence_hint": "Expected (1.07) - Year Ago (1.98) = -0.91."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Biogen?",
+    "answer": "-1.81.",
+    "evidence_hint": "Expected (1.63) - Year Ago (3.44) = -1.81."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and year-ago EPS for Bristol-Myers Squibb?",
+    "answer": "-0.44.",
+    "evidence_hint": "Expected (1.23) - Year Ago (1.67) = -0.44."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Monday has the highest expected EPS?",
+    "answer": "NXP Semiconductors.",
+    "evidence_hint": "NXP has 3.31, which is higher than IDEXX (2.93), Palantir (0.23), Simon (1.90), Teradyne (1.36), Disney (1.57)."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Tuesday has the highest expected EPS?",
+    "answer": "Amgen.",
+    "evidence_hint": "Amgen has 4.73, which is higher than AMD (1.32), Eaton (3.31), Merck (2.01), PepsiCo (2.24), Pfizer (0.57)."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Wednesday has the highest expected EPS?",
+    "answer": "Eli Lilly.",
+    "evidence_hint": "Eli Lilly has 6.95, which is higher than AbbVie (2.65), Alphabet (2.64), Boston Scientific (0.78), Qualcomm (3.39), Uber (0.78)."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Thursday has the highest expected EPS?",
+    "answer": "Linde.",
+    "evidence_hint": "Linde has 4.18, which is higher than Amazon (1.96), Bristol-Myers (1.23), ConocoPhillips (1.07), ICE (1.68), KKR (1.16)."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Friday has the highest expected EPS?",
+    "answer": "Cboe Global Markets.",
+    "evidence_hint": "Cboe has 2.94, which is higher than Biogen (1.63), Carlyle (1.00), Centene (-1.22), Philip Morris (1.70), Roivant (-0.30)."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Monday has the lowest expected EPS?",
+    "answer": "Palantir Technologies.",
+    "evidence_hint": "Palantir has 0.23, which is the lowest among Monday's listed companies."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Tuesday has the lowest expected EPS?",
+    "answer": "Pfizer.",
+    "evidence_hint": "Pfizer has 0.57, which is the lowest among Tuesday's listed companies."
+  },
+  {
+    "level": "L3",
+    "question": "Which companies reporting on Wednesday have the lowest expected EPS?",
+    "answer": "Boston Scientific and Uber Technologies.",
+    "evidence_hint": "Both have an expected EPS of 0.78, the lowest among Wednesday's listed companies."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Thursday has the lowest expected EPS?",
+    "answer": "ConocoPhillips.",
+    "evidence_hint": "ConocoPhillips has 1.07, which is the lowest among Thursday's listed companies."
+  },
+  {
+    "level": "L3",
+    "question": "Which company reporting on Friday has the lowest expected EPS?",
+    "answer": "Centene.",
+    "evidence_hint": "Centene has (1.22) which is -1.22, the lowest among Friday's listed companies."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the 30-year and 15-year fixed mortgage rates in the Freddie Mac survey?",
+    "answer": "0.61 percentage points.",
+    "evidence_hint": "6.10% - 5.49% = 0.61%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected and previous initial jobless claims?",
+    "answer": "3,000.",
+    "evidence_hint": "Expected (212,000) - Previous (209,000) = 3,000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the expected January and previous December nonfarm payrolls?",
+    "answer": "5,000.",
+    "evidence_hint": "Expected (55,000) - Previous (50,000) = 5,000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the net change in millions of barrels across crude-oil, gasoline, and distillates stocks in the Wednesday EIA report?",
+    "answer": "Down 1.8 million barrels.",
+    "evidence_hint": "Crude down 2.3 (-2.3) + Gasoline up 0.2 (+0.2) + Distillates up 0.3 (+0.3) = -1.8."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in billions of dollars between the expected December consumer credit and the previous November consumer credit?",
+    "answer": "$3.8 billion.",
+    "evidence_hint": "Expected up $8.0 bil - Previous up $4.2 bil = $3.8 bil."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the final January and preliminary February U.Mich consumer index?",
+    "answer": "2.4.",
+    "evidence_hint": "Final Jan (56.4) - Prelim Feb (54) = 2.4."
+  },
+  {
+    "level": "L3",
+    "question": "What was the absolute dollar increase in the price of gold per ounce from the start of 2001 to the start of 2007?",
+    "answer": "$361.",
+    "evidence_hint": "Rising from $273 to $634. $634 - $273 = $361."
+  },
+  {
+    "level": "L3",
+    "question": "What was the absolute increase in cents per watt for a typical solar cell in China?",
+    "answer": "0.51 cents.",
+    "evidence_hint": "Risen from 4.96 cents to 5.47 cents. 5.47 - 4.96 = 0.51."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the expected new jobs and the workers expected to leave the field between 2025 and 2032?",
+    "answer": "178,000.",
+    "evidence_hint": "58,000 new jobs + 120,000 leaving = 178,000 (which matches the combined shortage)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the annual median wage of $70,500 for telecommunications line installers, what is their average monthly wage?",
+    "answer": "$5,875.",
+    "evidence_hint": "$70,500 / 12 months = $5,875."
+  },
+  {
+    "level": "L3",
+    "question": "If an entry-level fiber worker making $60,000 sees a 25% jump in pay, what will their new salary be?",
+    "answer": "$75,000.",
+    "evidence_hint": "$60,000 * 1.25 = $75,000."
+  },
+  {
+    "level": "L3",
+    "question": "If an average 400-watt residential solar panel contains 4 to 6 grams of silver, what is the maximum amount of silver in 10 such panels?",
+    "answer": "60 grams.",
+    "evidence_hint": "Maximum per panel is 6 grams. 6 * 10 = 60 grams."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the lower bound of silver's previous cost percentage (5%) and its current lower bound (15%) in solar panel manufacturing?",
+    "answer": "10 percentage points.",
+    "evidence_hint": "15% - 5% = 10%."
+  },
+  {
+    "level": "L3",
+    "question": "If gold jumped 21.8% in the first 21 trading days, what was the average percentage increase per trading day?",
+    "answer": "Approximately 1.038%.",
+    "evidence_hint": "21.8% / 21 days = 1.038%."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Futures price performance this year' chart, which metal's line reaches a higher maximum percentage?",
+    "answer": "Silver.",
+    "evidence_hint": "The Silver line peaks near 60%, while Gold stays below 20%."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Futures price performance since the end of 2009' chart, which metal's line drops below 0%?",
+    "answer": "Silver.",
+    "evidence_hint": "The Silver line dips below the 0 line around 2015-2020, while Gold remains above 0."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Relative performance this year' chart, does the 'Russell 1000 Growth vs. Value' line end above or below the -4% mark on Jan 30?",
+    "answer": "Below.",
+    "evidence_hint": "The line ends near -6%, which is below -4%."
+  },
+  {
+    "level": "L3",
+    "question": "In the 'Relative performance this year' chart, does the 'Top 50 vs. Russell 2000' line end above or below the -8% mark on Jan 30?",
+    "answer": "Below.",
+    "evidence_hint": "The line ends near -10%, which is below -8%."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the 'New homes reached by fiber cables' chart, did the number of homes reached in FY2025 exceed 10 million?",
+    "answer": "Yes.",
+    "evidence_hint": "The bar for '25 is clearly above the 10 million line on the y-axis."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the total expected EPS for the three companies: Alphabet, Amazon.com, and Advanced Micro Devices.",
+    "answer": "5.92.",
+    "evidence_hint": "Alphabet (2.64) + Amazon (1.96) + AMD (1.32) = 5.92."
+  }
+]

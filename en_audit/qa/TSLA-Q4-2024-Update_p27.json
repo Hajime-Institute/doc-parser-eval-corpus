@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the document?",
+    "answer": "KEY METRICS TRAILING 12 MONTHS (TTM)",
+    "evidence_hint": "Top left corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle located under the main title?",
+    "answer": "(Unaudited)",
+    "evidence_hint": "Text directly below the main title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for the Vehicle Deliveries chart?",
+    "answer": "(millions of units)",
+    "evidence_hint": "Label below the Vehicle Deliveries chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for Operating Cash Flow?",
+    "answer": "($B)",
+    "evidence_hint": "Legend below the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for Free Cash Flow?",
+    "answer": "($B)",
+    "evidence_hint": "Legend below the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for Net Income?",
+    "answer": "($B)",
+    "evidence_hint": "Legend below the rightmost chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the unit of measurement for Adjusted EBITDA?",
+    "answer": "($B)",
+    "evidence_hint": "Legend below the rightmost chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis for the Vehicle Deliveries chart?",
+    "answer": "2.0",
+    "evidence_hint": "Top value on the y-axis of the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis for the middle chart?",
+    "answer": "20",
+    "evidence_hint": "Top value on the y-axis of the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum value on the y-axis for the rightmost chart?",
+    "answer": "20",
+    "evidence_hint": "Top value on the y-axis of the right chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first quarter listed on the x-axis of the charts?",
+    "answer": "1Q-2022",
+    "evidence_hint": "First label on the x-axis of all charts."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last quarter listed on the x-axis of the charts?",
+    "answer": "4Q-2024",
+    "evidence_hint": "Last label on the x-axis of all charts."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent Operating Cash Flow in the legend?",
+    "answer": "Blue",
+    "evidence_hint": "Legend below the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent Free Cash Flow in the legend?",
+    "answer": "Red",
+    "evidence_hint": "Legend below the middle chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent Net Income in the legend?",
+    "answer": "Blue",
+    "evidence_hint": "Legend below the rightmost chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color is used to represent Adjusted EBITDA in the legend?",
+    "answer": "Red",
+    "evidence_hint": "Legend below the rightmost chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number shown at the bottom left corner?",
+    "answer": "27",
+    "evidence_hint": "Bottom left corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What company name is faintly visible at the bottom right corner?",
+    "answer": "T E S L A",
+    "evidence_hint": "Bottom right corner text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the increment between y-axis labels on the Vehicle Deliveries chart?",
+    "answer": "0.2",
+    "evidence_hint": "Y-axis labels on the left chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the increment between y-axis labels on the middle and right charts?",
+    "answer": "2",
+    "evidence_hint": "Y-axis labels on the middle and right charts."
+  },
+  {
+    "level": "L2",
+    "question": "In which quarter did Vehicle Deliveries first exceed 1.6 million units?",
+    "answer": "2Q-2023.",
+    "evidence_hint": "Left chart, observing the first bar to cross the 1.6 line."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Operating Cash Flow in 3Q-2022?",
+    "answer": "Approximately 16 $B.",
+    "evidence_hint": "Middle chart, blue bar for 3Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Adjusted EBITDA in 4Q-2022?",
+    "answer": "Approximately 19.2 $B.",
+    "evidence_hint": "Right chart, red bar for 4Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter had the lowest Free Cash Flow?",
+    "answer": "1Q-2024.",
+    "evidence_hint": "Middle chart, lowest red bar."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter had the highest Adjusted EBITDA?",
+    "answer": "2Q-2023.",
+    "evidence_hint": "Right chart, highest red bar."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Net Income in 4Q-2024?",
+    "answer": "Approximately 7 $B.",
+    "evidence_hint": "Right chart, blue bar for 4Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate number of Vehicle Deliveries in 1Q-2022?",
+    "answer": "Approximately 1.05 million units.",
+    "evidence_hint": "Left chart, bar for 1Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "How many charts are presented on this page?",
+    "answer": "Three.",
+    "evidence_hint": "Counting the distinct bar charts."
+  },
+  {
+    "level": "L2",
+    "question": "Which metric is paired with Operating Cash Flow in the middle chart?",
+    "answer": "Free Cash Flow ($B).",
+    "evidence_hint": "Legend below the middle chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which metric is paired with Net Income in the rightmost chart?",
+    "answer": "Adjusted EBITDA ($B).",
+    "evidence_hint": "Legend below the rightmost chart."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Net Income in 4Q-2023?",
+    "answer": "Approximately 15 $B.",
+    "evidence_hint": "Right chart, blue bar for 4Q-2023."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Operating Cash Flow in 3Q-2024?",
+    "answer": "Approximately 14.5 $B.",
+    "evidence_hint": "Middle chart, blue bar for 3Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Free Cash Flow in 3Q-2022?",
+    "answer": "Approximately 9 $B.",
+    "evidence_hint": "Middle chart, red bar for 3Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Adjusted EBITDA in 2Q-2024?",
+    "answer": "Approximately 14.8 $B.",
+    "evidence_hint": "Right chart, red bar for 2Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate number of Vehicle Deliveries in 1Q-2023?",
+    "answer": "Approximately 1.4 million units.",
+    "evidence_hint": "Left chart, bar for 1Q-2023."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate number of Vehicle Deliveries in 4Q-2023?",
+    "answer": "Approximately 1.8 million units.",
+    "evidence_hint": "Left chart, bar for 4Q-2023."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Operating Cash Flow in 1Q-2024?",
+    "answer": "Approximately 11 $B.",
+    "evidence_hint": "Middle chart, blue bar for 1Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Net Income in 2Q-2022?",
+    "answer": "Approximately 9.5 $B.",
+    "evidence_hint": "Right chart, blue bar for 2Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Free Cash Flow in 3Q-2023?",
+    "answer": "Approximately 3.8 $B.",
+    "evidence_hint": "Middle chart, red bar for 3Q-2023."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Free Cash Flow in 4Q-2024?",
+    "answer": "Approximately 3.8 $B.",
+    "evidence_hint": "Middle chart, red bar for 4Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Adjusted EBITDA in 1Q-2022?",
+    "answer": "Approximately 14.8 $B.",
+    "evidence_hint": "Right chart, red bar for 1Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Net Income in 3Q-2022?",
+    "answer": "Approximately 11.2 $B.",
+    "evidence_hint": "Right chart, blue bar for 3Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Operating Cash Flow in 2Q-2023?",
+    "answer": "Approximately 14 $B.",
+    "evidence_hint": "Middle chart, blue bar for 2Q-2023."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Free Cash Flow in 4Q-2022?",
+    "answer": "Approximately 7.5 $B.",
+    "evidence_hint": "Middle chart, red bar for 4Q-2022."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Net Income in 1Q-2024?",
+    "answer": "Approximately 13.8 $B.",
+    "evidence_hint": "Right chart, blue bar for 1Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Adjusted EBITDA in 3Q-2024?",
+    "answer": "Approximately 15.8 $B.",
+    "evidence_hint": "Right chart, red bar for 3Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate number of Vehicle Deliveries in 2Q-2024?",
+    "answer": "Approximately 1.75 million units.",
+    "evidence_hint": "Left chart, bar for 2Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Operating Cash Flow in 4Q-2024?",
+    "answer": "Approximately 15 $B.",
+    "evidence_hint": "Middle chart, blue bar for 4Q-2024."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Net Income in 3Q-2023?",
+    "answer": "Approximately 10.8 $B.",
+    "evidence_hint": "Right chart, blue bar for 3Q-2023."
+  },
+  {
+    "level": "L2",
+    "question": "What was the approximate Adjusted EBITDA in 1Q-2023?",
+    "answer": "Approximately 18.5 $B.",
+    "evidence_hint": "Right chart, red bar for 1Q-2023."
+  },
+  {
+    "level": "L3",
+    "question": "Did Vehicle Deliveries generally trend upwards or downwards from 1Q-2022 to 4Q-2023?",
+    "answer": "Upwards.",
+    "evidence_hint": "Left chart, observing the consistent increase in bar height from 1Q-2022 to 4Q-2023."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Free Cash Flow in 1Q-2024 compare to 1Q-2022?",
+    "answer": "It is significantly lower (approximately 1.5 $B compared to 7 $B).",
+    "evidence_hint": "Middle chart, comparing the red bars for 1Q-2024 and 1Q-2022."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter shows the largest gap between Operating Cash Flow and Free Cash Flow?",
+    "answer": "4Q-2024.",
+    "evidence_hint": "Middle chart, calculating the difference between blue and red bars (approx 15 - 3.8 = 11.2 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "In the Net Income and Adjusted EBITDA chart, which metric is consistently higher across all quarters?",
+    "answer": "Adjusted EBITDA.",
+    "evidence_hint": "Right chart, observing that the red bars are always taller than the blue bars."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between Adjusted EBITDA and Net Income in 4Q-2024?",
+    "answer": "Approximately 9.8 $B.",
+    "evidence_hint": "Right chart, subtracting the blue bar (~7) from the red bar (~16.8) in 4Q-2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the highest Operating Cash Flow?",
+    "answer": "3Q-2022.",
+    "evidence_hint": "Middle chart, identifying the tallest blue bar (~16 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the highest Free Cash Flow?",
+    "answer": "3Q-2022.",
+    "evidence_hint": "Middle chart, identifying the tallest red bar (~9 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "Did Net Income increase or decrease from 3Q-2024 to 4Q-2024?",
+    "answer": "Decrease.",
+    "evidence_hint": "Right chart, comparing the blue bars for 3Q-2024 and 4Q-2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of Operating Cash Flow to Free Cash Flow in 3Q-2022?",
+    "answer": "Approximately 1.78.",
+    "evidence_hint": "Middle chart, dividing OCF (~16) by FCF (~9) for 3Q-2022."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters had Vehicle Deliveries at or above 1.6 million units?",
+    "answer": "7 quarters.",
+    "evidence_hint": "Left chart, counting bars from 2Q-2023 to 4Q-2024."
+  },
+  {
+    "level": "L3",
+    "question": "In which year did Adjusted EBITDA peak?",
+    "answer": "2023.",
+    "evidence_hint": "Right chart, identifying the highest red bar which occurs in 2Q-2023."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the trend of Vehicle Deliveries and Free Cash Flow in 2024.",
+    "answer": "Vehicle deliveries remained relatively stable around 1.75-1.8 million, while Free Cash Flow was very low but slightly increasing.",
+    "evidence_hint": "Comparing the left chart (stable bars) and middle chart (low but rising red bars) for 2024."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter saw the most significant drop in Net Income compared to the previous quarter?",
+    "answer": "4Q-2024.",
+    "evidence_hint": "Right chart, observing the large decrease in the blue bar from 3Q-2024 to 4Q-2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate average Vehicle Deliveries in 2022?",
+    "answer": "Approximately 1.16 million units.",
+    "evidence_hint": "Left chart, averaging the four quarters of 2022 ((1.05+1.1+1.2+1.3)/4)."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Operating Cash Flow in 4Q-2024 higher or lower than in 4Q-2023?",
+    "answer": "Higher.",
+    "evidence_hint": "Middle chart, comparing the blue bars for 4Q-2024 (~15) and 4Q-2023 (~13.2)."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the lowest Net Income?",
+    "answer": "4Q-2024.",
+    "evidence_hint": "Right chart, identifying the shortest blue bar (~7 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference in Vehicle Deliveries between 4Q-2024 and 1Q-2022?",
+    "answer": "Approximately 0.75 million units.",
+    "evidence_hint": "Left chart, subtracting 1Q-2022 (~1.05) from 4Q-2024 (~1.8)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2023, which quarter had the lowest Operating Cash Flow?",
+    "answer": "3Q-2023.",
+    "evidence_hint": "Middle chart, identifying the shortest blue bar in 2023 (~12.2 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Adjusted EBITDA in 4Q-2024 compare to 4Q-2023?",
+    "answer": "They are exactly the same or very close (approximately 16.8 $B).",
+    "evidence_hint": "Right chart, comparing the red bars for 4Q-2024 and 4Q-2023."
+  },
+  {
+    "level": "L3",
+    "question": "Which metric shows more volatility: Vehicle Deliveries or Free Cash Flow?",
+    "answer": "Free Cash Flow.",
+    "evidence_hint": "Comparing the steady growth of the left chart to the fluctuating red bars in the middle chart."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total Free Cash Flow for the first half of 2024?",
+    "answer": "Approximately 3.3 $B.",
+    "evidence_hint": "Middle chart, adding the red bars for 1Q-2024 (~1.5) and 2Q-2024 (~1.8)."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters had a Net Income above 12 $B?",
+    "answer": "6 quarters.",
+    "evidence_hint": "Right chart, counting blue bars above the 12 line (4Q-2022, 2Q-2023, 4Q-2023, 1Q-2024, 2Q-2024, 3Q-2024)."
+  },
+  {
+    "level": "L3",
+    "question": "Did Operating Cash Flow ever drop below 10 $B?",
+    "answer": "No.",
+    "evidence_hint": "Middle chart, observing that all blue bars are above the 10 line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate percentage drop in Free Cash Flow from 4Q-2023 to 1Q-2024?",
+    "answer": "Approximately 66%.",
+    "evidence_hint": "Middle chart, calculating the drop from ~4.5 to ~1.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the smallest gap between Net Income and Adjusted EBITDA?",
+    "answer": "4Q-2023.",
+    "evidence_hint": "Right chart, observing the smallest difference between blue and red bars (~1.8 $B gap)."
+  },
+  {
+    "level": "L3",
+    "question": "In the middle chart, are there any quarters where Free Cash Flow exceeds Operating Cash Flow?",
+    "answer": "No.",
+    "evidence_hint": "Middle chart, observing that the red bar is never taller than the blue bar."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total Vehicle Deliveries for 2023?",
+    "answer": "Approximately 6.6 million units.",
+    "evidence_hint": "Left chart, adding the four quarters of 2023 (1.4 + 1.65 + 1.75 + 1.8)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest overall Adjusted EBITDA?",
+    "answer": "2023.",
+    "evidence_hint": "Right chart, observing that the red bars in 2023 are generally the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Net Income in 1Q-2022 and 4Q-2024.",
+    "answer": "1Q-2022 is higher than 4Q-2024 (approximately 8.5 $B vs 7 $B).",
+    "evidence_hint": "Right chart, comparing the blue bars for 1Q-2022 and 4Q-2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between the highest and lowest Free Cash Flow recorded?",
+    "answer": "Approximately 7.5 $B.",
+    "evidence_hint": "Middle chart, subtracting the lowest red bar (~1.5) from the highest (~9)."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters had an Operating Cash Flow of 14 $B or higher?",
+    "answer": "7 quarters.",
+    "evidence_hint": "Middle chart, counting blue bars at or above the 14 line."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total Net Income for 2022?",
+    "answer": "Approximately 41.7 $B.",
+    "evidence_hint": "Right chart, adding the blue bars for 2022 (8.5 + 9.5 + 11.2 + 12.5)."
+  },
+  {
+    "level": "L3",
+    "question": "Did Adjusted EBITDA ever drop below 14 $B?",
+    "answer": "No.",
+    "evidence_hint": "Right chart, observing that all red bars are above the 14 line."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter in 2024 had the highest Operating Cash Flow?",
+    "answer": "4Q-2024.",
+    "evidence_hint": "Middle chart, identifying the tallest blue bar in 2024 (~15 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference in Adjusted EBITDA between 2Q-2023 and 2Q-2024?",
+    "answer": "Approximately 4.7 $B.",
+    "evidence_hint": "Right chart, subtracting 2Q-2024 (~14.8) from 2Q-2023 (~19.5)."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters show Vehicle Deliveries exactly at or slightly below 1.2 million units?",
+    "answer": "3 quarters.",
+    "evidence_hint": "Left chart, counting bars at or below the 1.2 line (1Q-2022, 2Q-2022, 3Q-2022)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate average Free Cash Flow in 2024?",
+    "answer": "Approximately 2.7 $B.",
+    "evidence_hint": "Middle chart, averaging the red bars for 2024 ((1.5+1.8+3.8+3.8)/4)."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the highest Net Income?",
+    "answer": "4Q-2023.",
+    "evidence_hint": "Right chart, identifying the tallest blue bar (~15 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between Operating Cash Flow and Free Cash Flow in 3Q-2022?",
+    "answer": "Approximately 7 $B.",
+    "evidence_hint": "Middle chart, subtracting the red bar (~9) from the blue bar (~16) in 3Q-2022."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did Vehicle Deliveries experience the largest absolute quarter-over-quarter increase?",
+    "answer": "2Q-2023.",
+    "evidence_hint": "Left chart, observing the largest jump between consecutive bars (increased by ~0.25 million units)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the Operating Cash Flow in 1Q-2023 compare to 1Q-2022?",
+    "answer": "It is lower (approximately 13.2 $B vs 14 $B).",
+    "evidence_hint": "Middle chart, comparing the blue bars for 1Q-2023 and 1Q-2022."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total Adjusted EBITDA for the second half of 2024?",
+    "answer": "Approximately 32.6 $B.",
+    "evidence_hint": "Right chart, adding the red bars for 3Q-2024 (~15.8) and 4Q-2024 (~16.8)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year shows the most consistent (least volatile) Vehicle Deliveries?",
+    "answer": "2024.",
+    "evidence_hint": "Left chart, observing that the bars for 2024 are nearly identical in height."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate ratio of Adjusted EBITDA to Net Income in 4Q-2024?",
+    "answer": "Approximately 2.4.",
+    "evidence_hint": "Right chart, dividing the red bar (~16.8) by the blue bar (~7) in 4Q-2024."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters had Free Cash Flow below 5 $B?",
+    "answer": "6 quarters.",
+    "evidence_hint": "Middle chart, counting red bars below the 5 line (3Q-2023, 4Q-2023, 1Q-2024, 2Q-2024, 3Q-2024, 4Q-2024)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate difference between the highest and lowest Net Income recorded?",
+    "answer": "Approximately 8 $B.",
+    "evidence_hint": "Right chart, subtracting the lowest blue bar (~7) from the highest (~15)."
+  },
+  {
+    "level": "L3",
+    "question": "Did the gap between Operating Cash Flow and Free Cash Flow widen or narrow from 2Q-2024 to 3Q-2024?",
+    "answer": "Widen.",
+    "evidence_hint": "Middle chart, observing the difference between blue and red bars increased from ~9.7 to ~10.7 $B."
+  },
+  {
+    "level": "L3",
+    "question": "What is the approximate total Operating Cash Flow for 2024?",
+    "answer": "Approximately 52 $B.",
+    "evidence_hint": "Middle chart, adding the blue bars for 2024 (11 + 11.5 + 14.5 + 15)."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter had the lowest Adjusted EBITDA?",
+    "answer": "2Q-2024.",
+    "evidence_hint": "Right chart, identifying the shortest red bar (~14.8 $B)."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the trend of Net Income and Adjusted EBITDA in 2024.",
+    "answer": "Net Income dropped significantly in Q4 while Adjusted EBITDA increased.",
+    "evidence_hint": "Right chart, observing the blue bar drop and red bar rise in 4Q-2024 compared to previous quarters."
+  }
+]

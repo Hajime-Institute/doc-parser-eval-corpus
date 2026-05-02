@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the filing number listed on the document?",
+    "answer": "2022-05-0073",
+    "evidence_hint": "Top right section under California."
+  },
+  {
+    "level": "L1",
+    "question": "Which state is this manual rate document for?",
+    "answer": "California",
+    "evidence_hint": "Top right section above the Filing Number."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the insurance company?",
+    "answer": "Travelers Casualty and Surety Company of America",
+    "evidence_hint": "Top left section below the Travelers logo."
+  },
+  {
+    "level": "L1",
+    "question": "What type of directors and officers is this document for?",
+    "answer": "Non-Profit Directors & Officers",
+    "evidence_hint": "Top right corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the main table section?",
+    "answer": "ASSET SIZE FACTOR",
+    "evidence_hint": "Blue text above the table."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two column headers in the table?",
+    "answer": "Total Assets and Modification Factor",
+    "evidence_hint": "Headers of the main table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for up to $100,000?",
+    "answer": "0.900",
+    "evidence_hint": "First row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for over $10,000,000,000?",
+    "answer": "7.034",
+    "evidence_hint": "Last row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for $1,000,000?",
+    "answer": "1.000",
+    "evidence_hint": "Fourth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for $50,000,000?",
+    "answer": "2.290",
+    "evidence_hint": "Ninth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for $1,000,000,000?",
+    "answer": "4.319",
+    "evidence_hint": "Fourteenth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for $7,500,000,000?",
+    "answer": "6.618",
+    "evidence_hint": "Seventeenth row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the copyright year at the bottom of the page?",
+    "answer": "©2023",
+    "evidence_hint": "Bottom left footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the revision date in the footer?",
+    "answer": "08-2022",
+    "evidence_hint": "Bottom left footer next to 'CA Rev.'."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is indicated at the bottom right?",
+    "answer": "Rate Page 2",
+    "evidence_hint": "Bottom right footer."
+  },
+  {
+    "level": "L1",
+    "question": "What is the form or document number in the bottom left?",
+    "answer": "55867 CA",
+    "evidence_hint": "Bottom left footer."
+  },
+  {
+    "level": "L1",
+    "question": "Where was the document printed?",
+    "answer": "Printed in USA",
+    "evidence_hint": "Bottom left footer."
+  },
+  {
+    "level": "L1",
+    "question": "What entity holds the copyright?",
+    "answer": "The Travelers Indemnity Company",
+    "evidence_hint": "Bottom left footer."
+  },
+  {
+    "level": "L1",
+    "question": "What rule applies to the basic premium according to the instructions?",
+    "answer": "Apply the applicable factor to the basic premium. Interpolation applies.",
+    "evidence_hint": "Text directly below 'ASSET SIZE FACTOR'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the modification factor for $250,000?",
+    "answer": "0.934",
+    "evidence_hint": "Second row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the modification factor for Total Assets of $5,000,000?",
+    "answer": "1.406",
+    "evidence_hint": "Lookup $5,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 2.652?",
+    "answer": "$100,000,000",
+    "evidence_hint": "Lookup 2.652 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Modification Factor corresponds to Total Assets of $25,000,000?",
+    "answer": "1.977",
+    "evidence_hint": "Lookup $25,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "If a non-profit has $150,000,000 in Total Assets, what is the Modification Factor?",
+    "answer": "2.890",
+    "evidence_hint": "Lookup $150,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 3.220?",
+    "answer": "$250,000,000",
+    "evidence_hint": "Lookup 3.220 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Modification Factor corresponds to Total Assets of $500,000,000?",
+    "answer": "3.729",
+    "evidence_hint": "Lookup $500,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "If a non-profit has $2,500,000,000 in Total Assets, what is the Modification Factor?",
+    "answer": "5.244",
+    "evidence_hint": "Lookup $2,500,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 6.074?",
+    "answer": "$5,000,000,000",
+    "evidence_hint": "Lookup 6.074 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Modification Factor corresponds to Total Assets of $500,000?",
+    "answer": "0.965",
+    "evidence_hint": "Lookup $500,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 1.214?",
+    "answer": "$2,500,000",
+    "evidence_hint": "Lookup 1.214 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Modification Factor corresponds to Total Assets of $10,000,000?",
+    "answer": "1.629",
+    "evidence_hint": "Lookup $10,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "For the filing number 2022-05-0073, what is the modification factor for $1,000,000?",
+    "answer": "1.000",
+    "evidence_hint": "Verify filing number at top right, then lookup $1,000,000 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "In California, what is the modification factor for $50,000,000?",
+    "answer": "2.290",
+    "evidence_hint": "Verify state at top right, then lookup $50,000,000 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "According to the Asset Size Factor table, what factor is applied for $100,000,000?",
+    "answer": "2.652",
+    "evidence_hint": "Lookup $100,000,000 in the Total Assets column and read the corresponding Modification Factor."
+  },
+  {
+    "level": "L2",
+    "question": "What is the modification factor for $150,000,000 in the Non-Profit Directors & Officers manual?",
+    "answer": "2.890",
+    "evidence_hint": "Verify document type at top right, then lookup $150,000,000 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What is the modification factor for $250,000,000 under Travelers Casualty and Surety Company of America?",
+    "answer": "3.220",
+    "evidence_hint": "Verify company name at top left, then lookup $250,000,000 in the table."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 4.319?",
+    "answer": "$1,000,000,000",
+    "evidence_hint": "Lookup 4.319 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 5.244?",
+    "answer": "$2,500,000,000",
+    "evidence_hint": "Lookup 5.244 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 6.618?",
+    "answer": "$7,500,000,000",
+    "evidence_hint": "Lookup 6.618 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 7.034?",
+    "answer": "over $10,000,000,000",
+    "evidence_hint": "Lookup 7.034 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 0.900?",
+    "answer": "up to $100,000",
+    "evidence_hint": "Lookup 0.900 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 0.934?",
+    "answer": "$250,000",
+    "evidence_hint": "Lookup 0.934 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 0.965?",
+    "answer": "$500,000",
+    "evidence_hint": "Lookup 0.965 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 1.000?",
+    "answer": "$1,000,000",
+    "evidence_hint": "Lookup 1.000 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 1.406?",
+    "answer": "$5,000,000",
+    "evidence_hint": "Lookup 1.406 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 1.629?",
+    "answer": "$10,000,000",
+    "evidence_hint": "Lookup 1.629 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 1.977?",
+    "answer": "$25,000,000",
+    "evidence_hint": "Lookup 1.977 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 2.290?",
+    "answer": "$50,000,000",
+    "evidence_hint": "Lookup 2.290 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 2.890?",
+    "answer": "$150,000,000",
+    "evidence_hint": "Lookup 2.890 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L2",
+    "question": "What Total Assets amount corresponds to a Modification Factor of 3.729?",
+    "answer": "$500,000,000",
+    "evidence_hint": "Lookup 3.729 in the Modification Factor column and read the corresponding Total Assets."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows of data are in the Asset Size Factor table?",
+    "answer": "18 rows",
+    "evidence_hint": "Count the number of data rows under the headers in the table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the modification factor between $1,000,000 and $500,000?",
+    "answer": "0.035",
+    "evidence_hint": "Subtract the factor for $500,000 (0.965) from the factor for $1,000,000 (1.000)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the modification factor between $10,000,000 and $5,000,000?",
+    "answer": "0.223",
+    "evidence_hint": "Subtract the factor for $5,000,000 (1.406) from the factor for $10,000,000 (1.629)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the modification factor between $100,000,000 and $50,000,000?",
+    "answer": "0.362",
+    "evidence_hint": "Subtract the factor for $50,000,000 (2.290) from the factor for $100,000,000 (2.652)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the modification factor between $1,000,000,000 and $500,000,000?",
+    "answer": "0.590",
+    "evidence_hint": "Subtract the factor for $500,000,000 (3.729) from the factor for $1,000,000,000 (4.319)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the modification factor between over $10,000,000,000 and $5,000,000,000?",
+    "answer": "0.960",
+    "evidence_hint": "Subtract the factor for $5,000,000,000 (6.074) from the factor for over $10,000,000,000 (7.034)."
+  },
+  {
+    "level": "L3",
+    "question": "Which Total Assets tier has a modification factor exactly equal to 1.000?",
+    "answer": "$1,000,000",
+    "evidence_hint": "Scan the Modification Factor column for 1.000 and read the corresponding Total Assets."
+  },
+  {
+    "level": "L3",
+    "question": "Are the modification factors increasing or decreasing as Total Assets increase?",
+    "answer": "Increasing",
+    "evidence_hint": "Observe the trend in the Modification Factor column from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the modification factor for $1,000,000 to the factor for up to $100,000?",
+    "answer": "1.111",
+    "evidence_hint": "Divide the factor for $1,000,000 (1.000) by the factor for up to $100,000 (0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the modification factor increase from $2,500,000 to $5,000,000?",
+    "answer": "0.192",
+    "evidence_hint": "Subtract the factor for $2,500,000 (1.214) from the factor for $5,000,000 (1.406)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the modification factor increase from $25,000,000 to $50,000,000?",
+    "answer": "0.313",
+    "evidence_hint": "Subtract the factor for $25,000,000 (1.977) from the factor for $50,000,000 (2.290)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the modification factor increase from $250,000,000 to $500,000,000?",
+    "answer": "0.509",
+    "evidence_hint": "Subtract the factor for $250,000,000 (3.220) from the factor for $500,000,000 (3.729)."
+  },
+  {
+    "level": "L3",
+    "question": "How much does the modification factor increase from $2,500,000,000 to $5,000,000,000?",
+    "answer": "0.830",
+    "evidence_hint": "Subtract the factor for $2,500,000,000 (5.244) from the factor for $5,000,000,000 (6.074)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest modification factor listed in the table?",
+    "answer": "7.034",
+    "evidence_hint": "Find the maximum value in the Modification Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest modification factor listed in the table?",
+    "answer": "0.900",
+    "evidence_hint": "Find the minimum value in the Modification Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the range of the modification factors in the table?",
+    "answer": "6.134",
+    "evidence_hint": "Subtract the lowest factor (0.900) from the highest factor (7.034)."
+  },
+  {
+    "level": "L3",
+    "question": "If a company has $750,000 in assets, what process must be used to find the exact factor?",
+    "answer": "Interpolation applies, as stated in the instructions.",
+    "evidence_hint": "Read the instruction text below 'ASSET SIZE FACTOR'."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two Total Assets tiers would you interpolate for an asset size of $75,000,000?",
+    "answer": "Between $50,000,000 and $100,000,000",
+    "evidence_hint": "Locate $75,000,000 within the Total Assets column ranges."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two Total Assets tiers would you interpolate for an asset size of $300,000,000?",
+    "answer": "Between $250,000,000 and $500,000,000",
+    "evidence_hint": "Locate $300,000,000 within the Total Assets column ranges."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two Total Assets tiers would you interpolate for an asset size of $3,000,000?",
+    "answer": "Between $2,500,000 and $5,000,000",
+    "evidence_hint": "Locate $3,000,000 within the Total Assets column ranges."
+  },
+  {
+    "level": "L3",
+    "question": "Between which two Total Assets tiers would you interpolate for an asset size of $7,000,000,000?",
+    "answer": "Between $5,000,000,000 and $7,500,000,000",
+    "evidence_hint": "Locate $7,000,000,000 within the Total Assets column ranges."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the modification factors for $500,000 and $1,000,000?",
+    "answer": "0.9825",
+    "evidence_hint": "Add the factors for $500,000 (0.965) and $1,000,000 (1.000), then divide by 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the modification factors for $50,000,000 and $100,000,000?",
+    "answer": "2.471",
+    "evidence_hint": "Add the factors for $50,000,000 (2.290) and $100,000,000 (2.652), then divide by 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the modification factors for $500,000,000 and $1,000,000,000?",
+    "answer": "4.024",
+    "evidence_hint": "Add the factors for $500,000,000 (3.729) and $1,000,000,000 (4.319), then divide by 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the modification factors for $5,000,000,000 and over $10,000,000,000?",
+    "answer": "6.554",
+    "evidence_hint": "Add the factors for $5,000,000,000 (6.074) and over $10,000,000,000 (7.034), then divide by 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many Total Assets tiers have a modification factor less than 1.000?",
+    "answer": "3 tiers: up to $100,000, $250,000, and $500,000.",
+    "evidence_hint": "Count the rows where the Modification Factor is strictly less than 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "How many Total Assets tiers have a modification factor greater than 5.000?",
+    "answer": "4 tiers: $2,500,000,000, $5,000,000,000, $7,500,000,000, and over $10,000,000,000.",
+    "evidence_hint": "Count the rows where the Modification Factor is strictly greater than 5.000."
+  },
+  {
+    "level": "L3",
+    "question": "How many Total Assets tiers have a modification factor between 2.000 and 3.000?",
+    "answer": "3 tiers: $50,000,000, $100,000,000, and $150,000,000.",
+    "evidence_hint": "Count the rows where the Modification Factor is between 2.000 and 3.000."
+  },
+  {
+    "level": "L3",
+    "question": "How many Total Assets tiers have a modification factor between 3.000 and 5.000?",
+    "answer": "3 tiers: $250,000,000, $500,000,000, and $1,000,000,000.",
+    "evidence_hint": "Count the rows where the Modification Factor is between 3.000 and 5.000."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the modification factor from $1,000,000 to $10,000,000?",
+    "answer": "62.9%",
+    "evidence_hint": "Calculate ((1.629 - 1.000) / 1.000) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the modification factor from $10,000,000 to $100,000,000?",
+    "answer": "62.8%",
+    "evidence_hint": "Calculate ((2.652 - 1.629) / 1.629) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the modification factor from $100,000,000 to $1,000,000,000?",
+    "answer": "62.86%",
+    "evidence_hint": "Calculate ((4.319 - 2.652) / 2.652) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage increase in the modification factor from $1,000,000,000 to over $10,000,000,000?",
+    "answer": "62.86%",
+    "evidence_hint": "Calculate ((7.034 - 4.319) / 4.319) * 100."
+  },
+  {
+    "level": "L3",
+    "question": "Does the modification factor scale linearly with the Total Assets?",
+    "answer": "No, the assets increase by multiples of 10 while the factor increases by roughly 62-63% per 10x asset increase.",
+    "evidence_hint": "Compare the rate of change in assets (e.g., 1M to 10M) to the rate of change in factors (1.000 to 1.629)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the modification factors for the lowest and highest tiers?",
+    "answer": "7.934",
+    "evidence_hint": "Add the factor for up to $100,000 (0.900) and over $10,000,000,000 (7.034)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the modification factors for $1,000,000 and $1,000,000,000?",
+    "answer": "5.319",
+    "evidence_hint": "Add the factor for $1,000,000 (1.000) and $1,000,000,000 (4.319)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the modification factors for $5,000,000 and $50,000,000?",
+    "answer": "3.696",
+    "evidence_hint": "Add the factor for $5,000,000 (1.406) and $50,000,000 (2.290)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the modification factors for $250,000 and $250,000,000?",
+    "answer": "4.154",
+    "evidence_hint": "Add the factor for $250,000 (0.934) and $250,000,000 (3.220)."
+  },
+  {
+    "level": "L3",
+    "question": "Which asset tier is exactly 10 times larger than $25,000,000, and what is its factor?",
+    "answer": "$250,000,000 with a factor of 3.220",
+    "evidence_hint": "Multiply $25,000,000 by 10 to get $250,000,000, then lookup its factor."
+  },
+  {
+    "level": "L3",
+    "question": "Which asset tier is exactly 10 times larger than $500,000, and what is its factor?",
+    "answer": "$5,000,000 with a factor of 1.406",
+    "evidence_hint": "Multiply $500,000 by 10 to get $5,000,000, then lookup its factor."
+  },
+  {
+    "level": "L3",
+    "question": "Which asset tier is exactly 10 times larger than $150,000,000?",
+    "answer": "There is no $1,500,000,000 tier listed in the table.",
+    "evidence_hint": "Multiply $150,000,000 by 10 to get $1,500,000,000, and check if it exists in the Total Assets column."
+  },
+  {
+    "level": "L3",
+    "question": "If the basic premium is $1,000, what is the final premium for an entity with $1,000,000 in assets?",
+    "answer": "$1,000",
+    "evidence_hint": "Multiply the basic premium ($1,000) by the factor for $1,000,000 (1.000)."
+  },
+  {
+    "level": "L3",
+    "question": "If the basic premium is $10,000, what is the final premium for an entity with $50,000,000 in assets?",
+    "answer": "$22,900",
+    "evidence_hint": "Multiply the basic premium ($10,000) by the factor for $50,000,000 (2.290)."
+  },
+  {
+    "level": "L3",
+    "question": "If the basic premium is $5,000, what is the final premium for an entity with up to $100,000 in assets?",
+    "answer": "$4,500",
+    "evidence_hint": "Multiply the basic premium ($5,000) by the factor for up to $100,000 (0.900)."
+  },
+  {
+    "level": "L3",
+    "question": "If the basic premium is $2,000, what is the final premium for an entity with $1,000,000,000 in assets?",
+    "answer": "$8,638",
+    "evidence_hint": "Multiply the basic premium ($2,000) by the factor for $1,000,000,000 (4.319)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in modification factor between the 5th row and the 10th row of the table?",
+    "answer": "1.438",
+    "evidence_hint": "Subtract the factor in the 5th row ($2,500,000 at 1.214) from the 10th row ($100,000,000 at 2.652)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in modification factor between the 1st row and the 18th row?",
+    "answer": "6.134",
+    "evidence_hint": "Subtract the factor in the 1st row (0.900) from the 18th row (7.034)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the modification factor for $1,000,000,000 compared to $1,000,000?",
+    "answer": "4.319 times larger",
+    "evidence_hint": "Divide the factor for $1,000,000,000 (4.319) by the factor for $1,000,000 (1.000)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the modification factor for $100,000,000 compared to $10,000,000?",
+    "answer": "1.628 times larger",
+    "evidence_hint": "Divide the factor for $100,000,000 (2.652) by the factor for $10,000,000 (1.629)."
+  },
+  {
+    "level": "L3",
+    "question": "If an entity's assets grow from $25,000,000 to $250,000,000, by how much does their modification factor increase?",
+    "answer": "1.243",
+    "evidence_hint": "Subtract the factor for $25,000,000 (1.977) from the factor for $250,000,000 (3.220)."
+  }
+]

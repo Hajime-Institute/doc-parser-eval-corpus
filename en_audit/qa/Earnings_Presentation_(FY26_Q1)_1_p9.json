@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the main title of the slide?",
+    "answer": "Returns to shareholders",
+    "evidence_hint": "Large blue text at the top of the slide."
+  },
+  {
+    "level": "L1",
+    "question": "What is the subtitle of the slide?",
+    "answer": "Dividends and share repurchases",
+    "evidence_hint": "Text immediately below the main title."
+  },
+  {
+    "level": "L1",
+    "question": "What is the stated unit for amounts in the document, unless otherwise noted?",
+    "answer": "Amounts in billions",
+    "evidence_hint": "Note text below the subtitle."
+  },
+  {
+    "level": "L1",
+    "question": "What is the remaining share repurchase authorization?",
+    "answer": "$7.5 billion",
+    "evidence_hint": "Second bullet point on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "How many shares were repurchased during the quarter mentioned in the bullet points?",
+    "answer": "50.4 million shares",
+    "evidence_hint": "First bullet point on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What was the average price per share for the repurchases mentioned?",
+    "answer": "$90.35 per share",
+    "evidence_hint": "First bullet point on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the total amount of share repurchases during the quarter mentioned in the bullet points?",
+    "answer": "$4.6 billion",
+    "evidence_hint": "First bullet point on the right side."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Dividends in Q1 FY25?",
+    "answer": "$1.7",
+    "evidence_hint": "Dark blue bar segment for Q1 FY25."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Share repurchases in Q2 FY25?",
+    "answer": "$1.0",
+    "evidence_hint": "Light blue bar segment for Q2 FY25."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Dividends in Q1 FY26?",
+    "answer": "$1.9",
+    "evidence_hint": "Dark blue bar segment for Q1 FY26."
+  },
+  {
+    "level": "L1",
+    "question": "What is the value of Share repurchases in Q4 FY25?",
+    "answer": "$1.4",
+    "evidence_hint": "Light blue bar segment for Q4 FY25."
+  },
+  {
+    "level": "L1",
+    "question": "What is the stated 'Returns to shareholders' total for Q3 FY25?",
+    "answer": "$2.6",
+    "evidence_hint": "Data table row 'Returns to shareholders' under Q3 FY25."
+  },
+  {
+    "level": "L1",
+    "question": "What is the stated 'Returns to shareholders' total for Q1 FY26?",
+    "answer": "$6.4",
+    "evidence_hint": "Data table row 'Returns to shareholders' under Q1 FY26."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents Dividends in the bar chart?",
+    "answer": "Dark blue",
+    "evidence_hint": "Legend below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What color represents Share repurchases in the bar chart?",
+    "answer": "Light blue",
+    "evidence_hint": "Legend below the chart."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom of the slide?",
+    "answer": "9",
+    "evidence_hint": "Number at the bottom center of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What English and Chinese text is visible on the large blue sign above the crowd?",
+    "answer": "Meat 肉类",
+    "evidence_hint": "Blue sign in the background of the image on the left."
+  },
+  {
+    "level": "L1",
+    "question": "What is the name of the kitchen area visible on the left side of the image?",
+    "answer": "Sam's Kitchen 山姆厨房",
+    "evidence_hint": "Vertical blue sign on the far left of the image."
+  },
+  {
+    "level": "L1",
+    "question": "What reason is given for why dollar amounts may not recalculate?",
+    "answer": "Due to rounding",
+    "evidence_hint": "Note text below the subtitle."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two categories shown in the chart legend?",
+    "answer": "Dividends and Share repurchases",
+    "evidence_hint": "Legend below the x-axis of the chart."
+  },
+  {
+    "level": "L2",
+    "question": "In Q1 FY25, what were the amounts for Dividends and Share repurchases respectively?",
+    "answer": "$1.7 and $1.1",
+    "evidence_hint": "Bar segments for Q1 FY25."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter shows $1.7 in Dividends and $1.4 in Share repurchases?",
+    "answer": "Q4 FY25",
+    "evidence_hint": "Matching the specific values to the Q4 FY25 bar."
+  },
+  {
+    "level": "L2",
+    "question": "What are the total Returns to shareholders and the Share repurchases amount in Q2 FY25?",
+    "answer": "$2.7 total and $1.0 share repurchases",
+    "evidence_hint": "Table value and light blue bar value for Q2 FY25."
+  },
+  {
+    "level": "L2",
+    "question": "In the quarter where Returns to shareholders was $3.1, what was the Dividend amount?",
+    "answer": "$1.7",
+    "evidence_hint": "Locate $3.1 in the table (Q4 FY25), then find the dark blue bar value."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter corresponds to the $4.6 billion share repurchase mentioned in the bullet points?",
+    "answer": "Q1 FY26",
+    "evidence_hint": "Match the $4.6 billion from the text to the light blue bar in Q1 FY26."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Dividend amount in the quarter with the highest Share repurchases?",
+    "answer": "$1.9 in Q1 FY26",
+    "evidence_hint": "Highest light blue bar is $4.6 in Q1 FY26; corresponding dark blue bar is $1.9."
+  },
+  {
+    "level": "L2",
+    "question": "How much was spent on Dividends in the two quarters where Share repurchases were exactly $1.0?",
+    "answer": "$1.7 in both Q2 FY25 and Q3 FY25",
+    "evidence_hint": "Identify Q2 FY25 and Q3 FY25 by the $1.0 light blue bars, then read their dark blue bars."
+  },
+  {
+    "level": "L2",
+    "question": "What are the components of the $6.4 Returns to shareholders in Q1 FY26?",
+    "answer": "$1.9 Dividends and $4.6 Share repurchases",
+    "evidence_hint": "Read the bar segments above the Q1 FY26 label."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarters had identical Share repurchase amounts of $1.0?",
+    "answer": "Q2 FY25 and Q3 FY25",
+    "evidence_hint": "Look for $1.0 in the light blue bar segments."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarters had identical Dividend amounts of $1.7?",
+    "answer": "Q1 FY25, Q2 FY25, Q3 FY25, and Q4 FY25",
+    "evidence_hint": "Look for $1.7 in the dark blue bar segments."
+  },
+  {
+    "level": "L2",
+    "question": "What is the stated Returns to shareholders for the quarter with $1.1 in Share repurchases?",
+    "answer": "$2.7",
+    "evidence_hint": "Locate $1.1 in the light blue bar (Q1 FY25), then read the table below it."
+  },
+  {
+    "level": "L2",
+    "question": "In Q3 FY25, what are the values for the dark blue and light blue bar segments?",
+    "answer": "Dark blue (Dividends) is $1.7, light blue (Share repurchases) is $1.0",
+    "evidence_hint": "Read the segments for the Q3 FY25 bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Share repurchase amount in the quarter immediately preceding Q1 FY26?",
+    "answer": "$1.4 in Q4 FY25",
+    "evidence_hint": "Identify Q4 FY25 as preceding Q1 FY26, then read its light blue bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Dividend amount in the quarter immediately following Q4 FY25?",
+    "answer": "$1.9 in Q1 FY26",
+    "evidence_hint": "Identify Q1 FY26 as following Q4 FY25, then read its dark blue bar."
+  },
+  {
+    "level": "L2",
+    "question": "How many quarters are displayed in the bar chart?",
+    "answer": "5 quarters",
+    "evidence_hint": "Count the labels on the x-axis."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Returns to shareholders amount for the earliest quarter shown on the chart?",
+    "answer": "$2.7 in Q1 FY25",
+    "evidence_hint": "Identify Q1 FY25 as the first label, then read the table below it."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Returns to shareholders amount for the latest quarter shown on the chart?",
+    "answer": "$6.4 in Q1 FY26",
+    "evidence_hint": "Identify Q1 FY26 as the last label, then read the table below it."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter has a Returns to shareholders value of $2.6, and what are its components?",
+    "answer": "Q3 FY25, with $1.7 Dividends and $1.0 Share repurchases",
+    "evidence_hint": "Locate $2.6 in the table, identify the quarter, and read its bar segments."
+  },
+  {
+    "level": "L2",
+    "question": "What are the labels for the x-axis of the bar chart?",
+    "answer": "Q1 FY25, Q2 FY25, Q3 FY25, Q4 FY25, Q1 FY26",
+    "evidence_hint": "Read the labels directly below the bars."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the light blue bar in Q1 FY25?",
+    "answer": "$1.1",
+    "evidence_hint": "Read the top segment of the first bar."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of the dark blue bar in Q1 FY26?",
+    "answer": "$1.9",
+    "evidence_hint": "Read the bottom segment of the last bar."
+  },
+  {
+    "level": "L2",
+    "question": "In the quarter with $1.9 in Dividends, what is the stated Returns to shareholders?",
+    "answer": "$6.4",
+    "evidence_hint": "Locate $1.9 in the dark blue bar (Q1 FY26), then read the table below it."
+  },
+  {
+    "level": "L2",
+    "question": "Which quarter shows the lowest stated Returns to shareholders, and what is the amount?",
+    "answer": "Q3 FY25 at $2.6",
+    "evidence_hint": "Find the lowest value in the bottom table row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Share repurchase amount for the quarter where Returns to shareholders is $3.1?",
+    "answer": "$1.4",
+    "evidence_hint": "Locate $3.1 in the table (Q4 FY25), then read the light blue bar."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Dividend amounts for the first and last quarters shown?",
+    "answer": "$1.7 in Q1 FY25 and $1.9 in Q1 FY26",
+    "evidence_hint": "Read the dark blue bars for the first and last columns."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Share repurchase amounts for the first and last quarters shown?",
+    "answer": "$1.1 in Q1 FY25 and $4.6 in Q1 FY26",
+    "evidence_hint": "Read the light blue bars for the first and last columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which two quarters have the exact same stated Returns to shareholders of $2.7?",
+    "answer": "Q1 FY25 and Q2 FY25",
+    "evidence_hint": "Look for $2.7 in the bottom table row."
+  },
+  {
+    "level": "L2",
+    "question": "In Q4 FY25, what are the values for Dividends, Share repurchases, and Returns to shareholders?",
+    "answer": "$1.7, $1.4, and $3.1 respectively",
+    "evidence_hint": "Read all three data points for the Q4 FY25 column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Share repurchase amount in the quarter where Dividends increased to $1.9?",
+    "answer": "$4.6",
+    "evidence_hint": "Locate the $1.9 dark blue bar (Q1 FY26), then read its light blue bar."
+  },
+  {
+    "level": "L2",
+    "question": "Based on the legend and chart, what does the $1.4 value in Q4 FY25 represent?",
+    "answer": "Share repurchases",
+    "evidence_hint": "Match the light blue color of the $1.4 segment to the legend."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of Dividends paid across all four quarters of FY25?",
+    "answer": "$6.8 billion",
+    "evidence_hint": "Calculate $1.7 + $1.7 + $1.7 + $1.7 for Q1-Q4 FY25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of Share repurchases across all four quarters of FY25?",
+    "answer": "$4.5 billion",
+    "evidence_hint": "Calculate $1.1 + $1.0 + $1.0 + $1.4 for Q1-Q4 FY25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total stated Returns to shareholders for all four quarters of FY25 combined?",
+    "answer": "$11.1 billion",
+    "evidence_hint": "Calculate $2.7 + $2.7 + $2.6 + $3.1 from the table for FY25."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Dividends increase from Q4 FY25 to Q1 FY26?",
+    "answer": "$0.2 billion",
+    "evidence_hint": "Calculate $1.9 - $1.7."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Share repurchases increase from Q4 FY25 to Q1 FY26?",
+    "answer": "$3.2 billion",
+    "evidence_hint": "Calculate $4.6 - $1.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the year-over-year growth in Dividends from Q1 FY25 to Q1 FY26?",
+    "answer": "$0.2 billion",
+    "evidence_hint": "Calculate $1.9 (Q1 FY26) - $1.7 (Q1 FY25)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the year-over-year growth in Share repurchases from Q1 FY25 to Q1 FY26?",
+    "answer": "$3.5 billion",
+    "evidence_hint": "Calculate $4.6 (Q1 FY26) - $1.1 (Q1 FY25)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the year-over-year growth in stated Returns to shareholders from Q1 FY25 to Q1 FY26?",
+    "answer": "$3.7 billion",
+    "evidence_hint": "Calculate $6.4 (Q1 FY26) - $2.7 (Q1 FY25)."
+  },
+  {
+    "level": "L3",
+    "question": "In Q1 FY25, the sum of Dividends and Share repurchases is $2.8 billion. How does this compare to the stated Returns to shareholders?",
+    "answer": "It is $0.1 billion higher than the stated $2.7 billion, due to rounding.",
+    "evidence_hint": "Compare calculated sum ($1.7 + $1.1 = $2.8) to the table value ($2.7) and reference the rounding note."
+  },
+  {
+    "level": "L3",
+    "question": "In Q3 FY25, what is the mathematical sum of Dividends and Share repurchases, and what is the stated total?",
+    "answer": "The sum is $2.7 billion, but the stated total is $2.6 billion.",
+    "evidence_hint": "Calculate $1.7 + $1.0 = $2.7, then compare to the table value of $2.6."
+  },
+  {
+    "level": "L3",
+    "question": "In Q1 FY26, what is the mathematical sum of Dividends and Share repurchases, and what is the stated total?",
+    "answer": "The sum is $6.5 billion, but the stated total is $6.4 billion.",
+    "evidence_hint": "Calculate $1.9 + $4.6 = $6.5, then compare to the table value of $6.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarters have a $0.1 billion discrepancy between the calculated sum of their components and the stated Returns to shareholders?",
+    "answer": "Q1 FY25, Q3 FY25, and Q1 FY26.",
+    "evidence_hint": "Calculate sums for all quarters and compare to table values (2.8 vs 2.7, 2.7 vs 2.6, 6.5 vs 6.4)."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the quarters from highest to lowest based on Share repurchases.",
+    "answer": "Q1 FY26, Q4 FY25, Q1 FY25, and a tie between Q2 FY25 and Q3 FY25.",
+    "evidence_hint": "Order the light blue bar values: 4.6, 1.4, 1.1, 1.0, 1.0."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the quarters from highest to lowest based on stated Returns to shareholders.",
+    "answer": "Q1 FY26, Q4 FY25, a tie between Q1 FY25 and Q2 FY25, and Q3 FY25.",
+    "evidence_hint": "Order the table values: 6.4, 3.1, 2.7, 2.7, 2.6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Share repurchase amount per quarter for FY25?",
+    "answer": "$1.125 billion",
+    "evidence_hint": "Calculate ($1.1 + $1.0 + $1.0 + $1.4) / 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Dividend amount per quarter for FY25?",
+    "answer": "$1.7 billion",
+    "evidence_hint": "Calculate ($1.7 + $1.7 + $1.7 + $1.7) / 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average stated Returns to shareholders per quarter for FY25?",
+    "answer": "$2.775 billion",
+    "evidence_hint": "Calculate ($2.7 + $2.7 + $2.6 + $3.1) / 4."
+  },
+  {
+    "level": "L3",
+    "question": "In Q1 FY26, what percentage of the calculated total returns ($6.5 billion) is made up of Share repurchases?",
+    "answer": "Approximately 70.8%",
+    "evidence_hint": "Calculate $4.6 / ($1.9 + $4.6)."
+  },
+  {
+    "level": "L3",
+    "question": "In Q1 FY25, what percentage of the calculated total returns ($2.8 billion) is made up of Dividends?",
+    "answer": "Approximately 60.7%",
+    "evidence_hint": "Calculate $1.7 / ($1.7 + $1.1)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger are the Share repurchases in Q1 FY26 compared to Q2 FY25?",
+    "answer": "4.6 times larger",
+    "evidence_hint": "Calculate $4.6 / $1.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Dividends to Share repurchases in Q4 FY25?",
+    "answer": "1.7 to 1.4 (or approximately 1.21:1)",
+    "evidence_hint": "Compare $1.7 to $1.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Share repurchases to Dividends in Q1 FY26?",
+    "answer": "4.6 to 1.9 (or approximately 2.42:1)",
+    "evidence_hint": "Compare $4.6 to $1.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which quarter is the only one where Share repurchases exceeded Dividends?",
+    "answer": "Q1 FY26",
+    "evidence_hint": "Compare light blue and dark blue bars; only in Q1 FY26 is 4.6 > 1.9."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Dividends exceed Share repurchases in Q1 FY25?",
+    "answer": "$0.6 billion",
+    "evidence_hint": "Calculate $1.7 - $1.1."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Dividends exceed Share repurchases in Q2 FY25?",
+    "answer": "$0.7 billion",
+    "evidence_hint": "Calculate $1.7 - $1.0."
+  },
+  {
+    "level": "L3",
+    "question": "By how much did Share repurchases exceed Dividends in Q1 FY26?",
+    "answer": "$2.7 billion",
+    "evidence_hint": "Calculate $4.6 - $1.9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of Dividends paid across all five quarters shown?",
+    "answer": "$8.7 billion",
+    "evidence_hint": "Calculate $1.7 + $1.7 + $1.7 + $1.7 + $1.9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total amount of Share repurchases across all five quarters shown?",
+    "answer": "$9.1 billion",
+    "evidence_hint": "Calculate $1.1 + $1.0 + $1.0 + $1.4 + $4.6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total stated Returns to shareholders across all five quarters shown?",
+    "answer": "$17.5 billion",
+    "evidence_hint": "Calculate $2.7 + $2.7 + $2.6 + $3.1 + $6.4."
+  },
+  {
+    "level": "L3",
+    "question": "If the remaining share repurchase authorization of $7.5 billion were used at the Q1 FY26 average price of $90.35, approximately how many shares could be repurchased?",
+    "answer": "Approximately 83 million shares",
+    "evidence_hint": "Calculate $7,500,000,000 / $90.35."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest stated Returns to shareholders among the quarters shown?",
+    "answer": "$3.8 billion",
+    "evidence_hint": "Calculate $6.4 (highest) - $2.6 (lowest)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Share repurchases among the quarters shown?",
+    "answer": "$3.6 billion",
+    "evidence_hint": "Calculate $4.6 (highest) - $1.0 (lowest)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest Dividends among the quarters shown?",
+    "answer": "$0.2 billion",
+    "evidence_hint": "Calculate $1.9 (highest) - $1.7 (lowest)."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did Share repurchases grow the most compared to the previous quarter?",
+    "answer": "Q1 FY26, with a $3.2 billion increase.",
+    "evidence_hint": "Compare quarter-over-quarter changes; $4.6 - $1.4 is the largest jump."
+  },
+  {
+    "level": "L3",
+    "question": "In which quarter did stated Returns to shareholders grow the most compared to the previous quarter?",
+    "answer": "Q1 FY26, with a $3.3 billion increase.",
+    "evidence_hint": "Compare quarter-over-quarter changes; $6.4 - $3.1 is the largest jump."
+  },
+  {
+    "level": "L3",
+    "question": "Did the proportion of Returns to shareholders coming from Dividends increase or decrease from Q4 FY25 to Q1 FY26?",
+    "answer": "Decrease, from approximately 54.8% to 29.7%.",
+    "evidence_hint": "Calculate 1.7/3.1 vs 1.9/6.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total calculated sum of all components (Dividends + Share repurchases) across all five quarters?",
+    "answer": "$17.8 billion",
+    "evidence_hint": "Calculate $8.7 billion (total dividends) + $9.1 billion (total repurchases)."
+  },
+  {
+    "level": "L3",
+    "question": "How does the total calculated sum of all components across the five quarters compare to the sum of the stated Returns to shareholders?",
+    "answer": "The calculated sum is $17.8 billion, which is $0.3 billion higher than the stated sum of $17.5 billion.",
+    "evidence_hint": "Compare $17.8 billion to $17.5 billion."
+  },
+  {
+    "level": "L3",
+    "question": "Which two consecutive quarters had the exact same values for both Dividends and Share repurchases?",
+    "answer": "Q2 FY25 and Q3 FY25",
+    "evidence_hint": "Observe that both have $1.7 Dividends and $1.0 Share repurchases."
+  },
+  {
+    "level": "L3",
+    "question": "Despite having the exact same component values, how do the stated Returns to shareholders differ between Q2 FY25 and Q3 FY25?",
+    "answer": "Q2 FY25 is stated as $2.7, while Q3 FY25 is stated as $2.6.",
+    "evidence_hint": "Compare the table values for these two quarters."
+  },
+  {
+    "level": "L3",
+    "question": "What is the quarter-over-quarter percentage increase in Share repurchases from Q4 FY25 to Q1 FY26?",
+    "answer": "Approximately 228.6%",
+    "evidence_hint": "Calculate ($4.6 - $1.4) / $1.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the quarter-over-quarter percentage increase in Dividends from Q4 FY25 to Q1 FY26?",
+    "answer": "Approximately 11.8%",
+    "evidence_hint": "Calculate ($1.9 - $1.7) / $1.7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the quarter-over-quarter percentage increase in stated Returns to shareholders from Q4 FY25 to Q1 FY26?",
+    "answer": "Approximately 106.5%",
+    "evidence_hint": "Calculate ($6.4 - $3.1) / $3.1."
+  },
+  {
+    "level": "L3",
+    "question": "If the $4.6 billion share repurchase in Q1 FY26 represented 50.4 million shares, what is the exact calculated average price per share, and how does it compare to the stated average price?",
+    "answer": "The calculated price is approximately $91.27, which is higher than the stated $90.35, likely due to rounding of the $4.6 billion figure.",
+    "evidence_hint": "Calculate $4,600,000,000 / 50,400,000 and compare to $90.35."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters show a Dividend amount that is exactly $0.7 billion higher than the Share repurchase amount?",
+    "answer": "Two quarters: Q2 FY25 and Q3 FY25.",
+    "evidence_hint": "Find quarters where $1.7 - $1.0 = $0.7."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters show a Dividend amount that is exactly $0.6 billion higher than the Share repurchase amount?",
+    "answer": "One quarter: Q1 FY25.",
+    "evidence_hint": "Find quarters where $1.7 - $1.1 = $0.6."
+  },
+  {
+    "level": "L3",
+    "question": "How many quarters show a Dividend amount that is exactly $0.3 billion higher than the Share repurchase amount?",
+    "answer": "One quarter: Q4 FY25.",
+    "evidence_hint": "Find quarters where $1.7 - $1.4 = $0.3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Share repurchases for the first three quarters of FY25?",
+    "answer": "$3.1 billion",
+    "evidence_hint": "Calculate $1.1 + $1.0 + $1.0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the stated Returns to shareholders for the first three quarters of FY25?",
+    "answer": "$8.0 billion",
+    "evidence_hint": "Calculate $2.7 + $2.7 + $2.6."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the chart, what is the overall trend of Dividends from Q1 FY25 to Q1 FY26?",
+    "answer": "Dividends remained flat at $1.7 billion for four quarters before increasing to $1.9 billion in Q1 FY26.",
+    "evidence_hint": "Observe the dark blue bar values across the timeline."
+  }
+]

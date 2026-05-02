@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the description of the LTC1748?",
+    "answer": "The description of the LTC1748 is \"14-Bit, 80Msps, 5V ADC\".",
+    "evidence_hint": "Row 1, DESCRIPTION column."
+  },
+  {
+    "level": "L1",
+    "question": "What are the comments provided for the LT1993-2?",
+    "answer": "The comments for the LT1993-2 are \"800MHz BW, 70dBc Distortion at 70MHz, 6dB Gain\".",
+    "evidence_hint": "Row 3, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the part number for the 16-Bit, 130Msps, 3V ADC with LVDS Outputs?",
+    "answer": "The part number is LTC2208.",
+    "evidence_hint": "Row 6, PART NUMBER and DESCRIPTION columns."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fax number for Linear Technology Corporation?",
+    "answer": "The fax number is (408) 434-0507.",
+    "evidence_hint": "Footer section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the website of Linear Technology Corporation?",
+    "answer": "The website is www.linear.com.",
+    "evidence_hint": "Footer section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the copyright year for Linear Technology Corporation?",
+    "answer": "The copyright year is 2004.",
+    "evidence_hint": "Footer section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the document revision mentioned in the footer?",
+    "answer": "The document revision is LT 0608 REV B.",
+    "evidence_hint": "Footer section."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description of the LT5512?",
+    "answer": "The description is \"DC-3GHz High Signal Level Downconverting Mixer\".",
+    "evidence_hint": "Row 30, DESCRIPTION column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the SNR of the LTC2202?",
+    "answer": "The SNR of the LTC2202 is 81.6dB.",
+    "evidence_hint": "Row 5, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the SFDR of the LTC2220-1?",
+    "answer": "The SFDR of the LTC2220-1 is 80dB.",
+    "evidence_hint": "Row 7, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the power consumption of the LTC2225?",
+    "answer": "The power consumption of the LTC2225 is 60mW.",
+    "evidence_hint": "Row 9, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the package type for the LTC2208?",
+    "answer": "The package type for the LTC2208 is a 64-Pin QFN.",
+    "evidence_hint": "Row 6, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the description of the LT5517?",
+    "answer": "The description is \"40MHz to 900MHz Direct Conversion\".",
+    "evidence_hint": "Row 34, DESCRIPTION column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the IIP3 for the LT5516?",
+    "answer": "The IIP3 for the LT5516 is 21.5dBm at 900MHz.",
+    "evidence_hint": "Row 33, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the gain control step for the LT5514?",
+    "answer": "The gain control step is 1.5dB/Step.",
+    "evidence_hint": "Row 31, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Noise Figure (NF) for the LT5522?",
+    "answer": "The NF for the LT5522 is 12.5dB.",
+    "evidence_hint": "Row 35, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the part number for the 14-Bit, Dual, 105Msps, 3V ADC?",
+    "answer": "The part number is LTC2284.",
+    "evidence_hint": "Row 29, PART NUMBER and DESCRIPTION columns."
+  },
+  {
+    "level": "L1",
+    "question": "What is the bandwidth of the LT1993-2?",
+    "answer": "The bandwidth of the LT1993-2 is 800MHz.",
+    "evidence_hint": "Row 3, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the distortion of the LT1994 at 1MHz?",
+    "answer": "The distortion of the LT1994 at 1MHz is –94dBc.",
+    "evidence_hint": "Row 4, COMMENTS column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the address of Linear Technology Corporation?",
+    "answer": "The address is 1630 McCarthy Blvd., Milpitas, CA 95035-7417.",
+    "evidence_hint": "Footer section."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has a description of \"12-Bit, 185Msps, 3V ADC, LVDS Outputs\" and what is its power consumption?",
+    "answer": "The part is LTC2220-1, and its power consumption is 910mW.",
+    "evidence_hint": "Row 7, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the SNR and SFDR for the part described as \"14-Bit, 80Msps, 5V ADC\"?",
+    "answer": "The SNR is 76.3dB and the SFDR is 90dB.",
+    "evidence_hint": "Row 1, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part offers \"Up to 500MHz IF Undersampling\" and what is its description?",
+    "answer": "The part is LTC1750, and its description is \"14-Bit, 80Msps, 5V Wideband ADC\".",
+    "evidence_hint": "Row 2, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the package type for the part with 150mW power and 81.6dB SNR?",
+    "answer": "The package type is a 48-Pin QFN.",
+    "evidence_hint": "Row 5, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part is a \"10-Bit, 125Msps, 3V ADC, Lowest Power\" and what is its SFDR?",
+    "answer": "The part is LTC2251, and its SFDR is 85dB.",
+    "evidence_hint": "Row 24, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power consumption of the 14-Bit, 65Msps, 3V ADC, Lowest Power?",
+    "answer": "The power consumption is 205mW.",
+    "evidence_hint": "Row 21, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 21dBm IIP3 at 800MHz and what is its description?",
+    "answer": "The part is LT5517, and its description is \"40MHz to 900MHz Direct Conversion\".",
+    "evidence_hint": "Row 34, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the IIP3 and frequency for the LT5515?",
+    "answer": "The IIP3 is 20dBm at 1.9GHz.",
+    "evidence_hint": "Row 32, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part is an \"Ultralow Distortion IF Amplifier/ADC Driver\" and what is its OIP3?",
+    "answer": "The part is LT5514, and its OIP3 is 47dB.",
+    "evidence_hint": "Row 31, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the supply voltage and NF for the LT5522?",
+    "answer": "The supply voltage is 4.5V to 5.25V, and the NF is 12.5dB.",
+    "evidence_hint": "Row 35, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has a 48-Pin TSSOP Package and what is its SNR?",
+    "answer": "The part is LTC1748, and its SNR is 76.3dB.",
+    "evidence_hint": "Row 1, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power consumption and package type of the LTC2249?",
+    "answer": "The power consumption is 222mW, and the package type is a 32-Pin QFN.",
+    "evidence_hint": "Row 22, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 75mW power, 61.8dB SNR, and what is its description?",
+    "answer": "The part is LTC2236, and its description is \"10-Bit, 25Msps, 3V ADC, Lowest Power\".",
+    "evidence_hint": "Row 14, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description and SNR of the LTC2254?",
+    "answer": "The description is \"14-Bit, 105Msps, 3V ADC, Lowest Power\", and the SNR is 72.4dB.",
+    "evidence_hint": "Row 27, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part is a \"12-Bit, 135Msps, 3V ADC, High IF Sampling\" and what is its package?",
+    "answer": "The part is LTC2224, and its package is a 48-Pin QFN.",
+    "evidence_hint": "Row 8, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power consumption of the LTC2228 and its SFDR?",
+    "answer": "The power consumption is 205mW, and the SFDR is 90dB.",
+    "evidence_hint": "Row 12, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 1250mW power and what is its description?",
+    "answer": "The part is LTC2208, and its description is \"16-Bit, 130Msps, 3V ADC, LVDS Outputs\".",
+    "evidence_hint": "Row 6, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description of the part with 540mW power and Low Crosstalk?",
+    "answer": "The description is \"14-Bit, Dual, 105Msps, 3V ADC, Low Crosstalk\" (LTC2284).",
+    "evidence_hint": "Row 29, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 70dBc Distortion at 70MHz and what is its gain?",
+    "answer": "The part is LT1993-2, and its gain is 6dB.",
+    "evidence_hint": "Row 3, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the IIP3 for the part described as \"DC-3GHz High Signal Level Downconverting Mixer\"?",
+    "answer": "The IIP3 is 21dBm.",
+    "evidence_hint": "Row 30, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has a 64-Pin QFN package and 910mW power?",
+    "answer": "The part is LTC2220-1.",
+    "evidence_hint": "Row 7, COMMENTS and PART NUMBER columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the SNR and power of the LTC2239?",
+    "answer": "The SNR is 61.6dB, and the power is 211mW.",
+    "evidence_hint": "Row 17, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part is a \"14-Bit, 10Msps, 3V ADC, Lowest Power\" and what is its package?",
+    "answer": "The part is LTC2245, and its package is a 32-Pin QFN.",
+    "evidence_hint": "Row 18, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description and power of the LTC2251?",
+    "answer": "The description is \"10-Bit, 125Msps, 3V ADC, Lowest Power\", and the power is 395mW.",
+    "evidence_hint": "Row 24, DESCRIPTION and COMMENTS columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 205mW power, 74.3dB SNR, and 90dB SFDR?",
+    "answer": "The part is LTC2248.",
+    "evidence_hint": "Row 21, COMMENTS and PART NUMBER columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power and SNR of the LTC2227?",
+    "answer": "The power is 120mW, and the SNR is 71.4dB.",
+    "evidence_hint": "Row 11, COMMENTS column."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 320mW power, 70.2dB SNR, and 88dB SFDR?",
+    "answer": "The part is LTC2252.",
+    "evidence_hint": "Row 25, COMMENTS and PART NUMBER columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the description of the part with 395mW power and 72.5dB SNR?",
+    "answer": "The description is \"14-Bit, 125Msps, 3V ADC, Lowest Power\" (LTC2255).",
+    "evidence_hint": "Row 28, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which part has 21.5dBm IIP3 at 900MHz and what is its description?",
+    "answer": "The part is LT5516, and its description is \"800MHz to 1.5GHz Direct Conversion\".",
+    "evidence_hint": "Row 33, COMMENTS and DESCRIPTION columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the power and SFDR of the LTC2246?",
+    "answer": "The power is 75mW, and the SFDR is 90dB.",
+    "evidence_hint": "Row 19, COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts in the table are described as \"12-Bit, ... Lowest Power\"?",
+    "answer": "There are 7 parts described as \"12-Bit, ... Lowest Power\" (LTC2225, LTC2226, LTC2227, LTC2228, LTC2229, LTC2252, LTC2253).",
+    "evidence_hint": "Count rows with \"12-Bit\" and \"Lowest Power\" in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "Which \"Lowest Power\" 12-Bit ADC has the highest sample rate, and what is its power consumption?",
+    "answer": "The LTC2253 has the highest sample rate (125Msps) among the 12-Bit Lowest Power ADCs, and its power consumption is 395mW.",
+    "evidence_hint": "Compare sample rates in DESCRIPTION for 12-Bit Lowest Power parts, then check COMMENTS for power."
+  },
+  {
+    "level": "L3",
+    "question": "Among the 10-Bit \"Lowest Power\" ADCs, which one consumes the most power?",
+    "answer": "The LTC2251 consumes the most power at 395mW.",
+    "evidence_hint": "Filter DESCRIPTION for \"10-Bit\" and \"Lowest Power\", then find the highest mW value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in power consumption between the LTC2249 and the LTC2248?",
+    "answer": "The difference is 17mW (222mW for LTC2249 minus 205mW for LTC2248).",
+    "evidence_hint": "Subtract the power of LTC2248 from LTC2249 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher SNR: LTC2202 or LTC2208?",
+    "answer": "The LTC2202 has a higher SNR (81.6dB compared to 78dB for the LTC2208).",
+    "evidence_hint": "Compare the SNR values in the COMMENTS column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have a 64-Pin QFN package?",
+    "answer": "There are 3 parts with a 64-Pin QFN package (LTC2208, LTC2220-1, LTC2284).",
+    "evidence_hint": "Count occurrences of \"64-Pin QFN\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total power consumption of the LTC2225 and LTC2226 combined?",
+    "answer": "The total power consumption is 135mW (60mW + 75mW).",
+    "evidence_hint": "Add the power values for LTC2225 and LTC2226 from the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which 14-Bit \"Lowest Power\" ADC has the lowest power consumption?",
+    "answer": "The LTC2245 has the lowest power consumption at 60mW.",
+    "evidence_hint": "Filter DESCRIPTION for \"14-Bit\" and \"Lowest Power\", then find the lowest mW value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts are described as \"Direct Conversion\"?",
+    "answer": "There are 3 parts described as \"Direct Conversion\" (LT5515, LT5516, LT5517).",
+    "evidence_hint": "Count occurrences of \"Direct Conversion\" in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "Among the Direct Conversion parts, which one operates at the highest frequency range?",
+    "answer": "The LT5515 operates at the highest frequency range (1.5GHz to 2.5GHz).",
+    "evidence_hint": "Compare the frequency ranges in the DESCRIPTION column for LT5515, LT5516, and LT5517."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in SNR between the LTC2245 and LTC2236?",
+    "answer": "The difference is 12.6dB (74.4dB for LTC2245 minus 61.8dB for LTC2236).",
+    "evidence_hint": "Subtract the SNR of LTC2236 from LTC2245 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has the highest power consumption listed in mW?",
+    "answer": "The LTC2208 has the highest power consumption at 1250mW.",
+    "evidence_hint": "Find the highest mW value in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have an SFDR of exactly 90dB?",
+    "answer": "There are 12 parts with an SFDR of exactly 90dB.",
+    "evidence_hint": "Count occurrences of \"90dB SFDR\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which 14-Bit ADC has the highest sample rate listed in its description?",
+    "answer": "The LTC2255 has the highest sample rate among 14-Bit ADCs at 125Msps.",
+    "evidence_hint": "Filter DESCRIPTION for \"14-Bit\" and find the highest Msps value."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average power consumption of the LTC2225, LTC2226, and LTC2227?",
+    "answer": "The average power consumption is 85mW ((60mW + 75mW + 120mW) / 3).",
+    "evidence_hint": "Add the power values for the three parts and divide by 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher IIP3: LT5516 or LT5517?",
+    "answer": "The LT5516 has a higher IIP3 (21.5dBm compared to 21dBm for the LT5517).",
+    "evidence_hint": "Compare the IIP3 values in the COMMENTS column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts are listed with a 32-Pin QFN package?",
+    "answer": "There are 20 parts listed with a 32-Pin QFN package.",
+    "evidence_hint": "Count occurrences of \"32-Pin QFN\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has the lowest power consumption among all parts listed with \"Lowest Power\" in their description?",
+    "answer": "Both the LTC2225 and LTC2245 have the lowest power consumption at 60mW.",
+    "evidence_hint": "Filter DESCRIPTION for \"Lowest Power\" and find the lowest mW value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in sample rate between the LTC2220-1 and the LTC2208?",
+    "answer": "The difference is 55Msps (185Msps for LTC2220-1 minus 130Msps for LTC2208).",
+    "evidence_hint": "Subtract the sample rate of LTC2208 from LTC2220-1 in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts are described as \"Downconverting Mixer\"?",
+    "answer": "There are 2 parts described as \"Downconverting Mixer\" (LT5512 and LT5522).",
+    "evidence_hint": "Count occurrences of \"Downconverting Mixer\" in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher SFDR: LTC2202 or LTC2220-1?",
+    "answer": "The LTC2202 has a higher SFDR (100dB compared to 80dB for the LTC2220-1).",
+    "evidence_hint": "Compare the SFDR values in the COMMENTS column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the power consumption of LTC2227 to LTC2225?",
+    "answer": "The ratio is 2:1 (120mW for LTC2227 to 60mW for LTC2225).",
+    "evidence_hint": "Divide the power of LTC2227 by the power of LTC2225."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have a power consumption of exactly 320mW?",
+    "answer": "There are 3 parts with a power consumption of exactly 320mW (LTC2250, LTC2252, LTC2254).",
+    "evidence_hint": "Count occurrences of \"320mW\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which 10-Bit ADC has the lowest SNR?",
+    "answer": "The LTC2239, LTC2250, and LTC2251 all share the lowest SNR among 10-Bit ADCs at 61.6dB.",
+    "evidence_hint": "Filter DESCRIPTION for \"10-Bit\" and find the lowest SNR value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in SFDR between the LTC1748 and the LTC2236?",
+    "answer": "The difference is 5dB (90dB for LTC1748 minus 85dB for LTC2236).",
+    "evidence_hint": "Subtract the SFDR of LTC2236 from LTC1748 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have \"LVDS Outputs\" in their description?",
+    "answer": "There are 2 parts with \"LVDS Outputs\" in their description (LTC2208 and LTC2220-1).",
+    "evidence_hint": "Count occurrences of \"LVDS Outputs\" in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher sample rate: LTC2229 or LTC2250?",
+    "answer": "The LTC2250 has a higher sample rate (105Msps compared to 80Msps for the LTC2229).",
+    "evidence_hint": "Compare the sample rates in the DESCRIPTION column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of parts listed in the \"RELATED PARTS\" table?",
+    "answer": "There are 35 parts listed in the table.",
+    "evidence_hint": "Count the total number of rows in the table."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have a power consumption greater than 500mW?",
+    "answer": "There are 4 parts with a power consumption greater than 500mW (LTC2208, LTC2220-1, LTC2224, LTC2284).",
+    "evidence_hint": "Count rows where the mW value in the COMMENTS column is greater than 500."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has the highest SNR among the 12-Bit ADCs?",
+    "answer": "The LTC2226 and LTC2227 share the highest SNR among 12-Bit ADCs at 71.4dB.",
+    "evidence_hint": "Filter DESCRIPTION for \"12-Bit\" and find the highest SNR value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in power consumption between the LTC2255 and the LTC2254?",
+    "answer": "The difference is 75mW (395mW for LTC2255 minus 320mW for LTC2254).",
+    "evidence_hint": "Subtract the power of LTC2254 from LTC2255 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts are described as \"14-Bit, ... Lowest Power\"?",
+    "answer": "There are 7 parts described as \"14-Bit, ... Lowest Power\".",
+    "evidence_hint": "Count rows with \"14-Bit\" and \"Lowest Power\" in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher IIP3 at 900MHz: LT5516 or LT5522?",
+    "answer": "The LT5522 has a higher IIP3 at 900MHz (25dBm compared to 21.5dBm for the LT5516).",
+    "evidence_hint": "Compare the IIP3 values at 900MHz in the COMMENTS column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in sample rate between the LTC2251 and the LTC2239?",
+    "answer": "The difference is 45Msps (125Msps for LTC2251 minus 80Msps for LTC2239).",
+    "evidence_hint": "Subtract the sample rate of LTC2239 from LTC2251 in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have an SNR of exactly 61.6dB?",
+    "answer": "There are 3 parts with an SNR of exactly 61.6dB (LTC2239, LTC2250, LTC2251).",
+    "evidence_hint": "Count occurrences of \"61.6dB SNR\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has the lowest SFDR among all the ADCs listed?",
+    "answer": "The LTC2220-1 has the lowest SFDR at 80dB.",
+    "evidence_hint": "Find the lowest SFDR value in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in power consumption between the LTC2238 and the LTC2237?",
+    "answer": "The difference is 85mW (205mW for LTC2238 minus 120mW for LTC2237).",
+    "evidence_hint": "Subtract the power of LTC2237 from LTC2238 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have a 48-Pin package (either TSSOP or QFN)?",
+    "answer": "There are 3 parts with a 48-Pin package (LTC1748, LTC2202, LTC2224).",
+    "evidence_hint": "Count occurrences of \"48-Pin\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher sample rate: LTC2248 or LTC2249?",
+    "answer": "The LTC2249 has a higher sample rate (80Msps compared to 65Msps for the LTC2248).",
+    "evidence_hint": "Compare the sample rates in the DESCRIPTION column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total power consumption of the LTC2250, LTC2252, and LTC2254 combined?",
+    "answer": "The total power consumption is 960mW (320mW + 320mW + 320mW).",
+    "evidence_hint": "Add the power values for the three parts from the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts are described as \"16-Bit\"?",
+    "answer": "There are 2 parts described as \"16-Bit\" (LTC2202 and LTC2208).",
+    "evidence_hint": "Count occurrences of \"16-Bit\" in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has the highest SFDR among the 14-Bit ADCs?",
+    "answer": "Multiple 14-Bit ADCs share the highest SFDR of 90dB (e.g., LTC1748, LTC1750, LTC2245, etc.).",
+    "evidence_hint": "Filter DESCRIPTION for \"14-Bit\" and find the highest SFDR value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in SNR between the LTC2255 and the LTC2253?",
+    "answer": "The difference is 2.3dB (72.5dB for LTC2255 minus 70.2dB for LTC2253).",
+    "evidence_hint": "Subtract the SNR of LTC2253 from LTC2255 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have a power consumption of exactly 395mW?",
+    "answer": "There are 3 parts with a power consumption of exactly 395mW (LTC2251, LTC2253, LTC2255).",
+    "evidence_hint": "Count occurrences of \"395mW\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has a higher sample rate: LTC2224 or LTC2208?",
+    "answer": "The LTC2224 has a higher sample rate (135Msps compared to 130Msps for the LTC2208).",
+    "evidence_hint": "Compare the sample rates in the DESCRIPTION column for both parts."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in power consumption between the LTC2229 and the LTC2228?",
+    "answer": "The difference is 6mW (211mW for LTC2229 minus 205mW for LTC2228).",
+    "evidence_hint": "Subtract the power of LTC2228 from LTC2229 in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have an SFDR of exactly 85dB?",
+    "answer": "There are 6 parts with an SFDR of exactly 85dB (LTC2236, LTC2237, LTC2238, LTC2239, LTC2250, LTC2251).",
+    "evidence_hint": "Count occurrences of \"85dB SFDR\" in the COMMENTS column."
+  },
+  {
+    "level": "L3",
+    "question": "Which part has the lowest SNR among the 14-Bit ADCs?",
+    "answer": "The LTC2254 and LTC2284 share the lowest SNR among 14-Bit ADCs at 72.4dB.",
+    "evidence_hint": "Filter DESCRIPTION for \"14-Bit\" and find the lowest SNR value in COMMENTS."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in sample rate between the LTC2247 and the LTC2246?",
+    "answer": "The difference is 15Msps (40Msps for LTC2247 minus 25Msps for LTC2246).",
+    "evidence_hint": "Subtract the sample rate of LTC2246 from LTC2247 in the DESCRIPTION column."
+  },
+  {
+    "level": "L3",
+    "question": "How many parts have \"Quadrature Demodulator\" in their comments?",
+    "answer": "There are 3 parts with \"Quadrature Demodulator\" in their comments (LT5515, LT5516, LT5517).",
+    "evidence_hint": "Count occurrences of \"Quadrature Demodulator\" in the COMMENTS column."
+  }
+]

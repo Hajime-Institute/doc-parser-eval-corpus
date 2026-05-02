@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the page number of the document?",
+    "answer": "306",
+    "evidence_hint": "Top left corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the melting point of the crude product obtained during monomer synthesis?",
+    "answer": "92-93 °C",
+    "evidence_hint": "Monomer synthesis section, 'The melting point was 92-93 °C.'"
+  },
+  {
+    "level": "L1",
+    "question": "From which company was AM, 4-butylaniline purchased?",
+    "answer": "Fluka Chemical Co.",
+    "evidence_hint": "Materials and synthesis of monomers and polymers section, 'AM, 4-butylaniline, was purchased from Fluka Chemical Co.'"
+  },
+  {
+    "level": "L1",
+    "question": "What surfactant was used in the micellar polymerization technique?",
+    "answer": "sodium dodecyl sulfate (SDS)",
+    "evidence_hint": "Polymer synthesis section, 'using sodium dodecyl sulfate (SDS) as the surfactant'"
+  },
+  {
+    "level": "L1",
+    "question": "To what pH range was the solution adjusted during polymer synthesis?",
+    "answer": "9-10",
+    "evidence_hint": "Polymer synthesis section, 'the pH was adjusted to 9-10 with NaOH'"
+  },
+  {
+    "level": "L1",
+    "question": "What instrument was used to perform the elemental analysis?",
+    "answer": "Elementar-CHNO-Rapiol",
+    "evidence_hint": "Measurements section, 'Elemental analysis was performed with a Elementar-CHNO-Rapiol'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the excitation wavelength (λex) used for the pyrene fluorescence studies?",
+    "answer": "335 nm",
+    "evidence_hint": "Measurements section, '(λex = 335 nm...)'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the cone angle of the measuring geometry in the Bohlin CS rheometer?",
+    "answer": "4°",
+    "evidence_hint": "Measurements section, 'measuring geometry with a cone angle of 4°'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the diameter of the measuring geometry in the Bohlin CS rheometer?",
+    "answer": "40 mm",
+    "evidence_hint": "Measurements section, 'and a diameter of 40 mm.'"
+  },
+  {
+    "level": "L1",
+    "question": "At what temperature was the polymer dried under reduced pressure?",
+    "answer": "40 °C",
+    "evidence_hint": "Polymer synthesis section, 'The polymer was dried under reduced pressure at 40 °C'"
+  },
+  {
+    "level": "L1",
+    "question": "How long was the polymerization conducted for?",
+    "answer": "12 h",
+    "evidence_hint": "Polymer synthesis section, 'The polymerization was conducted for 12 h.'"
+  },
+  {
+    "level": "L1",
+    "question": "What abbreviation is used for the polymers in this study?",
+    "answer": "APA-n",
+    "evidence_hint": "Polymer synthesis section, 'The polymers (abbreviation APA-n, Scheme 1) used in this study'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Acrylamide concentration (mol%) for sample APA-0?",
+    "answer": "75",
+    "evidence_hint": "Table 1, row APA-0, Acrylamide concentration column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Acrylic acid concentration (mol%) for sample APA-7?",
+    "answer": "5",
+    "evidence_hint": "Table 1, row APA-7, Acrylic acid concentration column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Sodium dodecyl sulfate concentration (%) for sample APA-1?",
+    "answer": "7",
+    "evidence_hint": "Table 1, row APA-1, Sodium dodecyl sulfate concentration column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Temperature (°C) for all samples listed in Table 1?",
+    "answer": "50",
+    "evidence_hint": "Table 1, Temperature column, all rows show '50'."
+  },
+  {
+    "level": "L1",
+    "question": "What algorithm was used to calculate effective hydrodynamic diameters?",
+    "answer": "CONTIN",
+    "evidence_hint": "Measurements section, 'calculated using the algorithm CONTIN'"
+  },
+  {
+    "level": "L1",
+    "question": "What instrument was used to obtain UV spectra?",
+    "answer": "Spektralphotometer DMR 10",
+    "evidence_hint": "Measurements section, 'UV spectra were obtained with a Spektralphotometer DMR 10.'"
+  },
+  {
+    "level": "L1",
+    "question": "What shear rate was used for zero-shear viscosity measurements unless otherwise noted?",
+    "answer": "6 s⁻¹",
+    "evidence_hint": "Measurements section, 'and shear rate was 6 s⁻¹ unless otherwise noted.'"
+  },
+  {
+    "level": "L1",
+    "question": "What substrate was employed for the AFM measurements?",
+    "answer": "Mica wafers",
+    "evidence_hint": "Measurements section, 'Mica wafers were employed as the substrate for the measurements'"
+  },
+  {
+    "level": "L2",
+    "question": "Which sample in Table 1 has an Acrylamide concentration of 75 mol% and an Acrylic acid concentration of 25 mol%?",
+    "answer": "APA-0",
+    "evidence_hint": "Table 1, cross-referencing Acrylamide (75) and Acrylic acid (25) columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sodium dodecyl sulfate concentration (%) for the sample with 94.5 mol% Acrylamide concentration?",
+    "answer": "3.25",
+    "evidence_hint": "Table 1, find Acrylamide = 94.5 (APA-7), then read Sodium dodecyl sulfate column."
+  },
+  {
+    "level": "L2",
+    "question": "In Table 1, what are the Acrylamide and Acrylic acid concentrations for sample APA-4?",
+    "answer": "84.5 mol% and 15 mol%",
+    "evidence_hint": "Table 1, row APA-4, reading the first two data columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which samples in Table 1 have a Sodium dodecyl sulfate concentration of 1.5%?",
+    "answer": "APA-4 and APA-5",
+    "evidence_hint": "Table 1, scan Sodium dodecyl sulfate column for '1.5', identifying the corresponding samples."
+  },
+  {
+    "level": "L2",
+    "question": "What is the N-(4-Butyl)phenylacrylamide concentration for the only sample that has 0% Sodium dodecyl sulfate?",
+    "answer": "0 mol%",
+    "evidence_hint": "Table 1, find SDS = 0 (APA-0), then read N-(4-Butyl)phenylacrylamide column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two values of I recorded for the pyrene fluorescence studies?",
+    "answer": "I1 = 373 nm, I2 = 384 nm",
+    "evidence_hint": "Measurements section, reading the parameters inside the parentheses for pyrene fluorescence."
+  },
+  {
+    "level": "L2",
+    "question": "Which instrument and algorithm were used together for dynamic light scattering?",
+    "answer": "Brookhaven Instruments BI-2030AT autocorrelator and CONTIN algorithm",
+    "evidence_hint": "Measurements section, linking the DLS signal processing instrument to the hydrodynamic diameter calculation algorithm."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Monomer concentration and Initiator concentration for sample APA-6?",
+    "answer": "8% and 0.5 mol%",
+    "evidence_hint": "Table 1, row APA-6, reading the Monomer and Initiator columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which sample has the highest Sodium dodecyl sulfate concentration, and what is its Acrylamide concentration?",
+    "answer": "APA-1, with an Acrylamide concentration of 84.5 mol%.",
+    "evidence_hint": "Table 1, find max SDS (7), identify sample (APA-1), read Acrylamide column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylic acid concentration for the sample with 0 mol% N-(4-Butyl)phenylacrylamide?",
+    "answer": "25 mol%",
+    "evidence_hint": "Table 1, find N-(4-Butyl)... = 0 (APA-0), read Acrylic acid column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Acrylamide concentrations for the samples that have 3.25% Sodium dodecyl sulfate?",
+    "answer": "84.5 mol%, 74.5 mol%, and 94.5 mol%",
+    "evidence_hint": "Table 1, find SDS = 3.25 (APA-2, APA-6, APA-7), read their Acrylamide columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sodium dodecyl sulfate concentration for the sample with 74.5 mol% Acrylamide and 25 mol% Acrylic acid that is NOT APA-6?",
+    "answer": "1.5%",
+    "evidence_hint": "Table 1, find samples with 74.5 AM and 25 AA (APA-5 and APA-6). Exclude APA-6, leaving APA-5. Read its SDS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the N-(4-Butyl)phenylacrylamide concentration for all samples except APA-0?",
+    "answer": "0.5 mol%",
+    "evidence_hint": "Table 1, scan the N-(4-Butyl)phenylacrylamide column for rows APA-1 through APA-7."
+  },
+  {
+    "level": "L2",
+    "question": "Which sample has the lowest Acrylic acid concentration, and what is its Sodium dodecyl sulfate concentration?",
+    "answer": "APA-7, with a Sodium dodecyl sulfate concentration of 3.25%.",
+    "evidence_hint": "Table 1, find min Acrylic acid (5), identify sample (APA-7), read SDS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylamide concentration for sample APA-3, and what is its Sodium dodecyl sulfate concentration?",
+    "answer": "84.5 mol% and 2.2%",
+    "evidence_hint": "Table 1, row APA-3, reading the Acrylamide and SDS columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylic acid concentration for the samples with 1.5% Sodium dodecyl sulfate?",
+    "answer": "15 mol% for APA-4 and 25 mol% for APA-5.",
+    "evidence_hint": "Table 1, find SDS = 1.5 (APA-4, APA-5), read their Acrylic acid columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which sample has 84.5 mol% Acrylamide and 7% Sodium dodecyl sulfate?",
+    "answer": "APA-1",
+    "evidence_hint": "Table 1, cross-reference Acrylamide (84.5) and SDS (7)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sodium dodecyl sulfate concentration for the sample with 75 mol% Acrylamide?",
+    "answer": "0%",
+    "evidence_hint": "Table 1, find Acrylamide = 75 (APA-0), read SDS column."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Initiator concentration and Temperature for sample APA-2?",
+    "answer": "0.5 mol% and 50 °C",
+    "evidence_hint": "Table 1, row APA-2, reading Initiator and Temperature columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylic acid concentration for sample APA-1, and what is its N-(4-Butyl)phenylacrylamide concentration?",
+    "answer": "15 mol% and 0.5 mol%",
+    "evidence_hint": "Table 1, row APA-1, reading Acrylic acid and N-(4-Butyl)phenylacrylamide columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which samples have an Acrylamide concentration of 74.5 mol%?",
+    "answer": "APA-5 and APA-6",
+    "evidence_hint": "Table 1, scan Acrylamide column for '74.5'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sodium dodecyl sulfate concentration for the sample with 94.5 mol% Acrylamide?",
+    "answer": "3.25%",
+    "evidence_hint": "Table 1, find Acrylamide = 94.5 (APA-7), read SDS column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylamide concentration for the sample with 2.2% Sodium dodecyl sulfate?",
+    "answer": "84.5 mol%",
+    "evidence_hint": "Table 1, find SDS = 2.2 (APA-3), read Acrylamide column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylic acid concentration for sample APA-2, and what is its Sodium dodecyl sulfate concentration?",
+    "answer": "15 mol% and 3.25%",
+    "evidence_hint": "Table 1, row APA-2, reading Acrylic acid and SDS columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which samples have an Acrylic acid concentration of 25 mol%?",
+    "answer": "APA-0, APA-5, and APA-6",
+    "evidence_hint": "Table 1, scan Acrylic acid column for '25'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sodium dodecyl sulfate concentration for sample APA-5, and what is its Acrylamide concentration?",
+    "answer": "1.5% and 74.5 mol%",
+    "evidence_hint": "Table 1, row APA-5, reading SDS and Acrylamide columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the N-(4-Butyl)phenylacrylamide concentration for sample APA-7, and what is its Acrylic acid concentration?",
+    "answer": "0.5 mol% and 5 mol%",
+    "evidence_hint": "Table 1, row APA-7, reading N-(4-Butyl)phenylacrylamide and Acrylic acid columns."
+  },
+  {
+    "level": "L2",
+    "question": "Which sample has 84.5 mol% Acrylamide and 2.2% Sodium dodecyl sulfate?",
+    "answer": "APA-3",
+    "evidence_hint": "Table 1, cross-reference Acrylamide (84.5) and SDS (2.2)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Sodium dodecyl sulfate concentration for sample APA-6, and what is its Acrylic acid concentration?",
+    "answer": "3.25% and 25 mol%",
+    "evidence_hint": "Table 1, row APA-6, reading SDS and Acrylic acid columns."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Acrylamide concentration for sample APA-4, and what is its Acrylic acid concentration?",
+    "answer": "84.5 mol% and 15 mol%",
+    "evidence_hint": "Table 1, row APA-4, reading Acrylamide and Acrylic acid columns."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples in Table 1 have an Acrylamide concentration greater than 80 mol%?",
+    "answer": "Five samples (APA-1, APA-2, APA-3, APA-4, APA-7).",
+    "evidence_hint": "Table 1, count rows where Acrylamide > 80 (84.5, 84.5, 84.5, 84.5, 94.5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total sum of the Acrylamide and Acrylic acid concentrations for sample APA-0?",
+    "answer": "100 mol%",
+    "evidence_hint": "Table 1, APA-0: 75 (Acrylamide) + 25 (Acrylic acid) = 100."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample in Table 1 has the highest Acrylamide concentration?",
+    "answer": "APA-7",
+    "evidence_hint": "Table 1, compare Acrylamide values: 94.5 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which samples in Table 1 have the lowest Acrylamide concentration?",
+    "answer": "APA-5 and APA-6",
+    "evidence_hint": "Table 1, compare Acrylamide values: 74.5 is the lowest, shared by APA-5 and APA-6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Temperature (°C) across all samples in Table 1?",
+    "answer": "50 °C",
+    "evidence_hint": "Table 1, Temperature column is 50 for all 8 samples. Average is 50."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have a Sodium dodecyl sulfate concentration strictly between 1.0% and 3.0%?",
+    "answer": "Three samples (APA-3, APA-4, APA-5).",
+    "evidence_hint": "Table 1, count SDS values between 1.0 and 3.0: 2.2, 1.5, 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Acrylamide concentration between sample APA-7 and sample APA-0?",
+    "answer": "19.5 mol%",
+    "evidence_hint": "Table 1, APA-7 (94.5) - APA-0 (75) = 19.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which samples share the exact same Acrylamide, Acrylic acid, and N-(4-Butyl)phenylacrylamide concentrations but differ in Sodium dodecyl sulfate concentration?",
+    "answer": "APA-1, APA-2, APA-3, and APA-4 share one set of concentrations; APA-5 and APA-6 share another set.",
+    "evidence_hint": "Table 1, compare the first three data columns across all rows to find matching groups."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Initiator concentration to Monomer concentration for all samples in Table 1?",
+    "answer": "1:16 (or 0.5 to 8)",
+    "evidence_hint": "Table 1, Initiator is 0.5 and Monomer is 8 for all rows. 0.5 / 8 = 1/16."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique values are there for Acrylic acid concentration in Table 1?",
+    "answer": "Three (5, 15, and 25 mol%).",
+    "evidence_hint": "Table 1, extract unique values from the Acrylic acid column: 25, 15, 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the N-(4-Butyl)phenylacrylamide concentrations for all samples in Table 1?",
+    "answer": "3.5 mol%",
+    "evidence_hint": "Table 1, sum the column: 0 + 0.5*7 = 3.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample has the highest ratio of Acrylamide to Acrylic acid concentration?",
+    "answer": "APA-7",
+    "evidence_hint": "Table 1, calculate ratios: APA-7 is 94.5/5 = 18.9, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any samples where the N-(4-Butyl)phenylacrylamide concentration is greater than the Initiator concentration?",
+    "answer": "No, they are either equal (0.5 mol%) or less (0 mol%).",
+    "evidence_hint": "Table 1, compare N-(4-Butyl)phenylacrylamide column to Initiator column row by row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Sodium dodecyl sulfate concentration between APA-1 and APA-4?",
+    "answer": "5.5%",
+    "evidence_hint": "Table 1, APA-1 (7) - APA-4 (1.5) = 5.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have an Acrylic acid concentration of exactly 15 mol%?",
+    "answer": "Four samples (APA-1, APA-2, APA-3, APA-4).",
+    "evidence_hint": "Table 1, count rows where Acrylic acid is 15."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the samples APA-1, APA-3, and APA-4 in descending order of their Sodium dodecyl sulfate concentration.",
+    "answer": "APA-1, APA-3, APA-4",
+    "evidence_hint": "Table 1, SDS values: APA-1 (7), APA-3 (2.2), APA-4 (1.5). Descending: 7 > 2.2 > 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Monomer concentration (%) if you sum it across all 8 samples in Table 1?",
+    "answer": "64%",
+    "evidence_hint": "Table 1, Monomer concentration is 8 for 8 rows. 8 * 8 = 64."
+  },
+  {
+    "level": "L3",
+    "question": "Which samples have the same Sodium dodecyl sulfate concentration as APA-2?",
+    "answer": "APA-6 and APA-7",
+    "evidence_hint": "Table 1, APA-2 SDS is 3.25. APA-6 and APA-7 also have 3.25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Acrylic acid concentration between the sample with the highest Acrylamide concentration and the sample with the lowest Acrylamide concentration?",
+    "answer": "20 mol%",
+    "evidence_hint": "Table 1, Highest AM is APA-7 (AA=5). Lowest AM is APA-5/6 (AA=25). 25 - 5 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples contain exactly 0.5 mol% of N-(4-Butyl)phenylacrylamide?",
+    "answer": "Seven samples (APA-1 through APA-7).",
+    "evidence_hint": "Table 1, count rows where N-(4-Butyl)phenylacrylamide is 0.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Sodium dodecyl sulfate concentrations for samples APA-4 and APA-5?",
+    "answer": "3.0%",
+    "evidence_hint": "Table 1, APA-4 (1.5) + APA-5 (1.5) = 3.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample has the lowest Sodium dodecyl sulfate concentration among those containing N-(4-Butyl)phenylacrylamide?",
+    "answer": "APA-4 and APA-5",
+    "evidence_hint": "Table 1, filter for N-(4-Butyl)... > 0 (APA-1 to 7). Find min SDS: 1.5 (APA-4, APA-5)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the product of the Monomer concentration and the Temperature for sample APA-0?",
+    "answer": "400",
+    "evidence_hint": "Table 1, APA-0: Monomer (8) * Temperature (50) = 400."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have an Acrylamide concentration of exactly 84.5 mol%?",
+    "answer": "Four samples (APA-1, APA-2, APA-3, APA-4).",
+    "evidence_hint": "Table 1, count rows where Acrylamide is 84.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Acrylamide concentration between APA-1 and APA-6?",
+    "answer": "10.0 mol%",
+    "evidence_hint": "Table 1, APA-1 (84.5) - APA-6 (74.5) = 10.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which samples have an Acrylic acid concentration that is exactly three times that of APA-7?",
+    "answer": "APA-1, APA-2, APA-3, and APA-4",
+    "evidence_hint": "Table 1, APA-7 AA is 5. 3 * 5 = 15. Samples with 15 are APA-1, 2, 3, 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Acrylamide concentrations for all samples that have 0% Sodium dodecyl sulfate?",
+    "answer": "75 mol%",
+    "evidence_hint": "Table 1, only APA-0 has 0% SDS. Its Acrylamide is 75."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique values are there for Sodium dodecyl sulfate concentration in Table 1?",
+    "answer": "Five (0, 1.5, 2.2, 3.25, 7).",
+    "evidence_hint": "Table 1, extract unique values from SDS column: 0, 7, 3.25, 2.2, 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Acrylic acid concentration for samples APA-1 through APA-4?",
+    "answer": "15 mol%",
+    "evidence_hint": "Table 1, APA-1 to 4 all have 15 mol% Acrylic acid. Average is 15."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample has the highest Sodium dodecyl sulfate concentration among the samples with 25 mol% Acrylic acid?",
+    "answer": "APA-6",
+    "evidence_hint": "Table 1, filter AA=25 (APA-0, APA-5, APA-6). SDS values: 0, 1.5, 3.25. Max is 3.25 (APA-6)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Sodium dodecyl sulfate concentration between the sample with the highest and the sample with the lowest concentration?",
+    "answer": "7%",
+    "evidence_hint": "Table 1, Max SDS is 7 (APA-1), Min SDS is 0 (APA-0). 7 - 0 = 7."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have a Sodium dodecyl sulfate concentration greater than 2.0%?",
+    "answer": "Five samples (APA-1, APA-2, APA-3, APA-6, APA-7).",
+    "evidence_hint": "Table 1, count SDS > 2.0: 7, 3.25, 2.2, 3.25, 3.25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Acrylic acid concentrations for the samples with 3.25% Sodium dodecyl sulfate?",
+    "answer": "45 mol%",
+    "evidence_hint": "Table 1, SDS=3.25 are APA-2 (15), APA-6 (25), APA-7 (5). 15 + 25 + 5 = 45."
+  },
+  {
+    "level": "L3",
+    "question": "Which samples have an Acrylamide concentration that is exactly 10 mol% higher than APA-5?",
+    "answer": "APA-1, APA-2, APA-3, and APA-4",
+    "evidence_hint": "Table 1, APA-5 AM is 74.5. 74.5 + 10 = 84.5. Samples with 84.5 are APA-1, 2, 3, 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Acrylamide to Acrylic acid for sample APA-0?",
+    "answer": "3:1",
+    "evidence_hint": "Table 1, APA-0: Acrylamide (75) / Acrylic acid (25) = 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have an Acrylamide concentration less than 80 mol%?",
+    "answer": "Three samples (APA-0, APA-5, APA-6).",
+    "evidence_hint": "Table 1, count AM < 80: 75, 74.5, 74.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Sodium dodecyl sulfate concentrations for all samples with 84.5 mol% Acrylamide?",
+    "answer": "13.95%",
+    "evidence_hint": "Table 1, AM=84.5 are APA-1 (7), APA-2 (3.25), APA-3 (2.2), APA-4 (1.5). Sum = 13.95."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample has the lowest Acrylic acid concentration among the samples with 3.25% Sodium dodecyl sulfate?",
+    "answer": "APA-7",
+    "evidence_hint": "Table 1, SDS=3.25 are APA-2 (AA=15), APA-6 (AA=25), APA-7 (AA=5). Min is APA-7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Acrylamide concentration between the sample with the highest Sodium dodecyl sulfate concentration and the sample with the lowest?",
+    "answer": "9.5 mol%",
+    "evidence_hint": "Table 1, Highest SDS is APA-1 (AM=84.5). Lowest SDS is APA-0 (AM=75). 84.5 - 75 = 9.5."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have a Sodium dodecyl sulfate concentration of exactly 1.5%?",
+    "answer": "Two samples (APA-4, APA-5).",
+    "evidence_hint": "Table 1, count rows where SDS is 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Acrylamide concentrations for the samples with 1.5% Sodium dodecyl sulfate?",
+    "answer": "159.0 mol%",
+    "evidence_hint": "Table 1, SDS=1.5 are APA-4 (84.5) and APA-5 (74.5). 84.5 + 74.5 = 159.0."
+  },
+  {
+    "level": "L3",
+    "question": "Which samples have an Acrylic acid concentration that is exactly five times that of APA-7?",
+    "answer": "APA-0, APA-5, and APA-6",
+    "evidence_hint": "Table 1, APA-7 AA is 5. 5 * 5 = 25. Samples with 25 are APA-0, APA-5, APA-6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Sodium dodecyl sulfate concentrations for samples APA-4, APA-5, and APA-6?",
+    "answer": "6.25%",
+    "evidence_hint": "Table 1, APA-4 (1.5) + APA-5 (1.5) + APA-6 (3.25) = 6.25."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have an Acrylic acid concentration greater than 10 mol%?",
+    "answer": "Seven samples (APA-0 through APA-6).",
+    "evidence_hint": "Table 1, count AA > 10: 25, 15, 15, 15, 15, 25, 25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Sodium dodecyl sulfate concentration between APA-2 and APA-3?",
+    "answer": "1.05%",
+    "evidence_hint": "Table 1, APA-2 (3.25) - APA-3 (2.2) = 1.05."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample has the highest Acrylamide concentration among the samples with 3.25% Sodium dodecyl sulfate?",
+    "answer": "APA-7",
+    "evidence_hint": "Table 1, SDS=3.25 are APA-2 (AM=84.5), APA-6 (AM=74.5), APA-7 (AM=94.5). Max is APA-7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Initiator concentrations for all samples in Table 1?",
+    "answer": "4.0 mol%",
+    "evidence_hint": "Table 1, Initiator is 0.5 for 8 rows. 0.5 * 8 = 4.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many samples have a Sodium dodecyl sulfate concentration less than 3.0%?",
+    "answer": "Four samples (APA-0, APA-3, APA-4, APA-5).",
+    "evidence_hint": "Table 1, count SDS < 3.0: 0, 2.2, 1.5, 1.5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Acrylic acid concentration between APA-0 and APA-1?",
+    "answer": "10 mol%",
+    "evidence_hint": "Table 1, APA-0 (25) - APA-1 (15) = 10."
+  },
+  {
+    "level": "L3",
+    "question": "Which sample has an Acrylamide concentration that is exactly 20 mol% higher than APA-6?",
+    "answer": "APA-7",
+    "evidence_hint": "Table 1, APA-6 AM is 74.5. 74.5 + 20 = 94.5. Sample with 94.5 is APA-7."
+  }
+]

@@ -1,0 +1,205 @@
+{
+    "save_name": "llamaparse_agentic_quick_match",
+    "runtime_environment": {
+        "system": {
+            "platform": "macOS-26.4-arm64-arm-64bit-Mach-O",
+            "python_version": "3.13.11 (main, Dec  5 2025, 16:06:33) [Clang 17.0.0 (clang-1700.4.4.1)]",
+            "python_executable": "<ANON_ROOT>/.venv/bin/python",
+            "python_prefix": "<ANON_ROOT>/.venv",
+            "conda_env": "",
+            "conda_prefix": "",
+            "libc": "",
+            "uname": "Darwin <ANON_HOST> 25.4.0 Darwin Kernel Version 25.4.0: Thu Mar 19 19:31:09 PDT 2026; root:xnu-12377.101.15~1/RELEASE_ARM64_T8132 arm64 arm",
+            "os_release": {}
+        },
+        "system_packages": {
+            "package_manager": "unavailable",
+            "tracked_packages": {
+                "ghostscript": "unavailable (no supported package manager found)",
+                "imagemagick": "unavailable (no supported package manager found)",
+                "fontconfig": "unavailable (no supported package manager found)",
+                "python3": "unavailable (no supported package manager found)",
+                "python3-pip": "unavailable (no supported package manager found)",
+                "python3-setuptools": "unavailable (no supported package manager found)",
+                "python3-wheel": "unavailable (no supported package manager found)",
+                "texlive-base": "unavailable (no supported package manager found)",
+                "texlive-binaries": "unavailable (no supported package manager found)",
+                "texlive-lang-chinese": "unavailable (no supported package manager found)",
+                "texlive-lang-cjk": "unavailable (no supported package manager found)",
+                "texlive-latex-base": "unavailable (no supported package manager found)",
+                "texlive-latex-extra": "unavailable (no supported package manager found)",
+                "texlive-fonts-recommended": "unavailable (no supported package manager found)",
+                "texlive-plain-generic": "unavailable (no supported package manager found)",
+                "latexml": "unavailable (no supported package manager found)"
+            }
+        },
+        "python_packages": {
+            "apted": "1.0.3",
+            "beautifulsoup4": "4.14.3",
+            "evaluate": "0.4.6",
+            "func-timeout": "4.3.5",
+            "Levenshtein": "0.27.3",
+            "loguru": "0.7.3",
+            "lxml": "6.0.2",
+            "matplotlib": "3.10.8",
+            "nltk": "3.9.4",
+            "numpy": "2.4.3",
+            "pandas": "2.3.3",
+            "Pillow": "10.4.0",
+            "pylatexenc": "2.10",
+            "PyYAML": "6.0.3",
+            "scipy": "1.17.1",
+            "tabulate": "0.9.0",
+            "tqdm": "4.67.3",
+            "pip": "26.0.1",
+            "setuptools": "82.0.1",
+            "wheel": "unavailable"
+        },
+        "external_tools": {
+            "pdflatex": {
+                "path": "/Library/TeX/texbin/pdflatex",
+                "returncode": 0,
+                "output": "pdfTeX 3.141592653-2.6-1.40.27 (TeX Live 2025) | kpathsea version 6.4.1 | Copyright 2025 Han The Thanh (pdfTeX) et al. | There is NO warranty.  Redistribution of this software is | covered by the terms of both the pdfTeX copyright and"
+            },
+            "kpsewhich": {
+                "path": "/Library/TeX/texbin/kpsewhich",
+                "returncode": 0,
+                "output": "kpathsea version 6.4.1 | Copyright 2023 Karl Berry & Olaf Weber. | License LGPLv2.1+: GNU Lesser GPL version 2.1 or later <https://gnu.org/licenses/lgpl.html> | This is free software: you are free to change and redistribute it. | There is NO WARRANTY, to the extent permitted by law."
+            },
+            "tlmgr": {
+                "path": "/Library/TeX/texbin/tlmgr",
+                "returncode": 0,
+                "output": "tlmgr revision 75204 (2025-05-13 23:48:24 +0200) | tlmgr using installation: /usr/local/texlive/2025basic | TeX Live (https://tug.org/texlive) version 2025"
+            },
+            "ghostscript": {
+                "path": "gs",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'gs')"
+            },
+            "magick": {
+                "path": "magick",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'magick')"
+            },
+            "convert": {
+                "path": "convert",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'convert')"
+            },
+            "identify": {
+                "path": "identify",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'identify')"
+            },
+            "latexmlc": {
+                "path": "latexmlc",
+                "returncode": null,
+                "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'latexmlc')"
+            }
+        },
+        "texlive": {
+            "cjk_font_family": "gkai",
+            "cjk_sty": {
+                "path": "/usr/local/texlive/2025basic/texmf-dist/tex/latex/cjk/texinput/CJK.sty",
+                "version": "4.8.5 (16-Oct-2021)",
+                "date": "2021/10/16",
+                "header": "% This is the file CJK.sty of the CJK package",
+                "status": "ok"
+            },
+            "cjk_font_fd": {
+                "path": "/usr/local/texlive/2025basic/texmf-dist/tex/latex/cjk/texinput/UTF8/c70gkai.fd",
+                "version": "4.8.5 (16-Oct-2021)",
+                "date": "2021/10/16",
+                "header": "% This is the file c70gkai.fd of the CJK package",
+                "status": "ok"
+            }
+        }
+    },
+    "stage_execution": {
+        "page_match": {
+            "workers": 8,
+            "page_count": 100,
+            "quick_match_truncated_timeout_sec": 300,
+            "match_timeout_sec": 420,
+            "fallbacks": {
+                "quick_match_timeout": {
+                    "count": 0,
+                    "cases": []
+                },
+                "page_timeout": {
+                    "count": 0,
+                    "cases": []
+                }
+            }
+        },
+        "metrics": {
+            "table": {
+                "TEDS": {
+                    "workers": 8,
+                    "timeout_sec": 120.0,
+                    "sample_count": 60,
+                    "timeout_case_count": 0,
+                    "timeout_cases": [],
+                    "error_case_count": 0,
+                    "error_cases": [],
+                    "exception_case_count": 0,
+                    "exception_cases": []
+                }
+            }
+        }
+    },
+    "page_denominators": {
+        "text_block": {
+            "Edit_dist": {
+                "ALL": 93
+            }
+        },
+        "table": {
+            "TEDS": {
+                "ALL": 41
+            },
+            "Edit_dist": {
+                "ALL": 41
+            },
+            "TEDS_structure_only": {
+                "ALL": 41
+            }
+        },
+        "reading_order": {
+            "Edit_dist": {
+                "ALL": 100
+            }
+        }
+    },
+    "notebook_metric_summary": {
+        "source": "tools/generate_result_tables.ipynb#cell-2",
+        "metrics": {
+            "text_block_Edit_dist": {
+                "raw": 0.19059996989939787,
+                "page_denominator": 93,
+                "notebook_value": 0.19059996989939787
+            },
+            "display_formula_CDM": {
+                "raw": null,
+                "page_denominator": null,
+                "notebook_value": null
+            },
+            "table_TEDS": {
+                "raw": 0.584231973690683,
+                "page_denominator": 41,
+                "notebook_value": 58.423197369068305
+            },
+            "table_TEDS_structure_only": {
+                "raw": 0.7037535262764135,
+                "page_denominator": 41,
+                "notebook_value": 70.37535262764135
+            },
+            "reading_order_Edit_dist": {
+                "raw": 0.3636490339444993,
+                "page_denominator": 100,
+                "notebook_value": 0.3636490339444993
+            }
+        },
+        "overall_notebook": null
+    }
+}

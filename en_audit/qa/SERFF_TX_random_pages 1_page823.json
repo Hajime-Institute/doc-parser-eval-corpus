@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the Company Name listed on the document?",
+    "answer": "Hartford Casualty Ins. Co.",
+    "evidence_hint": "Top right corner under Company Name"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Company NAIC Number?",
+    "answer": "29424",
+    "evidence_hint": "Top right corner under Company NAIC Number"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Company Filing Number?",
+    "answer": "FN.09.076025.2015.01",
+    "evidence_hint": "Top right corner under Company Filing Number"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Line specified in the document?",
+    "answer": "17.2 Other Liability - Claims Made",
+    "evidence_hint": "Top right corner under Line"
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of Exhibit D?",
+    "answer": "Historical Experience",
+    "evidence_hint": "Left side, middle top under Exhibit D"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Coverage/Form listed?",
+    "answer": "Page 14: 17.2 Other Liability - Claims Made",
+    "evidence_hint": "Middle top under Coverage/Form"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Edition date at the bottom of the page?",
+    "answer": "Edition 12/2005",
+    "evidence_hint": "Bottom left corner"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Premiums Written for Texas in 2009?",
+    "answer": "38,896,693",
+    "evidence_hint": "Texas table, 2009 row, column (A)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Premiums Earned for Texas in 2010?",
+    "answer": "39,170,881",
+    "evidence_hint": "Texas table, 2010 row, column (B)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Losses and DCCE Paid for Texas in 2011?",
+    "answer": "14,325,094",
+    "evidence_hint": "Texas table, 2011 row, column (C)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Losses and DCCE Incurred for Texas in 2012?",
+    "answer": "31,932,626",
+    "evidence_hint": "Texas table, 2012 row, column (D)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Incurred Loss & DCCE Ratio for Texas in 2013?",
+    "answer": "0.06",
+    "evidence_hint": "Texas table, 2013 row, column (E)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Premiums Written for Countrywide in 2009?",
+    "answer": "480,640,212",
+    "evidence_hint": "Countrywide table, 2009 row, column (A)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Premiums Earned for Countrywide in 2010?",
+    "answer": "473,518,938",
+    "evidence_hint": "Countrywide table, 2010 row, column (B)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Losses and DCCE Paid for Countrywide in 2011?",
+    "answer": "291,901,843",
+    "evidence_hint": "Countrywide table, 2011 row, column (C)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Direct Losses and DCCE Incurred for Countrywide in 2012?",
+    "answer": "337,760,554",
+    "evidence_hint": "Countrywide table, 2012 row, column (D)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Incurred Loss & DCCE Ratio for Countrywide in 2013?",
+    "answer": "0.46",
+    "evidence_hint": "Countrywide table, 2013 row, column (E)"
+  },
+  {
+    "level": "L1",
+    "question": "What is the formula given for the Incurred Loss & DCCE Ratio?",
+    "answer": "(D) ÷ (B)",
+    "evidence_hint": "Column (E) header in both tables"
+  },
+  {
+    "level": "L1",
+    "question": "What department is listed at the top left of the document?",
+    "answer": "Texas Department of Insurance",
+    "evidence_hint": "Top left corner"
+  },
+  {
+    "level": "L1",
+    "question": "What is the text at the bottom center regarding additional pages?",
+    "answer": "Attach additional Exhibit D pages as needed",
+    "evidence_hint": "Bottom center of the page"
+  },
+  {
+    "level": "L2",
+    "question": "In the Texas table, what was the Direct Losses and DCCE Incurred in the year when Direct Premiums Written was 31,926,072?",
+    "answer": "19,201,339",
+    "evidence_hint": "Find 31,926,072 in Texas column (A), which is 2011. Look at column (D) for 2011."
+  },
+  {
+    "level": "L2",
+    "question": "In the Countrywide table, what was the Direct Premiums Earned in the year when Direct Losses and DCCE Paid was 387,102,177?",
+    "answer": "473,518,938",
+    "evidence_hint": "Find 387,102,177 in Countrywide column (C), which is 2010. Look at column (B) for 2010."
+  },
+  {
+    "level": "L2",
+    "question": "For Texas, what is the Incurred Loss & DCCE Ratio in the year with the lowest Direct Premiums Written?",
+    "answer": "1.06",
+    "evidence_hint": "Lowest Texas DPW is 26,200,023 in 2012. The ratio for 2012 is 1.06."
+  },
+  {
+    "level": "L2",
+    "question": "For Countrywide, what is the Direct Losses and DCCE Incurred in the year with the highest Direct Premiums Written?",
+    "answer": "32,405,445",
+    "evidence_hint": "Highest Countrywide DPW is 480,640,212 in 2009. The incurred loss for 2009 is 32,405,445."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Paid for Texas in the same year that Countrywide had an Incurred Loss & DCCE Ratio of 0.32?",
+    "answer": "12,699,526",
+    "evidence_hint": "Countrywide ratio 0.32 is in 2010. Texas DLD Paid in 2010 is 12,699,526."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Premiums Earned for Countrywide in the year that Texas had a negative Direct Losses and DCCE Incurred of -14,598,444?",
+    "answer": "550,348,816",
+    "evidence_hint": "Texas DLD Incurred -14,598,444 is in 2009. Countrywide DPE in 2009 is 550,348,816."
+  },
+  {
+    "level": "L2",
+    "question": "In the Texas table, what is the Direct Premiums Written for the year that had an Incurred Loss & DCCE Ratio of 0.55?",
+    "answer": "31,926,072",
+    "evidence_hint": "Texas ratio 0.55 is in 2011. Texas DPW in 2011 is 31,926,072."
+  },
+  {
+    "level": "L2",
+    "question": "In the Countrywide table, what is the Direct Losses and DCCE Paid for the year that had an Incurred Loss & DCCE Ratio of 0.46?",
+    "answer": "219,878,243",
+    "evidence_hint": "Countrywide ratio 0.46 is in 2013. Countrywide DLD Paid in 2013 is 219,878,243."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Premiums Earned for Texas in the year that Countrywide's Direct Losses and DCCE Incurred was 391,720,553?",
+    "answer": "34,614,892",
+    "evidence_hint": "Countrywide DLD Incurred 391,720,553 is in 2011. Texas DPE in 2011 is 34,614,892."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Incurred for Countrywide in the year that Texas's Direct Losses and DCCE Paid was 36,337,770?",
+    "answer": "337,760,554",
+    "evidence_hint": "Texas DLD Paid 36,337,770 is in 2012. Countrywide DLD Incurred in 2012 is 337,760,554."
+  },
+  {
+    "level": "L2",
+    "question": "In the Texas table, what is the Direct Premiums Written in the year where Direct Premiums Earned was 27,811,884?",
+    "answer": "27,615,165",
+    "evidence_hint": "Texas DPE 27,811,884 is in 2013. Texas DPW in 2013 is 27,615,165."
+  },
+  {
+    "level": "L2",
+    "question": "In the Countrywide table, what is the Direct Premiums Earned in the year where Direct Premiums Written was 333,756,086?",
+    "answer": "378,752,335",
+    "evidence_hint": "Countrywide DPW 333,756,086 is in 2012. Countrywide DPE in 2012 is 378,752,335."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Paid for Texas in the year where Countrywide's Direct Premiums Written was 480,640,212?",
+    "answer": "6,441,375",
+    "evidence_hint": "Countrywide DPW 480,640,212 is in 2009. Texas DLD Paid in 2009 is 6,441,375."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Incurred for Texas in the year where Countrywide's Direct Premiums Earned was 438,900,376?",
+    "answer": "19,201,339",
+    "evidence_hint": "Countrywide DPE 438,900,376 is in 2011. Texas DLD Incurred in 2011 is 19,201,339."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Loss & DCCE Ratio for Countrywide in the year where Texas's Direct Premiums Written was 37,998,258?",
+    "answer": "0.32",
+    "evidence_hint": "Texas DPW 37,998,258 is in 2010. Countrywide Ratio in 2010 is 0.32."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Premiums Written for Countrywide in the year where Texas's Incurred Loss & DCCE Ratio was 1.06?",
+    "answer": "333,756,086",
+    "evidence_hint": "Texas Ratio 1.06 is in 2012. Countrywide DPW in 2012 is 333,756,086."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Premiums Earned for Countrywide in the year where Texas's Direct Losses and DCCE Paid was 11,514,080?",
+    "answer": "343,138,499",
+    "evidence_hint": "Texas DLD Paid 11,514,080 is in 2013. Countrywide DPE in 2013 is 343,138,499."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Paid for Countrywide in the year where Texas's Direct Losses and DCCE Incurred was -9,562,871?",
+    "answer": "387,102,177",
+    "evidence_hint": "Texas DLD Incurred -9,562,871 is in 2010. Countrywide DLD Paid in 2010 is 387,102,177."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Incurred for Countrywide in the year where Texas's Direct Premiums Earned was 47,077,046?",
+    "answer": "32,405,445",
+    "evidence_hint": "Texas DPE 47,077,046 is in 2009. Countrywide DLD Incurred in 2009 is 32,405,445."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Loss & DCCE Ratio for Texas in the year where Countrywide's Direct Losses and DCCE Paid was 291,901,843?",
+    "answer": "0.55",
+    "evidence_hint": "Countrywide DLD Paid 291,901,843 is in 2011. Texas Ratio in 2011 is 0.55."
+  },
+  {
+    "level": "L2",
+    "question": "In the Texas table, what is the Direct Premiums Earned in the year where Direct Losses and DCCE Incurred was 1,795,597?",
+    "answer": "27,811,884",
+    "evidence_hint": "Texas DLD Incurred 1,795,597 is in 2013. Texas DPE in 2013 is 27,811,884."
+  },
+  {
+    "level": "L2",
+    "question": "In the Countrywide table, what is the Direct Premiums Written in the year where Direct Losses and DCCE Incurred was 153,410,743?",
+    "answer": "452,048,539",
+    "evidence_hint": "Countrywide DLD Incurred 153,410,743 is in 2010. Countrywide DPW in 2010 is 452,048,539."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Paid for Texas in the year where Countrywide's Incurred Loss & DCCE Ratio was 0.89 and Direct Premiums Written was 402,142,220?",
+    "answer": "14,325,094",
+    "evidence_hint": "Countrywide Ratio 0.89 and DPW 402,142,220 is in 2011. Texas DLD Paid in 2011 is 14,325,094."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Incurred for Texas in the year where Countrywide's Direct Losses and DCCE Paid was 394,128,932?",
+    "answer": "31,932,626",
+    "evidence_hint": "Countrywide DLD Paid 394,128,932 is in 2012. Texas DLD Incurred in 2012 is 31,932,626."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Loss & DCCE Ratio for Countrywide in the year where Texas's Direct Premiums Earned was 39,170,881?",
+    "answer": "0.32",
+    "evidence_hint": "Texas DPE 39,170,881 is in 2010. Countrywide Ratio in 2010 is 0.32."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Premiums Written for Countrywide in the year where Texas's Direct Losses and DCCE Paid was 6,441,375?",
+    "answer": "480,640,212",
+    "evidence_hint": "Texas DLD Paid 6,441,375 is in 2009. Countrywide DPW in 2009 is 480,640,212."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Premiums Earned for Countrywide in the year where Texas's Incurred Loss & DCCE Ratio was 0.06?",
+    "answer": "343,138,499",
+    "evidence_hint": "Texas Ratio 0.06 is in 2013. Countrywide DPE in 2013 is 343,138,499."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Paid for Countrywide in the year where Texas's Direct Premiums Written was 31,926,072?",
+    "answer": "291,901,843",
+    "evidence_hint": "Texas DPW 31,926,072 is in 2011. Countrywide DLD Paid in 2011 is 291,901,843."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Direct Losses and DCCE Incurred for Countrywide in the year where Texas's Direct Premiums Earned was 30,197,514?",
+    "answer": "337,760,554",
+    "evidence_hint": "Texas DPE 30,197,514 is in 2012. Countrywide DLD Incurred in 2012 is 337,760,554."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Incurred Loss & DCCE Ratio for Texas in the year where Countrywide's Direct Premiums Written was 322,905,615?",
+    "answer": "0.06",
+    "evidence_hint": "Countrywide DPW 322,905,615 is in 2013. Texas Ratio in 2013 is 0.06."
+  },
+  {
+    "level": "L3",
+    "question": "How many years are listed in the historical experience tables?",
+    "answer": "5 years",
+    "evidence_hint": "Count the distinct years listed in the Year column: 2009, 2010, 2011, 2012, 2013."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Direct Premiums Written in Texas?",
+    "answer": "2009",
+    "evidence_hint": "Compare values in Texas column (A). 38,896,693 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Direct Premiums Written in Texas?",
+    "answer": "2012",
+    "evidence_hint": "Compare values in Texas column (A). 26,200,023 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Direct Premiums Written for Texas between 2009 and 2010?",
+    "answer": "898,435",
+    "evidence_hint": "Subtract 2010 value (37,998,258) from 2009 value (38,896,693)."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Direct Premiums Earned in Countrywide?",
+    "answer": "2009",
+    "evidence_hint": "Compare values in Countrywide column (B). 550,348,816 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Direct Premiums Earned in Countrywide?",
+    "answer": "2013",
+    "evidence_hint": "Compare values in Countrywide column (B). 343,138,499 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Direct Premiums Earned for Countrywide between 2012 and 2013?",
+    "answer": "35,613,836",
+    "evidence_hint": "Subtract 2013 value (343,138,499) from 2012 value (378,752,335)."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, did Direct Premiums Written increase or decrease from 2010 to 2011?",
+    "answer": "Decrease",
+    "evidence_hint": "2010 DPW is 37,998,258 and 2011 DPW is 31,926,072. It decreased."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, did Direct Premiums Written increase or decrease from 2011 to 2012?",
+    "answer": "Decrease",
+    "evidence_hint": "2011 DPW is 402,142,220 and 2012 DPW is 333,756,086. It decreased."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Direct Losses and DCCE Paid in Texas?",
+    "answer": "2012",
+    "evidence_hint": "Compare values in Texas column (C). 36,337,770 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Direct Losses and DCCE Paid in Texas?",
+    "answer": "2009",
+    "evidence_hint": "Compare values in Texas column (C). 6,441,375 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Direct Losses and DCCE Paid for Texas across all 5 years?",
+    "answer": "81,317,845",
+    "evidence_hint": "Sum of Texas column (C): 6,441,375 + 12,699,526 + 14,325,094 + 36,337,770 + 11,514,080."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Direct Losses and DCCE Incurred in Countrywide?",
+    "answer": "2011",
+    "evidence_hint": "Compare values in Countrywide column (D). 391,720,553 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Direct Losses and DCCE Incurred in Countrywide?",
+    "answer": "2009",
+    "evidence_hint": "Compare values in Countrywide column (D). 32,405,445 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Direct Losses and DCCE Incurred for Countrywide across all 5 years?",
+    "answer": "1,072,726,573",
+    "evidence_hint": "Sum of Countrywide column (D): 32,405,445 + 153,410,743 + 391,720,553 + 337,760,554 + 157,429,278."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, how many years had a negative Direct Losses and DCCE Incurred?",
+    "answer": "2 years",
+    "evidence_hint": "Count negative values in Texas column (D): 2009 (-14,598,444) and 2010 (-9,562,871)."
+  },
+  {
+    "level": "L3",
+    "question": "Which years had a negative Direct Losses and DCCE Incurred in Texas?",
+    "answer": "2009 and 2010",
+    "evidence_hint": "Identify years with negative values in Texas column (D)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the negative Direct Losses and DCCE Incurred values in Texas?",
+    "answer": "-24,161,315",
+    "evidence_hint": "Add -14,598,444 and -9,562,871."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Incurred Loss & DCCE Ratio in Texas?",
+    "answer": "2012",
+    "evidence_hint": "Compare values in Texas column (E). 1.06 is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Incurred Loss & DCCE Ratio in Texas?",
+    "answer": "2009",
+    "evidence_hint": "Compare values in Texas column (E). -0.31 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Incurred Loss & DCCE Ratio for Texas over the 5 years?",
+    "answer": "0.224",
+    "evidence_hint": "Sum Texas column (E) (-0.31 - 0.24 + 0.55 + 1.06 + 0.06) and divide by 5."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the highest Incurred Loss & DCCE Ratio in Countrywide?",
+    "answer": "2011 and 2012",
+    "evidence_hint": "Compare values in Countrywide column (E). Both 2011 and 2012 have 0.89."
+  },
+  {
+    "level": "L3",
+    "question": "Which year had the lowest Incurred Loss & DCCE Ratio in Countrywide?",
+    "answer": "2009",
+    "evidence_hint": "Compare values in Countrywide column (E). 0.06 is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Incurred Loss & DCCE Ratio for Countrywide over the 5 years?",
+    "answer": "0.524",
+    "evidence_hint": "Sum Countrywide column (E) (0.06 + 0.32 + 0.89 + 0.89 + 0.46) and divide by 5."
+  },
+  {
+    "level": "L3",
+    "question": "In 2012, what was the ratio of Texas Direct Premiums Written to Countrywide Direct Premiums Written?",
+    "answer": "Approximately 0.078",
+    "evidence_hint": "Divide Texas 2012 DPW (26,200,023) by Countrywide 2012 DPW (333,756,086)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2009, what was the ratio of Texas Direct Premiums Earned to Countrywide Direct Premiums Earned?",
+    "answer": "Approximately 0.085",
+    "evidence_hint": "Divide Texas 2009 DPE (47,077,046) by Countrywide 2009 DPE (550,348,816)."
+  },
+  {
+    "level": "L3",
+    "question": "For Texas, what is the difference between Direct Premiums Earned and Direct Premiums Written in 2013?",
+    "answer": "196,719",
+    "evidence_hint": "Subtract Texas 2013 DPW (27,615,165) from Texas 2013 DPE (27,811,884)."
+  },
+  {
+    "level": "L3",
+    "question": "For Countrywide, what is the difference between Direct Premiums Earned and Direct Premiums Written in 2010?",
+    "answer": "21,470,399",
+    "evidence_hint": "Subtract Countrywide 2010 DPW (452,048,539) from Countrywide 2010 DPE (473,518,938)."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, which year had the largest difference between Direct Premiums Earned and Direct Premiums Written?",
+    "answer": "2009",
+    "evidence_hint": "Calculate DPE - DPW for each year. 2009 has the largest difference of 8,180,353."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, which year had the largest difference between Direct Premiums Earned and Direct Premiums Written?",
+    "answer": "2009",
+    "evidence_hint": "Calculate DPE - DPW for each year. 2009 has the largest difference of 69,708,604."
+  },
+  {
+    "level": "L3",
+    "question": "For Texas, what is the ratio of Direct Losses and DCCE Paid to Direct Premiums Earned in 2011?",
+    "answer": "Approximately 0.41",
+    "evidence_hint": "Divide Texas 2011 DLD Paid (14,325,094) by Texas 2011 DPE (34,614,892)."
+  },
+  {
+    "level": "L3",
+    "question": "For Countrywide, what is the ratio of Direct Losses and DCCE Paid to Direct Premiums Earned in 2012?",
+    "answer": "Approximately 1.04",
+    "evidence_hint": "Divide Countrywide 2012 DLD Paid (394,128,932) by Countrywide 2012 DPE (378,752,335)."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, which year had the highest ratio of Direct Losses and DCCE Paid to Direct Premiums Earned?",
+    "answer": "2012",
+    "evidence_hint": "Calculate Paid/Earned for each year. 2012 is highest at approx 1.20."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, which year had the highest ratio of Direct Losses and DCCE Paid to Direct Premiums Earned?",
+    "answer": "2012",
+    "evidence_hint": "Calculate Paid/Earned for each year. 2012 is highest at approx 1.04."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Direct Premiums Written for Texas from 2009 to 2013?",
+    "answer": "162,636,211",
+    "evidence_hint": "Sum of Texas column (A) across all 5 years."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Direct Premiums Written for Countrywide from 2009 to 2013?",
+    "answer": "1,991,492,672",
+    "evidence_hint": "Sum of Countrywide column (A) across all 5 years."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Direct Premiums Earned for Texas from 2009 to 2013?",
+    "answer": "178,872,217",
+    "evidence_hint": "Sum of Texas column (B) across all 5 years."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Direct Premiums Earned for Countrywide from 2009 to 2013?",
+    "answer": "2,184,658,964",
+    "evidence_hint": "Sum of Countrywide column (B) across all 5 years."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, is the total Direct Premiums Earned greater than the total Direct Premiums Written?",
+    "answer": "Yes",
+    "evidence_hint": "Compare total Texas DPE (178,872,217) to total Texas DPW (162,636,211)."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, is the total Direct Premiums Earned greater than the total Direct Premiums Written?",
+    "answer": "Yes",
+    "evidence_hint": "Compare total Countrywide DPE (2,184,658,964) to total Countrywide DPW (1,991,492,672)."
+  },
+  {
+    "level": "L3",
+    "question": "For Texas, what is the difference between Direct Losses and DCCE Paid and Direct Losses and DCCE Incurred in 2012?",
+    "answer": "4,405,144",
+    "evidence_hint": "Subtract Texas 2012 DLD Incurred (31,932,626) from Texas 2012 DLD Paid (36,337,770)."
+  },
+  {
+    "level": "L3",
+    "question": "For Countrywide, what is the difference between Direct Losses and DCCE Paid and Direct Losses and DCCE Incurred in 2011?",
+    "answer": "-99,818,710",
+    "evidence_hint": "Subtract Countrywide 2011 DLD Incurred (391,720,553) from Countrywide 2011 DLD Paid (291,901,843)."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, how many years had Direct Losses and DCCE Paid greater than Direct Losses and DCCE Incurred?",
+    "answer": "4 years",
+    "evidence_hint": "Compare columns (C) and (D) for Texas. 2009, 2010, 2012, and 2013 have Paid > Incurred."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, how many years had Direct Losses and DCCE Paid greater than Direct Losses and DCCE Incurred?",
+    "answer": "4 years",
+    "evidence_hint": "Compare columns (C) and (D) for Countrywide. 2009, 2010, 2012, and 2013 have Paid > Incurred."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage decrease in Texas Direct Premiums Written from 2009 to 2012?",
+    "answer": "Approximately 32.6%",
+    "evidence_hint": "Calculate (38,896,693 - 26,200,023) / 38,896,693."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage decrease in Countrywide Direct Premiums Written from 2009 to 2013?",
+    "answer": "Approximately 32.8%",
+    "evidence_hint": "Calculate (480,640,212 - 322,905,615) / 480,640,212."
+  },
+  {
+    "level": "L3",
+    "question": "In Texas, which year saw the largest percentage drop in Direct Premiums Written compared to the previous year?",
+    "answer": "2012",
+    "evidence_hint": "Calculate year-over-year % drop. 2011 to 2012 is the largest drop at approx 17.9%."
+  },
+  {
+    "level": "L3",
+    "question": "In Countrywide, which year saw the largest percentage drop in Direct Premiums Written compared to the previous year?",
+    "answer": "2012",
+    "evidence_hint": "Calculate year-over-year % drop. 2011 to 2012 is the largest drop at approx 17.1%."
+  },
+  {
+    "level": "L3",
+    "question": "For Texas, what is the sum of Direct Losses and DCCE Incurred for the years with a positive Incurred Loss & DCCE Ratio?",
+    "answer": "52,929,562",
+    "evidence_hint": "Positive ratio years are 2011, 2012, 2013. Sum their Incurred values: 19,201,339 + 31,932,626 + 1,795,597."
+  },
+  {
+    "level": "L3",
+    "question": "For Countrywide, what is the sum of Direct Losses and DCCE Incurred for the years with an Incurred Loss & DCCE Ratio greater than 0.50?",
+    "answer": "729,481,107",
+    "evidence_hint": "Ratio > 0.50 years are 2011 and 2012. Sum their Incurred values: 391,720,553 + 337,760,554."
+  }
+]

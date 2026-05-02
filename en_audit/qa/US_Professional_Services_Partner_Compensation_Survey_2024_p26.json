@@ -1,0 +1,608 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the survey mentioned at the top of the page?",
+    "answer": "The title is \"2024 US PROFESSIONAL SERVICES PARTNER COMPENSATION SURVEY\".",
+    "evidence_hint": "Top left header text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed at the bottom of the document?",
+    "answer": "Page 26.",
+    "evidence_hint": "Bottom left corner."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the main chart?",
+    "answer": "The title is \"Total cash compensation, by gender (%)\".",
+    "evidence_hint": "Chart title above the bar graphs."
+  },
+  {
+    "level": "L1",
+    "question": "Which year does the dark blue/black bar represent in the chart legend?",
+    "answer": "It represents 2024.",
+    "evidence_hint": "Chart legend below the title."
+  },
+  {
+    "level": "L1",
+    "question": "Which year does the light blue bar represent in the chart legend?",
+    "answer": "It represents 2022.",
+    "evidence_hint": "Chart legend below the title."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned $400,000 or less in 2024?",
+    "answer": "11%.",
+    "evidence_hint": "Women column, $400,000 or less row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of men earned $400,000 or less in 2022?",
+    "answer": "10%.",
+    "evidence_hint": "Men column, $400,000 or less row, light blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned $401,000–$600,000 in 2024?",
+    "answer": "37%.",
+    "evidence_hint": "Women column, $401,000–$600,000 row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of men earned $401,000–$600,000 in 2022?",
+    "answer": "15%.",
+    "evidence_hint": "Men column, $401,000–$600,000 row, light blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned $601,000–$800,000 in 2024?",
+    "answer": "5%.",
+    "evidence_hint": "Women column, $601,000–$800,000 row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of men earned $601,000–$800,000 in 2022?",
+    "answer": "13%.",
+    "evidence_hint": "Men column, $601,000–$800,000 row, light blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned $801,000–$1.00m in 2024?",
+    "answer": "0%.",
+    "evidence_hint": "Women column, $801,000–$1.00m row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of men earned $801,000–$1.00m in 2022?",
+    "answer": "16%.",
+    "evidence_hint": "Men column, $801,000–$1.00m row, light blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned $1.01m–$2.00m in 2024?",
+    "answer": "42%.",
+    "evidence_hint": "Women column, $1.01m–$2.00m row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of men earned $1.01m–$2.00m in 2022?",
+    "answer": "29%.",
+    "evidence_hint": "Men column, $1.01m–$2.00m row, light blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned $2.01m–$3.00m in 2024?",
+    "answer": "0%.",
+    "evidence_hint": "Women column, $2.01m–$3.00m row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of men earned $2.01m–$3.00m in 2022?",
+    "answer": "14%.",
+    "evidence_hint": "Men column, $2.01m–$3.00m row, light blue bar."
+  },
+  {
+    "level": "L1",
+    "question": "What percentage of women earned More than $3.00m in 2024?",
+    "answer": "5%.",
+    "evidence_hint": "Women column, More than $3.00m row, dark bar."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample size (n) for the 2024 survey?",
+    "answer": "n=155.",
+    "evidence_hint": "First source footnote at the bottom."
+  },
+  {
+    "level": "L1",
+    "question": "What is the sample size (n) for the 2022 survey?",
+    "answer": "n=192.",
+    "evidence_hint": "Second source footnote at the bottom."
+  },
+  {
+    "level": "L2",
+    "question": "What was the percentage of women earning $400,000 or less in 2022 compared to 2024?",
+    "answer": "It was 20% in 2022 and 11% in 2024.",
+    "evidence_hint": "Women column, $400,000 or less row, comparing both bars."
+  },
+  {
+    "level": "L2",
+    "question": "How did the percentage of men earning $400,000 or less change from 2022 to 2024?",
+    "answer": "It increased from 10% in 2022 to 13% in 2024.",
+    "evidence_hint": "Men column, $400,000 or less row, comparing both bars."
+  },
+  {
+    "level": "L2",
+    "question": "What were the percentages for women in the $401,000–$600,000 range for both years?",
+    "answer": "13% in 2022 and 37% in 2024.",
+    "evidence_hint": "Women column, $401,000–$600,000 row."
+  },
+  {
+    "level": "L2",
+    "question": "What were the percentages for men in the $401,000–$600,000 range for both years?",
+    "answer": "15% in 2022 and 18% in 2024.",
+    "evidence_hint": "Men column, $401,000–$600,000 row."
+  },
+  {
+    "level": "L2",
+    "question": "For the $601,000–$800,000 range, what were the 2024 percentages for women and men?",
+    "answer": "5% for women and 15% for men.",
+    "evidence_hint": "$601,000–$800,000 row, dark bars for both genders."
+  },
+  {
+    "level": "L2",
+    "question": "For the $601,000–$800,000 range, what were the 2022 percentages for women and men?",
+    "answer": "7% for women and 13% for men.",
+    "evidence_hint": "$601,000–$800,000 row, light blue bars for both genders."
+  },
+  {
+    "level": "L2",
+    "question": "In the $801,000–$1.00m range, what were the percentages for women in 2022 and 2024?",
+    "answer": "40% in 2022 and 0% in 2024.",
+    "evidence_hint": "Women column, $801,000–$1.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "In the $801,000–$1.00m range, what were the percentages for men in 2022 and 2024?",
+    "answer": "16% in 2022 and 5% in 2024.",
+    "evidence_hint": "Men column, $801,000–$1.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "What were the 2024 percentages for women and men in the $1.01m–$2.00m range?",
+    "answer": "42% for women and 36% for men.",
+    "evidence_hint": "$1.01m–$2.00m row, dark bars for both genders."
+  },
+  {
+    "level": "L2",
+    "question": "What were the 2022 percentages for women and men in the $1.01m–$2.00m range?",
+    "answer": "13% for women and 29% for men.",
+    "evidence_hint": "$1.01m–$2.00m row, light blue bars for both genders."
+  },
+  {
+    "level": "L2",
+    "question": "For the $2.01m–$3.00m range, what were the percentages for women in 2022 and 2024?",
+    "answer": "7% in 2022 and 0% in 2024.",
+    "evidence_hint": "Women column, $2.01m–$3.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "For the $2.01m–$3.00m range, what were the percentages for men in 2022 and 2024?",
+    "answer": "14% in 2022 and 11% in 2024.",
+    "evidence_hint": "Men column, $2.01m–$3.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "What were the 2024 percentages for women and men in the \"More than $3.00m\" range?",
+    "answer": "5% for women and 2% for men.",
+    "evidence_hint": "More than $3.00m row, dark bars for both genders."
+  },
+  {
+    "level": "L2",
+    "question": "What were the 2022 percentages for women and men in the \"More than $3.00m\" range?",
+    "answer": "0% for women and 2% for men.",
+    "evidence_hint": "More than $3.00m row, light blue bars for both genders."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, in which compensation range was there a sharp spike for women?",
+    "answer": "The $1 million to $2 million range.",
+    "evidence_hint": "Text paragraph on the left side."
+  },
+  {
+    "level": "L2",
+    "question": "According to the text, in which compensation range was there a sharp decline for men?",
+    "answer": "The $800,000 to $1 million range.",
+    "evidence_hint": "Text paragraph on the left side."
+  },
+  {
+    "level": "L2",
+    "question": "Why might the numbers in the chart not sum to 100%?",
+    "answer": "Because of rounding.",
+    "evidence_hint": "Note below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Who conducted the US professional services partner compensation survey?",
+    "answer": "Heidrick & Struggles.",
+    "evidence_hint": "Source footnotes below the chart."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender had a higher percentage in the $400,000 or less category in 2024?",
+    "answer": "Men, with 13% compared to women's 11%.",
+    "evidence_hint": "Comparing 2024 bars for men and women in the $400,000 or less row."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender had a higher percentage in the $400,000 or less category in 2022?",
+    "answer": "Women, with 20% compared to men's 10%.",
+    "evidence_hint": "Comparing 2022 bars for men and women in the $400,000 or less row."
+  },
+  {
+    "level": "L2",
+    "question": "In 2024, did a higher percentage of women or men earn $401,000–$600,000?",
+    "answer": "Women, with 37% compared to men's 18%.",
+    "evidence_hint": "Comparing 2024 bars for men and women in the $401,000–$600,000 row."
+  },
+  {
+    "level": "L2",
+    "question": "In 2022, did a higher percentage of women or men earn $401,000–$600,000?",
+    "answer": "Men, with 15% compared to women's 13%.",
+    "evidence_hint": "Comparing 2022 bars for men and women in the $401,000–$600,000 row."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender had a higher percentage earning $601,000–$800,000 in 2024?",
+    "answer": "Men, with 15% compared to women's 5%.",
+    "evidence_hint": "Comparing 2024 bars for men and women in the $601,000–$800,000 row."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender had a higher percentage earning $601,000–$800,000 in 2022?",
+    "answer": "Men, with 13% compared to women's 7%.",
+    "evidence_hint": "Comparing 2022 bars for men and women in the $601,000–$800,000 row."
+  },
+  {
+    "level": "L2",
+    "question": "In 2024, did a higher percentage of women or men earn $801,000–$1.00m?",
+    "answer": "Men, with 5% compared to women's 0%.",
+    "evidence_hint": "Comparing 2024 bars for men and women in the $801,000–$1.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "In 2022, did a higher percentage of women or men earn $801,000–$1.00m?",
+    "answer": "Women, with 40% compared to men's 16%.",
+    "evidence_hint": "Comparing 2022 bars for men and women in the $801,000–$1.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender had a higher percentage earning $1.01m–$2.00m in 2024?",
+    "answer": "Women, with 42% compared to men's 36%.",
+    "evidence_hint": "Comparing 2024 bars for men and women in the $1.01m–$2.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "Which gender had a higher percentage earning $1.01m–$2.00m in 2022?",
+    "answer": "Men, with 29% compared to women's 13%.",
+    "evidence_hint": "Comparing 2022 bars for men and women in the $1.01m–$2.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "In 2024, did a higher percentage of women or men earn $2.01m–$3.00m?",
+    "answer": "Men, with 11% compared to women's 0%.",
+    "evidence_hint": "Comparing 2024 bars for men and women in the $2.01m–$3.00m row."
+  },
+  {
+    "level": "L2",
+    "question": "In 2022, did a higher percentage of women or men earn $2.01m–$3.00m?",
+    "answer": "Men, with 14% compared to women's 7%.",
+    "evidence_hint": "Comparing 2022 bars for men and women in the $2.01m–$3.00m row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point change for women in the $400,000 or less category from 2022 to 2024?",
+    "answer": "A decrease of 9 percentage points (from 20% to 11%).",
+    "evidence_hint": "Subtracting 2024 value (11) from 2022 value (20) for women."
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute percentage point change for men in the $400,000 or less category from 2022 to 2024?",
+    "answer": "An increase of 3 percentage points (from 10% to 13%).",
+    "evidence_hint": "Subtracting 2022 value (10) from 2024 value (13) for men."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points did the proportion of women earning $401,000–$600,000 increase between 2022 and 2024?",
+    "answer": "24 percentage points (from 13% to 37%).",
+    "evidence_hint": "Subtracting 2022 value (13) from 2024 value (37) for women."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points did the proportion of men earning $401,000–$600,000 increase between 2022 and 2024?",
+    "answer": "3 percentage points (from 15% to 18%).",
+    "evidence_hint": "Subtracting 2022 value (15) from 2024 value (18) for men."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point difference between men and women in the $601,000–$800,000 range in 2024?",
+    "answer": "10 percentage points (men 15%, women 5%).",
+    "evidence_hint": "Subtracting women's 2024 value (5) from men's 2024 value (15)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point difference between men and women in the $601,000–$800,000 range in 2022?",
+    "answer": "6 percentage points (men 13%, women 7%).",
+    "evidence_hint": "Subtracting women's 2022 value (7) from men's 2022 value (13)."
+  },
+  {
+    "level": "L3",
+    "question": "For women, what was the percentage point drop in the $801,000–$1.00m range from 2022 to 2024?",
+    "answer": "40 percentage points (from 40% to 0%).",
+    "evidence_hint": "Subtracting 2024 value (0) from 2022 value (40) for women."
+  },
+  {
+    "level": "L3",
+    "question": "For men, what was the percentage point drop in the $801,000–$1.00m range from 2022 to 2024?",
+    "answer": "11 percentage points (from 16% to 5%).",
+    "evidence_hint": "Subtracting 2024 value (5) from 2022 value (16) for men."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points did the proportion of women earning $1.01m–$2.00m increase from 2022 to 2024?",
+    "answer": "29 percentage points (from 13% to 42%).",
+    "evidence_hint": "Subtracting 2022 value (13) from 2024 value (42) for women."
+  },
+  {
+    "level": "L3",
+    "question": "How many percentage points did the proportion of men earning $1.01m–$2.00m increase from 2022 to 2024?",
+    "answer": "7 percentage points (from 29% to 36%).",
+    "evidence_hint": "Subtracting 2022 value (29) from 2024 value (36) for men."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point change for women in the $2.01m–$3.00m range from 2022 to 2024?",
+    "answer": "A decrease of 7 percentage points (from 7% to 0%).",
+    "evidence_hint": "Subtracting 2024 value (0) from 2022 value (7) for women."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point change for men in the $2.01m–$3.00m range from 2022 to 2024?",
+    "answer": "A decrease of 3 percentage points (from 14% to 11%).",
+    "evidence_hint": "Subtracting 2024 value (11) from 2022 value (14) for men."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point change for women in the \"More than $3.00m\" range from 2022 to 2024?",
+    "answer": "An increase of 5 percentage points (from 0% to 5%).",
+    "evidence_hint": "Subtracting 2022 value (0) from 2024 value (5) for women."
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage point change for men in the \"More than $3.00m\" range from 2022 to 2024?",
+    "answer": "0 percentage points, as it remained at 2% in both years.",
+    "evidence_hint": "Comparing 2022 value (2) and 2024 value (2) for men."
+  },
+  {
+    "level": "L3",
+    "question": "Which compensation bracket saw the largest percentage point increase for women from 2022 to 2024?",
+    "answer": "The $1.01m–$2.00m range, with a 29 percentage point increase.",
+    "evidence_hint": "Comparing all year-over-year increases for women; 42% - 13% = 29%."
+  },
+  {
+    "level": "L3",
+    "question": "Which compensation bracket saw the largest percentage point decrease for women from 2022 to 2024?",
+    "answer": "The $801,000–$1.00m range, with a 40 percentage point decrease.",
+    "evidence_hint": "Comparing all year-over-year decreases for women; 40% down to 0%."
+  },
+  {
+    "level": "L3",
+    "question": "Which compensation bracket saw the largest percentage point increase for men from 2022 to 2024?",
+    "answer": "The $1.01m–$2.00m range, with a 7 percentage point increase.",
+    "evidence_hint": "Comparing all year-over-year increases for men; 36% - 29% = 7%."
+  },
+  {
+    "level": "L3",
+    "question": "Which compensation bracket saw the largest percentage point decrease for men from 2022 to 2024?",
+    "answer": "The $801,000–$1.00m range, with an 11 percentage point decrease.",
+    "evidence_hint": "Comparing all year-over-year decreases for men; 16% down to 5%."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what is the total percentage of women earning $600,000 or less?",
+    "answer": "48%.",
+    "evidence_hint": "Adding 11% ($400,000 or less) and 37% ($401,000–$600,000)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, what is the total percentage of women earning $600,000 or less?",
+    "answer": "33%.",
+    "evidence_hint": "Adding 20% ($400,000 or less) and 13% ($401,000–$600,000)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what is the total percentage of men earning $600,000 or less?",
+    "answer": "31%.",
+    "evidence_hint": "Adding 13% ($400,000 or less) and 18% ($401,000–$600,000)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, what is the total percentage of men earning $600,000 or less?",
+    "answer": "25%.",
+    "evidence_hint": "Adding 10% ($400,000 or less) and 15% ($401,000–$600,000)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what is the total percentage of women earning more than $1.00m?",
+    "answer": "47%.",
+    "evidence_hint": "Adding 42% ($1.01m–$2.00m), 0% ($2.01m–$3.00m), and 5% (More than $3.00m)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, what is the total percentage of women earning more than $1.00m?",
+    "answer": "20%.",
+    "evidence_hint": "Adding 13% ($1.01m–$2.00m), 7% ($2.01m–$3.00m), and 0% (More than $3.00m)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, what is the total percentage of men earning more than $1.00m?",
+    "answer": "49%.",
+    "evidence_hint": "Adding 36% ($1.01m–$2.00m), 11% ($2.01m–$3.00m), and 2% (More than $3.00m)."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, what is the total percentage of men earning more than $1.00m?",
+    "answer": "45%.",
+    "evidence_hint": "Adding 29% ($1.01m–$2.00m), 14% ($2.01m–$3.00m), and 2% (More than $3.00m)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the percentage of women to men in the $1.01m–$2.00m range in 2024?",
+    "answer": "42 to 36 (or 7:6).",
+    "evidence_hint": "Comparing women's 42% to men's 36% in the $1.01m–$2.00m row for 2024."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the percentage of women to men in the $401,000–$600,000 range in 2022?",
+    "answer": "13 to 15.",
+    "evidence_hint": "Comparing women's 13% to men's 15% in the $401,000–$600,000 row for 2022."
+  },
+  {
+    "level": "L3",
+    "question": "Which compensation ranges had 0% for women in 2024?",
+    "answer": "The $801,000–$1.00m and $2.01m–$3.00m ranges.",
+    "evidence_hint": "Scanning the 2024 (dark) bars for women to find 0 values."
+  },
+  {
+    "level": "L3",
+    "question": "Which compensation ranges had 0% for women in 2022?",
+    "answer": "The \"More than $3.00m\" range.",
+    "evidence_hint": "Scanning the 2022 (light blue) bars for women to find 0 values."
+  },
+  {
+    "level": "L3",
+    "question": "Did any compensation range have 0% for men in either 2022 or 2024?",
+    "answer": "No, all ranges for men in both years had percentages greater than 0.",
+    "evidence_hint": "Scanning all bars in the Men column; the lowest is 2%."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, which compensation range had the highest percentage of women?",
+    "answer": "The $1.01m–$2.00m range, with 42%.",
+    "evidence_hint": "Finding the maximum value among 2024 bars for women."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, which compensation range had the highest percentage of women?",
+    "answer": "The $801,000–$1.00m range, with 40%.",
+    "evidence_hint": "Finding the maximum value among 2022 bars for women."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, which compensation range had the highest percentage of men?",
+    "answer": "The $1.01m–$2.00m range, with 36%.",
+    "evidence_hint": "Finding the maximum value among 2024 bars for men."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, which compensation range had the highest percentage of men?",
+    "answer": "The $1.01m–$2.00m range, with 29%.",
+    "evidence_hint": "Finding the maximum value among 2022 bars for men."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, which compensation range had the lowest percentage of women (excluding 0%)?",
+    "answer": "Both $601,000–$800,000 and More than $3.00m, with 5%.",
+    "evidence_hint": "Finding the minimum non-zero value among 2024 bars for women."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, which compensation range had the lowest percentage of women (excluding 0%)?",
+    "answer": "Both $601,000–$800,000 and $2.01m–$3.00m, with 7%.",
+    "evidence_hint": "Finding the minimum non-zero value among 2022 bars for women."
+  },
+  {
+    "level": "L3",
+    "question": "In 2024, which compensation range had the lowest percentage of men?",
+    "answer": "The \"More than $3.00m\" range, with 2%.",
+    "evidence_hint": "Finding the minimum value among 2024 bars for men."
+  },
+  {
+    "level": "L3",
+    "question": "In 2022, which compensation range had the lowest percentage of men?",
+    "answer": "The \"More than $3.00m\" range, with 2%.",
+    "evidence_hint": "Finding the minimum value among 2022 bars for men."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text's claim of a \"sharp spike\" for women in the $1 million to $2 million range align with the chart data?",
+    "answer": "The chart shows an increase from 13% in 2022 to 42% in 2024, a massive 29 percentage point jump.",
+    "evidence_hint": "Connecting the text paragraph to the $1.01m–$2.00m row for women."
+  },
+  {
+    "level": "L3",
+    "question": "How does the text's claim of a \"sharp decline\" for men in the $800,000 to $1 million range align with the chart data?",
+    "answer": "The chart shows a drop from 16% in 2022 to 5% in 2024, an 11 percentage point decrease.",
+    "evidence_hint": "Connecting the text paragraph to the $801,000–$1.00m row for men."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages shown for women in 2024?",
+    "answer": "100%.",
+    "evidence_hint": "Adding 11+37+5+0+42+0+5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages shown for women in 2022?",
+    "answer": "100%.",
+    "evidence_hint": "Adding 20+13+7+40+13+7+0."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages shown for men in 2024?",
+    "answer": "100%.",
+    "evidence_hint": "Adding 13+18+15+5+36+11+2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all percentages shown for men in 2022?",
+    "answer": "The sum is 99% (10+15+13+16+29+14+2), which aligns with the footnote that numbers may not sum to 100% due to rounding.",
+    "evidence_hint": "Adding 10+15+13+16+29+14+2 and referencing the rounding note."
+  },
+  {
+    "level": "L3",
+    "question": "Comparing the $401,000–$600,000 and $1.01m–$2.00m ranges for women in 2024, what is the total percentage?",
+    "answer": "79%.",
+    "evidence_hint": "Adding 37% and 42%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest non-zero percentage for men in 2024?",
+    "answer": "34 percentage points.",
+    "evidence_hint": "Subtracting the lowest (2%) from the highest (36%)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest non-zero percentage for women in 2022?",
+    "answer": "33 percentage points.",
+    "evidence_hint": "Subtracting the lowest non-zero (7%) from the highest (40%)."
+  },
+  {
+    "level": "L3",
+    "question": "If you combine the top two compensation tiers ($2.01m–$3.00m and More than $3.00m), what is the total percentage for men in 2024?",
+    "answer": "13%.",
+    "evidence_hint": "Adding 11% and 2%."
+  },
+  {
+    "level": "L3",
+    "question": "If you combine the top two compensation tiers ($2.01m–$3.00m and More than $3.00m), what is the total percentage for women in 2022?",
+    "answer": "7%.",
+    "evidence_hint": "Adding 7% and 0%."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in sample size between the 2022 and 2024 surveys?",
+    "answer": "The 2022 survey had 192 participants, while the 2024 survey had 155, a difference of 37.",
+    "evidence_hint": "Subtracting n=155 from n=192 in the footnotes."
+  }
+]

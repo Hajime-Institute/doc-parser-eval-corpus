@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the vocabulary size of the structural tokens of the training data?",
+    "answer": "32.",
+    "evidence_hint": "The vocabulary size of the structural tokens and the cell tokens of the training data is 32 and 281, respectively."
+  },
+  {
+    "level": "L1",
+    "question": "What is the vocabulary size of the cell tokens of the training data?",
+    "answer": "281.",
+    "evidence_hint": "The vocabulary size of the structural tokens and the cell tokens of the training data is 32 and 281, respectively."
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum number of structural tokens allowed for the training subset?",
+    "answer": "<= 300 tokens.",
+    "evidence_hint": "structural tokens <= 300 tokens"
+  },
+  {
+    "level": "L1",
+    "question": "What is the maximum number of tokens for the longest cell in the training subset?",
+    "answer": "<= 100 tokens.",
+    "evidence_hint": "longest cell <= 100 tokens."
+  },
+  {
+    "level": "L1",
+    "question": "What resolution are training images rescaled to?",
+    "answer": "448 x 448 pixels.",
+    "evidence_hint": "Training images are rescaled to 448 x 448 pixels to facilitate batching"
+  },
+  {
+    "level": "L1",
+    "question": "Which network is used as the encoder?",
+    "answer": "The ResNet-18 [39] network.",
+    "evidence_hint": "We use the ResNet-18 [39] network as the encoder."
+  },
+  {
+    "level": "L1",
+    "question": "What is the hidden state size of the structure decoder?",
+    "answer": "256.",
+    "evidence_hint": "The structure decoder and the cell decoder are single-layer long short-term memory (LSTM) networks, of which the hidden state size is 256 and 512, respectively."
+  },
+  {
+    "level": "L1",
+    "question": "What is the hidden state size of the cell decoder?",
+    "answer": "512.",
+    "evidence_hint": "The structure decoder and the cell decoder are single-layer long short-term memory (LSTM) networks, of which the hidden state size is 256 and 512, respectively."
+  },
+  {
+    "level": "L1",
+    "question": "What is the embedding dimension of structural tokens?",
+    "answer": "16.",
+    "evidence_hint": "The embedding dimension of structural tokens and cell tokens is 16 and 80, respectively."
+  },
+  {
+    "level": "L1",
+    "question": "What is the embedding dimension of cell tokens?",
+    "answer": "80.",
+    "evidence_hint": "The embedding dimension of structural tokens and cell tokens is 16 and 80, respectively."
+  },
+  {
+    "level": "L1",
+    "question": "What is the beam size used at inference time?",
+    "answer": "beam=3.",
+    "evidence_hint": "At inference time, the output of both of the decoders are sampled with beam search (beam=3)."
+  },
+  {
+    "level": "L1",
+    "question": "Which optimizer is used to train the EDD model?",
+    "answer": "The Adam [40] optimizer.",
+    "evidence_hint": "The EDD model is trained with the Adam [40] optimizer with two stages."
+  },
+  {
+    "level": "L1",
+    "question": "What is the batch size during the first stage of training?",
+    "answer": "10.",
+    "evidence_hint": "where the batch size is 10, and the learning rate is 0.001 in the first 10 epochs"
+  },
+  {
+    "level": "L1",
+    "question": "What is the learning rate in the first 10 epochs of the first training stage?",
+    "answer": "0.001.",
+    "evidence_hint": "where the batch size is 10, and the learning rate is 0.001 in the first 10 epochs"
+  },
+  {
+    "level": "L1",
+    "question": "How long is the total training time for the EDD model?",
+    "answer": "About 16 days.",
+    "evidence_hint": "Total training time is about 16 days on two V100 GPUs."
+  },
+  {
+    "level": "L1",
+    "question": "What hardware was used to train the EDD model?",
+    "answer": "Two V100 GPUs.",
+    "evidence_hint": "Total training time is about 16 days on two V100 GPUs."
+  },
+  {
+    "level": "L1",
+    "question": "How many columns does the example input table in Fig. 6 have?",
+    "answer": "7 columns.",
+    "evidence_hint": "The table has 7 columns, 3 header rows, and 4 body rows."
+  },
+  {
+    "level": "L1",
+    "question": "How many header rows are in the example input table in Fig. 6?",
+    "answer": "3 header rows.",
+    "evidence_hint": "The table has 7 columns, 3 header rows, and 4 body rows."
+  },
+  {
+    "level": "L1",
+    "question": "How many body rows are in the example input table in Fig. 6?",
+    "answer": "4 body rows.",
+    "evidence_hint": "The table has 7 columns, 3 header rows, and 4 body rows."
+  },
+  {
+    "level": "L1",
+    "question": "What is the definition of simple tables according to footnote 13?",
+    "answer": "Tables without multi-column or multi-row cells.",
+    "evidence_hint": "13Tables without multi-column or multi-row cells."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for All tables using Tabula with PDF input?",
+    "answer": "67.9%.",
+    "evidence_hint": "Table II, Tabula row, All column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Complex tables using Camelot with PDF input?",
+    "answer": "66.0%.",
+    "evidence_hint": "Table II, Camelot row, Complex column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Simple tables using PDFPlumber?",
+    "answer": "44.9%.",
+    "evidence_hint": "Table II, PDFPlumber row, Simple column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for All tables using Acrobat Pro with Image input?",
+    "answer": "53.7%.",
+    "evidence_hint": "Table II, Acrobat Pro (Image) row, All column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Complex tables using WYGIWYS?",
+    "answer": "75.5%.",
+    "evidence_hint": "Table II, WYGIWYS row, Complex column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Simple tables using EDD?",
+    "answer": "91.2%.",
+    "evidence_hint": "Table II, EDD row, Simple column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for All tables using Traprange?",
+    "answer": "55.4%.",
+    "evidence_hint": "Table II, Traprange row, All column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Complex tables using Acrobat Pro with PDF input?",
+    "answer": "61.8%.",
+    "evidence_hint": "Table II, Acrobat Pro (PDF) row, Complex column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Simple tables using Camelot?",
+    "answer": "80.0%.",
+    "evidence_hint": "Table II, Camelot row, Simple column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for All tables using EDD?",
+    "answer": "88.3%.",
+    "evidence_hint": "Table II, EDD row, All column."
+  },
+  {
+    "level": "L2",
+    "question": "Which method uses PDF input and achieves 78.0% Average TEDS on Simple tables?",
+    "answer": "Tabula.",
+    "evidence_hint": "Table II, PDF input section, Simple column value 78.0."
+  },
+  {
+    "level": "L2",
+    "question": "Which method uses Image input and achieves 85.4% Average TEDS on Complex tables?",
+    "answer": "EDD.",
+    "evidence_hint": "Table II, Image input section, Complex column value 85.4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the last CNN layer between the EDD-S2 and EDD-S1 settings?",
+    "answer": "EDD-S2 uses the default ResNet-18, while EDD-S1 has the stride of the last CNN layer set to 1.",
+    "evidence_hint": "EDD-S2: the default ResNet-18; EDD-S1: stride of the last CNN layer set to 1."
+  },
+  {
+    "level": "L2",
+    "question": "What is the difference in the decoders between the EDD-S2S2 and EDD-S2S1 settings?",
+    "answer": "EDD-S2S2 uses a cell (stride=2) decoder, while EDD-S2S1 uses a cell (stride=1) decoder.",
+    "evidence_hint": "EDD-S2S2: ... and cell (stride=2) decoder; EDD-S2S1: ... and cell (stride=1) decoder."
+  },
+  {
+    "level": "L2",
+    "question": "What is the lambda value and batch size for the second stage of EDD training?",
+    "answer": "The lambda value is 0.5 and the batch size is 8.",
+    "evidence_hint": "generate both structural and cell tokens (lambda = 0.5), with a batch size 8"
+  },
+  {
+    "level": "L2",
+    "question": "What is the learning rate for the final 2 epochs of the second training stage?",
+    "answer": "0.0001.",
+    "evidence_hint": "and 0.0001 for another 2 epochs."
+  },
+  {
+    "level": "L2",
+    "question": "How many multi-row cells and multi-column cells are in the table header of the example in Fig. 6?",
+    "answer": "4 multi-row cells and 2 multi-column cells.",
+    "evidence_hint": "consists of 4 multi-row (span=3) cells, 2 multi-column (span=3) cells"
+  },
+  {
+    "level": "L2",
+    "question": "What is the span value for the multi-row and multi-column cells in the example table header?",
+    "answer": "span=3.",
+    "evidence_hint": "4 multi-row (span=3) cells, 2 multi-column (span=3) cells"
+  },
+  {
+    "level": "L2",
+    "question": "Which off-the-shelf tools only support text-based PDF as input?",
+    "answer": "Tabula, Traprange, Camelot, and PDFPlumber.",
+    "evidence_hint": "We crop the test tables from the original PDF for Tabula, Traprange, Camelot, and PDFPlumber, as they only support text-based PDF as input."
+  },
+  {
+    "level": "L2",
+    "question": "What is the version of Camelot used in the experiments?",
+    "answer": "v0.7.3.",
+    "evidence_hint": "Footnote 9: v0.7.3 (https://github.com/camelot-dev/camelot)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the version of PDFPlumber used in the experiments?",
+    "answer": "v0.6.0-alpha.",
+    "evidence_hint": "Footnote 10: v0.6.0-alpha (https://github.com/jsvine/pdfplumber)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the version of Adobe Acrobat Pro used?",
+    "answer": "v2019.012.20040.",
+    "evidence_hint": "Footnote 11: v2019.012.20040"
+  },
+  {
+    "level": "L2",
+    "question": "How many steps of truncated back-propagation through time were used to train WYGIWYS?",
+    "answer": "200 steps.",
+    "evidence_hint": "Footnote 12: WYGIWYS is trained on the same samples as EDD by truncated back-propagation through time (200 steps)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the definition of complex tables according to footnote 14?",
+    "answer": "Tables with multi-column or multi-row cells.",
+    "evidence_hint": "Footnote 14: Tables with multi-column or multi-row cells."
+  },
+  {
+    "level": "L2",
+    "question": "What is the resolution of the high-resolution table images used to test Adobe Acrobat Pro?",
+    "answer": "300 PPI.",
+    "evidence_hint": "Adobe Acrobat Pro is tested with both PDF tables and high-resolution table images (300 PPI)."
+  },
+  {
+    "level": "L2",
+    "question": "What is the size of the subset of the PubTabNet training set used to train the EDD model?",
+    "answer": "399k samples.",
+    "evidence_hint": "the EDD model is trained on a subset (399k samples) of PubTabNet training set"
+  },
+  {
+    "level": "L2",
+    "question": "How is each channel of the training images normalized?",
+    "answer": "By z-score.",
+    "evidence_hint": "each channel is normalized by z-score."
+  },
+  {
+    "level": "L2",
+    "question": "What is the hidden layer size of the soft-attention mechanism in the decoders?",
+    "answer": "256.",
+    "evidence_hint": "Both of the decoders weight the feature map from the encoder with soft-attention, which has a hidden layer of size 256."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for All tables using Acrobat Pro with PDF input?",
+    "answer": "65.3%.",
+    "evidence_hint": "Table II, Acrobat Pro (PDF) row, All column."
+  },
+  {
+    "level": "L2",
+    "question": "What is the Average TEDS (%) for Simple tables using Traprange?",
+    "answer": "60.8%.",
+    "evidence_hint": "Table II, Traprange row, Simple column."
+  },
+  {
+    "level": "L3",
+    "question": "Which method achieves the highest Average TEDS (%) for All tables in Table II?",
+    "answer": "EDD.",
+    "evidence_hint": "Comparing All column in Table II: EDD has 88.3%, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Which method achieves the lowest Average TEDS (%) for All tables in Table II?",
+    "answer": "PDFPlumber.",
+    "evidence_hint": "Comparing All column in Table II: PDFPlumber has 40.4%, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Among the methods using PDF input, which one has the highest Average TEDS (%) for Complex tables?",
+    "answer": "Camelot.",
+    "evidence_hint": "In PDF section of Table II, Camelot has 66.0% for Complex, which is the highest."
+  },
+  {
+    "level": "L3",
+    "question": "Among the methods using PDF input, which one has the lowest Average TEDS (%) for Simple tables?",
+    "answer": "PDFPlumber.",
+    "evidence_hint": "In PDF section of Table II, PDFPlumber has 44.9% for Simple, which is the lowest."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the Average TEDS (%) for All tables between Acrobat Pro using PDF input and Image input. Which is higher and by how much?",
+    "answer": "PDF input is higher by 11.6% (65.3% vs 53.7%).",
+    "evidence_hint": "Acrobat Pro (PDF) All = 65.3%. Acrobat Pro (Image) All = 53.7%. Difference = 11.6%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Simple tables between EDD and WYGIWYS?",
+    "answer": "9.5%.",
+    "evidence_hint": "EDD Simple = 91.2%. WYGIWYS Simple = 81.7%. Difference = 9.5%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Complex tables between EDD and WYGIWYS?",
+    "answer": "9.9%.",
+    "evidence_hint": "EDD Complex = 85.4%. WYGIWYS Complex = 75.5%. Difference = 9.9%. Also stated in text: 'more profound on complex tables (9.9% absolute TEDS)'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for All tables between EDD and WYGIWYS?",
+    "answer": "9.7%.",
+    "evidence_hint": "EDD All = 88.3%. WYGIWYS All = 78.6%. Difference = 9.7%. Also stated in text: 'outperformed by EDD by 9.7% absolute TEDS score'."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the Average TEDS (%) for All tables of Camelot compared to Tabula?",
+    "answer": "5.1%.",
+    "evidence_hint": "Camelot All = 73.0%. Tabula All = 67.9%. Difference = 5.1%."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the Image input methods from highest to lowest based on Average TEDS (%) for All tables.",
+    "answer": "EDD (88.3%), WYGIWYS (78.6%), Acrobat Pro (53.7%).",
+    "evidence_hint": "Table II Image section All column: EDD=88.3, WYGIWYS=78.6, Acrobat Pro=53.7."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the PDF input methods from highest to lowest based on Average TEDS (%) for Simple tables.",
+    "answer": "Camelot (80.0%), Tabula (78.0%), Acrobat Pro (68.9%), Traprange (60.8%), PDFPlumber (44.9%).",
+    "evidence_hint": "Table II PDF section Simple column values sorted descending."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Average TEDS (%) for All tables for the three Image input methods?",
+    "answer": "220.6%.",
+    "evidence_hint": "53.7 + 78.6 + 88.3 = 220.6."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the Average TEDS (%) for All tables for the five PDF input methods?",
+    "answer": "60.4%.",
+    "evidence_hint": "(67.9 + 55.4 + 73.0 + 40.4 + 65.3) / 5 = 302.0 / 5 = 60.4."
+  },
+  {
+    "level": "L3",
+    "question": "Which method has a larger drop in performance from Simple to Complex tables: Tabula or Traprange?",
+    "answer": "Tabula has a larger drop (20.2%) compared to Traprange (10.9%).",
+    "evidence_hint": "Tabula: 78.0 - 57.8 = 20.2. Traprange: 60.8 - 49.9 = 10.9."
+  },
+  {
+    "level": "L3",
+    "question": "Which method has a larger drop in performance from Simple to Complex tables: Camelot or PDFPlumber?",
+    "answer": "Camelot has a larger drop (14.0%) compared to PDFPlumber (9.0%).",
+    "evidence_hint": "Camelot: 80.0 - 66.0 = 14.0. PDFPlumber: 44.9 - 35.9 = 9.0."
+  },
+  {
+    "level": "L3",
+    "question": "Does Acrobat Pro perform better on Simple tables with PDF input or Image input?",
+    "answer": "PDF input (68.9% vs 53.8%).",
+    "evidence_hint": "Acrobat Pro PDF Simple = 68.9%. Acrobat Pro Image Simple = 53.8%."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for All tables between EDD and PDFPlumber?",
+    "answer": "47.9%.",
+    "evidence_hint": "EDD All = 88.3%. PDFPlumber All = 40.4%. Difference = 47.9%."
+  },
+  {
+    "level": "L3",
+    "question": "How many methods in Table II achieve an Average TEDS (%) for All tables above 70%?",
+    "answer": "Three methods (Camelot, WYGIWYS, EDD).",
+    "evidence_hint": "Camelot (73.0), WYGIWYS (78.6), EDD (88.3)."
+  },
+  {
+    "level": "L3",
+    "question": "How many methods in Table II achieve an Average TEDS (%) for Complex tables below 50%?",
+    "answer": "Two methods (Traprange, PDFPlumber).",
+    "evidence_hint": "Traprange (49.9), PDFPlumber (35.9)."
+  },
+  {
+    "level": "L3",
+    "question": "Which setting of the EDD model provides the best validation performance?",
+    "answer": "EDD-S1S1.",
+    "evidence_hint": "As a result, the EDD-S1S1 setting provides the best validation performance"
+  },
+  {
+    "level": "L3",
+    "question": "Why is the EDD-S1S1 setting chosen to compare with baselines on the test set?",
+    "answer": "Because it provides the best validation performance among the five settings.",
+    "evidence_hint": "the EDD-S1S1 setting provides the best validation performance, and is therefore chosen to compare with baselines on the test set."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of epochs the EDD model is trained for across both stages?",
+    "answer": "25 epochs (13 in the first stage and 12 in the second stage).",
+    "evidence_hint": "Stage 1: 10 epochs + 3 epochs = 13. Stage 2: 10 epochs + 2 epochs = 12. Total = 25."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the hidden state size of the cell decoder to the structure decoder?",
+    "answer": "2 to 1 (512 compared to 256).",
+    "evidence_hint": "hidden state size is 256 and 512, respectively. 512 / 256 = 2."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the embedding dimension of cell tokens to structural tokens?",
+    "answer": "5 to 1 (80 compared to 16).",
+    "evidence_hint": "embedding dimension of structural tokens and cell tokens is 16 and 80, respectively. 80 / 16 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "How many total cells are in the complex structure of the table header described in Fig. 6?",
+    "answer": "9 cells (4 multi-row, 2 multi-column, and 3 normal cells).",
+    "evidence_hint": "consists of 4 multi-row (span=3) cells, 2 multi-column (span=3) cells, and three normal cells. 4 + 2 + 3 = 9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the number of structural tokens and cell tokens in the vocabulary of the training data?",
+    "answer": "249 (281 cell tokens minus 32 structural tokens).",
+    "evidence_hint": "structural tokens and the cell tokens of the training data is 32 and 281. 281 - 32 = 249."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in batch size between the first and second stages of training?",
+    "answer": "The batch size decreases by 2, from 10 in the first stage to 8 in the second stage.",
+    "evidence_hint": "Stage 1 batch size is 10. Stage 2 batch size is 8. Difference is 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the learning rate in the first 10 epochs of stage 1 compared to the last 2 epochs of stage 2?",
+    "answer": "10 times larger (0.001 compared to 0.0001).",
+    "evidence_hint": "Stage 1 first 10 epochs LR = 0.001. Stage 2 last 2 epochs LR = 0.0001. 0.001 / 0.0001 = 10."
+  },
+  {
+    "level": "L3",
+    "question": "Which method has the smallest difference in Average TEDS (%) between Simple and Complex tables?",
+    "answer": "Acrobat Pro with Image input (0.3% difference).",
+    "evidence_hint": "Acrobat Pro Image: 53.8 - 53.5 = 0.3. This is the smallest difference in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "Which method has the largest difference in Average TEDS (%) between Simple and Complex tables?",
+    "answer": "Tabula (20.2% difference).",
+    "evidence_hint": "Tabula: 78.0 - 57.8 = 20.2. This is the largest difference in Table II."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Average TEDS (%) for All tables always between the Simple and Complex scores for every method in Table II?",
+    "answer": "Yes.",
+    "evidence_hint": "Checking all rows in Table II, the 'All' value is always strictly between the 'Simple' and 'Complex' values."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for All tables between the best PDF input method and the best Image input method?",
+    "answer": "15.3% (EDD at 88.3% minus Camelot at 73.0%).",
+    "evidence_hint": "Best Image All = EDD (88.3). Best PDF All = Camelot (73.0). 88.3 - 73.0 = 15.3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Complex tables between the best PDF input method and the best Image input method?",
+    "answer": "19.4% (EDD at 85.4% minus Camelot at 66.0%).",
+    "evidence_hint": "Best Image Complex = EDD (85.4). Best PDF Complex = Camelot (66.0). 85.4 - 66.0 = 19.4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Simple tables between the best PDF input method and the best Image input method?",
+    "answer": "11.2% (EDD at 91.2% minus Camelot at 80.0%).",
+    "evidence_hint": "Best Image Simple = EDD (91.2). Best PDF Simple = Camelot (80.0). 91.2 - 80.0 = 11.2."
+  },
+  {
+    "level": "L3",
+    "question": "How many methods use Image input in Table II?",
+    "answer": "Three methods.",
+    "evidence_hint": "Image section lists Acrobat Pro, WYGIWYS, EDD."
+  },
+  {
+    "level": "L3",
+    "question": "How many methods use PDF input in Table II?",
+    "answer": "Five methods.",
+    "evidence_hint": "PDF section lists Tabula, Traprange, Camelot, PDFPlumber, Acrobat Pro."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of methods evaluated in Table II?",
+    "answer": "Eight methods.",
+    "evidence_hint": "5 PDF methods + 3 Image methods = 8 total methods."
+  },
+  {
+    "level": "L3",
+    "question": "Which method ranks third overall in Average TEDS (%) for All tables?",
+    "answer": "Camelot (73.0%).",
+    "evidence_hint": "1st: EDD (88.3), 2nd: WYGIWYS (78.6), 3rd: Camelot (73.0)."
+  },
+  {
+    "level": "L3",
+    "question": "Which method ranks second overall in Average TEDS (%) for Complex tables?",
+    "answer": "WYGIWYS (75.5%).",
+    "evidence_hint": "1st: EDD (85.4), 2nd: WYGIWYS (75.5)."
+  },
+  {
+    "level": "L3",
+    "question": "Which method ranks fourth overall in Average TEDS (%) for Simple tables?",
+    "answer": "Tabula (78.0%).",
+    "evidence_hint": "1st: EDD (91.2), 2nd: WYGIWYS (81.7), 3rd: Camelot (80.0), 4th: Tabula (78.0)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for All tables between Traprange and Acrobat Pro with Image input?",
+    "answer": "1.7%.",
+    "evidence_hint": "Traprange All = 55.4. Acrobat Pro Image All = 53.7. 55.4 - 53.7 = 1.7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Complex tables between Tabula and Traprange?",
+    "answer": "7.9%.",
+    "evidence_hint": "Tabula Complex = 57.8. Traprange Complex = 49.9. 57.8 - 49.9 = 7.9."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Simple tables between Camelot and Tabula?",
+    "answer": "2.0%.",
+    "evidence_hint": "Camelot Simple = 80.0. Tabula Simple = 78.0. 80.0 - 78.0 = 2.0."
+  },
+  {
+    "level": "L3",
+    "question": "How many settings of the EDD model use two independent last CNN layers?",
+    "answer": "Three settings: EDD-S2S2, EDD-S2S1, and EDD-S1S1.",
+    "evidence_hint": "The list of five settings shows EDD-S2S2, EDD-S2S1, and EDD-S1S1 all start with 'two independent last CNN layers'."
+  },
+  {
+    "level": "L3",
+    "question": "How many settings of the EDD model explicitly use a cell (stride=1) decoder?",
+    "answer": "Two settings: EDD-S2S1 and EDD-S1S1.",
+    "evidence_hint": "EDD-S2S1 and EDD-S1S1 both specify 'cell (stride=1) decoder'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the structure decoder between the EDD-S2S1 and EDD-S1S1 settings?",
+    "answer": "EDD-S2S1 uses a structure (stride=2) decoder, while EDD-S1S1 uses a structure (stride=1) decoder.",
+    "evidence_hint": "EDD-S2S1: structure (stride=2); EDD-S1S1: structure (stride=1)."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of epochs where the learning rate is 0.001 during the entire training process?",
+    "answer": "20 epochs (10 in the first stage and 10 in the second stage).",
+    "evidence_hint": "Stage 1: 'learning rate is 0.001 in the first 10 epochs'. Stage 2: 'learning rate 0.001 for 10 epochs'. 10 + 10 = 20."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of epochs where the learning rate is strictly less than 0.001 during the entire training process?",
+    "answer": "5 epochs (3 in the first stage and 2 in the second stage).",
+    "evidence_hint": "Stage 1: 'reduced by 10 for another 3 epochs' (0.0001). Stage 2: '0.0001 for another 2 epochs'. 3 + 2 = 5."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for All tables between Camelot and Acrobat Pro with PDF input?",
+    "answer": "7.7%.",
+    "evidence_hint": "Camelot All = 73.0. Acrobat Pro PDF All = 65.3. 73.0 - 65.3 = 7.7."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in Average TEDS (%) for Complex tables between PDFPlumber and Acrobat Pro with Image input?",
+    "answer": "17.6%.",
+    "evidence_hint": "Acrobat Pro Image Complex = 53.5. PDFPlumber Complex = 35.9. 53.5 - 35.9 = 17.6."
+  }
+]

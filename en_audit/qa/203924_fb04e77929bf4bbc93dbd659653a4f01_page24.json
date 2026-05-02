@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the document reference number shown at the bottom left of the page?",
+    "answer": "EMA/510633/2024",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What page number is displayed on this document?",
+    "answer": "Page 24/31",
+    "evidence_hint": "Bottom right footer text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of section 2.5?",
+    "answer": "Research needs to advance specifically animal health and the regulation of veterinary medicines",
+    "evidence_hint": "Heading for section 2.5."
+  },
+  {
+    "level": "L1",
+    "question": "How many research needs are included in section 2.5 according to the text?",
+    "answer": "15",
+    "evidence_hint": "First paragraph of section 2.5: 'This section includes 15 research needs...'"
+  },
+  {
+    "level": "L1",
+    "question": "How many priority topics are included in section 2.5 according to the text?",
+    "answer": "27",
+    "evidence_hint": "First paragraph of section 2.5: '...and 27 priority topics...'"
+  },
+  {
+    "level": "L1",
+    "question": "What email address is provided for contacting the Regulatory Science and Academia Workstream?",
+    "answer": "regulatory.science@ema.europa.eu",
+    "evidence_hint": "Last paragraph of section 2.5 text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RSRN ID for the research on predictive biomarkers?",
+    "answer": "NT14",
+    "evidence_hint": "Top table, first column under 'Focus area: Biomarkers'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the domain for RSRN ID NT14?",
+    "answer": "Human medicine",
+    "evidence_hint": "Top table, Domain column for NT14."
+  },
+  {
+    "level": "L1",
+    "question": "What is the domain of impact for RSRN ID VET1?",
+    "answer": "Veterinary medicine",
+    "evidence_hint": "Bottom table, Domain of impact column for VET1."
+  },
+  {
+    "level": "L1",
+    "question": "Name one of the keywords listed for NT14.",
+    "answer": "Biomarkers (or Personalised medicine, or Cardiovascular diseases)",
+    "evidence_hint": "Top table, Keywords column for NT14."
+  },
+  {
+    "level": "L1",
+    "question": "What is the focus area mentioned just above NT14?",
+    "answer": "Focus area: Biomarkers",
+    "evidence_hint": "Sub-header in the top table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the focus area mentioned just above VET1?",
+    "answer": "Focus area: New approach methodologies (NAMs) / Non-animal models / 3Rs",
+    "evidence_hint": "Sub-header in the bottom table."
+  },
+  {
+    "level": "L1",
+    "question": "What specific type of diseases are mentioned as a focus in Priority topic 1 of NT14?",
+    "answer": "Frequent or chronic diseases such as cardiovascular diseases.",
+    "evidence_hint": "Top table, Priority topic column for NT14."
+  },
+  {
+    "level": "L1",
+    "question": "What does Priority topic 4 in the top table aim to assess the impact of?",
+    "answer": "Their differences on RWE use and value.",
+    "evidence_hint": "Top table, Priority topic 4 text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the RSRN ID for the research to develop 3Rs-compliant methods?",
+    "answer": "VET1",
+    "evidence_hint": "Bottom table, RSRN ID column."
+  },
+  {
+    "level": "L1",
+    "question": "What kind of models are mentioned in Priority topic 2 of VET1?",
+    "answer": "In silico models.",
+    "evidence_hint": "Bottom table, Priority topic 2 for VET1."
+  },
+  {
+    "level": "L1",
+    "question": "What kind of extrapolation modelling is mentioned in Priority topic 1 of VET1?",
+    "answer": "Quantitative in vitro/in vivo extrapolation modelling.",
+    "evidence_hint": "Bottom table, Priority topic 1 for VET1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first keyword listed for VET1?",
+    "answer": "3Rs",
+    "evidence_hint": "Bottom table, Keywords column for VET1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last keyword listed for VET1?",
+    "answer": "Nanoparticles",
+    "evidence_hint": "Bottom table, Keywords column for VET1."
+  },
+  {
+    "level": "L1",
+    "question": "What is the title of the document at the bottom left?",
+    "answer": "Regulatory Science Research Needs",
+    "evidence_hint": "Bottom left footer text."
+  },
+  {
+    "level": "L2",
+    "question": "Which RSRN ID is associated with the keyword 'Personalised medicine'?",
+    "answer": "NT14",
+    "evidence_hint": "Cross-referencing the Keywords column with the RSRN ID column in the top table."
+  },
+  {
+    "level": "L2",
+    "question": "What are the three keywords associated with the 'Human medicine' domain in this document?",
+    "answer": "Biomarkers, Personalised medicine, and Cardiovascular diseases.",
+    "evidence_hint": "Cross-referencing the Domain column ('Human medicine') with the Keywords column in the top table."
+  },
+  {
+    "level": "L2",
+    "question": "Which priority topic number under NT14 mentions 'AI-based predictive biomarkers'?",
+    "answer": "Priority topic 1.",
+    "evidence_hint": "Looking at the Priority topic column specifically for the NT14 row."
+  },
+  {
+    "level": "L2",
+    "question": "What are the letters in parentheses at the end of Priority topic 3 in the top table?",
+    "answer": "(C; D; F; G)",
+    "evidence_hint": "Locating Priority topic 3 and reading the end of its text."
+  },
+  {
+    "level": "L2",
+    "question": "What are the letters in parentheses at the end of Priority topic 1 for VET1?",
+    "answer": "(A; E; F)",
+    "evidence_hint": "Locating Priority topic 1 under VET1 and reading the end of its text."
+  },
+  {
+    "level": "L2",
+    "question": "Which research need aims to establish 'maximum residue limits'?",
+    "answer": "Research to develop 3Rs-compliant methods for regulatory testing of veterinary medicines and establishment of maximum residue limits (VET1).",
+    "evidence_hint": "Scanning the Research need column for 'maximum residue limits'."
+  },
+  {
+    "level": "L2",
+    "question": "What email should researchers use if they want to work on the 15 research needs mentioned in section 2.5?",
+    "answer": "regulatory.science@ema.europa.eu",
+    "evidence_hint": "Connecting the 15 research needs in the first paragraph of 2.5 to the contact info in the third paragraph."
+  },
+  {
+    "level": "L2",
+    "question": "Which focus area includes the keyword 'Computational biology'?",
+    "answer": "Focus area: New approach methodologies (NAMs) / Non-animal models / 3Rs.",
+    "evidence_hint": "Finding 'Computational biology' in the keywords and looking up to its focus area header."
+  },
+  {
+    "level": "L2",
+    "question": "Under which column is 'Perform mapping of medical ontologies...' listed?",
+    "answer": "Priority topic",
+    "evidence_hint": "Locating the text and checking the column header."
+  },
+  {
+    "level": "L2",
+    "question": "Which RSRN ID includes both 'In vitro models' and 'Nanoparticles' as keywords?",
+    "answer": "VET1",
+    "evidence_hint": "Checking the Keywords column for both terms and finding the corresponding RSRN ID."
+  },
+  {
+    "level": "L2",
+    "question": "What domain is associated with the focus area 'Biomarkers'?",
+    "answer": "Human medicine",
+    "evidence_hint": "Looking at the Domain column for the row under 'Focus area: Biomarkers'."
+  },
+  {
+    "level": "L2",
+    "question": "What domain of impact is associated with the focus area 'New approach methodologies (NAMs) / Non-animal models / 3Rs'?",
+    "answer": "Veterinary medicine",
+    "evidence_hint": "Looking at the Domain of impact column for the row under this focus area."
+  },
+  {
+    "level": "L2",
+    "question": "Which priority topic mentions 'heterogeneity between RWD sources'?",
+    "answer": "Priority topic 3 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L2",
+    "question": "What are the two types of biomarkers specifically mentioned in parentheses in NT14's priority topic 1?",
+    "answer": "Multi-modal biomarkers, and AI-based predictive biomarkers.",
+    "evidence_hint": "Locating NT14, Priority topic 1, and reading the parenthetical text."
+  },
+  {
+    "level": "L2",
+    "question": "How many keywords are listed for the VET1 research need?",
+    "answer": "Six",
+    "evidence_hint": "Counting the bullet points in the Keywords column for VET1."
+  },
+  {
+    "level": "L2",
+    "question": "How many keywords are listed for the NT14 research need?",
+    "answer": "Three",
+    "evidence_hint": "Counting the bullet points in the Keywords column for NT14."
+  },
+  {
+    "level": "L2",
+    "question": "Which section aims to safeguard both animal and public health?",
+    "answer": "Section 2.5",
+    "evidence_hint": "Reading the first paragraph under the 2.5 heading."
+  },
+  {
+    "level": "L2",
+    "question": "What workstream can researchers engage with via the provided email address?",
+    "answer": "Regulatory Science and Academia Workstream",
+    "evidence_hint": "Reading the text immediately preceding the email address in section 2.5."
+  },
+  {
+    "level": "L2",
+    "question": "Which priority topic involves developing cross-dictionary phenotyping?",
+    "answer": "Priority topic 4 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L2",
+    "question": "What specific therapeutic area is mentioned as a keyword for NT14?",
+    "answer": "Cardiovascular diseases",
+    "evidence_hint": "Checking the Keywords column for NT14."
+  },
+  {
+    "level": "L2",
+    "question": "Which RSRN ID focuses on 'patient-tailored treatment'?",
+    "answer": "NT14",
+    "evidence_hint": "Scanning the Research need column for the phrase."
+  },
+  {
+    "level": "L2",
+    "question": "What is the research need associated with Priority topic 2 'Develop in silico models specifically for'?",
+    "answer": "Research to develop 3Rs-compliant methods for regulatory testing of veterinary medicines and establishment of maximum residue limits.",
+    "evidence_hint": "Finding Priority topic 2 in the bottom table and reading its corresponding Research need."
+  },
+  {
+    "level": "L2",
+    "question": "Which priority topic under VET1 mentions '(A; E; F)'?",
+    "answer": "Priority topic 1.",
+    "evidence_hint": "Scanning the Priority topics for VET1."
+  },
+  {
+    "level": "L2",
+    "question": "What are the letters in parentheses at the end of Priority topic 4 in the top table?",
+    "answer": "(G)",
+    "evidence_hint": "Locating Priority topic 4 and reading the end of its text."
+  },
+  {
+    "level": "L2",
+    "question": "Which RSRN ID is associated with the keyword 'Non-clinical models'?",
+    "answer": "VET1",
+    "evidence_hint": "Scanning the Keywords column for the term."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the research need for NT14?",
+    "answer": "Research on predictive biomarkers for patient-tailored treatment of frequent diseases",
+    "evidence_hint": "Reading the Research need column for NT14."
+  },
+  {
+    "level": "L2",
+    "question": "What is the full text of the research need for VET1?",
+    "answer": "Research to develop 3Rs-compliant methods for regulatory testing of veterinary medicines and establishment of maximum residue limits",
+    "evidence_hint": "Reading the Research need column for VET1."
+  },
+  {
+    "level": "L2",
+    "question": "Which priority topic focuses on 'sample composition; prognostic / risk factors specific to therapeutic areas; nature / type of the data source'?",
+    "answer": "Priority topic 3 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the list."
+  },
+  {
+    "level": "L2",
+    "question": "Which focus area is associated with the domain 'Human medicine'?",
+    "answer": "Focus area: Biomarkers",
+    "evidence_hint": "Matching the Domain column to the focus area sub-header in the top table."
+  },
+  {
+    "level": "L2",
+    "question": "Which focus area is associated with the domain of impact 'Veterinary medicine'?",
+    "answer": "Focus area: New approach methodologies (NAMs) / Non-animal models / 3Rs",
+    "evidence_hint": "Matching the Domain of impact column to the focus area sub-header in the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "Compare the number of keywords between NT14 and VET1. Which has more?",
+    "answer": "VET1 has more keywords (6) compared to NT14 (3).",
+    "evidence_hint": "Counting and comparing the bullet points in the Keywords columns for both IDs."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of priority topics explicitly numbered on this page across all tables?",
+    "answer": "Five (topics 3 and 4 in the top row, topic 1 in NT14, and topics 1 and 2 in VET1).",
+    "evidence_hint": "Scanning the Priority topic columns and counting the numbered items."
+  },
+  {
+    "level": "L3",
+    "question": "Which table (top or bottom) contains a priority topic that is incomplete or ends abruptly?",
+    "answer": "The bottom table (VET1 Priority topic 2 ends with 'specifically for').",
+    "evidence_hint": "Reading the end of each priority topic text to find the incomplete sentence."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the text in section 2.5, what is the ratio of research needs to priority topics?",
+    "answer": "15 to 27 (or 15:27).",
+    "evidence_hint": "Extracting the numbers from '15 research needs and 27 priority topics' in the text."
+  },
+  {
+    "level": "L3",
+    "question": "How many distinct focus areas are explicitly named in the tables on this page?",
+    "answer": "Two ('Focus area: Biomarkers' and 'Focus area: New approach methodologies (NAMs) / Non-animal models / 3Rs').",
+    "evidence_hint": "Scanning the tables for rows formatted as 'Focus area: ...'."
+  },
+  {
+    "level": "L3",
+    "question": "Which domain (Human medicine or Veterinary medicine) is associated with a higher number of explicitly numbered priority topics on this page?",
+    "answer": "Veterinary medicine has more (2 numbered topics under VET1) compared to Human medicine (1 numbered topic under NT14).",
+    "evidence_hint": "Counting the numbered priority topics associated with each domain on the page."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any priority topics in the top table row that share the exact same parenthetical letter codes at the end?",
+    "answer": "No, topic 3 has (C; D; F; G) and topic 4 has (G).",
+    "evidence_hint": "Comparing the parenthetical codes at the end of topics 3 and 4."
+  },
+  {
+    "level": "L3",
+    "question": "What parenthetical letter code is shared between Priority topic 3 in the top table and Priority topic 1 in VET1?",
+    "answer": "The letter F.",
+    "evidence_hint": "Comparing (C; D; F; G) from topic 3 with (A; E; F) from VET1 topic 1."
+  },
+  {
+    "level": "L3",
+    "question": "What parenthetical letter codes are shared between Priority topic 1 in NT14 and Priority topic 1 in VET1?",
+    "answer": "They share the codes A, E, and F.",
+    "evidence_hint": "Comparing (A; E; F) from NT14 topic 1 with (A; E; F) from VET1 topic 1."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the keywords, which RSRN ID is more likely to involve computer-based simulations?",
+    "answer": "VET1, as it includes the keyword 'Computational biology' and mentions 'in silico models'.",
+    "evidence_hint": "Analyzing the keywords and priority topics for computational terms."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the keywords, which RSRN ID is more likely to involve treating heart conditions?",
+    "answer": "NT14, as it includes the keyword 'Cardiovascular diseases'.",
+    "evidence_hint": "Analyzing the keywords for heart-related terms."
+  },
+  {
+    "level": "L3",
+    "question": "How many bullet points are used in the Keywords column for VET1?",
+    "answer": "Six bullet points.",
+    "evidence_hint": "Counting the bulleted items in the VET1 Keywords cell."
+  },
+  {
+    "level": "L3",
+    "question": "How many bullet points are used in the Keywords column for NT14?",
+    "answer": "Three bullet points.",
+    "evidence_hint": "Counting the bulleted items in the NT14 Keywords cell."
+  },
+  {
+    "level": "L3",
+    "question": "In the top table, which columns are completely blank for the first row shown?",
+    "answer": "The RSRN ID, Research need, Keywords, and Domain columns are blank.",
+    "evidence_hint": "Observing the empty cells in the first row of the top table."
+  },
+  {
+    "level": "L3",
+    "question": "What is the structural difference in the column headers between the top table and the bottom table?",
+    "answer": "The top table has a 'Domain' column, while the bottom table has a 'Domain of impact' column.",
+    "evidence_hint": "Comparing the headers of the last column in both tables."
+  },
+  {
+    "level": "L3",
+    "question": "Does section 2.5 list 'vaccines' as a need?",
+    "answer": "Yes, 'vaccines' is listed among the needs in the second paragraph of section 2.5.",
+    "evidence_hint": "Scanning the text of section 2.5 for the word 'vaccines'."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic on the page contains the longest list of parenthetical letter codes?",
+    "answer": "Priority topic 3 in the top table, which contains four codes (C; D; F; G).",
+    "evidence_hint": "Comparing the length of all parenthetical letter codes on the page."
+  },
+  {
+    "level": "L3",
+    "question": "Is the email address provided in section 2.5 intended for human medicine researchers or veterinary medicine researchers?",
+    "answer": "It is provided in section 2.5, which specifically aims to advance animal health and veterinary medicines.",
+    "evidence_hint": "Contextualizing the email address within the heading and text of section 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which RSRN ID explicitly mentions 'AI-based' technology?",
+    "answer": "NT14 mentions 'AI-based predictive biomarkers'.",
+    "evidence_hint": "Scanning the text for 'AI-based' and identifying the corresponding RSRN ID."
+  },
+  {
+    "level": "L3",
+    "question": "Which RSRN ID explicitly mentions 'in vitro' and 'in vivo'?",
+    "answer": "VET1 mentions 'in vitro/in vivo extrapolation modelling'.",
+    "evidence_hint": "Scanning the text for 'in vitro' and 'in vivo' and identifying the corresponding RSRN ID."
+  },
+  {
+    "level": "L3",
+    "question": "What is the relationship between the '3Rs' mentioned in the section 2.5 text and the bottom table?",
+    "answer": "The bottom table provides the specific RSRN ID (VET1) and priority topics for the 3Rs-related developments mentioned in the text.",
+    "evidence_hint": "Connecting the mention of '3Rs-related developments' in the text to the '3Rs' focus area and keywords in the bottom table."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the word 'biomarkers' appear in the Priority topic column for NT14?",
+    "answer": "Three times ('validating biomarkers', 'multi-modal biomarkers', and 'predictive biomarkers').",
+    "evidence_hint": "Counting the occurrences of the word 'biomarkers' in NT14's Priority topic cell."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic aims to 'mitigate the impact of heterogeneity'?",
+    "answer": "Priority topic 3 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic aims to 'assess the impact of their differences'?",
+    "answer": "Priority topic 4 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the research needs and priority topics mentioned in the text of section 2.5?",
+    "answer": "42 (15 research needs + 27 priority topics).",
+    "evidence_hint": "Adding the two numbers provided in the first paragraph of section 2.5."
+  },
+  {
+    "level": "L3",
+    "question": "Which focus area title contains an acronym?",
+    "answer": "Focus area: New approach methodologies (NAMs) / Non-animal models / 3Rs contains the acronym NAMs.",
+    "evidence_hint": "Scanning the focus area titles for capitalized acronyms in parentheses."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any keywords in VET1 that are also present in the Research need text for VET1?",
+    "answer": "Yes, '3Rs' and 'maximum residue limit' appear in both.",
+    "evidence_hint": "Comparing the Keywords cell and Research need cell for VET1."
+  },
+  {
+    "level": "L3",
+    "question": "Are there any keywords in NT14 that are also present in the Research need text for NT14?",
+    "answer": "Yes, 'biomarkers' appears in both.",
+    "evidence_hint": "Comparing the Keywords cell and Research need cell for NT14."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic is concerned with 'RWD sources'?",
+    "answer": "Priority topic 3 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for 'RWD sources'."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic is concerned with 'RWE use and value'?",
+    "answer": "Priority topic 4 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for 'RWE use and value'."
+  },
+  {
+    "level": "L3",
+    "question": "What visual icon is placed next to the text of section 2.5?",
+    "answer": "An icon of a paw print with a magnifying glass/stethoscope.",
+    "evidence_hint": "Observing the graphic element to the left of the section 2.5 text."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document indicate that NT14 is for animal health?",
+    "answer": "No, NT14 is under the domain 'Human medicine'.",
+    "evidence_hint": "Checking the Domain column for NT14."
+  },
+  {
+    "level": "L3",
+    "question": "Does the document indicate that VET1 is for human health?",
+    "answer": "No, VET1 is under the domain of impact 'Veterinary medicine'.",
+    "evidence_hint": "Checking the Domain of impact column for VET1."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic includes a list of specific focus areas separated by semicolons?",
+    "answer": "Priority topic 3 in the top table ('sample composition; prognostic / risk factors...').",
+    "evidence_hint": "Scanning the Priority topic column for semicolon-separated lists."
+  },
+  {
+    "level": "L3",
+    "question": "How many priority topics are listed under the research need for NT14?",
+    "answer": "Only one priority topic is listed.",
+    "evidence_hint": "Counting the numbered items in the Priority topic cell for NT14."
+  },
+  {
+    "level": "L3",
+    "question": "How many priority topics are listed under the research need for VET1?",
+    "answer": "Two priority topics are listed.",
+    "evidence_hint": "Counting the numbered items in the Priority topic cell for VET1."
+  },
+  {
+    "level": "L3",
+    "question": "Which column in the tables contains the most text overall on this page?",
+    "answer": "The Priority topic column.",
+    "evidence_hint": "Visually comparing the volume of text across all columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the numbering of priority topics between the first row of the top table and the NT14 row?",
+    "answer": "The first row starts at 3 (indicating a continuation), while NT14 starts at 1.",
+    "evidence_hint": "Comparing the starting numbers of the priority topics in those rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which RSRN ID focuses on 'frequent diseases'?",
+    "answer": "NT14.",
+    "evidence_hint": "Scanning the Research need column for 'frequent diseases'."
+  },
+  {
+    "level": "L3",
+    "question": "Which RSRN ID focuses on 'regulatory testing'?",
+    "answer": "VET1.",
+    "evidence_hint": "Scanning the Research need column for 'regulatory testing'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common theme of the keywords for NT14?",
+    "answer": "They all relate to personalized human healthcare and specific disease markers.",
+    "evidence_hint": "Synthesizing the meaning of 'Biomarkers', 'Personalised medicine', and 'Cardiovascular diseases'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the common theme of the keywords for VET1?",
+    "answer": "They relate to alternative testing models, computational methods, and veterinary safety limits.",
+    "evidence_hint": "Synthesizing the meaning of '3Rs', 'Non-clinical models', 'In vitro models', 'Computational biology', etc."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic mentions 'cross-dictionary phenotyping'?",
+    "answer": "Priority topic 4 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic mentions 'quantitative in vitro/in vivo extrapolation'?",
+    "answer": "Priority topic 1 under VET1.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L3",
+    "question": "Is 'environmental risk assessment' listed as a keyword in any of the tables?",
+    "answer": "No, it is mentioned in the text of section 2.5, but not in the keyword columns of the tables.",
+    "evidence_hint": "Searching for the phrase in the text and then checking the Keywords columns."
+  },
+  {
+    "level": "L3",
+    "question": "Is 'pharmacovigilance methods' assigned an RSRN ID on this page?",
+    "answer": "No, it is mentioned in the text of section 2.5, but no corresponding RSRN ID is shown on this page.",
+    "evidence_hint": "Searching for the phrase in the text and checking if it appears in the tables."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic includes the phrase 'discovering, confirming and validating'?",
+    "answer": "Priority topic 1 under NT14.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L3",
+    "question": "Which priority topic includes the phrase 'understand and possibly mitigate'?",
+    "answer": "Priority topic 3 in the top table.",
+    "evidence_hint": "Scanning the Priority topic column for the phrase."
+  },
+  {
+    "level": "L3",
+    "question": "What punctuation mark is used to separate the letters in the parenthetical codes at the end of priority topics?",
+    "answer": "A semicolon.",
+    "evidence_hint": "Observing the formatting of codes like (C; D; F; G) and (A; E; F)."
+  },
+  {
+    "level": "L3",
+    "question": "Based on the page layout, does the 'Focus area: Biomarkers' apply to the top row (topics 3 and 4)?",
+    "answer": "No, the focus area sub-header appears below the top row and directly above NT14.",
+    "evidence_hint": "Analyzing the structural placement of the sub-header in the top table."
+  }
+]

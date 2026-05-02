@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What insurance company is listed at the top of the document?",
+    "answer": "Lemonade Insurance Company.",
+    "evidence_hint": "Top left of the page under the header."
+  },
+  {
+    "level": "L1",
+    "question": "What program is this document for?",
+    "answer": "Homeowners Program.",
+    "evidence_hint": "Second line of the header."
+  },
+  {
+    "level": "L1",
+    "question": "Which state does this document apply to?",
+    "answer": "Arizona.",
+    "evidence_hint": "Third line of the header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the edition date of this document?",
+    "answer": "Edition April 2024.",
+    "evidence_hint": "Fourth line of the header."
+  },
+  {
+    "level": "L1",
+    "question": "What is the specific topic or title above the table?",
+    "answer": "Roof Age.",
+    "evidence_hint": "Bold text above the table code."
+  },
+  {
+    "level": "L1",
+    "question": "What is the code listed right below 'Roof Age'?",
+    "answer": "LEM 03.",
+    "evidence_hint": "Text directly above the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the page number at the bottom right?",
+    "answer": "62.",
+    "evidence_hint": "Bottom right corner of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What are the two column headers in the table?",
+    "answer": "Roof Age and Factor.",
+    "evidence_hint": "Top row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 0?",
+    "answer": "0.894.",
+    "evidence_hint": "First data row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 5?",
+    "answer": "0.952.",
+    "evidence_hint": "Row where Roof Age is 5."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 10?",
+    "answer": "1.000.",
+    "evidence_hint": "Row where Roof Age is 10."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 15?",
+    "answer": "1.048.",
+    "evidence_hint": "Row where Roof Age is 15."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 20?",
+    "answer": "1.096.",
+    "evidence_hint": "Row where Roof Age is 20."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 25?",
+    "answer": "1.144.",
+    "evidence_hint": "Row where Roof Age is 25."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 29?",
+    "answer": "1.182.",
+    "evidence_hint": "Row where Roof Age is 29."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of '30+'?",
+    "answer": "1.191.",
+    "evidence_hint": "Second to last row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor when the Roof Age is 'Missing'?",
+    "answer": "1.000.",
+    "evidence_hint": "Last row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 1?",
+    "answer": "0.906.",
+    "evidence_hint": "Second data row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 2?",
+    "answer": "0.918.",
+    "evidence_hint": "Third data row of the table."
+  },
+  {
+    "level": "L1",
+    "question": "What is the factor for a Roof Age of 3?",
+    "answer": "0.930.",
+    "evidence_hint": "Fourth data row of the table."
+  },
+  {
+    "level": "L2",
+    "question": "In the Arizona Homeowners Program, what is the factor for a roof age of 4?",
+    "answer": "0.943.",
+    "evidence_hint": "Combines header info with table lookup for Roof Age 4."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 0.963?",
+    "answer": "6.",
+    "evidence_hint": "Reverse lookup in the table for factor 0.963."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 0.973?",
+    "answer": "7.",
+    "evidence_hint": "Reverse lookup in the table for factor 0.973."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 0.983?",
+    "answer": "8.",
+    "evidence_hint": "Reverse lookup in the table for factor 0.983."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 0.992?",
+    "answer": "9.",
+    "evidence_hint": "Reverse lookup in the table for factor 0.992."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.010?",
+    "answer": "11.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.010."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.019?",
+    "answer": "12.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.019."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.029?",
+    "answer": "13.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.029."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.038?",
+    "answer": "14.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.038."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.058?",
+    "answer": "16.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.058."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.067?",
+    "answer": "17.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.067."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.077?",
+    "answer": "18.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.077."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.086?",
+    "answer": "19.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.086."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.105?",
+    "answer": "21.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.105."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.115?",
+    "answer": "22.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.115."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.124?",
+    "answer": "23.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.124."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.134?",
+    "answer": "24.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.134."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.153?",
+    "answer": "26.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.153."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.163?",
+    "answer": "27.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.163."
+  },
+  {
+    "level": "L2",
+    "question": "Which roof age corresponds to a factor of 1.172?",
+    "answer": "28.",
+    "evidence_hint": "Reverse lookup in the table for factor 1.172."
+  },
+  {
+    "level": "L2",
+    "question": "What are the factors for roof ages 11 and 12, respectively?",
+    "answer": "1.010 and 1.019.",
+    "evidence_hint": "Multi-step lookup for ages 11 and 12."
+  },
+  {
+    "level": "L2",
+    "question": "What are the factors for roof ages 21 and 22, respectively?",
+    "answer": "1.105 and 1.115.",
+    "evidence_hint": "Multi-step lookup for ages 21 and 22."
+  },
+  {
+    "level": "L2",
+    "question": "According to the LEM 03 table, what is the factor for a roof age of 13?",
+    "answer": "1.029.",
+    "evidence_hint": "Combines table code with table lookup."
+  },
+  {
+    "level": "L2",
+    "question": "Under the April 2024 edition, what is the factor for a roof age of 14?",
+    "answer": "1.038.",
+    "evidence_hint": "Combines edition date with table lookup."
+  },
+  {
+    "level": "L2",
+    "question": "For Lemonade Insurance Company, what is the factor for a roof age of 16?",
+    "answer": "1.058.",
+    "evidence_hint": "Combines company name with table lookup."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for a roof age of 17 in the Homeowners Program?",
+    "answer": "1.067.",
+    "evidence_hint": "Combines program name with table lookup."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for a roof age of 18 in Arizona?",
+    "answer": "1.077.",
+    "evidence_hint": "Combines state name with table lookup."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for a roof age of 19 according to the table?",
+    "answer": "1.086.",
+    "evidence_hint": "Direct lookup for age 19."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for a roof age of 26 in the LEM 03 table?",
+    "answer": "1.153.",
+    "evidence_hint": "Combines table code with table lookup."
+  },
+  {
+    "level": "L2",
+    "question": "What is the factor for a roof age of 27 in the provided document?",
+    "answer": "1.163.",
+    "evidence_hint": "Direct lookup for age 27."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 1 and a roof age of 0?",
+    "answer": "0.012.",
+    "evidence_hint": "0.906 - 0.894 = 0.012."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 2 and a roof age of 1?",
+    "answer": "0.012.",
+    "evidence_hint": "0.918 - 0.906 = 0.012."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 3 and a roof age of 2?",
+    "answer": "0.012.",
+    "evidence_hint": "0.930 - 0.918 = 0.012."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 4 and a roof age of 3?",
+    "answer": "0.013.",
+    "evidence_hint": "0.943 - 0.930 = 0.013."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 5 and a roof age of 4?",
+    "answer": "0.009.",
+    "evidence_hint": "0.952 - 0.943 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 6 and a roof age of 5?",
+    "answer": "0.011.",
+    "evidence_hint": "0.963 - 0.952 = 0.011."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 7 and a roof age of 6?",
+    "answer": "0.010.",
+    "evidence_hint": "0.973 - 0.963 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 8 and a roof age of 7?",
+    "answer": "0.010.",
+    "evidence_hint": "0.983 - 0.973 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 9 and a roof age of 8?",
+    "answer": "0.009.",
+    "evidence_hint": "0.992 - 0.983 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 10 and a roof age of 9?",
+    "answer": "0.008.",
+    "evidence_hint": "1.000 - 0.992 = 0.008."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 11 and a roof age of 10?",
+    "answer": "0.010.",
+    "evidence_hint": "1.010 - 1.000 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 12 and a roof age of 11?",
+    "answer": "0.009.",
+    "evidence_hint": "1.019 - 1.010 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 13 and a roof age of 12?",
+    "answer": "0.010.",
+    "evidence_hint": "1.029 - 1.019 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 14 and a roof age of 13?",
+    "answer": "0.009.",
+    "evidence_hint": "1.038 - 1.029 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 15 and a roof age of 14?",
+    "answer": "0.010.",
+    "evidence_hint": "1.048 - 1.038 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 16 and a roof age of 15?",
+    "answer": "0.010.",
+    "evidence_hint": "1.058 - 1.048 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 17 and a roof age of 16?",
+    "answer": "0.009.",
+    "evidence_hint": "1.067 - 1.058 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 18 and a roof age of 17?",
+    "answer": "0.010.",
+    "evidence_hint": "1.077 - 1.067 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 19 and a roof age of 18?",
+    "answer": "0.009.",
+    "evidence_hint": "1.086 - 1.077 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 20 and a roof age of 19?",
+    "answer": "0.010.",
+    "evidence_hint": "1.096 - 1.086 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 21 and a roof age of 20?",
+    "answer": "0.009.",
+    "evidence_hint": "1.105 - 1.096 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 22 and a roof age of 21?",
+    "answer": "0.010.",
+    "evidence_hint": "1.115 - 1.105 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 23 and a roof age of 22?",
+    "answer": "0.009.",
+    "evidence_hint": "1.124 - 1.115 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 24 and a roof age of 23?",
+    "answer": "0.010.",
+    "evidence_hint": "1.134 - 1.124 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 25 and a roof age of 24?",
+    "answer": "0.010.",
+    "evidence_hint": "1.144 - 1.134 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 26 and a roof age of 25?",
+    "answer": "0.009.",
+    "evidence_hint": "1.153 - 1.144 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 27 and a roof age of 26?",
+    "answer": "0.010.",
+    "evidence_hint": "1.163 - 1.153 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 28 and a roof age of 27?",
+    "answer": "0.009.",
+    "evidence_hint": "1.172 - 1.163 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of 29 and a roof age of 28?",
+    "answer": "0.010.",
+    "evidence_hint": "1.182 - 1.172 = 0.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference in the factor between a roof age of '30+' and a roof age of 29?",
+    "answer": "0.009.",
+    "evidence_hint": "1.191 - 1.182 = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "Which two categories in the 'Roof Age' column share the exact same factor of 1.000?",
+    "answer": "10 and Missing.",
+    "evidence_hint": "Scanning the Factor column for 1.000 reveals it corresponds to ages 10 and Missing."
+  },
+  {
+    "level": "L3",
+    "question": "How many roof age categories (including '30+' and 'Missing') have a factor strictly less than 1.000?",
+    "answer": "10 categories.",
+    "evidence_hint": "Ages 0 through 9 all have factors below 1.000."
+  },
+  {
+    "level": "L3",
+    "question": "How many roof age categories have a factor strictly greater than 1.100?",
+    "answer": "10 categories.",
+    "evidence_hint": "Ages 21 through 29, plus '30+', have factors above 1.100."
+  },
+  {
+    "level": "L3",
+    "question": "What is the highest factor listed in the table, and which roof age does it correspond to?",
+    "answer": "The highest factor is 1.191, corresponding to a roof age of 30+.",
+    "evidence_hint": "Comparing all values in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the lowest factor listed in the table, and which roof age does it correspond to?",
+    "answer": "The lowest factor is 0.894, corresponding to a roof age of 0.",
+    "evidence_hint": "Comparing all values in the Factor column."
+  },
+  {
+    "level": "L3",
+    "question": "Does the factor generally increase or decrease as the numerical roof age increases from 0 to 29?",
+    "answer": "The factor increases as the roof age increases.",
+    "evidence_hint": "Observing the trend in the Factor column from top to bottom."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 0 and 1?",
+    "answer": "1.800.",
+    "evidence_hint": "0.894 + 0.906 = 1.800."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 2 and 3?",
+    "answer": "1.848.",
+    "evidence_hint": "0.918 + 0.930 = 1.848."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 4 and 5?",
+    "answer": "1.895.",
+    "evidence_hint": "0.943 + 0.952 = 1.895."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 6 and 7?",
+    "answer": "1.936.",
+    "evidence_hint": "0.963 + 0.973 = 1.936."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 8 and 9?",
+    "answer": "1.975.",
+    "evidence_hint": "0.983 + 0.992 = 1.975."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 10 and 11?",
+    "answer": "2.010.",
+    "evidence_hint": "1.000 + 1.010 = 2.010."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 12 and 13?",
+    "answer": "2.048.",
+    "evidence_hint": "1.019 + 1.029 = 2.048."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 14 and 15?",
+    "answer": "2.086.",
+    "evidence_hint": "1.038 + 1.048 = 2.086."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 16 and 17?",
+    "answer": "2.125.",
+    "evidence_hint": "1.058 + 1.067 = 2.125."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the factors for roof ages 18 and 19?",
+    "answer": "2.163.",
+    "evidence_hint": "1.077 + 1.086 = 2.163."
+  },
+  {
+    "level": "L3",
+    "question": "If a policyholder's roof age changes from 'Missing' to 0, by how much does their factor decrease?",
+    "answer": "It decreases by 0.106.",
+    "evidence_hint": "1.000 (Missing) - 0.894 (Age 0) = 0.106."
+  },
+  {
+    "level": "L3",
+    "question": "If a roof ages from 29 to 30+, what is the absolute increase in the factor?",
+    "answer": "The factor increases by 0.009.",
+    "evidence_hint": "1.191 (Age 30+) - 1.182 (Age 29) = 0.009."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest factors in the table?",
+    "answer": "0.297.",
+    "evidence_hint": "1.191 (highest) - 0.894 (lowest) = 0.297."
+  },
+  {
+    "level": "L3",
+    "question": "How many total rows of data (excluding the header) are present in the Roof Age table?",
+    "answer": "There are 32 rows.",
+    "evidence_hint": "Counting rows: ages 0-29 (30 rows), plus '30+' and 'Missing' equals 32 rows."
+  }
+]

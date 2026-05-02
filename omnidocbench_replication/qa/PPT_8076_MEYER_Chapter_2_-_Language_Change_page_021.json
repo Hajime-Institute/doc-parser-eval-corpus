@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the slide?",
+    "answer": "The title is \"Syntax (cont.)\".",
+    "evidence_hint": "Top left, large blue text."
+  },
+  {
+    "level": "L1",
+    "question": "Whose sample of languages is mentioned in the text?",
+    "answer": "Jack Hawkins' sample is mentioned.",
+    "evidence_hint": "First line of text below the title."
+  },
+  {
+    "level": "L1",
+    "question": "How many languages are in Jack Hawkins' sample?",
+    "answer": "There are 149 languages in the sample.",
+    "evidence_hint": "Text states 'sample of 149 languages'."
+  },
+  {
+    "level": "L1",
+    "question": "How many possible combinations are mentioned in total?",
+    "answer": "There are 16 possible combinations mentioned.",
+    "evidence_hint": "Text states '16 possible combinations'."
+  },
+  {
+    "level": "L1",
+    "question": "How many combinations did not occur?",
+    "answer": "6 combinations did not occur.",
+    "evidence_hint": "Text states '6 of the 16 possible combinations did not occur:'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first abbreviation in the first row of the list?",
+    "answer": "The first abbreviation is \"VO\".",
+    "evidence_hint": "First column, first row of the data matrix."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second abbreviation in the second row?",
+    "answer": "The second abbreviation is \"Pr\".",
+    "evidence_hint": "Second column, second row of the data matrix."
+  },
+  {
+    "level": "L1",
+    "question": "What is the third abbreviation in the third row?",
+    "answer": "The third abbreviation is \"NG\".",
+    "evidence_hint": "Third column, third row of the data matrix."
+  },
+  {
+    "level": "L1",
+    "question": "What is the fourth abbreviation in the fourth row?",
+    "answer": "The fourth abbreviation is \"RelN\".",
+    "evidence_hint": "Fourth column, fourth row of the data matrix."
+  },
+  {
+    "level": "L1",
+    "question": "What is the first abbreviation in the fifth row?",
+    "answer": "The first abbreviation is \"OV\".",
+    "evidence_hint": "First column, fifth row of the data matrix."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second abbreviation in the sixth row?",
+    "answer": "The second abbreviation is \"Pr\".",
+    "evidence_hint": "Second column, sixth row of the data matrix."
+  },
+  {
+    "level": "L1",
+    "question": "What institution's name appears in the top left corner?",
+    "answer": "The name \"CAMBRIDGE\" appears in the top left corner.",
+    "evidence_hint": "Top left logo."
+  },
+  {
+    "level": "L1",
+    "question": "What is the full name of the press in the bottom right corner?",
+    "answer": "The full name is \"CAMBRIDGE UNIVERSITY PRESS\".",
+    "evidence_hint": "Bottom right logo text."
+  },
+  {
+    "level": "L1",
+    "question": "What word follows \"Syntax\" in the title?",
+    "answer": "The word \"(cont.)\" follows Syntax.",
+    "evidence_hint": "Main title text."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last abbreviation in the first row?",
+    "answer": "The last abbreviation is \"RelN\".",
+    "evidence_hint": "Fourth column, first row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the third abbreviation in the second row?",
+    "answer": "The third abbreviation is \"GN\".",
+    "evidence_hint": "Third column, second row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last abbreviation in the third row?",
+    "answer": "The last abbreviation is \"NRel\".",
+    "evidence_hint": "Fourth column, third row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the second abbreviation in the fourth row?",
+    "answer": "The second abbreviation is \"Po\".",
+    "evidence_hint": "Second column, fourth row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the third abbreviation in the fifth row?",
+    "answer": "The third abbreviation is \"NG\".",
+    "evidence_hint": "Third column, fifth row."
+  },
+  {
+    "level": "L1",
+    "question": "What is the last abbreviation in the sixth row?",
+    "answer": "The last abbreviation is \"RelN\".",
+    "evidence_hint": "Fourth column, sixth row."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows begin with the abbreviation \"VO\"?",
+    "answer": "Rows 1, 2, 3, and 4 begin with \"VO\".",
+    "evidence_hint": "First column values across all rows."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows begin with the abbreviation \"OV\"?",
+    "answer": "Rows 5 and 6 begin with \"OV\".",
+    "evidence_hint": "First column values across all rows."
+  },
+  {
+    "level": "L2",
+    "question": "In the rows starting with \"OV\", what are the values in the second column?",
+    "answer": "The values are \"Po\" and \"Pr\".",
+    "evidence_hint": "Cross-referencing first column 'OV' with the second column."
+  },
+  {
+    "level": "L2",
+    "question": "Which row contains the exact combination \"VO Po NG NRel\"?",
+    "answer": "The third row contains this combination.",
+    "evidence_hint": "Reading across the third row."
+  },
+  {
+    "level": "L2",
+    "question": "Which row contains the exact combination \"OV Pr NG RelN\"?",
+    "answer": "The sixth row contains this combination.",
+    "evidence_hint": "Reading across the sixth row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the complete combination listed in the first row?",
+    "answer": "The complete combination is \"VO Pr NG RelN\".",
+    "evidence_hint": "Reading all columns of the first row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the complete combination listed in the second row?",
+    "answer": "The complete combination is \"VO Pr GN RelN\".",
+    "evidence_hint": "Reading all columns of the second row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the complete combination listed in the fourth row?",
+    "answer": "The complete combination is \"VO Po NG RelN\".",
+    "evidence_hint": "Reading all columns of the fourth row."
+  },
+  {
+    "level": "L2",
+    "question": "What is the complete combination listed in the fifth row?",
+    "answer": "The complete combination is \"OV Po NG RelN\".",
+    "evidence_hint": "Reading all columns of the fifth row."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows contain \"Pr\" in the second position?",
+    "answer": "Rows 1, 2, and 6 contain \"Pr\" in the second position.",
+    "evidence_hint": "Scanning the second column for 'Pr'."
+  },
+  {
+    "level": "L2",
+    "question": "Which rows contain \"Po\" in the second position?",
+    "answer": "Rows 3, 4, and 5 contain \"Po\" in the second position.",
+    "evidence_hint": "Scanning the second column for 'Po'."
+  },
+  {
+    "level": "L2",
+    "question": "Which row is the only one to contain \"GN\"?",
+    "answer": "The second row is the only one to contain \"GN\".",
+    "evidence_hint": "Scanning the third column for 'GN'."
+  },
+  {
+    "level": "L2",
+    "question": "Which row is the only one to contain \"NRel\"?",
+    "answer": "The third row is the only one to contain \"NRel\".",
+    "evidence_hint": "Scanning the fourth column for 'NRel'."
+  },
+  {
+    "level": "L2",
+    "question": "What abbreviations are paired with \"VO\" and \"Pr\" in the first two rows?",
+    "answer": "They are paired with \"NG RelN\" in row 1, and \"GN RelN\" in row 2.",
+    "evidence_hint": "Looking at columns 3 and 4 for rows 1 and 2."
+  },
+  {
+    "level": "L2",
+    "question": "In the rows where the second column is \"Po\", what is the value in the third column?",
+    "answer": "The value in the third column is \"NG\" for all of them.",
+    "evidence_hint": "Cross-referencing column 2 'Po' with column 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the fourth column value for all rows starting with \"OV\"?",
+    "answer": "The fourth column value is \"RelN\".",
+    "evidence_hint": "Cross-referencing column 1 'OV' with column 4."
+  },
+  {
+    "level": "L2",
+    "question": "What is the third column value for all rows ending in \"RelN\" except row 2?",
+    "answer": "The third column value is \"NG\".",
+    "evidence_hint": "Cross-referencing column 4 'RelN' with column 3, excluding row 2."
+  },
+  {
+    "level": "L2",
+    "question": "How does the fourth row differ from the first row?",
+    "answer": "The second column is \"Po\" instead of \"Pr\".",
+    "evidence_hint": "Comparing row 1 and row 4 cell by cell."
+  },
+  {
+    "level": "L2",
+    "question": "How does the fifth row differ from the fourth row?",
+    "answer": "The first column is \"OV\" instead of \"VO\".",
+    "evidence_hint": "Comparing row 4 and row 5 cell by cell."
+  },
+  {
+    "level": "L2",
+    "question": "How does the sixth row differ from the first row?",
+    "answer": "The first column is \"OV\" instead of \"VO\".",
+    "evidence_hint": "Comparing row 1 and row 6 cell by cell."
+  },
+  {
+    "level": "L2",
+    "question": "Which two rows have identical values in their last three columns (\"Pr NG RelN\")?",
+    "answer": "Rows 1 and 6 have identical values in their last three columns.",
+    "evidence_hint": "Scanning columns 2, 3, and 4 for matches."
+  },
+  {
+    "level": "L2",
+    "question": "Which two rows have identical values in their first, second, and fourth columns (\"VO\", \"Pr\", \"RelN\")?",
+    "answer": "Rows 1 and 2 share these values.",
+    "evidence_hint": "Scanning columns 1, 2, and 4 for matches."
+  },
+  {
+    "level": "L2",
+    "question": "Which two rows have identical values in their first, third, and fourth columns (\"VO\", \"NG\", \"RelN\")?",
+    "answer": "Rows 1 and 4 share these values.",
+    "evidence_hint": "Scanning columns 1, 3, and 4 for matches."
+  },
+  {
+    "level": "L2",
+    "question": "Which two rows have identical values in their first three columns (\"VO Po NG\")?",
+    "answer": "Rows 3 and 4 share these values.",
+    "evidence_hint": "Scanning columns 1, 2, and 3 for matches."
+  },
+  {
+    "level": "L2",
+    "question": "Which two rows have identical values in their last three columns (\"Po NG RelN\")?",
+    "answer": "Rows 4 and 5 share these values.",
+    "evidence_hint": "Scanning columns 2, 3, and 4 for matches."
+  },
+  {
+    "level": "L2",
+    "question": "What is the text immediately preceding the list of 6 combinations?",
+    "answer": "The text is \"In Jack Hawkins' sample of 149 languages, 6 of the 16 possible combinations did not occur:\".",
+    "evidence_hint": "Text block above the matrix."
+  },
+  {
+    "level": "L2",
+    "question": "Does the number of rows in the list match the number of non-occurring combinations mentioned in the text?",
+    "answer": "Yes, there are 6 rows and the text mentions \"6 of the 16 possible combinations did not occur\".",
+    "evidence_hint": "Counting the rows and comparing to the number '6' in the text."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the third column for the row that ends with \"NRel\"?",
+    "answer": "The value is \"NG\".",
+    "evidence_hint": "Locating 'NRel' in column 4 (row 3) and reading column 3."
+  },
+  {
+    "level": "L2",
+    "question": "What is the value in the first column for the row that contains \"GN\"?",
+    "answer": "The value is \"VO\".",
+    "evidence_hint": "Locating 'GN' in column 3 (row 2) and reading column 1."
+  },
+  {
+    "level": "L2",
+    "question": "What are the values in the second column for the rows that start with \"VO\" and end with \"RelN\"?",
+    "answer": "The values are \"Pr\" and \"Po\".",
+    "evidence_hint": "Filtering rows by col 1='VO' and col 4='RelN' (rows 1, 2, 4), then reading col 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the abbreviation \"VO\" appear in the first column?",
+    "answer": "It appears 4 times.",
+    "evidence_hint": "Counting 'VO' in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the abbreviation \"OV\" appear in the first column?",
+    "answer": "It appears 2 times.",
+    "evidence_hint": "Counting 'OV' in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of \"VO\" to \"OV\" in the first column?",
+    "answer": "The ratio is 4 to 2 (or 2:1).",
+    "evidence_hint": "Comparing the count of 'VO' (4) to 'OV' (2)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does \"Pr\" appear in the second column?",
+    "answer": "It appears 3 times.",
+    "evidence_hint": "Counting 'Pr' in column 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does \"Po\" appear in the second column?",
+    "answer": "It appears 3 times.",
+    "evidence_hint": "Counting 'Po' in column 2."
+  },
+  {
+    "level": "L3",
+    "question": "Are \"Pr\" and \"Po\" equally frequent in the second column?",
+    "answer": "Yes, both appear exactly 3 times.",
+    "evidence_hint": "Comparing the counts of 'Pr' and 'Po'."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does \"NG\" appear in the third column?",
+    "answer": "It appears 5 times.",
+    "evidence_hint": "Counting 'NG' in column 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does \"GN\" appear in the third column?",
+    "answer": "It appears 1 time.",
+    "evidence_hint": "Counting 'GN' in column 3."
+  },
+  {
+    "level": "L3",
+    "question": "What is the most frequent abbreviation in the third column?",
+    "answer": "The most frequent abbreviation is \"NG\".",
+    "evidence_hint": "Comparing counts in column 3 (NG=5, GN=1)."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does \"RelN\" appear in the fourth column?",
+    "answer": "It appears 5 times.",
+    "evidence_hint": "Counting 'RelN' in column 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does \"NRel\" appear in the fourth column?",
+    "answer": "It appears 1 time.",
+    "evidence_hint": "Counting 'NRel' in column 4."
+  },
+  {
+    "level": "L3",
+    "question": "What is the most frequent abbreviation in the fourth column?",
+    "answer": "The most frequent abbreviation is \"RelN\".",
+    "evidence_hint": "Comparing counts in column 4 (RelN=5, NRel=1)."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique abbreviations are used in the first column?",
+    "answer": "There are two unique abbreviations: \"VO\" and \"OV\".",
+    "evidence_hint": "Identifying distinct values in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique abbreviations are used in the second column?",
+    "answer": "There are two unique abbreviations: \"Pr\" and \"Po\".",
+    "evidence_hint": "Identifying distinct values in column 2."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique abbreviations are used in the third column?",
+    "answer": "There are two unique abbreviations: \"NG\" and \"GN\".",
+    "evidence_hint": "Identifying distinct values in column 3."
+  },
+  {
+    "level": "L3",
+    "question": "How many unique abbreviations are used in the fourth column?",
+    "answer": "There are two unique abbreviations: \"RelN\" and \"NRel\".",
+    "evidence_hint": "Identifying distinct values in column 4."
+  },
+  {
+    "level": "L3",
+    "question": "Across the entire 6x4 matrix, how many total cells contain the exact string \"NG\"?",
+    "answer": "Exactly 5 cells contain \"NG\".",
+    "evidence_hint": "Counting 'NG' across all rows and columns."
+  },
+  {
+    "level": "L3",
+    "question": "Across the entire 6x4 matrix, how many total cells contain the exact string \"RelN\"?",
+    "answer": "Exactly 5 cells contain \"RelN\".",
+    "evidence_hint": "Counting 'RelN' across all rows and columns."
+  },
+  {
+    "level": "L3",
+    "question": "Which columns have the highest concentration of a single abbreviation?",
+    "answer": "Both the third and fourth columns have an abbreviation appearing 5 out of 6 times (\"NG\" and \"RelN\" respectively).",
+    "evidence_hint": "Comparing frequency distributions across all columns."
+  },
+  {
+    "level": "L3",
+    "question": "If you subtract the number of non-occurring combinations from the total possible combinations mentioned, how many combinations did occur?",
+    "answer": "10 combinations occurred.",
+    "evidence_hint": "Calculating 16 (possible) minus 6 (did not occur)."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed combinations start with \"OV\"?",
+    "answer": "33.3% (or 2 out of 6) start with \"OV\".",
+    "evidence_hint": "Calculating the percentage of rows starting with 'OV'."
+  },
+  {
+    "level": "L3",
+    "question": "What percentage of the listed combinations start with \"VO\"?",
+    "answer": "66.7% (or 4 out of 6) start with \"VO\".",
+    "evidence_hint": "Calculating the percentage of rows starting with 'VO'."
+  },
+  {
+    "level": "L3",
+    "question": "In the combinations starting with \"VO\", what fraction contains \"Po\"?",
+    "answer": "Half of them (2 out of 4) contain \"Po\".",
+    "evidence_hint": "Filtering by 'VO' and counting 'Po'."
+  },
+  {
+    "level": "L3",
+    "question": "In the combinations starting with \"OV\", what fraction contains \"Pr\"?",
+    "answer": "Half of them (1 out of 2) contain \"Pr\".",
+    "evidence_hint": "Filtering by 'OV' and counting 'Pr'."
+  },
+  {
+    "level": "L3",
+    "question": "How many combinations contain both \"VO\" and \"NG\"?",
+    "answer": "3 combinations contain both (rows 1, 3, and 4).",
+    "evidence_hint": "Counting rows where col 1 is 'VO' and col 3 is 'NG'."
+  },
+  {
+    "level": "L3",
+    "question": "How many combinations contain both \"OV\" and \"NG\"?",
+    "answer": "2 combinations contain both (rows 5 and 6).",
+    "evidence_hint": "Counting rows where col 1 is 'OV' and col 3 is 'NG'."
+  },
+  {
+    "level": "L3",
+    "question": "How many combinations contain both \"Pr\" and \"RelN\"?",
+    "answer": "3 combinations contain both (rows 1, 2, and 6).",
+    "evidence_hint": "Counting rows where col 2 is 'Pr' and col 4 is 'RelN'."
+  },
+  {
+    "level": "L3",
+    "question": "How many combinations contain both \"Po\" and \"RelN\"?",
+    "answer": "2 combinations contain both (rows 4 and 5).",
+    "evidence_hint": "Counting rows where col 2 is 'Po' and col 4 is 'RelN'."
+  },
+  {
+    "level": "L3",
+    "question": "Is there any combination that contains both \"OV\" and \"GN\"?",
+    "answer": "No, \"GN\" only appears with \"VO\".",
+    "evidence_hint": "Checking if 'OV' and 'GN' ever share a row."
+  },
+  {
+    "level": "L3",
+    "question": "Is there any combination that contains both \"OV\" and \"NRel\"?",
+    "answer": "No, \"NRel\" only appears with \"VO\".",
+    "evidence_hint": "Checking if 'OV' and 'NRel' ever share a row."
+  },
+  {
+    "level": "L3",
+    "question": "Which abbreviations are strictly associated with \"VO\" in this list?",
+    "answer": "\"GN\" and \"NRel\" only appear in rows starting with \"VO\".",
+    "evidence_hint": "Identifying abbreviations that never appear in 'OV' rows."
+  },
+  {
+    "level": "L3",
+    "question": "If the rows were sorted alphabetically by the first column, which rows would appear first?",
+    "answer": "Rows 5 and 6 would appear first, because \"OV\" comes before \"VO\".",
+    "evidence_hint": "Alphabetical sorting of column 1."
+  },
+  {
+    "level": "L3",
+    "question": "If the rows were sorted alphabetically by the second column, which rows would appear first?",
+    "answer": "Rows 3, 4, and 5 would appear first, because \"Po\" comes before \"Pr\".",
+    "evidence_hint": "Alphabetical sorting of column 2."
+  },
+  {
+    "level": "L3",
+    "question": "If the rows were sorted alphabetically by the third column, which row would appear first?",
+    "answer": "Row 2 would appear first, because \"GN\" comes before \"NG\".",
+    "evidence_hint": "Alphabetical sorting of column 3."
+  },
+  {
+    "level": "L3",
+    "question": "If the rows were sorted alphabetically by the fourth column, which row would appear first?",
+    "answer": "Row 3 would appear first, because \"NRel\" comes before \"RelN\".",
+    "evidence_hint": "Alphabetical sorting of column 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many total abbreviations are printed in the 6-row list?",
+    "answer": "There are 24 abbreviations in total.",
+    "evidence_hint": "Calculating 6 rows multiplied by 4 columns."
+  },
+  {
+    "level": "L3",
+    "question": "What is the total number of characters in the abbreviation \"RelN\"?",
+    "answer": "There are 4 characters.",
+    "evidence_hint": "Counting letters in 'RelN'."
+  },
+  {
+    "level": "L3",
+    "question": "Do any columns contain abbreviations of different character lengths?",
+    "answer": "No, columns 1, 2, and 3 contain 2-character abbreviations, and column 4 contains 4-character abbreviations.",
+    "evidence_hint": "Checking string lengths within each column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the digits in the number of languages sampled?",
+    "answer": "The sum is 14.",
+    "evidence_hint": "Adding 1 + 4 + 9 from the number 149."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the total possible combinations and the number of languages sampled?",
+    "answer": "The difference is 133.",
+    "evidence_hint": "Subtracting 16 from 149."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the letter 'V' appear as the first letter in the first column?",
+    "answer": "It appears 4 times, in \"VO\".",
+    "evidence_hint": "Counting 'V' as the starting letter in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "How many times does the letter 'O' appear as the first letter in the first column?",
+    "answer": "It appears 2 times, in \"OV\".",
+    "evidence_hint": "Counting 'O' as the starting letter in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "In the third column, how many times does the letter 'N' appear first?",
+    "answer": "It appears 5 times, in \"NG\".",
+    "evidence_hint": "Counting 'N' as the starting letter in column 3."
+  },
+  {
+    "level": "L3",
+    "question": "In the fourth column, how many times does the letter 'R' appear first?",
+    "answer": "It appears 5 times, in \"RelN\".",
+    "evidence_hint": "Counting 'R' as the starting letter in column 4."
+  },
+  {
+    "level": "L3",
+    "question": "Which row is identical to row 1 except for the first column?",
+    "answer": "Row 6 is identical to row 1 in its last three columns (\"Pr NG RelN\") but starts with \"OV\".",
+    "evidence_hint": "Comparing row 1 to all other rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which row has an abbreviation in the third column that is the reverse of the others?",
+    "answer": "Row 2 has \"GN\", which is the reverse of the \"NG\" found in all other rows.",
+    "evidence_hint": "Analyzing string reversal in column 3."
+  },
+  {
+    "level": "L3",
+    "question": "Which row has an abbreviation in the fourth column that is an anagram of the others?",
+    "answer": "Row 3 has \"NRel\", which contains the same letters as the \"RelN\" found in all other rows.",
+    "evidence_hint": "Analyzing anagrams in column 4."
+  },
+  {
+    "level": "L3",
+    "question": "How many rows contain only abbreviations that appear more than once in their respective columns?",
+    "answer": "Four rows (rows 1, 4, 5, and 6) contain only abbreviations that appear multiple times in their columns.",
+    "evidence_hint": "Excluding rows 2 and 3 because they contain unique values 'GN' and 'NRel'."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of consecutive rows that share the exact same value in the first column?",
+    "answer": "4 consecutive rows (rows 1 through 4 all start with \"VO\").",
+    "evidence_hint": "Counting consecutive identical values in column 1."
+  },
+  {
+    "level": "L3",
+    "question": "What is the maximum number of consecutive rows that share the exact same value in the fourth column?",
+    "answer": "3 consecutive rows (rows 4, 5, and 6 all end with \"RelN\").",
+    "evidence_hint": "Counting consecutive identical values in column 4."
+  }
+]

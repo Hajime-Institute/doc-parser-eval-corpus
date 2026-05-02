@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of Table 16?",
+    "answer": "Table 16: MMLU. Detailed 5-shot results per domain on the test sets.",
+    "evidence_hint": "Table 16 caption at the bottom of the page."
+  },
+  {
+    "level": "L1",
+    "question": "What is the GPT-3 175B score for Abstract Algebra?",
+    "answer": "30.0",
+    "evidence_hint": "Row 'Abstract Algebra', column 'GPT-3 175B'."
+  },
+  {
+    "level": "L1",
+    "question": "Which category does Anatomy belong to?",
+    "answer": "STEM",
+    "evidence_hint": "Row 'Anatomy', second column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Chinchilla 70B score for Astronomy?",
+    "answer": "73.0",
+    "evidence_hint": "Row 'Astronomy', column 'Chinchilla 70B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 7B score for Business Ethics?",
+    "answer": "40.0",
+    "evidence_hint": "Row 'Business Ethics', column 'LLaMA 7B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 13B score for Clinical Knowledge?",
+    "answer": "45.7",
+    "evidence_hint": "Row 'Clinical Knowledge', column 'LLaMA 13B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 33B score for College Biology?",
+    "answer": "58.3",
+    "evidence_hint": "Row 'College Biology', column 'LLaMA 33B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 65B score for College Chemistry?",
+    "answer": "50.0",
+    "evidence_hint": "Row 'College Chemistry', column 'LLaMA 65B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA-I 65B score for College Computer Science?",
+    "answer": "51.0",
+    "evidence_hint": "Row 'College Computer Science', column 'LLaMA-I 65B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Gopher 280B score for College Mathematics?",
+    "answer": "37.0",
+    "evidence_hint": "Row 'College Mathematics', column 'Gopher 280B'."
+  },
+  {
+    "level": "L1",
+    "question": "Which category does College Medicine fall under?",
+    "answer": "Other",
+    "evidence_hint": "Row 'College Medicine', second column."
+  },
+  {
+    "level": "L1",
+    "question": "What is the GPT-3 175B score for College Physics?",
+    "answer": "28.0",
+    "evidence_hint": "Row 'College Physics', column 'GPT-3 175B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the Chinchilla 70B score for Computer Security?",
+    "answer": "76.0",
+    "evidence_hint": "Row 'Computer Security', column 'Chinchilla 70B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 7B score for Conceptual Physics?",
+    "answer": "36.6",
+    "evidence_hint": "Row 'Conceptual Physics', column 'LLaMA 7B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 13B score for Econometrics?",
+    "answer": "27.2",
+    "evidence_hint": "Row 'Econometrics', column 'LLaMA 13B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 33B score for Electrical Engineering?",
+    "answer": "49.7",
+    "evidence_hint": "Row 'Electrical Engineering', column 'LLaMA 33B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA 65B score for Elementary Mathematics?",
+    "answer": "37.8",
+    "evidence_hint": "Row 'Elementary Mathematics', column 'LLaMA 65B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the LLaMA-I 65B score for Formal Logic?",
+    "answer": "47.6",
+    "evidence_hint": "Row 'Formal Logic', column 'LLaMA-I 65B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the overall 'All' score for GPT-3 175B?",
+    "answer": "43.9",
+    "evidence_hint": "Row 'All', column 'GPT-3 175B'."
+  },
+  {
+    "level": "L1",
+    "question": "What is the overall 'All' score for LLaMA-I 65B?",
+    "answer": "68.9",
+    "evidence_hint": "Row 'All', column 'LLaMA-I 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the GPT-3 175B and Gopher 280B scores for Global Facts.",
+    "answer": "GPT-3 175B scored 37.0, while Gopher 280B scored 38.0.",
+    "evidence_hint": "Row 'Global Facts', columns 'GPT-3 175B' and 'Gopher 280B'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the LLaMA 7B and 13B scores for High School Biology?",
+    "answer": "LLaMA 7B scored 34.5 and LLaMA 13B scored 52.6.",
+    "evidence_hint": "Row 'High School Biology', columns 'LLaMA 7B' and 'LLaMA 13B'."
+  },
+  {
+    "level": "L2",
+    "question": "Which model sizes are listed under LLaMA?",
+    "answer": "The model sizes listed are 7B, 13B, 33B, and 65B.",
+    "evidence_hint": "Header row under 'LLaMA'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and Chinchilla 70B score for High School Chemistry?",
+    "answer": "The category is STEM and the score is 58.1.",
+    "evidence_hint": "Row 'High School Chemistry', second column and 'Chinchilla 70B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the LLaMA 33B and 65B scores for High School Computer Science.",
+    "answer": "LLaMA 33B scored 60.0 and LLaMA 65B scored 67.0.",
+    "evidence_hint": "Row 'High School Computer Science', columns 'LLaMA 33B' and 'LLaMA 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA-I 65B score for High School European History?",
+    "answer": "The category is Humanities and the score is 86.1.",
+    "evidence_hint": "Row 'High School European History', second column and 'LLaMA-I 65B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the GPT-3 175B and LLaMA 7B scores for High School Geography.",
+    "answer": "GPT-3 175B scored 58.0, while LLaMA 7B scored 34.3.",
+    "evidence_hint": "Row 'High School Geography', columns 'GPT-3 175B' and 'LLaMA 7B'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Gopher 280B and Chinchilla 70B scores for High School Government And Politics?",
+    "answer": "Gopher 280B scored 83.9 and Chinchilla 70B scored 91.2.",
+    "evidence_hint": "Row 'High School Government And Politics', columns 'Gopher 280B' and 'Chinchilla 70B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA 13B score for High School Macroeconomics?",
+    "answer": "The category is Social Science and the score is 44.4.",
+    "evidence_hint": "Row 'High School Macroeconomics', second column and 'LLaMA 13B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the LLaMA 33B and LLaMA-I 65B scores for High School Mathematics.",
+    "answer": "LLaMA 33B scored 27.0 and LLaMA-I 65B scored 37.0.",
+    "evidence_hint": "Row 'High School Mathematics', columns 'LLaMA 33B' and 'LLaMA-I 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and GPT-3 175B score for High School Microeconomics?",
+    "answer": "The category is Social Science and the score is 42.0.",
+    "evidence_hint": "Row 'High School Microeconomics', second column and 'GPT-3 175B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Gopher 280B and LLaMA 65B scores for High School Physics.",
+    "answer": "Gopher 280B scored 33.8, while LLaMA 65B scored 37.1.",
+    "evidence_hint": "Row 'High School Physics', columns 'Gopher 280B' and 'LLaMA 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Chinchilla 70B and LLaMA 7B scores for High School Psychology?",
+    "answer": "Chinchilla 70B scored 86.6 and LLaMA 7B scored 47.3.",
+    "evidence_hint": "Row 'High School Psychology', columns 'Chinchilla 70B' and 'LLaMA 7B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA 13B score for High School Statistics?",
+    "answer": "The category is STEM and the score is 30.1.",
+    "evidence_hint": "Row 'High School Statistics', second column and 'LLaMA 13B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the LLaMA 33B and 65B scores for High School Us History.",
+    "answer": "LLaMA 33B scored 77.9 and LLaMA 65B scored 83.8.",
+    "evidence_hint": "Row 'High School Us History', columns 'LLaMA 33B' and 'LLaMA 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA-I 65B score for High School World History?",
+    "answer": "The category is Humanities and the score is 89.0.",
+    "evidence_hint": "Row 'High School World History', second column and 'LLaMA-I 65B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the GPT-3 175B and Gopher 280B scores for Human Aging.",
+    "answer": "GPT-3 175B scored 50.0, while Gopher 280B scored 66.4.",
+    "evidence_hint": "Row 'Human Aging', columns 'GPT-3 175B' and 'Gopher 280B'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Chinchilla 70B and LLaMA 7B scores for Human Sexuality?",
+    "answer": "Chinchilla 70B scored 86.3 and LLaMA 7B scored 36.6.",
+    "evidence_hint": "Row 'Human Sexuality', columns 'Chinchilla 70B' and 'LLaMA 7B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA 13B score for International Law?",
+    "answer": "The category is Humanities and the score is 62.8.",
+    "evidence_hint": "Row 'International Law', second column and 'LLaMA 13B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the LLaMA 33B and 65B scores for Jurisprudence.",
+    "answer": "LLaMA 33B scored 70.4 and LLaMA 65B scored 73.2.",
+    "evidence_hint": "Row 'Jurisprudence', columns 'LLaMA 33B' and 'LLaMA 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA-I 65B score for Logical Fallacies?",
+    "answer": "The category is Humanities and the score is 80.4.",
+    "evidence_hint": "Row 'Logical Fallacies', second column and 'LLaMA-I 65B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the GPT-3 175B and LLaMA 7B scores for Machine Learning.",
+    "answer": "GPT-3 175B scored 31.0, while LLaMA 7B scored 23.2.",
+    "evidence_hint": "Row 'Machine Learning', columns 'GPT-3 175B' and 'LLaMA 7B'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Gopher 280B and Chinchilla 70B scores for Management?",
+    "answer": "Gopher 280B scored 77.7 and Chinchilla 70B scored 82.5.",
+    "evidence_hint": "Row 'Management', columns 'Gopher 280B' and 'Chinchilla 70B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA 13B score for Marketing?",
+    "answer": "The category is Other and the score is 71.8.",
+    "evidence_hint": "Row 'Marketing', second column and 'LLaMA 13B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the LLaMA 33B and LLaMA-I 65B scores for Medical Genetics.",
+    "answer": "LLaMA 33B scored 67.0 and LLaMA-I 65B scored 68.0.",
+    "evidence_hint": "Row 'Medical Genetics', columns 'LLaMA 33B' and 'LLaMA-I 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and GPT-3 175B score for Miscellaneous?",
+    "answer": "The category is Other and the score is 60.0.",
+    "evidence_hint": "Row 'Miscellaneous', second column and 'GPT-3 175B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Compare the Gopher 280B and LLaMA 65B scores for Moral Disputes.",
+    "answer": "Gopher 280B scored 66.8, while LLaMA 65B scored 72.3.",
+    "evidence_hint": "Row 'Moral Disputes', columns 'Gopher 280B' and 'LLaMA 65B'."
+  },
+  {
+    "level": "L2",
+    "question": "What are the Chinchilla 70B and LLaMA 7B scores for Moral Scenarios?",
+    "answer": "Chinchilla 70B scored 36.5 and LLaMA 7B scored 24.3.",
+    "evidence_hint": "Row 'Moral Scenarios', columns 'Chinchilla 70B' and 'LLaMA 7B'."
+  },
+  {
+    "level": "L2",
+    "question": "What is the category and LLaMA 13B score for Nutrition?",
+    "answer": "The category is Other and the score is 51.6.",
+    "evidence_hint": "Row 'Nutrition', second column and 'LLaMA 13B' column."
+  },
+  {
+    "level": "L2",
+    "question": "Find the LLaMA 33B and 65B scores for Philosophy.",
+    "answer": "LLaMA 33B scored 66.2 and LLaMA 65B scored 74.0.",
+    "evidence_hint": "Row 'Philosophy', columns 'LLaMA 33B' and 'LLaMA 65B'."
+  },
+  {
+    "level": "L3",
+    "question": "Which model achieved the highest score in Abstract Algebra?",
+    "answer": "LLaMA 13B and LLaMA 65B both achieved the highest score of 34.0.",
+    "evidence_hint": "Compare all scores in the 'Abstract Algebra' row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between LLaMA-I 65B and LLaMA 65B for Anatomy.",
+    "answer": "The difference is 4.4 (62.2 - 57.8).",
+    "evidence_hint": "Subtract LLaMA 65B score (57.8) from LLaMA-I 65B score (62.2) in the 'Anatomy' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does Chinchilla 70B or LLaMA 65B have a higher score in Astronomy?",
+    "answer": "Chinchilla 70B has a higher score (73.0 vs 72.4).",
+    "evidence_hint": "Compare Chinchilla 70B and LLaMA 65B scores in the 'Astronomy' row."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the LLaMA 7B, 13B, 33B, and 65B scores for Business Ethics?",
+    "answer": "The average is 49.5.",
+    "evidence_hint": "Calculate (40.0 + 45.0 + 56.0 + 57.0) / 4 from the 'Business Ethics' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which subject in the 'Other' category has the highest LLaMA-I 65B score?",
+    "answer": "Marketing, with a score of 92.7.",
+    "evidence_hint": "Find all rows with category 'Other' and compare their 'LLaMA-I 65B' scores."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the LLaMA 65B score than the GPT-3 175B score for Clinical Knowledge?",
+    "answer": "It is 17.3 higher (65.3 - 48.0).",
+    "evidence_hint": "Subtract GPT-3 175B score (48.0) from LLaMA 65B score (65.3) in the 'Clinical Knowledge' row."
+  },
+  {
+    "level": "L3",
+    "question": "Among the College-level subjects, which one has the lowest GPT-3 175B score?",
+    "answer": "College Chemistry, with a score of 26.0.",
+    "evidence_hint": "Compare 'GPT-3 175B' scores for all subjects starting with 'College'."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the LLaMA models (7B, 13B, 33B, 65B) by their scores in College Biology from lowest to highest.",
+    "answer": "LLaMA 7B (37.5), LLaMA 13B (45.1), LLaMA 33B (58.3), LLaMA 65B (68.8).",
+    "evidence_hint": "Extract and sort the LLaMA scores in the 'College Biology' row."
+  },
+  {
+    "level": "L3",
+    "question": "Is the Gopher 280B score for College Chemistry higher or lower than its score for College Computer Science?",
+    "answer": "It is lower (45.0 vs 49.0).",
+    "evidence_hint": "Compare Gopher 280B scores in the 'College Chemistry' and 'College Computer Science' rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the highest and lowest scores across all models for College Mathematics?",
+    "answer": "The difference is 8.0 (highest 40.0, lowest 32.0).",
+    "evidence_hint": "Find the max (40.0) and min (32.0) scores in the 'College Mathematics' row and subtract."
+  },
+  {
+    "level": "L3",
+    "question": "Which model has the highest score for College Medicine?",
+    "answer": "Chinchilla 70B, with a score of 66.5.",
+    "evidence_hint": "Compare all scores in the 'College Medicine' row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of LLaMA 7B and LLaMA 13B scores for College Physics.",
+    "answer": "The sum is 45.1.",
+    "evidence_hint": "Add LLaMA 7B (26.5) and LLaMA 13B (18.6) scores in the 'College Physics' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does LLaMA-I 65B improve upon LLaMA 65B in Computer Security?",
+    "answer": "No, both models scored exactly 79.0.",
+    "evidence_hint": "Compare LLaMA 65B and LLaMA-I 65B scores in the 'Computer Security' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which model scored exactly 67.2 in Conceptual Physics?",
+    "answer": "Chinchilla 70B.",
+    "evidence_hint": "Find the value 67.2 in the 'Conceptual Physics' row and identify the column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between LLaMA-I 65B and Chinchilla 70B for Econometrics?",
+    "answer": "The difference is 14.0 (52.6 - 38.6).",
+    "evidence_hint": "Subtract Chinchilla 70B score (38.6) from LLaMA-I 65B score (52.6) in the 'Econometrics' row."
+  },
+  {
+    "level": "L3",
+    "question": "Between College Biology and High School Biology, which has a higher Chinchilla 70B score?",
+    "answer": "High School Biology is higher (80.3 vs 79.9).",
+    "evidence_hint": "Compare Chinchilla 70B scores in the 'College Biology' and 'High School Biology' rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which model has the lowest score in Electrical Engineering?",
+    "answer": "LLaMA 7B, with a score of 26.9.",
+    "evidence_hint": "Compare all scores in the 'Electrical Engineering' row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between LLaMA 65B and LLaMA 33B for Elementary Mathematics.",
+    "answer": "The difference is 1.8 (37.8 - 36.0).",
+    "evidence_hint": "Subtract LLaMA 33B score (36.0) from LLaMA 65B score (37.8) in the 'Elementary Mathematics' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does GPT-3 175B or LLaMA 7B perform better in Formal Logic?",
+    "answer": "GPT-3 175B performs better (29.0 vs 27.0).",
+    "evidence_hint": "Compare GPT-3 175B and LLaMA 7B scores in the 'Formal Logic' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which model scored exactly 40.0 in Global Facts?",
+    "answer": "LLaMA-I 65B.",
+    "evidence_hint": "Find the value 40.0 in the 'Global Facts' row and identify the column."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the LLaMA-I 65B score than the LLaMA 65B score for High School Chemistry?",
+    "answer": "It is 4.4 higher (44.8 - 40.4).",
+    "evidence_hint": "Subtract LLaMA 65B score (40.4) from LLaMA-I 65B score (44.8) in the 'High School Chemistry' row."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the Gopher 280B, Chinchilla 70B, and LLaMA 65B scores for High School Computer Science from highest to lowest.",
+    "answer": "LLaMA 65B (67.0), Chinchilla 70B (58.0), Gopher 280B (54.0).",
+    "evidence_hint": "Extract and sort the specified scores in the 'High School Computer Science' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which High School subject in the Humanities category has the highest LLaMA-I 65B score?",
+    "answer": "High School Us History, with a score of 90.7.",
+    "evidence_hint": "Find all 'High School' subjects in 'Humanities' and compare their 'LLaMA-I 65B' scores."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the LLaMA-I 65B and GPT-3 175B scores for High School Geography?",
+    "answer": "The difference is 29.9 (87.9 - 58.0).",
+    "evidence_hint": "Subtract GPT-3 175B score (58.0) from LLaMA-I 65B score (87.9) in the 'High School Geography' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does Chinchilla 70B or LLaMA 65B have a higher score in High School Government And Politics?",
+    "answer": "Chinchilla 70B is higher (91.2 vs 88.1).",
+    "evidence_hint": "Compare Chinchilla 70B and LLaMA 65B scores in the 'High School Government And Politics' row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the sum of the LLaMA 33B scores for High School Macroeconomics and High School Microeconomics.",
+    "answer": "The sum is 112.4 (56.9 + 55.5).",
+    "evidence_hint": "Add LLaMA 33B scores from the 'High School Macroeconomics' and 'High School Microeconomics' rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which models have the lowest score in High School Mathematics?",
+    "answer": "Gopher 280B and LLaMA 13B both have the lowest score of 23.7.",
+    "evidence_hint": "Compare all scores in the 'High School Mathematics' row."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the LLaMA 65B score than the Gopher 280B score for High School Physics?",
+    "answer": "It is 3.3 higher (37.1 - 33.8).",
+    "evidence_hint": "Subtract Gopher 280B score (33.8) from LLaMA 65B score (37.1) in the 'High School Physics' row."
+  },
+  {
+    "level": "L3",
+    "question": "Between High School Psychology and High School Statistics, which has a higher LLaMA-I 65B score?",
+    "answer": "High School Psychology is higher (87.9 vs 59.3).",
+    "evidence_hint": "Compare LLaMA-I 65B scores in the 'High School Psychology' and 'High School Statistics' rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which model scored exactly 83.3 in High School Us History?",
+    "answer": "Chinchilla 70B.",
+    "evidence_hint": "Find the value 83.3 in the 'High School Us History' row and identify the column."
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between LLaMA-I 65B and LLaMA 65B for High School World History?",
+    "answer": "The difference is 5.9 (89.0 - 83.1).",
+    "evidence_hint": "Subtract LLaMA 65B score (83.1) from LLaMA-I 65B score (89.0) in the 'High School World History' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does Gopher 280B or LLaMA 13B perform better in Human Aging?",
+    "answer": "Gopher 280B performs better (66.4 vs 54.7).",
+    "evidence_hint": "Compare Gopher 280B and LLaMA 13B scores in the 'Human Aging' row."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the LLaMA models (7B, 13B, 33B, 65B) by their scores in Human Sexuality from highest to lowest.",
+    "answer": "LLaMA 65B (77.9), LLaMA 33B (64.1), LLaMA 13B (58.8), LLaMA 7B (36.6).",
+    "evidence_hint": "Extract and sort the LLaMA scores in the 'Human Sexuality' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which model has the highest score in International Law?",
+    "answer": "Chinchilla 70B, with a score of 90.9.",
+    "evidence_hint": "Compare all scores in the 'International Law' row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between Chinchilla 70B and LLaMA 65B for Jurisprudence.",
+    "answer": "The difference is 6.4 (79.6 - 73.2).",
+    "evidence_hint": "Subtract LLaMA 65B score (73.2) from Chinchilla 70B score (79.6) in the 'Jurisprudence' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does GPT-3 175B or LLaMA 7B have a higher score in Logical Fallacies?",
+    "answer": "GPT-3 175B is higher (48.0 vs 39.3).",
+    "evidence_hint": "Compare GPT-3 175B and LLaMA 7B scores in the 'Logical Fallacies' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which models scored exactly 41.1 in Machine Learning?",
+    "answer": "Gopher 280B and Chinchilla 70B.",
+    "evidence_hint": "Find the value 41.1 in the 'Machine Learning' row and identify the columns."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the LLaMA-I 65B score than the LLaMA 65B score for Management?",
+    "answer": "It is 1.0 higher (83.5 - 82.5).",
+    "evidence_hint": "Subtract LLaMA 65B score (82.5) from LLaMA-I 65B score (83.5) in the 'Management' row."
+  },
+  {
+    "level": "L3",
+    "question": "Between Marketing and Medical Genetics, which has a higher Chinchilla 70B score?",
+    "answer": "Marketing is higher (89.7 vs 69.0).",
+    "evidence_hint": "Compare Chinchilla 70B scores in the 'Marketing' and 'Medical Genetics' rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which model has the highest score in Miscellaneous?",
+    "answer": "Chinchilla 70B, with a score of 84.5.",
+    "evidence_hint": "Compare all scores in the 'Miscellaneous' row."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between LLaMA 65B and LLaMA 33B for Moral Disputes.",
+    "answer": "The difference is 6.1 (72.3 - 66.2).",
+    "evidence_hint": "Subtract LLaMA 33B score (66.2) from LLaMA 65B score (72.3) in the 'Moral Disputes' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does Gopher 280B or LLaMA 13B perform better in Moral Scenarios?",
+    "answer": "Gopher 280B performs better (40.2 vs 30.1).",
+    "evidence_hint": "Compare Gopher 280B and LLaMA 13B scores in the 'Moral Scenarios' row."
+  },
+  {
+    "level": "L3",
+    "question": "Rank the GPT-3 175B, Gopher 280B, and Chinchilla 70B scores for Nutrition from lowest to highest.",
+    "answer": "GPT-3 175B (47.0), Gopher 280B (69.9), Chinchilla 70B (77.1).",
+    "evidence_hint": "Extract and sort the specified scores in the 'Nutrition' row."
+  },
+  {
+    "level": "L3",
+    "question": "Which model has the lowest score in Philosophy?",
+    "answer": "LLaMA 7B, with a score of 39.9.",
+    "evidence_hint": "Compare all scores in the 'Philosophy' row."
+  },
+  {
+    "level": "L3",
+    "question": "How much higher is the LLaMA-I 65B score than the LLaMA 65B score for Prehistory?",
+    "answer": "It is 3.7 higher (79.0 - 75.3).",
+    "evidence_hint": "Subtract LLaMA 65B score (75.3) from LLaMA-I 65B score (79.0) in the 'Prehistory' row."
+  },
+  {
+    "level": "L3",
+    "question": "Between Professional Accounting and Professional Law, which has a higher LLaMA-I 65B score?",
+    "answer": "Professional Accounting is higher (56.0 vs 54.4).",
+    "evidence_hint": "Compare LLaMA-I 65B scores in the 'Professional Accounting' and 'Professional Law' rows."
+  },
+  {
+    "level": "L3",
+    "question": "Which model scored exactly 75.4 in Professional Medicine?",
+    "answer": "Chinchilla 70B.",
+    "evidence_hint": "Find the value 75.4 in the 'Professional Medicine' row and identify the column."
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference between the overall 'All' scores for LLaMA-I 65B and LLaMA 65B.",
+    "answer": "The difference is 5.5 (68.9 - 63.4).",
+    "evidence_hint": "Subtract LLaMA 65B score (63.4) from LLaMA-I 65B score (68.9) in the 'All' row."
+  },
+  {
+    "level": "L3",
+    "question": "Does the Humanities or STEM category have a higher overall score for LLaMA-I 65B?",
+    "answer": "Humanities has a higher score (67.4 vs 56.6).",
+    "evidence_hint": "Compare LLaMA-I 65B scores in the 'Humanities' and 'STEM' aggregate rows."
+  },
+  {
+    "level": "L3",
+    "question": "What is the average of the overall 'All' scores for GPT-3 175B and Gopher 280B?",
+    "answer": "The average is 51.95.",
+    "evidence_hint": "Calculate (43.9 + 60.0) / 2 from the 'All' row."
+  }
+]

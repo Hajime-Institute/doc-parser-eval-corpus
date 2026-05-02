@@ -1,0 +1,602 @@
+[
+  {
+    "level": "L1",
+    "question": "What is the title of the financial statement shown?",
+    "answer": "STATEMENTS OF CHANGES IN NET DEFICIENCY",
+    "evidence_hint": "Title at the top of the page"
+  },
+  {
+    "level": "L1",
+    "question": "Which organization's financial statement is presented?",
+    "answer": "UNITED STATES POSTAL SERVICE",
+    "evidence_hint": "Header text above the title"
+  },
+  {
+    "level": "L1",
+    "question": "In what units are the numerical values reported?",
+    "answer": "(in millions)",
+    "evidence_hint": "Text below the title, above the table headers"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Capital Contributions of U.S. Government on September 30, 2022?",
+    "answer": "$ 16,132",
+    "evidence_hint": "Row 'Balance, September 30, 2022', Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Accumulated Deficit Since Reorganization on September 30, 2022?",
+    "answer": "$ (32,766)",
+    "evidence_hint": "Row 'Balance, September 30, 2022', Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Net Deficiency balance on September 30, 2022?",
+    "answer": "$ (16,634)",
+    "evidence_hint": "Row 'Balance, September 30, 2022', Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net loss recorded immediately after the September 30, 2022 balance under Accumulated Deficit Since Reorganization?",
+    "answer": "$ (6,478)",
+    "evidence_hint": "First 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Capital Contributions of U.S. Government on September 30, 2023?",
+    "answer": "$ 16,132",
+    "evidence_hint": "Row 'Balance, September 30, 2023', Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Accumulated Deficit Since Reorganization on September 30, 2023?",
+    "answer": "$ (39,244)",
+    "evidence_hint": "Row 'Balance, September 30, 2023', Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Net Deficiency balance on September 30, 2023?",
+    "answer": "$ (23,112)",
+    "evidence_hint": "Row 'Balance, September 30, 2023', Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net loss recorded immediately after the September 30, 2023 balance under Total Net Deficiency?",
+    "answer": "(9,520)",
+    "evidence_hint": "Second 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Capital Contributions of U.S. Government on September 30, 2024?",
+    "answer": "$ 16,132",
+    "evidence_hint": "Row 'Balance, September 30, 2024', Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Accumulated Deficit Since Reorganization on September 30, 2024?",
+    "answer": "$ (48,764)",
+    "evidence_hint": "Row 'Balance, September 30, 2024', Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Net Deficiency balance on September 30, 2024?",
+    "answer": "$ (32,632)",
+    "evidence_hint": "Row 'Balance, September 30, 2024', Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Net loss recorded immediately after the September 30, 2024 balance under Accumulated Deficit Since Reorganization?",
+    "answer": "(8,978)",
+    "evidence_hint": "Third 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Capital Contributions of U.S. Government on September 30, 2025?",
+    "answer": "$ 16,132",
+    "evidence_hint": "Row 'Balance, September 30, 2025', Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the balance of Accumulated Deficit Since Reorganization on September 30, 2025?",
+    "answer": "$ (57,742)",
+    "evidence_hint": "Row 'Balance, September 30, 2025', Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L1",
+    "question": "What is the Total Net Deficiency balance on September 30, 2025?",
+    "answer": "$ (41,610)",
+    "evidence_hint": "Row 'Balance, September 30, 2025', Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L1",
+    "question": "What specific report is this page extracted from?",
+    "answer": "2025 Report on Form 10-K",
+    "evidence_hint": "Footer text at the bottom right"
+  },
+  {
+    "level": "L1",
+    "question": "What page number is indicated at the bottom right of the document?",
+    "answer": "48",
+    "evidence_hint": "Footer text at the bottom right"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss for Total Net Deficiency for the period between September 30, 2022 and September 30, 2023?",
+    "answer": "(6,478)",
+    "evidence_hint": "First 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss for Accumulated Deficit Since Reorganization for the period between September 30, 2023 and September 30, 2024?",
+    "answer": "$ (9,520)",
+    "evidence_hint": "Second 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss for Total Net Deficiency for the period between September 30, 2024 and September 30, 2025?",
+    "answer": "(8,978)",
+    "evidence_hint": "Third 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "How does the Capital Contributions of U.S. Government change between the September 30, 2022 balance and the September 30, 2023 balance?",
+    "answer": "It remains unchanged at $ 16,132.",
+    "evidence_hint": "Compare Row 'Balance, September 30, 2022' and Row 'Balance, September 30, 2023' for 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of Net loss under Capital Contributions of U.S. Government for the period following the 2022 balance?",
+    "answer": "—",
+    "evidence_hint": "First 'Net loss' row, Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of Net loss under Capital Contributions of U.S. Government for the period following the 2023 balance?",
+    "answer": "—",
+    "evidence_hint": "Second 'Net loss' row, Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the value of Net loss under Capital Contributions of U.S. Government for the period following the 2024 balance?",
+    "answer": "—",
+    "evidence_hint": "Third 'Net loss' row, Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (39,244) on September 30, 2023?",
+    "answer": "Accumulated Deficit Since Reorganization",
+    "evidence_hint": "Row 'Balance, September 30, 2023', locate value (39,244)"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (48,764) on September 30, 2024?",
+    "answer": "Accumulated Deficit Since Reorganization",
+    "evidence_hint": "Row 'Balance, September 30, 2024', locate value (48,764)"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (57,742) on September 30, 2025?",
+    "answer": "Accumulated Deficit Since Reorganization",
+    "evidence_hint": "Row 'Balance, September 30, 2025', locate value (57,742)"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (16,634) on September 30, 2022?",
+    "answer": "Total Net Deficiency",
+    "evidence_hint": "Row 'Balance, September 30, 2022', locate value (16,634)"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (23,112) on September 30, 2023?",
+    "answer": "Total Net Deficiency",
+    "evidence_hint": "Row 'Balance, September 30, 2023', locate value (23,112)"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (32,632) on September 30, 2024?",
+    "answer": "Total Net Deficiency",
+    "evidence_hint": "Row 'Balance, September 30, 2024', locate value (32,632)"
+  },
+  {
+    "level": "L2",
+    "question": "Which column reports a balance of $ (41,610) on September 30, 2025?",
+    "answer": "Total Net Deficiency",
+    "evidence_hint": "Row 'Balance, September 30, 2025', locate value (41,610)"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Accumulated Deficit Since Reorganization balance at the start of the table, on September 30, 2022?",
+    "answer": "$ (32,766)",
+    "evidence_hint": "First row of data, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Net Deficiency balance on September 30, 2023?",
+    "answer": "$ (23,112)",
+    "evidence_hint": "Row 'Balance, September 30, 2023', Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Accumulated Deficit Since Reorganization balance on September 30, 2024?",
+    "answer": "$ (48,764)",
+    "evidence_hint": "Row 'Balance, September 30, 2024', Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Net Deficiency balance at the end of the table, on September 30, 2025?",
+    "answer": "$ (41,610)",
+    "evidence_hint": "Last row of data, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What instruction is given to the reader regarding the financial statements at the bottom of the table?",
+    "answer": "See accompanying notes to the financial statements.",
+    "evidence_hint": "Text immediately below the table"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss under Total Net Deficiency that bridges the September 30, 2022 and September 30, 2023 balances?",
+    "answer": "(6,478)",
+    "evidence_hint": "First 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss under Accumulated Deficit Since Reorganization that bridges the September 30, 2023 and September 30, 2024 balances?",
+    "answer": "$ (9,520)",
+    "evidence_hint": "Second 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss under Total Net Deficiency that bridges the September 30, 2024 and September 30, 2025 balances?",
+    "answer": "(8,978)",
+    "evidence_hint": "Third 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss under Accumulated Deficit Since Reorganization that bridges the September 30, 2022 and September 30, 2023 balances?",
+    "answer": "$ (6,478)",
+    "evidence_hint": "First 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss under Total Net Deficiency that bridges the September 30, 2023 and September 30, 2024 balances?",
+    "answer": "(9,520)",
+    "evidence_hint": "Second 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Net loss under Accumulated Deficit Since Reorganization that bridges the September 30, 2024 and September 30, 2025 balances?",
+    "answer": "(8,978)",
+    "evidence_hint": "Third 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the constant balance of Capital Contributions of U.S. Government across all four reported dates?",
+    "answer": "$ 16,132",
+    "evidence_hint": "Column 'Capital Contributions of U.S. Government' for all 'Balance' rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the constant value of Net loss for Capital Contributions of U.S. Government across all three reported periods?",
+    "answer": "—",
+    "evidence_hint": "Column 'Capital Contributions of U.S. Government' for all 'Net loss' rows"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Accumulated Deficit Since Reorganization balance on September 30, 2022, and what is the Net loss immediately following it?",
+    "answer": "The balance is $ (32,766) and the subsequent Net loss is $ (6,478).",
+    "evidence_hint": "Row 'Balance, September 30, 2022' and first 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Total Net Deficiency balance on September 30, 2023, and what is the Net loss immediately following it?",
+    "answer": "The balance is $ (23,112) and the subsequent Net loss is (9,520).",
+    "evidence_hint": "Row 'Balance, September 30, 2023' and second 'Net loss' row, Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L2",
+    "question": "What is the Accumulated Deficit Since Reorganization balance on September 30, 2024, and what is the Net loss immediately following it?",
+    "answer": "The balance is $ (48,764) and the subsequent Net loss is (8,978).",
+    "evidence_hint": "Row 'Balance, September 30, 2024' and third 'Net loss' row, Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "Does the Capital Contributions of U.S. Government change over the years shown in the statement?",
+    "answer": "No, it remains constant at $ 16,132 for all years.",
+    "evidence_hint": "Compare all values in Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Net loss under Accumulated Deficit Since Reorganization from the balance on September 30, 2022 to the balance on September 30, 2025?",
+    "answer": "The total Net loss is 24,976 (sum of 6,478, 9,520, and 8,978).",
+    "evidence_hint": "Sum of all 'Net loss' rows in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the total Net loss under Total Net Deficiency from the balance on September 30, 2022 to the balance on September 30, 2025?",
+    "answer": "The total Net loss is 24,976 (sum of 6,478, 9,520, and 8,978).",
+    "evidence_hint": "Sum of all 'Net loss' rows in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "Is the Net loss under Accumulated Deficit Since Reorganization identical to the Net loss under Total Net Deficiency for each corresponding period?",
+    "answer": "Yes, the values are identical for each period.",
+    "evidence_hint": "Compare 'Net loss' rows between Column 'Accumulated Deficit Since Reorganization' and Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "Why is the Net loss under Capital Contributions of U.S. Government always represented as '—'?",
+    "answer": "Because there are no net losses applied to the Capital Contributions of the U.S. Government.",
+    "evidence_hint": "Inference from the constant balance and '—' in 'Net loss' rows for Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total Net Deficiency between September 30, 2022 and September 30, 2023.",
+    "answer": "The difference is (6,478), calculated as (23,112) - (16,634).",
+    "evidence_hint": "Subtract Row 'Balance, September 30, 2022' from Row 'Balance, September 30, 2023' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Accumulated Deficit Since Reorganization between September 30, 2023 and September 30, 2024.",
+    "answer": "The difference is (9,520), calculated as (48,764) - (39,244).",
+    "evidence_hint": "Subtract Row 'Balance, September 30, 2023' from Row 'Balance, September 30, 2024' in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "Calculate the difference in Total Net Deficiency between September 30, 2024 and September 30, 2025.",
+    "answer": "The difference is (8,978), calculated as (41,610) - (32,632).",
+    "evidence_hint": "Subtract Row 'Balance, September 30, 2024' from Row 'Balance, September 30, 2025' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the Total Net Deficiency on September 30, 2022 by adding the values of the other two columns.",
+    "answer": "16,132 + (32,766) equals (16,634).",
+    "evidence_hint": "Add Column 'Capital Contributions of U.S. Government' and Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2022'"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the Total Net Deficiency on September 30, 2023 by adding the values of the other two columns.",
+    "answer": "16,132 + (39,244) equals (23,112).",
+    "evidence_hint": "Add Column 'Capital Contributions of U.S. Government' and Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2023'"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the Total Net Deficiency on September 30, 2024 by adding the values of the other two columns.",
+    "answer": "16,132 + (48,764) equals (32,632).",
+    "evidence_hint": "Add Column 'Capital Contributions of U.S. Government' and Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2024'"
+  },
+  {
+    "level": "L3",
+    "question": "Verify the Total Net Deficiency on September 30, 2025 by adding the values of the other two columns.",
+    "answer": "16,132 + (57,742) equals (41,610).",
+    "evidence_hint": "Add Column 'Capital Contributions of U.S. Government' and Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2025'"
+  },
+  {
+    "level": "L3",
+    "question": "Which period had the highest Net loss?",
+    "answer": "The period ending September 30, 2024, with a Net loss of 9,520.",
+    "evidence_hint": "Compare all 'Net loss' values"
+  },
+  {
+    "level": "L3",
+    "question": "Which period had the lowest Net loss?",
+    "answer": "The period ending September 30, 2023, with a Net loss of 6,478.",
+    "evidence_hint": "Compare all 'Net loss' values"
+  },
+  {
+    "level": "L3",
+    "question": "Rank the three Net losses from highest to lowest.",
+    "answer": "9,520; 8,978; 6,478.",
+    "evidence_hint": "Sort all 'Net loss' values"
+  },
+  {
+    "level": "L3",
+    "question": "What is the average Net loss over the three periods shown?",
+    "answer": "The average Net loss is 8,325.33 (24,976 / 3).",
+    "evidence_hint": "Calculate average of 6,478, 9,520, and 8,978"
+  },
+  {
+    "level": "L3",
+    "question": "By what percentage did the Accumulated Deficit Since Reorganization increase (in absolute terms) from September 30, 2022 to September 30, 2023?",
+    "answer": "It increased by 19.77% (6,478 / 32,766).",
+    "evidence_hint": "Calculate percentage change between Row 'Balance, September 30, 2022' and Row 'Balance, September 30, 2023' in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "By what percentage did the Total Net Deficiency increase (in absolute terms) from September 30, 2023 to September 30, 2024?",
+    "answer": "It increased by 41.19% (9,520 / 23,112).",
+    "evidence_hint": "Calculate percentage change between Row 'Balance, September 30, 2023' and Row 'Balance, September 30, 2024' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Capital Contributions to Total Net Deficiency on September 30, 2022?",
+    "answer": "The ratio is -0.97 (16,132 / -16,634).",
+    "evidence_hint": "Divide Column 'Capital Contributions of U.S. Government' by Column 'Total Net Deficiency' for Row 'Balance, September 30, 2022'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of Capital Contributions to Total Net Deficiency on September 30, 2025?",
+    "answer": "The ratio is -0.388 (16,132 / -41,610).",
+    "evidence_hint": "Divide Column 'Capital Contributions of U.S. Government' by Column 'Total Net Deficiency' for Row 'Balance, September 30, 2025'"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total Net Deficiency grow in total (in absolute terms) from September 30, 2022 to September 30, 2025?",
+    "answer": "It grew by 24,976 (from 16,634 to 41,610).",
+    "evidence_hint": "Subtract Row 'Balance, September 30, 2022' from Row 'Balance, September 30, 2025' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Accumulated Deficit Since Reorganization grow in total (in absolute terms) from September 30, 2022 to September 30, 2025?",
+    "answer": "It grew by 24,976 (from 32,766 to 57,742).",
+    "evidence_hint": "Subtract Row 'Balance, September 30, 2022' from Row 'Balance, September 30, 2025' in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "Is the absolute growth in Total Net Deficiency exactly equal to the absolute growth in Accumulated Deficit Since Reorganization from 2022 to 2025?",
+    "answer": "Yes, both grew by exactly 24,976.",
+    "evidence_hint": "Compare the total growth calculated for Column 'Total Net Deficiency' and Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "If the Net loss for the period ending September 30, 2026 is the same as the period ending September 30, 2025, what would be the Total Net Deficiency on September 30, 2026?",
+    "answer": "It would be (50,588), calculated as (41,610) + (8,978).",
+    "evidence_hint": "Add third 'Net loss' to Row 'Balance, September 30, 2025' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "If the Net loss for the period ending September 30, 2026 is the same as the period ending September 30, 2025, what would be the Accumulated Deficit Since Reorganization on September 30, 2026?",
+    "answer": "It would be (66,720), calculated as (57,742) + (8,978).",
+    "evidence_hint": "Add third 'Net loss' to Row 'Balance, September 30, 2025' in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the absolute difference between the highest and lowest Net loss reported?",
+    "answer": "The difference is 3,042 (9,520 - 6,478).",
+    "evidence_hint": "Subtract lowest 'Net loss' (6,478) from highest 'Net loss' (9,520)"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Balances of Total Net Deficiency for all four years?",
+    "answer": "The sum is (113,988).",
+    "evidence_hint": "Sum all 'Balance' rows in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Balances of Accumulated Deficit Since Reorganization for all four years?",
+    "answer": "The sum is (178,516).",
+    "evidence_hint": "Sum all 'Balance' rows in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of the Balances of Capital Contributions of U.S. Government for all four years?",
+    "answer": "The sum is 64,528.",
+    "evidence_hint": "Sum all 'Balance' rows in Column 'Capital Contributions of U.S. Government'"
+  },
+  {
+    "level": "L3",
+    "question": "Verify that the sum of Capital Contributions and Accumulated Deficit equals Total Net Deficiency for the sum of all four years' balances.",
+    "answer": "64,528 + (178,516) equals (113,988), which matches the sum of Total Net Deficiency.",
+    "evidence_hint": "Add the sums of Column 'Capital Contributions of U.S. Government' and Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "In which period did the Net loss increase compared to the previous period?",
+    "answer": "The period ending September 30, 2024, where it increased from 6,478 to 9,520.",
+    "evidence_hint": "Compare first 'Net loss' and second 'Net loss'"
+  },
+  {
+    "level": "L3",
+    "question": "In which period did the Net loss decrease compared to the previous period?",
+    "answer": "The period ending September 30, 2025, where it decreased from 9,520 to 8,978.",
+    "evidence_hint": "Compare second 'Net loss' and third 'Net loss'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage change in Net loss from the period ending September 30, 2023 to the period ending September 30, 2024?",
+    "answer": "It increased by 46.96% ((9,520 - 6,478) / 6,478).",
+    "evidence_hint": "Calculate percentage change between first 'Net loss' and second 'Net loss'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the percentage change in Net loss from the period ending September 30, 2024 to the period ending September 30, 2025?",
+    "answer": "It decreased by 5.69% ((8,978 - 9,520) / 9,520).",
+    "evidence_hint": "Calculate percentage change between second 'Net loss' and third 'Net loss'"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the absolute value of Accumulated Deficit Since Reorganization than the Capital Contributions on September 30, 2025?",
+    "answer": "It is 3.58 times larger (57,742 / 16,132).",
+    "evidence_hint": "Divide Column 'Accumulated Deficit Since Reorganization' by Column 'Capital Contributions of U.S. Government' for Row 'Balance, September 30, 2025'"
+  },
+  {
+    "level": "L3",
+    "question": "How many times larger is the absolute value of Accumulated Deficit Since Reorganization than the Capital Contributions on September 30, 2022?",
+    "answer": "It is 2.03 times larger (32,766 / 16,132).",
+    "evidence_hint": "Divide Column 'Accumulated Deficit Since Reorganization' by Column 'Capital Contributions of U.S. Government' for Row 'Balance, September 30, 2022'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Accumulated Deficit Since Reorganization and Total Net Deficiency on September 30, 2022?",
+    "answer": "The difference is (16,132), calculated as (32,766) - (16,634).",
+    "evidence_hint": "Subtract Column 'Total Net Deficiency' from Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2022'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Accumulated Deficit Since Reorganization and Total Net Deficiency on September 30, 2023?",
+    "answer": "The difference is (16,132), calculated as (39,244) - (23,112).",
+    "evidence_hint": "Subtract Column 'Total Net Deficiency' from Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2023'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Accumulated Deficit Since Reorganization and Total Net Deficiency on September 30, 2024?",
+    "answer": "The difference is (16,132), calculated as (48,764) - (32,632).",
+    "evidence_hint": "Subtract Column 'Total Net Deficiency' from Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2024'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the difference between the Accumulated Deficit Since Reorganization and Total Net Deficiency on September 30, 2025?",
+    "answer": "The difference is (16,132), calculated as (57,742) - (41,610).",
+    "evidence_hint": "Subtract Column 'Total Net Deficiency' from Column 'Accumulated Deficit Since Reorganization' for Row 'Balance, September 30, 2025'"
+  },
+  {
+    "level": "L3",
+    "question": "Why is the difference between Accumulated Deficit Since Reorganization and Total Net Deficiency constant at (16,132) across all years?",
+    "answer": "Because Total Net Deficiency is the sum of Accumulated Deficit and Capital Contributions, and Capital Contributions is constant at 16,132.",
+    "evidence_hint": "Analyze the relationship between the three columns across all 'Balance' rows"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Net loss for the period ending September 30, 2024 to the Net loss for the period ending September 30, 2023?",
+    "answer": "The ratio is 1.47 (9,520 / 6,478).",
+    "evidence_hint": "Divide second 'Net loss' by first 'Net loss'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the ratio of the Net loss for the period ending September 30, 2025 to the Net loss for the period ending September 30, 2024?",
+    "answer": "The ratio is 0.94 (8,978 / 9,520).",
+    "evidence_hint": "Divide third 'Net loss' by second 'Net loss'"
+  },
+  {
+    "level": "L3",
+    "question": "If the Capital Contributions were $0, what would the Total Net Deficiency be on September 30, 2025?",
+    "answer": "It would be equal to the Accumulated Deficit Since Reorganization, which is $ (57,742).",
+    "evidence_hint": "Recalculate Row 'Balance, September 30, 2025' Column 'Total Net Deficiency' assuming Column 'Capital Contributions of U.S. Government' is 0"
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected Accumulated Deficit Since Reorganization on September 30, 2026 if it increases by the average Net loss of the three periods?",
+    "answer": "It would be (66,067.33), calculated as (57,742) + (8,325.33).",
+    "evidence_hint": "Add average 'Net loss' to Row 'Balance, September 30, 2025' in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the projected Total Net Deficiency on September 30, 2026 if it increases by the average Net loss of the three periods?",
+    "answer": "It would be (49,935.33), calculated as (41,610) + (8,325.33).",
+    "evidence_hint": "Add average 'Net loss' to Row 'Balance, September 30, 2025' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Total Net Deficiency increase as a percentage (in absolute terms) from September 30, 2022 to September 30, 2025?",
+    "answer": "It increased by 150.15% (24,976 / 16,634).",
+    "evidence_hint": "Calculate percentage change between Row 'Balance, September 30, 2022' and Row 'Balance, September 30, 2025' in Column 'Total Net Deficiency'"
+  },
+  {
+    "level": "L3",
+    "question": "How much did the Accumulated Deficit Since Reorganization increase as a percentage (in absolute terms) from September 30, 2022 to September 30, 2025?",
+    "answer": "It increased by 76.23% (24,976 / 32,766).",
+    "evidence_hint": "Calculate percentage change between Row 'Balance, September 30, 2022' and Row 'Balance, September 30, 2025' in Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "Which balance grew at a faster percentage rate (in absolute terms) from September 30, 2022 to September 30, 2025: Accumulated Deficit Since Reorganization or Total Net Deficiency?",
+    "answer": "Total Net Deficiency grew faster at 150.15%, compared to Accumulated Deficit at 76.23%.",
+    "evidence_hint": "Compare the percentage growth calculated for Column 'Total Net Deficiency' and Column 'Accumulated Deficit Since Reorganization'"
+  },
+  {
+    "level": "L3",
+    "question": "What is the sum of all values in the Total Net Deficiency column (Balances and Net losses)?",
+    "answer": "The sum is (138,964).",
+    "evidence_hint": "Sum all rows in Column 'Total Net Deficiency'"
+  }
+]
