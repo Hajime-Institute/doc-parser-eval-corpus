@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-Phase 0 Wedge analysis: correlate ParseBench intrinsic per-page score with
-RCRR extrinsic (per-page mean QA score) across parsers.
+Per-parser correlation analysis: correlate ParseBench intrinsic per-page score
+with RCRR extrinsic (per-page mean QA score) across parsers.
 
 Outputs:
-- wedge_summary.csv: per-parser aggregated intrinsic/extrinsic
-- wedge_pairs.csv: per-page-per-parser paired data
-- wedge_scatter.png: 2x2 scatter (chart/table x scale)
-- wedge_stats.json: correlations per parser
+- summary.csv: per-parser aggregated intrinsic/extrinsic
+- pairs.csv: per-page-per-parser paired data
+- scatter.png: 2x2 scatter (chart/table x scale)
+- stats.json: correlations per parser
 """
 from __future__ import annotations
 import json, argparse

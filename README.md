@@ -1,4 +1,4 @@
-# Wedge Audit Corpus
+# Document Parser Evaluation Corpus
 
 A downstream-aware evaluation corpus for Document-to-Markdown (Doc2Md) parsers used in retrieval-augmented generation (RAG) and single-document reading pipelines.
 
@@ -50,7 +50,7 @@ code/                     - Evaluation pipeline
   run_rcrr.py             - RCRR (single-document reading) protocol
   run_reader_sensitivity.py - Reader sensitivity check
   run_retrieval_sensitivity.py - Retrieval sensitivity check
-  analyze_wedge.py        - Per-parser correlation + figure generation
+  analyze.py              - Per-parser correlation + figure generation
   bootstrap_ci.py         - 2,000-iteration bootstrap CI for aggregates and pairs
   claude_judge.py / gemini_judge.py - Judge cross-val drivers
   gen_qa.py               - QA generation prompt + driver
